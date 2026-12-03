@@ -1,2 +1,5 @@
-# nur-quiz
-Islamic history quiz JSON banks for Nur (prophets, seerah, companions).
+# Nur quiz banks
+
+JSON multiple-choice sets for prophets, seerah, companions, and campaigns.
+
+Each item: `question`, `options`, `answer`, `explanation`.
