@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which instrument measures temperature?",
+    "options": [
+      "Thermometer",
+      "Barometer",
+      "Compass",
+      "Ruler"
+    ],
+    "answer": "Thermometer",
+    "explanation": "A thermometer measures temperature."
+  },
+  {
+    "question": "Why does a metal spoon feel warm in hot soup?",
+    "options": [
+      "Heat conduction",
+      "Magnetism",
+      "Reflection",
+      "Freezing"
+    ],
+    "answer": "Heat conduction",
+    "explanation": "Thermal energy travels through the metal by conduction."
+  },
+  {
+    "question": "What force pulls objects towards Earth's centre?",
+    "options": [
+      "Gravity",
+      "Friction",
+      "Magnetism only",
+      "Electricity only"
+    ],
+    "answer": "Gravity",
+    "explanation": "Gravity attracts objects with mass."
+  },
+  {
+    "question": "Which simple machine is a seesaw?",
+    "options": [
+      "Lever",
+      "Pulley",
+      "Screw",
+      "Wedge"
+    ],
+    "answer": "Lever",
+    "explanation": "A seesaw is a lever rotating around a pivot."
+  },
+  {
+    "question": "What happens to water when it freezes?",
+    "options": [
+      "It becomes solid",
+      "It becomes a gas",
+      "It becomes salt",
+      "It disappears"
+    ],
+    "answer": "It becomes solid",
+    "explanation": "Freezing changes liquid water into solid ice."
+  },
+  {
+    "question": "Why can we see ourselves in a mirror?",
+    "options": [
+      "Light is reflected",
+      "Light is destroyed",
+      "Sound is reflected",
+      "Gravity increases"
+    ],
+    "answer": "Light is reflected",
+    "explanation": "A mirror reflects light to form an image."
+  },
+  {
+    "question": "What does a battery supply to an electric circuit?",
+    "options": [
+      "Electrical energy",
+      "Rainwater",
+      "Gravity",
+      "Sunlight only"
+    ],
+    "answer": "Electrical energy",
+    "explanation": "A battery converts stored chemical energy into electrical energy."
+  },
+  {
+    "question": "Which material is attracted strongly to an ordinary magnet?",
+    "options": [
+      "Iron",
+      "Wood",
+      "Glass",
+      "Plastic"
+    ],
+    "answer": "Iron",
+    "explanation": "Iron is ferromagnetic."
+  }
+]
