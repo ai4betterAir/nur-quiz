@@ -1,18 +1,226 @@
 [
-  {"question": "Ishaq was the son of Ibrahim and?", "options": ["Sarah", "Hajar", "Both", "Rifqa"], "answer": "Sarah", "explanation": "Glad tidings of Ishaq given to Ibrahim and Sarah in old age."},
-  {"question": "Ishaq's twin sons were?", "options": ["Esau (Al-Ees) and Yaqub", "Yusuf and Binyamin", "Ismail and Ishaq", "Musa and Harun"], "answer": "Esau (Al-Ees) and Yaqub", "explanation": "Yaqub came out holding Esau's heel; Yaqub is Israel."},
-  {"question": "The hadith calls Yusuf?", "options": ["The noble, son of the noble, son of the noble, son of the noble", "King of Egypt only", "The first Arabic speaker", "Khalilullah"], "answer": "The noble, son of the noble, son of the noble, son of the noble", "explanation": "Yusuf son of Yaqub son of Ishaq son of Ibrahim."},
-  {"question": "Yusuf's dream: how many stars plus sun and moon?", "options": ["Eleven stars", "Seven stars", "Twelve stars", "Nine stars"], "answer": "Eleven stars", "explanation": "Eleven brothers, sun and moon = parents."},
-  {"question": "Why did Yaqub tell Yusuf not to tell the dream?", "options": ["Fear of brothers' envy and a plot", "It was false", "Angels forbade it", "He forgot"], "answer": "Fear of brothers' envy and a plot", "explanation": "Satan is an open enemy."},
-  {"question": "Who suggested throwing Yusuf in the well instead of killing him?", "options": ["One of the brothers (Rubil / Yahudha / Shamun \u2014 reports differ)", "Yaqub", "A stranger", "Binyamin"], "answer": "One of the brothers (Rubil / Yahudha / Shamun \u2014 reports differ)", "explanation": "So a caravan would pick him up."},
-  {"question": "What lie did they tell Yaqub?", "options": ["A wolf ate Yusuf", "He drowned", "Traders stole him", "He ran away"], "answer": "A wolf ate Yusuf", "explanation": "Shirt stained with false blood; they forgot to tear it."},
-  {"question": "Yaqub's response?", "options": ["Patience is most fitting; Allah's help is sought", "He believed them at once", "He cursed them", "He went to search immediately"], "answer": "Patience is most fitting; Allah's help is sought", "explanation": "He knew they invented a tale."},
-  {"question": "Who bought Yusuf in Egypt?", "options": ["Al-Aziz (minister of treasury)", "The king himself", "A baker", "Firawn"], "answer": "Al-Aziz (minister of treasury)", "explanation": "Told his wife to treat him well."},
-  {"question": "How was Yusuf's innocence proven in the house?", "options": ["Shirt torn from the back", "Shirt torn from the front", "A child spoke first in all reports", "No proof"], "answer": "Shirt torn from the back", "explanation": "He fled; she grabbed from behind."},
-  {"question": "What did the women do when they saw Yusuf?", "options": ["Cut their hands in astonishment", "Fainted only", "Praised Al-Aziz's wife", "Left immediately"], "answer": "Cut their hands in astonishment", "explanation": "They said he is a noble angel."},
-  {"question": "Yusuf preferred prison over what?", "options": ["The women's invitation to sin", "Death", "Leaving Egypt", "Hunger"], "answer": "The women's invitation to sin", "explanation": "He asked Allah to turn their plot away."},
-  {"question": "Prison dreams: cupbearer vs baker?", "options": ["Cupbearer restored; baker crucified", "Both freed", "Both killed", "Opposite"], "answer": "Cupbearer restored; baker crucified", "explanation": "Yusuf interpreted both."},
-  {"question": "King's dream meaning?", "options": ["7 years plenty then 7 years famine, then a fertile year", "War", "Flood", "Immediate drought"], "answer": "7 years plenty then 7 years famine, then a fertile year", "explanation": "Store grain in the ears."},
-  {"question": "Yusuf asked the king to appoint him over?", "options": ["The storehouses of the land", "The army", "The temples", "The prisons"], "answer": "The storehouses of the land", "explanation": "He said he is hafeez and aleem."},
-  {"question": "When the brothers came for grain, Yusuf recognized them but they?", "options": ["Did not recognize him", "Knew him at once", "Refused to enter", "Brought Binyamin first"], "answer": "Did not recognize him", "explanation": "He asked them to bring their other brother."}
+  {
+    "question": "Ishaq was the son of Ibrahim and?",
+    "options": [
+      "Sarah",
+      "Hajar",
+      "Both",
+      "Rifqa"
+    ],
+    "answer": "Sarah",
+    "explanation": "Glad tidings of Ishaq given to Ibrahim and Sarah in old age.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Ishaq's twin sons were?",
+    "options": [
+      "Esau (Al-Ees) and Yaqub",
+      "Yusuf and Binyamin",
+      "Ismail and Ishaq",
+      "Musa and Harun"
+    ],
+    "answer": "Esau (Al-Ees) and Yaqub",
+    "explanation": "Yaqub came out holding Esau's heel; Yaqub is Israel.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "The hadith calls Yusuf?",
+    "options": [
+      "The noble, son of the noble, son of the noble, son of the noble",
+      "King of Egypt only",
+      "The first Arabic speaker",
+      "Khalilullah"
+    ],
+    "answer": "The noble, son of the noble, son of the noble, son of the noble",
+    "explanation": "Yusuf son of Yaqub son of Ishaq son of Ibrahim.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Yusuf's dream: how many stars plus sun and moon?",
+    "options": [
+      "Eleven stars",
+      "Seven stars",
+      "Twelve stars",
+      "Nine stars"
+    ],
+    "answer": "Eleven stars",
+    "explanation": "Eleven brothers, sun and moon = parents.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Why did Yaqub tell Yusuf not to tell the dream?",
+    "options": [
+      "Fear of brothers' envy and a plot",
+      "It was false",
+      "Angels forbade it",
+      "He forgot"
+    ],
+    "answer": "Fear of brothers' envy and a plot",
+    "explanation": "Satan is an open enemy.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who suggested throwing Yusuf in the well instead of killing him?",
+    "options": [
+      "One of the brothers (Rubil / Yahudha / Shamun — reports differ)",
+      "Yaqub",
+      "A stranger",
+      "Binyamin"
+    ],
+    "answer": "One of the brothers (Rubil / Yahudha / Shamun — reports differ)",
+    "explanation": "So a caravan would pick him up.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What lie did they tell Yaqub?",
+    "options": [
+      "A wolf ate Yusuf",
+      "He drowned",
+      "Traders stole him",
+      "He ran away"
+    ],
+    "answer": "A wolf ate Yusuf",
+    "explanation": "Shirt stained with false blood; they forgot to tear it.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Yaqub's response?",
+    "options": [
+      "Patience is most fitting; Allah's help is sought",
+      "He believed them at once",
+      "He cursed them",
+      "He went to search immediately"
+    ],
+    "answer": "Patience is most fitting; Allah's help is sought",
+    "explanation": "He knew they invented a tale.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who bought Yusuf in Egypt?",
+    "options": [
+      "Al-Aziz (minister of treasury)",
+      "The king himself",
+      "A baker",
+      "Firawn"
+    ],
+    "answer": "Al-Aziz (minister of treasury)",
+    "explanation": "Told his wife to treat him well.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How was Yusuf's innocence proven in the house?",
+    "options": [
+      "Shirt torn from the back",
+      "Shirt torn from the front",
+      "A child spoke first in all reports",
+      "No proof"
+    ],
+    "answer": "Shirt torn from the back",
+    "explanation": "He fled; she grabbed from behind.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What did the women do when they saw Yusuf?",
+    "options": [
+      "Cut their hands in astonishment",
+      "Fainted only",
+      "Praised Al-Aziz's wife",
+      "Left immediately"
+    ],
+    "answer": "Cut their hands in astonishment",
+    "explanation": "They said he is a noble angel.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Yusuf preferred prison over what?",
+    "options": [
+      "The women's invitation to sin",
+      "Death",
+      "Leaving Egypt",
+      "Hunger"
+    ],
+    "answer": "The women's invitation to sin",
+    "explanation": "He asked Allah to turn their plot away.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Prison dreams: cupbearer vs baker?",
+    "options": [
+      "Cupbearer restored; baker crucified",
+      "Both freed",
+      "Both killed",
+      "Opposite"
+    ],
+    "answer": "Cupbearer restored; baker crucified",
+    "explanation": "Yusuf interpreted both.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "King's dream meaning?",
+    "options": [
+      "7 years plenty then 7 years famine, then a fertile year",
+      "War",
+      "Flood",
+      "Immediate drought"
+    ],
+    "answer": "7 years plenty then 7 years famine, then a fertile year",
+    "explanation": "Store grain in the ears.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Yusuf asked the king to appoint him over?",
+    "options": [
+      "The storehouses of the land",
+      "The army",
+      "The temples",
+      "The prisons"
+    ],
+    "answer": "The storehouses of the land",
+    "explanation": "He said he is hafeez and aleem.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "When the brothers came for grain, Yusuf recognized them but they?",
+    "options": [
+      "Did not recognize him",
+      "Knew him at once",
+      "Refused to enter",
+      "Brought Binyamin first"
+    ],
+    "answer": "Did not recognize him",
+    "explanation": "He asked them to bring their other brother.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  }
 ]

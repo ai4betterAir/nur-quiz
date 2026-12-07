@@ -1,32 +1,72 @@
 [
   {
     "question": "Who was known as As-Siddiq?",
-    "options": ["Umar", "Uthman", "Abu Bakr", "Ali"],
+    "options": [
+      "Umar",
+      "Uthman",
+      "Abu Bakr",
+      "Ali"
+    ],
     "answer": "Abu Bakr",
-    "explanation": "Abu Bakr was called As-Siddiq for immediately believing the Isra and Mi'raj."
+    "explanation": "Abu Bakr was called As-Siddiq for immediately believing the Isra and Mi'raj.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which companion was given the title Al-Farooq?",
-    "options": ["Umar ibn al-Khattab", "Ali", "Hamza", "Bilal"],
+    "options": [
+      "Umar ibn al-Khattab",
+      "Ali",
+      "Hamza",
+      "Bilal"
+    ],
     "answer": "Umar ibn al-Khattab",
-    "explanation": "Umar was called Al-Farooq because he distinguished between truth and falsehood."
+    "explanation": "Umar was called Al-Farooq because he distinguished between truth and falsehood.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Who was the first martyr in Islam?",
-    "options": ["Sumayyah", "Yasir", "Hamza", "Mus'ab"],
+    "options": [
+      "Sumayyah",
+      "Yasir",
+      "Hamza",
+      "Mus'ab"
+    ],
     "answer": "Sumayyah",
-    "explanation": "Sumayyah bint Khayyat was the first martyr, killed by Abu Jahl."
+    "explanation": "Sumayyah bint Khayyat was the first martyr, killed by Abu Jahl.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which companion compiled the Quran during Abu Bakr's caliphate?",
-    "options": ["Zayd ibn Thabit", "Ubayy ibn Ka'b", "Abdullah ibn Mas'ud", "Ali"],
+    "options": [
+      "Zayd ibn Thabit",
+      "Ubayy ibn Ka'b",
+      "Abdullah ibn Mas'ud",
+      "Ali"
+    ],
     "answer": "Zayd ibn Thabit",
-    "explanation": "Zayd ibn Thabit led the compilation of the Quran under Abu Bakr."
+    "explanation": "Zayd ibn Thabit led the compilation of the Quran under Abu Bakr.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Who was the Prophet's standard-bearer at Uhud and was martyred there?",
-    "options": ["Mus'ab ibn Umayr", "Hamza", "Anas ibn Nadr", "Sa'd ibn Mu'adh"],
+    "options": [
+      "Mus'ab ibn Umayr",
+      "Hamza",
+      "Anas ibn Nadr",
+      "Sa'd ibn Mu'adh"
+    ],
     "answer": "Mus'ab ibn Umayr",
-    "explanation": "Mus'ab ibn Umayr carried the flag and was martyred at Uhud."
+    "explanation": "Mus'ab ibn Umayr carried the flag and was martyred at Uhud.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   }
 ]

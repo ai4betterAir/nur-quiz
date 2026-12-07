@@ -1,76 +1,1038 @@
 [
-  {"question": "What was the first thing Allah created according to some narrations in the book?", "options": ["The Pen", "The Throne", "The Earth", "Light"], "answer": "The Pen", "explanation": "Some reports mention the Pen was created first to write the decree."},
-  {"question": "From what were the angels created?", "options": ["Light", "Fire", "Clay", "Wind"], "answer": "Light", "explanation": "Angels were created from light."},
-  {"question": "From what were the jinn created?", "options": ["Smokeless fire", "Light", "Clay", "Water"], "answer": "Smokeless fire", "explanation": "Jinn created from a smokeless flame of fire."},
-  {"question": "Who was the first human and prophet?", "options": ["Adam", "Nuh", "Idris", "Ibrahim"], "answer": "Adam", "explanation": "Adam (peace be upon him) was the first man and first prophet."},
-  {"question": "How long did Adam live according to some reports?", "options": ["930 years", "950 years", "1000 years", "1200 years"], "answer": "930 years", "explanation": "Similar to biblical accounts mentioned."},
-  {"question": "Who were Adam's two sons mentioned in the story of the first murder?", "options": ["Qabeel and Habeel", "Sheeth and Qabeel", "Idris and Nuh", "Ismail and Ishaq"], "answer": "Qabeel and Habeel", "explanation": "Qabeel (Cain) killed Habeel (Abel)."},
-  {"question": "Who was the son of Adam who received the trust after him?", "options": ["Sheeth", "Qabeel", "Habeel", "Idris"], "answer": "Sheeth", "explanation": "Sheeth (Seth) was given prophethood after Adam."},
-  {"question": "Which prophet is said to have been the first to write with a pen?", "options": ["Idris", "Adam", "Nuh", "Ibrahim"], "answer": "Idris", "explanation": "Idris (Enoch) was the first to write."},
-  {"question": "How long did Nuh preach to his people?", "options": ["950 years", "1000 years", "50 years", "100 years"], "answer": "950 years", "explanation": "Nuh lived among his people for 950 years calling them."},
-  {"question": "What was the name of Nuh's son who drowned?", "options": ["Kan'an", "Sam", "Ham", "Yafith"], "answer": "Kan'an", "explanation": "His disbelieving son refused to board the ark."},
-  {"question": "Which people did Prophet Hud preach to?", "options": ["Ad", "Thamud", "Madyan", "Sodom"], "answer": "Ad", "explanation": "Hud was sent to the people of Ad."},
-  {"question": "What was the punishment of the people of Ad?", "options": ["A furious wind", "Earthquake", "Flood", "Fire"], "answer": "A furious wind", "explanation": "A barren wind destroyed them for seven nights and eight days."},
-  {"question": "Which prophet was sent to Thamud?", "options": ["Salih", "Hud", "Shuayb", "Lut"], "answer": "Salih", "explanation": "Salih was the prophet of Thamud."},
-  {"question": "What miracle did Salih bring?", "options": ["The she-camel", "Staff turning to snake", "Splitting the sea", "Fire becoming cool"], "answer": "The she-camel", "explanation": "Allah brought forth a she-camel from the rock as a sign."},
-  {"question": "What was the punishment of Thamud?", "options": ["A blast/scream", "Wind", "Flood", "Stones"], "answer": "A blast/scream", "explanation": "A terrible cry or earthquake destroyed them."},
-  {"question": "Who is known as Khalilullah?", "options": ["Ibrahim", "Musa", "Isa", "Muhammad"], "answer": "Ibrahim", "explanation": "Ibrahim is the Close Friend of Allah."},
-  {"question": "Who threw Ibrahim into the fire?", "options": ["Nimrod", "Firawn", "The king of Egypt", "Abu Lahab"], "answer": "Nimrod", "explanation": "Namrud (Nimrod) ordered Ibrahim to be burned."},
-  {"question": "What happened to the fire when Ibrahim was thrown in?", "options": ["It became cool and peaceful", "It extinguished", "It burned the people", "Nothing"], "answer": "It became cool and peaceful", "explanation": "Allah said 'O fire, be coolness and safety for Ibrahim'."},
-  {"question": "Who was Ibrahim's first son?", "options": ["Ismail", "Ishaq", "Yaqub", "Yusuf"], "answer": "Ismail", "explanation": "Ismail was born to Hajar."},
-  {"question": "Where did Ibrahim leave Hajar and Ismail?", "options": ["Makkah (Faran)", "Palestine", "Egypt", "Iraq"], "answer": "Makkah (Faran)", "explanation": "In the valley of Makkah, where Zamzam sprang forth."},
-  {"question": "Who discovered Zamzam?", "options": ["Hajar", "Ismail", "Ibrahim", "Jurhum"], "answer": "Hajar", "explanation": "Hajar ran between Safa and Marwah, then Zamzam appeared."},
-  {"question": "Which prophet was commanded to sacrifice his son?", "options": ["Ibrahim", "Nuh", "Yaqub", "Zakariya"], "answer": "Ibrahim", "explanation": "The dream of sacrificing Ismail (or Ishaq according to some)."},
-  {"question": "Who was substituted for the sacrifice?", "options": ["A ram", "A camel", "A goat", "Nothing"], "answer": "A ram", "explanation": "A ram from Paradise was sent as ransom."},
-  {"question": "Who was Ibrahim's second son?", "options": ["Ishaq", "Ismail", "Lut", "Yaqub"], "answer": "Ishaq", "explanation": "Ishaq born to Sarah in old age."},
-  {"question": "Which prophet's people were destroyed by stones from the sky?", "options": ["Lut", "Shuayb", "Hud", "Salih"], "answer": "Lut", "explanation": "People of Sodom and Gomorrah."},
-  {"question": "Who was Lut's relation to Ibrahim?", "options": ["Nephew", "Brother", "Son", "Uncle"], "answer": "Nephew", "explanation": "Lut was the son of Ibrahim's brother."},
-  {"question": "Which prophet was sent to Madyan?", "options": ["Shuayb", "Lut", "Salih", "Hud"], "answer": "Shuayb", "explanation": "Shuayb preached against cheating in weights."},
-  {"question": "What was the punishment of Madyan?", "options": ["Earthquake and cry", "Wind", "Flood", "Fire"], "answer": "Earthquake and cry", "explanation": "They were seized by the shout and earthquake."},
-  {"question": "Who was the father of Yusuf?", "options": ["Yaqub", "Ishaq", "Ibrahim", "Ismail"], "answer": "Yaqub", "explanation": "Yaqub (Israel) had 12 sons including Yusuf."},
-  {"question": "How many brothers did Yusuf have?", "options": ["11", "10", "12", "7"], "answer": "11", "explanation": "12 sons of Yaqub in total."},
-  {"question": "Who bought Yusuf in Egypt?", "options": ["Al-Aziz", "Firawn", "A merchant", "Potiphar"], "answer": "Al-Aziz", "explanation": "The Aziz of Egypt purchased him."},
-  {"question": "What did Yusuf interpret in prison?", "options": ["Dreams of two prisoners", "The king's dream first", "Nothing", "Stars"], "answer": "Dreams of two prisoners", "explanation": "The cupbearer and the baker."},
-  {"question": "What was the king's dream that Yusuf interpreted?", "options": ["7 fat cows and 7 lean", "11 stars", "Sun and moon", "Birds"], "answer": "7 fat cows and 7 lean", "explanation": "Seven years of plenty followed by seven of famine."},
-  {"question": "Who was known for extreme patience in illness and loss?", "options": ["Ayyub", "Yaqub", "Yunus", "Yusuf"], "answer": "Ayyub", "explanation": "Ayyub lost family, wealth, and health but remained patient."},
-  {"question": "How long was Ayyub ill according to some reports?", "options": ["18 years", "7 years", "3 years", "40 years"], "answer": "18 years", "explanation": "Various reports exist; 18 is commonly mentioned."},
-  {"question": "Which prophet was swallowed by a fish?", "options": ["Yunus", "Nuh", "Musa", "Isa"], "answer": "Yunus", "explanation": "Yunus left his people and was swallowed by a great fish."},
-  {"question": "What did Yunus recite in the belly of the fish?", "options": ["La ilaha illa anta subhanaka inni kuntu minaz-zalimin", "Surah Al-Fatiha", "Ayatul Kursi", "Nothing"], "answer": "La ilaha illa anta subhanaka inni kuntu minaz-zalimin", "explanation": "The famous dua of Yunus."},
-  {"question": "Which prophet is also called Dhul-Nun?", "options": ["Yunus", "Ayyub", "Idris", "Ilyas"], "answer": "Yunus", "explanation": "Dhul-Nun means companion of the fish."},
-  {"question": "Who was Dhul-Kifl according to some?", "options": ["Son of Ayyub", "A separate prophet", "A king", "Companion of Musa"], "answer": "Son of Ayyub", "explanation": "Some said he was the son of Ayyub who took a covenant."},
-  {"question": "On which day was Adam created?", "options": ["Friday", "Saturday", "Sunday", "Monday"], "answer": "Friday", "explanation": "Adam was created on Friday."},
-  {"question": "Where did Iblis refuse to prostrate?", "options": ["To Adam", "To the Throne", "To angels", "Nowhere"], "answer": "To Adam", "explanation": "Iblis refused Allah's command to prostrate to Adam."},
-  {"question": "What was Iblis originally?", "options": ["A jinn", "An angel", "A human", "Unknown"], "answer": "A jinn", "explanation": "Iblis was from the jinn, not an angel."},
-  {"question": "How many heavens did Allah create?", "options": ["Seven", "Three", "One", "Nine"], "answer": "Seven", "explanation": "Seven heavens one above the other."},
-  {"question": "What is Al-Lawh Al-Mahfuz?", "options": ["The Preserved Tablet", "The Throne", "The Pen", "A book of poetry"], "answer": "The Preserved Tablet", "explanation": "Where all decrees are written."},
-  {"question": "Who is the angel of revelation?", "options": ["Jibril", "Mikail", "Israfil", "Malik"], "answer": "Jibril", "explanation": "Jibril brought wahy to the prophets."},
-  {"question": "Who is the angel of rain and provision?", "options": ["Mikail", "Jibril", "Israfil", "Izrail"], "answer": "Mikail", "explanation": "Mikail is associated with rain and plants."},
-  {"question": "Who will blow the Trumpet?", "options": ["Israfil", "Jibril", "Malik", "Ridwan"], "answer": "Israfil", "explanation": "Israfil is appointed to blow the Sur."},
-  {"question": "Who is the keeper of Hell?", "options": ["Malik", "Ridwan", "Israfil", "Munkar"], "answer": "Malik", "explanation": "Malik is the chief angel of Jahannam."},
-  {"question": "What did Adam learn from Allah?", "options": ["The names of all things", "How to farm", "Writing", "Medicine"], "answer": "The names of all things", "explanation": "Allah taught Adam the names."},
-  {"question": "Where did Adam and Hawwa live first?", "options": ["Paradise", "Earth", "Makkah", "Palestine"], "answer": "Paradise", "explanation": "They were placed in Jannah then sent to Earth."},
-  {"question": "What tree were they forbidden to approach?", "options": ["The tree of eternity", "Olive tree", "Date palm", "Not specified exactly"], "answer": "The tree of eternity", "explanation": "They were told not to approach that tree."},
-  {"question": "Who whispered to Adam and Hawwa?", "options": ["Iblis", "An angel", "A jinn other", "Hawwa herself"], "answer": "Iblis", "explanation": "Shaytan tempted them."},
-  {"question": "How did Iblis enter Paradise according to some reports?", "options": ["In the mouth of a snake", "As an angel", "Openly", "He didn't"], "answer": "In the mouth of a snake", "explanation": "A common narration."},
-  {"question": "What was the first house built for worship?", "options": ["The Kaaba", "Masjid al-Aqsa", "A temple in Iraq", "None"], "answer": "The Kaaba", "explanation": "The Ancient House built by Ibrahim and Ismail, first for mankind."},
-  {"question": "Who helped Ibrahim build the Kaaba?", "options": ["Ismail", "Ishaq", "Lut", "Angels only"], "answer": "Ismail", "explanation": "Father and son raised the foundations."},
-  {"question": "What did Ibrahim pray for at the Kaaba?", "options": ["A messenger from among them", "Wealth", "Long life", "Victory over enemies"], "answer": "A messenger from among them", "explanation": "He prayed for a prophet from their descendants."},
-  {"question": "How old was Ibrahim when Ismail was born according to some?", "options": ["86", "99", "120", "70"], "answer": "86", "explanation": "Common age given."},
-  {"question": "How old was Sarah when Ishaq was born?", "options": ["90", "70", "50", "100"], "answer": "90", "explanation": "She laughed at the news being old."},
-  {"question": "Who were the guests of Ibrahim that gave news of Ishaq?", "options": ["Angels", "Men from Canaan", "Prophets", "Kings"], "answer": "Angels", "explanation": "Angels in human form, also going to Lut."},
-  {"question": "What food did Ibrahim offer the angels?", "options": ["Roasted calf", "Bread only", "Dates", "Nothing"], "answer": "Roasted calf", "explanation": "A fat roasted calf."},
-  {"question": "Why did the people of Lut want the guests?", "options": ["For evil acts", "To honor them", "To trade", "To kill them"], "answer": "For evil acts", "explanation": "They practiced homosexuality."},
-  {"question": "Who was turned into a pillar of salt in some accounts?", "options": ["Lut's wife", "Lut's daughter", "A townsman", "No one"], "answer": "Lut's wife", "explanation": "She looked back."},
-  {"question": "What did Shuayb mainly forbid?", "options": ["Cheating in measure and weight", "Idolatry only", "Murder", "Wine"], "answer": "Cheating in measure and weight", "explanation": "And worship of other than Allah."},
-  {"question": "Yusuf's dream included how many stars?", "options": ["Eleven", "Seven", "Twelve", "Nine"], "answer": "Eleven", "explanation": "Eleven stars, sun and moon prostrating."},
-  {"question": "Who put Yusuf in the well?", "options": ["His brothers", "Traders", "Al-Aziz", "A wolf"], "answer": "His brothers", "explanation": "Out of jealousy."},
-  {"question": "What lie did the brothers tell Yaqub?", "options": ["A wolf ate Yusuf", "He drowned", "He ran away", "He was stolen"], "answer": "A wolf ate Yusuf", "explanation": "They stained the shirt with fake blood."},
-  {"question": "Yaqub's eyes became white from?", "options": ["Grief", "Old age only", "Disease", "Sand"], "answer": "Grief", "explanation": "From weeping over Yusuf."},
-  {"question": "How was Yaqub's sight restored?", "options": ["Yusuf's shirt thrown on his face", "Medicine", "Prayer only", "Time"], "answer": "Yusuf's shirt thrown on his face", "explanation": "The shirt that had Yusuf's scent."},
-  {"question": "Ayyub was from the descendants of?", "options": ["Ishaq", "Ismail", "Nuh directly", "Lut"], "answer": "Ishaq", "explanation": "From the line of Ishaq."},
-  {"question": "What did Ayyub's wife suggest at one point?", "options": ["To curse Allah or give up", "To leave him", "To find a doctor", "Nothing"], "answer": "To curse Allah or give up", "explanation": "He refused and remained patient."},
-  {"question": "How was Ayyub cured?", "options": ["He struck the ground and water sprang", "By medicine", "By angels", "Naturally"], "answer": "He struck the ground and water sprang", "explanation": "Allah commanded him to strike, cool water healed him."},
-  {"question": "Yunus was sent to which city?", "options": ["Nineveh", "Babylon", "Jerusalem", "Madyan"], "answer": "Nineveh", "explanation": "The people of Nineveh."},
-  {"question": "Did the people of Yunus believe?", "options": ["Yes, after he left", "No", "Only some", "Never"], "answer": "Yes, after he left", "explanation": "They believed when they saw the punishment approaching."},
-  {"question": "How long was Yunus in the fish according to some?", "options": ["Three days", "Forty days", "One day", "A month"], "answer": "Three days", "explanation": "Common report."}
+  {
+    "question": "What was the first thing Allah created according to some narrations in the book?",
+    "options": [
+      "The Pen",
+      "The Throne",
+      "The Earth",
+      "Light"
+    ],
+    "answer": "The Pen",
+    "explanation": "Some reports mention the Pen was created first to write the decree.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "From what were the angels created?",
+    "options": [
+      "Light",
+      "Fire",
+      "Clay",
+      "Wind"
+    ],
+    "answer": "Light",
+    "explanation": "Angels were created from light.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "From what were the jinn created?",
+    "options": [
+      "Smokeless fire",
+      "Light",
+      "Clay",
+      "Water"
+    ],
+    "answer": "Smokeless fire",
+    "explanation": "Jinn created from a smokeless flame of fire.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was the first human and prophet?",
+    "options": [
+      "Adam",
+      "Nuh",
+      "Idris",
+      "Ibrahim"
+    ],
+    "answer": "Adam",
+    "explanation": "Adam (peace be upon him) was the first man and first prophet.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How long did Adam live according to some reports?",
+    "options": [
+      "930 years",
+      "950 years",
+      "1000 years",
+      "1200 years"
+    ],
+    "answer": "930 years",
+    "explanation": "Similar to biblical accounts mentioned.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who were Adam's two sons mentioned in the story of the first murder?",
+    "options": [
+      "Qabeel and Habeel",
+      "Sheeth and Qabeel",
+      "Idris and Nuh",
+      "Ismail and Ishaq"
+    ],
+    "answer": "Qabeel and Habeel",
+    "explanation": "Qabeel (Cain) killed Habeel (Abel).",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was the son of Adam who received the trust after him?",
+    "options": [
+      "Sheeth",
+      "Qabeel",
+      "Habeel",
+      "Idris"
+    ],
+    "answer": "Sheeth",
+    "explanation": "Sheeth (Seth) was given prophethood after Adam.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Which prophet is said to have been the first to write with a pen?",
+    "options": [
+      "Idris",
+      "Adam",
+      "Nuh",
+      "Ibrahim"
+    ],
+    "answer": "Idris",
+    "explanation": "Idris (Enoch) was the first to write.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How long did Nuh preach to his people?",
+    "options": [
+      "950 years",
+      "1000 years",
+      "50 years",
+      "100 years"
+    ],
+    "answer": "950 years",
+    "explanation": "Nuh lived among his people for 950 years calling them.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What was the name of Nuh's son who drowned?",
+    "options": [
+      "Kan'an",
+      "Sam",
+      "Ham",
+      "Yafith"
+    ],
+    "answer": "Kan'an",
+    "explanation": "His disbelieving son refused to board the ark.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Which people did Prophet Hud preach to?",
+    "options": [
+      "Ad",
+      "Thamud",
+      "Madyan",
+      "Sodom"
+    ],
+    "answer": "Ad",
+    "explanation": "Hud was sent to the people of Ad.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What was the punishment of the people of Ad?",
+    "options": [
+      "A furious wind",
+      "Earthquake",
+      "Flood",
+      "Fire"
+    ],
+    "answer": "A furious wind",
+    "explanation": "A barren wind destroyed them for seven nights and eight days.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Which prophet was sent to Thamud?",
+    "options": [
+      "Salih",
+      "Hud",
+      "Shuayb",
+      "Lut"
+    ],
+    "answer": "Salih",
+    "explanation": "Salih was the prophet of Thamud.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What miracle did Salih bring?",
+    "options": [
+      "The she-camel",
+      "Staff turning to snake",
+      "Splitting the sea",
+      "Fire becoming cool"
+    ],
+    "answer": "The she-camel",
+    "explanation": "Allah brought forth a she-camel from the rock as a sign.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What was the punishment of Thamud?",
+    "options": [
+      "A blast/scream",
+      "Wind",
+      "Flood",
+      "Stones"
+    ],
+    "answer": "A blast/scream",
+    "explanation": "A terrible cry or earthquake destroyed them.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who is known as Khalilullah?",
+    "options": [
+      "Ibrahim",
+      "Musa",
+      "Isa",
+      "Muhammad"
+    ],
+    "answer": "Ibrahim",
+    "explanation": "Ibrahim is the Close Friend of Allah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who threw Ibrahim into the fire?",
+    "options": [
+      "Nimrod",
+      "Firawn",
+      "The king of Egypt",
+      "Abu Lahab"
+    ],
+    "answer": "Nimrod",
+    "explanation": "Namrud (Nimrod) ordered Ibrahim to be burned.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What happened to the fire when Ibrahim was thrown in?",
+    "options": [
+      "It became cool and peaceful",
+      "It extinguished",
+      "It burned the people",
+      "Nothing"
+    ],
+    "answer": "It became cool and peaceful",
+    "explanation": "Allah said 'O fire, be coolness and safety for Ibrahim'.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was Ibrahim's first son?",
+    "options": [
+      "Ismail",
+      "Ishaq",
+      "Yaqub",
+      "Yusuf"
+    ],
+    "answer": "Ismail",
+    "explanation": "Ismail was born to Hajar.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Where did Ibrahim leave Hajar and Ismail?",
+    "options": [
+      "Makkah (Faran)",
+      "Palestine",
+      "Egypt",
+      "Iraq"
+    ],
+    "answer": "Makkah (Faran)",
+    "explanation": "In the valley of Makkah, where Zamzam sprang forth.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who discovered Zamzam?",
+    "options": [
+      "Hajar",
+      "Ismail",
+      "Ibrahim",
+      "Jurhum"
+    ],
+    "answer": "Hajar",
+    "explanation": "Hajar ran between Safa and Marwah, then Zamzam appeared.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Which prophet was commanded to sacrifice his son?",
+    "options": [
+      "Ibrahim",
+      "Nuh",
+      "Yaqub",
+      "Zakariya"
+    ],
+    "answer": "Ibrahim",
+    "explanation": "The dream of sacrificing Ismail (or Ishaq according to some).",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was substituted for the sacrifice?",
+    "options": [
+      "A ram",
+      "A camel",
+      "A goat",
+      "Nothing"
+    ],
+    "answer": "A ram",
+    "explanation": "A ram from Paradise was sent as ransom.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was Ibrahim's second son?",
+    "options": [
+      "Ishaq",
+      "Ismail",
+      "Lut",
+      "Yaqub"
+    ],
+    "answer": "Ishaq",
+    "explanation": "Ishaq born to Sarah in old age.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Which prophet's people were destroyed by stones from the sky?",
+    "options": [
+      "Lut",
+      "Shuayb",
+      "Hud",
+      "Salih"
+    ],
+    "answer": "Lut",
+    "explanation": "People of Sodom and Gomorrah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was Lut's relation to Ibrahim?",
+    "options": [
+      "Nephew",
+      "Brother",
+      "Son",
+      "Uncle"
+    ],
+    "answer": "Nephew",
+    "explanation": "Lut was the son of Ibrahim's brother.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Which prophet was sent to Madyan?",
+    "options": [
+      "Shuayb",
+      "Lut",
+      "Salih",
+      "Hud"
+    ],
+    "answer": "Shuayb",
+    "explanation": "Shuayb preached against cheating in weights.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What was the punishment of Madyan?",
+    "options": [
+      "Earthquake and cry",
+      "Wind",
+      "Flood",
+      "Fire"
+    ],
+    "answer": "Earthquake and cry",
+    "explanation": "They were seized by the shout and earthquake.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was the father of Yusuf?",
+    "options": [
+      "Yaqub",
+      "Ishaq",
+      "Ibrahim",
+      "Ismail"
+    ],
+    "answer": "Yaqub",
+    "explanation": "Yaqub (Israel) had 12 sons including Yusuf.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How many brothers did Yusuf have?",
+    "options": [
+      "11",
+      "10",
+      "12",
+      "7"
+    ],
+    "answer": "11",
+    "explanation": "12 sons of Yaqub in total.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who bought Yusuf in Egypt?",
+    "options": [
+      "Al-Aziz",
+      "Firawn",
+      "A merchant",
+      "Potiphar"
+    ],
+    "answer": "Al-Aziz",
+    "explanation": "The Aziz of Egypt purchased him.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What did Yusuf interpret in prison?",
+    "options": [
+      "Dreams of two prisoners",
+      "The king's dream first",
+      "Nothing",
+      "Stars"
+    ],
+    "answer": "Dreams of two prisoners",
+    "explanation": "The cupbearer and the baker.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What was the king's dream that Yusuf interpreted?",
+    "options": [
+      "7 fat cows and 7 lean",
+      "11 stars",
+      "Sun and moon",
+      "Birds"
+    ],
+    "answer": "7 fat cows and 7 lean",
+    "explanation": "Seven years of plenty followed by seven of famine.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was known for extreme patience in illness and loss?",
+    "options": [
+      "Ayyub",
+      "Yaqub",
+      "Yunus",
+      "Yusuf"
+    ],
+    "answer": "Ayyub",
+    "explanation": "Ayyub lost family, wealth, and health but remained patient.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How long was Ayyub ill according to some reports?",
+    "options": [
+      "18 years",
+      "7 years",
+      "3 years",
+      "40 years"
+    ],
+    "answer": "18 years",
+    "explanation": "Various reports exist; 18 is commonly mentioned.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Which prophet was swallowed by a fish?",
+    "options": [
+      "Yunus",
+      "Nuh",
+      "Musa",
+      "Isa"
+    ],
+    "answer": "Yunus",
+    "explanation": "Yunus left his people and was swallowed by a great fish.",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What did Yunus recite in the belly of the fish?",
+    "options": [
+      "La ilaha illa anta subhanaka inni kuntu minaz-zalimin",
+      "Surah Al-Fatiha",
+      "Ayatul Kursi",
+      "Nothing"
+    ],
+    "answer": "La ilaha illa anta subhanaka inni kuntu minaz-zalimin",
+    "explanation": "The famous dua of Yunus.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Which prophet is also called Dhul-Nun?",
+    "options": [
+      "Yunus",
+      "Ayyub",
+      "Idris",
+      "Ilyas"
+    ],
+    "answer": "Yunus",
+    "explanation": "Dhul-Nun means companion of the fish.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was Dhul-Kifl according to some?",
+    "options": [
+      "Son of Ayyub",
+      "A separate prophet",
+      "A king",
+      "Companion of Musa"
+    ],
+    "answer": "Son of Ayyub",
+    "explanation": "Some said he was the son of Ayyub who took a covenant.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "On which day was Adam created?",
+    "options": [
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "Monday"
+    ],
+    "answer": "Friday",
+    "explanation": "Adam was created on Friday.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Where did Iblis refuse to prostrate?",
+    "options": [
+      "To Adam",
+      "To the Throne",
+      "To angels",
+      "Nowhere"
+    ],
+    "answer": "To Adam",
+    "explanation": "Iblis refused Allah's command to prostrate to Adam.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What was Iblis originally?",
+    "options": [
+      "A jinn",
+      "An angel",
+      "A human",
+      "Unknown"
+    ],
+    "answer": "A jinn",
+    "explanation": "Iblis was from the jinn, not an angel.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How many heavens did Allah create?",
+    "options": [
+      "Seven",
+      "Three",
+      "One",
+      "Nine"
+    ],
+    "answer": "Seven",
+    "explanation": "Seven heavens one above the other.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What is Al-Lawh Al-Mahfuz?",
+    "options": [
+      "The Preserved Tablet",
+      "The Throne",
+      "The Pen",
+      "A book of poetry"
+    ],
+    "answer": "The Preserved Tablet",
+    "explanation": "Where all decrees are written.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who is the angel of revelation?",
+    "options": [
+      "Jibril",
+      "Mikail",
+      "Israfil",
+      "Malik"
+    ],
+    "answer": "Jibril",
+    "explanation": "Jibril brought wahy to the prophets.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who is the angel of rain and provision?",
+    "options": [
+      "Mikail",
+      "Jibril",
+      "Israfil",
+      "Izrail"
+    ],
+    "answer": "Mikail",
+    "explanation": "Mikail is associated with rain and plants.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who will blow the Trumpet?",
+    "options": [
+      "Israfil",
+      "Jibril",
+      "Malik",
+      "Ridwan"
+    ],
+    "answer": "Israfil",
+    "explanation": "Israfil is appointed to blow the Sur.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who is the keeper of Hell?",
+    "options": [
+      "Malik",
+      "Ridwan",
+      "Israfil",
+      "Munkar"
+    ],
+    "answer": "Malik",
+    "explanation": "Malik is the chief angel of Jahannam.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What did Adam learn from Allah?",
+    "options": [
+      "The names of all things",
+      "How to farm",
+      "Writing",
+      "Medicine"
+    ],
+    "answer": "The names of all things",
+    "explanation": "Allah taught Adam the names.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Where did Adam and Hawwa live first?",
+    "options": [
+      "Paradise",
+      "Earth",
+      "Makkah",
+      "Palestine"
+    ],
+    "answer": "Paradise",
+    "explanation": "They were placed in Jannah then sent to Earth.",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What tree were they forbidden to approach?",
+    "options": [
+      "The tree of eternity",
+      "Olive tree",
+      "Date palm",
+      "Not specified exactly"
+    ],
+    "answer": "The tree of eternity",
+    "explanation": "They were told not to approach that tree.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who whispered to Adam and Hawwa?",
+    "options": [
+      "Iblis",
+      "An angel",
+      "A jinn other",
+      "Hawwa herself"
+    ],
+    "answer": "Iblis",
+    "explanation": "Shaytan tempted them.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How did Iblis enter Paradise according to some reports?",
+    "options": [
+      "In the mouth of a snake",
+      "As an angel",
+      "Openly",
+      "He didn't"
+    ],
+    "answer": "In the mouth of a snake",
+    "explanation": "A common narration.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What was the first house built for worship?",
+    "options": [
+      "The Kaaba",
+      "Masjid al-Aqsa",
+      "A temple in Iraq",
+      "None"
+    ],
+    "answer": "The Kaaba",
+    "explanation": "The Ancient House built by Ibrahim and Ismail, first for mankind.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who helped Ibrahim build the Kaaba?",
+    "options": [
+      "Ismail",
+      "Ishaq",
+      "Lut",
+      "Angels only"
+    ],
+    "answer": "Ismail",
+    "explanation": "Father and son raised the foundations.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What did Ibrahim pray for at the Kaaba?",
+    "options": [
+      "A messenger from among them",
+      "Wealth",
+      "Long life",
+      "Victory over enemies"
+    ],
+    "answer": "A messenger from among them",
+    "explanation": "He prayed for a prophet from their descendants.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How old was Ibrahim when Ismail was born according to some?",
+    "options": [
+      "86",
+      "99",
+      "120",
+      "70"
+    ],
+    "answer": "86",
+    "explanation": "Common age given.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How old was Sarah when Ishaq was born?",
+    "options": [
+      "90",
+      "70",
+      "50",
+      "100"
+    ],
+    "answer": "90",
+    "explanation": "She laughed at the news being old.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who were the guests of Ibrahim that gave news of Ishaq?",
+    "options": [
+      "Angels",
+      "Men from Canaan",
+      "Prophets",
+      "Kings"
+    ],
+    "answer": "Angels",
+    "explanation": "Angels in human form, also going to Lut.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What food did Ibrahim offer the angels?",
+    "options": [
+      "Roasted calf",
+      "Bread only",
+      "Dates",
+      "Nothing"
+    ],
+    "answer": "Roasted calf",
+    "explanation": "A fat roasted calf.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Why did the people of Lut want the guests?",
+    "options": [
+      "For evil acts",
+      "To honor them",
+      "To trade",
+      "To kill them"
+    ],
+    "answer": "For evil acts",
+    "explanation": "They practiced homosexuality.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was turned into a pillar of salt in some accounts?",
+    "options": [
+      "Lut's wife",
+      "Lut's daughter",
+      "A townsman",
+      "No one"
+    ],
+    "answer": "Lut's wife",
+    "explanation": "She looked back.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What did Shuayb mainly forbid?",
+    "options": [
+      "Cheating in measure and weight",
+      "Idolatry only",
+      "Murder",
+      "Wine"
+    ],
+    "answer": "Cheating in measure and weight",
+    "explanation": "And worship of other than Allah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Yusuf's dream included how many stars?",
+    "options": [
+      "Eleven",
+      "Seven",
+      "Twelve",
+      "Nine"
+    ],
+    "answer": "Eleven",
+    "explanation": "Eleven stars, sun and moon prostrating.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who put Yusuf in the well?",
+    "options": [
+      "His brothers",
+      "Traders",
+      "Al-Aziz",
+      "A wolf"
+    ],
+    "answer": "His brothers",
+    "explanation": "Out of jealousy.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What lie did the brothers tell Yaqub?",
+    "options": [
+      "A wolf ate Yusuf",
+      "He drowned",
+      "He ran away",
+      "He was stolen"
+    ],
+    "answer": "A wolf ate Yusuf",
+    "explanation": "They stained the shirt with fake blood.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Yaqub's eyes became white from?",
+    "options": [
+      "Grief",
+      "Old age only",
+      "Disease",
+      "Sand"
+    ],
+    "answer": "Grief",
+    "explanation": "From weeping over Yusuf.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How was Yaqub's sight restored?",
+    "options": [
+      "Yusuf's shirt thrown on his face",
+      "Medicine",
+      "Prayer only",
+      "Time"
+    ],
+    "answer": "Yusuf's shirt thrown on his face",
+    "explanation": "The shirt that had Yusuf's scent.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Ayyub was from the descendants of?",
+    "options": [
+      "Ishaq",
+      "Ismail",
+      "Nuh directly",
+      "Lut"
+    ],
+    "answer": "Ishaq",
+    "explanation": "From the line of Ishaq.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "What did Ayyub's wife suggest at one point?",
+    "options": [
+      "To curse Allah or give up",
+      "To leave him",
+      "To find a doctor",
+      "Nothing"
+    ],
+    "answer": "To curse Allah or give up",
+    "explanation": "He refused and remained patient.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How was Ayyub cured?",
+    "options": [
+      "He struck the ground and water sprang",
+      "By medicine",
+      "By angels",
+      "Naturally"
+    ],
+    "answer": "He struck the ground and water sprang",
+    "explanation": "Allah commanded him to strike, cool water healed him.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Yunus was sent to which city?",
+    "options": [
+      "Nineveh",
+      "Babylon",
+      "Jerusalem",
+      "Madyan"
+    ],
+    "answer": "Nineveh",
+    "explanation": "The people of Nineveh.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Did the people of Yunus believe?",
+    "options": [
+      "Yes, after he left",
+      "No",
+      "Only some",
+      "Never"
+    ],
+    "answer": "Yes, after he left",
+    "explanation": "They believed when they saw the punishment approaching.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "How long was Yunus in the fish according to some?",
+    "options": [
+      "Three days",
+      "Forty days",
+      "One day",
+      "A month"
+    ],
+    "answer": "Three days",
+    "explanation": "Common report.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  }
 ]

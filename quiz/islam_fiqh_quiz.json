@@ -8,7 +8,10 @@
       "A region"
     ],
     "answer": "Understanding Islamic practical rulings",
-    "explanation": "Fiqh concerns understanding Islamic practical legal rulings."
+    "explanation": "Fiqh concerns understanding Islamic practical legal rulings.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What does halal mean?",
@@ -19,7 +22,10 @@
       "A language"
     ],
     "answer": "Permissible",
-    "explanation": "Halal refers to what is permissible."
+    "explanation": "Halal refers to what is permissible.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What does haram mean?",
@@ -30,7 +36,10 @@
       "A book title"
     ],
     "answer": "Forbidden",
-    "explanation": "Haram refers to what is prohibited."
+    "explanation": "Haram refers to what is prohibited.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is wudu?",
@@ -41,7 +50,10 @@
       "An organisation"
     ],
     "answer": "Ritual ablution",
-    "explanation": "Wudu is ritual washing associated with prayer (Qur’an 5:6)."
+    "explanation": "Wudu is ritual washing associated with prayer (Qur’an 5:6).",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is tayammum?",
@@ -52,6 +64,9 @@
       "A language"
     ],
     "answer": "Dry ritual purification in specified circumstances",
-    "explanation": "Tayammum is described in Qur’an 4:43 and 5:6."
+    "explanation": "Tayammum is described in Qur’an 4:43 and 5:6.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]

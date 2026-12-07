@@ -8,7 +8,10 @@
       "A lunar month"
     ],
     "answer": "A transmitted report about Prophet Muhammad (PBUH)",
-    "explanation": "Hadith reports preserve accounts of the Prophet's words, actions and approvals."
+    "explanation": "Hadith reports preserve accounts of the Prophet's words, actions and approvals.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What does isnad mean?",
@@ -19,7 +22,10 @@
       "Type of food"
     ],
     "answer": "Chain of transmitters",
-    "explanation": "Isnad is the chain of narrators."
+    "explanation": "Isnad is the chain of narrators.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the matn of a hadith?",
@@ -30,7 +36,10 @@
       "A month"
     ],
     "answer": "Text of the report",
-    "explanation": "Matn is the report's text."
+    "explanation": "Matn is the report's text.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is emphasised by the hadith about actions and intentions?",
@@ -41,7 +50,10 @@
       "Learning is unnecessary"
     ],
     "answer": "Intention matters",
-    "explanation": "The hadith emphasises intention (Sahih al-Bukhari 1)."
+    "explanation": "The hadith emphasises intention (Sahih al-Bukhari 1).",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What does a well-known hadith teach about wishing good for others?",
@@ -52,6 +64,9 @@
       "Seek only praise"
     ],
     "answer": "Love for others what you love for yourself",
-    "explanation": "This encourages concern for others (Sahih al-Bukhari 13; Sahih Muslim 45)."
+    "explanation": "This encourages concern for others (Sahih al-Bukhari 13; Sahih Muslim 45).",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   }
 ]
