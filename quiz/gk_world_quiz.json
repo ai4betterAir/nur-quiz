@@ -8,7 +8,10 @@
       "Arctic"
     ],
     "answer": "Pacific",
-    "explanation": "The Pacific Ocean is the largest ocean by surface area."
+    "explanation": "The Pacific Ocean is the largest ocean by surface area.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "On which continent is the Sahara Desert?",
@@ -19,7 +22,10 @@
       "Australia"
     ],
     "answer": "Africa",
-    "explanation": "The Sahara covers much of northern Africa."
+    "explanation": "The Sahara covers much of northern Africa.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which continent contains the South Pole?",
@@ -30,7 +36,10 @@
       "Europe"
     ],
     "answer": "Antarctica",
-    "explanation": "The geographic South Pole is on Antarctica."
+    "explanation": "The geographic South Pole is on Antarctica.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which mountain range contains Mount Everest?",
@@ -41,7 +50,10 @@
       "Rockies"
     ],
     "answer": "Himalayas",
-    "explanation": "Mount Everest lies in the Himalayas on the Nepal–China border."
+    "explanation": "Mount Everest lies in the Himalayas on the Nepal–China border.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which is the smallest ocean by surface area?",
@@ -52,7 +64,10 @@
       "Arctic"
     ],
     "answer": "Arctic",
-    "explanation": "The Arctic Ocean is the smallest of the five oceans."
+    "explanation": "The Arctic Ocean is the smallest of the five oceans.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the capital of Australia?",
@@ -63,7 +78,10 @@
       "Perth"
     ],
     "answer": "Canberra",
-    "explanation": "Canberra is Australia's national capital."
+    "explanation": "Canberra is Australia's national capital.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the capital of Japan?",
@@ -74,7 +92,10 @@
       "Seoul"
     ],
     "answer": "Tokyo",
-    "explanation": "Tokyo is the capital of Japan."
+    "explanation": "Tokyo is the capital of Japan.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the capital of Bangladesh?",
@@ -85,7 +106,10 @@
       "Khulna"
     ],
     "answer": "Dhaka",
-    "explanation": "Dhaka is the capital of Bangladesh."
+    "explanation": "Dhaka is the capital of Bangladesh.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the capital of New Zealand?",
@@ -96,7 +120,10 @@
       "Christchurch"
     ],
     "answer": "Wellington",
-    "explanation": "Wellington is the capital of New Zealand."
+    "explanation": "Wellington is the capital of New Zealand.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the capital of France?",
@@ -107,7 +134,10 @@
       "Marseille"
     ],
     "answer": "Paris",
-    "explanation": "Paris is the capital of France."
+    "explanation": "Paris is the capital of France.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "How many days are in a leap year?",
@@ -118,7 +148,10 @@
       "367"
     ],
     "answer": "366",
-    "explanation": "A leap year includes 29 February."
+    "explanation": "A leap year includes 29 February.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "How many rings are in the Olympic symbol?",
@@ -129,7 +162,10 @@
       "Seven"
     ],
     "answer": "Five",
-    "explanation": "The Olympic symbol consists of five interlaced rings."
+    "explanation": "The Olympic symbol consists of five interlaced rings.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which instrument measures temperature?",
@@ -140,7 +176,10 @@
       "Ruler"
     ],
     "answer": "Thermometer",
-    "explanation": "A thermometer measures temperature."
+    "explanation": "A thermometer measures temperature.",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "How many minutes are in two hours?",
@@ -151,7 +190,10 @@
       "150"
     ],
     "answer": "120",
-    "explanation": "Two hours contain 2 × 60 = 120 minutes."
+    "explanation": "Two hours contain 2 × 60 = 120 minutes.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which language is primarily spoken in Brazil?",
@@ -162,6 +204,9 @@
       "Italian"
     ],
     "answer": "Portuguese",
-    "explanation": "Portuguese is Brazil's official language."
+    "explanation": "Portuguese is Brazil's official language.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]

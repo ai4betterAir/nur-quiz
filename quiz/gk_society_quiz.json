@@ -8,7 +8,10 @@
       "Manufacturing cars"
     ],
     "answer": "Providing access to information and books",
-    "explanation": "Libraries help communities access books, information and learning resources."
+    "explanation": "Libraries help communities access books, information and learning resources.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which profession specialises in caring for people's teeth?",
@@ -19,7 +22,10 @@
       "Librarian"
     ],
     "answer": "Dentist",
-    "explanation": "Dentists diagnose and treat problems with teeth and gums."
+    "explanation": "Dentists diagnose and treat problems with teeth and gums.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What does a census primarily collect?",
@@ -30,7 +36,10 @@
       "Recipes"
     ],
     "answer": "Information about a population",
-    "explanation": "A census gathers population and household information."
+    "explanation": "A census gathers population and household information.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is volunteering?",
@@ -41,7 +50,10 @@
       "Competing in a race"
     ],
     "answer": "Giving time to help others without expecting pay",
-    "explanation": "Volunteering is freely giving time or skills to help others."
+    "explanation": "Volunteering is freely giving time or skills to help others.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What does a pedestrian crossing help people do?",
@@ -52,7 +64,10 @@
       "Catch a fish"
     ],
     "answer": "Cross a road safely",
-    "explanation": "Pedestrian crossings identify places where people can cross roads."
+    "explanation": "Pedestrian crossings identify places where people can cross roads.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which organisation is primarily concerned with global public health?",
@@ -63,7 +78,10 @@
       "NASA"
     ],
     "answer": "WHO",
-    "explanation": "The World Health Organization works on international public health."
+    "explanation": "The World Health Organization works on international public health.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Why do communities recycle materials?",
@@ -74,7 +92,10 @@
       "To stop rainfall"
     ],
     "answer": "To reduce waste and reuse resources",
-    "explanation": "Recycling helps conserve resources and reduce waste."
+    "explanation": "Recycling helps conserve resources and reduce waste.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is a map legend used for?",
@@ -85,6 +106,9 @@
       "Calculating a salary"
     ],
     "answer": "Explaining map symbols",
-    "explanation": "A legend explains the symbols and colours used on a map."
+    "explanation": "A legend explains the symbols and colours used on a map.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]

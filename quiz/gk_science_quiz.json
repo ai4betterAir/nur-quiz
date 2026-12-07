@@ -8,7 +8,10 @@
       "Ruler"
     ],
     "answer": "Thermometer",
-    "explanation": "A thermometer measures temperature."
+    "explanation": "A thermometer measures temperature.",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "Why does a metal spoon feel warm in hot soup?",
@@ -19,7 +22,10 @@
       "Freezing"
     ],
     "answer": "Heat conduction",
-    "explanation": "Thermal energy travels through the metal by conduction."
+    "explanation": "Thermal energy travels through the metal by conduction.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "What force pulls objects towards Earth's centre?",
@@ -30,7 +36,10 @@
       "Electricity only"
     ],
     "answer": "Gravity",
-    "explanation": "Gravity attracts objects with mass."
+    "explanation": "Gravity attracts objects with mass.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which simple machine is a seesaw?",
@@ -41,7 +50,10 @@
       "Wedge"
     ],
     "answer": "Lever",
-    "explanation": "A seesaw is a lever rotating around a pivot."
+    "explanation": "A seesaw is a lever rotating around a pivot.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What happens to water when it freezes?",
@@ -52,7 +64,10 @@
       "It disappears"
     ],
     "answer": "It becomes solid",
-    "explanation": "Freezing changes liquid water into solid ice."
+    "explanation": "Freezing changes liquid water into solid ice.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Why can we see ourselves in a mirror?",
@@ -63,7 +78,10 @@
       "Gravity increases"
     ],
     "answer": "Light is reflected",
-    "explanation": "A mirror reflects light to form an image."
+    "explanation": "A mirror reflects light to form an image.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What does a battery supply to an electric circuit?",
@@ -74,7 +92,10 @@
       "Sunlight only"
     ],
     "answer": "Electrical energy",
-    "explanation": "A battery converts stored chemical energy into electrical energy."
+    "explanation": "A battery converts stored chemical energy into electrical energy.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which material is attracted strongly to an ordinary magnet?",
@@ -85,6 +106,9 @@
       "Plastic"
     ],
     "answer": "Iron",
-    "explanation": "Iron is ferromagnetic."
+    "explanation": "Iron is ferromagnetic.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   }
 ]

@@ -8,7 +8,10 @@
       "Flute"
     ],
     "answer": "Piano",
-    "explanation": "A piano has a keyboard used to play notes."
+    "explanation": "A piano has a keyboard used to play notes.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is a sculpture?",
@@ -19,7 +22,10 @@
       "A weather forecast"
     ],
     "answer": "A three-dimensional artwork",
-    "explanation": "Sculptures occupy three-dimensional space."
+    "explanation": "Sculptures occupy three-dimensional space.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Who painted the Mona Lisa?",
@@ -30,7 +36,10 @@
       "Claude Monet"
     ],
     "answer": "Leonardo da Vinci",
-    "explanation": "Leonardo da Vinci painted the Mona Lisa."
+    "explanation": "Leonardo da Vinci painted the Mona Lisa.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which art form uses movement of the body?",
@@ -41,7 +50,10 @@
       "Photography"
     ],
     "answer": "Dance",
-    "explanation": "Dance expresses ideas and emotions through bodily movement."
+    "explanation": "Dance expresses ideas and emotions through bodily movement.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "In which country did the traditional Japanese art of origami develop?",
@@ -52,7 +64,10 @@
       "Canada"
     ],
     "answer": "Japan",
-    "explanation": "Origami is the Japanese tradition of paper folding."
+    "explanation": "Origami is the Japanese tradition of paper folding.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is calligraphy?",
@@ -63,7 +78,10 @@
       "A weather instrument"
     ],
     "answer": "Decorative or artistic handwriting",
-    "explanation": "Calligraphy is the art of beautiful writing."
+    "explanation": "Calligraphy is the art of beautiful writing.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which building is a famous example of Mughal architecture in Agra?",
@@ -74,7 +92,10 @@
       "Sydney Opera House"
     ],
     "answer": "Taj Mahal",
-    "explanation": "The Taj Mahal is a Mughal-era mausoleum in Agra, India."
+    "explanation": "The Taj Mahal is a Mughal-era mausoleum in Agra, India.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is an orchestra?",
@@ -85,6 +106,9 @@
       "A library catalogue"
     ],
     "answer": "A group of instrumental musicians",
-    "explanation": "An orchestra performs music with multiple instruments."
+    "explanation": "An orchestra performs music with multiple instruments.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]

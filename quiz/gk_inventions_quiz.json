@@ -8,7 +8,10 @@
       "Digital camera"
     ],
     "answer": "Movable-type printing press",
-    "explanation": "Gutenberg helped transform book production with movable-type printing."
+    "explanation": "Gutenberg helped transform book production with movable-type printing.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which device lets us view objects too small to see clearly with the naked eye?",
@@ -19,7 +22,10 @@
       "Barometer"
     ],
     "answer": "Microscope",
-    "explanation": "Microscopes magnify small objects."
+    "explanation": "Microscopes magnify small objects.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What were the Wright brothers famous for?",
@@ -30,7 +36,10 @@
       "Discovering electricity"
     ],
     "answer": "Powered controlled flight",
-    "explanation": "The Wright brothers achieved powered, controlled, sustained flight in 1903."
+    "explanation": "The Wright brothers achieved powered, controlled, sustained flight in 1903.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is a telescope mainly used for?",
@@ -41,7 +50,10 @@
       "Recording sound only"
     ],
     "answer": "Observing distant objects",
-    "explanation": "Telescopes collect light or other radiation to observe distant objects."
+    "explanation": "Telescopes collect light or other radiation to observe distant objects.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which inventor is widely associated with an early practical incandescent electric light bulb?",
@@ -52,7 +64,10 @@
       "Alexander Fleming"
     ],
     "answer": "Thomas Edison",
-    "explanation": "Edison and his team developed a practical incandescent lighting system; other inventors also contributed."
+    "explanation": "Edison and his team developed a practical incandescent lighting system; other inventors also contributed.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Who discovered penicillin in 1928?",
@@ -63,7 +78,10 @@
       "Louis Pasteur"
     ],
     "answer": "Alexander Fleming",
-    "explanation": "Fleming observed that a Penicillium mould inhibited bacterial growth."
+    "explanation": "Fleming observed that a Penicillium mould inhibited bacterial growth.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What does GPS help people determine?",
@@ -74,7 +92,10 @@
       "Language"
     ],
     "answer": "Location",
-    "explanation": "GPS uses satellite signals to estimate position and time."
+    "explanation": "GPS uses satellite signals to estimate position and time.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is a compass used to determine?",
@@ -85,6 +106,9 @@
       "Humidity"
     ],
     "answer": "Direction",
-    "explanation": "A magnetic compass helps indicate direction relative to Earth's magnetic field."
+    "explanation": "A magnetic compass helps indicate direction relative to Earth's magnetic field.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   }
 ]

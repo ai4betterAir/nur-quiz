@@ -8,7 +8,10 @@
       "Incas"
     ],
     "answer": "Ancient Egyptians",
-    "explanation": "The Great Pyramid was built in ancient Egypt."
+    "explanation": "The Great Pyramid was built in ancient Egypt.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "In which city is the Colosseum?",
@@ -19,7 +22,10 @@
       "Madrid"
     ],
     "answer": "Rome",
-    "explanation": "The Colosseum is an ancient Roman amphitheatre."
+    "explanation": "The Colosseum is an ancient Roman amphitheatre.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which civilisation developed cuneiform writing in Mesopotamia?",
@@ -30,7 +36,10 @@
       "Maori"
     ],
     "answer": "Sumerians",
-    "explanation": "The Sumerians developed one of the earliest known writing systems."
+    "explanation": "The Sumerians developed one of the earliest known writing systems.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which country contains the ancient city of Petra?",
@@ -41,7 +50,10 @@
       "Italy"
     ],
     "answer": "Jordan",
-    "explanation": "Petra is an ancient Nabataean city in Jordan."
+    "explanation": "Petra is an ancient Nabataean city in Jordan.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What was the Silk Road?",
@@ -52,7 +64,10 @@
       "A river"
     ],
     "answer": "A network of trade routes",
-    "explanation": "The Silk Road connected regions across Asia and beyond through trade."
+    "explanation": "The Silk Road connected regions across Asia and beyond through trade.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which ancient civilisation is associated with Machu Picchu?",
@@ -63,7 +78,10 @@
       "Sumerian"
     ],
     "answer": "Inca",
-    "explanation": "Machu Picchu was built by the Inca civilisation in present-day Peru."
+    "explanation": "Machu Picchu was built by the Inca civilisation in present-day Peru.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "In which country is the Great Wall?",
@@ -74,7 +92,10 @@
       "Mongolia"
     ],
     "answer": "China",
-    "explanation": "The Great Wall is a series of historical fortifications in China."
+    "explanation": "The Great Wall is a series of historical fortifications in China.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What do archaeologists study?",
@@ -85,6 +106,9 @@
       "Sports rules"
     ],
     "answer": "Material remains of past societies",
-    "explanation": "Archaeology investigates the human past through physical evidence."
+    "explanation": "Archaeology investigates the human past through physical evidence.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]
