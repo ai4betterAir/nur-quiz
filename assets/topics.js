@@ -1,0 +1,1 @@
+"use strict";const field=document.getElementById("topic-search");const cards=[...document.querySelectorAll("[data-topic]")];field.addEventListener("input",()=>{const q=field.value.toLowerCase().trim();let visible=0;cards.forEach(c=>{c.hidden=!c.dataset.topic.includes(q);if(!c.hidden)visible++;});document.getElementById("topic-empty").hidden=visible!==0;});

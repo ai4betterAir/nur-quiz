@@ -1,0 +1,57 @@
+[
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Jupiter",
+      "Mercury"
+    ],
+    "answer": "Mars",
+    "explanation": "Iron-rich dust on Mars gives its surface a reddish appearance."
+  },
+  {
+    "question": "What is the closest star to Earth?",
+    "options": [
+      "Sirius",
+      "The Sun",
+      "Polaris",
+      "Proxima Centauri"
+    ],
+    "answer": "The Sun",
+    "explanation": "The Sun is Earth's nearest star."
+  },
+  {
+    "question": "Which planet is the largest in our Solar System?",
+    "options": [
+      "Earth",
+      "Saturn",
+      "Neptune",
+      "Jupiter"
+    ],
+    "answer": "Jupiter",
+    "explanation": "Jupiter is the largest planet in the Solar System."
+  },
+  {
+    "question": "What causes day and night on Earth?",
+    "options": [
+      "Earth's rotation",
+      "The Moon's orbit",
+      "Earth's distance from the Sun",
+      "Clouds"
+    ],
+    "answer": "Earth's rotation",
+    "explanation": "As Earth rotates, different parts face the Sun."
+  },
+  {
+    "question": "What is Earth's natural satellite?",
+    "options": [
+      "Mars",
+      "The Moon",
+      "The Sun",
+      "Venus"
+    ],
+    "answer": "The Moon",
+    "explanation": "The Moon naturally orbits Earth."
+  }
+]

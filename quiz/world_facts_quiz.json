@@ -1,0 +1,57 @@
+[
+  {
+    "question": "How many days are in a leap year?",
+    "options": [
+      "365",
+      "366",
+      "364",
+      "367"
+    ],
+    "answer": "366",
+    "explanation": "A leap year includes 29 February."
+  },
+  {
+    "question": "How many rings are in the Olympic symbol?",
+    "options": [
+      "Four",
+      "Five",
+      "Six",
+      "Seven"
+    ],
+    "answer": "Five",
+    "explanation": "The Olympic symbol consists of five interlaced rings."
+  },
+  {
+    "question": "Which instrument measures temperature?",
+    "options": [
+      "Barometer",
+      "Compass",
+      "Thermometer",
+      "Ruler"
+    ],
+    "answer": "Thermometer",
+    "explanation": "A thermometer measures temperature."
+  },
+  {
+    "question": "How many minutes are in two hours?",
+    "options": [
+      "60",
+      "90",
+      "120",
+      "150"
+    ],
+    "answer": "120",
+    "explanation": "Two hours contain 2 × 60 = 120 minutes."
+  },
+  {
+    "question": "Which language is primarily spoken in Brazil?",
+    "options": [
+      "Spanish",
+      "Portuguese",
+      "French",
+      "Italian"
+    ],
+    "answer": "Portuguese",
+    "explanation": "Portuguese is Brazil's official language."
+  }
+]
