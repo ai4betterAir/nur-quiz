@@ -1,14 +1,170 @@
 [
-  {"question": "First wife and first believer?", "options": ["Khadijah", "Aishah", "Sawdah", "Hafsah"], "answer": "Khadijah", "explanation": "All children except Ibrahim from her."},
-  {"question": "Daughter of Abu Bakr; married in Madinah; many hadith?", "options": ["Aishah", "Hafsah", "Umm Salamah", "Maymunah"], "answer": "Aishah", "explanation": "Most beloved after Khadijah in reports; died 58 AH."},
-  {"question": "Widow married after Khadijah, before Aishah lived with him?", "options": ["Sawdah bint Zam'ah", "Zaynab bint Jahsh", "Safiyyah", "Juwayriyah"], "answer": "Sawdah bint Zam'ah", "explanation": "Gave her turn later to Aishah."},
-  {"question": "Daughter of Umar?", "options": ["Hafsah", "Aishah", "Umm Kulthum", "Ruqayyah"], "answer": "Hafsah", "explanation": "Widow of Khunays; keeper of a mushaf."},
-  {"question": "Widow of Abu Salamah; known for judgment?", "options": ["Umm Salamah", "Umm Habibah", "Maymunah", "Zaynab bint Khuzaymah"], "answer": "Umm Salamah", "explanation": "Advised at Hudaybiyah to slaughter and shave."},
-  {"question": "Cousin; marriage after Zayd divorced her (33:37)?", "options": ["Zaynab bint Jahsh", "Zaynab bint Khuzaymah", "Juwayriyah", "Safiyyah"], "answer": "Zaynab bint Jahsh", "explanation": "Allah is the One who married her to him in the Qur'an."},
-  {"question": "Called Mother of the Poor?", "options": ["Zaynab bint Khuzaymah", "Maymunah", "Mariyah", "Sawdah"], "answer": "Zaynab bint Khuzaymah", "explanation": "Died soon after marriage."},
-  {"question": "From Banu Mustaliq; marriage freed many of her people?", "options": ["Juwayriyah", "Safiyyah", "Umm Habibah", "Rayhanah"], "answer": "Juwayriyah", "explanation": "Companions freed captives who became in-laws."},
-  {"question": "Daughter of Abu Sufyan; stayed in Abyssinia?", "options": ["Umm Habibah (Ramlah)", "Safiyyah", "Maymunah", "Aishah"], "answer": "Umm Habibah (Ramlah)", "explanation": "Negus contracted the marriage."},
-  {"question": "From Banu Nadir; after Khaybar?", "options": ["Safiyyah bint Huyayy", "Juwayriyah", "Mariyah", "Hafsah"], "answer": "Safiyyah bint Huyayy", "explanation": "He honoured her and she accepted Islam."},
-  {"question": "Last marriage; sister of Ibn Abbas's mother?", "options": ["Maymunah bint al-Harith", "Sawdah", "Zaynab bint Jahsh", "Khadijah"], "answer": "Maymunah bint al-Harith", "explanation": "Married at Sarif on return from Umrah."},
-  {"question": "Mother of Ibrahim?", "options": ["Mariyah the Copt", "Khadijah", "Aishah", "Hafsah"], "answer": "Mariyah the Copt", "explanation": "Gift from the Muqawqis; Ibrahim died as an infant."}
+  {
+    "question": "First wife and first believer?",
+    "options": [
+      "Khadijah",
+      "Aishah",
+      "Sawdah",
+      "Hafsah"
+    ],
+    "answer": "Khadijah",
+    "explanation": "All children except Ibrahim from her.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Daughter of Abu Bakr; married in Madinah; many hadith?",
+    "options": [
+      "Aishah",
+      "Hafsah",
+      "Umm Salamah",
+      "Maymunah"
+    ],
+    "answer": "Aishah",
+    "explanation": "Most beloved after Khadijah in reports; died 58 AH.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Widow married after Khadijah, before Aishah lived with him?",
+    "options": [
+      "Sawdah bint Zam'ah",
+      "Zaynab bint Jahsh",
+      "Safiyyah",
+      "Juwayriyah"
+    ],
+    "answer": "Sawdah bint Zam'ah",
+    "explanation": "Gave her turn later to Aishah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Daughter of Umar?",
+    "options": [
+      "Hafsah",
+      "Aishah",
+      "Umm Kulthum",
+      "Ruqayyah"
+    ],
+    "answer": "Hafsah",
+    "explanation": "Widow of Khunays; keeper of a mushaf.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Widow of Abu Salamah; known for judgment?",
+    "options": [
+      "Umm Salamah",
+      "Umm Habibah",
+      "Maymunah",
+      "Zaynab bint Khuzaymah"
+    ],
+    "answer": "Umm Salamah",
+    "explanation": "Advised at Hudaybiyah to slaughter and shave.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Cousin; marriage after Zayd divorced her (33:37)?",
+    "options": [
+      "Zaynab bint Jahsh",
+      "Zaynab bint Khuzaymah",
+      "Juwayriyah",
+      "Safiyyah"
+    ],
+    "answer": "Zaynab bint Jahsh",
+    "explanation": "Allah is the One who married her to him in the Qur'an.",
+    "learningGroup": "open",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Called Mother of the Poor?",
+    "options": [
+      "Zaynab bint Khuzaymah",
+      "Maymunah",
+      "Mariyah",
+      "Sawdah"
+    ],
+    "answer": "Zaynab bint Khuzaymah",
+    "explanation": "Died soon after marriage.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "From Banu Mustaliq; marriage freed many of her people?",
+    "options": [
+      "Juwayriyah",
+      "Safiyyah",
+      "Umm Habibah",
+      "Rayhanah"
+    ],
+    "answer": "Juwayriyah",
+    "explanation": "Companions freed captives who became in-laws.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Daughter of Abu Sufyan; stayed in Abyssinia?",
+    "options": [
+      "Umm Habibah (Ramlah)",
+      "Safiyyah",
+      "Maymunah",
+      "Aishah"
+    ],
+    "answer": "Umm Habibah (Ramlah)",
+    "explanation": "Negus contracted the marriage.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "From Banu Nadir; after Khaybar?",
+    "options": [
+      "Safiyyah bint Huyayy",
+      "Juwayriyah",
+      "Mariyah",
+      "Hafsah"
+    ],
+    "answer": "Safiyyah bint Huyayy",
+    "explanation": "He honoured her and she accepted Islam.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Last marriage; sister of Ibn Abbas's mother?",
+    "options": [
+      "Maymunah bint al-Harith",
+      "Sawdah",
+      "Zaynab bint Jahsh",
+      "Khadijah"
+    ],
+    "answer": "Maymunah bint al-Harith",
+    "explanation": "Married at Sarif on return from Umrah.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Mother of Ibrahim?",
+    "options": [
+      "Mariyah the Copt",
+      "Khadijah",
+      "Aishah",
+      "Hafsah"
+    ],
+    "answer": "Mariyah the Copt",
+    "explanation": "Gift from the Muqawqis; Ibrahim died as an infant.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  }
 ]

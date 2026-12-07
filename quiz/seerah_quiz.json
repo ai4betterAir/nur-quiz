@@ -1,38 +1,86 @@
 [
   {
     "question": "In which year of Hijrah did the Conquest of Makkah take place?",
-    "options": ["6 AH", "8 AH", "9 AH", "10 AH"],
+    "options": [
+      "6 AH",
+      "8 AH",
+      "9 AH",
+      "10 AH"
+    ],
     "answer": "8 AH",
-    "explanation": "The Conquest of Makkah occurred in 8 AH after the Treaty of Hudaybiyyah was broken."
+    "explanation": "The Conquest of Makkah occurred in 8 AH after the Treaty of Hudaybiyyah was broken.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Who was the first person to accept Islam among men?",
-    "options": ["Umar", "Abu Bakr", "Ali", "Uthman"],
+    "options": [
+      "Umar",
+      "Abu Bakr",
+      "Ali",
+      "Uthman"
+    ],
     "answer": "Abu Bakr",
-    "explanation": "Abu Bakr as-Siddiq was the first adult male to accept Islam."
+    "explanation": "Abu Bakr as-Siddiq was the first adult male to accept Islam.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What was the name of the Prophet's she-camel during Hijrah?",
-    "options": ["Qaswa", "Adba", "both used", "None"],
+    "options": [
+      "Qaswa",
+      "Adba",
+      "both used",
+      "None"
+    ],
     "answer": "Qaswa",
-    "explanation": "Al-Qaswa was the famous she-camel of the Prophet."
+    "explanation": "Al-Qaswa was the famous she-camel of the Prophet.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which battle is known as the Battle of the Trench?",
-    "options": ["Badr", "Uhud", "Khandaq", "Hunayn"],
+    "options": [
+      "Badr",
+      "Uhud",
+      "Khandaq",
+      "Hunayn"
+    ],
     "answer": "Khandaq",
-    "explanation": "Ghazwat al-Khandaq (Battle of the Trench) was in 5 AH."
+    "explanation": "Ghazwat al-Khandaq (Battle of the Trench) was in 5 AH.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Who led the Muslim army at the Battle of Mu'tah?",
-    "options": ["Khalid ibn al-Walid", "Zayd ibn Harithah", "Ja'far ibn Abi Talib", "All three successively"],
+    "options": [
+      "Khalid ibn al-Walid",
+      "Zayd ibn Harithah",
+      "Ja'far ibn Abi Talib",
+      "All three successively"
+    ],
     "answer": "All three successively",
-    "explanation": "Zayd, then Ja'far, then Abdullah ibn Rawahah were martyred; Khalid took command."
+    "explanation": "Zayd, then Ja'far, then Abdullah ibn Rawahah were martyred; Khalid took command.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "How many years did the Prophet stay in Makkah after prophethood before Hijrah?",
-    "options": ["10", "13", "15", "23"],
+    "options": [
+      "10",
+      "13",
+      "15",
+      "23"
+    ],
     "answer": "13",
-    "explanation": "13 years in Makkah, then 10 in Madinah."
+    "explanation": "13 years in Makkah, then 10 in Madinah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]

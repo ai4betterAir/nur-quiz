@@ -1,50 +1,114 @@
 [
   {
     "question": "Who was the first prophet who was also a king?",
-    "options": ["Ibrahim", "Dawud", "Sulaiman", "Yusuf"],
+    "options": [
+      "Ibrahim",
+      "Dawud",
+      "Sulaiman",
+      "Yusuf"
+    ],
     "answer": "Dawud",
-    "explanation": "Prophet Dawud (David) was granted both prophethood and kingship over the Children of Israel."
+    "explanation": "Prophet Dawud (David) was granted both prophethood and kingship over the Children of Israel.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which prophet was given control over the wind, jinn, and animals?",
-    "options": ["Musa", "Sulaiman", "Isa", "Nuh"],
+    "options": [
+      "Musa",
+      "Sulaiman",
+      "Isa",
+      "Nuh"
+    ],
     "answer": "Sulaiman",
-    "explanation": "Allah granted Prophet Sulaiman (Solomon) a unique kingdom including command over jinn, wind, and birds."
+    "explanation": "Allah granted Prophet Sulaiman (Solomon) a unique kingdom including command over jinn, wind, and birds.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Who was the first prophet?",
-    "options": ["Idris", "Adam", "Nuh", "Ibrahim"],
+    "options": [
+      "Idris",
+      "Adam",
+      "Nuh",
+      "Ibrahim"
+    ],
     "answer": "Adam",
-    "explanation": "Adam (peace be upon him) was the first human and the first prophet."
+    "explanation": "Adam (peace be upon him) was the first human and the first prophet.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which prophet built the Kaaba with his son?",
-    "options": ["Nuh and Sam", "Ibrahim and Ismail", "Musa and Harun", "Dawud and Sulaiman"],
+    "options": [
+      "Nuh and Sam",
+      "Ibrahim and Ismail",
+      "Musa and Harun",
+      "Dawud and Sulaiman"
+    ],
     "answer": "Ibrahim and Ismail",
-    "explanation": "Prophet Ibrahim and his son Ismail raised the foundations of the Kaaba."
+    "explanation": "Prophet Ibrahim and his son Ismail raised the foundations of the Kaaba.",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "Who was swallowed by a whale?",
-    "options": ["Yunus", "Yusuf", "Ayyub", "Zakariya"],
+    "options": [
+      "Yunus",
+      "Yusuf",
+      "Ayyub",
+      "Zakariya"
+    ],
     "answer": "Yunus",
-    "explanation": "Prophet Yunus (Jonah) was swallowed by a large fish after leaving his people."
+    "explanation": "Prophet Yunus (Jonah) was swallowed by a large fish after leaving his people.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which prophet spoke in the cradle?",
-    "options": ["Isa", "Yahya", "Musa", "Idris"],
+    "options": [
+      "Isa",
+      "Yahya",
+      "Musa",
+      "Idris"
+    ],
     "answer": "Isa",
-    "explanation": "Prophet Isa (Jesus) spoke as a baby to defend his mother Maryam."
+    "explanation": "Prophet Isa (Jesus) spoke as a baby to defend his mother Maryam.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Who was thrown into the fire but saved by Allah?",
-    "options": ["Ibrahim", "Musa", "Nuh", "Lut"],
+    "options": [
+      "Ibrahim",
+      "Musa",
+      "Nuh",
+      "Lut"
+    ],
     "answer": "Ibrahim",
-    "explanation": "Nimrod threw Prophet Ibrahim into a fire, but Allah made it cool and safe."
+    "explanation": "Nimrod threw Prophet Ibrahim into a fire, but Allah made it cool and safe.",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which prophet was known for his patience during severe illness?",
-    "options": ["Ayyub", "Yaqub", "Yusuf", "Harun"],
+    "options": [
+      "Ayyub",
+      "Yaqub",
+      "Yusuf",
+      "Harun"
+    ],
     "answer": "Ayyub",
-    "explanation": "Prophet Ayyub (Job) remained patient through loss of wealth, children, and health."
+    "explanation": "Prophet Ayyub (Job) remained patient through loss of wealth, children, and health.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]

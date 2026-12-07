@@ -8,7 +8,10 @@
       "Seven"
     ],
     "answer": "Five",
-    "explanation": "They are Fajr, Dhuhr, Asr, Maghrib and Isha."
+    "explanation": "They are Fajr, Dhuhr, Asr, Maghrib and Isha.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "In which month do Muslims observe the Ramadan fast?",
@@ -19,7 +22,10 @@
       "Rajab"
     ],
     "answer": "Ramadan",
-    "explanation": "See Qur’an 2:185."
+    "explanation": "See Qur’an 2:185.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the direction faced during salah called?",
@@ -30,7 +36,10 @@
       "Adhan"
     ],
     "answer": "Qiblah",
-    "explanation": "Qiblah is the direction towards the Kaaba."
+    "explanation": "Qiblah is the direction towards the Kaaba.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the call to prayer called?",
@@ -41,7 +50,10 @@
       "Sawm"
     ],
     "answer": "Adhan",
-    "explanation": "Adhan announces the prayer time."
+    "explanation": "Adhan announces the prayer time.",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the pilgrimage to Makkah at the prescribed time called?",
@@ -52,6 +64,9 @@
       "Sawm"
     ],
     "answer": "Hajj",
-    "explanation": "Hajj is prescribed for those able to undertake it (Qur’an 3:97)."
+    "explanation": "Hajj is prescribed for those able to undertake it (Qur’an 3:97).",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   }
 ]

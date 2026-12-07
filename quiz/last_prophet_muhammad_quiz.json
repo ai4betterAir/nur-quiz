@@ -1,20 +1,254 @@
 [
-  {"question": "Who is the last Prophet and Messenger?", "options": ["Muhammad", "Isa", "Musa", "Ibrahim"], "answer": "Muhammad", "explanation": "Seal of the Prophets; no prophet after him."},
-  {"question": "Where was he born?", "options": ["Makkah", "Madinah", "Taif", "Jerusalem"], "answer": "Makkah", "explanation": "Year of the Elephant; Banu Hashim."},
-  {"question": "Who was his wet nurse from Banu Sa'd?", "options": ["Halimah", "Aminah", "Khadijah", "Barakah"], "answer": "Halimah", "explanation": "Chest opened in childhood in some reports."},
-  {"question": "First wife?", "options": ["Khadijah", "Aishah", "Sawdah", "Hafsah"], "answer": "Khadijah", "explanation": "First to believe; mother of Fatimah."},
-  {"question": "First revelation?", "options": ["Iqra in Cave Hira", "Al-Fatihah first", "In Madinah", "After Hijrah only"], "answer": "Iqra in Cave Hira", "explanation": "Jibril; then Khadijah took him to Waraqah."},
-  {"question": "First man to accept Islam?", "options": ["Abu Bakr", "Umar", "Uthman", "Ali as a boy also believed early"], "answer": "Abu Bakr", "explanation": "Ali believed as a child in the house; Khadijah first overall."},
-  {"question": "Year of Sorrow?", "options": ["Death of Khadijah and Abu Talib", "Hijrah year", "Badr year", "Conquest year"], "answer": "Death of Khadijah and Abu Talib", "explanation": "Then journey to Taif."},
-  {"question": "Night Journey and Ascension?", "options": ["Isra and Mi'raj", "Only a dream with no prayer gift", "After Hudaybiyah only", "In Madinah mosque"], "answer": "Isra and Mi'raj", "explanation": "Al-Aqsa then heavens; five prayers prescribed."},
-  {"question": "Hijrah companion in the cave?", "options": ["Abu Bakr", "Umar", "Ali", "Hamzah"], "answer": "Abu Bakr", "explanation": "Cave Thawr; spider/dove reports in seerah."},
-  {"question": "First major battle?", "options": ["Badr", "Uhud", "Khandaq", "Hunain"], "answer": "Badr", "explanation": "17 Ramadan year 2; angels sent down."},
-  {"question": "Who was Hamzah at Uhud?", "options": ["Martyred; mutilated by Hind's order", "Commander who fled", "Not present", "Killed Musaylimah"], "answer": "Martyred; mutilated by Hind's order", "explanation": "Lion of Allah."},
-  {"question": "Treaty that opened the way to Conquest?", "options": ["Hudaybiyah", "Abtah", "Najran only", "None"], "answer": "Hudaybiyah", "explanation": "Called a clear victory in the Qur'an."},
-  {"question": "Conquest of Makkah?", "options": ["8 AH; general amnesty except a few", "Fought street by street", "No one entered ihram", "Idols left standing"], "answer": "8 AH; general amnesty except a few", "explanation": "He smashed the idols; Truth has come."},
-  {"question": "Battle right after Makkah?", "options": ["Hunain then Taif", "Badr again", "Tabuk first", "Yamamah"], "answer": "Hunain then Taif", "explanation": "Valley Came Alive covers Hunain and Taif."},
-  {"question": "Farewell Hajj year?", "options": ["10 AH", "8 AH", "11 AH before death only", "1 AH"], "answer": "10 AH", "explanation": "This day I have perfected your religion."},
-  {"question": "He died in?", "options": ["Madinah, 11 AH, in Aishah's house", "Makkah", "Tabuk", "Badr field"], "answer": "Madinah, 11 AH, in Aishah's house", "explanation": "Buried where he died."},
-  {"question": "Physical description books (Shama'il) mention?", "options": ["Neither very tall nor short; neither very white nor brown; broad shoulders; seal of prophethood", "Giant height", "Blue eyes only", "No description allowed"], "answer": "Neither very tall nor short; neither very white nor brown; broad shoulders; seal of prophethood", "explanation": "Sublime Beauty / Shama'il."},
-  {"question": "A famous miracle besides the Qur'an?", "options": ["Splitting of the moon; water from fingers; food multiplied", "He claimed no miracles", "Only after death", "Flying daily"], "answer": "Splitting of the moon; water from fingers; food multiplied", "explanation": "Miracles and Merits volumes."}
+  {
+    "question": "Who is the last Prophet and Messenger?",
+    "options": [
+      "Muhammad",
+      "Isa",
+      "Musa",
+      "Ibrahim"
+    ],
+    "answer": "Muhammad",
+    "explanation": "Seal of the Prophets; no prophet after him.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Where was he born?",
+    "options": [
+      "Makkah",
+      "Madinah",
+      "Taif",
+      "Jerusalem"
+    ],
+    "answer": "Makkah",
+    "explanation": "Year of the Elephant; Banu Hashim.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was his wet nurse from Banu Sa'd?",
+    "options": [
+      "Halimah",
+      "Aminah",
+      "Khadijah",
+      "Barakah"
+    ],
+    "answer": "Halimah",
+    "explanation": "Chest opened in childhood in some reports.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "First wife?",
+    "options": [
+      "Khadijah",
+      "Aishah",
+      "Sawdah",
+      "Hafsah"
+    ],
+    "answer": "Khadijah",
+    "explanation": "First to believe; mother of Fatimah.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "First revelation?",
+    "options": [
+      "Iqra in Cave Hira",
+      "Al-Fatihah first",
+      "In Madinah",
+      "After Hijrah only"
+    ],
+    "answer": "Iqra in Cave Hira",
+    "explanation": "Jibril; then Khadijah took him to Waraqah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "First man to accept Islam?",
+    "options": [
+      "Abu Bakr",
+      "Umar",
+      "Uthman",
+      "Ali as a boy also believed early"
+    ],
+    "answer": "Abu Bakr",
+    "explanation": "Ali believed as a child in the house; Khadijah first overall.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Year of Sorrow?",
+    "options": [
+      "Death of Khadijah and Abu Talib",
+      "Hijrah year",
+      "Badr year",
+      "Conquest year"
+    ],
+    "answer": "Death of Khadijah and Abu Talib",
+    "explanation": "Then journey to Taif.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Night Journey and Ascension?",
+    "options": [
+      "Isra and Mi'raj",
+      "Only a dream with no prayer gift",
+      "After Hudaybiyah only",
+      "In Madinah mosque"
+    ],
+    "answer": "Isra and Mi'raj",
+    "explanation": "Al-Aqsa then heavens; five prayers prescribed.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Hijrah companion in the cave?",
+    "options": [
+      "Abu Bakr",
+      "Umar",
+      "Ali",
+      "Hamzah"
+    ],
+    "answer": "Abu Bakr",
+    "explanation": "Cave Thawr; spider/dove reports in seerah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "First major battle?",
+    "options": [
+      "Badr",
+      "Uhud",
+      "Khandaq",
+      "Hunain"
+    ],
+    "answer": "Badr",
+    "explanation": "17 Ramadan year 2; angels sent down.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Who was Hamzah at Uhud?",
+    "options": [
+      "Martyred; mutilated by Hind's order",
+      "Commander who fled",
+      "Not present",
+      "Killed Musaylimah"
+    ],
+    "answer": "Martyred; mutilated by Hind's order",
+    "explanation": "Lion of Allah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Treaty that opened the way to Conquest?",
+    "options": [
+      "Hudaybiyah",
+      "Abtah",
+      "Najran only",
+      "None"
+    ],
+    "answer": "Hudaybiyah",
+    "explanation": "Called a clear victory in the Qur'an.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Conquest of Makkah?",
+    "options": [
+      "8 AH; general amnesty except a few",
+      "Fought street by street",
+      "No one entered ihram",
+      "Idols left standing"
+    ],
+    "answer": "8 AH; general amnesty except a few",
+    "explanation": "He smashed the idols; Truth has come.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Battle right after Makkah?",
+    "options": [
+      "Hunain then Taif",
+      "Badr again",
+      "Tabuk first",
+      "Yamamah"
+    ],
+    "answer": "Hunain then Taif",
+    "explanation": "Valley Came Alive covers Hunain and Taif.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Farewell Hajj year?",
+    "options": [
+      "10 AH",
+      "8 AH",
+      "11 AH before death only",
+      "1 AH"
+    ],
+    "answer": "10 AH",
+    "explanation": "This day I have perfected your religion.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "He died in?",
+    "options": [
+      "Madinah, 11 AH, in Aishah's house",
+      "Makkah",
+      "Tabuk",
+      "Badr field"
+    ],
+    "answer": "Madinah, 11 AH, in Aishah's house",
+    "explanation": "Buried where he died.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "Physical description books (Shama'il) mention?",
+    "options": [
+      "Neither very tall nor short; neither very white nor brown; broad shoulders; seal of prophethood",
+      "Giant height",
+      "Blue eyes only",
+      "No description allowed"
+    ],
+    "answer": "Neither very tall nor short; neither very white nor brown; broad shoulders; seal of prophethood",
+    "explanation": "Sublime Beauty / Shama'il.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
+  },
+  {
+    "question": "A famous miracle besides the Qur'an?",
+    "options": [
+      "Splitting of the moon; water from fingers; food multiplied",
+      "He claimed no miracles",
+      "Only after death",
+      "Flying daily"
+    ],
+    "answer": "Splitting of the moon; water from fingers; food multiplied",
+    "explanation": "Miracles and Merits volumes.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
+  }
 ]

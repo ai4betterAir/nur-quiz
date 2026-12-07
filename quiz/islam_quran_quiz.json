@@ -8,7 +8,10 @@
       "An-Nas"
     ],
     "answer": "Al-Fatihah",
-    "explanation": "Al-Fatihah is the first surah (Qur’an 1:1–7)."
+    "explanation": "Al-Fatihah is the first surah (Qur’an 1:1–7).",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "How many surahs are in the Qur’an?",
@@ -19,7 +22,10 @@
       "120"
     ],
     "answer": "114",
-    "explanation": "The Qur’an contains 114 surahs."
+    "explanation": "The Qur’an contains 114 surahs.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which surah is the longest?",
@@ -30,7 +36,10 @@
       "An-Nas"
     ],
     "answer": "Al-Baqarah",
-    "explanation": "Al-Baqarah is the second and longest surah."
+    "explanation": "Al-Baqarah is the second and longest surah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which prophet is named in Surah Yusuf?",
@@ -41,7 +50,10 @@
       "Hud (AS)"
     ],
     "answer": "Yusuf (AS)",
-    "explanation": "Surah Yusuf (12) recounts Prophet Yusuf's story."
+    "explanation": "Surah Yusuf (12) recounts Prophet Yusuf's story.",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which surah affirms that Allah is One?",
@@ -52,6 +64,9 @@
       "Al-Qari’ah"
     ],
     "answer": "Al-Ikhlas",
-    "explanation": "Surah Al-Ikhlas (112:1) affirms Allah's oneness."
+    "explanation": "Surah Al-Ikhlas (112:1) affirms Allah's oneness.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   }
 ]

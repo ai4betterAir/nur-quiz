@@ -1,26 +1,58 @@
 [
   {
     "question": "Who was the king of Persia to whom the Prophet صلى الله عليه وسلم sent a letter?",
-    "options": ["Kisra", "Heraclius", "Negus", "Muqawqis"],
+    "options": [
+      "Kisra",
+      "Heraclius",
+      "Negus",
+      "Muqawqis"
+    ],
     "answer": "Kisra",
-    "explanation": "The Prophet sent a letter inviting Kisra (Chosroes) of Persia to Islam."
+    "explanation": "The Prophet sent a letter inviting Kisra (Chosroes) of Persia to Islam.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "In which battle did the Muslims first face the Quraysh after Hijrah?",
-    "options": ["Badr", "Uhud", "Khandaq", "Hunayn"],
+    "options": [
+      "Badr",
+      "Uhud",
+      "Khandaq",
+      "Hunayn"
+    ],
     "answer": "Badr",
-    "explanation": "Battle of Badr in 2 AH was the first major battle."
+    "explanation": "Battle of Badr in 2 AH was the first major battle.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Who accepted Islam after the Conquest of Makkah and later became a great commander?",
-    "options": ["Khalid ibn al-Walid", "Amr ibn al-As", "both", "Abu Sufyan"],
+    "options": [
+      "Khalid ibn al-Walid",
+      "Amr ibn al-As",
+      "both",
+      "Abu Sufyan"
+    ],
     "answer": "both",
-    "explanation": "Both Khalid and Amr accepted Islam around the time of the conquest."
+    "explanation": "Both Khalid and Amr accepted Islam around the time of the conquest.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What was the name of the treaty that allowed Muslims to perform Umrah the following year?",
-    "options": ["Treaty of Hudaybiyyah", "Treaty of Madinah", "Treaty of Aqabah", "None"],
+    "options": [
+      "Treaty of Hudaybiyyah",
+      "Treaty of Madinah",
+      "Treaty of Aqabah",
+      "None"
+    ],
     "answer": "Treaty of Hudaybiyyah",
-    "explanation": "Hudaybiyyah treaty in 6 AH led to Umrah in 7 AH."
+    "explanation": "Hudaybiyyah treaty in 6 AH led to Umrah in 7 AH.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]
