@@ -8,7 +8,10 @@
       "Mercury"
     ],
     "answer": "Mars",
-    "explanation": "Iron-rich dust on Mars gives its surface a reddish appearance."
+    "explanation": "Iron-rich dust on Mars gives its surface a reddish appearance.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the closest star to Earth?",
@@ -19,7 +22,10 @@
       "Proxima Centauri"
     ],
     "answer": "The Sun",
-    "explanation": "The Sun is Earth's nearest star."
+    "explanation": "The Sun is Earth's nearest star.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which planet is the largest in our Solar System?",
@@ -30,7 +36,10 @@
       "Jupiter"
     ],
     "answer": "Jupiter",
-    "explanation": "Jupiter is the largest planet in the Solar System."
+    "explanation": "Jupiter is the largest planet in the Solar System.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What causes day and night on Earth?",
@@ -41,7 +50,10 @@
       "Clouds"
     ],
     "answer": "Earth's rotation",
-    "explanation": "As Earth rotates, different parts face the Sun."
+    "explanation": "As Earth rotates, different parts face the Sun.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is Earth's natural satellite?",
@@ -52,6 +64,9 @@
       "Venus"
     ],
     "answer": "The Moon",
-    "explanation": "The Moon naturally orbits Earth."
+    "explanation": "The Moon naturally orbits Earth.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   }
 ]

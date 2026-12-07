@@ -8,7 +8,10 @@
       "Mars"
     ],
     "answer": "Saturn",
-    "explanation": "Saturn is famous for its icy rings."
+    "explanation": "Saturn is famous for its icy rings.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is our galaxy called?",
@@ -19,7 +22,10 @@
       "Sombrero"
     ],
     "answer": "Milky Way",
-    "explanation": "Our Solar System lies in the Milky Way."
+    "explanation": "Our Solar System lies in the Milky Way.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "A light-year measures what?",
@@ -30,7 +36,10 @@
       "Temperature"
     ],
     "answer": "Distance",
-    "explanation": "It is the distance light travels in one year."
+    "explanation": "It is the distance light travels in one year.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What causes Earth's seasons?",
@@ -41,7 +50,10 @@
       "Clouds alone"
     ],
     "answer": "Axial tilt as Earth orbits the Sun",
-    "explanation": "Axial tilt changes sunlight angle and day length."
+    "explanation": "Axial tilt changes sunlight angle and day length.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What causes a solar eclipse?",
@@ -52,6 +64,9 @@
       "The Sun stops shining"
     ],
     "answer": "The Moon passes between Earth and the Sun",
-    "explanation": "The Moon blocks part or all of the Sun from view."
+    "explanation": "The Moon blocks part or all of the Sun from view.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   }
 ]

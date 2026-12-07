@@ -8,7 +8,10 @@
       "Mantle"
     ],
     "answer": "Crust",
-    "explanation": "The crust is Earth's outermost solid layer."
+    "explanation": "The crust is Earth's outermost solid layer.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is molten rock below Earth's surface called?",
@@ -19,7 +22,10 @@
       "Sand"
     ],
     "answer": "Magma",
-    "explanation": "Magma is molten or partly molten rock underground."
+    "explanation": "Magma is molten or partly molten rock underground.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which instrument records earthquake ground motion?",
@@ -30,7 +36,10 @@
       "Anemometer"
     ],
     "answer": "Seismometer",
-    "explanation": "A seismometer measures ground motion."
+    "explanation": "A seismometer measures ground motion.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What mainly drives the water cycle?",
@@ -41,7 +50,10 @@
       "Volcanic ash alone"
     ],
     "answer": "Energy from the Sun",
-    "explanation": "Solar energy drives evaporation and circulation."
+    "explanation": "Solar energy drives evaporation and circulation.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is weathering?",
@@ -52,6 +64,9 @@
       "Combustion of fuel"
     ],
     "answer": "Breakdown of rocks near Earth's surface",
-    "explanation": "Weathering breaks down rocks."
+    "explanation": "Weathering breaks down rocks.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   }
 ]

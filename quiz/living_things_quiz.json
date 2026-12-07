@@ -8,7 +8,10 @@
       "Digestion"
     ],
     "answer": "Photosynthesis",
-    "explanation": "Photosynthesis uses light energy, water and carbon dioxide to produce sugars."
+    "explanation": "Photosynthesis uses light energy, water and carbon dioxide to produce sugars.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which organ pumps blood around the human body?",
@@ -19,7 +22,10 @@
       "Stomach"
     ],
     "answer": "Heart",
-    "explanation": "The heart pumps blood through the circulatory system."
+    "explanation": "The heart pumps blood through the circulatory system.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which of these animals is a mammal?",
@@ -30,7 +36,10 @@
       "Crocodile"
     ],
     "answer": "Dolphin",
-    "explanation": "Dolphins breathe air and nurse their young with milk."
+    "explanation": "Dolphins breathe air and nurse their young with milk.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What do roots mainly absorb from the soil?",
@@ -41,7 +50,10 @@
       "Sugar"
     ],
     "answer": "Water and minerals",
-    "explanation": "Roots absorb water and dissolved mineral nutrients."
+    "explanation": "Roots absorb water and dissolved mineral nutrients.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which gas do humans need for cellular respiration?",
@@ -52,6 +64,9 @@
       "Hydrogen"
     ],
     "answer": "Oxygen",
-    "explanation": "Oxygen supports aerobic cellular respiration."
+    "explanation": "Oxygen supports aerobic cellular respiration.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   }
 ]

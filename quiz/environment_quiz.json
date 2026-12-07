@@ -8,7 +8,10 @@
       "Natural gas"
     ],
     "answer": "Wind",
-    "explanation": "Wind energy is naturally replenished."
+    "explanation": "Wind energy is naturally replenished.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the process of liquid water changing into water vapour?",
@@ -19,7 +22,10 @@
       "Melting"
     ],
     "answer": "Evaporation",
-    "explanation": "Evaporation changes liquid water into water vapour."
+    "explanation": "Evaporation changes liquid water into water vapour.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which gas is a major contributor to human-caused climate change?",
@@ -30,7 +36,10 @@
       "Neon"
     ],
     "answer": "Carbon dioxide",
-    "explanation": "Carbon dioxide traps heat in the atmosphere and increases due to activities such as fossil fuel burning."
+    "explanation": "Carbon dioxide traps heat in the atmosphere and increases due to activities such as fossil fuel burning.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What can recycling help reduce?",
@@ -41,7 +50,10 @@
       "Ocean tides"
     ],
     "answer": "Landfill waste",
-    "explanation": "Recycling can divert suitable materials from landfill and reduce demand for new resources."
+    "explanation": "Recycling can divert suitable materials from landfill and reduce demand for new resources.",
+    "learningGroup": "little",
+    "difficulty": "hard",
+    "classification": "provisional-v1"
   },
   {
     "question": "What do we call water falling from clouds as rain, snow or hail?",
@@ -52,6 +64,9 @@
       "Infiltration"
     ],
     "answer": "Precipitation",
-    "explanation": "Precipitation is water falling from the atmosphere in liquid or solid form."
+    "explanation": "Precipitation is water falling from the atmosphere in liquid or solid form.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]

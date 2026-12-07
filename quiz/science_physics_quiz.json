@@ -8,7 +8,10 @@
       "Pascal"
     ],
     "answer": "Newton",
-    "explanation": "Force is measured in newtons."
+    "explanation": "Force is measured in newtons.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which force opposes motion between touching surfaces?",
@@ -19,7 +22,10 @@
       "Electric current"
     ],
     "answer": "Friction",
-    "explanation": "Friction resists relative motion between surfaces."
+    "explanation": "Friction resists relative motion between surfaces.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is average speed?",
@@ -30,7 +36,10 @@
       "Force times time"
     ],
     "answer": "Distance divided by time",
-    "explanation": "Average speed is distance travelled divided by elapsed time."
+    "explanation": "Average speed is distance travelled divided by elapsed time.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What energy does a moving object possess?",
@@ -41,7 +50,10 @@
       "No energy"
     ],
     "answer": "Kinetic energy",
-    "explanation": "Kinetic energy is associated with motion."
+    "explanation": "Kinetic energy is associated with motion.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Can sound travel through an ideal vacuum?",
@@ -52,7 +64,10 @@
       "Yes, at any speed"
     ],
     "answer": "No",
-    "explanation": "Sound needs a material medium."
+    "explanation": "Sound needs a material medium.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which unit measures electric current?",
@@ -63,7 +78,10 @@
       "Metre"
     ],
     "answer": "Ampere",
-    "explanation": "Electric current is measured in amperes."
+    "explanation": "Electric current is measured in amperes.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the bending of light at a boundary between media called?",
@@ -74,7 +92,10 @@
       "Magnetisation"
     ],
     "answer": "Refraction",
-    "explanation": "Light can change direction when its speed changes."
+    "explanation": "Light can change direction when its speed changes.",
+    "learningGroup": "senior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which quantity is measured in joules?",
@@ -85,6 +106,9 @@
       "Length"
     ],
     "answer": "Energy",
-    "explanation": "The joule is the SI unit of energy."
+    "explanation": "The joule is the SI unit of energy.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]

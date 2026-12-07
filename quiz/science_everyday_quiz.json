@@ -8,7 +8,10 @@
       "It removes gravity"
     ],
     "answer": "Its molecules interact with oil and water",
-    "explanation": "Soap helps disperse oil so it can be rinsed away."
+    "explanation": "Soap helps disperse oil so it can be rinsed away.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Why does refrigeration slow spoilage?",
@@ -19,7 +22,10 @@
       "It increases oxygen"
     ],
     "answer": "Low temperatures slow many microbes",
-    "explanation": "Cooling slows microbial and chemical processes."
+    "explanation": "Cooling slows microbial and chemical processes.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What does thermal insulation reduce?",
@@ -30,7 +36,10 @@
       "All sound"
     ],
     "answer": "Heat transfer",
-    "explanation": "Insulation slows heat transfer."
+    "explanation": "Insulation slows heat transfer.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Why are pan handles often made of insulating materials?",
@@ -41,7 +50,10 @@
       "To increase mass"
     ],
     "answer": "To reduce heat conduction to the hand",
-    "explanation": "Poor thermal conductors reduce heat transfer."
+    "explanation": "Poor thermal conductors reduce heat transfer.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Why do wet clothes dry faster in moving air?",
@@ -52,7 +64,10 @@
       "Wind increases gravity"
     ],
     "answer": "Air carries away water vapour",
-    "explanation": "Air movement can promote evaporation."
+    "explanation": "Air movement can promote evaporation.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What does a photovoltaic solar panel produce?",
@@ -63,7 +78,10 @@
       "Gravitational energy"
     ],
     "answer": "Electrical energy",
-    "explanation": "Photovoltaic cells convert sunlight into electricity."
+    "explanation": "Photovoltaic cells convert sunlight into electricity.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Why does a seatbelt help protect passengers?",
@@ -74,7 +92,10 @@
       "It increases acceleration"
     ],
     "answer": "It restrains the body during deceleration",
-    "explanation": "A seatbelt restrains the occupant."
+    "explanation": "A seatbelt restrains the occupant.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What does a fuse do?",
@@ -85,6 +106,9 @@
       "Measures temperature"
     ],
     "answer": "Interrupts excessive current",
-    "explanation": "A fuse breaks the circuit if excessive current flows."
+    "explanation": "A fuse breaks the circuit if excessive current flows.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]

@@ -8,7 +8,10 @@
       "Rock"
     ],
     "answer": "Cell",
-    "explanation": "Cells are basic structural and functional units of organisms."
+    "explanation": "Cells are basic structural and functional units of organisms.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Where does photosynthesis mainly occur in plant cells?",
@@ -19,7 +22,10 @@
       "Vacuole"
     ],
     "answer": "Chloroplast",
-    "explanation": "Chloroplasts contain chlorophyll."
+    "explanation": "Chloroplasts contain chlorophyll.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What stores inherited genetic information?",
@@ -30,7 +36,10 @@
       "Oxygen"
     ],
     "answer": "DNA",
-    "explanation": "DNA stores genetic information."
+    "explanation": "DNA stores genetic information.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which vessels carry blood away from the heart?",
@@ -41,7 +50,10 @@
       "Lymph vessels"
     ],
     "answer": "Arteries",
-    "explanation": "Arteries carry blood away from the heart."
+    "explanation": "Arteries carry blood away from the heart.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What breaks down dead organic matter?",
@@ -52,6 +64,9 @@
       "Herbivore only"
     ],
     "answer": "Decomposer",
-    "explanation": "Decomposers recycle nutrients."
+    "explanation": "Decomposers recycle nutrients.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   }
 ]

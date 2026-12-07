@@ -8,7 +8,10 @@
       "NaCl"
     ],
     "answer": "H₂O",
-    "explanation": "Water contains two hydrogen atoms and one oxygen atom per molecule."
+    "explanation": "Water contains two hydrogen atoms and one oxygen atom per molecule.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which particles have negative charge?",
@@ -19,7 +22,10 @@
       "All atoms"
     ],
     "answer": "Electrons",
-    "explanation": "Electrons carry negative charge."
+    "explanation": "Electrons carry negative charge.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the chemical symbol for oxygen?",
@@ -30,7 +36,10 @@
       "Au"
     ],
     "answer": "O",
-    "explanation": "O represents oxygen."
+    "explanation": "O represents oxygen.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the pH of pure water at 25°C?",
@@ -41,7 +50,10 @@
       "3"
     ],
     "answer": "7",
-    "explanation": "Pure water is neutral at approximately pH 7."
+    "explanation": "Pure water is neutral at approximately pH 7.",
+    "learningGroup": "senior",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is common table salt primarily made of?",
@@ -52,7 +64,10 @@
       "Carbon dioxide"
     ],
     "answer": "Sodium chloride",
-    "explanation": "Table salt is primarily NaCl."
+    "explanation": "Table salt is primarily NaCl.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "Which change is chemical?",
@@ -63,7 +78,10 @@
       "Paper being cut"
     ],
     "answer": "Iron rusting",
-    "explanation": "Rusting forms new compounds."
+    "explanation": "Rusting forms new compounds.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What is the centre of an atom called?",
@@ -74,7 +92,10 @@
       "Electron"
     ],
     "answer": "Nucleus",
-    "explanation": "The nucleus contains protons and usually neutrons."
+    "explanation": "The nucleus contains protons and usually neutrons.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "provisional-v1"
   },
   {
     "question": "What consists of atoms with the same proton number?",
@@ -85,6 +106,9 @@
       "Alloy"
     ],
     "answer": "Element",
-    "explanation": "Elements are defined by their atomic number."
+    "explanation": "Elements are defined by their atomic number.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "provisional-v1"
   }
 ]
