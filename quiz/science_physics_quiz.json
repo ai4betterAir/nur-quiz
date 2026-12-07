@@ -1,0 +1,90 @@
+[
+  {
+    "question": "What is the SI unit of force?",
+    "options": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Pascal"
+    ],
+    "answer": "Newton",
+    "explanation": "Force is measured in newtons."
+  },
+  {
+    "question": "Which force opposes motion between touching surfaces?",
+    "options": [
+      "Friction",
+      "Buoyancy",
+      "Magnetism",
+      "Electric current"
+    ],
+    "answer": "Friction",
+    "explanation": "Friction resists relative motion between surfaces."
+  },
+  {
+    "question": "What is average speed?",
+    "options": [
+      "Distance divided by time",
+      "Time divided by distance",
+      "Mass divided by volume",
+      "Force times time"
+    ],
+    "answer": "Distance divided by time",
+    "explanation": "Average speed is distance travelled divided by elapsed time."
+  },
+  {
+    "question": "What energy does a moving object possess?",
+    "options": [
+      "Kinetic energy",
+      "Chemical energy only",
+      "Nuclear energy only",
+      "No energy"
+    ],
+    "answer": "Kinetic energy",
+    "explanation": "Kinetic energy is associated with motion."
+  },
+  {
+    "question": "Can sound travel through an ideal vacuum?",
+    "options": [
+      "No",
+      "Yes, faster than light",
+      "Yes, only at night",
+      "Yes, at any speed"
+    ],
+    "answer": "No",
+    "explanation": "Sound needs a material medium."
+  },
+  {
+    "question": "Which unit measures electric current?",
+    "options": [
+      "Ampere",
+      "Volt",
+      "Ohm",
+      "Metre"
+    ],
+    "answer": "Ampere",
+    "explanation": "Electric current is measured in amperes."
+  },
+  {
+    "question": "What is the bending of light at a boundary between media called?",
+    "options": [
+      "Refraction",
+      "Evaporation",
+      "Condensation",
+      "Magnetisation"
+    ],
+    "answer": "Refraction",
+    "explanation": "Light can change direction when its speed changes."
+  },
+  {
+    "question": "Which quantity is measured in joules?",
+    "options": [
+      "Energy",
+      "Temperature",
+      "Mass",
+      "Length"
+    ],
+    "answer": "Energy",
+    "explanation": "The joule is the SI unit of energy."
+  }
+]

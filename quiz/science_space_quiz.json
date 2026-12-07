@@ -1,0 +1,57 @@
+[
+  {
+    "question": "Which planet has the most prominent ring system?",
+    "options": [
+      "Saturn",
+      "Mercury",
+      "Venus",
+      "Mars"
+    ],
+    "answer": "Saturn",
+    "explanation": "Saturn is famous for its icy rings."
+  },
+  {
+    "question": "What is our galaxy called?",
+    "options": [
+      "Milky Way",
+      "Andromeda",
+      "Whirlpool",
+      "Sombrero"
+    ],
+    "answer": "Milky Way",
+    "explanation": "Our Solar System lies in the Milky Way."
+  },
+  {
+    "question": "A light-year measures what?",
+    "options": [
+      "Distance",
+      "Time",
+      "Mass",
+      "Temperature"
+    ],
+    "answer": "Distance",
+    "explanation": "It is the distance light travels in one year."
+  },
+  {
+    "question": "What causes Earth's seasons?",
+    "options": [
+      "Axial tilt as Earth orbits the Sun",
+      "Changes in the Moon's colour",
+      "Earth stopping its rotation",
+      "Clouds alone"
+    ],
+    "answer": "Axial tilt as Earth orbits the Sun",
+    "explanation": "Axial tilt changes sunlight angle and day length."
+  },
+  {
+    "question": "What causes a solar eclipse?",
+    "options": [
+      "The Moon passes between Earth and the Sun",
+      "Earth blocks all stars",
+      "Mars passes behind Jupiter",
+      "The Sun stops shining"
+    ],
+    "answer": "The Moon passes between Earth and the Sun",
+    "explanation": "The Moon blocks part or all of the Sun from view."
+  }
+]
