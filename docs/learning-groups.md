@@ -1,4 +1,4 @@
-# Nur Quiz learning groups (v1)
+# NoorVerse learning groups (v1)
 
 The 350 active question records carry `learningGroup`, `difficulty`, and `classification: provisional-v1`. Original question, options, answer and explanation fields are retained. Legacy duplicate GK banks remain unchanged and are not used by the current catalog.
 

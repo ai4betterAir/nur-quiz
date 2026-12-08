@@ -1,0 +1,8 @@
+/* Keep the original emblem pixels; render the new name as accessible HTML. */
+.nur-brand,.brand{display:inline-flex;align-items:center;gap:8px;flex-shrink:0;white-space:nowrap;text-decoration:none}
+.noorverse-emblem{display:block;flex:0 0 72px;width:72px;height:57px;overflow:hidden;position:relative}
+.noorverse-emblem img{display:block!important;width:264px!important;max-width:none!important;height:57px!important;object-fit:fill!important;margin:0!important;padding:0!important}
+.noorverse-emblem img.noorverse-fallback{width:261.25px!important;height:57px!important}
+.noorverse-wordmark{display:inline-flex;align-items:baseline;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(27px,3vw,39px);letter-spacing:-.045em;line-height:1.05}
+.noorverse-wordmark>span:first-child{color:#0b503c}.noorverse-wordmark>span:last-child{color:#c38e0b}
+@media(max-width:700px){.nur-brand,.brand{gap:6px}.noorverse-emblem{width:54px;flex-basis:54px;height:43px}.noorverse-emblem img{width:199px!important;height:43px!important}.noorverse-emblem img.noorverse-fallback{width:197.08px!important;height:43px!important}.noorverse-wordmark{font-size:29px}}

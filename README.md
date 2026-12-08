@@ -1,5 +1,7 @@
-# Nur quiz banks
+# NoorVerse — A Universe of Knowledge
 
-JSON multiple-choice sets for prophets, seerah, companions, and campaigns.
+An educational platform for General Knowledge, Science and Islamic Studies. Current features include age-group and difficulty-based quizzes, explanations, tests and local progress tracking. Future learning resources may include lessons and videos.
 
-Each item: `question`, `options`, `answer`, `explanation`.
+Question banks are stored in `quiz/` as JSON. Each item includes `question`, `options`, `answer`, `explanation` and, for active banks, learning-group and difficulty metadata.
+
+The original `nur-quiz` repository path, existing artwork and browser storage keys remain unchanged for compatibility.
