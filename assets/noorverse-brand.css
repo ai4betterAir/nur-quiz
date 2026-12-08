@@ -1,8 +1,6 @@
-/* Keep the original emblem pixels; render the new name as accessible HTML. */
-.nur-brand,.brand{display:inline-flex;align-items:center;gap:8px;flex-shrink:0;white-space:nowrap;text-decoration:none}
-.noorverse-emblem{display:block;flex:0 0 72px;width:72px;height:57px;overflow:hidden;position:relative}
-.noorverse-emblem img{display:block!important;width:264px!important;max-width:none!important;height:57px!important;object-fit:fill!important;margin:0!important;padding:0!important}
-.noorverse-emblem img.noorverse-fallback{width:261.25px!important;height:57px!important}
-.noorverse-wordmark{display:inline-flex;align-items:baseline;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(27px,3vw,39px);letter-spacing:-.045em;line-height:1.05}
-.noorverse-wordmark>span:first-child{color:#0b503c}.noorverse-wordmark>span:last-child{color:#c38e0b}
-@media(max-width:700px){.nur-brand,.brand{gap:6px}.noorverse-emblem{width:54px;flex-basis:54px;height:43px}.noorverse-emblem img{width:199px!important;height:43px!important}.noorverse-emblem img.noorverse-fallback{width:197.08px!important;height:43px!important}.noorverse-wordmark{font-size:29px}}
+/* Approved NoorVerse golden-orbit logo. Original artwork retained in a horizontal header composition. */
+.nur-brand,.brand{display:inline-flex;align-items:center;flex-shrink:0;text-decoration:none}
+img.noorverse-logo{display:block;width:clamp(195px,23vw,278px);height:auto;max-width:100%;object-fit:contain;aspect-ratio:500/102}
+.noorverse-footer-logo{display:inline-flex;align-items:center;flex-shrink:0}.noorverse-footer-logo img{display:block;width:155px;height:auto;border-radius:3px}
+.noorverse-credits-header{max-width:1330px;margin:auto;padding:12px 24px;background:#fff}.noorverse-credits-header a{display:inline-block}
+@media(max-width:700px){img.noorverse-logo{width:215px;max-width:100%}.noorverse-footer-logo img{width:145px}.noorverse-credits-header{padding:10px 16px}}
