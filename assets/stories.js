@@ -62,5 +62,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "bankId": "prophet_salih",
     "questionCount": 8
+  },
+  {
+    "id": "ibrahim_idols_and_fire",
+    "title": "Ibrāhīm: The Idols, the Fire and the Clear Argument",
+    "subtitle": "Respectful counsel, fearless reasoning and trust in Allah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "bankId": "ibrahim_idols_fire",
+    "questionCount": 10
   }
 ];
