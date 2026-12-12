@@ -44,5 +44,23 @@ const STORIES = [
     "topicId": "islam_prophets",
     "bankId": "prophet_nuh",
     "questionCount": 10
+  },
+  {
+    "id": "prophet_hud",
+    "title": "Prophet Hūd and the People of ʿĀd",
+    "subtitle": "Strength, arrogance and trust in Allah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "bankId": "prophet_hud",
+    "questionCount": 8
+  },
+  {
+    "id": "prophet_salih",
+    "title": "Prophet Ṣāliḥ and the She-Camel",
+    "subtitle": "A clear sign, a covenant broken and a warning fulfilled",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "bankId": "prophet_salih",
+    "questionCount": 8
   }
 ];
