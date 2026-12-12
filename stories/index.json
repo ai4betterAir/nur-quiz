@@ -18,5 +18,35 @@
     "quizBank": "adam_story",
     "questionCount": 9,
     "status": "reviewed-draft-v1"
+  },
+  {
+    "id": "qabil_and_habil",
+    "title": "The Two Sons of Adam",
+    "subtitle": "Sacrifice, restraint, murder and remorse",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "qabil_habil",
+    "questionCount": 6,
+    "status": "reviewed-draft-v1"
+  },
+  {
+    "id": "prophet_idris",
+    "title": "Prophet Idrīs",
+    "subtitle": "A truthful prophet raised to a high station",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "prophet_idris",
+    "questionCount": 5,
+    "status": "reviewed-draft-v1"
+  },
+  {
+    "id": "prophet_nuh",
+    "title": "Prophet Nūḥ: The Call and the Ark",
+    "subtitle": "Patient invitation, rejection, rescue and gratitude",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "prophet_nuh",
+    "questionCount": 10,
+    "status": "reviewed-draft-v1"
   }
 ]
