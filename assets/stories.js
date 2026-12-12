@@ -107,5 +107,23 @@ const STORIES = [
     "topicId": "islam_prophets",
     "bankId": "glad_tidings_ishaq",
     "questionCount": 6
+  },
+  {
+    "id": "prophet_lut",
+    "title": "Prophet Lūṭ and His People",
+    "subtitle": "Warning, protection of guests and rescue by night",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "bankId": "prophet_lut",
+    "questionCount": 8
+  },
+  {
+    "id": "prophet_shuayb",
+    "title": "Prophet Shuʿayb and Honest Dealings",
+    "subtitle": "Worship, fair trade, reform and trust",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "bankId": "prophet_shuayb",
+    "questionCount": 8
   }
 ];
