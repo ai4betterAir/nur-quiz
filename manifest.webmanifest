@@ -1,0 +1,17 @@
+{
+  "name": "NoorVerse — A Universe of Knowledge",
+  "short_name": "NoorVerse",
+  "description": "Educational quizzes in General Knowledge, Science and Islamic Studies.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#075441",
+  "icons": [
+    {
+      "src": "assets/noorverse-favicon.webp",
+      "sizes": "64x64",
+      "type": "image/webp"
+    }
+  ]
+}
