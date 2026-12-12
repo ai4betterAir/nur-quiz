@@ -125,5 +125,23 @@ const STORIES = [
     "topicId": "islam_prophets",
     "bankId": "prophet_shuayb",
     "questionCount": 8
+  },
+  {
+    "id": "prophet_ismaeel",
+    "title": "Prophet Ismāʿīl: True to His Promise",
+    "subtitle": "Patience, prayer and care for his household",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 7,
+    "bankId": "prophet_ismaeel"
+  },
+  {
+    "id": "prophet_ishaq_legacy",
+    "title": "Prophet Isḥāq: Blessing and Legacy",
+    "subtitle": "A righteous prophet in Ibrāhīm’s family",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "prophet_ishaq_legacy"
   }
 ];
