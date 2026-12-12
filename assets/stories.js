@@ -161,5 +161,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "yusuf_trial_prison"
+  },
+  {
+    "id": "yusuf_king_dream_and_storehouses",
+    "title": "Yūsuf: The King’s Dream and the Storehouses",
+    "subtitle": "Knowledge, public planning and vindication before authority",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "yusuf_king_storehouses"
   }
 ];
