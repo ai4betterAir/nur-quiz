@@ -89,5 +89,23 @@ const STORIES = [
     "topicId": "islam_prophets",
     "bankId": "building_kaaba",
     "questionCount": 8
+  },
+  {
+    "id": "ibrahim_sacrifice",
+    "title": "Ibrāhīm and the Sacrificial Test",
+    "subtitle": "Submission, patience and a great ransom",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "bankId": "ibrahim_sacrifice",
+    "questionCount": 8
+  },
+  {
+    "id": "glad_tidings_ishaq",
+    "title": "The Glad Tidings of Isḥāq",
+    "subtitle": "Honoured guests and a promise beyond expectation",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "bankId": "glad_tidings_ishaq",
+    "questionCount": 6
   }
 ];
