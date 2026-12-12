@@ -1,0 +1,86 @@
+{
+  "id": "year_of_elephant",
+  "title": "The People of the Elephant",
+  "subtitle": "Sūrah al-Fīl and the traditional historical setting",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "year_of_elephant",
+  "status": "reviewed-draft-v1",
+  "editorialNote": "This unit separates the words of the Qur’an from details supplied by later tafsīr and sīrah reports. It does not present later narrative details as though they occur in Sūrah al-Fīl itself.",
+  "summary": "Sūrah al-Fīl recalls how Allah defeated the plan of the People of the Elephant. The sūrah says that birds came in flocks, struck them with stones of baked clay, and left them like eaten straw. It does not name the army’s commander or state its destination. Classical Muslim accounts identify the commander as Abraha and describe the target as the Kaʿbah; those details are presented here as the traditional setting.",
+  "sections": [
+    {
+      "heading": "What the Qur’an states",
+      "certainty": "quran",
+      "label": "Direct Qur’anic account",
+      "paragraphs": [
+        "Sūrah al-Fīl asks the listener to consider how Allah dealt with the People of the Elephant and how He caused their plan to fail.",
+        "It says that Allah sent birds in flocks against them. The birds struck them with stones of baked clay, and the people were left like eaten straw. These are the central facts stated in verses 1–5."
+      ],
+      "sourceIds": ["quran-105"]
+    },
+    {
+      "heading": "The traditional historical setting",
+      "certainty": "tradition",
+      "label": "Classical tafsīr and sīrah report",
+      "paragraphs": [
+        "In the classical account reproduced in Tafsīr Ibn Kathīr, the army came from Yemen under a commander named Abraha al-Ashram and intended to destroy the Kaʿbah. The account connects this expedition with the People of the Elephant mentioned in the sūrah.",
+        "The names Abraha and Kaʿbah do not occur in Sūrah al-Fīl. They belong to the traditional explanatory account, so NoorVerse labels them separately rather than blending them into the Qur’anic wording."
+      ],
+      "sourceIds": ["ibn-kathir-juz-amma"]
+    },
+    {
+      "heading": "Why it is called the Year of the Elephant",
+      "certainty": "tradition",
+      "label": "Traditional chronology",
+      "paragraphs": [
+        "Muslim historical writing refers to the event as the Year of the Elephant. Ibn Kathīr’s biography records that the descendants of Ismāʿīl used the Elephant event as a point from which to date events before the Hijrah calendar was adopted.",
+        "This unit does not assign a modern calendar year. Historical estimates differ, and the Qur’an itself gives no date."
+      ],
+      "sourceIds": ["ibn-kathir-life-vol2"]
+    },
+    {
+      "heading": "A careful reading",
+      "certainty": "editorial",
+      "label": "NoorVerse study note",
+      "paragraphs": [
+        "The Arabic expression ṭayran abābīl describes birds coming in groups or flocks. In this context, Abābīl should not be treated as the personal name of one bird.",
+        "The main lesson emphasized by the sūrah is that the attackers’ plan failed by Allah’s power. Details beyond the five verses should always be tied to their reported source."
+      ],
+      "sourceIds": ["quran-105", "ibn-kathir-juz-amma"]
+    }
+  ],
+  "keyPoints": [
+    "Sūrah al-Fīl is chapter 105 and has five verses.",
+    "The Qur’an calls the attackers the People of the Elephant.",
+    "Their plan was made to fail.",
+    "Birds came in flocks and struck them with stones of baked clay.",
+    "Abraha and the intended attack on the Kaʿbah come from the traditional explanatory account, not from names stated in the sūrah."
+  ],
+  "sources": [
+    {
+      "id": "quran-105",
+      "kind": "primary",
+      "title": "The Qur’an, Sūrah al-Fīl (105:1–5)",
+      "locator": "verses 1–5",
+      "url": "https://quran.com/105",
+      "usage": "Primary source for every fact labelled as the direct Qur’anic account."
+    },
+    {
+      "id": "ibn-kathir-juz-amma",
+      "kind": "external",
+      "title": "Tafsīr Ibn Kathīr, Juzʾ ʿAmma, commentary on Sūrah al-Fīl",
+      "locator": "Sūrah 105 commentary, PDF pages 227–234",
+      "url": "https://www.islamland.com/uploads/books/en_tafseer_ibn_katheer_part_30_juz_amma.pdf#page=227",
+      "usage": "External reference used for the traditional identification of Abraha, Yemen and the intended attack on the Kaʿbah. This book was not present in the supplied PDF folder."
+    },
+    {
+      "id": "ibn-kathir-life-vol2",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, Volume II",
+      "locator": "printed page 190; PDF page 214",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "usage": "Supplied local book used only for the note that the Elephant event served as a traditional dating point."
+    }
+  ]
+}

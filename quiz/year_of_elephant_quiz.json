@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which chapter of the Qur’an is Sūrah al-Fīl?",
+    "options": ["105", "95", "100", "112"],
+    "answer": "105",
+    "explanation": "Sūrah al-Fīl is chapter 105 of the Qur’an and contains five verses.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "year_of_elephant",
+    "sourceIds": ["quran-105"]
+  },
+  {
+    "question": "What does Sūrah al-Fīl call the group whose plan was defeated?",
+    "options": ["The People of the Elephant", "The People of the Cave", "The People of the Trench", "The People of the Garden"],
+    "answer": "The People of the Elephant",
+    "explanation": "Verse 1 calls them the People, or Companions, of the Elephant.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "year_of_elephant",
+    "sourceIds": ["quran-105"]
+  },
+  {
+    "question": "According to Sūrah al-Fīl 105:2, what happened to the attackers’ plan?",
+    "options": ["It was made to fail", "It succeeded immediately", "It was delayed for one year", "It was accepted by Quraysh"],
+    "answer": "It was made to fail",
+    "explanation": "Verse 2 says that Allah made their plan go astray or fail.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "year_of_elephant",
+    "sourceIds": ["quran-105"]
+  },
+  {
+    "question": "What did Allah send against the People of the Elephant?",
+    "options": ["Birds in flocks", "A human army", "A flood from the sea", "A sandstorm"],
+    "answer": "Birds in flocks",
+    "explanation": "Verse 3 says that Allah sent birds in flocks against them.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "year_of_elephant",
+    "sourceIds": ["quran-105"]
+  },
+  {
+    "question": "What struck the People of the Elephant according to Sūrah al-Fīl 105:4?",
+    "options": ["Stones of baked clay", "Arrows", "Hailstones", "Burning wood"],
+    "answer": "Stones of baked clay",
+    "explanation": "Verse 4 describes the birds striking them with stones of baked clay.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "year_of_elephant",
+    "sourceIds": ["quran-105"]
+  },
+  {
+    "question": "What comparison appears at the end of Sūrah al-Fīl?",
+    "options": ["They became like eaten straw", "They became like a calm sea", "They became like a tall mountain", "They became like polished stone"],
+    "answer": "They became like eaten straw",
+    "explanation": "Verse 5 says they were made like eaten straw, completing the description of their defeat.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "year_of_elephant",
+    "sourceIds": ["quran-105"]
+  },
+  {
+    "question": "Who is identified as the army’s commander in the traditional account presented by Ibn Kathīr?",
+    "options": ["Abraha", "Abū Lahab", "Qārūn", "Jālūt"],
+    "answer": "Abraha",
+    "explanation": "Tafsīr Ibn Kathīr identifies Abraha al-Ashram as the commander. Sūrah al-Fīl itself does not name him.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "year_of_elephant",
+    "sourceIds": ["ibn-kathir-juz-amma"]
+  },
+  {
+    "question": "Which detail belongs to the traditional explanation rather than being named in Sūrah al-Fīl itself?",
+    "options": ["The commander was Abraha", "The attackers had an elephant", "Birds came in flocks", "The attackers’ plan failed"],
+    "answer": "The commander was Abraha",
+    "explanation": "The sūrah mentions the People of the Elephant, the failed plan, the birds and the stones. The name Abraha comes from the traditional tafsīr and sīrah account.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "year_of_elephant",
+    "sourceIds": ["quran-105", "ibn-kathir-juz-amma"]
+  }
+]
