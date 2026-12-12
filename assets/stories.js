@@ -143,5 +143,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 6,
     "bankId": "prophet_ishaq_legacy"
+  },
+  {
+    "id": "yusuf_dream_and_well",
+    "title": "Yūsuf: The Dream, the Well and Egypt",
+    "subtitle": "Envy, beautiful patience and Allah’s hidden plan",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "yusuf_dream_well"
   }
 ];
