@@ -179,5 +179,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "yusuf_brothers_return"
+  },
+  {
+    "id": "yusuf_forgiveness_and_reunion",
+    "title": "Yūsuf: Forgiveness and Reunion",
+    "subtitle": "No reproach, restored sight and a dream fulfilled",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "yusuf_forgiveness_reunion"
   }
 ];
