@@ -152,5 +152,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "yusuf_dream_well"
+  },
+  {
+    "id": "yusuf_trial_and_prison",
+    "title": "Yūsuf: Integrity, Evidence and Prison",
+    "subtitle": "Seeking Allah’s protection and calling to truth under pressure",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "yusuf_trial_prison"
   }
 ];
