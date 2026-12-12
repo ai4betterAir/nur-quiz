@@ -71,5 +71,23 @@ const STORIES = [
     "topicId": "islam_prophets",
     "bankId": "ibrahim_idols_fire",
     "questionCount": 10
+  },
+  {
+    "id": "hajar_and_zamzam",
+    "title": "Hājar, Ismāʿīl and Zamzam",
+    "subtitle": "Trust in Allah in the uncultivated valley",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "bankId": "hajar_zamzam",
+    "questionCount": 8
+  },
+  {
+    "id": "building_the_kaaba",
+    "title": "Ibrāhīm and Ismāʿīl Build the Kaʿbah",
+    "subtitle": "Service, prayer and an appeal for acceptance",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "bankId": "building_kaaba",
+    "questionCount": 8
   }
 ];
