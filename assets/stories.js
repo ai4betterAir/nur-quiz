@@ -170,5 +170,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "yusuf_king_storehouses"
+  },
+  {
+    "id": "yusuf_brothers_return",
+    "title": "Yūsuf and His Brothers’ Return",
+    "subtitle": "Famine, careful trust and hope in Allah’s mercy",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "yusuf_brothers_return"
   }
 ];
