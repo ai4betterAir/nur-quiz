@@ -1,6 +1,6 @@
 # NoorVerse learning groups (v1)
 
-The 350 active question records carry `learningGroup`, `difficulty`, and `classification: provisional-v1`. Original question, options, answer and explanation fields are retained. Legacy duplicate GK banks remain unchanged and are not used by the current catalog.
+The 325 active question records carry `learningGroup`, `difficulty`, and `classification: provisional-v1`. Original question, options, answer and explanation fields are retained. Legacy duplicate GK banks remain unchanged and are not used by the current catalog.
 
 Recommended groups: little (5–7), junior (8–10), young (11–13), senior (14–17), open (18+). All groups is an unrestricted selection, distinct from Open Challenge. Difficulty is a provisional editorial estimate relative to the assigned group, not empirically calibrated. No exact birth date is required. Do not infer a learner's age from their selected level.
 

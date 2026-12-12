@@ -1,6 +1,6 @@
 [
   {
-    "question": "What was the first thing Allah created according to some narrations in the book?",
+    "question": "According to some narrations, what was the first thing Allah created?",
     "options": [
       "The Pen",
       "The Throne",
@@ -39,20 +39,6 @@
     "explanation": "Jinn created from a smokeless flame of fire.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
-  },
-  {
-    "question": "Who was the first human and prophet?",
-    "options": [
-      "Adam",
-      "Nuh",
-      "Idris",
-      "Ibrahim"
-    ],
-    "answer": "Adam",
-    "explanation": "Adam (peace be upon him) was the first man and first prophet.",
-    "learningGroup": "little",
-    "difficulty": "easy",
     "classification": "provisional-v1"
   },
   {
@@ -198,13 +184,13 @@
   {
     "question": "What was the punishment of Thamud?",
     "options": [
-      "A blast/scream",
+      "A mighty blast",
       "Wind",
       "Flood",
       "Stones"
     ],
-    "answer": "A blast/scream",
-    "explanation": "A terrible cry or earthquake destroyed them.",
+    "answer": "A mighty blast",
+    "explanation": "The Qur'an says a mighty blast seized them (11:67) and also describes an earthquake (7:78).",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "provisional-v1"
@@ -308,7 +294,7 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "Who was substituted for the sacrifice?",
+    "question": "What did Allah send to be sacrificed in place of Ibrahim's son?",
     "options": [
       "A ram",
       "A camel",
@@ -316,7 +302,7 @@
       "Nothing"
     ],
     "answer": "A ram",
-    "explanation": "A ram from Paradise was sent as ransom.",
+    "explanation": "A ram was sacrificed in his place as a great ransom (Qur'an 37:107).",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "provisional-v1"
@@ -420,20 +406,6 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "Who bought Yusuf in Egypt?",
-    "options": [
-      "Al-Aziz",
-      "Firawn",
-      "A merchant",
-      "Potiphar"
-    ],
-    "answer": "Al-Aziz",
-    "explanation": "The Aziz of Egypt purchased him.",
-    "learningGroup": "young",
-    "difficulty": "medium",
-    "classification": "provisional-v1"
-  },
-  {
     "question": "What did Yusuf interpret in prison?",
     "options": [
       "Dreams of two prisoners",
@@ -448,34 +420,6 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "What was the king's dream that Yusuf interpreted?",
-    "options": [
-      "7 fat cows and 7 lean",
-      "11 stars",
-      "Sun and moon",
-      "Birds"
-    ],
-    "answer": "7 fat cows and 7 lean",
-    "explanation": "Seven years of plenty followed by seven of famine.",
-    "learningGroup": "young",
-    "difficulty": "medium",
-    "classification": "provisional-v1"
-  },
-  {
-    "question": "Who was known for extreme patience in illness and loss?",
-    "options": [
-      "Ayyub",
-      "Yaqub",
-      "Yunus",
-      "Yusuf"
-    ],
-    "answer": "Ayyub",
-    "explanation": "Ayyub lost family, wealth, and health but remained patient.",
-    "learningGroup": "junior",
-    "difficulty": "easy",
-    "classification": "provisional-v1"
-  },
-  {
     "question": "How long was Ayyub ill according to some reports?",
     "options": [
       "18 years",
@@ -487,20 +431,6 @@
     "explanation": "Various reports exist; 18 is commonly mentioned.",
     "learningGroup": "open",
     "difficulty": "medium",
-    "classification": "provisional-v1"
-  },
-  {
-    "question": "Which prophet was swallowed by a fish?",
-    "options": [
-      "Yunus",
-      "Nuh",
-      "Musa",
-      "Isa"
-    ],
-    "answer": "Yunus",
-    "explanation": "Yunus left his people and was swallowed by a great fish.",
-    "learningGroup": "little",
-    "difficulty": "hard",
     "classification": "provisional-v1"
   },
   {
@@ -546,44 +476,16 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "On which day was Adam created?",
-    "options": [
-      "Friday",
-      "Saturday",
-      "Sunday",
-      "Monday"
-    ],
-    "answer": "Friday",
-    "explanation": "Adam was created on Friday.",
-    "learningGroup": "young",
-    "difficulty": "medium",
-    "classification": "provisional-v1"
-  },
-  {
-    "question": "Where did Iblis refuse to prostrate?",
+    "question": "To whom did Iblis refuse to prostrate?",
     "options": [
       "To Adam",
       "To the Throne",
-      "To angels",
-      "Nowhere"
+      "To the angels",
+      "To no one"
     ],
     "answer": "To Adam",
     "explanation": "Iblis refused Allah's command to prostrate to Adam.",
     "learningGroup": "young",
-    "difficulty": "medium",
-    "classification": "provisional-v1"
-  },
-  {
-    "question": "What was Iblis originally?",
-    "options": [
-      "A jinn",
-      "An angel",
-      "A human",
-      "Unknown"
-    ],
-    "answer": "A jinn",
-    "explanation": "Iblis was from the jinn, not an angel.",
-    "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "provisional-v1"
   },
@@ -672,20 +574,6 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "What did Adam learn from Allah?",
-    "options": [
-      "The names of all things",
-      "How to farm",
-      "Writing",
-      "Medicine"
-    ],
-    "answer": "The names of all things",
-    "explanation": "Allah taught Adam the names.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "provisional-v1"
-  },
-  {
     "question": "Where did Adam and Hawwa live first?",
     "options": [
       "Paradise",
@@ -696,19 +584,19 @@
     "answer": "Paradise",
     "explanation": "They were placed in Jannah then sent to Earth.",
     "learningGroup": "little",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "classification": "provisional-v1"
   },
   {
-    "question": "What tree were they forbidden to approach?",
+    "question": "Which tree were Adam and Hawwa forbidden to approach?",
     "options": [
-      "The tree of eternity",
-      "Olive tree",
-      "Date palm",
-      "Not specified exactly"
+      "The Qur'an does not name it",
+      "An olive tree",
+      "A date palm",
+      "A fig tree"
     ],
-    "answer": "The tree of eternity",
-    "explanation": "They were told not to approach that tree.",
+    "answer": "The Qur'an does not name it",
+    "explanation": "The Qur'an does not say which tree it was. Shaytan falsely called it 'the tree of eternity' to tempt them (Qur'an 20:120).",
     "learningGroup": "open",
     "difficulty": "medium",
     "classification": "provisional-v1"
@@ -718,7 +606,7 @@
     "options": [
       "Iblis",
       "An angel",
-      "A jinn other",
+      "Another jinn",
       "Hawwa herself"
     ],
     "answer": "Iblis",
@@ -753,20 +641,6 @@
     "explanation": "The Ancient House built by Ibrahim and Ismail, first for mankind.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
-  },
-  {
-    "question": "Who helped Ibrahim build the Kaaba?",
-    "options": [
-      "Ismail",
-      "Ishaq",
-      "Lut",
-      "Angels only"
-    ],
-    "answer": "Ismail",
-    "explanation": "Father and son raised the foundations.",
-    "learningGroup": "junior",
-    "difficulty": "easy",
     "classification": "provisional-v1"
   },
   {
@@ -854,15 +728,15 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "Who was turned into a pillar of salt in some accounts?",
+    "question": "What happened to the wife of Prophet Lut?",
     "options": [
-      "Lut's wife",
-      "Lut's daughter",
-      "A townsman",
-      "No one"
+      "She was destroyed with those who stayed behind",
+      "She was saved with Lut",
+      "She became a prophet",
+      "She moved to Egypt"
     ],
-    "answer": "Lut's wife",
-    "explanation": "She looked back.",
+    "answer": "She was destroyed with those who stayed behind",
+    "explanation": "The Qur'an says she was among those who remained behind and were destroyed (7:83). The 'pillar of salt' story comes from the Bible, not the Qur'an.",
     "learningGroup": "open",
     "difficulty": "hard",
     "classification": "provisional-v1"
@@ -882,20 +756,6 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "Yusuf's dream included how many stars?",
-    "options": [
-      "Eleven",
-      "Seven",
-      "Twelve",
-      "Nine"
-    ],
-    "answer": "Eleven",
-    "explanation": "Eleven stars, sun and moon prostrating.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "provisional-v1"
-  },
-  {
     "question": "Who put Yusuf in the well?",
     "options": [
       "His brothers",
@@ -910,29 +770,15 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "What lie did the brothers tell Yaqub?",
+    "question": "Why did Yaqub's eyes turn white?",
     "options": [
-      "A wolf ate Yusuf",
-      "He drowned",
-      "He ran away",
-      "He was stolen"
-    ],
-    "answer": "A wolf ate Yusuf",
-    "explanation": "They stained the shirt with fake blood.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "provisional-v1"
-  },
-  {
-    "question": "Yaqub's eyes became white from?",
-    "options": [
-      "Grief",
+      "Grief over Yusuf",
       "Old age only",
-      "Disease",
+      "A disease",
       "Sand"
     ],
-    "answer": "Grief",
-    "explanation": "From weeping over Yusuf.",
+    "answer": "Grief over Yusuf",
+    "explanation": "He wept in grief for Yusuf until his eyes turned white (Qur'an 12:84).",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "provisional-v1"
@@ -952,7 +798,7 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "Ayyub was from the descendants of?",
+    "question": "According to reports, Ayyub was descended from which prophet?",
     "options": [
       "Ishaq",
       "Ismail",
@@ -966,16 +812,16 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "What did Ayyub's wife suggest at one point?",
+    "question": "How does the Qur'an describe Prophet Ayyub in Surah Sad?",
     "options": [
-      "To curse Allah or give up",
-      "To leave him",
-      "To find a doctor",
-      "Nothing"
+      "Patient, an excellent servant who often turned to Allah",
+      "Impatient and angry",
+      "A powerful king",
+      "A great sailor"
     ],
-    "answer": "To curse Allah or give up",
-    "explanation": "He refused and remained patient.",
-    "learningGroup": "open",
+    "answer": "Patient, an excellent servant who often turned to Allah",
+    "explanation": "Allah says: 'Indeed, We found him patient, an excellent servant. Indeed, he often turned back to Allah' (Qur'an 38:44).",
+    "learningGroup": "young",
     "difficulty": "medium",
     "classification": "provisional-v1"
   },

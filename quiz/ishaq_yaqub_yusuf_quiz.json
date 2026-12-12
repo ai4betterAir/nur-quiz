@@ -1,20 +1,20 @@
 [
   {
-    "question": "Ishaq was the son of Ibrahim and?",
+    "question": "Who was the mother of Prophet Ishaq?",
     "options": [
       "Sarah",
       "Hajar",
-      "Both",
+      "Maryam",
       "Rifqa"
     ],
     "answer": "Sarah",
-    "explanation": "Glad tidings of Ishaq given to Ibrahim and Sarah in old age.",
+    "explanation": "Angels gave Ibrahim and Sarah the glad tidings of Ishaq in their old age (Qur'an 11:71).",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "provisional-v1"
   },
   {
-    "question": "Ishaq's twin sons were?",
+    "question": "According to reports, who were the twin sons of Ishaq?",
     "options": [
       "Esau (Al-Ees) and Yaqub",
       "Yusuf and Binyamin",
@@ -28,7 +28,7 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "The hadith calls Yusuf?",
+    "question": "What does a hadith call Prophet Yusuf?",
     "options": [
       "The noble, son of the noble, son of the noble, son of the noble",
       "King of Egypt only",
@@ -36,13 +36,13 @@
       "Khalilullah"
     ],
     "answer": "The noble, son of the noble, son of the noble, son of the noble",
-    "explanation": "Yusuf son of Yaqub son of Ishaq son of Ibrahim.",
+    "explanation": "'The noble, son of the noble, son of the noble, son of the noble: Yusuf son of Yaqub son of Ishaq son of Ibrahim' (Sahih al-Bukhari).",
     "learningGroup": "senior",
     "difficulty": "hard",
     "classification": "provisional-v1"
   },
   {
-    "question": "Yusuf's dream: how many stars plus sun and moon?",
+    "question": "In Yusuf's dream, how many stars bowed to him along with the sun and the moon?",
     "options": [
       "Eleven stars",
       "Seven stars",
@@ -50,21 +50,21 @@
       "Nine stars"
     ],
     "answer": "Eleven stars",
-    "explanation": "Eleven brothers, sun and moon = parents.",
+    "explanation": "Eleven stars, the sun and the moon (Qur'an 12:4). Scholars explain them as his eleven brothers and his parents.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "provisional-v1"
   },
   {
-    "question": "Why did Yaqub tell Yusuf not to tell the dream?",
+    "question": "Why did Yaqub tell Yusuf not to tell his brothers about the dream?",
     "options": [
-      "Fear of brothers' envy and a plot",
-      "It was false",
-      "Angels forbade it",
-      "He forgot"
+      "He feared they would be envious and plot against him",
+      "The dream was false",
+      "The angels forbade it",
+      "He forgot about it"
     ],
-    "answer": "Fear of brothers' envy and a plot",
-    "explanation": "Satan is an open enemy.",
+    "answer": "He feared they would be envious and plot against him",
+    "explanation": "Yaqub warned that Shaytan is a clear enemy to people (Qur'an 12:5).",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "provisional-v1"
@@ -72,19 +72,19 @@
   {
     "question": "Who suggested throwing Yusuf in the well instead of killing him?",
     "options": [
-      "One of the brothers (Rubil / Yahudha / Shamun — reports differ)",
+      "One of his brothers",
       "Yaqub",
       "A stranger",
       "Binyamin"
     ],
-    "answer": "One of the brothers (Rubil / Yahudha / Shamun — reports differ)",
-    "explanation": "So a caravan would pick him up.",
+    "answer": "One of his brothers",
+    "explanation": "The Qur'an says 'one of them' suggested the well instead of killing him (12:10). Reports differ on which brother it was.",
     "learningGroup": "senior",
     "difficulty": "hard",
     "classification": "provisional-v1"
   },
   {
-    "question": "What lie did they tell Yaqub?",
+    "question": "What lie did Yusuf's brothers tell their father?",
     "options": [
       "A wolf ate Yusuf",
       "He drowned",
@@ -92,21 +92,21 @@
       "He ran away"
     ],
     "answer": "A wolf ate Yusuf",
-    "explanation": "Shirt stained with false blood; they forgot to tear it.",
+    "explanation": "They brought his shirt stained with false blood (Qur'an 12:18).",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "provisional-v1"
   },
   {
-    "question": "Yaqub's response?",
+    "question": "How did Yaqub respond to his sons' story?",
     "options": [
-      "Patience is most fitting; Allah's help is sought",
+      "He said patience is most fitting and sought Allah's help",
       "He believed them at once",
       "He cursed them",
       "He went to search immediately"
     ],
-    "answer": "Patience is most fitting; Allah's help is sought",
-    "explanation": "He knew they invented a tale.",
+    "answer": "He said patience is most fitting and sought Allah's help",
+    "explanation": "He said, 'Patience is most fitting, and Allah's help is sought' (Qur'an 12:18).",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "provisional-v1"
@@ -114,13 +114,13 @@
   {
     "question": "Who bought Yusuf in Egypt?",
     "options": [
-      "Al-Aziz (minister of treasury)",
+      "Al-Aziz, a chief official of Egypt",
       "The king himself",
       "A baker",
       "Firawn"
     ],
-    "answer": "Al-Aziz (minister of treasury)",
-    "explanation": "Told his wife to treat him well.",
+    "answer": "Al-Aziz, a chief official of Egypt",
+    "explanation": "The Aziz of Egypt bought him and told his wife to treat him well (Qur'an 12:21).",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "provisional-v1"
@@ -128,13 +128,13 @@
   {
     "question": "How was Yusuf's innocence proven in the house?",
     "options": [
-      "Shirt torn from the back",
-      "Shirt torn from the front",
-      "A child spoke first in all reports",
-      "No proof"
+      "His shirt was torn from the back",
+      "His shirt was torn from the front",
+      "A letter was found",
+      "There was no proof"
     ],
-    "answer": "Shirt torn from the back",
-    "explanation": "He fled; she grabbed from behind.",
+    "answer": "His shirt was torn from the back",
+    "explanation": "He was running away and she grabbed him from behind, so his shirt tore at the back (Qur'an 12:25–28).",
     "learningGroup": "young",
     "difficulty": "hard",
     "classification": "provisional-v1"
@@ -168,35 +168,35 @@
     "classification": "provisional-v1"
   },
   {
-    "question": "Prison dreams: cupbearer vs baker?",
+    "question": "How did Yusuf interpret the dreams of his two fellow prisoners?",
     "options": [
-      "Cupbearer restored; baker crucified",
-      "Both freed",
-      "Both killed",
-      "Opposite"
+      "One would serve wine to the king; the other would be crucified",
+      "Both would be freed",
+      "Both would be killed",
+      "Both would become kings"
     ],
-    "answer": "Cupbearer restored; baker crucified",
-    "explanation": "Yusuf interpreted both.",
+    "answer": "One would serve wine to the king; the other would be crucified",
+    "explanation": "Qur'an 12:41.",
     "learningGroup": "senior",
     "difficulty": "hard",
     "classification": "provisional-v1"
   },
   {
-    "question": "King's dream meaning?",
+    "question": "What did the king's dream of seven fat cows and seven lean cows mean?",
     "options": [
-      "7 years plenty then 7 years famine, then a fertile year",
-      "War",
-      "Flood",
-      "Immediate drought"
+      "Seven years of plenty, then seven years of famine",
+      "A coming war",
+      "A great flood",
+      "An immediate drought"
     ],
-    "answer": "7 years plenty then 7 years famine, then a fertile year",
-    "explanation": "Store grain in the ears.",
+    "answer": "Seven years of plenty, then seven years of famine",
+    "explanation": "Yusuf advised storing the grain in its ears. After the famine, a year of relief would come (Qur'an 12:47–49).",
     "learningGroup": "young",
     "difficulty": "hard",
     "classification": "provisional-v1"
   },
   {
-    "question": "Yusuf asked the king to appoint him over?",
+    "question": "What did Yusuf ask the king to put him in charge of?",
     "options": [
       "The storehouses of the land",
       "The army",
@@ -204,21 +204,21 @@
       "The prisons"
     ],
     "answer": "The storehouses of the land",
-    "explanation": "He said he is hafeez and aleem.",
+    "explanation": "He said, 'Appoint me over the storehouses of the land; I am a knowing guardian' (Qur'an 12:55).",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "provisional-v1"
   },
   {
-    "question": "When the brothers came for grain, Yusuf recognized them but they?",
+    "question": "When Yusuf's brothers came to Egypt for grain, what happened?",
     "options": [
-      "Did not recognize him",
-      "Knew him at once",
-      "Refused to enter",
-      "Brought Binyamin first"
+      "He recognised them, but they did not recognise him",
+      "They recognised him at once",
+      "They refused to enter",
+      "They brought Binyamin the first time"
     ],
-    "answer": "Did not recognize him",
-    "explanation": "He asked them to bring their other brother.",
+    "answer": "He recognised them, but they did not recognise him",
+    "explanation": "Qur'an 12:58. He then asked them to bring their youngest brother.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "provisional-v1"
