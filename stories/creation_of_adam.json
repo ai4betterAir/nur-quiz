@@ -1,0 +1,88 @@
+{
+  "id": "creation_of_adam",
+  "title": "The Creation of Adam and the First Test",
+  "subtitle": "Knowledge, obedience, repentance and guidance",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "adam_story",
+  "status": "reviewed-draft-v1",
+  "editorialNote": "This unit is based on the supplied local copy of Ibn Kathīr’s Early Days, pages 122–138. Direct Qur’anic statements are separated from the author’s commentary and transmitted reports. Disputed details, including the species of the forbidden tree, are not presented as facts.",
+  "summary": "Allah announced that successive generations would live on Earth, taught Adam the names, and commanded the angels to prostrate before him. Iblis refused out of pride. Adam and his wife lived in Paradise but were deceived by Satan into approaching the forbidden tree. They acknowledged their wrong, Adam received words from his Lord, and Allah accepted his repentance. Humanity’s earthly life began with a promise: those who follow Allah’s guidance need not fear or grieve.",
+  "sections": [
+    {
+      "heading": "A human being for the Earth",
+      "certainty": "quran",
+      "label": "Direct Qur’anic account",
+      "paragraphs": [
+        "Allah told the angels that He would place successive generations on Earth. The angels asked about creatures who might cause corruption and shed blood while they glorified Him. Allah answered that He knew what they did not know.",
+        "Ibn Kathīr explains that their question sought knowledge and wisdom; it was not an objection to Allah’s decision. He also notes the good that the angels did not yet know, including prophets, messengers, martyrs and righteous people among Adam’s descendants."
+      ],
+      "sourceIds": ["quran-adam-passages", "early-days-adam"]
+    },
+    {
+      "heading": "Adam is taught the names",
+      "certainty": "quran",
+      "label": "Direct Qur’anic account",
+      "paragraphs": [
+        "Allah taught Adam the names and then asked the angels to name what was shown to them. They declared that they knew only what Allah had taught them. Adam then informed them of the names.",
+        "The passage presents knowledge as an honour given to Adam and reminds the reader that all created knowledge depends on what Allah teaches."
+      ],
+      "sourceIds": ["quran-adam-passages", "early-days-adam"]
+    },
+    {
+      "heading": "Iblis refuses the command",
+      "certainty": "quran",
+      "label": "Direct Qur’anic account",
+      "paragraphs": [
+        "When Allah commanded the angels to prostrate before Adam, they obeyed, but Iblis refused. He argued that he was better because he was created from fire while Adam was created from clay.",
+        "Ibn Kathīr identifies pride, defiance and a false comparison as the heart of Iblis’s failure. Iblis then asked for respite and declared that he would try to mislead human beings, except Allah’s sincere servants."
+      ],
+      "sourceIds": ["quran-adam-passages", "early-days-adam"]
+    },
+    {
+      "heading": "The test in Paradise",
+      "certainty": "quran",
+      "label": "Direct Qur’anic account",
+      "paragraphs": [
+        "Adam and his wife were permitted to enjoy Paradise but were told not to approach one tree. The Qur’an does not identify its species, and Ibn Kathīr says that knowing it would not benefit the reader.",
+        "Satan falsely promised immortality and a kingdom that would not fade. After they ate, their nakedness became apparent and they covered themselves with leaves. They were then sent down to Earth, where human beings and Satan would be enemies."
+      ],
+      "sourceIds": ["quran-adam-passages", "early-days-adam"]
+    },
+    {
+      "heading": "Repentance and guidance",
+      "certainty": "quran",
+      "label": "Direct Qur’anic account",
+      "paragraphs": [
+        "Adam received words from his Lord, and Allah accepted his repentance. Sūrah al-Aʿrāf records Adam and his wife admitting that they had wronged themselves and asking for forgiveness and mercy.",
+        "The account closes with a continuing promise: whoever follows guidance from Allah will not go astray or fall into misery, while rejecting that guidance has consequences. The story therefore ends with repentance and direction, not with sin alone."
+      ],
+      "sourceIds": ["quran-adam-passages", "early-days-adam"]
+    }
+  ],
+  "keyPoints": [
+    "Allah told the angels that successive human generations would live on Earth.",
+    "Allah taught Adam the names, while the angels acknowledged the limits of their knowledge.",
+    "Iblis refused Allah’s command because of pride and his claim of superiority.",
+    "The Qur’an does not name the species of the forbidden tree.",
+    "Adam and his wife admitted their wrong and sought Allah’s forgiveness and mercy.",
+    "Allah accepted Adam’s repentance and promised guidance for life on Earth."
+  ],
+  "sources": [
+    {
+      "id": "quran-adam-passages",
+      "kind": "primary",
+      "title": "The Qur’an: passages concerning Adam’s creation and first test",
+      "locator": "2:30–39; 7:11–25; 15:28–44; 17:61–65; 18:50; 20:115–123; 38:71–85",
+      "usage": "Primary source passages quoted and discussed in the supplied book. No external website was used for this unit."
+    },
+    {
+      "id": "early-days-adam",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days: Stories of the Beginning of Creation and the Early Prophets",
+      "locator": "chapter ‘What Has Been Said Regarding the Creation of Adam,’ printed and PDF pages 122–138",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "usage": "Supplied local book used for the story structure, Qur’anic cross-references and clearly labelled commentary."
+    }
+  ]
+}
