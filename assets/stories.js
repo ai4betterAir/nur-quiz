@@ -197,5 +197,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 8,
     "bankId": "prophet_ayyoob"
+  },
+  {
+    "id": "dhul_kifl",
+    "title": "Dhul-Kifl: Patient and Righteous",
+    "subtitle": "A concise Qur’anic profile with an uncertain biography",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "dhul_kifl_profile"
   }
 ];
