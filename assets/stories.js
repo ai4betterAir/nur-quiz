@@ -251,5 +251,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "musa_escape_madyan"
+  },
+  {
+    "id": "musa_called_at_tuwa",
+    "title": "Mūsā: Called in the Sacred Valley",
+    "subtitle": "Revelation, two signs and a prayer for help",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "musa_called_tuwa"
   }
 ];
