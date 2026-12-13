@@ -278,5 +278,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "musa_magicians_believe"
+  },
+  {
+    "id": "believer_pharaoh_family",
+    "title": "The Believer from Pharaoh’s Family",
+    "subtitle": "Truthful counsel, careful reasoning and trust in Allah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "believer_pharaoh_family"
   }
 ];
