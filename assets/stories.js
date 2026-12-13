@@ -260,5 +260,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "musa_called_tuwa"
+  },
+  {
+    "id": "musa_harun_before_pharaoh",
+    "title": "Mūsā and Hārūn Before Pharaoh",
+    "subtitle": "Gentle speech, clear truth and a public challenge",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "musa_harun_pharaoh"
   }
 ];
