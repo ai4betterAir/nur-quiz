@@ -233,5 +233,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "prophet_yoonus"
+  },
+  {
+    "id": "musa_birth_and_return",
+    "title": "Mūsā: From the River Back to His Mother",
+    "subtitle": "Trust in Allah, protection and a promise fulfilled",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "musa_birth_return"
   }
 ];
