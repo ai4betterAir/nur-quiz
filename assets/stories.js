@@ -224,5 +224,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "people_yaseen_town"
+  },
+  {
+    "id": "prophet_yoonus",
+    "title": "Prophet Yūnus: The Call in the Darkness",
+    "subtitle": "Repentance, remembrance and deliverance from distress",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "prophet_yoonus"
   }
 ];
