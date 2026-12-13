@@ -215,5 +215,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "people_al_rass"
+  },
+  {
+    "id": "people_of_yaseen_town",
+    "title": "The People of the Town in Sūrah Yā-Sīn",
+    "subtitle": "Plain delivery, courageous faith and sincere concern",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "people_yaseen_town"
   }
 ];
