@@ -188,5 +188,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "yusuf_forgiveness_reunion"
+  },
+  {
+    "id": "prophet_ayyoob",
+    "title": "Prophet Ayyūb: Patience Through Affliction",
+    "subtitle": "Prayer, relief and returning continually to Allah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 8,
+    "bankId": "prophet_ayyoob"
   }
 ];
