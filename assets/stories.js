@@ -242,5 +242,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "musa_birth_return"
+  },
+  {
+    "id": "musa_escape_to_madyan",
+    "title": "Mūsā: Repentance and Refuge in Madyan",
+    "subtitle": "Owning a mistake, seeking Allah’s help and acting with integrity",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "musa_escape_madyan"
   }
 ];
