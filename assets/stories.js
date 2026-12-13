@@ -206,5 +206,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "dhul_kifl_profile"
+  },
+  {
+    "id": "people_of_al_rass",
+    "title": "The People of al-Rass",
+    "subtitle": "A brief Qur’anic warning with an uncertain historical identity",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "people_al_rass"
   }
 ];
