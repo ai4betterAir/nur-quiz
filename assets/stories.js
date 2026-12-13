@@ -269,5 +269,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "musa_harun_pharaoh"
+  },
+  {
+    "id": "musa_magicians_believe",
+    "title": "The Magicians Recognize the Truth",
+    "subtitle": "A public sign, immediate faith and courage under threat",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 10,
+    "bankId": "musa_magicians_believe"
   }
 ];
