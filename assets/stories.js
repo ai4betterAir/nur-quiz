@@ -305,5 +305,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 8,
     "bankId": "musa_signs_egypt"
+  },
+  {
+    "id": "pharaoh_boast",
+    "title": "Pharaoh’s Boast",
+    "subtitle": "Rivers, gold and the question of authority",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "pharaoh_boast"
   }
 ];

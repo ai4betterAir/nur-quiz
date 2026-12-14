@@ -1,0 +1,65 @@
+{
+  "id": "pharaoh_boast",
+  "title": "Pharaoh’s Boast",
+  "subtitle": "Rivers, gold and the question of authority",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "pharaoh_boast",
+  "status": "draft",
+  "editorialNote": "The references under each heading identify the passages retold here. The questions follow those passages in the 427-page edition of Life and Times of the Messengers.",
+  "summary": "Pharaoh pointed to the wealth his people could see. His argument asked them to judge a messenger by the standards of a royal court.",
+  "sections": [
+    {
+      "heading": "An appeal to appearances",
+      "certainty": "quran",
+      "label": "Qur’an 43:51–53",
+      "paragraphs": [
+        "Pharaoh called attention to his rule over Egypt and the rivers flowing beneath him. He belittled Mūsā’s speech and asked why a messenger had no gold bracelets or angels accompanying him."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The crowd’s response",
+      "certainty": "quran",
+      "label": "Qur’an 43:46–50, 54–56",
+      "paragraphs": [
+        "The earlier verses recall signs and promises of reform. Yet the people let Pharaoh lead them astray and obeyed him. The passage closes by making their fate an example for those who come later."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Pharaoh drew attention to Egypt and its rivers.",
+    "The people followed him despite the signs."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "43:51–53",
+      "usage": "An appeal to appearances"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "43:46–50, 54–56",
+      "usage": "The crowd’s response"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 72–75 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}
