@@ -647,5 +647,14 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 6,
     "bankId": "companions_cave"
+  },
+  {
+    "id": "two_vineyards",
+    "title": "The Owner of Two Vineyards",
+    "subtitle": "A conversation between friends about what lasts",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 5,
+    "bankId": "two_vineyards"
   }
 ];

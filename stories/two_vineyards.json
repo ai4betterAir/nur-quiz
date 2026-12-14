@@ -1,0 +1,66 @@
+{
+  "id": "two_vineyards",
+  "title": "The Owner of Two Vineyards",
+  "subtitle": "A conversation between friends about what lasts",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "two_vineyards",
+  "status": "draft",
+  "editorialNote": "The section headings give the verse references. For the corresponding pages in Ibn Kathīr, Life and Times of the Messengers (A4), see the sources below.",
+  "summary": "A garden owner invited a friend into a landscape of vines, palms and flowing water. The friends saw the same abundance but understood it differently.",
+  "sections": [
+    {
+      "heading": "A boast in the garden",
+      "certainty": "quran",
+      "label": "Qur’an 18:32–36",
+      "paragraphs": [
+        "Two vineyards were surrounded by date palms. Crops grew between them and a river ran through. The owner boasted about his wealth and supporters. He doubted that the gardens would ever perish and expected something better even if he returned to his Lord."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A friend’s warning",
+      "certainty": "quran",
+      "label": "Qur’an 18:37–44",
+      "paragraphs": [
+        "His friend reminded him of his Creator and urged him to recognise Allah’s will and power. He warned that the water could disappear. When the fruit was ruined, the owner wrung his hands over what he had spent. His supporters could not rescue him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The owner assumed his gardens would last.",
+    "His companion reminded him of Allah’s power.",
+    "After the loss the owner regretted his choices."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:32–36",
+      "usage": "A boast in the garden"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:37–44",
+      "usage": "A friend’s warning"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 134–136 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
