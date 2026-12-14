@@ -701,5 +701,14 @@ const STORIES = [
     "topicId": "islam_hadith",
     "questionCount": 5,
     "bankId": "travellers_blocked_cave"
+  },
+  {
+    "id": "three_gratitude",
+    "title": "Three Men and a Traveller in Need",
+    "subtitle": "How a second visit revealed gratitude",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 4,
+    "bankId": "three_gratitude"
   }
 ];

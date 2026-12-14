@@ -1,0 +1,66 @@
+{
+  "id": "three_gratitude",
+  "title": "Three Men and a Traveller in Need",
+  "subtitle": "How a second visit revealed gratitude",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "three_gratitude",
+  "status": "draft",
+  "editorialNote": "This report is narrated by Abū Hurayrah. The test is about gratitude and generosity. A person’s health or appearance tells us nothing about their moral worth.",
+  "summary": "Three men received relief from hardship and an opportunity to prosper. Later, an angel visited each in the form of a traveller needing help. Their answers revealed what they remembered about their own past.",
+  "sections": [
+    {
+      "heading": "A change in circumstances",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "An angel visited three men. Each received a blessing he had long wanted. They were also given livestock, and the herds grew. The man whose sight was restored had asked for sheep."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The return visit",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The first two men refused to help, claiming their wealth had come from their forebears. The third openly recalled his earlier poverty and loss of sight. He credited Allah and invited the traveller to take what he needed. The angel then explained the test."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The men first received gifts.",
+    "A request for help revealed how they saw those gifts.",
+    "The third man acknowledged what Allah had given him."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Al-Bukhārī and Muslim, from Abū Hurayrah, A4 p. 147",
+      "usage": "A change in circumstances"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Al-Bukhārī and Muslim, from Abū Hurayrah, second visit, A4 p. 147",
+      "usage": "The return visit"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 147 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
