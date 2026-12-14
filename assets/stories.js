@@ -368,5 +368,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "musa_cow"
+  },
+  {
+    "id": "musa_khidr",
+    "title": "Mūsā on a Journey to Learn",
+    "subtitle": "A lost fish, a damaged boat and a repaired wall",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 8,
+    "bankId": "musa_khidr"
   }
 ];

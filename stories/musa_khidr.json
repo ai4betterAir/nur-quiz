@@ -1,0 +1,66 @@
+{
+  "id": "musa_khidr",
+  "title": "Mūsā on a Journey to Learn",
+  "subtitle": "A lost fish, a damaged boat and a repaired wall",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "musa_khidr",
+  "status": "draft",
+  "editorialNote": "The Qur’an refers to a servant of Allah. The accompanying narration names him al-Khiḍr. The exceptional events in this account do not give people permission to harm others.",
+  "summary": "Mūsā set out to find a teacher. He agreed to wait for explanations, but what he saw on the journey made waiting difficult.",
+  "sections": [
+    {
+      "heading": "Retracing their steps",
+      "certainty": "quran",
+      "label": "Qur’an 18:60–70",
+      "paragraphs": [
+        "Mūsā and his young companion travelled to the meeting of two seas. When they stopped for food, the companion remembered the fish taking its way into the water by the rock. They retraced their steps and found a servant whom Allah had given knowledge. Mūsā asked to learn from him. The teacher asked him to wait until he himself offered an explanation."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reasons revealed at parting",
+      "certainty": "quran",
+      "label": "Qur’an 18:71–82",
+      "paragraphs": [
+        "The teacher damaged a boat, took a boy’s life and repaired a wall in a town where the travellers had been refused food. Mūsā questioned what he saw. At parting, the teacher explained that a king was seizing boats, that the boy’s believing parents were to be granted a better child, and that the wall protected treasure belonging to two orphans until they grew up. He said he had not acted on his own initiative."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The fish marked the place to return to.",
+    "The teacher asked Mūsā to wait before questioning him.",
+    "The explanations revealed circumstances Mūsā could not see."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:60–70",
+      "usage": "Retracing their steps"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:71–82",
+      "usage": "Reasons revealed at parting"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 122–126 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}
