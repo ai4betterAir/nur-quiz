@@ -1,0 +1,65 @@
+{
+  "id": "hijri_calendar",
+  "title": "Choosing a Starting Point for the Calendar",
+  "subtitle": "Two decisions about dates",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "hijri_calendar",
+  "status": "draft",
+  "editorialNote": "This lesson follows the calendar discussion recorded by Ibn Kathīr. It distinguishes the start of the era from the month in which the Prophet arrived in Madinah.",
+  "summary": "A date on a letter is helpful only when its readers know which year it belongs to. Ibn Kathīr preserves reports about choosing both a starting event and the first month of the year.",
+  "sections": [
+    {
+      "heading": "Which event should begin the count?",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "In the account, ʿUmar listened to a suggestion that documents should identify a month and a year. Among the proposals for counting years were the beginning of the Prophet’s mission, his death and his migration. The migration was chosen."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Which month should come first?",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "Ramaḍān and Muḥarram were both discussed. The report mentions the return from pilgrimage and Muḥarram’s sacred status. The choice of Muḥarram to open the year is distinct from the account of the Prophet arriving in Rabīʿ al-Awwal."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The migration became the starting event.",
+    "The report names Muḥarram as the first month."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Report from Muḥammad ibn Sīrīn, printed p. 190",
+      "usage": "Which event should begin the count?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Calendar reports collected on printed p. 190",
+      "usage": "Which month should come first?"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 213–214 (416-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

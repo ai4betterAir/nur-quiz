@@ -1,0 +1,97 @@
+[
+  {
+    "question": "Who is described as consulting others about a dating system in the account of the Hijri calendar?",
+    "options": [
+      "Yūsuf",
+      "Sulaymān",
+      "Ṭālūt",
+      "ʿUmar ibn al-Khaṭṭāb"
+    ],
+    "answer": "ʿUmar ibn al-Khaṭṭāb",
+    "explanation": "The report describes ʿUmar seeking advice about how to date events.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hijri_calendar",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which event was selected as the starting point for counting Hijri years?",
+    "options": [
+      "The Prophet’s death",
+      "The first pilgrimage",
+      "The migration to Madinah",
+      "The beginning of the mission"
+    ],
+    "answer": "The migration to Madinah",
+    "explanation": "The migration was chosen after discussion of several possible starting events.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hijri_calendar",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which month opens the Hijri year in the calendar account?",
+    "options": [
+      "Dhul-Ḥijjah",
+      "Muḥarram",
+      "Ramaḍān",
+      "Rabīʿ al-Awwal"
+    ],
+    "answer": "Muḥarram",
+    "explanation": "The choice of first month was a separate decision from choosing the migration as the starting event.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hijri_calendar",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which seasonal event is mentioned in support of choosing Muḥarram?",
+    "options": [
+      "People returning from pilgrimage",
+      "The beginning of the fast",
+      "The first date harvest",
+      "The arrival of the rainy season"
+    ],
+    "answer": "People returning from pilgrimage",
+    "explanation": "The report mentions the return of pilgrims as well as the sacred character of the month.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hijri_calendar",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why can the first month of the year differ from the month of arrival in Madinah?",
+    "options": [
+      "The year had no named months",
+      "The journey lasted exactly one year",
+      "Both months had the same name",
+      "Choosing an era and choosing its first month were separate decisions"
+    ],
+    "answer": "Choosing an era and choosing its first month were separate decisions",
+    "explanation": "The migration set the reference year while a separate discussion settled the order of the months.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hijri_calendar",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

@@ -476,5 +476,14 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 4,
     "bankId": "ruined_town"
+  },
+  {
+    "id": "hijri_calendar",
+    "title": "Choosing a Starting Point for the Calendar",
+    "subtitle": "Two decisions about dates",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "hijri_calendar"
   }
 ];
