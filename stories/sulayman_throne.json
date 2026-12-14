@@ -1,0 +1,66 @@
+{
+  "id": "sulayman_throne",
+  "title": "The Queen Recognises Her Throne",
+  "subtitle": "Two surprises at the court of Sulaymān",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "sulayman_throne",
+  "status": "draft",
+  "editorialNote": "The verses describe a person with knowledge of the Scripture. They do not give that person a name.",
+  "summary": "A throne arrived before its owner. Later, a glass surface looked so much like water that the visitor prepared to step into a pool.",
+  "sections": [
+    {
+      "heading": "An extraordinary arrival",
+      "certainty": "quran",
+      "label": "Qur’an 27:38–40",
+      "paragraphs": [
+        "Sulaymān asked who could bring the throne. A powerful jinn offered to do it before Sulaymān rose from his place. Someone with knowledge of the Scripture offered a time shorter than a glance. Seeing the throne, Sulaymān recognised a test of his gratitude."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What looked like water",
+      "certainty": "quran",
+      "label": "Qur’an 27:41–44",
+      "paragraphs": [
+        "The appearance of the throne was changed. Asked whether it resembled hers, the queen said it seemed like the very one. She took a polished glass floor for water. Once its nature was explained, she acknowledged her error and submitted with Sulaymān to Allah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Sulaymān saw a test of gratitude.",
+    "The queen answered carefully about the throne.",
+    "The apparent pool was glass."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "27:38–40",
+      "usage": "An extraordinary arrival"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "27:41–44",
+      "usage": "What looked like water"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 178–181 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}

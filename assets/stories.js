@@ -449,5 +449,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "sulayman_hoopoe"
+  },
+  {
+    "id": "sulayman_throne",
+    "title": "The Queen Recognises Her Throne",
+    "subtitle": "Two surprises at the court of Sulaymān",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "sulayman_throne"
   }
 ];
