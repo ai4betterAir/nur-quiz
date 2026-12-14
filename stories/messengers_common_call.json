@@ -1,0 +1,66 @@
+{
+  "id": "messengers_common_call",
+  "title": "Many Messengers and a Shared Call",
+  "subtitle": "What links the accounts of different communities?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "messengers_common_call",
+  "status": "draft",
+  "editorialNote": "The section headings give the verse references. For the corresponding pages in Ibn Kathīr, Life and Times of the Messengers (A4), see the sources below.",
+  "summary": "The Qur’an names some messengers and tells us that others have not been named to us. The accounts have a common purpose even where the circumstances differ.",
+  "sections": [
+    {
+      "heading": "Names and responsibilities",
+      "certainty": "quran",
+      "label": "Qur’an 4:163–165",
+      "paragraphs": [
+        "Sūrah al-Nisāʾ recalls the revelation given to several prophets, including the Zabūr given to Dāwūd. It distinguishes messengers whose accounts have been related from others whose accounts have not. The messengers brought both good news and warning."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A message across communities",
+      "certainty": "quran",
+      "label": "Qur’an 21:25, 16:36",
+      "paragraphs": [
+        "These passages present a central call shared by messengers across communities. People were to worship Allah and turn away from false objects of worship."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Some messengers are not named in the accounts.",
+    "They brought good news and warnings.",
+    "They called their communities to worship Allah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "4:163–165",
+      "usage": "Names and responsibilities"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "21:25, 16:36",
+      "usage": "A message across communities"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 156–157 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

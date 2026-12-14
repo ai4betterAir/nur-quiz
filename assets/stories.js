@@ -737,5 +737,14 @@ const STORIES = [
     "topicId": "islam_hadith",
     "questionCount": 4,
     "bankId": "reading_reports"
+  },
+  {
+    "id": "messengers_common_call",
+    "title": "Many Messengers and a Shared Call",
+    "subtitle": "What links the accounts of different communities?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 4,
+    "bankId": "messengers_common_call"
   }
 ];
