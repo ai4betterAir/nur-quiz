@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Which sea borders the plain of Tihāmah on the atlas map?",
+    "options": [
+      "The Mediterranean Sea",
+      "The Red Sea",
+      "The Caspian Sea",
+      "The Black Sea"
+    ],
+    "answer": "The Red Sea",
+    "explanation": "The text locates Tihāmah on the Red Sea coast.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "arabian_geography",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What feature does the atlas connect with the small number of ports along that coast?",
+    "options": [
+      "Coral reefs",
+      "Heavy snowfall",
+      "Freshwater lakes",
+      "Glaciers"
+    ],
+    "answer": "Coral reefs",
+    "explanation": "The atlas points to reefs that extend along the coast.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "arabian_geography",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did herders look for when moving their animals?",
+    "options": [
+      "Gold and silver",
+      "Books and paper",
+      "Wood and paint",
+      "Water and grazing"
+    ],
+    "answer": "Water and grazing",
+    "explanation": "Their animals needed water and plants to eat.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "arabian_geography",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which occupation does the atlas link to long caravan journeys?",
+    "options": [
+      "Pearl diver",
+      "Potter",
+      "Road guide",
+      "Shipbuilder"
+    ],
+    "answer": "Road guide",
+    "explanation": "Travellers carrying goods between markets needed people who knew the roads.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "arabian_geography",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

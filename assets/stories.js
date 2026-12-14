@@ -530,5 +530,14 @@ const STORIES = [
     "topicId": "islam_manners",
     "questionCount": 4,
     "bankId": "prophet_speech_smile"
+  },
+  {
+    "id": "arabian_geography",
+    "title": "Reading the Geography of Arabia",
+    "subtitle": "Coasts, grazing land and caravan journeys",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 4,
+    "bankId": "arabian_geography"
   }
 ];

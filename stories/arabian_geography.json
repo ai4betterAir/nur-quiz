@@ -1,0 +1,66 @@
+{
+  "id": "arabian_geography",
+  "title": "Reading the Geography of Arabia",
+  "subtitle": "Coasts, grazing land and caravan journeys",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "arabian_geography",
+  "status": "draft",
+  "editorialNote": "This lesson follows the atlas’s historical description on printed pages 64–66. Its observations about livelihoods concern the period described.",
+  "summary": "The atlas pairs a map of the Arabian Peninsula with a description of daily life. A coastal plain, the availability of water and long trade journeys each help explain where people lived and worked.",
+  "sections": [
+    {
+      "heading": "A coastal plain",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "The atlas describes Tihāmah as a low coastal plain between the Red Sea and a mountain range. It points to coral reefs along the coast when explaining why there were relatively few ports."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why people travelled",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "Herders moved to find water and grazing for their animals. Caravans took goods between markets in Arabia and places including Yemen, Syria and Egypt. Travellers needed people familiar with the roads, giving guides a role in trade."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Tihāmah lies beside the Red Sea.",
+    "Herders needed water and grazing.",
+    "Caravans linked markets and created work for guides."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Atlas of the Islamic Conquests",
+      "locator": "Study of the physical regions, printed pp. 64–65",
+      "usage": "A coastal plain"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Atlas of the Islamic Conquests",
+      "locator": "Study of geography and everyday life, printed p. 66",
+      "usage": "Why people travelled"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 66–68 (492-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
