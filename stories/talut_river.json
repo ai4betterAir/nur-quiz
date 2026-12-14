@@ -1,0 +1,66 @@
+{
+  "id": "talut_river",
+  "title": "Ṭālūt and the River",
+  "subtitle": "What makes a leader fit to lead?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "talut_river",
+  "status": "draft",
+  "editorialNote": "The Qur’anic passage does not name the prophet who announced Ṭālūt. The book discusses the traditional identification separately.",
+  "summary": "Some people doubted a choice of king because he lacked wealth. Later, a river tested the followers themselves.",
+  "sections": [
+    {
+      "heading": "A disputed appointment",
+      "certainty": "quran",
+      "label": "Qur’an 2:246–248",
+      "paragraphs": [
+        "The leaders asked their prophet to appoint a king. When he announced Ṭālūt, some objected that he lacked wealth. The prophet pointed to Allah’s choice and to Ṭālūt’s knowledge and physical stature. The returning chest brought reassurance and relics of the families of Mūsā and Hārūn."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A test of restraint",
+      "certainty": "quran",
+      "label": "Qur’an 2:249–251",
+      "paragraphs": [
+        "At the river Ṭālūt allowed a single handful of water as an exception. Most drank beyond the limit. Some who crossed feared the larger force. Others recalled that small groups had prevailed by Allah’s permission. They prayed for patience, firm feet and help."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The people questioned Ṭālūt’s wealth.",
+    "The test at the river required restraint.",
+    "The smaller group prayed for patience."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:246–248",
+      "usage": "A disputed appointment"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:249–251",
+      "usage": "A test of restraint"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 156–161 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}

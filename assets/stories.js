@@ -413,5 +413,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 4,
     "bankId": "ilyas_al_yasa"
+  },
+  {
+    "id": "talut_river",
+    "title": "Ṭālūt and the River",
+    "subtitle": "What makes a leader fit to lead?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "talut_river"
   }
 ];
