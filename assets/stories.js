@@ -557,5 +557,14 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 4,
     "bankId": "sea_and_stars"
+  },
+  {
+    "id": "angels_prayer_record",
+    "title": "Angels Who Pray and Record",
+    "subtitle": "Two responsibilities described in the Qur’an",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 4,
+    "bankId": "angels_prayer_record"
   }
 ];

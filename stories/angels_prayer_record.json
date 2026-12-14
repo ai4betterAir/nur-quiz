@@ -1,0 +1,65 @@
+{
+  "id": "angels_prayer_record",
+  "title": "Angels Who Pray and Record",
+  "subtitle": "Two responsibilities described in the Qur’an",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "angels_prayer_record",
+  "status": "draft",
+  "editorialNote": "The section headings give the verse references. For the corresponding pages in Ibn Kathīr, Early Days, see the sources below.",
+  "summary": "Some passages describe angels praying for believers. Others call attention to the record of a person’s own words and deeds.",
+  "sections": [
+    {
+      "heading": "Praying for others",
+      "certainty": "quran",
+      "label": "Qur’an 40:7–9",
+      "paragraphs": [
+        "The angels who bear the Throne and those around it glorify Allah and seek forgiveness for believers. Their prayer asks for mercy for people who repent and follow Allah’s way and for the righteous among their families to enter the promised gardens."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Words that count",
+      "certainty": "quran",
+      "label": "Qur’an 50:17–18, 82:10–12",
+      "paragraphs": [
+        "Sūrah Qāf describes two recorders, one on the right and one on the left. Even a spoken word has a watcher ready to record it. Sūrah al-Infiṭār calls the recorders honourable and says they know what people do."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The angels around the Throne ask for forgiveness for believers.",
+    "Spoken words are part of the record."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "40:7–9",
+      "usage": "Praying for others"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "50:17–18, 82:10–12",
+      "usage": "Words that count"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 80–96 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
