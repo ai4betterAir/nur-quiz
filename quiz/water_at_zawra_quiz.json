@@ -80,20 +80,21 @@
     ]
   },
   {
-    "question": "Why would adding the two PDF editions together give a misleading count of reports?",
+    "question": "Which pair of details belongs to the account of the cup at al-Zawrāʾ?",
     "options": [
-      "Both editions print the same pair of accounts",
-      "The two editions describe four different journeys",
-      "One edition contains only maps",
-      "The two editions name different prophets"
+      "A waterskin and about seventy people",
+      "A cup and three hundred people",
+      "A cup and about seventy people",
+      "A waterskin and three hundred people"
     ],
-    "answer": "Both editions print the same pair of accounts",
-    "explanation": "A second layout of the same text is not a second set of narrations.",
-    "learningGroup": "senior",
+    "answer": "A cup and three hundred people",
+    "explanation": "Anas mentioned three hundred people at al-Zawrāʾ. The smaller group belongs to the account of the waterskin.",
+    "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "water_at_zawra",
     "sourceIds": [
+      "passage-1",
       "passage-2",
       "book",
       "book2"
