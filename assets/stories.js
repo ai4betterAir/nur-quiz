@@ -512,5 +512,14 @@ const STORIES = [
     "topicId": "islam_hadith",
     "questionCount": 5,
     "bankId": "water_at_zawra"
+  },
+  {
+    "id": "luqman_heart_tongue",
+    "title": "Luqmān, the Heart and the Tongue",
+    "subtitle": "How can the same two things be best and worst?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 4,
+    "bankId": "luqman_heart_tongue"
   }
 ];

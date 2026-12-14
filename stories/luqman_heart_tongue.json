@@ -1,0 +1,65 @@
+{
+  "id": "luqman_heart_tongue",
+  "title": "Luqmān, the Heart and the Tongue",
+  "subtitle": "How can the same two things be best and worst?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_heart_tongue",
+  "status": "draft",
+  "editorialNote": "This is a traditional teaching story in the Luqmān collection. It is distinct from the verses of Sūrah Luqmān. The school examples apply the lesson in a new setting.",
+  "summary": "A story attributed to Luqmān poses a puzzle. Asked for what was best and then what was worst, he made the same choice twice.",
+  "sections": [
+    {
+      "heading": "The two answers",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "Luqmān chose the heart and tongue. His questioner was surprised when he chose the same pair a second time. Luqmān explained that their value depended on whether they were sound or corrupted."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Choosing words with care",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "Imagine noticing a mistake in a friend’s work. You could point it out quietly to help or announce it to embarrass your friend. The fact might be the same, while your intention and choice of words differ."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Luqmān chose the heart and tongue in both cases.",
+    "The account asks us to consider both intentions and speech."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Account attributed to Luqmān, PDF pp. 10–11",
+      "usage": "The two answers"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Study of the lesson on PDF p. 11",
+      "usage": "Choosing words with care"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 10–12 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
