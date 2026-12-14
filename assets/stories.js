@@ -683,5 +683,14 @@ const STORIES = [
     "topicId": "islam_manners",
     "questionCount": 5,
     "bankId": "luqman_advice"
+  },
+  {
+    "id": "people_ditch",
+    "title": "The People of the Ditch",
+    "subtitle": "What the opening of Sūrah al-Burūj asks us to notice",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 4,
+    "bankId": "people_ditch"
   }
 ];

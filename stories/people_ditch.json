@@ -1,0 +1,65 @@
+{
+  "id": "people_ditch",
+  "title": "The People of the Ditch",
+  "subtitle": "What the opening of Sūrah al-Burūj asks us to notice",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "people_ditch",
+  "status": "draft",
+  "editorialNote": "The verses describe persecution. They do not give a date or name a town. This lesson keeps the account brief and avoids graphic detail.",
+  "summary": "Sūrah al-Burūj tells of people who persecuted believers for their faith. It draws attention to the witnesses and to Allah’s knowledge of everything that happened.",
+  "sections": [
+    {
+      "heading": "Why the believers were targeted",
+      "certainty": "quran",
+      "label": "Qur’an 85:1–8",
+      "paragraphs": [
+        "After opening with the sky and the promised Day, the surah recalls people sitting by a ditch and witnessing what was done to believers. The grievance against the believers was their faith in Allah, the Almighty and Worthy of praise."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Witness and responsibility",
+      "certainty": "quran",
+      "label": "Qur’an 85:9–10",
+      "paragraphs": [
+        "The account affirms that the heavens and earth belong to Allah and that He witnesses everything. The warning concerns those who persecute believing men and women and then fail to repent."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The believers were targeted for their faith.",
+    "The passage speaks of Allah’s knowledge and justice."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "85:1–8",
+      "usage": "Why the believers were targeted"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "85:9–10",
+      "usage": "Witness and responsibility"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 142–144 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
