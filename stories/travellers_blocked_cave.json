@@ -1,0 +1,66 @@
+{
+  "id": "travellers_blocked_cave",
+  "title": "Three Travellers and a Rock",
+  "subtitle": "Three memories and a way out",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "travellers_blocked_cave",
+  "status": "draft",
+  "editorialNote": "This hadith is a separate story from the young believers who slept in a cave in Sūrah al-Kahf. The accounts have different settings and events.",
+  "summary": "Rain sent three travellers into a cave. A falling rock trapped them inside. One by one, they remembered something they had done sincerely for Allah and asked Him for relief.",
+  "sections": [
+    {
+      "heading": "The first opening",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The travellers agreed to recall deeds they had done for Allah alone. One remembered waiting patiently with milk for his elderly parents. A gap appeared through which they could see the sky. The second remembered turning away from wrongdoing out of reverence for Allah, and the opening widened."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The worker’s share",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The last traveller remembered a worker who had left wages of rice uncollected. He had planted the rice repeatedly and used the harvest to acquire cattle. When the worker returned, he gave him what the wages had produced. After the final prayer, the way out was clear."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A rock blocked the entrance.",
+    "The travellers prayed by recalling sincere deeds.",
+    "The final account concerned a worker’s wages."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Report of the three travellers, first two prayers, A4 p. 146",
+      "usage": "The first opening"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Report of the three travellers, final prayer, A4 p. 146",
+      "usage": "The worker’s share"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 146 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -692,5 +692,14 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 4,
     "bankId": "people_ditch"
+  },
+  {
+    "id": "travellers_blocked_cave",
+    "title": "Three Travellers and a Rock",
+    "subtitle": "Three memories and a way out",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "travellers_blocked_cave"
   }
 ];
