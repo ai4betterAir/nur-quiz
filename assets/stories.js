@@ -485,5 +485,14 @@ const STORIES = [
     "topicId": "islam_history",
     "questionCount": 5,
     "bankId": "hijri_calendar"
+  },
+  {
+    "id": "competing_in_good",
+    "title": "Competing in Good Deeds",
+    "subtitle": "What would you like to be first to do?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 4,
+    "bankId": "competing_in_good"
   }
 ];

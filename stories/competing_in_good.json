@@ -1,0 +1,66 @@
+{
+  "id": "competing_in_good",
+  "title": "Competing in Good Deeds",
+  "subtitle": "What would you like to be first to do?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "competing_in_good",
+  "status": "draft",
+  "editorialNote": "The classroom example is an original application of the author’s discussion. The accounts of the companions are presented as examples from that discussion.",
+  "summary": "A class is organising help for a neighbour. One child wants to make the largest display. Another wants to be first to offer useful help. A discourse by Mufti Taqi Usmani offers a way to think about the difference.",
+  "sections": [
+    {
+      "heading": "Two related ideas",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "The author distinguishes acting promptly from trying to outdo one another. He praises eagerness to do good and warns against treating wealth or social standing as the measure of success."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A comparison between friends",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The discourse describes ʿUmar bringing half of what he owned and leaving half for his family. Abū Bakr brought what he had available. The author uses the episode to ask readers what sort of achievement they admire in others."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Promptness means acting when there is an opportunity.",
+    "Friendly competition can encourage good deeds.",
+    "The author warns against rivalry for status."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Study of the discourse on promptness, PDF pp. 33–34",
+      "usage": "Two related ideas"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Account of ʿUmar and Abū Bakr, PDF pp. 34–35",
+      "usage": "A comparison between friends"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 33–35 (111-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
