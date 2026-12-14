@@ -332,5 +332,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "musa_after_crossing"
+  },
+  {
+    "id": "musa_provision",
+    "title": "Water, Shade and Food in the Wilderness",
+    "subtitle": "Each group knew where to drink",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "musa_provision"
   }
 ];

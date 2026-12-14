@@ -1,0 +1,65 @@
+{
+  "id": "musa_provision",
+  "title": "Water, Shade and Food in the Wilderness",
+  "subtitle": "Each group knew where to drink",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "musa_provision",
+  "status": "draft",
+  "editorialNote": "The references under each heading identify the passages retold here. The questions follow those passages in the 427-page edition of Life and Times of the Messengers.",
+  "summary": "The wilderness story describes daily needs in concrete terms. There was shade, a drinking place for each group and food that required no planting.",
+  "sections": [
+    {
+      "heading": "A share for each group",
+      "certainty": "quran",
+      "label": "Qur’an 2:57, 60",
+      "paragraphs": [
+        "Clouds provided shade. When Mūsā asked for water for his people, Allah provided springs. Each group knew its own drinking place. They could eat and drink from Allah’s provision and were warned against spreading corruption."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A request for variety",
+      "certainty": "quran",
+      "label": "Qur’an 2:61, 20:80–81",
+      "paragraphs": [
+        "The people said they could no longer bear eating the same food. They wanted produce from the earth, including cucumbers, lentils and onions. Mūsā asked them to think about the value of the exchange they were proposing."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The people knew their drinking places.",
+    "The provision came with a warning against wrongdoing."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:57, 60",
+      "usage": "A share for each group"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:61, 20:80–81",
+      "usage": "A request for variety"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 97–100 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}
