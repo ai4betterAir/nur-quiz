@@ -1,0 +1,85 @@
+{
+  "id": "shamail_invitation",
+  "title": "Come a Little Closer",
+  "subtitle": "Learning the manners of a meal through a welcome",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_invitation",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 27–28 · PDF pp. 151–158 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "One report remembers a question before eating. Another records how the Prophet ﷺ welcomed a young person. A third follows the meal until the mat was taken away.",
+  "sections": [
+    {
+      "heading": "What was the question about?",
+      "certainty": "tradition",
+      "label": "Reported account · Report 186 · PDF p. 152",
+      "paragraphs": [
+        "Ibn ʿAbbās tells of a meal brought to the Prophet and a question about performing ablution. The Prophet answered by asking whether he was about to pray. That reply helps us understand the question. The speaker was asking about ritual washing for prayer. Ordinary hand hygiene is a separate subject."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A place at the meal",
+      "certainty": "tradition",
+      "label": "Reported account · Report 190 · PDF p. 156",
+      "paragraphs": [
+        "ʿUmar ibn Abī Salamah arrived when food was already in front of the Prophet. The Prophet addressed him affectionately as a son and invited him closer. He gave the boy three things to remember. Mention Allah’s name, eat with the right hand and take from the food directly in front of you."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "When the mat was lifted",
+      "certainty": "tradition",
+      "label": "Reported account · Report 192 · PDF p. 157",
+      "paragraphs": [
+        "Abū Umāmah remembered the words that followed a meal. As the mat was taken away, the Prophet praised Allah abundantly and asked that the praise be good and blessed. The meal had ended, yet there was still something to say."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Pay attention to the meaning of a word in its setting.",
+    "A warm welcome can make a child ready to listen.",
+    "Giving thanks can be part of finishing a meal."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 186 · PDF p. 152",
+      "usage": "What was the question about?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 190 · PDF p. 156",
+      "usage": "A place at the meal"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 192 · PDF p. 157",
+      "usage": "When the mat was lifted"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 151–158 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "shamail_scope",
+  "title": "Who Is This Passage About?",
+  "subtitle": "Reading the final appendix with its notes",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_scope",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Appendix II · PDF pp. 371–389 (389-page edition). This reading draws on the accompanying appendix, separately from al-Tirmidhī’s numbered reports.",
+  "summary": "The heading of the last appendix tells us whom it concerns. A footnote on the same page asks us to look carefully at the evidence for each example.",
+  "sections": [
+    {
+      "heading": "A heading sets a boundary",
+      "certainty": "editorial",
+      "label": "Reading the source · PDF pp. 371–372",
+      "paragraphs": [
+        "The appendix gathers discussions of matters scholars considered specific to the Prophet ﷺ. Al-Nawawī explains that he has dealt with the subject in more detail elsewhere and gives a shorter account here. He introduces four categories. The first concerns obligations and includes differences of opinion among scholars."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another voice on the page",
+      "certainty": "editorial",
+      "label": "Edition notes · PDF pp. 371, 380",
+      "paragraphs": [
+        "The opening footnote cautions that some claims of a special distinction are disputed. It asks readers to look for textual evidence. Farther on, the fourth category discusses virtues and the respect due to the Prophet. A heading tells us which question is being explored. The evidence and notes help us weigh a particular answer."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why discuss the distinction?",
+      "certainty": "editorial",
+      "label": "Reading the source · PDF pp. 386–388",
+      "paragraphs": [
+        "Near the close, the author records a debate about the value of discussing these questions at all. He gives a practical reason for explaining them. A reader might come across an account about the Prophet and assume it applies to everyone in exactly the same way. Before sharing a passage, it helps to ask who spoke, whom it concerns and what the text actually establishes."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The heading identifies the person under discussion and the author identifies his purpose.",
+    "Keep the editor’s caution separate from the author’s list.",
+    "Check the intended scope of a passage before drawing a general conclusion."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "PDF pp. 371–372",
+      "usage": "A heading sets a boundary"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "PDF pp. 371, 380",
+      "usage": "Another voice on the page"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "PDF pp. 386–388",
+      "usage": "Why discuss the distinction?"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 371–389 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1250,6 +1250,294 @@ const STORIES = [
     "topicId": "islam_manners",
     "questionCount": 6,
     "bankId": "luqman_gem_close"
+  },
+  {
+    "id": "shamail_pages",
+    "title": "Two Books of Blank Pages",
+    "subtitle": "A meeting on the road to Makkah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_pages"
+  },
+  {
+    "id": "shamail_moon",
+    "title": "A Companion Looks at the Moon",
+    "subtitle": "Two memories of the Prophet’s appearance",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_moon"
+  },
+  {
+    "id": "shamail_hair",
+    "title": "What Anas and ʿĀʾishah Noticed",
+    "subtitle": "Reading descriptions side by side",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_hair"
+  },
+  {
+    "id": "shamail_father",
+    "title": "A Father, a Son and a Question",
+    "subtitle": "Noticing the conversation inside a description",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_father"
+  },
+  {
+    "id": "shamail_garment",
+    "title": "Gratitude for a New Garment",
+    "subtitle": "What a shirt and a piece of linen brought to mind",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 5,
+    "bankId": "shamail_garment"
+  },
+  {
+    "id": "shamail_sandals",
+    "title": "A Gift and a Pair of Sandals",
+    "subtitle": "Three witnesses and the details they remembered",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_sandals"
+  },
+  {
+    "id": "shamail_letters",
+    "title": "The Letters That Needed a Seal",
+    "subtitle": "How a ring became part of a correspondence",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "shamail_letters"
+  },
+  {
+    "id": "shamail_pace",
+    "title": "Keeping Pace with the Prophet",
+    "subtitle": "What a crowd saw and what a household kept",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "shamail_pace"
+  },
+  {
+    "id": "shamail_posture",
+    "title": "The Moment He Sat Up",
+    "subtitle": "A change of posture that listeners remembered",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 5,
+    "bankId": "shamail_posture"
+  },
+  {
+    "id": "shamail_barley",
+    "title": "How Did You Make the Bread?",
+    "subtitle": "A question about flour leads to a kitchen without sieves",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_barley"
+  },
+  {
+    "id": "shamail_gourd",
+    "title": "The Tailor’s Bowl of Broth",
+    "subtitle": "How Anas came to love an ingredient",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 5,
+    "bankId": "shamail_gourd"
+  },
+  {
+    "id": "shamail_invitation",
+    "title": "Come a Little Closer",
+    "subtitle": "Learning the manners of a meal through a welcome",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 5,
+    "bankId": "shamail_invitation"
+  },
+  {
+    "id": "shamail_harvest",
+    "title": "Who Gets the First Fruit?",
+    "subtitle": "A cup, fresh dates and a gift for a child",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_harvest"
+  },
+  {
+    "id": "shamail_fragrance",
+    "title": "What a Host Remembered",
+    "subtitle": "Three memories of drinks, a visit and perfume",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "shamail_fragrance"
+  },
+  {
+    "id": "shamail_laughter",
+    "title": "A Camel’s Mother",
+    "subtitle": "How a playful answer could still be true",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 5,
+    "bankId": "shamail_laughter"
+  },
+  {
+    "id": "shamail_listening",
+    "title": "One More Verse",
+    "subtitle": "Listening to poems on a journey and stories at home",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_listening"
+  },
+  {
+    "id": "shamail_bedtime",
+    "title": "A Roof at the End of the Day",
+    "subtitle": "What the bedtime prayers bring to mind",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "questionCount": 5,
+    "bankId": "shamail_bedtime"
+  },
+  {
+    "id": "shamail_night",
+    "title": "A Night at Maymūnah’s Home",
+    "subtitle": "What Ibn ʿAbbās noticed when the house grew quiet",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "questionCount": 5,
+    "bankId": "shamail_night"
+  },
+  {
+    "id": "shamail_morning",
+    "title": "Eight Units in a Visitor’s Prayer",
+    "subtitle": "What Umm Hāniʾ noticed about pace and completeness",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "questionCount": 5,
+    "bankId": "shamail_morning"
+  },
+  {
+    "id": "shamail_fasts",
+    "title": "Watching a Month Go By",
+    "subtitle": "How a pattern looks from different distances",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "questionCount": 5,
+    "bankId": "shamail_fasts"
+  },
+  {
+    "id": "shamail_recitation",
+    "title": "Listen for the Pause",
+    "subtitle": "What three listeners tell us about recitation",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 5,
+    "bankId": "shamail_recitation"
+  },
+  {
+    "id": "shamail_tears",
+    "title": "Will You Recite for Me?",
+    "subtitle": "Ibn Masʿūd discovers how much a listener can feel",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 5,
+    "bankId": "shamail_tears"
+  },
+  {
+    "id": "shamail_home",
+    "title": "Time for Someone Else",
+    "subtitle": "A mattress, a request in Madinah and work at home",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 5,
+    "bankId": "shamail_home"
+  },
+  {
+    "id": "shamail_neighbour",
+    "title": "A Neighbour Remembers the Conversation",
+    "subtitle": "How Zayd and Abū Saʿīd recognised character",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 5,
+    "bankId": "shamail_neighbour"
+  },
+  {
+    "id": "shamail_names",
+    "title": "A Worker’s Fee and a Messenger’s Names",
+    "subtitle": "Listening for what each question asks",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_names"
+  },
+  {
+    "id": "shamail_dates",
+    "title": "Shade, Dates and Cool Water",
+    "subtitle": "A visit to Abū al-Haytham’s garden",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "shamail_dates"
+  },
+  {
+    "id": "shamail_curtain",
+    "title": "The Curtain Opened on Monday",
+    "subtitle": "A timeline and the final glimpse that Anas remembered",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "shamail_curtain"
+  },
+  {
+    "id": "shamail_legacy",
+    "title": "A Plot of Land for Charity",
+    "subtitle": "Three ways of describing what was left behind",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_legacy"
+  },
+  {
+    "id": "shamail_dream",
+    "title": "Can You Describe Whom You Saw?",
+    "subtitle": "A question near the end of al-Shamāʾil",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_dream"
+  },
+  {
+    "id": "shamail_family",
+    "title": "A Biographer Looks Back",
+    "subtitle": "How al-Nawawī brings family memories and dates together",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "shamail_family"
+  },
+  {
+    "id": "shamail_service",
+    "title": "A Pen, a Letter and a Call",
+    "subtitle": "People who served the community in different ways",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "shamail_service"
+  },
+  {
+    "id": "shamail_scope",
+    "title": "Who Is This Passage About?",
+    "subtitle": "Reading the final appendix with its notes",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "shamail_scope"
   }
 ];
-const READING_BOOKS = [{"title":"The Stories of the Prophets","page":"prophets.html","chapters":[{"title":"Introduction","lessons":["saadi_reading"]},{"title":"Ādam","lessons":["saadi_adam"]},{"title":"Nūḥ","lessons":["saadi_nuh"]},{"title":"Hūd","lessons":["saadi_hud"]},{"title":"Ṣāliḥ","lessons":["saadi_salih"]},{"title":"Ibrāhīm","lessons":["saadi_ibrahim","saadi_guest"]},{"title":"Lūṭ","lessons":["saadi_lut"]},{"title":"Shuʿayb","lessons":["saadi_market"]},{"title":"Mūsā and Hārūn","lessons":["saadi_river","saadi_work","saadi_brothers"]},{"title":"Yūnus","lessons":["saadi_yunus"]},{"title":"Dāwūd and Sulaymān","lessons":["saadi_dawud","saadi_sulayman"]},{"title":"Ayyūb","lessons":["saadi_ayyub"]},{"title":"Al-Khiḍr and Mūsā","lessons":["learning_from_musa","saadi_khidr"]},{"title":"ʿĪsā, Maryam, Zakariyyā and Yaḥyā","lessons":["saadi_maryam"]},{"title":"Yūsuf and Yaʿqūb","lessons":["saadi_confidence","saadi_counsel","saadi_reunion"]},{"title":"People of the Cave","lessons":["saadi_cave","cave_shared_errand"]},{"title":"Closing review","lessons":["saadi_review"]}]},{"title":"The Wisdom of Hakim Luqman","page":"luqman.html","chapters":[{"title":"Opening the book","lessons":["luqman_gem_opening","luqman_gem_visitor","luqman_heart_tongue"]},{"title":"A father’s counsel","lessons":["luqman_gem_thanks","luqman_advice"]},{"title":"Company and conversation","lessons":["luqman_gem_rain","luqman_gem_crossing","luqman_gem_dawn","luqman_gem_pause"]},{"title":"Friendship and priorities","lessons":["luqman_gem_messenger","luqman_gem_experience","luqman_gem_boat","luqman_gem_benefit"]},{"title":"Everyday choices","lessons":["luqman_gem_silver","luqman_gem_fire","luqman_gem_hope","luqman_gem_gathering"]},{"title":"Responsibilities and travel","lessons":["luqman_gem_small","luqman_gem_travel","luqman_gem_road"]},{"title":"Questions and replies","lessons":["luqman_gem_manners","luqman_gem_measure"]},{"title":"Pictures in words","lessons":["luqman_gem_firewood","luqman_gem_fields","luqman_gem_limits"]},{"title":"Closing reflection","lessons":["luqman_gem_close"]}]}];
+const READING_BOOKS = [{"title":"The Stories of the Prophets","page":"prophets.html","chapters":[{"title":"Introduction","lessons":["saadi_reading"]},{"title":"Ādam","lessons":["saadi_adam"]},{"title":"Nūḥ","lessons":["saadi_nuh"]},{"title":"Hūd","lessons":["saadi_hud"]},{"title":"Ṣāliḥ","lessons":["saadi_salih"]},{"title":"Ibrāhīm","lessons":["saadi_ibrahim","saadi_guest"]},{"title":"Lūṭ","lessons":["saadi_lut"]},{"title":"Shuʿayb","lessons":["saadi_market"]},{"title":"Mūsā and Hārūn","lessons":["saadi_river","saadi_work","saadi_brothers"]},{"title":"Yūnus","lessons":["saadi_yunus"]},{"title":"Dāwūd and Sulaymān","lessons":["saadi_dawud","saadi_sulayman"]},{"title":"Ayyūb","lessons":["saadi_ayyub"]},{"title":"Al-Khiḍr and Mūsā","lessons":["learning_from_musa","saadi_khidr"]},{"title":"ʿĪsā, Maryam, Zakariyyā and Yaḥyā","lessons":["saadi_maryam"]},{"title":"Yūsuf and Yaʿqūb","lessons":["saadi_confidence","saadi_counsel","saadi_reunion"]},{"title":"People of the Cave","lessons":["saadi_cave","cave_shared_errand"]},{"title":"Closing review","lessons":["saadi_review"]}]},{"title":"The Wisdom of Hakim Luqman","page":"luqman.html","chapters":[{"title":"Opening the book","lessons":["luqman_gem_opening","luqman_gem_visitor","luqman_heart_tongue"]},{"title":"A father’s counsel","lessons":["luqman_gem_thanks","luqman_advice"]},{"title":"Company and conversation","lessons":["luqman_gem_rain","luqman_gem_crossing","luqman_gem_dawn","luqman_gem_pause"]},{"title":"Friendship and priorities","lessons":["luqman_gem_messenger","luqman_gem_experience","luqman_gem_boat","luqman_gem_benefit"]},{"title":"Everyday choices","lessons":["luqman_gem_silver","luqman_gem_fire","luqman_gem_hope","luqman_gem_gathering"]},{"title":"Responsibilities and travel","lessons":["luqman_gem_small","luqman_gem_travel","luqman_gem_road"]},{"title":"Questions and replies","lessons":["luqman_gem_manners","luqman_gem_measure"]},{"title":"Pictures in words","lessons":["luqman_gem_firewood","luqman_gem_fields","luqman_gem_limits"]},{"title":"Closing reflection","lessons":["luqman_gem_close"]}]},{"title":"The Sublime Beauty of the Prophet","page":"shamail.html","chapters":[{"title":"Meeting the compiler","lessons":["shamail_pages"]},{"title":"What witnesses noticed","lessons":["shamail_moon","shamail_hair","shamail_father"]},{"title":"Dress and daily life","lessons":["shamail_garment","shamail_sandals","shamail_letters","shamail_pace","shamail_posture"]},{"title":"At the table","lessons":["shamail_barley","shamail_gourd","shamail_invitation"]},{"title":"Fruit, drink and fragrance","lessons":["shamail_harvest","zamzam_drinking_reports","shamail_fragrance"]},{"title":"Words and laughter","lessons":["prophet_speech_smile","shamail_laughter","shamail_listening"]},{"title":"Worship through the day","lessons":["shamail_bedtime","shamail_night","shamail_morning","shamail_fasts","shamail_recitation","shamail_tears"]},{"title":"Home and character","lessons":["shamail_home","shamail_neighbour","shamail_names","shamail_dates"]},{"title":"Farewell and remembrance","lessons":["shamail_curtain","shamail_legacy","shamail_dream"]},{"title":"Reading the appendices","lessons":["shamail_family","shamail_service","shamail_scope"]}]}];

@@ -1,0 +1,65 @@
+{
+  "id": "shamail_sandals",
+  "title": "A Gift and a Pair of Sandals",
+  "subtitle": "Three witnesses and the details they remembered",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_sandals",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 10–11 · PDF pp. 82–89 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "One report tells us where a gift came from. The next chapter records how sandals looked and the order in which they were put on.",
+  "sections": [
+    {
+      "heading": "A gift from the Negus",
+      "certainty": "tradition",
+      "label": "Reported account · Report 73 · PDF p. 82",
+      "paragraphs": [
+        "A report from Buraydah describes the Negus, the ruler of Abyssinia, sending the Prophet ﷺ a pair of plain black khuffs, a form of footwear. The account goes on to mention the Prophet wearing them. The chapter that follows turns to sandals."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Remembering a pair",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 76, 81, 84 · PDF pp. 85, 87–88",
+      "paragraphs": [
+        "Ibn ʿAbbās described two double straps on each sandal. Abū Hurayrah related guidance about wearing the pair together instead of walking in just one. He also reported the order. The right foot came first when putting sandals on and the left foot first when taking them off."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The report about a gift and the descriptions of sandals concern different footwear.",
+    "The order changes when putting shoes on and taking them off."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 73 · PDF p. 82",
+      "usage": "A gift from the Negus"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 76, 81, 84 · PDF pp. 85, 87–88",
+      "usage": "Remembering a pair"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 82–89 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

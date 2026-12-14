@@ -1,0 +1,65 @@
+{
+  "id": "shamail_hair",
+  "title": "What Anas and ʿĀʾishah Noticed",
+  "subtitle": "Reading descriptions side by side",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_hair",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 3–4 · PDF pp. 50–57 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "Two witnesses used different points of comparison to describe the Prophet’s hair. Their accounts give a reader a chance to practise careful listening.",
+  "sections": [
+    {
+      "heading": "Where did the hair fall?",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 24–25, 27 · PDF pp. 50–52",
+      "paragraphs": [
+        "Anas described the hair reaching the middle of the ears in one report. ʿĀʾishah described it falling below the earlobes and above the shoulders. In another exchange Anas explained that it was neither tightly curled nor entirely straight. These descriptions do not give a single dated measurement."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Earlier than the first step",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 32, 34 · PDF pp. 55–56",
+      "paragraphs": [
+        "ʿĀʾishah recalled combing the Prophet’s hair. She also described a preference she noticed in several daily routines. When combing, making ablution and putting on shoes, he liked to begin on the right."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Different witnesses can describe different lengths without giving a timeline.",
+    "ʿĀʾishah linked a familiar preference across several routines."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 24–25, 27 · PDF pp. 50–52",
+      "usage": "Where did the hair fall?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 32, 34 · PDF pp. 55–56",
+      "usage": "Earlier than the first step"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 50–57 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "shamail_fasts",
+  "title": "Watching a Month Go By",
+  "subtitle": "How a pattern looks from different distances",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "shamail_fasts",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapter 43 · PDF pp. 236–246 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "Someone asked ʿĀʾishah about voluntary fasting. Her answer shows why watching a few days can leave a visitor with quite a different impression from watching a whole month.",
+  "sections": [
+    {
+      "heading": "Two impressions",
+      "certainty": "tradition",
+      "label": "Reported account · Report 298 · PDF pp. 236–237",
+      "paragraphs": [
+        "At times the Prophet ﷺ fasted so frequently that the household might think he would go on fasting. At other times a stretch without fasting gave the opposite impression. Looking back at the months after the move to Madinah, ʿĀʾishah singled out Ramadan as the month he fasted in full."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two days that stood out",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 304–305 · PDF pp. 239–240",
+      "paragraphs": [
+        "In another account, ʿĀʾishah identifies Monday and Thursday as days the Prophet was particularly keen to fast. A report from Abū Hurayrah connects those days with the presentation of deeds to Allah and a desire to be fasting when that happened. The editor notes a weakness in the latter chain and points to supporting evidence."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What endured",
+      "certainty": "tradition",
+      "label": "Reported account · Report 310 · PDF p. 243",
+      "paragraphs": [
+        "ʿAlqamah asked ʿĀʾishah about singling out days. She drew his attention to the steadiness of the Prophet’s deeds and asked who could sustain as much as he did. Her answer shifts our attention from the calendar to the character of the person worshipping."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A short stretch of days does not tell us what a whole year looked like.",
+    "One account identifies days and another gives a reason.",
+    "A steady commitment can take different forms on different days."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 298 · PDF pp. 236–237",
+      "usage": "Two impressions"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 304–305 · PDF pp. 239–240",
+      "usage": "Two days that stood out"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 310 · PDF p. 243",
+      "usage": "What endured"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 236–246 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

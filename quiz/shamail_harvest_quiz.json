@@ -1,0 +1,97 @@
+[
+  {
+    "question": "Which detail belongs to the report that carries a caution about its strength?",
+    "options": [
+      "The description of the cup as wood held together with iron",
+      "The gift of fruit to a child",
+      "The pairing of cucumber with dates",
+      "The list of drinks Anas served"
+    ],
+    "answer": "The description of the cup as wood held together with iron",
+    "explanation": "The note beside report 195 concerns the description of the vessel. The list of drinks follows in report 196. The edition grades report 195 weak and lists the drinks separately in report 196.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_harvest",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which of these drinks does Anas specifically remember serving in the Prophet’s drinking vessel?",
+    "options": [
+      "Barley water",
+      "Tea",
+      "Coffee",
+      "Milk"
+    ],
+    "answer": "Milk",
+    "explanation": "Report 196 includes milk alongside water, a fruit drink and honey. The edition grades report 195 weak and lists the drinks separately in report 196.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_harvest",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which food appears in both the cucumber and the watermelon accounts?",
+    "options": [
+      "Gourd",
+      "Barley bread",
+      "Fresh ripe dates",
+      "Dried grapes"
+    ],
+    "answer": "Fresh ripe dates",
+    "explanation": "The accompaniment changes while the dates remain the same.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_harvest",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who received the first fruit of the harvest after the Prophet’s prayer?",
+    "options": [
+      "The tallest visitor",
+      "The youngest child the Prophet could see",
+      "The oldest farmer",
+      "The first trader to arrive"
+    ],
+    "answer": "The youngest child the Prophet could see",
+    "explanation": "The Prophet called the youngest child he could see and gave the fruit to that child.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_harvest",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "How are the two cities connected in the prayer about the harvest?",
+    "options": [
+      "Ibrāhīm’s prayer for Makkah is recalled while asking for blessings for Madinah",
+      "The people of Makkah sent measures to Madinah",
+      "A journey from Madinah to Makkah was about to begin",
+      "The children of Madinah carried the fruit to Makkah"
+    ],
+    "answer": "Ibrāhīm’s prayer for Makkah is recalled while asking for blessings for Madinah",
+    "explanation": "The Prophet recalled an earlier prayer for Makkah as he prayed for Madinah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_harvest",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  }
+]

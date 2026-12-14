@@ -72,6 +72,11 @@ const collections = [
     id: "luqman", title: "The Wisdom of Hakim Luqman", page: "luqman.html",
     source: "466087309-The-Wisdom-of-Hakim-Luqman.pdf", first: "luqman_gem_opening",
     parts: 9, bookends: false
+  },
+  {
+    id: "shamail", title: "The Sublime Beauty of the Prophet", page: "shamail.html",
+    source: "518423645-The-Sublime-Beauty-of-the-Prophet.pdf", first: "shamail_pages",
+    parts: 10, bookends: false
   }
 ];
 const byId = new Map(stories.map(s => [s.id, s]));

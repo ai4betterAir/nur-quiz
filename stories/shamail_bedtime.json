@@ -1,0 +1,85 @@
+{
+  "id": "shamail_bedtime",
+  "title": "A Roof at the End of the Day",
+  "subtitle": "What the bedtime prayers bring to mind",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "shamail_bedtime",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapter 39 · PDF pp. 206–210 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "At bedtime we may notice a pillow or a blanket. One supplication in this chapter invites us to remember how we got through the whole day and who might be going to sleep without shelter.",
+  "sections": [
+    {
+      "heading": "A hand and a prayer",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 254–255 · PDF pp. 206–207",
+      "paragraphs": [
+        "Al-Barāʾ ibn ʿĀzib remembered the Prophet ﷺ placing his right palm under his right cheek as he lay down. He asked Allah for protection on the day people would be raised. A neighbouring account speaks of the day people will be gathered."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Remembering Allah on waking",
+      "certainty": "tradition",
+      "label": "Reported account · Report 256 · PDF p. 207",
+      "paragraphs": [
+        "Ḥudhayfah describes words for both sides of sleep. As he lay down, the Prophet remembered Allah’s name and spoke of death and life. On waking he praised Allah for restoring life and remembered the final return to Him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Someone without shelter",
+      "certainty": "tradition",
+      "label": "Reported account · Report 259 · PDF pp. 209–210",
+      "paragraphs": [
+        "In another bedtime prayer, Anas remembers praise for food, drink, care and a place to stay. The prayer takes a turn. It recalls how many people have no one to look after them and nowhere to find shelter. A familiar room can prompt concern for a stranger."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Read the two wordings together to see what they share.",
+    "The two moments frame sleep with remembrance.",
+    "Gratitude and concern for other people can grow together."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 254–255 · PDF pp. 206–207",
+      "usage": "A hand and a prayer"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 256 · PDF p. 207",
+      "usage": "Remembering Allah on waking"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 259 · PDF pp. 209–210",
+      "usage": "Someone without shelter"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 206–210 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

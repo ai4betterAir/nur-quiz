@@ -1,0 +1,85 @@
+{
+  "id": "shamail_night",
+  "title": "A Night at Maymūnah’s Home",
+  "subtitle": "What Ibn ʿAbbās noticed when the house grew quiet",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "shamail_night",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapter 40 · PDF pp. 211–227 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "A young relative stayed overnight and watched the Prophet ﷺ prepare to pray. His memory includes a hanging waterskin, a recitation and a moment when he stepped forward to join in.",
+  "sections": [
+    {
+      "heading": "Why keep standing?",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 261–263 · PDF pp. 211–213",
+      "paragraphs": [
+        "Several reports describe the effort the Prophet put into prayer. People asked why he devoted so much effort to it when Allah had forgiven him. His answer turned their attention to gratitude. He wanted to be a thankful servant."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The young overnight guest",
+      "certainty": "tradition",
+      "label": "Reported account · Report 265 · PDF p. 214",
+      "paragraphs": [
+        "Ibn ʿAbbās stayed with Maymūnah, his mother’s sister. He even remembered lying across the width of the pillow. He was less exact about the time the Prophet woke up. It was around the middle of the night, perhaps a little earlier or later."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "From watching to joining",
+      "certainty": "tradition",
+      "label": "Reported account · Report 265 · PDF pp. 214–215",
+      "paragraphs": [
+        "The Prophet wiped the sleep from his face and recited the last ten verses of Sūrah Āl ʿImrān. He used water from the suspended waterskin for ablution and began to pray. Ibn ʿAbbās stood beside him. The account follows the prayer in pairs of units and mentions witr at the end."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Thankfulness can find expression in worship.",
+    "An honest memory can include both precise details and an estimate.",
+    "The guest learned by watching and then taking part."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 261–263 · PDF pp. 211–213",
+      "usage": "Why keep standing?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 265 · PDF p. 214",
+      "usage": "The young overnight guest"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 265 · PDF pp. 214–215",
+      "usage": "From watching to joining"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 211–227 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "shamail_barley",
+  "title": "How Did You Make the Bread?",
+  "subtitle": "A question about flour leads to a kitchen without sieves",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_barley",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 24–25 · PDF pp. 123–130 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "How do you learn about a meal eaten long ago? One person noticed a hand movement. Others kept asking questions until they could picture the preparation of the bread.",
+  "sections": [
+    {
+      "heading": "A small detail after a meal",
+      "certainty": "tradition",
+      "label": "Reported account · Report 141 · PDF p. 125",
+      "paragraphs": [
+        "Kaʿb ibn Mālik remembers the Prophet ﷺ eating with three fingers. His description follows the movement to the end of the meal, when the Prophet cleaned those fingers."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the breeze carried away",
+      "certainty": "tradition",
+      "label": "Reported account · Report 146 · PDF p. 128",
+      "paragraphs": [
+        "Someone asked Sahl ibn Saʿd about very fine white flour in the Prophet’s lifetime. His reply led to another question. Did they have sieves? Sahl said they had none. How, then, did they prepare barley? They blew across it so that the loose husks flew away, then kneaded the dough."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Where they set the food",
+      "certainty": "tradition",
+      "label": "Reported account · Report 147 · PDF pp. 128–129",
+      "paragraphs": [
+        "Anas remembered meals without a raised table. A later listener, Yūnus, asked Qatādah what the people had eaten on. Qatādah pointed to a familiar alternative, the leather mats used to spread out food."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A witness may remember even the last moment of a meal.",
+    "Follow-up questions turn a general memory into a description of a process.",
+    "Notice where the companion’s words end and a later explanation begins."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 141 · PDF p. 125",
+      "usage": "A small detail after a meal"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 146 · PDF p. 128",
+      "usage": "What the breeze carried away"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 147 · PDF pp. 128–129",
+      "usage": "Where they set the food"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 123–130 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

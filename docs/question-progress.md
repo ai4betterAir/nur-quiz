@@ -2,11 +2,13 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **1,024 questions**, including 838 linked to 139 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first book added 138 in 23 lessons and the second added 144 in 24 lessons. That makes 567 additions since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,154 active questions across the site.
+Islamic Studies now has **1,184 questions**, including 998 linked to 171 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first three book collections added another 138, 144 and 160 questions respectively. That makes 727 additions in 139 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,314 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
 [Read The Wisdom of Hakim Luqman](https://ai4betterair.github.io/nur-quiz/luqman.html) · [See the 139 entries used and 23 held back](luqman-plan.md)
+
+[Read The Sublime Beauty of the Prophet](https://ai4betterair.github.io/nur-quiz/shamail.html) · [See the 34 lessons and report numbers](shamail-plan.md)
 
 ## Coverage by book
 
@@ -21,10 +23,10 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | Winning Hearts & Souls | 2 | 9 | Individual delegations on PDF pp. 167–239 and the Farewell Pilgrimage from p. 243. A question on the pilgrimage year is already present. |
 | Miracles & Merits of Allah’s Messenger (both editions) | 2 | 9 | Family and companion reports, other signs and accounts of generosity. Cross-check the two editions before selecting further accounts. |
 | The Wisdom of Hakim Luqman | 25 | 148 | The book page also includes a five-question lesson credited to *Life and Times*, giving 26 lessons and 153 questions in reading order. [Review 23 held entries](luqman-plan.md). |
-| The Sublime Beauty of the Prophet | 2 | 8 | Meals, fruit, night conversation, fasting and recitation. Keep the edition’s notes on individual reports. |
+| The Sublime Beauty of the Prophet | 34 | 168 | Includes two earlier quizzes with eight questions. Selected accounts cover 53 of 56 chapters plus the introductory biography and two appendices. Chapters 14–16 are excluded. [Review the source list](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 1 | 4 | Regional geography, historical cities and timelines. Check the scanned map labels and dates against the accompanying text. |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **107** | **567** | |
+| **Total** | **139** | **727** | |
 
 The two *Miracles & Merits* files have different page layouts. The two units cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. Selected Atlas pages were checked. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -32,15 +34,15 @@ The two *Miracles & Merits* files have different page layouts. The two units cit
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 73 | 86 |
-| Hadith | 5 | 39 | 44 |
-| Seerah | 28 | 18 | 46 |
+| Qur’an | 13 | 83 | 96 |
+| Hadith | 5 | 99 | 104 |
+| Seerah | 28 | 53 | 81 |
 | Fiqh (Islamic Rulings) | 5 | 4 | 9 |
 | Islamic History | 21 | 13 | 34 |
 | Prophets in Islam | 375 | 241 | 616 |
-| Worship (Ibadah) | 5 | 22 | 27 |
-| Islamic Manners and Character | 5 | 157 | 162 |
-| **Islamic Studies** | **457** | **567** | **1,024** |
+| Worship (Ibadah) | 5 | 42 | 47 |
+| Islamic Manners and Character | 5 | 192 | 197 |
+| **Islamic Studies** | **457** | **727** | **1,184** |
 
 ## Review still needed
 
@@ -1373,3 +1375,387 @@ The Wisdom of Hakim Luqman · PDF pp. 65–72 (75-page edition)
 4. What can a reader reasonably conclude from finding a reference for a report?
 5. What did Aaliyah find during her Thursday check?
 6. Which detail gives the best evidence that Aaliyah put her chosen lesson into practice?
+
+### 108. [Two Books of Blank Pages](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_pages)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 18–28 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_pages_quiz.json)
+
+1. Which teacher does the biography single out as a major influence on al-Tirmidhī?
+2. Which work by al-Tirmidhī forms the main collection in this book?
+3. What did the teacher notice about the pages in front of al-Tirmidhī?
+4. How many further reports did the teacher choose for the second test?
+5. Why was the second set a more revealing test of memory?
+
+### 109. [A Companion Looks at the Moon](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_moon)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 29–49 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_moon_quiz.json)
+
+1. What did Jābir look at in the night sky as he made his comparison?
+2. Which colour does Jābir remember the Prophet wearing that evening?
+3. Why is the phrase “in Jābir’s eyes” important to this account?
+4. Who took the young al-Sāʾib to see the Prophet?
+5. How did the Prophet respond when told that the boy was in pain?
+
+### 110. [What Anas and ʿĀʾishah Noticed](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_hair)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 50–57 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_hair_quiz.json)
+
+1. Which feature did Anas use as a guide to hair length in report 24?
+2. How did Anas describe the texture when asked about the Prophet’s hair?
+3. What can we conclude from the two descriptions of hair length alone?
+4. On which side did the Prophet like to begin when combing, according to ʿĀʾishah?
+5. Which pair of routines does report 34 mention alongside combing?
+
+### 111. [A Father, a Son and a Question](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_father)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 58–70 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_father_quiz.json)
+
+1. Where did Anas remember seeing a little grey in report 37?
+2. Who came along with Abū Rimthah on his visit?
+3. What did the Prophet explain about the father and son in this report?
+4. Why can a report about personal responsibility appear in a chapter about dye?
+5. Which everyday object does the next chapter mention in connection with kohl?
+
+### 112. [Gratitude for a New Garment](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_garment)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 71–81 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_garment_quiz.json)
+
+1. Which garment did Umm Salamah remember as a favourite?
+2. What did the Prophet do to identify the new item in Abū Saʿīd’s account?
+3. What did the prayer consider beyond receiving the garment itself?
+4. What did Abū Hurayrah say had caused his earlier collapse?
+5. How does the linen function in Abū Hurayrah’s account?
+
+### 113. [A Gift and a Pair of Sandals](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_sandals)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 82–89 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_sandals_quiz.json)
+
+1. Who sent the plain black footwear in report 73?
+2. Which colour does the report give for the pair of khuffs?
+3. What feature of each sandal did Ibn ʿAbbās describe?
+4. Which foot comes first when taking off the sandals in report 84?
+5. A pupil remembers only that the right foot goes first. What needs to be added?
+
+### 114. [The Letters That Needed a Seal](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_letters)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 90–99 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_letters_quiz.json)
+
+1. What did the recipients expect to see on the letters?
+2. What metal was used for the signet ring in this account?
+3. How did Anas describe the layout of the three words on the signet?
+4. Which sequence follows Ibn ʿUmar’s account of who held the ring after the Prophet?
+5. Which question can the observation in report 103 answer directly?
+
+### 115. [Keeping Pace with the Prophet](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_pace)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 107–115 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_pace_quiz.json)
+
+1. What colour was the turban in the account of entering Makkah?
+2. Where did another witness remember the Prophet addressing people in a turban?
+3. Which two items did ʿĀʾishah show her visitors in report 119?
+4. What contrast makes Abū Hurayrah’s description of the walk vivid?
+5. How should a reader handle report 126 in light of this edition’s note?
+
+### 116. [The Moment He Sat Up](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_posture)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 116–122 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_posture_quiz.json)
+
+1. Where did Qaylah see the Prophet seated?
+2. Which detail describes Qaylah’s own response?
+3. Which warning came just as the Prophet sat up in Abū Bakrah’s account?
+4. Why does the warning against false testimony appear in a chapter about reclining?
+5. Who supported the Prophet as he came out to lead the prayer in Anas’s account?
+
+### 117. [How Did You Make the Bread?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_barley)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 123–130 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_barley_quiz.json)
+
+1. How many fingers does report 141 mention for eating?
+2. What grain did Sahl describe preparing?
+3. What happened just before kneading in Sahl’s account?
+4. Who supplied the detail about leather mats when Yūnus asked?
+5. Which pair of enquiries would help reconstruct both preparation and serving here?
+
+### 118. [The Tailor’s Bowl of Broth](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_gourd)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 131–150 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_gourd_quiz.json)
+
+1. Who invited the Prophet and prepared the meal Anas attended?
+2. What did the host serve alongside the broth?
+3. Which part of the tailor’s meal did Anas come to love after watching the Prophet?
+4. What explains Anas looking for particular pieces in report 160?
+5. What extra information does the visitor’s question in report 161 bring out?
+
+### 119. [Come a Little Closer](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_invitation)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 151–158 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_invitation_quiz.json)
+
+1. What in the reply helps identify the kind of washing under discussion?
+2. How did the Prophet first welcome the boy at the meal?
+3. Which part of the shared food was the boy directed to take from?
+4. Which two reminders went with taking the nearest portion?
+5. Which detail locates Abū Umāmah’s recollection at the end of a meal?
+
+### 120. [Who Gets the First Fruit?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_harvest)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 159–165 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_harvest_quiz.json)
+
+1. Which detail belongs to the report that carries a caution about its strength?
+2. Which of these drinks does Anas specifically remember serving in the Prophet’s drinking vessel?
+3. Which food appears in both the cucumber and the watermelon accounts?
+4. Who received the first fruit of the harvest after the Prophet’s prayer?
+5. How are the two cities connected in the prayer about the harvest?
+
+### 121. [What a Host Remembered](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_fragrance)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 166–176 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_fragrance_quiz.json)
+
+1. How did ʿĀʾishah describe the drink the Prophet liked so much?
+2. What would go beyond the information in report 204?
+3. Where was the water kept during the visit to Kabshah?
+4. What part of the waterskin did Kabshah preserve after the visit?
+5. How did Thumāmah learn the reason for Anas accepting perfume?
+
+### 122. [A Camel’s Mother](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_laughter)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 180–192 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_laughter_quiz.json)
+
+1. What did Jarīr say about approaching the Prophet after he accepted Islam?
+2. What did the Prophet ask the little boy about?
+3. How did Anas know the child addressed as Abū ʿUmayr?
+4. What did the man probably picture when he heard the word “offspring”?
+5. Why does the exchange illustrate the answer about truthfulness in the preceding report?
+
+### 123. [One More Verse](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_listening)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 193–205 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_listening_quiz.json)
+
+1. What did the companions share in the gatherings Jābir describes?
+2. What did the Prophet ask the rider to do after a verse?
+3. What does the number one hundred describe in the rider’s account?
+4. What agreement begins the story narrated by ʿĀʾishah?
+5. What is the first woman doing when she mentions difficult access to a mountaintop and little reward?
+
+### 124. [A Roof at the End of the Day](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_bedtime)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 206–210 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_bedtime_quiz.json)
+
+1. Where did al-Barāʾ remember the Prophet placing his right palm?
+2. What is the connection between the two wordings in reports 254 and 255?
+3. What does Ḥudhayfah recall being praised on waking?
+4. Which everyday gifts does the bedtime prayer in report 259 mention?
+5. How does the end of the bedtime prayer about food and shelter broaden the focus of the person giving thanks?
+
+### 125. [A Night at Maymūnah’s Home](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_night)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 211–227 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_night_quiz.json)
+
+1. What reason did the Prophet give when asked about his dedication to prayer?
+2. Whose home did Ibn ʿAbbās stay in that night?
+3. Which part of the overnight visit does Ibn ʿAbbās give as an estimate?
+4. What did the Prophet recite before going to the waterskin?
+5. When did Ibn ʿAbbās move from observing to participating in this account?
+
+### 126. [Eight Units in a Visitor’s Prayer](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_morning)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 228–235 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_morning_quiz.json)
+
+1. In whose house did this account of eight units take place?
+2. Which part of the day does the chapter heading associate with ḍuḥā?
+3. Which detail prevents a reader from confusing the prayer’s brevity with incomplete movements?
+4. Which distinction matters when summarising the reply to ʿAbdullāh ibn Saʿd?
+5. Which summary preserves both parts of the editorial note on report 297?
+
+### 127. [Watching a Month Go By](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_fasts)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 236–246 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_fasts_quiz.json)
+
+1. Which month did ʿĀʾishah single out as a full month of fasting after the move to Madinah?
+2. Why might visitors at two different times have described the voluntary fasts differently?
+3. Which pair of days did ʿĀʾishah mention together in report 304?
+4. What reason does the account from Abū Hurayrah give for the two days?
+5. How can ʿĀʾishah’s observation about consistency be read alongside her description of changing periods of fasting?
+
+### 128. [Listen for the Pause](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_recitation)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 247–251 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_recitation_quiz.json)
+
+1. What did Anas mean by madd in this description?
+2. Which surah supplies the phrases in Umm Salamah’s example?
+3. Which feature does Umm Salamah make especially clear by giving successive phrases?
+4. Did ʿĀʾishah remember the Prophet reciting softly or audibly?
+5. Who expressed relief at the ease allowed after hearing the answer about volume?
+
+### 129. [Will You Recite for Me?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_tears)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 252–256 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_tears_quiz.json)
+
+1. What familiar sound did the visitor use to describe the weeping during prayer?
+2. Why was Ibn Masʿūd initially surprised by the request to recite?
+3. What did the Prophet tell Ibn Masʿūd he enjoyed about listening to the Qur’an?
+4. Which moment in al-Nisāʾ does Ibn Masʿūd connect with seeing tears?
+5. What could Ibn Masʿūd directly observe about the listener when he reached that verse?
+
+### 130. [Time for Someone Else](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_home)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 257–270 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_home_quiz.json)
+
+1. What was inside the mattress ʿĀʾishah described?
+2. Which part of the mattress was leather?
+3. What choice did the Prophet offer the woman who needed to speak with him?
+4. Which question does the account of the woman leave unanswered?
+5. Which pair of tasks does ʿĀʾishah include in her answer about home life?
+
+### 131. [A Neighbour Remembers the Conversation](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_neighbour)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 271–283 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_neighbour_quiz.json)
+
+1. What was Zayd called to write down in the account given to his visitors?
+2. Which everyday topic did Zayd say the Prophet would talk about with them?
+3. Which description best fits the three conversations Zayd remembers?
+4. How did the companions recognise disapproval in Abū Saʿīd’s account?
+5. Which quality gives its name to the chapter containing Abū Saʿīd’s observation?
+
+### 132. [A Worker’s Fee and a Messenger’s Names](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_names)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 284–289 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_names_quiz.json)
+
+1. What was Anas asked about at the start of the chapter on cupping?
+2. What payment did Anas describe for Abū Ṭaybah?
+3. Which name in report 366 is explained in terms of gathering?
+4. What does the explanation of al-ʿĀqib emphasise?
+5. Which two descriptions appear together in the street encounter in report 367 but are absent from the list in 366?
+
+### 133. [Shade, Dates and Cool Water](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_dates)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 290–299 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_dates_quiz.json)
+
+1. What did ʿĀʾishah remember the household living on during that month?
+2. Where had Abū al-Haytham gone when his guests arrived?
+3. Which visitor specifically gave hunger as his reason for coming out?
+4. Why did the host bring dates at different stages of ripeness?
+5. Which detail belongs with dates and water in the Prophet’s reminder about blessings?
+
+### 134. [The Curtain Opened on Monday](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_curtain)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 300–315 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_curtain_quiz.json)
+
+1. How does report 378 divide the years of revelation between the two cities?
+2. Which comparison preserves the two figures attributed to Ibn ʿAbbās in this chapter?
+3. Who was leading the congregation when the curtain opened?
+4. What did the Prophet’s signal ask the congregation to do?
+5. Which detail in Anas’s recollection is a comparison expressing his personal impression?
+
+### 135. [A Plot of Land for Charity](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_legacy)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 316–320 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_legacy_quiz.json)
+
+1. Which item in report 399 is specifically described as set aside for charity?
+2. What does ṣadaqah mean in this account about the land?
+3. Whose support or provision is mentioned before the remainder in report 403?
+4. Which detail links the plot of land in report 399 with the remainder in report 403?
+5. How can a reader preserve the narrator’s distinction in report 405?
+
+### 136. [Can You Describe Whom You Saw?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_dream)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 321–327 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_dream_quiz.json)
+
+1. What did Ibn ʿAbbās ask the man who told him about a dream to describe?
+2. Which detail did the man who described his dream to Ibn ʿAbbās mention?
+3. What did Ibn ʿAbbās convey by comparing the description with seeing the person while awake?
+4. Who gives the closing advice about choosing whom to learn from in report 415?
+5. A classmate shares a religious quotation with no attribution. Which first step best applies Ibn Sīrīn’s advice?
+
+### 137. [A Biographer Looks Back](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_family)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 328–350 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_family_quiz.json)
+
+1. What kind of text follows the numbered reports in the first appendix?
+2. How does the biography explain the higher figure of sixty-five in one reckoning?
+3. Who took care of the young Muḥammad after his grandfather died?
+4. Why did people know Muḥammad as al-Amīn?
+5. Which two daughters help explain the title Dhū al-Nūrayn in this biography?
+
+### 138. [A Pen, a Letter and a Call](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_service)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 351–367 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_service_quiz.json)
+
+1. What responsibility did Zayd ibn Thābit and Muʿāwiyah share in this list?
+2. Why is the note on as-Sijill important when using the list of scribes?
+3. Which envoy does the biography pair with Heraclius?
+4. Which city is listed beside both Bilāl and Ibn Umm Maktūm?
+5. A student groups the callers by place. Whose name goes under Qubāʾ?
+
+### 139. [Who Is This Passage About?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_scope)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 371–389 (389-page edition)
+
+[Answers and explanations](../quiz/shamail_scope_quiz.json)
+
+1. Who is the focus of the final appendix in The Sublime Beauty of the Prophet?
+2. How does al-Nawawī organise his brief discussion at the start of the appendix?
+3. What does the opening footnote of Appendix II ask readers to look for before accepting a claim of a special distinction?
+4. Which subject appears under the fourth category on PDF page 380?
+5. What misunderstanding does the author hope to prevent by discussing the scope of an account?

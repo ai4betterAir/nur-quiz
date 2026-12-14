@@ -1,0 +1,65 @@
+{
+  "id": "shamail_letters",
+  "title": "The Letters That Needed a Seal",
+  "subtitle": "How a ring became part of a correspondence",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "shamail_letters",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 12–13 · PDF pp. 90–99 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "The Prophet ﷺ wanted letters to reach rulers abroad. Before the letters went out, he was told something about the way those rulers received official messages.",
+  "sections": [
+    {
+      "heading": "A sign on the letter",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 90–92 · PDF pp. 91–93",
+      "paragraphs": [
+        "Anas recalled that the intended recipients expected letters to bear a seal. A silver signet ring was made. The inscription identified Muḥammad as Allah’s Messenger. In one account Anas even recalls the three words of the Arabic inscription occupying separate lines."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two questions about one ring",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 94, 103 · PDF pp. 93–94, 99",
+      "paragraphs": [
+        "Ibn ʿUmar traced the ring’s later history through Abū Bakr, ʿUmar and ʿUthmān. It was lost in the well of Arīs. A different report from Anas recalls seeing the Prophet wear a ring on his right hand. One witness follows an object through time. Another describes a particular observation."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The purpose of the ring helps explain its inscription.",
+    "A question about custody calls for different evidence from a question about appearance."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 90–92 · PDF pp. 91–93",
+      "usage": "A sign on the letter"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 94, 103 · PDF pp. 93–94, 99",
+      "usage": "Two questions about one ring"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 90–99 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "question": "In whose house did this account of eight units take place?",
+    "options": [
+      "Ḥafṣah’s",
+      "Maymūnah’s",
+      "Umm Hāniʾ’s",
+      "Kabshah’s"
+    ],
+    "answer": "Umm Hāniʾ’s",
+    "explanation": "Umm Hāniʾ describes a visit to her own home in Makkah.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_morning",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which part of the day does the chapter heading associate with ḍuḥā?",
+    "options": [
+      "The middle of the night",
+      "Mid-morning",
+      "Just after sunset",
+      "Before dawn"
+    ],
+    "answer": "Mid-morning",
+    "explanation": "The translation describes ḍuḥā as the mid-morning prayer.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_morning",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail prevents a reader from confusing the prayer’s brevity with incomplete movements?",
+    "options": [
+      "The bowing and prostration were completed fully",
+      "The visitor had arrived in Makkah",
+      "A bath preceded the prayer",
+      "The narrator named the day"
+    ],
+    "answer": "The bowing and prostration were completed fully",
+    "explanation": "Umm Hāniʾ explicitly mentions both the short duration and the completeness of these movements.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_morning",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which distinction matters when summarising the reply to ʿAbdullāh ibn Saʿd?",
+    "options": [
+      "A Friday and a Saturday",
+      "A large house and a small house",
+      "A traveller and a visitor to Makkah",
+      "Voluntary prayer and prescribed prayer"
+    ],
+    "answer": "Voluntary prayer and prescribed prayer",
+    "explanation": "The report explicitly makes an exception for prescribed prayers. The edition identifies a weak chain here and points to supporting evidence in al-Bukhārī.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_morning",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which summary preserves both parts of the editorial note on report 297?",
+    "options": [
+      "The editor dismisses all evidence on the subject",
+      "This chain alone settles every question about prayer",
+      "This chain is weak and the editor cites support elsewhere",
+      "The editor gives no information about this chain"
+    ],
+    "answer": "This chain is weak and the editor cites support elsewhere",
+    "explanation": "The note names a weakness in this chain and cites supporting evidence from al-Bukhārī.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_morning",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  }
+]

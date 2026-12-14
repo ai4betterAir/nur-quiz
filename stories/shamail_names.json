@@ -1,0 +1,86 @@
+{
+  "id": "shamail_names",
+  "title": "A Worker’s Fee and a Messenger’s Names",
+  "subtitle": "Listening for what each question asks",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_names",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 50–51 · PDF pp. 284–289 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "One person asked Anas about the earnings of a worker. A few pages later, the book records names the Prophet ﷺ used for himself. In both cases a small detail helps explain a person’s role.",
+  "sections": [
+    {
+      "heading": "A question about earnings",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 360–361 · PDF pp. 284–285",
+      "paragraphs": [
+        "When asked about the earnings of a person who performed cupping, Anas recalled Abū Ṭaybah. The Prophet directed that the worker receive two measures of food. Another account mentions an instruction to pay the worker his fee. These details tell us about payment for work in this historical setting.",
+        "The editor notes a weakness in the chain of report 361 and points to supporting reports on either side."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Names with meanings",
+      "certainty": "tradition",
+      "label": "Reported account · Report 366 · PDF p. 288",
+      "paragraphs": [
+        "The Prophet named himself Muḥammad and Aḥmad. He also used names that the report goes on to explain. Al-Ḥāshir refers to gathering. Al-ʿĀqib points to his place at the end of the line of prophets, with no prophet to come after him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "An encounter on a street",
+      "certainty": "tradition",
+      "label": "Reported account · Report 367 · PDF p. 289",
+      "paragraphs": [
+        "A companion remembered meeting the Prophet on a street in Madinah. Among the familiar names Muḥammad and Aḥmad, this account includes the Prophet of Mercy and the Prophet of Repentance. Reading the two accounts together gives us a wider vocabulary for speaking of his mission."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Look first at the question Anas was answering.",
+    "The explanations within the report help a reader distinguish the names.",
+    "A second account adds descriptions centred on mercy and repentance."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 360–361 · PDF pp. 284–285",
+      "usage": "A question about earnings"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 366 · PDF p. 288",
+      "usage": "Names with meanings"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 367 · PDF p. 289",
+      "usage": "An encounter on a street"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 284–289 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

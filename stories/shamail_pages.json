@@ -1,0 +1,65 @@
+{
+  "id": "shamail_pages",
+  "title": "Two Books of Blank Pages",
+  "subtitle": "A meeting on the road to Makkah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_pages",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Introduction · PDF pp. 18–28 (389-page edition). The opening biography describes the compiler of al-Shamāʾil.",
+  "summary": "Al-Tirmidhī thought he had brought his notes to a meeting with a teacher. When he opened the books, he discovered he had brought the wrong ones.",
+  "sections": [
+    {
+      "heading": "A student who travelled",
+      "certainty": "editorial",
+      "label": "Biographical account · PDF pp. 23–24, 27",
+      "paragraphs": [
+        "The introduction describes Muḥammad ibn ʿĪsā al-Tirmidhī travelling to hear reports from teachers. It names al-Bukhārī as an especially important teacher. Among the works listed are his Sunan and the collection of descriptions and memories known as al-Shamāʾil."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second test of memory",
+      "certainty": "editorial",
+      "label": "Biographical account · PDF pp. 25–26",
+      "paragraphs": [
+        "On the road to Makkah, al-Tirmidhī recognised a teacher whose reports he wanted to hear. When the teacher saw the blank pages, the student explained the mix-up and repeated what he had heard. The teacher suspected he already knew those reports. At the student’s invitation, he tried forty others. The biography says al-Tirmidhī recited those back too."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Tirmidhī studied with al-Bukhārī and other teachers.",
+    "The second set addressed the teacher’s doubt about prior preparation."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "PDF pp. 23–24, 27",
+      "usage": "A student who travelled"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "PDF pp. 25–26",
+      "usage": "A second test of memory"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 18–28 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

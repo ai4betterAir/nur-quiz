@@ -1,0 +1,66 @@
+{
+  "id": "shamail_dream",
+  "title": "Can You Describe Whom You Saw?",
+  "subtitle": "A question near the end of al-Shamāʾil",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_dream",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapter 56 · PDF pp. 321–327 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "The book began with people describing the Prophet ﷺ. Near its close, the reader hears another description. This time it comes from a man telling Ibn ʿAbbās about a dream.",
+  "sections": [
+    {
+      "heading": "A question before a response",
+      "certainty": "tradition",
+      "label": "Reported account · Report 410 · PDF pp. 324–325",
+      "paragraphs": [
+        "A man told Ibn ʿAbbās he had seen the Prophet in his sleep. Ibn ʿAbbās asked him to describe the person he had seen. The man spoke about his build, his eyes, a pleasant smile and his beard. Ibn ʿAbbās responded that even seeing him while awake could hardly have produced a fuller description.",
+        "We can follow this conversation and notice how carefully the men attended to details without trying to interpret anyone else’s dream."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Whom do we learn from?",
+      "certainty": "tradition",
+      "label": "Reported account · Report 415 · PDF pp. 326–327",
+      "paragraphs": [
+        "At the close of the collection, Ibn Sīrīn urges learners to consider whom they take their religious knowledge from. The speaker here is a scholar giving counsel. A reader who has spent the book following the names of narrators can see why the compiler might close on this point."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The question drew out an account in the speaker’s own words.",
+    "Notice the speaker and the source before passing on a teaching."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 410 · PDF pp. 324–325",
+      "usage": "A question before a response"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 415 · PDF pp. 326–327",
+      "usage": "Whom do we learn from?"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 321–327 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

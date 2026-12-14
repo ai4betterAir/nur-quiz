@@ -1,0 +1,85 @@
+{
+  "id": "shamail_recitation",
+  "title": "Listen for the Pause",
+  "subtitle": "What three listeners tell us about recitation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "shamail_recitation",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapter 44 · PDF pp. 247–251 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "Imagine describing a recitation to someone who could not hear it. You might describe a sound that lasts, the spaces between phrases or how far the voice carries.",
+  "sections": [
+    {
+      "heading": "The sound of a word",
+      "certainty": "tradition",
+      "label": "Reported account · Report 315 · PDF p. 248",
+      "paragraphs": [
+        "Someone asked Anas how the Prophet ﷺ recited the Qur’an. Anas answered with a word for lengthening, madd. He had listened closely enough to notice how sounds were held."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The space between phrases",
+      "certainty": "tradition",
+      "label": "Reported account · Report 316 · PDF p. 248",
+      "paragraphs": [
+        "Umm Salamah illustrated the recitation with the opening of al-Fātiḥah. After the words praising Allah as Lord of the worlds, she describes a pause. After the words about His mercy, the Prophet pauses again. Her example lets a listener hear where one part ends and the next begins."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two possible volumes",
+      "certainty": "tradition",
+      "label": "Reported account · Report 317 · PDF p. 249",
+      "paragraphs": [
+        "ʿAbdullāh ibn Abī Qays asked ʿĀʾishah if the Prophet recited softly or audibly. Both, she replied, at different times. It was the questioner who responded with praise for the ease that Allah had allowed."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Madd describes lengthening in recitation.",
+    "A demonstration can make the rhythm of a passage clear.",
+    "Notice which words belong to the questioner as well as the answer."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 315 · PDF p. 248",
+      "usage": "The sound of a word"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 316 · PDF p. 248",
+      "usage": "The space between phrases"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 317 · PDF p. 249",
+      "usage": "Two possible volumes"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 247–251 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

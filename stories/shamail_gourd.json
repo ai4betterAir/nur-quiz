@@ -1,0 +1,85 @@
+{
+  "id": "shamail_gourd",
+  "title": "The Tailor’s Bowl of Broth",
+  "subtitle": "How Anas came to love an ingredient",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_gourd",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapter 26 · PDF pp. 131–150 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "A tailor invited the Prophet ﷺ for a meal. Anas ibn Mālik went along. Of all the things he could have remembered about that invitation, one vegetable stayed with him.",
+  "sections": [
+    {
+      "heading": "Looking around the bowl",
+      "certainty": "tradition",
+      "label": "Reported account · Report 162 · PDF pp. 137–138",
+      "paragraphs": [
+        "Their host served barley bread and broth with dried meat and pieces of gourd. Anas watched the Prophet looking around the sides of the bowl for the gourd. From that meal onwards, Anas had a lasting fondness for it himself."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Remembering what a guest likes",
+      "certainty": "tradition",
+      "label": "Reported account · Report 160 · PDF p. 136",
+      "paragraphs": [
+        "Elsewhere Anas tells how he looked for pieces of gourd to offer the Prophet. He already knew how much the Prophet enjoyed it. The report leaves the occasion open, so we can appreciate the gesture without assuming this was the tailor’s meal."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Making a meal go further",
+      "certainty": "tradition",
+      "label": "Reported account · Report 161 · PDF p. 137",
+      "paragraphs": [
+        "A visitor in another account saw gourd cut into pieces and asked about it. The Prophet explained that it helped increase the amount of food. The visitor learned something about preparing a meal that a guest might never think to ask."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Someone else’s enjoyment can change how we look at familiar food.",
+    "Remembering a preference can help us look after a guest.",
+    "Taste and quantity are two different reasons to notice an ingredient."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 162 · PDF pp. 137–138",
+      "usage": "Looking around the bowl"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 160 · PDF p. 136",
+      "usage": "Remembering what a guest likes"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 161 · PDF p. 137",
+      "usage": "Making a meal go further"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 131–150 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

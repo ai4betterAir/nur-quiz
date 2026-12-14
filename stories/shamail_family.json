@@ -1,0 +1,85 @@
+{
+  "id": "shamail_family",
+  "title": "A Biographer Looks Back",
+  "subtitle": "How al-Nawawī brings family memories and dates together",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "shamail_family",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Appendix I · PDF pp. 328–350 (389-page edition). This reading draws on the accompanying appendix, separately from al-Tirmidhī’s numbered reports.",
+  "summary": "After the numbered reports, the book changes form. The first appendix is an abridged biography by Imam al-Nawawī. He can pause over a difference between reports and explain which reading he favours.",
+  "sections": [
+    {
+      "heading": "Returning to the question of age",
+      "certainty": "editorial",
+      "label": "Biographical account · PDF pp. 328, 333–334",
+      "paragraphs": [
+        "Remember the different ages in the chapter on the Prophet’s passing? Al-Nawawī describes how scholars tried to reconcile them. One way of counting included both the year of birth and the year of death. Another rounded the figure down to decades. Al-Nawawī favours sixty-three. Here we can read a biographer’s judgement alongside the accounts preserved by the compiler."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A child in the care of relatives",
+      "certainty": "editorial",
+      "label": "Biographical account · PDF pp. 339–340",
+      "paragraphs": [
+        "The biography tells how the orphaned Muḥammad ﷺ grew up under the care of his grandfather ʿAbd al-Muṭṭalib and then his uncle Abū Ṭālib. As he grew, people saw how truthfully he spoke and how reliably he could be trusted. They knew him as al-Amīn."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two lights",
+      "certainty": "editorial",
+      "label": "Biographical account · PDF p. 344",
+      "paragraphs": [
+        "The account names four daughters, Zaynab, Fāṭimah, Ruqayyah and Umm Kulthūm. It explains that ʿUthmān was married to Ruqayyah and later, after her death, to Umm Kulthūm. These two family ties explain his title Dhū al-Nūrayn, the Possessor of Two Lights."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A biography can compare several reports and offer an explanation for a difference.",
+    "The biography connects a name people used with conduct they witnessed.",
+    "A title can preserve a memory of family relationships."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "PDF pp. 328, 333–334",
+      "usage": "Returning to the question of age"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "PDF pp. 339–340",
+      "usage": "A child in the care of relatives"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "PDF p. 344",
+      "usage": "Two lights"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 328–350 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

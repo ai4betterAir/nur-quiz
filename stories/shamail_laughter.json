@@ -1,0 +1,85 @@
+{
+  "id": "shamail_laughter",
+  "title": "A Camel’s Mother",
+  "subtitle": "How a playful answer could still be true",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_laughter",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 35–36 · PDF pp. 180–192 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "A man needed a camel to ride. The answer he received seemed to offer something much too small. The surprise turns on what the man thought one word meant.",
+  "sections": [
+    {
+      "heading": "A familiar welcome",
+      "certainty": "tradition",
+      "label": "Reported account · Report 230 · PDF p. 183",
+      "paragraphs": [
+        "Jarīr ibn ʿAbdullāh recalled the welcome he received after accepting Islam. He could approach the Prophet ﷺ without being turned away. His memories of their meetings include the Prophet greeting him with laughter."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Remembering a little bird",
+      "certainty": "tradition",
+      "label": "Reported account · Report 236 · PDF p. 189",
+      "paragraphs": [
+        "Anas gives us a glimpse of the Prophet talking to his younger brother. He called the child Abū ʿUmayr and asked him about his little bird, al-nughayr. Read the two names aloud and listen for the rhyme. The Prophet had found a subject that mattered to the boy."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The answer to the puzzle",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 237–238 · PDF p. 190",
+      "paragraphs": [
+        "When the companions asked about joking, the Prophet explained that he spoke truthfully even in fun. Here is the puzzle from the next report. A man asked for a mount and was offered the offspring of a she-camel. He wondered how that would help. The Prophet reminded him that even a full-grown camel has a mother."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Jarīr remembered being made welcome.",
+    "Sharing a child’s interests can make conversation feel personal.",
+    "The surprise depends on a true description that can be heard in two ways."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 230 · PDF p. 183",
+      "usage": "A familiar welcome"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 236 · PDF p. 189",
+      "usage": "Remembering a little bird"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 237–238 · PDF p. 190",
+      "usage": "The answer to the puzzle"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 180–192 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

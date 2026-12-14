@@ -1,0 +1,85 @@
+{
+  "id": "shamail_legacy",
+  "title": "A Plot of Land for Charity",
+  "subtitle": "Three ways of describing what was left behind",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_legacy",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapter 55 · PDF pp. 316–320 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "In a few pages the reader meets a piece of land, a statement about providing for others and a narrator who is careful about a phrase he cannot quite remember.",
+  "sections": [
+    {
+      "heading": "What became of the land?",
+      "certainty": "tradition",
+      "label": "Reported account · Report 399 · PDF p. 316",
+      "paragraphs": [
+        "An account from the brother of Juwayriyyah mentions a plot of land among the few possessions associated with the Prophet ﷺ at his death. There is an important detail attached to the land. The Prophet had designated it for charity, or ṣadaqah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The needs mentioned first",
+      "certainty": "tradition",
+      "label": "Reported account · Report 403 · PDF p. 319",
+      "paragraphs": [
+        "Abū Hurayrah relates a statement about what the Prophet himself would leave. It mentions support for his wives and provision for his worker before describing the remainder as charity. The wording concerns the Prophet’s own arrangements."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A narrator marks a doubt",
+      "certainty": "tradition",
+      "label": "Reported account · Report 405 · PDF p. 320",
+      "paragraphs": [
+        "ʿĀʾishah’s account lists things the Prophet did not leave behind, including dinars, dirhams, sheep and camels. The narrator then marks uncertainty over whether she added another phrase. That small admission tells a reader precisely where his confidence ended."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The purpose attached to the land matters as much as the fact that it existed.",
+    "Keep the people receiving support in view when reading about the remainder.",
+    "A doubt about one phrase need not be extended to the whole account."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 399 · PDF p. 316",
+      "usage": "What became of the land?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 403 · PDF p. 319",
+      "usage": "The needs mentioned first"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 405 · PDF p. 320",
+      "usage": "A narrator marks a doubt"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 316–320 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

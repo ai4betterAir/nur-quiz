@@ -1,0 +1,85 @@
+{
+  "id": "shamail_fragrance",
+  "title": "What a Host Remembered",
+  "subtitle": "Three memories of drinks, a visit and perfume",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "shamail_fragrance",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 31–33 · PDF pp. 166–176 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "A guest may leave a host with a memory of a particular visit. Someone who knows the guest well may remember a preference that showed up again and again.",
+  "sections": [
+    {
+      "heading": "Two words about a drink",
+      "certainty": "tradition",
+      "label": "Reported account · Report 204 · PDF p. 166",
+      "paragraphs": [
+        "ʿĀʾishah described the drink dearest to the Prophet ﷺ by its sweetness and coolness. Try to picture a drink from those two details. Several drinks might fit, which is why we cannot work out a single recipe from her words."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A visit to Kabshah",
+      "certainty": "tradition",
+      "label": "Reported account · Report 212 · PDF p. 171",
+      "paragraphs": [
+        "Kabshah bint Thābit remembered the Prophet entering her home and drinking from a waterskin that hung there. Afterwards she kept the part of the waterskin he had drunk from. The note in brackets helps a reader understand why that spot mattered to her."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A gift Anas would accept",
+      "certainty": "tradition",
+      "label": "Reported account · Report 217 · PDF p. 174",
+      "paragraphs": [
+        "Thumāmah noticed that Anas ibn Mālik would accept perfume whenever it was offered. Anas himself supplied the reason. He remembered that the Prophet did not turn down perfume. One person’s practice helped keep another person’s example in view."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A description can tell us a preference without naming the ingredients.",
+    "A household object can carry a memory of a guest.",
+    "Thumāmah tells us what he saw and what Anas told him."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 204 · PDF p. 166",
+      "usage": "Two words about a drink"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 212 · PDF p. 171",
+      "usage": "A visit to Kabshah"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 217 · PDF p. 174",
+      "usage": "A gift Anas would accept"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 166–176 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

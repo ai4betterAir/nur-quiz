@@ -1,0 +1,66 @@
+{
+  "id": "shamail_curtain",
+  "title": "The Curtain Opened on Monday",
+  "subtitle": "A timeline and the final glimpse that Anas remembered",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "shamail_curtain",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 53–54 · PDF pp. 300–315 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "A number can mark the end of a lifetime. Anas remembered a moment. People were praying together when a curtain moved and he saw the Prophet ﷺ.",
+  "sections": [
+    {
+      "heading": "Two cities in one account",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 378–381 · PDF pp. 300–302",
+      "paragraphs": [
+        "In report 378, Ibn ʿAbbās describes thirteen years of revelation in Makkah and ten years in Madinah. The account gives the Prophet’s age at his passing as sixty-three. The next two reports also say sixty-three.",
+        "A reader who turns the page will find another narration attributed to Ibn ʿAbbās giving sixty-five. To compare these texts accurately, keep the report number beside each figure. The difference is present in the collection itself."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The congregation stays in place",
+      "certainty": "tradition",
+      "label": "Reported account · Report 385 · PDF pp. 304–305",
+      "paragraphs": [
+        "Anas recalled his last sight of the Prophet. On Monday the people stood behind Abū Bakr in prayer. The Prophet drew back a curtain. Anas compared the beauty of his face to a page of the Qur’an. When the people stirred, the Prophet signalled for them to stay where they were. Abū Bakr continued leading and the curtain closed. The Prophet passed away later that day."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Attributing a number to a particular account makes it possible to compare variants.",
+    "Anas relates the final glimpse from his own place among the worshippers."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 378–381 · PDF pp. 300–302",
+      "usage": "Two cities in one account"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 385 · PDF pp. 304–305",
+      "usage": "The congregation stays in place"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 300–315 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

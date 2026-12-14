@@ -1,0 +1,97 @@
+[
+  {
+    "question": "Which teacher does the biography single out as a major influence on al-Tirmidhī?",
+    "options": [
+      "Al-Bukhārī",
+      "Al-Saʿdī",
+      "Ibn Kathīr",
+      "Al-Nawawī"
+    ],
+    "answer": "Al-Bukhārī",
+    "explanation": "The biographical introduction names al-Bukhārī as a particularly influential teacher.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_pages",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which work by al-Tirmidhī forms the main collection in this book?",
+    "options": [
+      "Al-Muwaṭṭaʾ",
+      "Riyāḍ al-Ṣāliḥīn",
+      "Tafsīr Ibn Kathīr",
+      "Al-Shamāʾil"
+    ],
+    "answer": "Al-Shamāʾil",
+    "explanation": "The introduction lists al-Shamāʾil among the compiler’s works.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_pages",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the teacher notice about the pages in front of al-Tirmidhī?",
+    "options": [
+      "They held a map",
+      "They were torn",
+      "They were blank",
+      "They were wet"
+    ],
+    "answer": "They were blank",
+    "explanation": "Al-Tirmidhī had picked up volumes with empty pages.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_pages",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How many further reports did the teacher choose for the second test?",
+    "options": [
+      "Four",
+      "Forty",
+      "Fourteen",
+      "Twenty"
+    ],
+    "answer": "Forty",
+    "explanation": "The account says the teacher chose forty more reports.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_pages",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why was the second set a more revealing test of memory?",
+    "options": [
+      "It addressed the possibility that he knew the first set already",
+      "It let him read his original notes",
+      "It contained only the opening words of each report",
+      "It allowed him to practise with a friend first"
+    ],
+    "answer": "It addressed the possibility that he knew the first set already",
+    "explanation": "The teacher chose different material after wondering whether the first set had been memorised earlier.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_pages",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

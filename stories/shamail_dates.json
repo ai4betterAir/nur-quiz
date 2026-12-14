@@ -1,0 +1,85 @@
+{
+  "id": "shamail_dates",
+  "title": "Shade, Dates and Cool Water",
+  "subtitle": "A visit to Abū al-Haytham’s garden",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "shamail_dates",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapter 52 · PDF pp. 290–299 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "A visitor could be grateful for the simplest meal. Two accounts in the chapter on daily provisions show why water and dates could mean so much.",
+  "sections": [
+    {
+      "heading": "A month without cooking",
+      "certainty": "tradition",
+      "label": "Reported account · Report 370 · PDF p. 291",
+      "paragraphs": [
+        "ʿĀʾishah recalled a time when a whole month could go by without the family lighting a fire to cook. What did they have in the meantime? She named dates and water. Her words give a measure of the hardship the household sometimes experienced."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A host comes home",
+      "certainty": "tradition",
+      "label": "Reported account · Report 372 · PDF p. 293",
+      "paragraphs": [
+        "Abū Hurayrah tells of the Prophet ﷺ going out at an unusual hour. Abū Bakr wanted to see him and offer a greeting. ʿUmar, who arrived a little later, spoke of hunger. The Prophet knew that feeling too. They went to visit Abū al-Haytham. His wife explained his absence. Soon he came back carrying a heavy waterskin."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why bring the whole cluster?",
+      "certainty": "tradition",
+      "label": "Reported account · Report 372 · PDF p. 294",
+      "paragraphs": [
+        "In the garden, Abū al-Haytham put down a mat and brought a cluster of dates. Why had he not picked out just the ripe ones? He wanted his guests to choose for themselves. After they had eaten and drunk, the Prophet named the shade, ripe dates and cold water among the blessings for which they would be accountable."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A period without cooking could still include food and drink.",
+    "The host was already out fetching something his guests would appreciate.",
+    "The host offered a choice, and the guests were reminded to recognise ordinary blessings."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 370 · PDF p. 291",
+      "usage": "A month without cooking"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 372 · PDF p. 293",
+      "usage": "A host comes home"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 372 · PDF p. 294",
+      "usage": "Why bring the whole cluster?"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 290–299 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

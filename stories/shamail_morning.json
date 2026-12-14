@@ -1,0 +1,85 @@
+{
+  "id": "shamail_morning",
+  "title": "Eight Units in a Visitor’s Prayer",
+  "subtitle": "What Umm Hāniʾ noticed about pace and completeness",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "shamail_morning",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 41–42 · PDF pp. 228–235 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "One person observed a visit to a home in Makkah. Another asked a question about prayer at home. The two accounts show how a setting can shape a question.",
+  "sections": [
+    {
+      "heading": "A morning in Makkah",
+      "certainty": "tradition",
+      "label": "Reported account · Report 290 · PDF pp. 229–230",
+      "paragraphs": [
+        "Umm Hāniʾ remembered the Prophet ﷺ visiting her house on the day of the conquest of Makkah. After bathing he prayed eight units. She remembered how brief the prayer seemed and also how fully he completed the bowing and prostration. The book places her account in the chapter on ḍuḥā, the mid-morning prayer."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A house close to the mosque",
+      "certainty": "tradition",
+      "label": "Reported account · Report 297 · PDF pp. 234–235",
+      "paragraphs": [
+        "ʿAbdullāh ibn Saʿd asked about voluntary prayer at home and in the mosque. The reported reply draws attention to how close the Prophet’s home was to the mosque. It expresses a preference for praying at home while making an exception for prescribed prayers."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A note about the chain",
+      "certainty": "editorial",
+      "label": "Edition notes · Report 297 · PDF p. 235",
+      "paragraphs": [
+        "The editor describes this chain of transmission as weak and points to supporting evidence in al-Bukhārī. A careful reader keeps both parts of the note together."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Umm Hāniʾ paid attention both to pace and to the movements within each unit.",
+    "The question and the stated exception help define the scope of the reply.",
+    "The strength of one chain and the presence of other evidence are separate questions."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 290 · PDF pp. 229–230",
+      "usage": "A morning in Makkah"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 297 · PDF pp. 234–235",
+      "usage": "A house close to the mosque"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 297 · PDF p. 235",
+      "usage": "A note about the chain"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 228–235 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "shamail_moon",
+  "title": "A Companion Looks at the Moon",
+  "subtitle": "Two memories of the Prophet’s appearance",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_moon",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 1–2 · PDF pp. 29–49 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "One companion described an evening outdoors. Another remembered a visit with his aunt. What each person noticed depended partly on where he stood.",
+  "sections": [
+    {
+      "heading": "A clear evening",
+      "certainty": "tradition",
+      "label": "Reported account · Report 10 · PDF pp. 38–39",
+      "paragraphs": [
+        "Jābir ibn Samurah recalled a bright moonlit night. The Prophet ﷺ was wearing red. Jābir looked from him to the moon and back again. In Jābir’s eyes the Prophet was more beautiful. His words let us hear the affection behind the comparison.",
+        "The editor flags a weak narrator in this chain and cites other support for the moon comparison."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The boy who stood behind him",
+      "certainty": "tradition",
+      "label": "Reported account · Report 16 · PDF pp. 43–44",
+      "paragraphs": [
+        "Al-Sāʾib ibn Yazīd remembered his maternal aunt taking him to the Prophet because he was in pain. The Prophet passed his hand over the boy’s head and prayed for a blessing for him. Later, standing behind him, the boy noticed the mark between his shoulders known as the Seal of Prophethood."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Jābir describes what he saw and how it struck him.",
+    "A visit for care became a memory of the Prophet’s kindness."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 10 · PDF pp. 38–39",
+      "usage": "A clear evening"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 16 · PDF pp. 43–44",
+      "usage": "The boy who stood behind him"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 29–49 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

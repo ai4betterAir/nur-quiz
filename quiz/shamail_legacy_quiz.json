@@ -1,0 +1,97 @@
+[
+  {
+    "question": "Which item in report 399 is specifically described as set aside for charity?",
+    "options": [
+      "A bag of dates",
+      "A wooden cup",
+      "A silver ring",
+      "A plot of land"
+    ],
+    "answer": "A plot of land",
+    "explanation": "The account identifies the charitable purpose of the plot of land.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_legacy",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does ṣadaqah mean in this account about the land?",
+    "options": [
+      "A journey",
+      "A letter",
+      "Charity",
+      "A garden path"
+    ],
+    "answer": "Charity",
+    "explanation": "The word describes the charitable purpose assigned to the land.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_legacy",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Whose support or provision is mentioned before the remainder in report 403?",
+    "options": [
+      "Visitors to the mosque and their hosts",
+      "The Prophet’s wives and his worker",
+      "Farmers and their neighbours",
+      "Travellers and their guides"
+    ],
+    "answer": "The Prophet’s wives and his worker",
+    "explanation": "The statement names the wives and the worker before speaking about what is left.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_legacy",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail links the plot of land in report 399 with the remainder in report 403?",
+    "options": [
+      "Both are described in connection with charity",
+      "Both were received on the same journey",
+      "Both are assigned to a visiting merchant",
+      "Both are counted as coins"
+    ],
+    "answer": "Both are described in connection with charity",
+    "explanation": "The object in the first report and the remainder in the second are each associated with ṣadaqah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_legacy",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How can a reader preserve the narrator’s distinction in report 405?",
+    "options": [
+      "Use the uncertainty to change the land account",
+      "Present every word as equally certain",
+      "Delete the list of coins and animals",
+      "Keep the definite list separate from the uncertain additional wording"
+    ],
+    "answer": "Keep the definite list separate from the uncertain additional wording",
+    "explanation": "The narrator places his doubt on an additional phrase after the items already listed.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_legacy",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  }
+]

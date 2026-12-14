@@ -1,0 +1,85 @@
+{
+  "id": "shamail_service",
+  "title": "A Pen, a Letter and a Call",
+  "subtitle": "People who served the community in different ways",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "shamail_service",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Appendix I · PDF pp. 351–367 (389-page edition). This reading draws on the accompanying appendix, separately from al-Tirmidhī’s numbered reports.",
+  "summary": "A message may need someone to write it, someone to carry it or someone to call out so that others can hear. The first appendix introduces us to people remembered for each of these tasks.",
+  "sections": [
+    {
+      "heading": "A familiar name among the scribes",
+      "certainty": "editorial",
+      "label": "Biographical account · PDF pp. 351–352",
+      "paragraphs": [
+        "Zayd ibn Thābit, whom we met in the account of a neighbour writing down revelation, appears again. The biography names him and Muʿāwiyah as particularly prolific scribes. The editor also asks readers to take care with one entry in the list, as-Sijill, because the evidence for including it is disputed."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Carrying a letter",
+      "certainty": "editorial",
+      "label": "Biographical account · PDF pp. 352–353",
+      "paragraphs": [
+        "The next list connects travellers to the people they were sent to meet. ʿAmr ibn Umayyah carried a letter to al-Najāshī. Diḥyah ibn Khalīfah was sent to Heraclius. The names make more sense in pairs, the envoy and the person he was sent to reach."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Voices in three places",
+      "certainty": "editorial",
+      "label": "Biographical account · PDF p. 354",
+      "paragraphs": [
+        "The biographer names four callers to prayer. He places Bilāl and Ibn Umm Maktūm together in Madinah, then names one caller in Makkah and Saʿd al-Qaraẓ in Qubāʾ. Try reading the list again by place instead of by person."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A list and its notes can give different levels of confidence about individual entries.",
+    "An envoy carried a message on behalf of someone else.",
+    "Grouping names by location helps us remember where people served."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "PDF pp. 351–352",
+      "usage": "A familiar name among the scribes"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "PDF pp. 352–353",
+      "usage": "Carrying a letter"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "PDF p. 354",
+      "usage": "Voices in three places"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 351–367 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

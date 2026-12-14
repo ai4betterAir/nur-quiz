@@ -1,0 +1,86 @@
+{
+  "id": "shamail_home",
+  "title": "Time for Someone Else",
+  "subtitle": "A mattress, a request in Madinah and work at home",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_home",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 46–47 · PDF pp. 257–270 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "A mattress tells us something about a home. To learn how the person living there spent his time, we need to hear from people who saw him at work or asked him for help.",
+  "sections": [
+    {
+      "heading": "What was inside the mattress?",
+      "certainty": "tradition",
+      "label": "Reported account · Report 328 · PDF p. 257",
+      "paragraphs": [
+        "ʿĀʾishah remembered the mattress on which the Prophet ﷺ slept. Its covering was tanned leather. Inside was fibre from the palm tree. She tells us enough to picture both the surface and the filling."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A choice of place",
+      "certainty": "tradition",
+      "label": "Reported account · Report 331 · PDF p. 260",
+      "paragraphs": [
+        "Anas tells of a woman who came to the Prophet with a need. He offered to sit with her in whichever street of Madinah she chose. The report gives us her request for his attention and his reply. What she needed remains private.",
+        "The editor flags the weakness of this report and cites support in Ṣaḥīḥ Muslim."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Work within the household",
+      "certainty": "tradition",
+      "label": "Reported account · Report 342 · PDF pp. 269–270",
+      "paragraphs": [
+        "When ʿĀʾishah was asked about the Prophet’s ordinary routine at home, she spoke of tasks he did for himself. She remembered him checking his garments and milking his sheep. These everyday details close the chapter on humility."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The cover and the filling were made of different materials.",
+    "Giving someone a choice of where to speak can be part of listening.",
+    "Humility can be visible in the work people do for themselves."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 328 · PDF p. 257",
+      "usage": "What was inside the mattress?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 331 · PDF p. 260",
+      "usage": "A choice of place"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 342 · PDF pp. 269–270",
+      "usage": "Work within the household"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 257–270 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

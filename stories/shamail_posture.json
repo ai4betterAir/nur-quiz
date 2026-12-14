@@ -1,0 +1,85 @@
+{
+  "id": "shamail_posture",
+  "title": "The Moment He Sat Up",
+  "subtitle": "A change of posture that listeners remembered",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_posture",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 21–23 · PDF pp. 116–122 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "An observer may notice where someone sits, how they move or whose help they accept. In one conversation the listeners remembered exactly when the Prophet ﷺ sat upright.",
+  "sections": [
+    {
+      "heading": "An impression in the mosque",
+      "certainty": "tradition",
+      "label": "Reported account · Report 127 · PDF p. 116",
+      "paragraphs": [
+        "Qaylah bint Makhramah described seeing the Prophet sitting humbly in the mosque. She also described her own response. The sight filled her with such awe that she trembled."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A warning worth hearing",
+      "certainty": "tradition",
+      "label": "Reported account · Report 131 · PDF p. 119",
+      "paragraphs": [
+        "Abū Bakrah recalled the Prophet asking whether his companions wanted to hear about the gravest sins. He mentioned associating partners with Allah and disobedience to parents. Then, from a reclining position, he sat up. He warned against false testimony or false speech and repeated the warning several times."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A companion’s support",
+      "certainty": "tradition",
+      "label": "Reported account · Report 135 · PDF p. 121",
+      "paragraphs": [
+        "Anas described a different occasion. Feeling unwell, the Prophet came out leaning on Usāmah ibn Zayd and led the people in prayer. The same idea of leaning now describes accepting support from a person."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A witness can tell us about both an event and its effect on them.",
+    "The change in posture and repetition drew attention to truthful speech.",
+    "Accepting help can be part of carrying out a responsibility."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 127 · PDF p. 116",
+      "usage": "An impression in the mosque"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 131 · PDF p. 119",
+      "usage": "A warning worth hearing"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 135 · PDF p. 121",
+      "usage": "A companion’s support"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 116–122 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

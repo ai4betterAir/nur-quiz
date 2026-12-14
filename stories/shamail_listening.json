@@ -1,0 +1,86 @@
+{
+  "id": "shamail_listening",
+  "title": "One More Verse",
+  "subtitle": "Listening to poems on a journey and stories at home",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_listening",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 37–38 · PDF pp. 193–205 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "People remember a good listener in different ways. One rider remembered being encouraged to continue. A gathering of companions sometimes had a much quieter listener.",
+  "sections": [
+    {
+      "heading": "The companions exchange verses",
+      "certainty": "tradition",
+      "label": "Reported account · Report 247 · PDF p. 197",
+      "paragraphs": [
+        "Jābir ibn Samurah had sat with the Prophet ﷺ more than a hundred times. He recalled the companions reciting poetry to one another and talking about the days before Islam. The Prophet listened quietly and sometimes joined in their smiles.",
+        "The edition calls this report weak and cites a supporting account in al-Nasāʾī."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A ride with a hundred verses",
+      "certainty": "tradition",
+      "label": "Reported account · Report 249 · PDF p. 198",
+      "paragraphs": [
+        "A man riding behind the Prophet recited poetry by Umayyah ibn Abī Ṣalt. Each time the rider recited a verse the Prophet asked to hear more. The rider remembered reaching a hundred verses. The number here measures the poetry, while Jābir had been counting occasions."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A story within a story",
+      "certainty": "tradition",
+      "label": "Reported account · Report 253 · PDF pp. 202–205",
+      "paragraphs": [
+        "In the chapter on evening conversation, ʿĀʾishah recounts a gathering of eleven women who agree to speak openly about their husbands. The first woman pictures a hard climb up a mountain for a meagre reward. By the end we have heard about the household of Umm Zarʿ. The Prophet responds to ʿĀʾishah by referring to the couple in her account."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A listener can take part without interrupting.",
+    "Similar numbers can describe quite different things.",
+    "Follow who is speaking as a storyteller introduces other voices."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 247 · PDF p. 197",
+      "usage": "The companions exchange verses"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 249 · PDF p. 198",
+      "usage": "A ride with a hundred verses"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 253 · PDF pp. 202–205",
+      "usage": "A story within a story"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 193–205 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "shamail_father",
+  "title": "A Father, a Son and a Question",
+  "subtitle": "Noticing the conversation inside a description",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_father",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 5–7 · PDF pp. 58–70 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "A chapter heading can tell us why a report was collected. Sometimes the same report preserves a conversation about something quite different.",
+  "sections": [
+    {
+      "heading": "A question about greying",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 37–38 · PDF pp. 58–59",
+      "paragraphs": [
+        "Asked whether the Prophet dyed his hair, Anas recalled seeing only a little grey at the temples. In another report, he described how few white hairs he had counted. The detail tells us how closely a companion paid attention."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An answer about responsibility",
+      "certainty": "tradition",
+      "label": "Reported account · Report 45 · PDF pp. 63–64",
+      "paragraphs": [
+        "Abū Rimthah came with his son. The Prophet asked whether the boy was his son and spoke about responsibility. The father would not answer for his son’s sins, nor the son for his father’s. The visitor also recalled a reddish colour in the Prophet’s hair. That final observation helps explain the chapter heading."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A small object in the next chapter",
+      "certainty": "editorial",
+      "label": "Reading the source · Report 49 · PDF pp. 67–68",
+      "paragraphs": [
+        "The following chapter describes a small pot used to hold kohl. Here the pot is a detail of daily life in the collection. This reading makes no recommendation about eye products."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Anas was describing what he personally observed.",
+    "The account distinguishes a family relationship from personal responsibility.",
+    "Keep the description of an object separate from advice about its use."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 37–38 · PDF pp. 58–59",
+      "usage": "A question about greying"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 45 · PDF pp. 63–64",
+      "usage": "An answer about responsibility"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 49 · PDF pp. 67–68",
+      "usage": "A small object in the next chapter"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 58–70 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

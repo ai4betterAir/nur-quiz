@@ -1,0 +1,97 @@
+[
+  {
+    "question": "Who sent the plain black footwear in report 73?",
+    "options": [
+      "A tailor from Madinah",
+      "The Negus",
+      "A merchant from Makkah",
+      "The ruler of Persia"
+    ],
+    "answer": "The Negus",
+    "explanation": "The report identifies the giver as the Negus.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_sandals",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which colour does the report give for the pair of khuffs?",
+    "options": [
+      "Black",
+      "Green",
+      "White",
+      "Red"
+    ],
+    "answer": "Black",
+    "explanation": "Buraydah’s report describes plain black footwear.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_sandals",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What feature of each sandal did Ibn ʿAbbās describe?",
+    "options": [
+      "Three woven tassels",
+      "One silver buckle",
+      "A row of buttons",
+      "Two double straps"
+    ],
+    "answer": "Two double straps",
+    "explanation": "The detail in report 76 concerns the straps.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_sandals",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which foot comes first when taking off the sandals in report 84?",
+    "options": [
+      "The right",
+      "The foot furthest from the door",
+      "The left",
+      "The foot nearest the door"
+    ],
+    "answer": "The left",
+    "explanation": "The left comes first when removing the pair.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_sandals",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A pupil remembers only that the right foot goes first. What needs to be added?",
+    "options": [
+      "The order depends on the number of straps",
+      "That describes putting them on, and the order reverses for removal",
+      "Both actions begin with the right foot",
+      "That order applies only when leaving a mosque"
+    ],
+    "answer": "That describes putting them on, and the order reverses for removal",
+    "explanation": "The report distinguishes putting the sandals on from taking them off.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_sandals",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

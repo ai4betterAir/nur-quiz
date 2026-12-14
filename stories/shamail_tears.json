@@ -1,0 +1,66 @@
+{
+  "id": "shamail_tears",
+  "title": "Will You Recite for Me?",
+  "subtitle": "Ibn Masʿūd discovers how much a listener can feel",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "shamail_tears",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapter 45 · PDF pp. 252–256 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "The Prophet ﷺ asked a companion to read the Qur’an to him. The companion was surprised. Why would the person who received the revelation want to hear it from someone else?",
+  "sections": [
+    {
+      "heading": "A sound during prayer",
+      "certainty": "tradition",
+      "label": "Reported account · Report 322 · PDF p. 252",
+      "paragraphs": [
+        "A visitor once came upon the Prophet praying and heard the sound of his weeping. To help someone else imagine the sound, the witness compared it to the hiss of a pot on the fire."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A reader becomes a witness",
+      "certainty": "tradition",
+      "label": "Reported account · Report 323 · PDF p. 253",
+      "paragraphs": [
+        "ʿAbdullāh ibn Masʿūd wondered why he should recite to the very person to whom the Qur’an had been revealed. The Prophet told him he loved hearing it from another person. Ibn Masʿūd began reciting Sūrah al-Nisāʾ.",
+        "He reached verse 41, which speaks of the Prophet being brought as a witness. When Ibn Masʿūd looked at the person listening to him, he saw tears flowing from the Prophet’s eyes."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A comparison can help someone hear an event in their imagination.",
+    "Knowing a passage well can deepen the experience of hearing someone else recite it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 322 · PDF p. 252",
+      "usage": "A sound during prayer"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 323 · PDF p. 253",
+      "usage": "A reader becomes a witness"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 252–256 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

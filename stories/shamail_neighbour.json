@@ -1,0 +1,67 @@
+{
+  "id": "shamail_neighbour",
+  "title": "A Neighbour Remembers the Conversation",
+  "subtitle": "How Zayd and Abū Saʿīd recognised character",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_neighbour",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 48–49 · PDF pp. 271–283 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "Visitors asked Zayd ibn Thābit to tell them something about the Prophet ﷺ. Zayd had several answers to choose from. He had lived nearby, written for him and talked with him.",
+  "sections": [
+    {
+      "heading": "What could Zayd tell them?",
+      "certainty": "tradition",
+      "label": "Reported account · Report 343 · PDF pp. 271–272",
+      "paragraphs": [
+        "Zayd recalled being called to write down revelation. He also remembered ordinary conversations. When people spoke about this world, the Prophet joined them. When they spoke about the Hereafter, he joined them. Zayd even remembered him joining a conversation about food.",
+        "Imagine the visitors hearing that last detail. In this account the neighbour entrusted with recording revelation also remembers the Prophet making room for everyday subjects.",
+        "The editor grades this chain weak. The questions concern what this account says."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A message in an expression",
+      "certainty": "tradition",
+      "label": "Reported account · Report 358 · PDF p. 282",
+      "paragraphs": [
+        "Abū Saʿīd al-Khudrī describes the Prophet’s modesty, or ḥayāʾ. He says that when the Prophet disapproved of something, the companions could recognise it in his face. Close companions had learned to notice more than the words they heard."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Zayd’s memories include an important responsibility and ordinary conversation.",
+    "People who listen attentively may also notice an expression."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 343 · PDF pp. 271–272",
+      "usage": "What could Zayd tell them?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 358 · PDF p. 282",
+      "usage": "A message in an expression"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 271–283 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

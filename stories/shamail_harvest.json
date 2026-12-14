@@ -1,0 +1,85 @@
+{
+  "id": "shamail_harvest",
+  "title": "Who Gets the First Fruit?",
+  "subtitle": "A cup, fresh dates and a gift for a child",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_harvest",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 29–30 · PDF pp. 159–165 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "What can a cup tell us about its owner? What might a child remember about harvest time? The accounts in these two chapters begin with familiar things and finish with an act of kindness.",
+  "sections": [
+    {
+      "heading": "The cup Anas showed",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 195–196 · PDF pp. 159–160",
+      "paragraphs": [
+        "Thābit tells of Anas bringing out a drinking vessel. One account describes wood held together with iron. The editor grades that particular report weak and points to a similar account elsewhere. The next report recalls what Anas served in the vessel, including water, a drink made from fruit, honey and milk."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two different pairings",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 197–198 · PDF pp. 161–162",
+      "paragraphs": [
+        "One companion remembers the Prophet ﷺ eating cucumber with fresh ripe dates. ʿĀʾishah mentions watermelon with fresh ripe dates. The fruit that appears twice helps us connect two separate memories."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A blessing for the city",
+      "certainty": "tradition",
+      "label": "Reported account · Report 201 · PDF pp. 163–164",
+      "paragraphs": [
+        "Abū Hurayrah describes the people bringing the first fruit of the season. The Prophet prayed for blessings in the fruit, in Madinah and in the measures people used, the ṣāʿ and the mudd. He recalled Ibrāhīm’s prayer for Makkah. Then he looked for the youngest child he could see and gave that child the fruit."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Read the editor’s note alongside the detail it concerns.",
+    "Two reports can share one detail and differ in another.",
+    "A prayer for a whole community was followed by a gift to one child."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 195–196 · PDF pp. 159–160",
+      "usage": "The cup Anas showed"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 197–198 · PDF pp. 161–162",
+      "usage": "Two different pairings"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 201 · PDF pp. 163–164",
+      "usage": "A blessing for the city"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 159–165 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

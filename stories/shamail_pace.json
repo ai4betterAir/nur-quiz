@@ -1,0 +1,85 @@
+{
+  "id": "shamail_pace",
+  "title": "Keeping Pace with the Prophet",
+  "subtitle": "What a crowd saw and what a household kept",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "shamail_pace",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 17–20 · PDF pp. 107–115 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "Some descriptions come from a busy public occasion. Others come from people who could bring out an item of clothing and show it to visitors.",
+  "sections": [
+    {
+      "heading": "In public and at home",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 114–115, 119 · PDF pp. 107–108, 110",
+      "paragraphs": [
+        "One account recalls the Prophet ﷺ entering Makkah in a black turban. Another remembers him in a black turban while addressing people from the pulpit. ʿĀʾishah once brought out two different garments for visitors, a patched upper garment and a coarse waist wrap. She remembered them from the end of his life."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A walker’s impression",
+      "certainty": "tradition",
+      "label": "Reported account · Report 123 · PDF p. 113",
+      "paragraphs": [
+        "Abū Hurayrah remembered having to make an effort to keep up while the Prophet seemed to walk quite naturally. He pictured the ground as though it folded up under the Prophet’s steps. The image conveys how quickly the distance seemed to pass."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reading a caution in the margin",
+      "certainty": "editorial",
+      "label": "Edition notes · Report 126 · PDF p. 115",
+      "paragraphs": [
+        "The next chapter preserves a report about a head cloth. Its note flags a narrator’s difficulty with memory and rates the report weak. We can identify the subject of that chapter without treating the reported frequency as settled."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Different settings explain why the witnesses noticed different things.",
+    "A striking comparison can convey an experience without measuring it.",
+    "An editor’s caution matters when describing a repeated habit."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 114–115, 119 · PDF pp. 107–108, 110",
+      "usage": "In public and at home"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 123 · PDF p. 113",
+      "usage": "A walker’s impression"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 126 · PDF p. 115",
+      "usage": "Reading a caution in the margin"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 107–115 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

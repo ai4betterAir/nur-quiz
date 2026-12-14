@@ -1,0 +1,65 @@
+{
+  "id": "shamail_garment",
+  "title": "Gratitude for a New Garment",
+  "subtitle": "What a shirt and a piece of linen brought to mind",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_garment",
+  "status": "draft",
+  "editorialNote": "The Sublime Beauty of the Prophet · Chapters 8–9 · PDF pp. 71–81 (389-page edition). Report numbers follow this English edition. The accounts are paraphrased for study and await independent review.",
+  "summary": "A new garment gave the Prophet ﷺ an occasion for thanks. For Abū Hurayrah, a piece of linen brought back a very different memory.",
+  "sections": [
+    {
+      "heading": "Naming the gift",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 54–55, 60 · PDF pp. 71–72, 74–75",
+      "paragraphs": [
+        "Umm Salamah remembered the Prophet’s fondness for a shirt. Abū Saʿīd described what he said when putting on a new garment. He would name the item, thank Allah for clothing him and ask for the good that could come from it and its use. He also sought protection from harm."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A memory of leaner days",
+      "certainty": "tradition",
+      "label": "Reported account · Report 71 · PDF pp. 80–81",
+      "paragraphs": [
+        "Ibn Sīrīn was with Abū Hurayrah when the companion marvelled at having linen to use so freely. Abū Hurayrah remembered a time when hunger had made him collapse between the Prophet’s pulpit and ʿĀʾishah’s room. People passing by had misunderstood what was happening to him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A familiar possession can prompt a specific expression of gratitude.",
+    "A witness can correct an assumption about his own experience."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 54–55, 60 · PDF pp. 71–72, 74–75",
+      "usage": "Naming the gift"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 71 · PDF pp. 80–81",
+      "usage": "A memory of leaner days"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 71–81 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
