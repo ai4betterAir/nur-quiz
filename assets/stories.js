@@ -431,5 +431,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "dawud_justice"
+  },
+  {
+    "id": "sulayman_ant",
+    "title": "Sulaymān in the Valley of the Ants",
+    "subtitle": "A warning from a small voice",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "sulayman_ant"
   }
 ];

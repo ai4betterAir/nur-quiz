@@ -1,0 +1,65 @@
+{
+  "id": "sulayman_ant",
+  "title": "Sulaymān in the Valley of the Ants",
+  "subtitle": "A warning from a small voice",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "sulayman_ant",
+  "status": "draft",
+  "editorialNote": "The references under each heading identify the passages retold here. The questions follow those passages in the 427-page edition of Life and Times of the Messengers.",
+  "summary": "An ant saw a large company coming. Its warning reached an unexpected listener, Sulaymān himself.",
+  "sections": [
+    {
+      "heading": "The warning",
+      "certainty": "quran",
+      "label": "Qur’an 27:17–18",
+      "paragraphs": [
+        "Sulaymān’s company included jinn, people and birds. An ant told the others to go into their homes so the travellers would not crush them without knowing it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A smile and a prayer",
+      "certainty": "quran",
+      "label": "Qur’an 27:19",
+      "paragraphs": [
+        "Sulaymān smiled at the words of the ant. He asked Allah to help him appreciate the favours given to him and his parents, perform deeds that pleased Allah and join the righteous through His mercy."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The ant tried to protect its community.",
+    "Sulaymān smiled and asked for help to be grateful."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "27:17–18",
+      "usage": "The warning"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "27:19",
+      "usage": "A smile and a prayer"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 170–172 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}
