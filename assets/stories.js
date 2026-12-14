@@ -782,5 +782,14 @@ const STORIES = [
     "topicId": "islam_fiqh",
     "questionCount": 4,
     "bankId": "recommending_fairly"
+  },
+  {
+    "id": "fasting_meals",
+    "title": "The Meals on Either Side of a Fast",
+    "subtitle": "Why the discourse discusses both eating and abstaining",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "questionCount": 4,
+    "bankId": "fasting_meals"
   }
 ];

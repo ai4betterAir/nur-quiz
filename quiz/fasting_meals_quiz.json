@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Which meal is called suḥūr?",
+    "options": [
+      "A meal after the festival prayer",
+      "The meal before the daily fast begins",
+      "The meal at sunset",
+      "A midday lunch"
+    ],
+    "answer": "The meal before the daily fast begins",
+    "explanation": "Suḥūr is the pre-dawn meal.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "fasting_meals",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which timing for suḥūr does the author favour in his discussion?",
+    "options": [
+      "Towards the end of its permitted time",
+      "At the previous sunset",
+      "After the fast has begun",
+      "Only at midday"
+    ],
+    "answer": "Towards the end of its permitted time",
+    "explanation": "The comparison with a midnight meal illustrates the timing he recommends.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "fasting_meals",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which event marks the time for ifṭār in the author’s example?",
+    "options": [
+      "Sunrise",
+      "Midday",
+      "Midnight",
+      "Sunset"
+    ],
+    "answer": "Sunset",
+    "explanation": "The discussion ties the end of the daily fast to sunset.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "fasting_meals",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the author discuss eating as well as abstaining in a lesson on fasting?",
+    "options": [
+      "Delaying every meal is the aim of worship",
+      "The number of meals determines sincerity",
+      "Both can express obedience at their proper times",
+      "Every meal is part of the fast"
+    ],
+    "answer": "Both can express obedience at their proper times",
+    "explanation": "The contrast illustrates that the purpose is obedience rather than trying to extend hunger.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "fasting_meals",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "id": "fasting_meals",
+  "title": "The Meals on Either Side of a Fast",
+  "subtitle": "Why the discourse discusses both eating and abstaining",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "fasting_meals",
+  "status": "draft",
+  "editorialNote": "These questions cover the author’s explanation of a fast. They do not calculate local prayer times or address individual exemptions.",
+  "summary": "Mufti Taqi Usmani asks what makes an action an act of worship. His example is a fast, where eating at one time and refraining at another can express the same intention.",
+  "sections": [
+    {
+      "heading": "Before dawn",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "The meal before the daily fast is called suḥūr. The discourse encourages taking it towards the end of its permitted time. The author contrasts that practice with moving the meal back to midnight merely for convenience."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "At sunset",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "Ifṭār is the breaking of the fast. The author discusses breaking it promptly at sunset. He explains that refraining from food during the day and eating when the fast ends can both express obedience to Allah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Suḥūr is the pre-dawn meal.",
+    "Ifṭār marks the breaking of the fast.",
+    "The chapter connects timing with obedience."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Study of the pre-dawn meal, printed p. 129",
+      "usage": "Before dawn"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Study of promptness in breaking the fast, printed pp. 128–129",
+      "usage": "At sunset"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 61–63 (111-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
