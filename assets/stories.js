@@ -350,5 +350,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 6,
     "bankId": "musa_mountain"
+  },
+  {
+    "id": "musa_calf",
+    "title": "Hārūn’s Warning and the Calf",
+    "subtitle": "Why a sound was no proof of guidance",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "musa_calf"
   }
 ];

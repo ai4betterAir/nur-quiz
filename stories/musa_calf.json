@@ -1,0 +1,66 @@
+{
+  "id": "musa_calf",
+  "title": "Hārūn’s Warning and the Calf",
+  "subtitle": "Why a sound was no proof of guidance",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "musa_calf",
+  "status": "draft",
+  "editorialNote": "The references under each heading identify the passages retold here. The questions follow those passages in the 427-page edition of Life and Times of the Messengers.",
+  "summary": "While Mūsā was away, a calf made from ornaments drew the people’s attention. Hārūn spoke against following it. When Mūsā came back he wanted to know what had happened.",
+  "sections": [
+    {
+      "heading": "An object that made a sound",
+      "certainty": "quran",
+      "label": "Qur’an 7:148–149, 20:87–91",
+      "paragraphs": [
+        "The people brought ornaments from which a calf was made. It produced a lowing sound. Yet it could neither reply to them nor show them a way. Hārūn warned them that this was a test and called them to follow him. They insisted on waiting for Mūsā."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A brother’s explanation",
+      "certainty": "quran",
+      "label": "Qur’an 20:92–98, 7:151–154",
+      "paragraphs": [
+        "Hārūn explained that he had feared splitting the Children of Israel. Mūsā asked Allah to forgive them both. He questioned al-Sāmirī and rejected the calf. When his anger subsided, he picked up the tablets with their guidance and mercy."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The calf could neither answer nor guide.",
+    "Hārūn warned his people and feared division.",
+    "Mūsā asked forgiveness for himself and his brother."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:148–149, 20:87–91",
+      "usage": "An object that made a sound"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "20:92–98, 7:151–154",
+      "usage": "A brother’s explanation"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 106–111 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}
