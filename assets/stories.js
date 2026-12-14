@@ -602,5 +602,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "maryam_sanctuary"
+  },
+  {
+    "id": "maryam_palm",
+    "title": "Maryam and the Date Palm",
+    "subtitle": "Comfort, silence and a child’s words",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "maryam_palm"
   }
 ];

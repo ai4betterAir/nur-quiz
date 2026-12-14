@@ -1,0 +1,66 @@
+{
+  "id": "maryam_palm",
+  "title": "Maryam and the Date Palm",
+  "subtitle": "Comfort, silence and a child’s words",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "maryam_palm",
+  "status": "draft",
+  "editorialNote": "The passage is presented from Sūrah Maryam. The quiz leaves open the identity of the voice heard near the palm, which commentators discuss.",
+  "summary": "In a moment of distress Maryam found food and water. When she returned to her people, a gesture directed their attention to her child.",
+  "sections": [
+    {
+      "heading": "Food and water",
+      "certainty": "quran",
+      "label": "Qur’an 19:16–26",
+      "paragraphs": [
+        "Maryam withdrew to a place in the east. Later, as the birth drew near, she came to the trunk of a date palm. She was reassured, told of water below her and asked to shake the trunk so that fresh dates would fall. She was to refrain from speaking to people that day."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The child speaks",
+      "certainty": "quran",
+      "label": "Qur’an 19:27–33",
+      "paragraphs": [
+        "Maryam returned carrying her child. When people questioned her, she pointed to him. ʿĪsā declared himself a servant of Allah and a prophet. He spoke of prayer, zakāh and being dutiful to his mother."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Maryam was told to shake the palm trunk.",
+    "She pointed to her child.",
+    "ʿĪsā spoke about serving Allah and honouring his mother."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:16–26",
+      "usage": "Food and water"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:27–33",
+      "usage": "The child speaks"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 99–103 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
