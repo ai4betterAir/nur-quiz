@@ -629,5 +629,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 4,
     "bankId": "isa_table"
+  },
+  {
+    "id": "dhul_qarnayn",
+    "title": "Dhul-Qarnayn and the Two Mountains",
+    "subtitle": "When a community offered payment, its visitor asked for help",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 5,
+    "bankId": "dhul_qarnayn"
   }
 ];

@@ -1,0 +1,66 @@
+{
+  "id": "dhul_qarnayn",
+  "title": "Dhul-Qarnayn and the Two Mountains",
+  "subtitle": "When a community offered payment, its visitor asked for help",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "dhul_qarnayn",
+  "status": "draft",
+  "editorialNote": "The verses do not establish a modern location or identify Dhul-Qarnayn with a particular historical ruler. Those questions remain outside this account.",
+  "summary": "Dhul-Qarnayn arrived between two mountain barriers. A community asked for protection from the harm caused by Yaʾjūj and Maʾjūj. The people offered payment, but the work also needed their participation.",
+  "sections": [
+    {
+      "heading": "A different contribution",
+      "certainty": "quran",
+      "label": "Qur’an 18:83–95",
+      "paragraphs": [
+        "Allah had given Dhul-Qarnayn resources and ways to travel. On one journey he met people whose speech was difficult to understand. They offered him tribute to make a barrier. He said what his Lord had given him was better and asked them to contribute their strength."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A limit even to great works",
+      "certainty": "quran",
+      "label": "Qur’an 18:96–98",
+      "paragraphs": [
+        "When the work was finished, Dhul-Qarnayn called it a mercy from his Lord. He also said that when his Lord’s promise came, the barrier would be levelled. He did not claim that his work would last forever."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The community offered tribute.",
+    "Dhul-Qarnayn asked for help with the work.",
+    "He attributed the outcome to Allah’s mercy."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:83–95",
+      "usage": "A different contribution"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:96–98",
+      "usage": "A limit even to great works"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 123–126 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
