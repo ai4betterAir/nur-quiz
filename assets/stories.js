@@ -620,5 +620,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "isa_signs"
+  },
+  {
+    "id": "isa_table",
+    "title": "The Disciples and the Table",
+    "subtitle": "A request for reassurance and a responsibility",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 4,
+    "bankId": "isa_table"
   }
 ];

@@ -1,0 +1,66 @@
+{
+  "id": "isa_table",
+  "title": "The Disciples and the Table",
+  "subtitle": "A request for reassurance and a responsibility",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "isa_table",
+  "status": "draft",
+  "editorialNote": "The verses do not specify a menu. Reports about particular foods are outside the questions.",
+  "summary": "The disciples asked for a meal from heaven. They explained that they wanted reassurance as well as food. The answer to their request carried a serious warning.",
+  "sections": [
+    {
+      "heading": "What the disciples wanted",
+      "certainty": "quran",
+      "label": "Qur’an 3:52, 5:111–113",
+      "paragraphs": [
+        "The disciples declared their belief and offered their support. Later they asked ʿĪsā about a table of food from heaven. They wished to eat, feel reassured about his message and be witnesses themselves."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A prayer and a warning",
+      "certainty": "quran",
+      "label": "Qur’an 5:114–115",
+      "paragraphs": [
+        "ʿĪsā prayed that the table would be a celebration for the first and last of them and a sign from Allah. He asked for provision. Allah promised to send it and warned of the gravity of rejecting faith after receiving it."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The disciples wished to be witnesses.",
+    "ʿĪsā asked for a sign and a celebration.",
+    "Receiving a sign brought responsibility."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "3:52, 5:111–113",
+      "usage": "What the disciples wanted"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "5:114–115",
+      "usage": "A prayer and a warning"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 109–112 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
