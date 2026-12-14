@@ -575,5 +575,14 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 4,
     "bankId": "jinn_listen"
+  },
+  {
+    "id": "ibrahim_migration_birds",
+    "title": "Ibrāhīm’s Journey and the Four Birds",
+    "subtitle": "Faith and a request for reassurance",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "ibrahim_migration_birds"
   }
 ];

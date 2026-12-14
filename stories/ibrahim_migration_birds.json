@@ -1,0 +1,65 @@
+{
+  "id": "ibrahim_migration_birds",
+  "title": "Ibrāhīm’s Journey and the Four Birds",
+  "subtitle": "Faith and a request for reassurance",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "ibrahim_migration_birds",
+  "status": "draft",
+  "editorialNote": "The migration is discussed on PDF page 223 and the birds on page 250. The two passages are separate episodes.",
+  "summary": "Two passages in the story of Ibrāhīm describe his decision to leave for his Lord’s sake and his desire to see how life is restored.",
+  "sections": [
+    {
+      "heading": "Leaving home",
+      "certainty": "quran",
+      "label": "Qur’an 29:26–27, 21:71–73",
+      "paragraphs": [
+        "Lūṭ believed in Ibrāhīm’s message. Ibrāhīm declared his intention to migrate for his Lord. The passages describe the land blessed for people and remember prophethood and scripture among his descendants."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question from a believer",
+      "certainty": "quran",
+      "label": "Qur’an 2:260",
+      "paragraphs": [
+        "Ibrāhīm asked to see how Allah gives life to the dead. He affirmed that he believed and wanted his heart to be reassured. The sign involved four birds. When he called them, they came swiftly to him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Lūṭ believed in the message of Ibrāhīm.",
+    "Ibrāhīm affirmed his faith when asking for reassurance."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "29:26–27, 21:71–73",
+      "usage": "Leaving home"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:260",
+      "usage": "A question from a believer"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 223–250 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
