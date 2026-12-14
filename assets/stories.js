@@ -467,5 +467,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 4,
     "bankId": "sulayman_unseen"
+  },
+  {
+    "id": "ruined_town",
+    "title": "A Traveller and a Ruined Town",
+    "subtitle": "A day, part of a day or a century?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 4,
+    "bankId": "ruined_town"
   }
 ];

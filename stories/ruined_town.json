@@ -1,0 +1,66 @@
+{
+  "id": "ruined_town",
+  "title": "A Traveller and a Ruined Town",
+  "subtitle": "A day, part of a day or a century?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "ruined_town",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr discusses proposed identities, including ʿUzayr. Qur’an 2:259 itself leaves the traveller unnamed.",
+  "summary": "A traveller wondered how a ruined town could live again. His own experience gave him an answer.",
+  "sections": [
+    {
+      "heading": "An unexpected interval",
+      "certainty": "quran",
+      "label": "Qur’an 2:259",
+      "paragraphs": [
+        "The traveller passed a town that had fallen into ruin. Allah caused him to die and brought him back after a hundred years. Asked how long he had remained, he guessed a day or part of one."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Evidence before his eyes",
+      "certainty": "quran",
+      "label": "Qur’an 2:259",
+      "paragraphs": [
+        "The traveller was shown his food and drink, still unchanged, and was directed to look at his donkey. He saw how bones were brought together and covered with flesh. He acknowledged Allah’s power over everything."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The traveller underestimated how long he had been there.",
+    "His food and drink showed no change.",
+    "The passage leaves his name unstated."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:259",
+      "usage": "An unexpected interval"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:259",
+      "usage": "Evidence before his eyes"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 196–200 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "question": "How long did the traveller think he had remained by the ruined town?",
+    "options": [
+      "A day or part of a day",
+      "Seven years",
+      "A full month",
+      "A hundred years"
+    ],
+    "answer": "A day or part of a day",
+    "explanation": "His first estimate was much shorter than the actual interval.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ruined_town",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How long had actually passed in the account of the ruined town?",
+    "options": [
+      "A single night",
+      "Forty years",
+      "Three centuries",
+      "A hundred years"
+    ],
+    "answer": "A hundred years",
+    "explanation": "The answer in the verse corrects the traveller’s own estimate.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ruined_town",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What showed no sign of spoiling after the long interval?",
+    "options": [
+      "The market buildings",
+      "His travelling clothes",
+      "His food and drink",
+      "The town’s roofs"
+    ],
+    "answer": "His food and drink",
+    "explanation": "The preserved provisions made the passage of a century especially striking.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ruined_town",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail about the traveller is absent from 2:259 itself?",
+    "options": [
+      "His food and drink",
+      "His personal name",
+      "His first estimate of the time",
+      "His question about life"
+    ],
+    "answer": "His personal name",
+    "explanation": "The text preserves his experience without naming him.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ruined_town",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]
