@@ -1,0 +1,65 @@
+{
+  "id": "year_of_delegations",
+  "title": "The Year of Delegations",
+  "subtitle": "Visitors from many communities",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "year_of_delegations",
+  "status": "draft",
+  "editorialNote": "The uploaded file is named The Valley Came Alive. Its title page reads Winning Hearts & Souls. The date comes from a historical report, while the final section follows Sūrah al-Naṣr.",
+  "summary": "Representatives of Arab communities began arriving from many directions. Ibn Kathīr relates how the changing relationship between Quraysh and the Muslim community influenced other tribes.",
+  "sections": [
+    {
+      "heading": "Why the visitors came",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "Ibn Isḥāq describes tribes watching the position of Quraysh, who held an influential place as the people of the Sacred Mosque. After the opening of Makkah and the return from Tabūk, delegations arrived in large numbers. A report cited by Ibn Hishām calls the ninth year the Year of Delegations."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The response to success",
+      "certainty": "quran",
+      "label": "Qur’an 110:1–3",
+      "paragraphs": [
+        "The chapter quotes Sūrah al-Naṣr. The sight of people entering the faith in crowds is followed by an instruction to praise Allah and seek His forgiveness."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The ninth year is associated with many delegations.",
+    "Sūrah al-Naṣr connects success with praise and forgiveness."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Ibn Isḥāq and Ibn Hishām, chapter on delegations, PDF p. 166",
+      "usage": "Why the visitors came"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "110:1–3",
+      "usage": "The response to success"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 166–167 (394-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

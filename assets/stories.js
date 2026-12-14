@@ -494,5 +494,14 @@ const STORIES = [
     "topicId": "islam_manners",
     "questionCount": 4,
     "bankId": "competing_in_good"
+  },
+  {
+    "id": "year_of_delegations",
+    "title": "The Year of Delegations",
+    "subtitle": "Visitors from many communities",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "year_of_delegations"
   }
 ];
