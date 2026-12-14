@@ -1,0 +1,66 @@
+{
+  "id": "recommending_fairly",
+  "title": "Giving a Fair Recommendation",
+  "subtitle": "When does helping a friend become unfair?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "recommending_fairly",
+  "status": "draft",
+  "editorialNote": "The questions ask about the author’s examples and their reasoning. The school club scenario is an application of those examples.",
+  "summary": "A recommendation can help others recognise genuine ability. A request for special treatment can also disadvantage people whose work deserves a fair assessment. The author explores the difference through two everyday situations.",
+  "sections": [
+    {
+      "heading": "Describing someone’s abilities",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "Mufti Taqi Usmani discusses an unsuitable candidate being praised for a job. If others rely on an inaccurate recommendation, the consequences can reach people who had no part in giving it. The author asks the reader to consider both truthfulness and the purpose of a recommendation."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The examiner’s dilemma",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "When the author marked examination papers, people brought him candidate numbers and asked for special consideration. A fair assessment depends on the work submitted. Personal pressure can distort the result."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A recommendation should be truthful.",
+    "An examiner must be able to assess work fairly.",
+    "A favour can affect someone outside the conversation."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Study of the author’s example of recommending a candidate, PDF p. 47",
+      "usage": "Describing someone’s abilities"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Study of the account of marking examination papers, PDF pp. 47–48",
+      "usage": "The examiner’s dilemma"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 46–48 (111-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

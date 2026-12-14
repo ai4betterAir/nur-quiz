@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Why does the author warn against recommending an unqualified candidate as qualified?",
+    "options": [
+      "The candidate should never receive any help",
+      "Abilities cannot be described in words",
+      "Other people may rely on the false assurance and suffer harm",
+      "Every recommendation must come from a stranger"
+    ],
+    "answer": "Other people may rely on the false assurance and suffer harm",
+    "explanation": "The example traces the possible harm beyond the person who receives the recommendation.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "recommending_fairly",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "A friend wants to join the school coding club. Which recommendation follows the author’s reasoning?",
+    "options": [
+      "Ask the club to ignore the rules for your friend",
+      "Describe the project you actually saw your friend complete",
+      "Invent a prize to impress the club",
+      "Say you checked work you never saw"
+    ],
+    "answer": "Describe the project you actually saw your friend complete",
+    "explanation": "A genuine example helps the club make an informed decision.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "recommending_fairly",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why were people bringing candidate numbers to the examiner in the discourse?",
+    "options": [
+      "To seek favourable treatment for particular candidates",
+      "To report a missing classroom",
+      "To print a new timetable",
+      "To ask for directions to the school"
+    ],
+    "answer": "To seek favourable treatment for particular candidates",
+    "explanation": "The requests were attempts to influence the assessment of particular papers.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "recommending_fairly",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which distinction best links the employment and examination examples?",
+    "options": [
+      "All personal knowledge must always be concealed",
+      "A good intention justifies changing any score",
+      "Only the person receiving a favour can be affected",
+      "Providing relevant evidence differs from asking someone to disregard it"
+    ],
+    "answer": "Providing relevant evidence differs from asking someone to disregard it",
+    "explanation": "A truthful reference can aid a decision, while a demand for unearned marks undermines a fair one.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "recommending_fairly",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

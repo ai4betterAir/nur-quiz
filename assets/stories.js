@@ -773,5 +773,14 @@ const STORIES = [
     "topicId": "islam_seerah",
     "questionCount": 4,
     "bankId": "building_madinah_mosque"
+  },
+  {
+    "id": "recommending_fairly",
+    "title": "Giving a Fair Recommendation",
+    "subtitle": "When does helping a friend become unfair?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_fiqh",
+    "questionCount": 4,
+    "bankId": "recommending_fairly"
   }
 ];
