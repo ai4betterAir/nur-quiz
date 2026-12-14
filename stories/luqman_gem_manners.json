@@ -1,0 +1,86 @@
+{
+  "id": "luqman_gem_manners",
+  "title": "Two Unlikely Teachers",
+  "subtitle": "What can we learn from behaviour we dislike?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_manners",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 53–55 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "Someone asks Luqmān who taught him manners. The answer in this collection is surprising. Two people with poor manners had given him something to think about.",
+  "sections": [
+    {
+      "heading": "An example in reverse",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 124–125, 130",
+      "paragraphs": [
+        "In the reported reply, Luqmān observed actions he found disagreeable. He looked for those same habits in his own conduct and chose to avoid them. The important turn in the story is from watching someone else to changing oneself.",
+        "A later question concerns a person who has stopped caring about wrongdoing. In another report someone insults Luqmān’s appearance. His reply asks the speaker to think about what they are criticising and who created it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Answers that change the question",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 126–127, 129",
+      "paragraphs": [
+        "Asked about a knowledgeable person, the speaker describes someone who adds other people’s knowledge to their own. Asked about prosperity, he points to a person whose help is there when needed. Other replies consider how hard it can be to leave pointless activity behind."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The son keeps counting",
+      "certainty": "tradition",
+      "label": "Attributed account · Entry 128",
+      "paragraphs": [
+        "In another exchange, the son asks about the best quality, then asks about two, three, four and five. The reply starts with faith, then includes wealth, modesty, good character and generosity. Each longer answer keeps what came before."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An unkind example can prompt a kinder choice.",
+    "A person can be rich in knowledge or in the help they give.",
+    "Read the whole exchange before deciding what the list values."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 124–125, 130",
+      "usage": "An example in reverse"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 126–127, 129",
+      "usage": "Answers that change the question"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entry 128",
+      "usage": "The son keeps counting"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 53–55 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

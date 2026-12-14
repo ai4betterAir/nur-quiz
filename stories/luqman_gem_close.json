@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_close",
+  "title": "A Lesson to Take Home",
+  "subtitle": "From a father’s affection to a choice of our own",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_close",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 65–72 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "The numbered entries have ended. In the closing pages the writer asks us to think about the care behind the advice. A reader now has a choice about what to take away.",
+  "sections": [
+    {
+      "heading": "The voice behind the advice",
+      "certainty": "editorial",
+      "label": "Reading the source · PDF pp. 65–66",
+      "paragraphs": [
+        "The conclusion describes a father who cares deeply for his son and wishes good for others. The writer ends with a prayer for those who listen and follow what is best. This gives the reader a task after closing the book. Choose a good lesson and find a way to act on it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A trail of references",
+      "certainty": "editorial",
+      "label": "Reading the source · PDF pp. 67–72",
+      "paragraphs": [
+        "Several pages of references follow the conclusion. Small numbers in the main text help a reader find a corresponding note. The title and publication pages name Sheikh Yusuf Kathaar Muhammed and identify Mufti A. H. Elias as editor of the translation. These details help a reader identify which edition they used. A reference offers a starting point for checking a report."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "One week later",
+      "certainty": "editorial",
+      "label": "An example today · PDF pp. 65–66",
+      "paragraphs": [
+        "A teacher asks the class to choose one habit for a week. Aaliyah chooses to return borrowed things promptly. Each afternoon she checks her bag. On Thursday she spots a friend’s ruler, returns it and learns that her friend needs it for a project. At the next lesson she tells the class what changed."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Listening becomes more meaningful when it guides a choice.",
+    "A citation helps locate a source. Authentication takes further work.",
+    "One specific action is easier to review than a vague intention."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "PDF pp. 65–66",
+      "usage": "The voice behind the advice"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "PDF pp. 67–72",
+      "usage": "A trail of references"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "PDF pp. 65–66",
+      "usage": "Inspiration for the original example “One week later”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 65–72 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

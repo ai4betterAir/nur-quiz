@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_opening",
+  "title": "Why the Cover Says “500 Gems”",
+  "subtitle": "Finding more than one lesson in a single saying",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_opening",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 2–7 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "The cover promises five hundred gems. A reader turns to the last numbered saying and finds 162. To solve the puzzle, turn back to the first pages.",
+  "sections": [
+    {
+      "heading": "A number on the cover",
+      "certainty": "editorial",
+      "label": "Reading the source · PDF pp. 2–3",
+      "paragraphs": [
+        "The editor counts the individual pieces of advice inside each numbered entry. One entry can ask us to listen carefully, share what we have and look after someone else. Three lessons can fit under a single number."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "From understanding to practice",
+      "certainty": "editorial",
+      "label": "Reading the source · PDF pp. 3–4",
+      "paragraphs": [
+        "The foreword introduces the Arabic word ḥikmah. It brings together explanations about understanding something well, judging wisely and putting knowledge into practice. A report then links wisdom to truthful speech, returning a trust and leaving aside useless talk or activity."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The library key",
+      "certainty": "editorial",
+      "label": "An example today · PDF pp. 3–4",
+      "paragraphs": [
+        "Hiba can explain exactly why borrowed things should go back to their owners. Then she finds the reading room key in her pocket on the way home. The next pupil will need it in five minutes. Hiba turns back, hands it to the librarian and explains the delay."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A numbered entry may contain several lessons.",
+    "Wisdom includes acting on what we understand.",
+    "A small responsibility is an opportunity to practise a lesson."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "PDF pp. 2–3",
+      "usage": "A number on the cover"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "PDF pp. 3–4",
+      "usage": "From understanding to practice"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "PDF pp. 3–4",
+      "usage": "Inspiration for the original example “The library key”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 2–7 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

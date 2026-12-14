@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_crossing",
+  "title": "A Bridge on the Way Home",
+  "subtitle": "What a crossing can teach about priorities",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_crossing",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 19–20 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "Imagine stopping halfway across a bridge to build a home. The image sounds strange because a crossing has a purpose. The book uses that surprise to ask how we spend our time.",
+  "sections": [
+    {
+      "heading": "A place to pass through",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 13–14",
+      "paragraphs": [
+        "Two entries describe this life as a passage towards the Hereafter. Each day takes a traveller further from the starting point and nearer the destination. In the image, settling on the crossing would mean forgetting where the journey leads."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What to carry",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 10–11, 16–18",
+      "paragraphs": [
+        "Other sayings bring the journey down to ordinary choices. They caution against both wasting wealth and holding on to everything. They value trustworthiness, pleasant speech and gifts. A companion deserves consideration even when there is little to be gained in return. Chasing praise can distract from that care."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A difficult call in a game",
+      "certainty": "editorial",
+      "label": "An example today · Entry 15",
+      "paragraphs": [
+        "During a close game, a ball lands just outside the line. Sami’s team would win if he called it in. Though disappointed, he says exactly what he saw. The collection asks whether people can still act fairly when angry. A real disagreement is enough to observe this without provoking anyone."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A traveller remembers the destination while using the crossing.",
+    "Thoughtful generosity leaves room for real responsibilities.",
+    "Fairness matters especially when a decision costs us something."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 13–14",
+      "usage": "A place to pass through"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 10–11, 16–18",
+      "usage": "What to carry"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entry 15",
+      "usage": "Inspiration for the original example “A difficult call in a game”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 19–20 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

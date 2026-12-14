@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_pause",
+  "title": "The Comment Left Unsent",
+  "subtitle": "A moment to ask for forgiveness and reconsider",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_pause",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 23–24 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A message is ready to send. The person who typed it is beginning to regret it already. Several short sayings suggest what can happen in the pause before a reply.",
+  "sections": [
+    {
+      "heading": "A short prayer",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 28–29",
+      "paragraphs": [
+        "The collection encourages a frequent request for Allah’s forgiveness because an opportunity can pass quickly. It also warns that careless speech can leave regret behind. The invitation to turn back to Allah gives the speaker something useful to do in that moment."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Giving advice to yourself",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 30–31, 33–36",
+      "paragraphs": [
+        "The sayings turn from caring for other people’s possessions to the heart and tongue. They ask the reader to become someone who can take their own advice. One entry asks a reader to notice when they have had enough to eat. Another values good company at home and among friends. Health and good spirits are counted among life’s gifts."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A better message",
+      "certainty": "editorial",
+      "label": "An example today · Entries 28–31, 33",
+      "paragraphs": [
+        "Idris lent a classmate a sketchbook. A photograph shows a torn cover, and he types an angry accusation. Then he remembers that he had noticed a loose corner yesterday. He deletes the accusation and asks his classmate what happened. Together they can work out how to care for the book."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A chance to reconsider is worth using.",
+    "Apply good advice to your own decisions.",
+    "A question can leave room for facts that an accusation ignores."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 28–29",
+      "usage": "A short prayer"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 30–31, 33–36",
+      "usage": "Giving advice to yourself"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 28–31, 33",
+      "usage": "Inspiration for the original example “A better message”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 23–24 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

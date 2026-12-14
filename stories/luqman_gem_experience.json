@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_experience",
+  "title": "Advice That Cost Someone Years",
+  "subtitle": "Why an experienced person’s answer can be a gift",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_experience",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 27–30 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A short answer can take years to earn. One saying invites us to picture the time, disappointment and practice hidden behind a few useful words.",
+  "sections": [
+    {
+      "heading": "What belongs to a person?",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 46–47, 49",
+      "paragraphs": [
+        "One passage asks what we can truly call ours and singles out our actions. The next saying describes trying to give attention to worship after overindulging at a meal. A later saying describes an experienced adviser. They may have paid dearly to learn something through their own decisions. A listener can benefit from that experience without repeating every costly mistake."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The robes of a king",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 50–52",
+      "paragraphs": [
+        "The book pictures wisdom seating someone with very little among people in royal robes. The following entry expands the image. Wisdom can bring dignity to someone who is overlooked and give a stranger a place of welcome. The picture asks what deserves respect."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The second-hand book stall",
+      "certainty": "editorial",
+      "label": "An example today · Entries 49, 53",
+      "paragraphs": [
+        "At a charity book stall, Bilal asks a volunteer who ran last year’s sale what went wrong. She recalls a long queue caused by sorting donated books only after opening. Bilal arranges the shelves the day before. When he sends an experienced helper to collect boxes, he gives the address and leaves the packing method to her."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An adviser can share the fruits of experience.",
+    "A person’s means do not measure the value of their judgement.",
+    "Give a capable helper the information they need and room to use their judgement."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 46–47, 49",
+      "usage": "What belongs to a person?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 50–52",
+      "usage": "The robes of a king"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 49, 53",
+      "usage": "Inspiration for the original example “The second-hand book stall”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 27–30 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

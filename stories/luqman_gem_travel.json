@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_travel",
+  "title": "The Travellers Unpack Together",
+  "subtitle": "What happens when a long journey ends?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_travel",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 49–51 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A tired traveller reaches a stopping place with a hungry animal and a group of companions. Who should be looked after first? The book asks the traveller to notice needs beyond their own.",
+  "sections": [
+    {
+      "heading": "One more task before supper",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 113–114",
+      "paragraphs": [
+        "The first passage pictures a traveller stepping down and feeding the animal before eating. It also suggests bringing supplies that can benefit companions. The next saying describes the strain impatience puts on fellow travellers when conditions keep changing."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "At the stopping place",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 115–117",
+      "paragraphs": [
+        "The sayings encourage preparation for the unexpected. When travelling with others, the reader is asked to consult, smile, share provisions and give careful advice. A final instruction brings this down to earth. When companions set to work, join them."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A picnic in the rain",
+      "certainty": "editorial",
+      "label": "An example today · Entries 114, 116–117",
+      "paragraphs": [
+        "Rain interrupts a class picnic. While others move the food under cover, Nabil notices a younger pupil struggling with a box. He takes one end. Under the shelter, two pupils suggest different places to eat. Nabil asks which space can fit the whole group and waits for both answers."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A person who has depended on an animal should remember its needs.",
+    "A good travelling companion shares both supplies and effort.",
+    "Help with the immediate need and hear others before deciding."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 113–114",
+      "usage": "One more task before supper"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 115–117",
+      "usage": "At the stopping place"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 114, 116–117",
+      "usage": "Inspiration for the original example “A picnic in the rain”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 49–51 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

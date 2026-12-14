@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_limits",
+  "title": "When Knowing the Answer Is a Test",
+  "subtitle": "The last numbered saying asks why we learn",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_limits",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 63–65 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A student is sure of an answer. Another is afraid to ask a question. The closing advice has something to say to both of them.",
+  "sections": [
+    {
+      "heading": "Three revealing moments",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 155–157",
+      "paragraphs": [
+        "One saying describes forbearance through forgiveness and answering a wrong with good. Another asks when a person’s restraint becomes visible. Anger is one such moment. The next passage considers pleasure, anger and power. Even when angry, a person should stay with the truth. Power does not make another person’s belongings ours."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two lists for learners",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 159–160, 162",
+      "paragraphs": [
+        "A sheep and a wolf illustrate the difficulty of keeping close company with someone whose aims conflict with ours. Another entry values humility in obedience to Allah. The final entry gives two lists of three. It cautions against studying to win arguments, boast or show off. It also warns against abandoning study because it is hard, because asking feels embarrassing or because knowing too little feels comfortable."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The folded question",
+      "certainty": "editorial",
+      "label": "An example today · Entries 155, 157, 162",
+      "paragraphs": [
+        "Maryam notices a classmate has written a question but is too shy to raise a hand. She nearly announces that she already knows the answer. Instead she suggests they ask the teacher together. They discover that the question has a second part Maryam had missed."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Character shows in what we do when feelings or power make fairness difficult.",
+    "Learn with a modest purpose and keep going when effort is required.",
+    "Helping another learner can reveal what we still need to learn."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 155–157",
+      "usage": "Three revealing moments"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 159–160, 162",
+      "usage": "Two lists for learners"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 155, 157, 162",
+      "usage": "Inspiration for the original example “The folded question”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 63–65 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

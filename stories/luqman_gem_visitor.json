@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_visitor",
+  "title": "The Visitor Who Remembered a Shepherd",
+  "subtitle": "How a familiar face led to a question about character",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_visitor",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 8–12 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A visitor thought he recognised someone from years before. How had a person he remembered tending sheep come to be listened to so carefully?",
+  "sections": [
+    {
+      "heading": "Two descriptions on the page",
+      "certainty": "editorial",
+      "label": "Reading the source · PDF pp. 8–10",
+      "paragraphs": [
+        "The short biography collects different reports about Luqmān’s relatives and work. One mentions carpentry and another tailoring. The compiler preserves several accounts together. The text gives us a reason to be careful about naming a single occupation as certain."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A familiar face",
+      "certainty": "tradition",
+      "label": "Attributed account · PDF p. 12",
+      "paragraphs": [
+        "In a report about a visitor, the man remembers Luqmān herding sheep. Luqmān acknowledges that part of his past. Asked what brought him to his present standing, he speaks of Allah’s decree, keeping trusts, speaking truthfully and leaving useless things alone."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What two passages share",
+      "certainty": "editorial",
+      "label": "Reading the source · PDF pp. 4, 12",
+      "paragraphs": [
+        "The foreword and the visitor’s story both mention keeping trusts and telling the truth. The second telling also names Allah’s decree. A reader can notice this shared lesson without settling every question about Luqmān’s life."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A collection can preserve more than one account.",
+    "The reply draws attention to conduct and Allah’s decree.",
+    "Compare the message of a report with what it can establish about history."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "PDF pp. 8–10",
+      "usage": "Two descriptions on the page"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "PDF p. 12",
+      "usage": "A familiar face"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "PDF pp. 4, 12",
+      "usage": "What two passages share"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 8–12 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

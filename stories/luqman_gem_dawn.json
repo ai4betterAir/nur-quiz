@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_dawn",
+  "title": "Before the House Wakes Up",
+  "subtitle": "A rooster, an early start and a question about motives",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "luqman_gem_dawn",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 21–22 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "The sound of a rooster marks the start of a day in one of Luqmān’s sayings. Another entry asks what a person hopes to gain from doing good when other people are watching.",
+  "sections": [
+    {
+      "heading": "A dawn reminder",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 24–26",
+      "paragraphs": [
+        "The collection warns that fierce anger can get in the way of wise judgement. It then pictures a rooster already awake at dawn while the listener sleeps. The next entry invites the learner to listen to wise teachers and returns to the image of rain reviving dry land."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Profit without coins",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 19–21",
+      "paragraphs": [
+        "One saying asks a speaker to consider whether their words will help. The next compares obeying Allah to a trade a person can begin without money. Then comes a question about sincerity. If the whole aim is to make people admire us, what are we really seeking?"
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The chairs after class",
+      "certainty": "editorial",
+      "label": "An example today · Entries 19, 21, 23",
+      "paragraphs": [
+        "When the last family leaves, Lina notices a row of chairs blocking the next group’s space. She puts them away. Later she nearly interrupts a friend to announce how helpful she has been. She notices how easily pride can creep in. Instead, she mentions that one chair needs repair. The caretaker can use that information."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A familiar sound can remind us of an intention.",
+    "The reason behind a good action matters.",
+    "Before speaking, consider whom the words will help."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 24–26",
+      "usage": "A dawn reminder"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 19–21",
+      "usage": "Profit without coins"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 19, 21, 23",
+      "usage": "Inspiration for the original example “The chairs after class”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 21–22 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

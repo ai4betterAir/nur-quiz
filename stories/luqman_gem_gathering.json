@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_gathering",
+  "title": "At the Edge of the Circle",
+  "subtitle": "What a newcomer can learn before speaking",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_gathering",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 43–46 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "Someone arrives after a conversation has begun. A greeting opens the way in. A little listening helps the newcomer decide how to take part.",
+  "sections": [
+    {
+      "heading": "A place to listen",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 98–99",
+      "paragraphs": [
+        "A saying describes giving salām, taking a seat at the edge and listening before joining the conversation. When the group is remembering Allah, the newcomer has an opportunity to join in. The next entry asks the reader to consider the purpose of an action or request."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What remains when you leave?",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 100–102",
+      "paragraphs": [
+        "The collection pictures the testing of gold when discussing hardship. Then it explores ordinary tests of conduct. A speaker might help, hurt or hold back. A person responsible for others is urged to care for family ties and treat those who work for them well. How do people remember us after we part?"
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The morning after",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 103–105",
+      "paragraphs": [
+        "The book asks readers to recognise their own capacity and guard against anger. Then the image of a journey returns. Each breath carries the traveller towards the Hereafter. The next saying uses something as familiar as falling asleep and waking again to invite reflection on death and resurrection. The comparison helps the listener think about a belief through a daily experience."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A greeting and a pause can show respect for a gathering.",
+    "Character is visible in how we treat people close to us.",
+    "The book uses an ordinary morning to invite reflection on resurrection."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 98–99",
+      "usage": "A place to listen"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 100–102",
+      "usage": "What remains when you leave?"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 103–105",
+      "usage": "The morning after"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 43–46 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

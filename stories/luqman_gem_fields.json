@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_fields",
+  "title": "A Field Planted with Words",
+  "subtitle": "How a sentence can keep growing after a conversation ends",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_fields",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 60–62 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "Some words seem to disappear as soon as they are spoken. Then, days later, a friend repeats one of them. The collection gives us a picture for that delay.",
+  "sections": [
+    {
+      "heading": "A friendship that lasts",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 147, 149–150",
+      "paragraphs": [
+        "One saying compares ways people maintain friendships. Some relationships rise and fall with what one person can obtain. Another kind lasts because a friend values the connection itself. In a separate report, Luqmān hurries after a ruler in the hope of speaking to him about belief. The next saying makes room for the opposite pace, encouraging the reader to spend quiet time reflecting."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two pictures for speech",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 151–152, 154",
+      "paragraphs": [
+        "The book imagines hearts as fields. Good words are seeds, and some may take root even if others do not. A second image compares a hurtful remark to metal sinking in water. A nearby saying praises foresight. Together they invite a speaker to think about the effect of a sentence before saying it."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A sentence remembered",
+      "certainty": "editorial",
+      "label": "An example today · Entries 151–152, 154",
+      "paragraphs": [
+        "During reading practice, Rafi stumbles over a word. Noor points to the part he read clearly and offers to try the next line together. He says very little. The following week Noor hears him offering the same encouragement to a younger reader."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A lasting friendship can have value even when no favour is needed.",
+    "Encouragement may bear fruit later and hurtful words may linger.",
+    "An immediate reply is only one sign of whether words helped."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 147, 149–150",
+      "usage": "A friendship that lasts"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 151–152, 154",
+      "usage": "Two pictures for speech"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 151–152, 154",
+      "usage": "Inspiration for the original example “A sentence remembered”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 60–62 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

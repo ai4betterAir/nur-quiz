@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_benefit",
+  "title": "The Empty Chair at the Meeting",
+  "subtitle": "What to think when someone has not arrived",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_benefit",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 33–35 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A group has agreed to meet and divide the work. One chair is empty. Before the absent person has spoken, everyone else is ready to explain why.",
+  "sections": [
+    {
+      "heading": "Who steps closer?",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 61–64",
+      "paragraphs": [
+        "The passage opens with warnings against stinginess and depending on a reluctant helper. It describes someone who bears other people’s burdens patiently as a person others can follow. Another saying pictures a helper drawing closer when someone needs them. The contrast is with always asking others to carry our share. There is still room to ask for help when we need it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Leave room for an explanation",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 65–69",
+      "paragraphs": [
+        "A saying asks the reader to give a fellow Muslim’s action a fair interpretation until clearer information arrives. Nearby entries ask whether a listener is ready to hear advice. They also warn that laziness may leave other people waiting for what we owe them."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The missing notes",
+      "certainty": "editorial",
+      "label": "An example today · Entries 63, 65, 69",
+      "paragraphs": [
+        "Salma is absent and the group needs her notes. Her friends start sorting the pages they already have. One sends a kind message to check on her. Salma replies that she is at a family appointment and has left the notes with the librarian. The group can now finish without having accused her of forgetting."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Service can be a form of leadership.",
+    "A charitable first reading can change when evidence arrives.",
+    "Keep doing your own part while you check a missing fact."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 61–64",
+      "usage": "Who steps closer?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 65–69",
+      "usage": "Leave room for an explanation"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 63, 65, 69",
+      "usage": "Inspiration for the original example “The missing notes”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 33–35 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -4,15 +4,16 @@ const node=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.class
 const storyId=new URLSearchParams(location.search).get("id")||"year_of_elephant";
 function sourceLine(source){const wrap=node("article","story-source"),title=node("h3"),kind=node("span","source-kind",source.kind),name=source.url?node("a","",source.title):node("span","",source.title);if(source.url){name.href=source.url;name.target="_blank";name.rel="noopener noreferrer"}title.append(kind,name);wrap.append(title,node("small","",source.locator),node("p","",source.usage));if(source.file)wrap.append(node("small","","Source file · "+source.file.split("/").pop()));return wrap}
 function readingNav(story, quiz, back, kicker) {
-  const ids = SAADI_BOOK.flatMap(chapter => chapter.lessons);
+  const book = READING_BOOKS.find(item => item.chapters.some(chapter => chapter.lessons.includes(story.id)));
+  if (!book) return null;
+  const ids = book.chapters.flatMap(chapter => chapter.lessons);
   const position = ids.indexOf(story.id);
-  if (position < 0) return null;
-  const chapter = SAADI_BOOK.find(item => item.lessons.includes(story.id));
+  const chapter = book.chapters.find(item => item.lessons.includes(story.id));
   kicker.textContent = chapter.title + " · Lesson " + (position + 1) + " of " + ids.length;
-  back.href = "prophets.html#" + story.id;
+  back.href = book.page + "#" + story.id;
   back.textContent = "Book contents";
   const nav = node("nav", "reading-nav");
-  nav.setAttribute("aria-label", "The Stories of the Prophets");
+  nav.setAttribute("aria-label", book.title);
   function adjacent(id, direction, label) {
     const entry = STORIES.find(item => item.id === id);
     if (!entry) return;

@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_measure",
+  "title": "What a Stranger Cannot See",
+  "subtitle": "The difference between an appearance and a character",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_measure",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 56–58 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "In a reported encounter, a man looks closely at Luqmān. The reply directs attention to something a glance cannot reveal. What would you have to hear or observe before you could judge a person’s character?",
+  "sections": [
+    {
+      "heading": "A story and a verse",
+      "certainty": "editorial",
+      "label": "Reading the source · Entries 132–133",
+      "paragraphs": [
+        "One story pictures Luqmān’s son asking whether Allah knows about a seed deep in the sea. The collection connects the answer with Qur’an 31:16. The ocean question belongs to the reported conversation. The verse describes a tiny weight even in a rock, in the heavens or in the earth. The next account turns a stranger’s gaze towards the quality of Luqmān’s words and heart."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Different moments, different responses",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 135–136",
+      "paragraphs": [
+        "A later saying pairs anger with forbearance. It asks for patience in hardship and gratitude in comfortable times. It also praises humility in prayer and readiness to give charity. The circumstances change, and so does the response that fits them."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What feels heavy?",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 137–140",
+      "paragraphs": [
+        "The book compares the weight of debt with heavy objects and the enjoyment of good health with pleasant food. Other short sayings question the reliability of someone who acts two different ways and observe that wise silence can be difficult to practise. Each comparison looks beyond a first impression."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Keep a storyteller’s setting distinct from the verse it illustrates.",
+    "Gratitude belongs in good times as patience does in hard ones.",
+    "The collection uses familiar sensations to describe less visible experiences."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 132–133",
+      "usage": "A story and a verse"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 135–136",
+      "usage": "Different moments, different responses"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 137–140",
+      "usage": "What feels heavy?"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 56–58 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

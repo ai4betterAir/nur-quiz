@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_road",
+  "title": "A Pause at the Fork in the Road",
+  "subtitle": "How to tell uncertainty from confidence",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_road",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 52–53 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A group is moving along quickly when the person in front hesitates. A small pause can give everyone time to think about what they actually know.",
+  "sections": [
+    {
+      "heading": "Listening with care",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 118, 120–121",
+      "paragraphs": [
+        "The collection asks a younger person to listen to an elder. It also imagines a traveller who is confused about a road and needs to stop. The next entry turns the pause inward. When unsure of an intention, take time to consider it before acting."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What a witness can add",
+      "certainty": "editorial",
+      "label": "Reading the source · Entries 122–123",
+      "paragraphs": [
+        "At the end of the discussion of travel, the book draws attention to the difference between seeing something and hearing about it from afar. The next saying describes greed as a way of feeling poor even in the present. A person can miss what is already there by constantly looking for more."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The old trail map",
+      "certainty": "editorial",
+      "label": "An example today · Entries 118, 120–122",
+      "paragraphs": [
+        "At a school excursion, the printed map shows a path through a garden. A pupil remembers seeing a notice near that path. The class stays with the teacher while the teacher checks the sign. The path is closed today. A respectful question has helped the whole group."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A listener can show respect while asking for clarification.",
+    "Take account of what a witness could actually observe.",
+    "A specific observation can help a group check a plan."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 118, 120–121",
+      "usage": "Listening with care"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 122–123",
+      "usage": "What a witness can add"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 118, 120–122",
+      "usage": "Inspiration for the original example “The old trail map”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 52–53 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

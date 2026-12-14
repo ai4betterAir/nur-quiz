@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_thanks",
+  "title": "Who Benefits When We Give Thanks?",
+  "subtitle": "The opening words of Luqmān’s counsel",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "luqman_gem_thanks",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 13–15 (75-page edition). This reading paraphrases verses from Sūrah Luqmān. The classroom example is an original application.",
+  "summary": "Before the passage describes what Luqmān said to his son, it tells us something he was taught himself. Wisdom came with a call to be thankful.",
+  "sections": [
+    {
+      "heading": "A gift and a response",
+      "certainty": "quran",
+      "label": "Qur’an 31:12",
+      "paragraphs": [
+        "Allah gave Luqmān wisdom and directed him to give thanks. The verse then looks at the person who is grateful. Gratitude benefits that person. Even when someone is ungrateful, Allah remains free of need and worthy of praise."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A father addresses his child",
+      "certainty": "quran",
+      "label": "Qur’an 31:13, 17",
+      "paragraphs": [
+        "Luqmān addresses his son affectionately as he warns him against giving partners to Allah in worship. He calls this a grave wrong. Later his counsel brings prayer together with encouraging good and discouraging wrong."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "When the applause stops",
+      "certainty": "editorial",
+      "label": "An example today · PDF p. 13",
+      "paragraphs": [
+        "After a school exhibition, Zain thanks Allah for the opportunity to learn. He also thanks the quiet classmate who helped him practise. Nobody else hears him. Imagine how differently the conversation might have gone if he had been hoping only to be seen."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Gratitude benefits the person giving thanks.",
+    "Care for a child can include a serious warning.",
+    "A private expression of thanks still has value."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "31:12",
+      "usage": "A gift and a response"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "31:13, 17",
+      "usage": "A father addresses his child"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "PDF p. 13",
+      "usage": "Inspiration for the original example “When the applause stops”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 13–15 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

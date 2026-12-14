@@ -1,0 +1,86 @@
+{
+  "id": "luqman_gem_messenger",
+  "title": "Who Should Carry the Message?",
+  "subtitle": "Choosing a reliable messenger and keeping old friendships",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_messenger",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 25–26 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A family has news for a neighbour. Should they send the first person who happens to be leaving, or take the message themselves? The answer depends on what the messenger can be trusted to do.",
+  "sections": [
+    {
+      "heading": "A heavy burden next door",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 37–41",
+      "paragraphs": [
+        "The collection asks readers to choose wisely between keeping company with people who lead them into wrongdoing and joining people they can learn from. One saying describes a difficult neighbour as a burden heavier than stone and steel. Another asks the reader to choose a messenger with sound judgement. If no suitable person is available, the sender can go in person.",
+        "The following entry asks what a gathering brings to mind. A funeral, for instance, can remind a visitor of the Hereafter."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Neither too sweet nor too bitter",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 42, 44–45",
+      "paragraphs": [
+        "Imagine tasting something so bitter that you push it away. A saying uses taste to describe two extremes in dealing with people. Be careful about agreeing to everything and equally careful about driving others away with harshness. Nearby sayings value long friendships and warn against making even one enemy."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "An invitation changes",
+      "certainty": "editorial",
+      "label": "An example today · Entries 40, 42, 44",
+      "paragraphs": [
+        "Amina agrees to tell her neighbour that the reading group now meets on Tuesday. At the gate, she realises she cannot remember whether the starting time changed too. She checks with the organiser and then visits her neighbour. She also makes sure an old friend who missed the announcement hears the news."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The way neighbours behave can make everyday life lighter or heavier.",
+    "Kindness and an honest boundary can go together.",
+    "A careful messenger checks the details that matter."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 37–41",
+      "usage": "A heavy burden next door"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 42, 44–45",
+      "usage": "Neither too sweet nor too bitter"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 40, 42, 44",
+      "usage": "Inspiration for the original example “An invitation changes”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 25–26 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

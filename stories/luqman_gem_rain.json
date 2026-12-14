@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_rain",
+  "title": "Rain on a Dry Garden",
+  "subtitle": "What can good company bring to life?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_rain",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 16–18 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "In one saying, a gathering of people who teach looks like a garden after rain. What is growing there, and why does it matter where a learner sits?",
+  "sections": [
+    {
+      "heading": "Whom to ask",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 1–5",
+      "paragraphs": [
+        "The opening advice asks a son to consult people of knowledge and spend time with people whose conduct is good. The collection warns that wanting someone’s approval too much can make even a poor example look attractive. One way of choosing companions is to notice whose good example we would like to follow. It also encourages care over what deserves attention."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The garden after rain",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 7–8",
+      "paragraphs": [
+        "A saying compares wisdom reaching a heart to rain reaching dry ground. The learner is encouraged to sit close enough to listen. The next entry moves from the gathering to daily life, including providing practical support to orphans and widows."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two different reactions",
+      "certainty": "editorial",
+      "label": "An example today · Entries 6, 9",
+      "paragraphs": [
+        "Mariam tells a friend in confidence that she is entering a recitation event. One classmate praises her, then laughs about her mistakes after she leaves. Another keeps the news private and offers to practise with her. We can compare those choices without pretending to know every feeling behind them."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A wish to belong can influence what seems right.",
+    "What we learn can change how we care for others.",
+    "Respect another person’s confidence and speak fairly in their absence."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 1–5",
+      "usage": "Whom to ask"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 7–8",
+      "usage": "The garden after rain"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 6, 9",
+      "usage": "Inspiration for the original example “Two different reactions”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 16–18 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_small",
+  "title": "The Small Promise Nobody Noticed",
+  "subtitle": "How an ordinary choice can affect trust",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_small",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 46–49 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A pupil volunteers to bring a notebook every Friday. It seems too small a responsibility to matter. Then the whole group needs the notes.",
+  "sections": [
+    {
+      "heading": "A burden after sunset",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 106–108",
+      "paragraphs": [
+        "The sayings describe how an unpaid obligation can occupy a person’s thoughts long after the day ends. The book encourages contentment with what Allah has given, a lighter hold on what others own and an honest way of earning a living. Its picture of a burden should invite compassion for someone in difficulty."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A little thing grows",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 109, 111–112",
+      "paragraphs": [
+        "A warning about arguing with scholars for its own sake is followed by advice to take small matters seriously. The collection gives an example of a growing problem. Repeated untruths can make people doubt the speaker even when the next statement is accurate."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Friday’s notebook",
+      "certainty": "editorial",
+      "label": "An example today · Entries 111–112",
+      "paragraphs": [
+        "Nadia has forgotten the group notebook. She is tempted to say that a teacher borrowed it. Instead she explains what happened, asks a friend to take today’s notes and copies them into the notebook on Monday. She puts a reminder beside her schoolbag."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A responsibility can weigh on someone even when nobody else sees it.",
+    "Small choices can build or weaken credibility over time.",
+    "Honesty is stronger when followed by a practical repair."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 106–108",
+      "usage": "A burden after sunset"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 109, 111–112",
+      "usage": "A little thing grows"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 111–112",
+      "usage": "Inspiration for the original example “Friday’s notebook”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 46–49 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

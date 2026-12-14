@@ -1,0 +1,116 @@
+[
+  {
+    "question": "Which two trades appear in different reports in the short biography?",
+    "options": [
+      "Writing and trading",
+      "Carpentry and tailoring",
+      "Baking and weaving",
+      "Fishing and farming"
+    ],
+    "answer": "Carpentry and tailoring",
+    "explanation": "The biography includes accounts of a carpenter and a tailor.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_visitor",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is the most careful summary of the reports about Luqmān’s work?",
+    "options": [
+      "Different reports in this collection mention different trades",
+      "All the reports name one lifelong occupation",
+      "The last account cancels every earlier one",
+      "The Qur’an lists the order in which he worked at each trade"
+    ],
+    "answer": "Different reports in this collection mention different trades",
+    "explanation": "The compiler records several accounts without establishing one complete employment history.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_visitor",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which animals did the visitor remember Luqmān looking after?",
+    "options": [
+      "Horses",
+      "Goats",
+      "Camels",
+      "Sheep"
+    ],
+    "answer": "Sheep",
+    "explanation": "The visitor remembered him tending sheep.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_visitor",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What part of his past did Luqmān acknowledge before explaining his present position?",
+    "options": [
+      "An appointment as a teacher",
+      "A journey to another kingdom",
+      "The work the visitor remembered",
+      "A meeting with a merchant"
+    ],
+    "answer": "The work the visitor remembered",
+    "explanation": "He accepted the visitor’s recollection before answering the deeper question.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_visitor",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail is explicit in the visitor’s account beyond the three habits listed on PDF page 4?",
+    "options": [
+      "The size of the flock",
+      "Allah’s decree",
+      "The value of a gift",
+      "The name of his first teacher"
+    ],
+    "answer": "Allah’s decree",
+    "explanation": "The account on page 12 also credits Allah’s decree.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_visitor",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What can the repetition of a teaching in these two passages establish by itself?",
+    "options": [
+      "The collection gives that teaching repeated emphasis",
+      "The two reports have independent chains of transmission",
+      "Every detail of the biography has been verified",
+      "Both passages are quotations from the Qur’an"
+    ],
+    "answer": "The collection gives that teaching repeated emphasis",
+    "explanation": "Repeated emphasis is visible in the text. Establishing transmission requires additional evidence.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_visitor",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  }
+]

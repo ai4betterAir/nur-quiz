@@ -1034,6 +1034,222 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 6,
     "bankId": "saadi_review"
+  },
+  {
+    "id": "luqman_gem_opening",
+    "title": "Why the Cover Says “500 Gems”",
+    "subtitle": "Finding more than one lesson in a single saying",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_opening"
+  },
+  {
+    "id": "luqman_gem_visitor",
+    "title": "The Visitor Who Remembered a Shepherd",
+    "subtitle": "How a familiar face led to a question about character",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_visitor"
+  },
+  {
+    "id": "luqman_gem_thanks",
+    "title": "Who Benefits When We Give Thanks?",
+    "subtitle": "The opening words of Luqmān’s counsel",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 6,
+    "bankId": "luqman_gem_thanks"
+  },
+  {
+    "id": "luqman_gem_rain",
+    "title": "Rain on a Dry Garden",
+    "subtitle": "What can good company bring to life?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_rain"
+  },
+  {
+    "id": "luqman_gem_crossing",
+    "title": "A Bridge on the Way Home",
+    "subtitle": "What a crossing can teach about priorities",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_crossing"
+  },
+  {
+    "id": "luqman_gem_dawn",
+    "title": "Before the House Wakes Up",
+    "subtitle": "A rooster, an early start and a question about motives",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "questionCount": 6,
+    "bankId": "luqman_gem_dawn"
+  },
+  {
+    "id": "luqman_gem_pause",
+    "title": "The Comment Left Unsent",
+    "subtitle": "A moment to ask for forgiveness and reconsider",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_pause"
+  },
+  {
+    "id": "luqman_gem_messenger",
+    "title": "Who Should Carry the Message?",
+    "subtitle": "Choosing a reliable messenger and keeping old friendships",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_messenger"
+  },
+  {
+    "id": "luqman_gem_experience",
+    "title": "Advice That Cost Someone Years",
+    "subtitle": "Why an experienced person’s answer can be a gift",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_experience"
+  },
+  {
+    "id": "luqman_gem_boat",
+    "title": "A Boat for a Wide Ocean",
+    "subtitle": "Two versions of a picture about faith and trust",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "questionCount": 6,
+    "bankId": "luqman_gem_boat"
+  },
+  {
+    "id": "luqman_gem_benefit",
+    "title": "The Empty Chair at the Meeting",
+    "subtitle": "What to think when someone has not arrived",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_benefit"
+  },
+  {
+    "id": "luqman_gem_silver",
+    "title": "When Silence Is Gold",
+    "subtitle": "A short explanation, a fair decision and a moment to stop",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_silver"
+  },
+  {
+    "id": "luqman_gem_fire",
+    "title": "Can One Fire Put Out Another?",
+    "subtitle": "A surprising answer to a hurtful remark",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_fire"
+  },
+  {
+    "id": "luqman_gem_hope",
+    "title": "How Can One Heart Hold Both?",
+    "subtitle": "A son asks about hope and fear",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "questionCount": 6,
+    "bankId": "luqman_gem_hope"
+  },
+  {
+    "id": "luqman_gem_gathering",
+    "title": "At the Edge of the Circle",
+    "subtitle": "What a newcomer can learn before speaking",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_gathering"
+  },
+  {
+    "id": "luqman_gem_small",
+    "title": "The Small Promise Nobody Noticed",
+    "subtitle": "How an ordinary choice can affect trust",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_small"
+  },
+  {
+    "id": "luqman_gem_travel",
+    "title": "The Travellers Unpack Together",
+    "subtitle": "What happens when a long journey ends?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_travel"
+  },
+  {
+    "id": "luqman_gem_road",
+    "title": "A Pause at the Fork in the Road",
+    "subtitle": "How to tell uncertainty from confidence",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_road"
+  },
+  {
+    "id": "luqman_gem_manners",
+    "title": "Two Unlikely Teachers",
+    "subtitle": "What can we learn from behaviour we dislike?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_manners"
+  },
+  {
+    "id": "luqman_gem_measure",
+    "title": "What a Stranger Cannot See",
+    "subtitle": "The difference between an appearance and a character",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_measure"
+  },
+  {
+    "id": "luqman_gem_firewood",
+    "title": "The Bundle That Would Not Tie",
+    "subtitle": "Why collecting more lessons can wait",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_firewood"
+  },
+  {
+    "id": "luqman_gem_fields",
+    "title": "A Field Planted with Words",
+    "subtitle": "How a sentence can keep growing after a conversation ends",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_fields"
+  },
+  {
+    "id": "luqman_gem_limits",
+    "title": "When Knowing the Answer Is a Test",
+    "subtitle": "The last numbered saying asks why we learn",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_limits"
+  },
+  {
+    "id": "luqman_gem_close",
+    "title": "A Lesson to Take Home",
+    "subtitle": "From a father’s affection to a choice of our own",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "luqman_gem_close"
   }
 ];
-const SAADI_BOOK = [{"title":"Introduction","lessons":["saadi_reading"]},{"title":"Ādam","lessons":["saadi_adam"]},{"title":"Nūḥ","lessons":["saadi_nuh"]},{"title":"Hūd","lessons":["saadi_hud"]},{"title":"Ṣāliḥ","lessons":["saadi_salih"]},{"title":"Ibrāhīm","lessons":["saadi_ibrahim","saadi_guest"]},{"title":"Lūṭ","lessons":["saadi_lut"]},{"title":"Shuʿayb","lessons":["saadi_market"]},{"title":"Mūsā and Hārūn","lessons":["saadi_river","saadi_work","saadi_brothers"]},{"title":"Yūnus","lessons":["saadi_yunus"]},{"title":"Dāwūd and Sulaymān","lessons":["saadi_dawud","saadi_sulayman"]},{"title":"Ayyūb","lessons":["saadi_ayyub"]},{"title":"Al-Khiḍr and Mūsā","lessons":["learning_from_musa","saadi_khidr"]},{"title":"ʿĪsā, Maryam, Zakariyyā and Yaḥyā","lessons":["saadi_maryam"]},{"title":"Yūsuf and Yaʿqūb","lessons":["saadi_confidence","saadi_counsel","saadi_reunion"]},{"title":"People of the Cave","lessons":["saadi_cave","cave_shared_errand"]},{"title":"Closing review","lessons":["saadi_review"]}];
+const READING_BOOKS = [{"title":"The Stories of the Prophets","page":"prophets.html","chapters":[{"title":"Introduction","lessons":["saadi_reading"]},{"title":"Ādam","lessons":["saadi_adam"]},{"title":"Nūḥ","lessons":["saadi_nuh"]},{"title":"Hūd","lessons":["saadi_hud"]},{"title":"Ṣāliḥ","lessons":["saadi_salih"]},{"title":"Ibrāhīm","lessons":["saadi_ibrahim","saadi_guest"]},{"title":"Lūṭ","lessons":["saadi_lut"]},{"title":"Shuʿayb","lessons":["saadi_market"]},{"title":"Mūsā and Hārūn","lessons":["saadi_river","saadi_work","saadi_brothers"]},{"title":"Yūnus","lessons":["saadi_yunus"]},{"title":"Dāwūd and Sulaymān","lessons":["saadi_dawud","saadi_sulayman"]},{"title":"Ayyūb","lessons":["saadi_ayyub"]},{"title":"Al-Khiḍr and Mūsā","lessons":["learning_from_musa","saadi_khidr"]},{"title":"ʿĪsā, Maryam, Zakariyyā and Yaḥyā","lessons":["saadi_maryam"]},{"title":"Yūsuf and Yaʿqūb","lessons":["saadi_confidence","saadi_counsel","saadi_reunion"]},{"title":"People of the Cave","lessons":["saadi_cave","cave_shared_errand"]},{"title":"Closing review","lessons":["saadi_review"]}]},{"title":"The Wisdom of Hakim Luqman","page":"luqman.html","chapters":[{"title":"Opening the book","lessons":["luqman_gem_opening","luqman_gem_visitor","luqman_heart_tongue"]},{"title":"A father’s counsel","lessons":["luqman_gem_thanks","luqman_advice"]},{"title":"Company and conversation","lessons":["luqman_gem_rain","luqman_gem_crossing","luqman_gem_dawn","luqman_gem_pause"]},{"title":"Friendship and priorities","lessons":["luqman_gem_messenger","luqman_gem_experience","luqman_gem_boat","luqman_gem_benefit"]},{"title":"Everyday choices","lessons":["luqman_gem_silver","luqman_gem_fire","luqman_gem_hope","luqman_gem_gathering"]},{"title":"Responsibilities and travel","lessons":["luqman_gem_small","luqman_gem_travel","luqman_gem_road"]},{"title":"Questions and replies","lessons":["luqman_gem_manners","luqman_gem_measure"]},{"title":"Pictures in words","lessons":["luqman_gem_firewood","luqman_gem_fields","luqman_gem_limits"]},{"title":"Closing reflection","lessons":["luqman_gem_close"]}]}];

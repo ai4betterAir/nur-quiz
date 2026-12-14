@@ -1,0 +1,116 @@
+[
+  {
+    "question": "What does the editor count when explaining the subtitle “500 Gems”?",
+    "options": [
+      "Individual pieces of advice",
+      "Different translations",
+      "People who asked questions",
+      "Pages of the book"
+    ],
+    "answer": "Individual pieces of advice",
+    "explanation": "Several pieces of counsel can appear together in one entry.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_opening",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "A reader finds advice about listening and sharing under one number. How should she record it?",
+    "options": [
+      "Two separate chapters",
+      "One question with no answer",
+      "Two editions of one lesson",
+      "One entry with two lessons"
+    ],
+    "answer": "One entry with two lessons",
+    "explanation": "The printed number groups the advice while each idea can be studied separately.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_opening",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which Arabic word does the foreword discuss when explaining wisdom?",
+    "options": [
+      "Ṣalāh",
+      "Ṣabr",
+      "Ḥikmah",
+      "Zakāh"
+    ],
+    "answer": "Ḥikmah",
+    "explanation": "Ḥikmah is the word explored through several explanations of wisdom.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_opening",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which action appears alongside truthful speech and avoiding pointless activity in the opening report?",
+    "options": [
+      "Winning a public debate",
+      "Returning what was entrusted to you",
+      "Writing down every conversation",
+      "Memorising a long speech"
+    ],
+    "answer": "Returning what was entrusted to you",
+    "explanation": "The report links honest words with being faithful to a trust.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_opening",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What did Hiba take back to the librarian?",
+    "options": [
+      "A key",
+      "A pencil",
+      "A card",
+      "A book"
+    ],
+    "answer": "A key",
+    "explanation": "She had accidentally carried away the reading room key.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_opening",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the end of Hiba’s story illustrate the foreword’s explanation of wisdom?",
+    "options": [
+      "She knew exactly when the library closed",
+      "She could define a difficult word from memory",
+      "She had been trusted longer than the next pupil",
+      "She put a principle into practice at some inconvenience"
+    ],
+    "answer": "She put a principle into practice at some inconvenience",
+    "explanation": "Her choice turned an idea she could explain into something she actually did.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_opening",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  }
+]

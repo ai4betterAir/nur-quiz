@@ -20,6 +20,7 @@ const islam = CATALOG.find(s => s.id === "islamic-history");
 const stories = readJSON("stories/index.json");
 const bankSize = id => readJSON("quiz/" + id + "_quiz.json").length;
 const banks = new Set();
+const sourceFiles = new Map();
 const cards = new Map();
 
 for (const story of stories) {
@@ -32,6 +33,7 @@ for (const story of stories) {
     throw new Error("Unknown story topic for " + story.id);
   }
   const source = readJSON("stories/" + story.id + ".json");
+  sourceFiles.set(story.id, source.sources.filter(s => s.file).map(s => path.basename(s.file)));
   for (const key of ["title", "subtitle", "subjectId", "topicId", "quizBank"]) {
     if (story[key] !== source[key]) throw new Error(story.id + " has a mismatched " + key);
   }
@@ -59,39 +61,73 @@ const nextCatalog = catalog
   .replace(/^const CATALOG = .*;$/m, () => "const CATALOG = " + JSON.stringify(CATALOG) + ";")
   .replace(/^const TOPIC_GROUPS = .*;$/m, () => "const TOPIC_GROUPS = " + JSON.stringify(TOPIC_GROUPS) + ";");
 const metadata = stories.map(({ status, quizBank, ...rest }) => ({ ...rest, bankId: quizBank }));
-// Reuse the topic banks for a separate, ordered path through the book.
-const chapters = readJSON("stories/saadi-book.json");
-const order = chapters.flatMap(chapter => chapter.lessons);
+// Each collection reuses existing story identifiers and their topic banks.
+const collections = [
+  {
+    id: "saadi", title: "The Stories of the Prophets", page: "prophets.html",
+    source: "716588991-The-Stories-of-The-Prophets.pdf", first: "saadi_reading",
+    parts: 17, bookends: true
+  },
+  {
+    id: "luqman", title: "The Wisdom of Hakim Luqman", page: "luqman.html",
+    source: "466087309-The-Wisdom-of-Hakim-Luqman.pdf", first: "luqman_gem_opening",
+    parts: 9, bookends: false
+  }
+];
 const byId = new Map(stories.map(s => [s.id, s]));
-const bookIds = stories.filter(s => {
-  const story = readJSON("stories/" + s.id + ".json");
-  return story.sources.some(source => source.file?.endsWith("716588991-The-Stories-of-The-Prophets.pdf"));
-}).map(s => s.id);
-if (chapters.length !== 17 || chapters.some(c => !c.title || !c.lessons.length) ||
-    new Set(order).size !== order.length || order.length !== bookIds.length ||
-    bookIds.some(id => !order.includes(id)) || order[0] !== "saadi_reading") {
-  throw new Error("Check the introduction, 15 story chapters, review and unique lesson IDs in stories/saadi-book.json");
-}
-const stats = (chapters.length - 2) + " chapters · " + order.length + " lessons · " +
-  order.reduce((sum, id) => sum + byId.get(id).questionCount, 0) + " questions";
-const withBookStats = html => html.replace(/<span class="book-stats">[^<]*<\/span>/,
-  '<span class="book-stats">' + stats + '</span>');
-const contents = chapters.map((chapter, index) => {
-  const number = index === 0 || index === chapters.length - 1 ? "◆" : String(index).padStart(2, "0");
-  const links = chapter.lessons.map(id => {
-    const s = byId.get(id);
-    return '          <li id="' + s.id + '"><a href="story.html?id=' + s.id + '">' +
-      '<span>' + escapeText(s.title) + '</span><small>' + s.questionCount + ' questions →</small></a></li>';
+const bookStats = new Map();
+const readingBooks = collections.map(({ id, title, page, source, first, parts, bookends }) => {
+  const file = "stories/" + id + "-book.json";
+  const chapters = readJSON(file);
+  const order = chapters.flatMap(chapter => chapter.lessons);
+  const cited = stories.filter(s => sourceFiles.get(s.id).includes(source));
+  if (chapters.length !== parts || chapters.some(c => !c.title || !c.lessons.length) ||
+      order[0] !== first || new Set(order).size !== order.length ||
+      order.length !== cited.length || cited.some(s => !order.includes(s.id))) {
+    throw new Error("Check sections, source coverage and unique lesson IDs in " + file);
+  }
+  const count = order.reduce((sum, key) => sum + byId.get(key).questionCount, 0);
+  const stats = (bookends ? (parts - 2) + " chapters" : parts + " sections") +
+    " · " + order.length + " lessons · " + count + " questions";
+  bookStats.set(page, stats);
+  const contents = chapters.map((chapter, index) => {
+    const end = bookends && (index === 0 || index === chapters.length - 1);
+    const number = end ? "◆" : String(bookends ? index : index + 1).padStart(2, "0");
+    const links = chapter.lessons.map(key => {
+      const s = byId.get(key);
+      return '          <li id="' + s.id + '"><a href="story.html?id=' + s.id + '">' +
+        '<span>' + escapeText(s.title) + '</span><small>' + s.questionCount + ' questions →</small></a></li>';
+    });
+    return '        <section class="book-chapter">\n          <h3><span>' + number + '</span>' +
+      escapeText(chapter.title) + '</h3>\n          <ul>\n' + links.join("\n") +
+      '\n          </ul>\n        </section>';
+  }).join("\n");
+  const html = read(page);
+  if (!html.includes('href="story.html?id=' + first + '"') ||
+      !html.includes('<span class="book-stats">') || !html.includes('<div class="book-contents">')) {
+    throw new Error("Missing collection navigation on " + page);
+  }
+  update(page, html.replace(/<span class="book-stats">[^<]*<\/span>/,
+    '<span class="book-stats">' + stats + '</span>').replace(
+    /<div class="book-contents">[\s\S]*?\n      <\/div>/,
+    () => '<div class="book-contents">\n' + contents + '\n      </div>'));
+  return { title, page, chapters };
+});
+function withBookStats(html) {
+  const seen = new Set();
+  const result = html.replace(/<a class="book-feature" href="([^"]+)">[\s\S]*?<\/a>/g, (card, page) => {
+    if (!bookStats.has(page) || seen.has(page) || !card.includes('<span class="book-stats">')) {
+      throw new Error("Invalid book link or count for " + page);
+    }
+    seen.add(page);
+    return card.replace(/<span class="book-stats">[^<]*<\/span>/,
+      '<span class="book-stats">' + bookStats.get(page) + '</span>');
   });
-  return '        <section class="book-chapter">\n          <h3><span>' + number + '</span>' +
-    escapeText(chapter.title) + '</h3>\n          <ul>\n' + links.join("\n") +
-    '\n          </ul>\n        </section>';
-}).join("\n");
-update("prophets.html", withBookStats(read("prophets.html")).replace(
-  /<div class="book-contents">[\s\S]*?\n      <\/div>/,
-  () => '<div class="book-contents">\n' + contents + '\n      </div>'));
+  if (seen.size !== collections.length) throw new Error("Missing collection on Islamic Studies dashboard");
+  return result;
+}
 const client = '"use strict";\nconst STORIES = ' + JSON.stringify(metadata, null, 2) +
-  ';\nconst SAADI_BOOK = ' + JSON.stringify(chapters) + ';\n';
+  ';\nconst READING_BOOKS = ' + JSON.stringify(readingBooks) + ';\n';
 update("stories/index.json", JSON.stringify(stories, null, 2) + "\n");
 update("assets/stories.js", client);
 update("assets/catalog.js", nextCatalog);

@@ -2,9 +2,11 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **880 questions**, including 694 linked to 115 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The [first book collection](stories-of-the-prophets-plan.md) adds another 138 in 23 lessons and keeps two earlier lessons in its reading order. That makes 423 additions since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,010 active questions across the site.
+Islamic Studies now has **1,024 questions**, including 838 linked to 139 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first book added 138 in 23 lessons and the second added 144 in 24 lessons. That makes 567 additions since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,154 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
+
+[Read The Wisdom of Hakim Luqman](https://ai4betterair.github.io/nur-quiz/luqman.html) · [See the 139 entries used and 23 held back](luqman-plan.md)
 
 ## Coverage by book
 
@@ -18,27 +20,27 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | Discourses on Islamic Way of Life, volume I | 3 | 12 | The limits of reason, Rajab and the remaining discussions of conduct and worship. Separate the author’s views from direct citations. |
 | Winning Hearts & Souls | 2 | 9 | Individual delegations on PDF pp. 167–239 and the Farewell Pilgrimage from p. 243. A question on the pilgrimage year is already present. |
 | Miracles & Merits of Allah’s Messenger (both editions) | 2 | 9 | Family and companion reports, other signs and accounts of generosity. Cross-check the two editions before selecting further accounts. |
-| The Wisdom of Hakim Luqman | 1 | 4 | Remaining numbered sayings, including advice about friendship and taking care of entrusted property. Check attribution independently. |
+| The Wisdom of Hakim Luqman | 25 | 148 | The book page also includes a five-question lesson credited to *Life and Times*, giving 26 lessons and 153 questions in reading order. [Review 23 held entries](luqman-plan.md). |
 | The Sublime Beauty of the Prophet | 2 | 8 | Meals, fruit, night conversation, fasting and recitation. Keep the edition’s notes on individual reports. |
 | Atlas of the Islamic Conquests | 1 | 4 | Regional geography, historical cities and timelines. Check the scanned map labels and dates against the accompanying text. |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **83** | **423** | |
+| **Total** | **107** | **567** | |
 
-The two *Miracles & Merits* files have different page layouts. The two units cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. The Atlas and Luqmān collection were checked using selected scanned pages. The Grade 5 maths workbook was excluded.
+The two *Miracles & Merits* files have different page layouts. The two units cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. Selected Atlas pages were checked. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
 ## Coverage by topic
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 67 | 80 |
+| Qur’an | 13 | 73 | 86 |
 | Hadith | 5 | 39 | 44 |
 | Seerah | 28 | 18 | 46 |
 | Fiqh (Islamic Rulings) | 5 | 4 | 9 |
 | Islamic History | 21 | 13 | 34 |
 | Prophets in Islam | 375 | 241 | 616 |
-| Worship (Ibadah) | 5 | 4 | 9 |
-| Islamic Manners and Character | 5 | 37 | 42 |
-| **Islamic Studies** | **457** | **423** | **880** |
+| Worship (Ibadah) | 5 | 22 | 27 |
+| Islamic Manners and Character | 5 | 157 | 162 |
+| **Islamic Studies** | **457** | **567** | **1,024** |
 
 ## Review still needed
 
@@ -1059,3 +1061,315 @@ Al-Saʿdī, The Stories of the Prophets · PDF pp. 164–169 (183-page edition)
 4. At a study circle, which sequence brings the three examples together?
 5. Which account does the book single out as one of the finest for its many changes of circumstance?
 6. Which comparison best explains the chapter’s praise of that story’s structure?
+
+### 84. [Why the Cover Says “500 Gems”](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_opening)
+
+The Wisdom of Hakim Luqman · PDF pp. 2–7 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_opening_quiz.json)
+
+1. What does the editor count when explaining the subtitle “500 Gems”?
+2. A reader finds advice about listening and sharing under one number. How should she record it?
+3. Which Arabic word does the foreword discuss when explaining wisdom?
+4. Which action appears alongside truthful speech and avoiding pointless activity in the opening report?
+5. What did Hiba take back to the librarian?
+6. Why does the end of Hiba’s story illustrate the foreword’s explanation of wisdom?
+
+### 85. [The Visitor Who Remembered a Shepherd](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_visitor)
+
+The Wisdom of Hakim Luqman · PDF pp. 8–12 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_visitor_quiz.json)
+
+1. Which two trades appear in different reports in the short biography?
+2. Which sentence is the most careful summary of the reports about Luqmān’s work?
+3. Which animals did the visitor remember Luqmān looking after?
+4. What part of his past did Luqmān acknowledge before explaining his present position?
+5. Which detail is explicit in the visitor’s account beyond the three habits listed on PDF page 4?
+6. What can the repetition of a teaching in these two passages establish by itself?
+
+### 86. [Who Benefits When We Give Thanks?](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_thanks)
+
+The Wisdom of Hakim Luqman · PDF pp. 13–15 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_thanks_quiz.json)
+
+1. Which gift to Luqmān is named at the start of verse 31:12?
+2. Who benefits from the gratitude described in verse 31:12?
+3. What does Luqmān warn his son against in verse 31:13?
+4. Which two responsibilities towards others accompany prayer in verse 31:17?
+5. Whom did Zain remember after the exhibition besides thanking Allah?
+6. Which idea in verse 31:12 helps explain why Zain’s private gratitude still matters?
+
+### 87. [Rain on a Dry Garden](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_rain)
+
+The Wisdom of Hakim Luqman · PDF pp. 16–18 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_rain_quiz.json)
+
+1. Whose advice does the opening entry recommend seeking?
+2. What danger does the passage link to wanting someone’s approval too much?
+3. What brings dry ground back to life in the comparison?
+4. Which action carries the lesson beyond the gathering in entry 8?
+5. Which classmate honoured Mariam’s confidence?
+6. What can a reader fairly conclude from the first classmate’s behaviour?
+
+### 88. [A Bridge on the Way Home](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_crossing)
+
+The Wisdom of Hakim Luqman · PDF pp. 19–20 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_crossing_quiz.json)
+
+1. What is the traveller meant to do at the crossing in this comparison?
+2. What destination gives the comparison in entries 13–14 its meaning?
+3. Which pair of extremes does the advice on possessions warn against?
+4. Why might the treatment of a companion change if someone is chasing praise?
+5. What made an honest call difficult for Sami?
+6. Which observation best shows the quality explored in entry 15?
+
+### 89. [Before the House Wakes Up](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_dawn)
+
+The Wisdom of Hakim Luqman · PDF pp. 21–22 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_dawn_quiz.json)
+
+1. Which creature announces dawn in the book’s example?
+2. What can intense anger interfere with in the warning before the dawn example?
+3. What can someone begin without money in the trading comparison?
+4. Which motive does the passage ask a worshipper to examine?
+5. What information could the caretaker act on?
+6. Why does the lesson contrast Lina’s two possible announcements?
+
+### 90. [The Comment Left Unsent](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_pause)
+
+The Wisdom of Hakim Luqman · PDF pp. 23–24 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_pause_quiz.json)
+
+1. What does the short prayer in entry 28 ask Allah for?
+2. Why does the passage encourage making the request often?
+3. Which pair is valued as a kind of wealth and blessing in entry 36?
+4. Which action illustrates becoming an adviser to yourself?
+5. What did Idris remember before sending the message?
+6. Which replacement message best protects both the friendship and the sketchbook?
+
+### 91. [Who Should Carry the Message?](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_messenger)
+
+The Wisdom of Hakim Luqman · PDF pp. 25–26 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_messenger_quiz.json)
+
+1. What does the narrator compare with the weight of stone and steel?
+2. What alternative does entry 40 give when no suitable messenger is available?
+3. Which reply best illustrates the balance suggested by the taste comparison?
+4. When a new friend joins, what does the advice say about an old friend?
+5. What was Amina unsure about at the gate?
+6. What made Amina a reliable messenger despite her uncertainty?
+
+### 92. [Advice That Cost Someone Years](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_experience)
+
+The Wisdom of Hakim Luqman · PDF pp. 27–30 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_experience_quiz.json)
+
+1. What does entry 46 especially associate with the person’s own responsibility?
+2. In what sense can advice be expensive for one person and free for another?
+3. Whose fine clothing appears in the picture of wisdom and honour?
+4. Which reading best explains the image of royal robes?
+5. What change did Bilal make after hearing about the queue?
+6. How does Bilal’s instruction to the experienced helper apply entry 53?
+
+### 93. [A Boat for a Wide Ocean](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_boat)
+
+The Wisdom of Hakim Luqman · PDF pp. 30–32 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_boat_quiz.json)
+
+1. What carries the traveller across the ocean in the comparison?
+2. Which part of the first picture stands for trust in Allah?
+3. What do the traveller’s supplies represent in the second version?
+4. Which statement compares the two accounts accurately?
+5. Why does entry 56 warn against putting off repentance?
+6. How do entries 57–60 extend the lesson of the voyage?
+
+### 94. [The Empty Chair at the Meeting](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_benefit)
+
+The Wisdom of Hakim Luqman · PDF pp. 33–35 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_benefit_quiz.json)
+
+1. What quality connects carrying others’ burdens with leadership in entry 63?
+2. Which change does the book picture when another person needs assistance?
+3. When should a generous first interpretation be reconsidered?
+4. Which distinction helps a teacher apply the advice about sharing knowledge?
+5. Who had Salma’s notes?
+6. What did the group do that combined fairness with responsibility?
+
+### 95. [When Silence Is Gold](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_silver)
+
+The Wisdom of Hakim Luqman · PDF pp. 35–37 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_silver_quiz.json)
+
+1. What does entry 74 recommend once a speaker has made the necessary point?
+2. What reminder does the collection offer a person tempted to misuse authority?
+3. Which metal represents silence in the comparison?
+4. What experience leads into the comparison about silence?
+5. What scoring mistake did Sara notice?
+6. How does Sara’s response show both fairness and restraint?
+
+### 96. [Can One Fire Put Out Another?](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_fire)
+
+The Wisdom of Hakim Luqman · PDF pp. 37–40 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_fire_quiz.json)
+
+1. How does the son learn to draw on another person’s intelligence?
+2. Why can the gathering in entry 81 benefit someone who already knows the subject?
+3. In the saying about two fires, what represents a kind response?
+4. Why might the author compare good manners to an inheritance that cannot be stolen?
+5. What gave Yusuf a chance to rethink his first reply?
+6. Which part of Yusuf’s reply shows that returning good can include setting a boundary?
+
+### 97. [How Can One Heart Hold Both?](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_hope)
+
+The Wisdom of Hakim Luqman · PDF pp. 41–43 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_hope_quiz.json)
+
+1. What conclusion about a family facing hardship does entry 91 caution against?
+2. What does entry 93 pair with worshipping Allah alone?
+3. How many hearts does the son say he has when he asks his question?
+4. What does the image of two hearts help the listener understand?
+5. What mistake would Hamza make by relying on forgiveness while keeping the credit?
+6. Which action by the friend illustrates being a witness in entry 96?
+
+### 98. [At the Edge of the Circle](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_gathering)
+
+The Wisdom of Hakim Luqman · PDF pp. 43–46 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_gathering_quiz.json)
+
+1. What does the newcomer offer on arriving at the gathering?
+2. Why wait to hear the conversation before joining it?
+3. What material does entry 100 use as a picture of being tested?
+4. Whose treatment is singled out alongside care for close relatives in entry 102?
+5. Which everyday experience stands for rising again in the comparison?
+6. What is the role of the night and morning image in this passage?
+
+### 99. [The Small Promise Nobody Noticed](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_small)
+
+The Wisdom of Hakim Luqman · PDF pp. 46–49 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_small_quiz.json)
+
+1. What night-time experience does entry 106 associate with an unpaid debt?
+2. Which desire does the counsel on contentment ask the reader to loosen?
+3. What does entry 111 suggest can happen to a matter that seems small today?
+4. Why could a truthful message be doubted in the situation described in entry 112?
+5. What did Nadia forget to bring?
+6. Which step was aimed at preventing a repeat of the mistake?
+
+### 100. [The Travellers Unpack Together](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_travel)
+
+The Wisdom of Hakim Luqman · PDF pp. 49–51 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_travel_quiz.json)
+
+1. Who receives food before the traveller in entry 113?
+2. What should guide the choice of supplies in the travel advice?
+3. What should someone do on seeing their travelling companions begin the work?
+4. What makes the advice given to a travelling group trustworthy in entry 116?
+5. How did Nabil help the younger pupil?
+6. Which detail makes Nabil’s question useful to everyone choosing a space?
+
+### 101. [A Pause at the Fork in the Road](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_road)
+
+The Wisdom of Hakim Luqman · PDF pp. 52–53 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_road_quiz.json)
+
+1. What action links the advice about a confusing road and an uncertain intention?
+2. How does the focus change from entry 120 to entry 121?
+3. What advantage can someone present at an event have over a person far away?
+4. Why can greed feel like poverty in the comparison in entry 123?
+5. Who checked the sign while the class stayed together?
+6. Which question would have helped the group resolve the uncertainty?
+
+### 102. [Two Unlikely Teachers](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_manners)
+
+The Wisdom of Hakim Luqman · PDF pp. 53–55 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_manners_quiz.json)
+
+1. What was unexpected about the two people named as teachers of manners?
+2. Which response follows the method in this account?
+3. What does the reply about knowledge suggest an expert should continue doing?
+4. What change of emphasis occurs in the reply about prosperity?
+5. Which quality completes the list of five in the conversation?
+6. Why would it be misleading to quote only the two-item answer as the entire lesson?
+
+### 103. [What a Stranger Cannot See](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_measure)
+
+The Wisdom of Hakim Luqman · PDF pp. 56–58 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_measure_quiz.json)
+
+1. Which detail belongs to the reported question in entry 132 rather than the wording of verse 31:16?
+2. What would a stranger need to do to discover the quality of Luqmān’s words in entry 133?
+3. What response goes with a time of ease in entry 136?
+4. Which response is paired with anger in entry 135?
+5. What burden is described as heavier than rocks in entry 137?
+6. What gap does entry 140 identify about wise silence?
+
+### 104. [The Bundle That Would Not Tie](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_firewood)
+
+The Wisdom of Hakim Luqman · PDF pp. 58–60 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_firewood_quiz.json)
+
+1. What could the wood gatherer not manage to do?
+2. What does collecting a second load represent in the teaching example?
+3. Which pairing follows the order of advice in entry 144?
+4. Which habit would the reminder about past favours challenge?
+5. What did Hana leave unread?
+6. How does Hana finish the first “bundle” in the story’s comparison?
+
+### 105. [A Field Planted with Words](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_fields)
+
+The Wisdom of Hakim Luqman · PDF pp. 60–62 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_fields_quiz.json)
+
+1. Which friend fits the relationship valued at the end of entry 147?
+2. What activity is linked to time spent quietly alone in entry 150?
+3. What are good words like in the picture of a field?
+4. How do the field and sinking metal images work together?
+5. What showed Noor that her encouragement had stayed with Rafi?
+6. Why is it too early to judge Noor’s words by Rafi’s first quiet reaction?
+
+### 106. [When Knowing the Answer Is a Test](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_limits)
+
+The Wisdom of Hakim Luqman · PDF pp. 63–65 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_limits_quiz.json)
+
+1. When does entry 156 say forbearance becomes especially visible?
+2. What limit does entry 157 place on a person with power?
+3. Which reason for studying belongs to the first warning in entry 162?
+4. What distinction organises the two lists in the last entry?
+5. Who did Maryam suggest they ask together?
+6. How does the example bring both lists from entry 162 into one conversation?
+
+### 107. [A Lesson to Take Home](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_gem_close)
+
+The Wisdom of Hakim Luqman · PDF pp. 65–72 (75-page edition)
+
+[Answers and explanations](../quiz/luqman_gem_close_quiz.json)
+
+1. Whose care for a child is highlighted in the conclusion?
+2. What does the closing prayer ask listeners to do after hearing advice?
+3. Which part of the book should a reader check for a small reference number after a saying?
+4. What can a reader reasonably conclude from finding a reference for a report?
+5. What did Aaliyah find during her Thursday check?
+6. Which detail gives the best evidence that Aaliyah put her chosen lesson into practice?

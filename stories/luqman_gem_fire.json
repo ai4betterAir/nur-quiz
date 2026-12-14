@@ -1,0 +1,86 @@
+{
+  "id": "luqman_gem_fire",
+  "title": "Can One Fire Put Out Another?",
+  "subtitle": "A surprising answer to a hurtful remark",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_fire",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 37–40 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A son is invited to borrow other people’s intelligence. A few lines later, the book asks whether one fire could put another out. Both images challenge a first reaction.",
+  "sections": [
+    {
+      "heading": "A gathering worth joining",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 81–82, 84",
+      "paragraphs": [
+        "The book contrasts gatherings that nourish faith with those that leave a learner no wiser. A newcomer might learn something, while a person with experience can use what they know. A son is then told he can draw on other people’s intelligence. How? By asking for counsel."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An inheritance nobody can take",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 85–89",
+      "paragraphs": [
+        "Good manners are pictured as an inheritance that cannot be stolen. Then comes the image of two fires. Adding a second fire would leave more burning. In this comparison, goodness does the work of water when someone has acted badly.",
+        "The following sayings describe the bitterness of poverty, the pain of being looked down on when in need and the comfort of turning to Allah in prayer. Think about how a kind response might protect the dignity of someone asking for help."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The first reply",
+      "certainty": "editorial",
+      "label": "An example today · Entries 84–86",
+      "paragraphs": [
+        "A teammate sends Yusuf a sharp message about a missed practice. Yusuf types an equally sharp answer. Before sending it, he asks his older brother to read it. He decides to explain the absence, ask for the practice notes and say that the insult was hurtful. He can seek help if the behaviour continues."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A sincere question lets us benefit from someone else’s judgement.",
+    "A response can interrupt a chain of unkindness.",
+    "A calm answer can include a clear boundary."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 81–82, 84",
+      "usage": "A gathering worth joining"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 85–89",
+      "usage": "An inheritance nobody can take"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 84–86",
+      "usage": "Inspiration for the original example “The first reply”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 37–40 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

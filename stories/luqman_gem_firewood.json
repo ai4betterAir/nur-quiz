@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_firewood",
+  "title": "The Bundle That Would Not Tie",
+  "subtitle": "Why collecting more lessons can wait",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_firewood",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 58–60 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A person gathers a large bundle of firewood. The first load is already more than they can tie together. What might happen if they simply collect another armful?",
+  "sections": [
+    {
+      "heading": "An unfinished bundle",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 142–143, 146",
+      "paragraphs": [
+        "The collection uses the wood gatherer to illustrate a problem in learning. A person takes in lesson after lesson but has not yet practised the first one. The passage asks a teacher to learn and act on a lesson before passing it on. The next entry asks the reader to consider the outcome of a choice. Another comparison presents unwelcome advice as a steep climb, difficult even to begin."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Four settings",
+      "certainty": "tradition",
+      "label": "Attributed account · Entry 144",
+      "paragraphs": [
+        "The next counsel moves through four familiar settings. It asks the reader to guard the heart during prayer, be mindful when eating, respect what is private in another person’s home and watch the tongue in company. It also invites us to let go of the tally of favours we have done."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The paper on the desk",
+      "certainty": "editorial",
+      "label": "An example today · Entries 142, 144",
+      "paragraphs": [
+        "At a friend’s house, Hana spots a page headed “Private” beside the colouring pencils. Earlier that day she had explained privacy to her little sister. She now takes the pencils she was offered, leaves the page unread and returns to the game."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Using a lesson matters as much as collecting it.",
+    "Attention looks different at prayer, at the table, in a home and in company.",
+    "A chance to practise may arrive before the next lesson."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 142–143, 146",
+      "usage": "An unfinished bundle"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entry 144",
+      "usage": "Four settings"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 142, 144",
+      "usage": "Inspiration for the original example “The paper on the desk”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 58–60 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

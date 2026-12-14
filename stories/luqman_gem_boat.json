@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_boat",
+  "title": "A Boat for a Wide Ocean",
+  "subtitle": "Two versions of a picture about faith and trust",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "luqman_gem_boat",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 30–32 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "Two neighbouring passages describe a voyage. Each gives the boat and its sails a meaning. Read them side by side and notice what the second account adds.",
+  "sections": [
+    {
+      "heading": "Packing the boat",
+      "certainty": "tradition",
+      "label": "Attributed account · Entry 54",
+      "paragraphs": [
+        "In the first comparison, the world is a deep ocean. The boat stands for taqwā, being mindful of Allah. What the traveller loads aboard is īmān, or faith. The sail represents placing trust in Allah. Each part of the same picture has a different purpose."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second telling",
+      "certainty": "tradition",
+      "label": "Attributed account · Entry 55",
+      "paragraphs": [
+        "In the next version the ocean is wide. The boat again represents mindfulness of Allah. Trust appears in the rigging and sails. This time the story names good deeds as supplies for the journey and speaks of Allah’s mercy when the traveller is saved."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Using the time left",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 56–60",
+      "paragraphs": [
+        "The following counsel urges the reader to turn back to Allah promptly. It distinguishes the role of money in meeting present needs from the lasting purpose of faith. The reader is asked to think about the time still available and the effort being put towards the Hereafter."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "In this image, mindfulness of Allah is the boat and trust is the sail.",
+    "The second version adds provisions and a reminder of mercy.",
+    "A good choice does not need to wait for a perfect moment."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entry 54",
+      "usage": "Packing the boat"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entry 55",
+      "usage": "A second telling"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 56–60",
+      "usage": "Using the time left"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 30–32 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

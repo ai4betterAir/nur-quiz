@@ -1,0 +1,85 @@
+{
+  "id": "luqman_gem_silver",
+  "title": "When Silence Is Gold",
+  "subtitle": "A short explanation, a fair decision and a moment to stop",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_gem_silver",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · PDF pp. 35–37 (75-page edition). The collection attributes sayings and reports to Luqmān. Their individual chains of transmission have not been verified. Modern examples are original teaching stories.",
+  "summary": "A judge at a school exhibition has the final word. How much should she say? Several sayings explore what to do with the power to speak.",
+  "sections": [
+    {
+      "heading": "When the decision is yours",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 72, 74–75",
+      "paragraphs": [
+        "One passage honours fairness to other people, especially when our own interests are involved. Another asks us to remember Allah’s power when our position tempts us to mistreat someone. Between them is a small piece of advice about speech. Say what is needed, then stop."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A comparison in precious metals",
+      "certainty": "tradition",
+      "label": "Attributed account · Entries 78–80",
+      "paragraphs": [
+        "After describing self-discipline in worship, the collection turns to restraint in speech. A speaker remembers words they regretted saying. Another version places silver beside gold to show the value of a well-timed silence. It is worth asking what a further remark would accomplish."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The missing mark",
+      "certainty": "editorial",
+      "label": "An example today · Entries 72, 74–75, 79–80",
+      "paragraphs": [
+        "As a pupil judge, Sara notices that her cousin’s model was given a point twice. She tells the teacher which mark was counted twice and asks for a correction. Someone invites her to make a joke about the scorer. She lets that invitation pass."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Use authority fairly and explain a decision clearly.",
+    "Self-restraint can mean leaving an unnecessary remark unsaid.",
+    "Speak when fairness needs it and leave out the insult."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 72, 74–75",
+      "usage": "When the decision is yours"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 78–80",
+      "usage": "A comparison in precious metals"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "locator": "Entries 72, 74–75, 79–80",
+      "usage": "Inspiration for the original example “The missing mark”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 35–37 (75-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
