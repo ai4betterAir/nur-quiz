@@ -1,22 +1,22 @@
 "use strict";
 const STORIES = [
   {
-    id: "year_of_elephant",
-    title: "The People of the Elephant",
-    subtitle: "Sūrah al-Fīl and the traditional historical setting",
-    subjectId: "islamic-history",
-    topicId: "islam_quran",
-    bankId: "year_of_elephant",
-    questionCount: 8
+    "id": "year_of_elephant",
+    "title": "The People of the Elephant",
+    "subtitle": "Sūrah al-Fīl and the traditional historical setting",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 8,
+    "bankId": "year_of_elephant"
   },
   {
-    id: "creation_of_adam",
-    title: "The Creation of Adam and the First Test",
-    subtitle: "Knowledge, obedience, repentance and guidance",
-    subjectId: "islamic-history",
-    topicId: "islam_prophets",
-    bankId: "adam_story",
-    questionCount: 9
+    "id": "creation_of_adam",
+    "title": "The Creation of Adam and the First Test",
+    "subtitle": "Knowledge, obedience, repentance and guidance",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 9,
+    "bankId": "adam_story"
   },
   {
     "id": "qabil_and_habil",
@@ -24,8 +24,8 @@ const STORIES = [
     "subtitle": "Sacrifice, restraint, murder and remorse",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "qabil_habil",
-    "questionCount": 6
+    "questionCount": 6,
+    "bankId": "qabil_habil"
   },
   {
     "id": "prophet_idris",
@@ -33,8 +33,8 @@ const STORIES = [
     "subtitle": "A truthful prophet raised to a high station",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "prophet_idris",
-    "questionCount": 5
+    "questionCount": 5,
+    "bankId": "prophet_idris"
   },
   {
     "id": "prophet_nuh",
@@ -42,8 +42,8 @@ const STORIES = [
     "subtitle": "Patient invitation, rejection, rescue and gratitude",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "prophet_nuh",
-    "questionCount": 10
+    "questionCount": 10,
+    "bankId": "prophet_nuh"
   },
   {
     "id": "prophet_hud",
@@ -51,8 +51,8 @@ const STORIES = [
     "subtitle": "Strength, arrogance and trust in Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "prophet_hud",
-    "questionCount": 8
+    "questionCount": 8,
+    "bankId": "prophet_hud"
   },
   {
     "id": "prophet_salih",
@@ -60,8 +60,8 @@ const STORIES = [
     "subtitle": "A clear sign, a covenant broken and a warning fulfilled",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "prophet_salih",
-    "questionCount": 8
+    "questionCount": 8,
+    "bankId": "prophet_salih"
   },
   {
     "id": "ibrahim_idols_and_fire",
@@ -69,8 +69,8 @@ const STORIES = [
     "subtitle": "Respectful counsel, fearless reasoning and trust in Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "ibrahim_idols_fire",
-    "questionCount": 10
+    "questionCount": 10,
+    "bankId": "ibrahim_idols_fire"
   },
   {
     "id": "hajar_and_zamzam",
@@ -78,8 +78,8 @@ const STORIES = [
     "subtitle": "Trust in Allah in the uncultivated valley",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "hajar_zamzam",
-    "questionCount": 8
+    "questionCount": 8,
+    "bankId": "hajar_zamzam"
   },
   {
     "id": "building_the_kaaba",
@@ -87,8 +87,8 @@ const STORIES = [
     "subtitle": "Service, prayer and an appeal for acceptance",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "building_kaaba",
-    "questionCount": 8
+    "questionCount": 8,
+    "bankId": "building_kaaba"
   },
   {
     "id": "ibrahim_sacrifice",
@@ -96,8 +96,8 @@ const STORIES = [
     "subtitle": "Submission, patience and a great ransom",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "ibrahim_sacrifice",
-    "questionCount": 8
+    "questionCount": 8,
+    "bankId": "ibrahim_sacrifice"
   },
   {
     "id": "glad_tidings_ishaq",
@@ -105,8 +105,8 @@ const STORIES = [
     "subtitle": "Honoured guests and a promise beyond expectation",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "glad_tidings_ishaq",
-    "questionCount": 6
+    "questionCount": 6,
+    "bankId": "glad_tidings_ishaq"
   },
   {
     "id": "prophet_lut",
@@ -114,8 +114,8 @@ const STORIES = [
     "subtitle": "Warning, protection of guests and rescue by night",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "prophet_lut",
-    "questionCount": 8
+    "questionCount": 8,
+    "bankId": "prophet_lut"
   },
   {
     "id": "prophet_shuayb",
@@ -123,8 +123,8 @@ const STORIES = [
     "subtitle": "Worship, fair trade, reform and trust",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "bankId": "prophet_shuayb",
-    "questionCount": 8
+    "questionCount": 8,
+    "bankId": "prophet_shuayb"
   },
   {
     "id": "prophet_ismaeel",

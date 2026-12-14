@@ -39,12 +39,14 @@ for (const file of fs.readdirSync(path.join(root, "assets")).filter(file => file
 const catalogSource = read("assets/catalog.js");
 const { CATALOG, TOPIC_GROUPS } = vm.runInNewContext(`${catalogSource};({CATALOG, TOPIC_GROUPS})`);
 const activeBanks = new Set();
+const seenQuestions = new Map();
 for (const subject of CATALOG) {
   for (const [topicName, topicId, advertisedCount] of subject.topics) {
     const bankIds = TOPIC_GROUPS[topicId] || [topicId];
     let actualCount = 0;
     for (const bankId of bankIds) {
       const file = `quiz/${bankId}_quiz.json`;
+      if (activeBanks.has(file)) errors.push(file + " occurs more than once in the catalogue");
       activeBanks.add(file);
       if (!exists(file)) {
         errors.push(`${subject.name} / ${topicName}: missing ${file}`);
@@ -65,6 +67,9 @@ for (const subject of CATALOG) {
       questions.forEach((question, index) => {
         const at = `${file}[${index}]`;
         if (!question || typeof question.question !== "string" || !question.question.trim()) errors.push(`${at}: missing question`);
+        const prompt = String(question?.question ?? "").trim().toLowerCase();
+        if (seenQuestions.has(prompt)) errors.push(at + ": repeats " + seenQuestions.get(prompt));
+        seenQuestions.set(prompt, at);
         if (!Array.isArray(question?.options) || question.options.length < 2) errors.push(`${at}: needs at least two options`);
         else if (new Set(question.options).size !== question.options.length) errors.push(`${at}: duplicate options`);
         if (!question?.options?.includes(question.answer)) errors.push(`${at}: answer is absent from options`);
