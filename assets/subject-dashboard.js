@@ -4,7 +4,8 @@ const searchable = value => value.normalize("NFD").toLowerCase()
 const topics = cards.map(card => {
   const details = card.querySelector(".story-list");
   const stories = Array.from(card.querySelectorAll(".story-list li"), item => ({
-    item, title: searchable(item.querySelector("a").firstChild.textContent)
+    item, title: searchable(item.querySelector("a").firstChild.textContent + " " +
+      new URL(item.querySelector("a").href).searchParams.get("id"))
   }));
   return { card, name: searchable(card.dataset.topic), details, stories };
 });
