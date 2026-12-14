@@ -15,4 +15,4 @@ The Islamic Studies banks remain educational draft content pending independent s
 
 Add the story, question bank and entry in `stories/index.json`. Keep the source identifiers, topic and title consistent. Run `npm run sync` to refresh story links, question counts, the catalogue and browser metadata. Run `npm test` and review the diff before publishing.
 
-The [question assessment](docs/question-assessment.md) lists the 457 Islamic Studies prompts present before the December 14 additions and the gaps found in the available books.
+The [question assessment](docs/question-assessment.md) lists the 457 Islamic Studies prompts present before the December 14 additions and the gaps found in the available books. The [question progress report](docs/question-progress.md) lists the 285 additions and further reading by book.

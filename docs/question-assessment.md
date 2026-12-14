@@ -2,13 +2,15 @@
 
 The [starting revision](https://github.com/ai4betterAir/nur-quiz/tree/b249dc141cac3cd0f36e173b9b60fc984ea61b8c) contained 587 active questions across 68 banks. All 587 prompts were distinct after trimming and ignoring case. The catalogue excludes three older general knowledge files. General Knowledge had 76 questions, Science 54 and Islamic Studies 457. The home page still displayed 333.
 
+[See the 285 added questions and remaining reading by book](question-progress.md).
+
 ## What was already in Islamic Studies?
 
 | Source attached to the story | Stories | Questions | Coverage |
 | --- | ---: | ---: | --- |
 | Early Days | 25 | 203 | Adam through Yūnus, including five Yūsuf units |
 | Life and Times of the Messengers | 6 | 60 | The birth of Mūsā through the believer in Pharaoh’s family |
-| Life History of Prophet Muhammad, vol. 2 | 1 | 8 | The People of the Elephant |
+| The People of the Elephant | 1 | 8 | Sūrah 105 and tafsīr. Volume II supplies dating context only |
 | Other banks without a linked story | — | 186 | Includes six Mūsā questions and ten in the later prophets bank |
 | **Total** | **32** | **457** | **271 linked to stories** |
 
