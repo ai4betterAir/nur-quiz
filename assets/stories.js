@@ -377,5 +377,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 8,
     "bankId": "musa_khidr"
+  },
+  {
+    "id": "qarun_wealth",
+    "title": "Qārūn and the Weight of Wealth",
+    "subtitle": "What made the onlookers change their minds?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "qarun_wealth"
   }
 ];
