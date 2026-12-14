@@ -90,6 +90,11 @@ const collections = [
     id: "seerah", title: "The Life of the Prophet Muḥammad · Vol. II", page: "seerah.html",
     source: "123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
     first: "sirah_refuge", parts: 12, bookends: false, newPrefix: "sirah_"
+  },
+  {
+    id: "hearts", title: "Winning Hearts & Souls", page: "hearts.html",
+    source: "396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+    first: "hearts_edition", parts: 12, bookends: false, newPrefix: "hearts_"
   }
 ];
 const byId = new Map(stories.map(s => [s.id, s]));

@@ -1,0 +1,65 @@
+{
+  "id": "hearts_drink",
+  "title": "Why Serve a Drink Made with Dates?",
+  "subtitle": "Ibn ʿAbbās answers a visitor",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_drink",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 343–344 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A visitor noticed that one family offered honey and milk while another served water flavoured with dates. He wondered whether the second family could afford anything else. Ibn ʿAbbās had a different explanation.",
+  "sections": [
+    {
+      "heading": "Near the Kaʿbah",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 343–344",
+      "paragraphs": [
+        "The book describes members of Banū ʿAbd al-Muṭṭalib drawing water at Zamzam for people who came to the House. In a conversation recorded from Ibn ʿAbbās, a visitor asked about the family’s choice of nabīdh. In this account the word refers to an infusion of dates in water."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A cup shared",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 343–344",
+      "paragraphs": [
+        "Ibn ʿAbbās recalled giving the Prophet ﷺ a cup of the drink. He drank and gave what remained to Usāmah. He praised the service and encouraged the family to continue. Their reason for keeping the custom lay in the memory of that visit."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A visitor questioned why the family offered date water.",
+    "Ibn ʿAbbās connected their custom to encouragement from the Prophet ﷺ."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Near the Kaʿbah · PDF pp. 343–344",
+      "usage": "Basis for the section “Near the Kaʿbah” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A cup shared · PDF pp. 343–344",
+      "usage": "Basis for the section “A cup shared” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 343–344 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

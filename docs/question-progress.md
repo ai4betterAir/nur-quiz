@@ -2,7 +2,7 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **1,504 questions**, including 1,318 linked to 235 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The five book releases added 138, 144, 160, 140 and 180 questions respectively. That makes 1,047 additions in 203 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,634 active questions across the site.
+Islamic Studies now has **1,684 questions**, including 1,498 linked to 271 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. The next two each added 180. That makes 1,227 additions in 239 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,814 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -14,6 +14,8 @@ Islamic Studies now has **1,504 questions**, including 1,318 linked to 235 stori
 
 [Explore the new Seerah lessons](https://ai4betterair.github.io/nur-quiz/seerah.html?view=new#contents) · [Review the volume II inventory](seerah-plan.md)
 
+[Read the new Winning Hearts & Souls lessons](https://ai4betterair.github.io/nur-quiz/hearts.html?view=new#contents) · [Review the 38 lessons and source pages](hearts-plan.md)
+
 ## Coverage by book
 
 The archive has 11 Islamic PDFs covering 10 works. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
@@ -24,13 +26,13 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | Life and Times of the Messengers (A4) | 41 | 205 | Selected gaps include the gathering in 7:155–157, further accounts of Yūshaʿ and Banū Isrāʾīl, Juraij, additional historical reports and the chapters on Arabia before the re-excavation of Zamzam. |
 | The Life of the Prophet Muḥammad, volume II | 38 | 189 | Two earlier quizzes and 36 new readings from Abyssinia to the close of 2 AH. Further selections could cover the poems and individual biographies. [Source inventory](seerah-plan.md). |
 | Discourses on Islamic Way of Life, volume I | 3 | 12 | The limits of reason, Rajab and the remaining discussions of conduct and worship. Separate the author’s views from direct citations. |
-| Winning Hearts & Souls | 2 | 9 | Individual delegations on PDF pp. 167–239 and the Farewell Pilgrimage from p. 243. A question on the pilgrimage year is already present. |
+| Winning Hearts & Souls | 38 | 189 | Two earlier lessons and 36 new readings from the preface and letters to the closing accounts. Further selections could cover other visiting groups and parallel pilgrimage reports. [Source inventory](hearts-plan.md). |
 | Miracles & Merits of Allah’s Messenger (both editions) | 2 | 9 | Family and companion reports, other signs and accounts of generosity. Cross-check the two editions before selecting further accounts. |
 | The Wisdom of Hakim Luqman | 25 | 148 | The book page also includes a five-question lesson credited to *Life and Times*, giving 26 lessons and 153 questions in reading order. [Review 23 held entries](luqman-plan.md). |
 | The Sublime Beauty of the Prophet | 34 | 168 | Includes two earlier quizzes with eight questions. Selected accounts cover 53 of 56 chapters plus the introductory biography and two appendices. Chapters 14–16 are excluded. [Review the source list](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 1 | 4 | Regional geography, historical cities and timelines. Check the scanned map labels and dates against the accompanying text. |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **203** | **1,047** | |
+| **Total** | **239** | **1,227** | |
 
 The two *Miracles & Merits* files have different page layouts. The two units cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. Selected Atlas pages were checked. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -40,13 +42,13 @@ The two *Miracles & Merits* files have different page layouts. The two units cit
 | --- | ---: | ---: | ---: |
 | Qur’an | 13 | 113 | 126 |
 | Hadith | 5 | 119 | 124 |
-| Seerah | 28 | 238 | 266 |
+| Seerah | 28 | 418 | 446 |
 | Fiqh (Islamic Rulings) | 5 | 4 | 9 |
 | Islamic History | 21 | 28 | 49 |
 | Prophets in Islam | 375 | 291 | 666 |
 | Worship (Ibadah) | 5 | 52 | 57 |
 | Islamic Manners and Character | 5 | 202 | 207 |
-| **Islamic Studies** | **457** | **1,047** | **1,504** |
+| **Islamic Studies** | **457** | **1,227** | **1,684** |
 
 ## Review still needed
 
@@ -2531,3 +2533,435 @@ Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 393 (416-pa
 3. How was ʿUthmān’s service in caring for Ruqayyah recognised after Badr?
 4. Why was ʿUthmān’s absence from Badr consistent with his duty?
 5. What does ʿUthmān’s story show a reader might miss by counting only people physically present at Badr?
+
+### 204. [Why Keep a Weak Report?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_edition)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 13–14 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_edition_quiz.json)
+
+1. Where did the Darussalam manager suggest preparing a shorter version of Ibn Kathīr’s history?
+2. How could comparing two copies help the editors of this history?
+3. What was the revision team’s usual practice for weak reports in Winning Hearts & Souls?
+4. Why might the revision team retain a report that Ibn Kathīr criticised?
+5. A student finds a report in this edition. What should they check before calling it reliable?
+
+### 205. [After the Merchant Spoke](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_invitation)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 24–25 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_invitation_quiz.json)
+
+1. What did Heraclius ask to have read after questioning the merchants?
+2. Why could Abū Sufyān no longer follow the conversation in the court?
+3. How does the letter to Heraclius introduce Muḥammad ﷺ?
+4. What reward does the letter describe for Heraclius if he accepts Islam?
+5. Which statement belongs to the letter itself rather than Abū Sufyān’s memory of the court?
+
+### 206. [Two Letters, Two Receptions](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_envoys)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 27–30 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_envoys_quiz.json)
+
+1. Where did the bearer of the letter to Kisrā have to deliver it first?
+2. How did Kisrā respond after reading the letter in Ibn ʿAbbās’s account?
+3. Who carried the letter to the ruler of Alexandria?
+4. What was among the gifts sent back with Ḥāṭib from Alexandria?
+5. Which conclusion stays within the evidence of the two letters?
+
+### 207. [Whose Key Was It?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_key)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 51–52 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_key_quiz.json)
+
+1. What did ʿAlī bring to the Prophet ﷺ in the account of the Kaʿbah’s custody?
+2. Which service to pilgrims did ʿAlī mention alongside custody of the Kaʿbah?
+3. Who received the key to the Kaʿbah back from the Prophet ﷺ?
+4. Which values did the Prophet ﷺ mention when returning the key?
+5. What distinction explains why both ʿAlī and ʿUthmān ibn Ṭalḥah appear in the key story?
+
+### 208. [The Question He Forgot](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_pillars)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 54–55 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_pillars_quiz.json)
+
+1. Whom did Ibn ʿUmar find behind the door of the Kaʿbah?
+2. Why was Bilāl able to answer Ibn ʿUmar’s question about the Kaʿbah?
+3. How did Bilāl show Ibn ʿUmar where the Prophet ﷺ had prayed?
+4. What did Ibn ʿUmar forget to ask Bilāl about the prayer inside the Kaʿbah?
+5. Which note accurately records the limits of Ibn ʿUmar’s conversation with Bilāl?
+
+### 209. [A Plant with a Special Use](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_sanctuary)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 55–56 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_sanctuary_quiz.json)
+
+1. What did the address about Makkah’s sanctuary say about wild game?
+2. Why would the finder of lost property in the sanctuary announce it?
+3. Which plant did ʿAbbās mention in the discussion about Makkah’s vegetation?
+4. Whose work did ʿAbbās mention alongside household uses of idhkhir?
+5. Why does a summary of the sanctuary address need the exchange with ʿAbbās?
+
+### 210. [Was Everyone in Agreement?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_consent)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 99–100 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_consent_quiz.json)
+
+1. What two things did the delegates of Hawāzin ask to have returned?
+2. What did Hawāzin choose when asked to give priority to one request?
+3. Why did the Prophet ﷺ seek a further answer after the crowd agreed about Hawāzin?
+4. How did the gathering confirm the decision about Hawāzin?
+5. A class cheers a proposal but a few pupils are silent. Which step most closely follows the Hawāzin account?
+
+### 211. [Which Valley Would He Choose?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_helpers)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 101–103 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_helpers_quiz.json)
+
+1. Who brought the Helpers’ concern about the gifts to the Prophet ﷺ?
+2. What reason did the Prophet ﷺ give the Helpers for directing gifts to others?
+3. Whose route did the Prophet ﷺ say he would take in the image of two valleys?
+4. Who besides the Helpers were included in the prayer at the end of the address?
+5. How did the image of returning home answer the Helpers’ worry about being overlooked?
+
+### 212. [A Seat on His Mantle](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_sister)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF p. 107 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_sister_quiz.json)
+
+1. How did al-Shaymāʾ describe her relationship to the Prophet ﷺ?
+2. What helped the Prophet ﷺ recognise al-Shaymāʾ in Ibn Isḥāq’s account?
+3. What did the Prophet ﷺ spread for al-Shaymāʾ to sit on?
+4. What did al-Shaymāʾ choose when offered a place to stay?
+5. Which detail shows respect for al-Shaymāʾ’s own wishes?
+
+### 213. [Why Did They Turn Back in Tears?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_tears)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 121–122 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_tears_quiz.json)
+
+1. What did the people who went home in tears before Tabūk ask for?
+2. Why could the Prophet ﷺ not meet their request for transport?
+3. What else besides a lack of means is mentioned in the passage about staying behind?
+4. What distinction does the passage about the weeping travellers draw?
+5. A learner misses a class trip. What question reflects the lesson of the weeping travellers?
+
+### 214. [A Handful on a Leather Mat](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_food)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 127–128 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_food_quiz.json)
+
+1. What was spread out to collect the remaining food on the journey to Tabūk?
+2. Why did ʿUmar suggest pooling the food at Tabūk?
+3. What did the Prophet ﷺ ask people to do after praying over the provisions at Tabūk?
+4. What surprised the travellers about the small collection of food in the Tabūk report?
+5. Why mention someone who brought just a morsel to the mat?
+
+### 215. [A Promise for Ships and Caravans](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_aylah)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 133–134 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_aylah_quiz.json)
+
+1. Which community is named in the guarantee given to Yūḥannā ibn Ruʾbah?
+2. Which two forms of travel appear together in the guarantee for Aylah?
+3. What resource was explicitly protected for travellers in the Aylah document?
+4. How broadly did the Aylah document describe routes of passage?
+5. Why might a travel agreement mention both access to roads and access to wells?
+
+### 216. [The Excuse Kaʿb Could Have Made](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_truth)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 145–150 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_truth_quiz.json)
+
+1. Which ability did Kaʿb say might help him make an excuse after Tabūk?
+2. Why did Kaʿb admit that he had no excuse for staying behind?
+3. How did Kaʿb first hear that his repentance had been accepted?
+4. Whose welcome in the mosque did Kaʿb say he would never forget?
+5. What lasting commitment connected Kaʿb’s repentance to his earlier admission?
+
+### 217. [When the Others Came Back](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_learner)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 155–158 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_learner_quiz.json)
+
+1. Where did the youngest visitor from Thaqīf stay while the others were away?
+2. Whom did ʿUthmān ibn Abī al-ʿĀṣ approach to learn when the Prophet ﷺ was resting?
+3. What role did ʿUthmān ibn Abī al-ʿĀṣ request for his people?
+4. Whose ability was ʿUthmān asked to consider when leading prayer?
+5. A confident reader leads a mixed group. Which choice applies the advice to ʿUthmān?
+
+### 218. [Who Led and Who Announced?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_announcers)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 162–164 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_announcers_quiz.json)
+
+1. Who was appointed to lead the pilgrims in 9 AH?
+2. What teaching task accompanied Abū Bakr’s leadership in 9 AH?
+3. Who was sent to join Abū Bakr and convey Barāʾah publicly?
+4. Where did Abū Hurayrah remember making the announcement on the Day of Sacrifice?
+5. Why can Abū Hurayrah and ʿAlī both be named in the 9 AH proclamation account?
+
+### 219. [The Visitor Who Took His Time](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_patience)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 171–172 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_patience_quiz.json)
+
+1. What did al-Ashajj look for when his delegation reached Madinah?
+2. How did al-Ashajj’s arrival differ from that of his companions?
+3. Which qualities were praised in al-Ashajj?
+4. What did al-Ashajj want to know about his two qualities?
+5. How did al-Ashajj respond when told those qualities were part of his nature?
+
+### 220. [Send Someone We Can Trust](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_trust)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF p. 178 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_trust_quiz.json)
+
+1. What did the visitors from Najrān ask the Prophet ﷺ to provide?
+2. Which quality did the people of Najrān stress in their request?
+3. Whom did the Prophet ﷺ ask to stand in the Najrān account?
+4. How did the Prophet ﷺ describe Abū ʿUbaydah after he stood up?
+5. Why did the appointment carry special meaning for the companions who hoped to be chosen?
+
+### 221. [Checking the Envoy’s Message](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_questions)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 188–189 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_questions_quiz.json)
+
+1. Why did Anas welcome questions from a thoughtful visitor?
+2. Whose information was Ḍimām checking with the Prophet ﷺ?
+3. Which duty did Ḍimām mention with a condition about being able to make the journey?
+4. What did Ḍimām promise as he turned to leave?
+5. Which method of checking information does Ḍimām’s conversation illustrate?
+
+### 222. [Who Took the Cushion?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_cushion)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF p. 193 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_cushion_quiz.json)
+
+1. Who encouraged ʿAdī ibn Ḥātim to meet the Prophet ﷺ?
+2. Why did the walk to the Prophet’s home take longer in ʿAdī’s account?
+3. What was inside the leather cushion offered to ʿAdī?
+4. Where did the Prophet ﷺ sit after insisting that ʿAdī use the cushion?
+5. What connects the two moments that impressed ʿAdī?
+
+### 223. [Why Was Everyone Looking?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_jarir)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF p. 208 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_jarir_quiz.json)
+
+1. What animal did Jarīr settle before entering Madinah’s mosque?
+2. Whom did Jarīr ask about the looks he received in the mosque?
+3. From which region was the expected visitor in the description relayed to Jarīr?
+4. How did Jarīr respond to hearing the favourable description?
+5. Which detail did Jarīr learn through a second person in this account?
+
+### 224. [A Camel for Dates](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_dates)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 216–218 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_dates_quiz.json)
+
+1. What did Ṭāriq’s group hope to obtain in Madinah?
+2. Why did Ṭāriq’s companions worry after agreeing to sell their red camel?
+3. How did the meal affect the agreed payment for Ṭāriq’s party?
+4. Where did Ṭāriq’s group later recognise the man from the camel sale?
+5. How did the camel transaction illustrate the message the travellers later heard?
+
+### 225. [What Happened Back Home?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_rain)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF p. 222 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_rain_quiz.json)
+
+1. What did the visitors from Banū Murrah ask the Prophet ﷺ to pray for?
+2. Who is named among the visitors from Banū Murrah in the report on page 222?
+3. When did the Banū Murrah delegates learn what had happened on their land?
+4. Which detail about the rain is given in al-Wāqidī’s Banū Murrah account?
+5. Which claim would go beyond the report about Banū Murrah?
+
+### 226. [A Visit Across the Boundary](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_colleagues)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 236–237 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_colleagues_quiz.json)
+
+1. Which pair did the Prophet ﷺ send to administer provinces in Yemen?
+2. What approach were the two colleagues in Yemen told to take with people?
+3. What did the two colleagues do when travelling near each other’s province?
+4. How did Muʿādh describe his night routine to Abū Mūsā?
+5. What illustrates cooperation across the two provinces in Yemen?
+
+### 227. [Who Receives the Collection?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_giving)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 237–238 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_giving_quiz.json)
+
+1. What was Muʿādh asked to explain first in Ibn ʿAbbās’s account of the journey to Yemen?
+2. Which teaching comes just before zakāh in the instructions to Muʿādh?
+3. Who should benefit from the collection described to Muʿādh in Yemen?
+4. What was Muʿādh cautioned against when collecting zakāh?
+5. Why is the warning about the prayer of a wronged person relevant to Muʿādh’s assignment?
+
+### 228. [A Pilgrim Answers the Call](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_talbiyah)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 274–275 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_talbiyah_quiz.json)
+
+1. What does Labbayk express at the start of the Talbiyah?
+2. What does the Talbiyah acknowledge alongside praise and blessings?
+3. Whose additional words does Nāfiʿ distinguish in the Talbiyah account?
+4. Which theme appears in Ibn ʿUmar’s additional expressions of Talbiyah?
+5. How should a reader record the two sets of words in Nāfiʿ’s account?
+
+### 229. [As Far as Jābir Could See](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_crowd)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 275–276 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_crowd_quiz.json)
+
+1. Where did people gather after the pilgrimage announcement in Jābir’s account?
+2. Why did so many visitors wish to accompany the Prophet ﷺ on Hajj according to Jābir?
+3. Which two groups could Jābir see travelling together?
+4. How did Jābir describe the extent of the pilgrimage crowd?
+5. Which conclusion can Jābir’s description of the crowd support on its own?
+
+### 230. [Between Two Hills](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_hills)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF p. 277 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_hills_quiz.json)
+
+1. Which hill did the Prophet ﷺ climb first in Jābir’s account of the two hills?
+2. Why does Jābir’s account connect the starting point with al-Baqarah 2:158?
+3. Where did Jābir describe the faster pace between Ṣafā and Marwah?
+4. What did the Prophet ﷺ do again on reaching Marwah in this report?
+5. Which pairing correctly separates the verse from Jābir’s observation?
+
+### 231. [What Would the Listeners Say?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_witness)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 280–281 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_witness_quiz.json)
+
+1. Where did Jābir say a tent was prepared for the Prophet ﷺ near ʿArafah?
+2. What did the Prophet ﷺ compare with the sanctity of the day, month and town at ʿArafah?
+3. What did the Prophet ﷺ urge listeners at ʿArafah to hold firmly to in Jābir’s account?
+4. What did the listeners affirm when asked about the Prophet’s work at ʿArafah?
+5. Which sequence matches the exchange Jābir describes at ʿArafah?
+
+### 232. [A Bowl Settles a Question](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_milk)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 320–321 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_milk_quiz.json)
+
+1. Where were people discussing the Prophet’s fast in Umm al-Faḍl’s report?
+2. What question divided the people near Umm al-Faḍl?
+3. What did Umm al-Faḍl send to the Prophet ﷺ at ʿArafah?
+4. What action settled the disagreement in Umm al-Faḍl’s account?
+5. Which conclusion is directly supported by Umm al-Faḍl’s observation?
+
+### 233. [Room on the Road](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_pace)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 323–324 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_pace_quiz.json)
+
+1. Who rode behind the Prophet ﷺ on leaving ʿArafah?
+2. What did the Prophet ﷺ ask the crowd to do as they left ʿArafah?
+3. How did Usāmah describe the usual speed after leaving ʿArafah?
+4. When did Usāmah say the camel went faster?
+5. How can Jābir’s account of the call for gentleness fit Usāmah’s report of a faster pace?
+
+### 234. [Why Serve a Drink Made with Dates?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_drink)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 343–344 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_drink_quiz.json)
+
+1. Which well appears in the account of Banū ʿAbd al-Muṭṭalib serving pilgrims?
+2. What does nabīdh mean in this particular account from Ibn ʿAbbās?
+3. With whom did the Prophet ﷺ share the rest of the drink in Ibn ʿAbbās’s account?
+4. Why did Ibn ʿAbbās’s family continue offering date water?
+5. What did the visitor overlook when judging the family by the drink they served?
+
+### 235. [Who Answers for a Wrong?](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_responsibility)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 349–350 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_responsibility_quiz.json)
+
+1. What did the Prophet ﷺ ask the gathering to identify in the report from ʿAmr’s father?
+2. What did the Farewell Pilgrimage address in this report protect alongside life and property?
+3. What does this pilgrimage address say about a child whose parent does wrong?
+4. What warning about small actions follows the teaching on family responsibility in ʿAmr’s report?
+5. A pupil damages a class project. How does the principle in the pilgrimage address apply to a sibling?
+
+### 236. [A Place Behind the Crowd](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_rider)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF p. 359 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_rider_quiz.json)
+
+1. Why did Umm Salamah ask for help with ṭawāf before leaving Makkah?
+2. Where was Umm Salamah advised to ride during ṭawāf?
+3. Which sūrah did Umm Salamah remember hearing during her ṭawāf?
+4. What was the Prophet ﷺ doing as Umm Salamah made her circuits?
+5. Which statement combines the two details of Umm Salamah’s experience accurately?
+
+### 237. [A Daughter Keeps a Confidence](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_confidence)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 373–376 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_confidence_quiz.json)
+
+1. What reminded ʿĀʾishah of the Prophet ﷺ when Fāṭimah came to visit him?
+2. Why did ʿĀʾishah initially know so little about the two conversations?
+3. What change in the Qur’an review did Fāṭimah describe?
+4. In the version on page 376, what made Fāṭimah smile?
+5. Which detail did ʿĀʾishah need Fāṭimah to explain later?
+
+### 238. [The People Are Waiting](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_waiting)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 381–382 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_waiting_quiz.json)
+
+1. Which prayer were the people awaiting when the Prophet ﷺ repeatedly asked if they had prayed?
+2. How did the Prophet ﷺ and Abū Bakr pray in the noon scene described by ʿĀʾishah?
+3. Which helper did ʿĀʾishah name in the account repeated to Ibn ʿAbbās?
+4. Whom did Ibn ʿAbbās identify as the other man supporting the Prophet ﷺ?
+5. How should a reader record the two helpers’ names from this exchange?
+
+### 239. [From a Quiet Farewell to the Mosque](https://ai4betterair.github.io/nur-quiz/story.html?id=hearts_farewell)
+
+Ibn Kathīr, Winning Hearts & Souls · PDF pp. 393–394 (394-page edition)
+
+[Answers and explanations](../quiz/hearts_farewell_quiz.json)
+
+1. What gesture of affection did Abū Bakr make in ʿĀʾishah’s account of his farewell?
+2. Where did Abū Bakr go after his private farewell to the Prophet ﷺ?
+3. Who was addressing the people when Abū Bakr reached the mosque after the Prophet’s passing?
+4. What reminder did Abū Bakr draw from Āl ʿImrān 3:144 in his address?
+5. How did Abū Bakr’s words in the mosque differ in purpose from his farewell in the room?

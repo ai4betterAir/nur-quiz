@@ -1,0 +1,65 @@
+{
+  "id": "hearts_edition",
+  "title": "Why Keep a Weak Report?",
+  "subtitle": "The revision team explains its choices",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_edition",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 13–14 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "You open an abridged history and find a note questioning a report. If the editors had doubts, why did they leave it in? The preface offers a reason worth remembering.",
+  "sections": [
+    {
+      "heading": "A visit in Damascus",
+      "certainty": "commentary",
+      "label": "Editorial preface · PDF pp. 13–14",
+      "paragraphs": [
+        "The idea of shortening the history came up when the general manager of Darussalam visited an office in Damascus. A team drew up a plan with ten points and went through several rounds of revision. The revision team describes working with printed books and handwritten copies. A line missing in one might survive in another. Comparing the copies helped the team address gaps and disagreements before shortening the work. They wanted to keep the details a reader needed to understand an event."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A warning belongs with its example",
+      "certainty": "commentary",
+      "label": "Editorial preface · PDF pp. 13–14",
+      "paragraphs": [
+        "The editors usually left out weak reports. Sometimes Ibn Kathīr had included a report specifically to warn readers about it. The team explains why it could be useful to keep such an example with a clear warning. Seeing a story in the volume is only the beginning of checking its status."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The preface explains how the editors compared copies.",
+    "A report can appear in a book because the author questions it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A visit in Damascus · PDF pp. 13–14",
+      "usage": "Basis for the section “A visit in Damascus” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A warning belongs with its example · PDF pp. 13–14",
+      "usage": "Basis for the section “A warning belongs with its example” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 13–14 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

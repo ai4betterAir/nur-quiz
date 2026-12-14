@@ -1,0 +1,65 @@
+{
+  "id": "hearts_aylah",
+  "title": "A Promise for Ships and Caravans",
+  "subtitle": "Reading the document for Aylah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_aylah",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 133–134 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A ship at sea and a caravan on land appear in the same agreement. Why would the people of a coastal town care about both?",
+  "sections": [
+    {
+      "heading": "People on the move",
+      "certainty": "tradition",
+      "label": "Reported agreement · PDF pp. 133–134",
+      "paragraphs": [
+        "The account names Yūḥannā ibn Ruʾbah and the people of Aylah. The written guarantee described by Ibn Kathīr covers their ships and caravans. It also mentions seafarers and people travelling with them from Syria and Yemen."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Where a journey could stop",
+      "certainty": "tradition",
+      "label": "Reported agreement · PDF pp. 133–134",
+      "paragraphs": [
+        "The document says that the people covered should have access to their watering places and their routes by land and sea. Imagine arriving at a familiar well after a long journey and being unable to draw water. The example helps explain why a promise about travel would mention water too."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The guarantee refers to both maritime and overland travel.",
+    "Access to watering places gave practical meaning to the agreement."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "People on the move · PDF pp. 133–134",
+      "usage": "Basis for the section “People on the move” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Where a journey could stop · PDF pp. 133–134",
+      "usage": "Basis for the section “Where a journey could stop” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 133–134 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

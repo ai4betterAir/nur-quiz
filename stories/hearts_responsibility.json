@@ -1,0 +1,65 @@
+{
+  "id": "hearts_responsibility",
+  "title": "Who Answers for a Wrong?",
+  "subtitle": "A question during the Farewell Pilgrimage",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_responsibility",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 349–350 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A question about the day helped the listeners think about something that would matter long after the pilgrimage ended. How should one person treat another?",
+  "sections": [
+    {
+      "heading": "A question for everyone",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 349–350",
+      "paragraphs": [
+        "In a report transmitted by ʿAmr from his father, the Prophet ﷺ asked the gathering to identify the day. They answered that it was the day of the great pilgrimage. He compared its sacredness with the protection owed to people’s lives, possessions and honour."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Blame within a family",
+      "certainty": "tradition",
+      "label": "Reported address and modern example · PDF pp. 349–350",
+      "paragraphs": [
+        "The address then speaks about responsibility across generations. A child does not carry blame for a parent’s wrongdoing, and a parent does not carry blame simply because a child did wrong. The same report also warns about small actions through which Shayṭān may be obeyed. Even a wrong that seems minor deserves attention. Consider two siblings at school. Sharing a family name would be no reason to blame both for one child’s action. That is a present-day example."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The address names personal honour alongside life and property.",
+    "Family ties alone do not transfer blame from one person to another."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A question for everyone · PDF pp. 349–350",
+      "usage": "Basis for the section “A question for everyone” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Blame within a family · PDF pp. 349–350",
+      "usage": "Basis for the section “Blame within a family” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 349–350 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

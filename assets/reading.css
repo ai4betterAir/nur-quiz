@@ -82,13 +82,9 @@
 .reading-shelf .book-feature[href="shamail.html"] { background: linear-gradient(110deg, #142f4c, #215275); }
 .reading-shelf .book-feature[href="early-days.html"] { background: linear-gradient(110deg, #512e20, #814629); }
 .reading-shelf .book-feature[href="seerah.html"] { background: linear-gradient(110deg, #442643, #713453); }
-@media (min-width: 931px) and (max-width: 1279px) {
-  .reading-shelf { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .reading-shelf .book-feature { grid-column: span 2; }
-  .reading-shelf .book-feature:nth-last-child(-n+2) { grid-column: span 3; }
-}
-@media (min-width: 1280px) {
-  .reading-shelf { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.reading-shelf .book-feature[href="hearts.html"] { background: linear-gradient(110deg, #292b54, #464d80); }
+@media (min-width: 931px) {
+  .reading-shelf { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .reading-shelf .book-feature { grid-template-columns: 32px 1fr; padding: 16px; gap: 6px 12px; align-content: stretch; }
   .reading-shelf .book-feature svg { width: 32px; align-self: start; }
   .reading-shelf .book-feature b { font-size: 1.07rem; }
@@ -107,8 +103,11 @@
   .reading-shelf { margin-inline: 25px; }
 }
 @media (max-width: 930px) {
-  .reading-shelf { margin: 12px; grid-template-columns: 1fr; gap: 10px; }
+  .reading-shelf { margin: 12px; gap: 10px; }
   .reading-shelf .book-feature { padding: 14px; gap: 4px 12px; }
   .reading-shelf .book-feature svg { width: 30px; }
   .reading-shelf .book-feature b { font-size: 1.05rem; }
+}
+@media (max-width: 760px) {
+  .reading-shelf { grid-template-columns: 1fr; }
 }

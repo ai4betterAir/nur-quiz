@@ -1,0 +1,65 @@
+{
+  "id": "hearts_patience",
+  "title": "The Visitor Who Took His Time",
+  "subtitle": "Al-Ashajj arrives with ʿAbd al-Qays",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_patience",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 171–172 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "The visitors were delighted to have reached Madinah. Most hurried to greet the Prophet ﷺ. One man quietly went back to his belongings.",
+  "sections": [
+    {
+      "heading": "A pause before the greeting",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 171–172",
+      "paragraphs": [
+        "A member of the delegation of ʿAbd al-Qays recalled the rush to dismount. Al-Ashajj al-Mundhir went to his bundle of clothes and put on two garments before approaching. The narrator draws attention to the difference in pace."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question about character",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 171–172",
+      "paragraphs": [
+        "The Prophet ﷺ told al-Ashajj that Allah loved two qualities in him, gentleness and taking time to consider things. Al-Ashajj asked whether he had developed them or had been created with them. On hearing that they were part of his nature, he praised Allah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Ashajj prepared himself before approaching the Prophet ﷺ.",
+    "He responded to praise with a question and gratitude."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A pause before the greeting · PDF pp. 171–172",
+      "usage": "Basis for the section “A pause before the greeting” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A question about character · PDF pp. 171–172",
+      "usage": "Basis for the section “A question about character” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 171–172 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

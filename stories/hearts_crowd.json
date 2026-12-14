@@ -1,0 +1,65 @@
+{
+  "id": "hearts_crowd",
+  "title": "As Far as Jābir Could See",
+  "subtitle": "Learning in a moving crowd",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_crowd",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 275–276 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "To describe the size of the pilgrimage, Jābir ibn ʿAbd Allāh did something more vivid than giving a number. He looked in front, behind and to either side.",
+  "sections": [
+    {
+      "heading": "Why they came",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 275–276",
+      "paragraphs": [
+        "When the pilgrimage was announced, people travelled to Madinah. Jābir explains why so many wanted to be there. They wanted to accompany the Prophet ﷺ, watch him closely and follow his example. The journey itself would be a chance to learn."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Four directions",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 275–276",
+      "paragraphs": [
+        "From where Jābir was, he could see riders and walkers stretching ahead. He saw similar crowds behind, to the right and to the left. Amid them the Prophet ﷺ was clearly visible. Jābir recalled that people followed what they saw him do."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Many pilgrims came to learn by watching the Prophet ﷺ.",
+    "Jābir conveys the scale of the gathering through a description of what he could see."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Why they came · PDF pp. 275–276",
+      "usage": "Basis for the section “Why they came” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Four directions · PDF pp. 275–276",
+      "usage": "Basis for the section “Four directions” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 275–276 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

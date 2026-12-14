@@ -1,0 +1,65 @@
+{
+  "id": "hearts_truth",
+  "title": "The Excuse Kaʿb Could Have Made",
+  "subtitle": "Telling the truth after Tabūk",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_truth",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 145–150 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Kaʿb ibn Mālik knew how to make a persuasive case. What worried him was how easily he might use that gift to escape an uncomfortable conversation.",
+  "sections": [
+    {
+      "heading": "No excuse",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 145–150",
+      "paragraphs": [
+        "When the Prophet ﷺ returned from Tabūk, Kaʿb had to explain why he had stayed behind. He had the means to travel. He thought a clever excuse might win approval for a moment, but a lie would leave him answerable to Allah. He admitted he had no excuse."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A voice before a horse",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 145–150",
+      "paragraphs": [
+        "Much later, news came that Allah had accepted his repentance. A voice calling from a height reached him before a rider did. In the mosque, Ṭalḥah rose to shake his hand. Kaʿb never forgot that kindness. He resolved to keep speaking truthfully for the rest of his life."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Kaʿb distinguished a persuasive excuse from an honest explanation.",
+    "Ṭalḥah’s personal welcome stayed with Kaʿb."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "No excuse · PDF pp. 145–150",
+      "usage": "Basis for the section “No excuse” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A voice before a horse · PDF pp. 145–150",
+      "usage": "Basis for the section “A voice before a horse” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 145–150 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

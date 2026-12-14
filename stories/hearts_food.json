@@ -1,0 +1,65 @@
+{
+  "id": "hearts_food",
+  "title": "A Handful on a Leather Mat",
+  "subtitle": "Sharing the food that remained",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_food",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 127–128 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Food was running short on the journey to Tabūk. Some travellers had little more than a mouthful left. ʿUmar had an idea that began with laying out a mat.",
+  "sections": [
+    {
+      "heading": "Bringing what remained",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 127–128",
+      "paragraphs": [
+        "Concerned that the travellers might lose the animals they relied on for transport, ʿUmar suggested pooling their remaining food and asking Allah to bless it. A leather mat was spread. One person brought grain, another dates, and someone else contributed a single morsel."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Enough to fill the bags",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 127–128",
+      "paragraphs": [
+        "The narrator describes how small the pile looked. The Prophet ﷺ prayed for Allah’s blessing and told the people to fill their bags. The report says the containers were filled, the people ate their fill and food was still left over."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿUmar suggested gathering even the smallest portions of food.",
+    "The account links the shared meal with a prayer for blessing."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Bringing what remained · PDF pp. 127–128",
+      "usage": "Basis for the section “Bringing what remained” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Enough to fill the bags · PDF pp. 127–128",
+      "usage": "Basis for the section “Enough to fill the bags” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 127–128 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

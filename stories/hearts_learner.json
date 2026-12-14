@@ -1,0 +1,65 @@
+{
+  "id": "hearts_learner",
+  "title": "When the Others Came Back",
+  "subtitle": "A young visitor from Thaqīf",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_learner",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 155–158 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "When the delegation returned to camp around midday, one young man’s opportunity to learn was just beginning.",
+  "sections": [
+    {
+      "heading": "A different timetable",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 155–158",
+      "paragraphs": [
+        "ʿUthmān ibn Abī al-ʿĀṣ was the youngest of the visitors from Thaqīf. He stayed at the camp while the others visited the Prophet ﷺ. On their return he went to ask questions and learn the Qur’an. If the Prophet ﷺ was resting, ʿUthmān sought out Abū Bakr."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Learning to lead",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 155–158",
+      "paragraphs": [
+        "In his own account, ʿUthmān asked to lead his people in prayer. The Prophet ﷺ appointed him and drew his attention to the person least able to keep up. The eager student would have to think about other people’s abilities as well as his own."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿUthmān found time to study around his responsibilities at camp.",
+    "Leading prayer meant considering the least able worshipper."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A different timetable · PDF pp. 155–158",
+      "usage": "Basis for the section “A different timetable” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Learning to lead · PDF pp. 155–158",
+      "usage": "Basis for the section “Learning to lead” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 155–158 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

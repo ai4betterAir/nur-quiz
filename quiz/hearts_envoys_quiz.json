@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Where did the bearer of the letter to Kisrā have to deliver it first?",
+    "options": [
+      "Bahrain",
+      "Alexandria",
+      "Madinah",
+      "Najrān"
+    ],
+    "answer": "Bahrain",
+    "explanation": "The ruler of Bahrain was asked to forward the letter.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_envoys",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How did Kisrā respond after reading the letter in Ibn ʿAbbās’s account?",
+    "options": [
+      "He tore it up",
+      "He sent it back unopened",
+      "He asked for a second copy",
+      "He displayed it in his court"
+    ],
+    "answer": "He tore it up",
+    "explanation": "The account distinguishes the person who passed on the letter from the ruler who tore it.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_envoys",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who carried the letter to the ruler of Alexandria?",
+    "options": [
+      "Ḥāṭib ibn Abī Baltaʿah",
+      "ʿAbd Allāh ibn ʿUmar",
+      "Abū Sufyān",
+      "Bilāl ibn Rabāḥ"
+    ],
+    "answer": "Ḥāṭib ibn Abī Baltaʿah",
+    "explanation": "Ibn Isḥāq names Ḥāṭib as the bearer.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_envoys",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What was among the gifts sent back with Ḥāṭib from Alexandria?",
+    "options": [
+      "A library of maps",
+      "A shipment of dates",
+      "Clothing",
+      "A written history"
+    ],
+    "answer": "Clothing",
+    "explanation": "Clothes appear among the gifts listed in the account.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_envoys",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which conclusion stays within the evidence of the two letters?",
+    "options": [
+      "Both letters went through Bahrain",
+      "Both rulers sent gifts to Madinah",
+      "Both rulers publicly accepted the invitation",
+      "The accounts describe different receptions of the letters"
+    ],
+    "answer": "The accounts describe different receptions of the letters",
+    "explanation": "The reports describe a torn letter in one case and hospitality in the other. They do not establish identical beliefs or routes.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_envoys",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

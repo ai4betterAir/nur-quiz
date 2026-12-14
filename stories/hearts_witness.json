@@ -1,0 +1,65 @@
+{
+  "id": "hearts_witness",
+  "title": "What Would the Listeners Say?",
+  "subtitle": "A question in the address at ʿArafah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_witness",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 280–281 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "The people had gathered to listen. Near the end of his address, the Prophet ﷺ asked them a question, and their answer became part of Jābir’s account.",
+  "sections": [
+    {
+      "heading": "A familiar comparison",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 280–281",
+      "paragraphs": [
+        "Jābir recalls a tent at Namirah and an address in the valley after midday. The Prophet ﷺ drew on something the listeners already understood, the sacredness of their day, month and town. He used that comparison to underline the protection owed to one another’s lives and property."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The listeners answer",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 280–281",
+      "paragraphs": [
+        "He urged them to hold firmly to the Book of Allah. When he asked what they would say about his work, they affirmed that he had conveyed the message, fulfilled his responsibility and given sound counsel. He then called on Allah to bear witness. Jābir describes him making that appeal three times."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The address connects the sacred occasion with respect for people’s lives and property.",
+    "The listeners testified that the Prophet ﷺ had conveyed his message."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A familiar comparison · PDF pp. 280–281",
+      "usage": "Basis for the section “A familiar comparison” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "The listeners answer · PDF pp. 280–281",
+      "usage": "Basis for the section “The listeners answer” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 280–281 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

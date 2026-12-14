@@ -1,0 +1,65 @@
+{
+  "id": "hearts_giving",
+  "title": "Who Receives the Collection?",
+  "subtitle": "Instructions entrusted to Muʿādh",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_giving",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 237–238 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A collection has two sides. Who is asked to give, and who should benefit? Ibn ʿAbbās recounts instructions the Prophet ﷺ gave Muʿādh as he set out for Yemen.",
+  "sections": [
+    {
+      "heading": "Explaining one step at a time",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 237–238",
+      "paragraphs": [
+        "Muʿādh was going to people familiar with earlier scripture. The Prophet ﷺ told him to begin with the testimony of faith. The report then describes explaining the five daily prayers before introducing the obligation of zakāh."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Care with other people’s property",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 237–238",
+      "paragraphs": [
+        "The instruction describes zakāh being taken from the wealthy among them and given to the poor among them. Muʿādh was cautioned against taking their most prized possessions and reminded of the prayer of someone treated unjustly. The collector’s conduct mattered as well as the destination of the collection."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The account describes an order for introducing the teachings.",
+    "The responsibility to help those in need includes fairness to those giving."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Explaining one step at a time · PDF pp. 237–238",
+      "usage": "Basis for the section “Explaining one step at a time” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Care with other people’s property · PDF pp. 237–238",
+      "usage": "Basis for the section “Care with other people’s property” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 237–238 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

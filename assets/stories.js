@@ -2114,6 +2114,330 @@ const STORIES = [
     "topicId": "islam_seerah",
     "questionCount": 5,
     "bankId": "sirah_care"
+  },
+  {
+    "id": "hearts_edition",
+    "title": "Why Keep a Weak Report?",
+    "subtitle": "The revision team explains its choices",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_edition"
+  },
+  {
+    "id": "hearts_invitation",
+    "title": "After the Merchant Spoke",
+    "subtitle": "A letter read before Heraclius",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_invitation"
+  },
+  {
+    "id": "hearts_envoys",
+    "title": "Two Letters, Two Receptions",
+    "subtitle": "A route through Bahrain and a welcome in Alexandria",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_envoys"
+  },
+  {
+    "id": "hearts_key",
+    "title": "Whose Key Was It?",
+    "subtitle": "A trust returned in Makkah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_key"
+  },
+  {
+    "id": "hearts_pillars",
+    "title": "The Question He Forgot",
+    "subtitle": "What Ibn ʿUmar learned from Bilāl",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_pillars"
+  },
+  {
+    "id": "hearts_sanctuary",
+    "title": "A Plant with a Special Use",
+    "subtitle": "Listening closely to an address in Makkah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_sanctuary"
+  },
+  {
+    "id": "hearts_consent",
+    "title": "Was Everyone in Agreement?",
+    "subtitle": "A difficult choice for Hawāzin",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_consent"
+  },
+  {
+    "id": "hearts_helpers",
+    "title": "Which Valley Would He Choose?",
+    "subtitle": "A conversation with the Anṣār",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_helpers"
+  },
+  {
+    "id": "hearts_sister",
+    "title": "A Seat on His Mantle",
+    "subtitle": "The visit of al-Shaymāʾ",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_sister"
+  },
+  {
+    "id": "hearts_tears",
+    "title": "Why Did They Turn Back in Tears?",
+    "subtitle": "An account of people who lacked a way to travel",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_tears"
+  },
+  {
+    "id": "hearts_food",
+    "title": "A Handful on a Leather Mat",
+    "subtitle": "Sharing the food that remained",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_food"
+  },
+  {
+    "id": "hearts_aylah",
+    "title": "A Promise for Ships and Caravans",
+    "subtitle": "Reading the document for Aylah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_aylah"
+  },
+  {
+    "id": "hearts_truth",
+    "title": "The Excuse Kaʿb Could Have Made",
+    "subtitle": "Telling the truth after Tabūk",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_truth"
+  },
+  {
+    "id": "hearts_learner",
+    "title": "When the Others Came Back",
+    "subtitle": "A young visitor from Thaqīf",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_learner"
+  },
+  {
+    "id": "hearts_announcers",
+    "title": "Who Led and Who Announced?",
+    "subtitle": "Three roles at the pilgrimage of 9 AH",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_announcers"
+  },
+  {
+    "id": "hearts_patience",
+    "title": "The Visitor Who Took His Time",
+    "subtitle": "Al-Ashajj arrives with ʿAbd al-Qays",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_patience"
+  },
+  {
+    "id": "hearts_trust",
+    "title": "Send Someone We Can Trust",
+    "subtitle": "A request from Najrān",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_trust"
+  },
+  {
+    "id": "hearts_questions",
+    "title": "Checking the Envoy’s Message",
+    "subtitle": "Ḍimām asks for confirmation",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_questions"
+  },
+  {
+    "id": "hearts_cushion",
+    "title": "Who Took the Cushion?",
+    "subtitle": "Two moments that stayed with ʿAdī ibn Ḥātim",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_cushion"
+  },
+  {
+    "id": "hearts_jarir",
+    "title": "Why Was Everyone Looking?",
+    "subtitle": "Jarīr hears about the words that preceded him",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_jarir"
+  },
+  {
+    "id": "hearts_dates",
+    "title": "A Camel for Dates",
+    "subtitle": "The bargain remembered by Ṭāriq’s travelling party",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_dates"
+  },
+  {
+    "id": "hearts_rain",
+    "title": "What Happened Back Home?",
+    "subtitle": "A report about Banū Murrah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_rain"
+  },
+  {
+    "id": "hearts_colleagues",
+    "title": "A Visit Across the Boundary",
+    "subtitle": "Two colleagues in Yemen",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_colleagues"
+  },
+  {
+    "id": "hearts_giving",
+    "title": "Who Receives the Collection?",
+    "subtitle": "Instructions entrusted to Muʿādh",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_giving"
+  },
+  {
+    "id": "hearts_talbiyah",
+    "title": "A Pilgrim Answers the Call",
+    "subtitle": "The meaning of the Talbiyah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_talbiyah"
+  },
+  {
+    "id": "hearts_crowd",
+    "title": "As Far as Jābir Could See",
+    "subtitle": "Learning in a moving crowd",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_crowd"
+  },
+  {
+    "id": "hearts_hills",
+    "title": "Between Two Hills",
+    "subtitle": "The order Jābir remembered at Ṣafā and Marwah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_hills"
+  },
+  {
+    "id": "hearts_witness",
+    "title": "What Would the Listeners Say?",
+    "subtitle": "A question in the address at ʿArafah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_witness"
+  },
+  {
+    "id": "hearts_milk",
+    "title": "A Bowl Settles a Question",
+    "subtitle": "Umm al-Faḍl at ʿArafah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_milk"
+  },
+  {
+    "id": "hearts_pace",
+    "title": "Room on the Road",
+    "subtitle": "Usāmah remembers leaving ʿArafah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_pace"
+  },
+  {
+    "id": "hearts_drink",
+    "title": "Why Serve a Drink Made with Dates?",
+    "subtitle": "Ibn ʿAbbās answers a visitor",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_drink"
+  },
+  {
+    "id": "hearts_responsibility",
+    "title": "Who Answers for a Wrong?",
+    "subtitle": "A question during the Farewell Pilgrimage",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_responsibility"
+  },
+  {
+    "id": "hearts_rider",
+    "title": "A Place Behind the Crowd",
+    "subtitle": "Umm Salamah’s account of ṭawāf",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_rider"
+  },
+  {
+    "id": "hearts_confidence",
+    "title": "A Daughter Keeps a Confidence",
+    "subtitle": "What ʿĀʾishah saw and what Fāṭimah later explained",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_confidence"
+  },
+  {
+    "id": "hearts_waiting",
+    "title": "The People Are Waiting",
+    "subtitle": "How two accounts identify the people at prayer",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_waiting"
+  },
+  {
+    "id": "hearts_farewell",
+    "title": "From a Quiet Farewell to the Mosque",
+    "subtitle": "Abū Bakr speaks in a moment of grief",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "hearts_farewell"
   }
 ];
-const READING_BOOKS = [{"title":"The Stories of the Prophets","page":"prophets.html","chapters":[{"title":"Introduction","lessons":["saadi_reading"]},{"title":"Ādam","lessons":["saadi_adam"]},{"title":"Nūḥ","lessons":["saadi_nuh"]},{"title":"Hūd","lessons":["saadi_hud"]},{"title":"Ṣāliḥ","lessons":["saadi_salih"]},{"title":"Ibrāhīm","lessons":["saadi_ibrahim","saadi_guest"]},{"title":"Lūṭ","lessons":["saadi_lut"]},{"title":"Shuʿayb","lessons":["saadi_market"]},{"title":"Mūsā and Hārūn","lessons":["saadi_river","saadi_work","saadi_brothers"]},{"title":"Yūnus","lessons":["saadi_yunus"]},{"title":"Dāwūd and Sulaymān","lessons":["saadi_dawud","saadi_sulayman"]},{"title":"Ayyūb","lessons":["saadi_ayyub"]},{"title":"Al-Khiḍr and Mūsā","lessons":["learning_from_musa","saadi_khidr"]},{"title":"ʿĪsā, Maryam, Zakariyyā and Yaḥyā","lessons":["saadi_maryam"]},{"title":"Yūsuf and Yaʿqūb","lessons":["saadi_confidence","saadi_counsel","saadi_reunion"]},{"title":"People of the Cave","lessons":["saadi_cave","cave_shared_errand"]},{"title":"Closing review","lessons":["saadi_review"]}]},{"title":"The Wisdom of Hakim Luqman","page":"luqman.html","chapters":[{"title":"Opening the book","lessons":["luqman_gem_opening","luqman_gem_visitor","luqman_heart_tongue"]},{"title":"A father’s counsel","lessons":["luqman_gem_thanks","luqman_advice"]},{"title":"Company and conversation","lessons":["luqman_gem_rain","luqman_gem_crossing","luqman_gem_dawn","luqman_gem_pause"]},{"title":"Friendship and priorities","lessons":["luqman_gem_messenger","luqman_gem_experience","luqman_gem_boat","luqman_gem_benefit"]},{"title":"Everyday choices","lessons":["luqman_gem_silver","luqman_gem_fire","luqman_gem_hope","luqman_gem_gathering"]},{"title":"Responsibilities and travel","lessons":["luqman_gem_small","luqman_gem_travel","luqman_gem_road"]},{"title":"Questions and replies","lessons":["luqman_gem_manners","luqman_gem_measure"]},{"title":"Pictures in words","lessons":["luqman_gem_firewood","luqman_gem_fields","luqman_gem_limits"]},{"title":"Closing reflection","lessons":["luqman_gem_close"]}]},{"title":"The Sublime Beauty of the Prophet","page":"shamail.html","chapters":[{"title":"Meeting the compiler","lessons":["shamail_pages"]},{"title":"What witnesses noticed","lessons":["shamail_moon","shamail_hair","shamail_father"]},{"title":"Dress and daily life","lessons":["shamail_garment","shamail_sandals","shamail_letters","shamail_pace","shamail_posture"]},{"title":"At the table","lessons":["shamail_barley","shamail_gourd","shamail_invitation"]},{"title":"Fruit, drink and fragrance","lessons":["shamail_harvest","zamzam_drinking_reports","shamail_fragrance"]},{"title":"Words and laughter","lessons":["prophet_speech_smile","shamail_laughter","shamail_listening"]},{"title":"Worship through the day","lessons":["shamail_bedtime","shamail_night","shamail_morning","shamail_fasts","shamail_recitation","shamail_tears"]},{"title":"Home and character","lessons":["shamail_home","shamail_neighbour","shamail_names","shamail_dates"]},{"title":"Farewell and remembrance","lessons":["shamail_curtain","shamail_legacy","shamail_dream"]},{"title":"Reading the appendices","lessons":["shamail_family","shamail_service","shamail_scope"]}]},{"title":"Early Days by Ibn Kathīr","page":"early-days.html","chapters":[{"title":"Opening the book","lessons":["early_editors","early_author"]},{"title":"Questions about creation","lessons":["early_care","early_yemen","early_land"]},{"title":"Water, gardens and the sky","lessons":["sea_and_stars","early_ships","early_garden","early_look","early_clouds"]},{"title":"Angels and the people they meet","lessons":["early_rows","early_hope","angels_prayer_record","early_gates","early_circle"]},{"title":"Listening and seeking refuge","lessons":["jinn_listen","early_listeners","early_refuge"]},{"title":"Ādam and the first generations","lessons":["creation_of_adam","early_greeting","qabil_and_habil","prophet_idris"]},{"title":"Nūḥ and his family","lessons":["prophet_nuh","early_forgiveness","early_waves","early_counsel"]},{"title":"Hūd and Ṣāliḥ","lessons":["prophet_hud","early_rain","prophet_salih","early_valley"]},{"title":"Ibrāhīm and the Sacred House","lessons":["ibrahim_idols_and_fire","early_provider","ibrahim_migration_birds","hajar_and_zamzam","early_door","ibrahim_sacrifice","glad_tidings_ishaq","building_the_kaaba","early_example"]},{"title":"Lūṭ, Shuʿayb and the next generation","lessons":["early_plea","prophet_lut","prophet_shuayb","early_reply","prophet_ismaeel","prophet_ishaq_legacy"]},{"title":"Yūsuf and his family","lessons":["yusuf_dream_and_well","yusuf_trial_and_prison","yusuf_king_dream_and_storehouses","yusuf_brothers_return","early_caravan","yusuf_forgiveness_and_reunion"]},{"title":"From Ayyūb to Yūnus","lessons":["prophet_ayyoob","dhul_kifl","people_of_al_rass","people_of_yaseen_town","prophet_yoonus","early_reminder"]}],"newPrefix":"early_"},{"title":"The Life of the Prophet Muḥammad · Vol. II","page":"seerah.html","chapters":[{"title":"Refuge in Abyssinia","lessons":["sirah_refuge","sirah_recital","sirah_nile"]},{"title":"Neighbours in Makkah","lessons":["sirah_page","sirah_wheat","sirah_courtyard"]},{"title":"Prayer, memory and kindness","lessons":["sirah_ease","sirah_friends","sirah_grapes"]},{"title":"Visitors at pilgrimage time","lessons":["sirah_wisdom","sirah_unity","sirah_pledge"]},{"title":"Teaching and the second pledge","lessons":["sirah_friday","sirah_listen","sirah_leaders"]},{"title":"Families on the move","lessons":["sirah_family","sirah_escort","sirah_bag"]},{"title":"On the road to Madinah","lessons":["sirah_guide","sirah_shade","sirah_tent"]},{"title":"A new home","lessons":["sirah_cloak","sirah_jug","hijri_calendar","building_madinah_mosque","sirah_valley"]},{"title":"Building community","lessons":["sirah_word","sirah_neighbours","sirah_market"]},{"title":"Sharing daily life","lessons":["sirah_palms","sirah_birth","sirah_voice"]},{"title":"Changes in the second year","lessons":["sirah_turn","sirah_fast","sirah_turns"]},{"title":"Families and memories of Badr","lessons":["sirah_necklace","sirah_names","sirah_care"]}],"newPrefix":"sirah_"}];
+const READING_BOOKS = [{"title":"The Stories of the Prophets","page":"prophets.html","chapters":[{"title":"Introduction","lessons":["saadi_reading"]},{"title":"Ādam","lessons":["saadi_adam"]},{"title":"Nūḥ","lessons":["saadi_nuh"]},{"title":"Hūd","lessons":["saadi_hud"]},{"title":"Ṣāliḥ","lessons":["saadi_salih"]},{"title":"Ibrāhīm","lessons":["saadi_ibrahim","saadi_guest"]},{"title":"Lūṭ","lessons":["saadi_lut"]},{"title":"Shuʿayb","lessons":["saadi_market"]},{"title":"Mūsā and Hārūn","lessons":["saadi_river","saadi_work","saadi_brothers"]},{"title":"Yūnus","lessons":["saadi_yunus"]},{"title":"Dāwūd and Sulaymān","lessons":["saadi_dawud","saadi_sulayman"]},{"title":"Ayyūb","lessons":["saadi_ayyub"]},{"title":"Al-Khiḍr and Mūsā","lessons":["learning_from_musa","saadi_khidr"]},{"title":"ʿĪsā, Maryam, Zakariyyā and Yaḥyā","lessons":["saadi_maryam"]},{"title":"Yūsuf and Yaʿqūb","lessons":["saadi_confidence","saadi_counsel","saadi_reunion"]},{"title":"People of the Cave","lessons":["saadi_cave","cave_shared_errand"]},{"title":"Closing review","lessons":["saadi_review"]}]},{"title":"The Wisdom of Hakim Luqman","page":"luqman.html","chapters":[{"title":"Opening the book","lessons":["luqman_gem_opening","luqman_gem_visitor","luqman_heart_tongue"]},{"title":"A father’s counsel","lessons":["luqman_gem_thanks","luqman_advice"]},{"title":"Company and conversation","lessons":["luqman_gem_rain","luqman_gem_crossing","luqman_gem_dawn","luqman_gem_pause"]},{"title":"Friendship and priorities","lessons":["luqman_gem_messenger","luqman_gem_experience","luqman_gem_boat","luqman_gem_benefit"]},{"title":"Everyday choices","lessons":["luqman_gem_silver","luqman_gem_fire","luqman_gem_hope","luqman_gem_gathering"]},{"title":"Responsibilities and travel","lessons":["luqman_gem_small","luqman_gem_travel","luqman_gem_road"]},{"title":"Questions and replies","lessons":["luqman_gem_manners","luqman_gem_measure"]},{"title":"Pictures in words","lessons":["luqman_gem_firewood","luqman_gem_fields","luqman_gem_limits"]},{"title":"Closing reflection","lessons":["luqman_gem_close"]}]},{"title":"The Sublime Beauty of the Prophet","page":"shamail.html","chapters":[{"title":"Meeting the compiler","lessons":["shamail_pages"]},{"title":"What witnesses noticed","lessons":["shamail_moon","shamail_hair","shamail_father"]},{"title":"Dress and daily life","lessons":["shamail_garment","shamail_sandals","shamail_letters","shamail_pace","shamail_posture"]},{"title":"At the table","lessons":["shamail_barley","shamail_gourd","shamail_invitation"]},{"title":"Fruit, drink and fragrance","lessons":["shamail_harvest","zamzam_drinking_reports","shamail_fragrance"]},{"title":"Words and laughter","lessons":["prophet_speech_smile","shamail_laughter","shamail_listening"]},{"title":"Worship through the day","lessons":["shamail_bedtime","shamail_night","shamail_morning","shamail_fasts","shamail_recitation","shamail_tears"]},{"title":"Home and character","lessons":["shamail_home","shamail_neighbour","shamail_names","shamail_dates"]},{"title":"Farewell and remembrance","lessons":["shamail_curtain","shamail_legacy","shamail_dream"]},{"title":"Reading the appendices","lessons":["shamail_family","shamail_service","shamail_scope"]}]},{"title":"Early Days by Ibn Kathīr","page":"early-days.html","chapters":[{"title":"Opening the book","lessons":["early_editors","early_author"]},{"title":"Questions about creation","lessons":["early_care","early_yemen","early_land"]},{"title":"Water, gardens and the sky","lessons":["sea_and_stars","early_ships","early_garden","early_look","early_clouds"]},{"title":"Angels and the people they meet","lessons":["early_rows","early_hope","angels_prayer_record","early_gates","early_circle"]},{"title":"Listening and seeking refuge","lessons":["jinn_listen","early_listeners","early_refuge"]},{"title":"Ādam and the first generations","lessons":["creation_of_adam","early_greeting","qabil_and_habil","prophet_idris"]},{"title":"Nūḥ and his family","lessons":["prophet_nuh","early_forgiveness","early_waves","early_counsel"]},{"title":"Hūd and Ṣāliḥ","lessons":["prophet_hud","early_rain","prophet_salih","early_valley"]},{"title":"Ibrāhīm and the Sacred House","lessons":["ibrahim_idols_and_fire","early_provider","ibrahim_migration_birds","hajar_and_zamzam","early_door","ibrahim_sacrifice","glad_tidings_ishaq","building_the_kaaba","early_example"]},{"title":"Lūṭ, Shuʿayb and the next generation","lessons":["early_plea","prophet_lut","prophet_shuayb","early_reply","prophet_ismaeel","prophet_ishaq_legacy"]},{"title":"Yūsuf and his family","lessons":["yusuf_dream_and_well","yusuf_trial_and_prison","yusuf_king_dream_and_storehouses","yusuf_brothers_return","early_caravan","yusuf_forgiveness_and_reunion"]},{"title":"From Ayyūb to Yūnus","lessons":["prophet_ayyoob","dhul_kifl","people_of_al_rass","people_of_yaseen_town","prophet_yoonus","early_reminder"]}],"newPrefix":"early_"},{"title":"The Life of the Prophet Muḥammad · Vol. II","page":"seerah.html","chapters":[{"title":"Refuge in Abyssinia","lessons":["sirah_refuge","sirah_recital","sirah_nile"]},{"title":"Neighbours in Makkah","lessons":["sirah_page","sirah_wheat","sirah_courtyard"]},{"title":"Prayer, memory and kindness","lessons":["sirah_ease","sirah_friends","sirah_grapes"]},{"title":"Visitors at pilgrimage time","lessons":["sirah_wisdom","sirah_unity","sirah_pledge"]},{"title":"Teaching and the second pledge","lessons":["sirah_friday","sirah_listen","sirah_leaders"]},{"title":"Families on the move","lessons":["sirah_family","sirah_escort","sirah_bag"]},{"title":"On the road to Madinah","lessons":["sirah_guide","sirah_shade","sirah_tent"]},{"title":"A new home","lessons":["sirah_cloak","sirah_jug","hijri_calendar","building_madinah_mosque","sirah_valley"]},{"title":"Building community","lessons":["sirah_word","sirah_neighbours","sirah_market"]},{"title":"Sharing daily life","lessons":["sirah_palms","sirah_birth","sirah_voice"]},{"title":"Changes in the second year","lessons":["sirah_turn","sirah_fast","sirah_turns"]},{"title":"Families and memories of Badr","lessons":["sirah_necklace","sirah_names","sirah_care"]}],"newPrefix":"sirah_"},{"title":"Winning Hearts & Souls","page":"hearts.html","chapters":[{"title":"Reading the book and its letters","lessons":["hearts_edition","merchant_questions","hearts_invitation","hearts_envoys"]},{"title":"Inside and around the Kaʿbah","lessons":["hearts_key","hearts_pillars","hearts_sanctuary"]},{"title":"Conversations at Jiʿrānah","lessons":["hearts_consent","hearts_helpers","hearts_sister"]},{"title":"Hardship on the journey to Tabūk","lessons":["hearts_tears","hearts_food","hearts_aylah"]},{"title":"Back in Madinah","lessons":["hearts_truth","hearts_learner","hearts_announcers"]},{"title":"Questions from visiting groups","lessons":["year_of_delegations","hearts_patience","hearts_trust","hearts_questions"]},{"title":"Welcoming visitors","lessons":["hearts_cushion","hearts_jarir","hearts_dates"]},{"title":"Rain, learning and service","lessons":["hearts_rain","hearts_colleagues","hearts_giving"]},{"title":"Following the pilgrims","lessons":["hearts_talbiyah","hearts_crowd","hearts_hills"]},{"title":"Listening at ʿArafah","lessons":["hearts_witness","hearts_milk","hearts_pace"]},{"title":"Service on the pilgrimage","lessons":["hearts_drink","hearts_responsibility","hearts_rider"]},{"title":"The final days","lessons":["hearts_confidence","hearts_waiting","hearts_farewell"]}],"newPrefix":"hearts_"}];

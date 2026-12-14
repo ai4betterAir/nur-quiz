@@ -1,0 +1,65 @@
+{
+  "id": "hearts_confidence",
+  "title": "A Daughter Keeps a Confidence",
+  "subtitle": "What ʿĀʾishah saw and what Fāṭimah later explained",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_confidence",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 373–376 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Fāṭimah came to visit her father during his illness. ʿĀʾishah noticed how much her walk resembled his. Then she saw Fāṭimah cry and, soon afterwards, smile.",
+  "sections": [
+    {
+      "heading": "Two private conversations",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 373–376",
+      "paragraphs": [
+        "The Prophet ﷺ welcomed his daughter and spoke quietly to her twice. ʿĀʾishah could see Fāṭimah’s reactions but could not hear what had been said. Asked about it afterwards, Fāṭimah kept the conversation private. Only after her father had passed away did she explain."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A change in the yearly review",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 373–376",
+      "paragraphs": [
+        "In this version, Fāṭimah said her father had usually reviewed the Qur’an with Jibrīl once a year. That year it had happened twice. He thought his time might be near and encouraged patience. That was why she cried. She smiled when he spoke of the honour she would have among believing women."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿĀʾishah could describe Fāṭimah’s reactions before knowing their cause.",
+    "Fāṭimah kept her father’s confidence during his lifetime."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Two private conversations · PDF pp. 373–376",
+      "usage": "Basis for the section “Two private conversations” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A change in the yearly review · PDF pp. 373–376",
+      "usage": "Basis for the section “A change in the yearly review” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 373–376 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

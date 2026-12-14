@@ -1,0 +1,65 @@
+{
+  "id": "hearts_cushion",
+  "title": "Who Took the Cushion?",
+  "subtitle": "Two moments that stayed with ʿAdī ibn Ḥātim",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_cushion",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF p. 193 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "ʿAdī ibn Ḥātim wanted to understand the man his sister had urged him to meet. On his way from the mosque to a house in Madinah, he began to form an opinion.",
+  "sections": [
+    {
+      "heading": "An unhurried conversation",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 193",
+      "paragraphs": [
+        "The Prophet ﷺ welcomed ʿAdī and set out with him. An elderly woman stopped them. The Prophet ﷺ spent considerable time listening to what she needed. ʿAdī thought about how differently he would have expected a king to behave."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One cushion, two people",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 193",
+      "paragraphs": [
+        "At home the Prophet ﷺ offered his guest a leather cushion filled with palm leaves. ʿAdī offered it back. The Prophet ﷺ insisted that his guest use it and sat on the ground himself. For ʿAdī, the welcome in the house confirmed the impression he had formed in the street."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Prophet ﷺ made time for a woman who needed his attention.",
+    "ʿAdī saw humility in the way his host offered the available seat."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "An unhurried conversation · PDF p. 193",
+      "usage": "Basis for the section “An unhurried conversation” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "One cushion, two people · PDF p. 193",
+      "usage": "Basis for the section “One cushion, two people” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF p. 193 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

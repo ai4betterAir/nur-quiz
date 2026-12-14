@@ -1,0 +1,65 @@
+{
+  "id": "hearts_key",
+  "title": "Whose Key Was It?",
+  "subtitle": "A trust returned in Makkah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_key",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 51–52 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A key to the Kaʿbah was in ʿAlī’s hand. A question remained. Who would be responsible for keeping it once the door was closed?",
+  "sections": [
+    {
+      "heading": "Two kinds of service",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 51–52",
+      "paragraphs": [
+        "Ibn Isḥāq’s account of an address at the Kaʿbah singles out two duties that would continue. One was looking after the Kaʿbah. The other was supplying water to pilgrims. ʿAlī ibn Abī Ṭālib brought the key and asked for the two responsibilities to be combined for his family."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The keeper is called",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 51–52",
+      "paragraphs": [
+        "The Prophet ﷺ asked for ʿUthmān ibn Ṭalḥah. When he came, the Prophet ﷺ returned the key to him and spoke of kindness and faithfulness. The man carrying the key at that moment and the man entrusted with its care had different roles."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Looking after the Kaʿbah and providing water were distinct duties.",
+    "ʿUthmān ibn Ṭalḥah received the key back."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Two kinds of service · PDF pp. 51–52",
+      "usage": "Basis for the section “Two kinds of service” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "The keeper is called · PDF pp. 51–52",
+      "usage": "Basis for the section “The keeper is called” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 51–52 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

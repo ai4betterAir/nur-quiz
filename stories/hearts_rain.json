@@ -1,0 +1,65 @@
+{
+  "id": "hearts_rain",
+  "title": "What Happened Back Home?",
+  "subtitle": "A report about Banū Murrah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_rain",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF p. 222 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A delegation could take a request to Madinah and still have to wait until the journey home to hear what happened in its own country.",
+  "sections": [
+    {
+      "heading": "A request for their land",
+      "certainty": "tradition",
+      "label": "Report attributed to al-Wāqidī · PDF p. 222",
+      "paragraphs": [
+        "Ibn Kathīr includes a report attributed to al-Wāqidī about three visitors from Banū Murrah. Among them was al-Ḥārith ibn ʿAwf. They described how barren their land had become and asked the Prophet ﷺ to pray for rain for them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "News on their return",
+      "certainty": "tradition",
+      "label": "Report attributed to al-Wāqidī · PDF p. 222",
+      "paragraphs": [
+        "The account says the Prophet ﷺ prayed for their land and that on returning home the visitors found rain had fallen on the day he prayed. The report gives a timing but no measurement. It is a historical narration, and these details are presented as its author relates them."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The visitors asked for a prayer on behalf of their community.",
+    "The report distinguishes the day of rain from the day the visitors learned about it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A request for their land · PDF p. 222",
+      "usage": "Basis for the section “A request for their land” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "News on their return · PDF p. 222",
+      "usage": "Basis for the section “News on their return” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF p. 222 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

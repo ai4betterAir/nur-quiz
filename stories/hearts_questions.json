@@ -1,0 +1,65 @@
+{
+  "id": "hearts_questions",
+  "title": "Checking the Envoy’s Message",
+  "subtitle": "Ḍimām asks for confirmation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_questions",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 188–189 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Anas ibn Mālik remembered how pleased the companions were when a thoughtful visitor asked questions. They could listen and learn from the answers too.",
+  "sections": [
+    {
+      "heading": "Checking the source",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 188–189",
+      "paragraphs": [
+        "The book introduces the visit of Ḍimām ibn Thaʿlabah. He began by reporting what an envoy had told his people about the Prophet’s mission. He asked about the Creator of the heavens and the earth and checked that Allah had sent the Prophet ﷺ."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Checking the duties",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 188–189",
+      "paragraphs": [
+        "He then asked about prayer, zakāh, fasting and pilgrimage for those able to make the journey. Again and again he checked the message against the one who had sent it. As he turned to leave, he pledged to keep to what he had heard. The Prophet ﷺ stressed the importance of being true to that pledge."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ḍimām distinguished the messenger who brought news from its source.",
+    "The exchange moved from confirming a message to committing to it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Checking the source · PDF pp. 188–189",
+      "usage": "Basis for the section “Checking the source” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Checking the duties · PDF pp. 188–189",
+      "usage": "Basis for the section “Checking the duties” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 188–189 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

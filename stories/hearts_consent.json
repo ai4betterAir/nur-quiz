@@ -1,0 +1,65 @@
+{
+  "id": "hearts_consent",
+  "title": "Was Everyone in Agreement?",
+  "subtitle": "A difficult choice for Hawāzin",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_consent",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 99–100 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "When many voices answer at once, how can anyone know whether every person has agreed? A report about the return of captives describes a second step after a crowd said yes.",
+  "sections": [
+    {
+      "heading": "The delegates choose",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 99–100",
+      "paragraphs": [
+        "Representatives of Hawāzin asked for the return of both their people held captive and their property. The Prophet ﷺ asked them to choose between the two. They chose their people. He then put the request for their release to the wider gathering."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A reply through representatives",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 99–100",
+      "paragraphs": [
+        "People called out their agreement. The Prophet ﷺ explained that he could not tell from the group’s reply who had consented. People went back to discuss the matter with their leaders. The leaders then reported that their people had agreed willingly."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The delegation gave priority to bringing people home.",
+    "Smaller discussions helped establish whose agreement the leaders could report."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "The delegates choose · PDF pp. 99–100",
+      "usage": "Basis for the section “The delegates choose” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A reply through representatives · PDF pp. 99–100",
+      "usage": "Basis for the section “A reply through representatives” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 99–100 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

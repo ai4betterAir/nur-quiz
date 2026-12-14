@@ -1,0 +1,65 @@
+{
+  "id": "hearts_invitation",
+  "title": "After the Merchant Spoke",
+  "subtitle": "A letter read before Heraclius",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_invitation",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 24–25 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Abū Sufyān had answered questions in an imperial court. Now a different voice would be heard through a letter. Who was speaking, and what was being asked of the ruler?",
+  "sections": [
+    {
+      "heading": "From questions to a letter",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 24–25",
+      "paragraphs": [
+        "In Abū Sufyān’s account, Heraclius asked for the letter after speaking with the merchants. A reading followed. The court grew so noisy that Abū Sufyān could no longer make out the words around him. Outside, he told his companions how greatly the Prophet’s influence seemed to have grown."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An invitation with consequences",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 24–25",
+      "paragraphs": [
+        "The text of the letter given in the book identifies Muḥammad ﷺ as Allah’s servant and Messenger and Heraclius as ruler of the Byzantines. It invites the ruler to Islam, speaks of a double reward and asks him to consider how his decision could affect those he led."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Sufyān described what it was like to be in the court.",
+    "The letter connects a ruler’s choices with responsibility for others."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "From questions to a letter · PDF pp. 24–25",
+      "usage": "Basis for the section “From questions to a letter” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "An invitation with consequences · PDF pp. 24–25",
+      "usage": "Basis for the section “An invitation with consequences” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 24–25 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

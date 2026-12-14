@@ -1,0 +1,65 @@
+{
+  "id": "hearts_envoys",
+  "title": "Two Letters, Two Receptions",
+  "subtitle": "A route through Bahrain and a welcome in Alexandria",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_envoys",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 27–30 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A messenger may carry a letter without being its final recipient. Two accounts in this volume show why it helps to follow each letter from hand to hand.",
+  "sections": [
+    {
+      "heading": "Onward to Persia",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 27–30",
+      "paragraphs": [
+        "Ibn ʿAbbās relates that the Prophet ﷺ sent a letter addressed to Kisrā, ruler of Persia. The bearer was to give it first to the ruler of Bahrain, who would pass it on. When Kisrā read it, he tore it up."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A guest in Alexandria",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 27–30",
+      "paragraphs": [
+        "Ibn Isḥāq records that Ḥāṭib ibn Abī Baltaʿah carried a letter to al-Muqawqis in Alexandria. This ruler honoured his guest and sent gifts back with him, including clothes. The report describes how the messenger was received. Hospitality alone cannot tell us everything the host believed."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The ruler of Bahrain was an intermediary in the account of Kisrā.",
+    "Ḥāṭib was welcomed and given gifts to carry back."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Onward to Persia · PDF pp. 27–30",
+      "usage": "Basis for the section “Onward to Persia” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A guest in Alexandria · PDF pp. 27–30",
+      "usage": "Basis for the section “A guest in Alexandria” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 27–30 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

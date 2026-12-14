@@ -1,0 +1,65 @@
+{
+  "id": "hearts_sister",
+  "title": "A Seat on His Mantle",
+  "subtitle": "The visit of al-Shaymāʾ",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_sister",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF p. 107 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "At Jiʿrānah, a woman said that she had known the Prophet ﷺ when he was a small child. In the account preserved by Ibn Isḥāq, she had a memory that would help him recognise her.",
+  "sections": [
+    {
+      "heading": "A memory of childhood",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 107",
+      "paragraphs": [
+        "Al-Shaymāʾ explained that she was his foster sister. When asked how he could know, she described a mark from the time she had carried him on her hip as a child. The account says the Prophet ﷺ recognised the sign."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An invitation and a choice",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 107",
+      "paragraphs": [
+        "He spread his mantle for her to sit on. She could stay with him as an honoured guest or take gifts and return to her people. Al-Shaymāʾ chose to go home to her family, and he honoured that choice."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Shaymāʾ recalled carrying the Prophet ﷺ in childhood.",
+    "After welcoming her, the Prophet ﷺ let her decide where she wished to stay."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A memory of childhood · PDF p. 107",
+      "usage": "Basis for the section “A memory of childhood” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "An invitation and a choice · PDF p. 107",
+      "usage": "Basis for the section “An invitation and a choice” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF p. 107 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

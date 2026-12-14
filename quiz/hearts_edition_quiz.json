@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Where did the Darussalam manager suggest preparing a shorter version of Ibn Kathīr’s history?",
+    "options": [
+      "In an office in Damascus",
+      "In a classroom in Madinah",
+      "At a library in Cairo",
+      "At a market in Makkah"
+    ],
+    "answer": "In an office in Damascus",
+    "explanation": "The writer of the preface recalls the suggestion during a visit to his office in Damascus.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_edition",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How could comparing two copies help the editors of this history?",
+    "options": [
+      "It would date every event exactly",
+      "It could reveal the reader’s age",
+      "It could identify every unnamed visitor",
+      "One could preserve a line missing in the other"
+    ],
+    "answer": "One could preserve a line missing in the other",
+    "explanation": "An omission becomes easier to spot when another copy preserves the passage.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_edition",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What was the revision team’s usual practice for weak reports in Winning Hearts & Souls?",
+    "options": [
+      "Give them new narrators",
+      "Omit them",
+      "Treat them as the strongest evidence",
+      "Move them all to the first chapter"
+    ],
+    "answer": "Omit them",
+    "explanation": "The preface describes omission as the usual practice and explains exceptions.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_edition",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why might the revision team retain a report that Ibn Kathīr criticised?",
+    "options": [
+      "To show that all scholars accepted it",
+      "To fill a gap in the page numbering",
+      "To preserve the warning he gave about it",
+      "To replace an account with stronger evidence"
+    ],
+    "answer": "To preserve the warning he gave about it",
+    "explanation": "Sometimes the warning makes sense only if the reader can see what was criticised.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_edition",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A student finds a report in this edition. What should they check before calling it reliable?",
+    "options": [
+      "How close it is to the start of the book",
+      "Whether the story has an interesting ending",
+      "How many names appear in the heading",
+      "The author’s comments and any notes on its standing"
+    ],
+    "answer": "The author’s comments and any notes on its standing",
+    "explanation": "The preface explains that inclusion has different purposes, including critical discussion.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_edition",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

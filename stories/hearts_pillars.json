@@ -1,0 +1,65 @@
+{
+  "id": "hearts_pillars",
+  "title": "The Question He Forgot",
+  "subtitle": "What Ibn ʿUmar learned from Bilāl",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_pillars",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 54–55 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "The door opened, and ʿAbd Allāh ibn ʿUmar was eager to find out what had happened inside the Kaʿbah. He remembered one question very clearly. Another occurred to him too late.",
+  "sections": [
+    {
+      "heading": "An eyewitness at the door",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 54–55",
+      "paragraphs": [
+        "Usāmah, Bilāl and ʿUthmān ibn Ṭalḥah had gone inside with the Prophet ﷺ. After the Prophet ﷺ came out, Ibn ʿUmar went in and found Bilāl standing behind the door. Bilāl could tell him what he had seen."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A place and a number",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 54–55",
+      "paragraphs": [
+        "Ibn ʿUmar asked where the Prophet ﷺ had prayed. Bilāl pointed to the spot. The book also describes a place between pillars, with the door behind the Prophet ﷺ. Ibn ʿUmar added that he had forgotten to ask about the number of units of prayer. A precise memory of one detail left another question open."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Bilāl had been inside and could indicate the place of prayer.",
+    "Ibn ʿUmar openly identified the detail he had not asked about."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "An eyewitness at the door · PDF pp. 54–55",
+      "usage": "Basis for the section “An eyewitness at the door” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A place and a number · PDF pp. 54–55",
+      "usage": "Basis for the section “A place and a number” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 54–55 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

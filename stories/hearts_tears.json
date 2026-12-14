@@ -1,0 +1,65 @@
+{
+  "id": "hearts_tears",
+  "title": "Why Did They Turn Back in Tears?",
+  "subtitle": "An account of people who lacked a way to travel",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_tears",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 121–122 (394-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Some people came ready to join a journey and went home in tears. The account of Tabūk asks readers to look beyond the fact that they stayed behind.",
+  "sections": [
+    {
+      "heading": "A request that could not be met",
+      "certainty": "quran",
+      "label": "Qur’an 9:91–93 and explanation · PDF pp. 121–122",
+      "paragraphs": [
+        "Ibn Kathīr cites Sūrah al-Tawbah. In verse 92, people approached the Prophet ﷺ asking for animals to ride. He had none available for them. They had no means to provide for the journey themselves. Their eyes filled with tears as they turned away."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The circumstances matter",
+      "certainty": "quran",
+      "label": "Qur’an 9:91–93 and explanation · PDF pp. 121–122",
+      "paragraphs": [
+        "The surrounding verses distinguish those who sincerely wished to help but lacked the means from those who could afford to go and sought an excuse. Illness and weakness also appear in the passage. Two people might both be absent for very different reasons."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The people described in verse 92 had asked for transport.",
+    "The surrounding passage considers both intention and ability."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A request that could not be met · PDF pp. 121–122",
+      "usage": "Basis for the section “A request that could not be met” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "The circumstances matter · PDF pp. 121–122",
+      "usage": "Basis for the section “The circumstances matter” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 121–122 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}
