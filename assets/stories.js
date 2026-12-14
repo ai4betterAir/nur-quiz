@@ -800,5 +800,14 @@ const STORIES = [
     "topicId": "islam_seerah",
     "questionCount": 4,
     "bankId": "merchant_questions"
+  },
+  {
+    "id": "rain_two_fridays",
+    "title": "Rain on Two Fridays",
+    "subtitle": "Why the second request was different",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 4,
+    "bankId": "rain_two_fridays"
   }
 ];

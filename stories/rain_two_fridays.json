@@ -1,0 +1,76 @@
+{
+  "id": "rain_two_fridays",
+  "title": "Rain on Two Fridays",
+  "subtitle": "Why the second request was different",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "rain_two_fridays",
+  "status": "draft",
+  "editorialNote": "The account appears in both editions. Anas did not confirm whether the visitors on the two Fridays were the same person.",
+  "summary": "Anas ibn Mālik recalled two Friday sermons. On the first occasion a visitor asked for rain. By the next Friday the people needed relief from its effects.",
+  "sections": [
+    {
+      "heading": "During a drought",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "A man came to the mosque during the Friday sermon. He described the people’s difficulties and asked the Prophet to pray for rain. Anas recalled a clear sky, then a cloud rising from behind Mount Salʿ and spreading across the sky."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "One week later",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The following Friday someone described the difficulties caused by the rain. The Prophet prayed for rain to fall on the surrounding hills, valleys and places where trees grew. The people went out in sunshine. Asked if both visitors were the same man, Anas said he did not know."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The first request came during drought.",
+    "The second prayer asked for rain in surrounding areas.",
+    "Anas acknowledged what he did not know."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "locator": "Anas ibn Mālik, first Friday, A5 pp. 216–217",
+      "usage": "During a drought"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "locator": "Anas ibn Mālik, second Friday and follow-up question, A5 p. 217",
+      "usage": "One week later"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 216–217 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 160–161 (337-page edition)",
+      "usage": "Parallel passage checked against this edition."
+    }
+  ]
+}

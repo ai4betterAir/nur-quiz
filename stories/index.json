@@ -888,5 +888,15 @@
     "quizBank": "merchant_questions",
     "questionCount": 4,
     "status": "draft"
+  },
+  {
+    "id": "rain_two_fridays",
+    "title": "Rain on Two Fridays",
+    "subtitle": "Why the second request was different",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "rain_two_fridays",
+    "questionCount": 4,
+    "status": "draft"
   }
 ]

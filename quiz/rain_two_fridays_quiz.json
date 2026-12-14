@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What was happening in the mosque when the request for rain was made?",
+    "options": [
+      "A wedding meal",
+      "A lesson about trade",
+      "A meeting to choose a calendar",
+      "The Friday sermon"
+    ],
+    "answer": "The Friday sermon",
+    "explanation": "Anas places the arrival of the visitor during the Friday sermon.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "rain_two_fridays",
+    "sourceIds": [
+      "passage-1",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "What appeared in the clear sky after the prayer for rain?",
+    "options": [
+      "A flock of sheep",
+      "A glowing letter",
+      "A cloud",
+      "A rainbow at night"
+    ],
+    "answer": "A cloud",
+    "explanation": "Anas recalled a cloud appearing and spreading overhead.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "rain_two_fridays",
+    "sourceIds": [
+      "passage-1",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "How did the second prayer respond to the changed conditions?",
+    "options": [
+      "It asked everyone to leave the region",
+      "It asked for rain in the surrounding hills and valleys",
+      "It asked for all rivers to dry up",
+      "It requested another week of rain over the town"
+    ],
+    "answer": "It asked for rain in the surrounding hills and valleys",
+    "explanation": "The prayer sought relief for the town while allowing rain elsewhere.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "rain_two_fridays",
+    "sourceIds": [
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "Which conclusion about the two visitors goes beyond what Anas confirmed?",
+    "options": [
+      "They were definitely the same person",
+      "Both requests concerned the weather",
+      "The requests were made on different Fridays",
+      "The narrator was asked about their identity"
+    ],
+    "answer": "They were definitely the same person",
+    "explanation": "Anas explicitly acknowledged that he did not know whether it was the same man.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "rain_two_fridays",
+    "sourceIds": [
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  }
+]
