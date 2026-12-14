@@ -746,5 +746,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 4,
     "bankId": "messengers_common_call"
+  },
+  {
+    "id": "saba_gardens",
+    "title": "Sabaʾ and the Two Gardens",
+    "subtitle": "Gardens and well-spaced towns",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 4,
+    "bankId": "saba_gardens"
   }
 ];

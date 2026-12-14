@@ -1,0 +1,66 @@
+{
+  "id": "saba_gardens",
+  "title": "Sabaʾ and the Two Gardens",
+  "subtitle": "Gardens and well-spaced towns",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "saba_gardens",
+  "status": "draft",
+  "editorialNote": "This account is from Sūrah Sabaʾ. The meeting of Sulaymān with the queen is a separate episode in Sūrah al-Naml.",
+  "summary": "The Qur’an describes two blessings enjoyed by the people of Sabaʾ. Their gardens supplied food, and the towns on their route made journeys easy.",
+  "sections": [
+    {
+      "heading": "A change in the gardens",
+      "certainty": "quran",
+      "label": "Qur’an 34:15–17",
+      "paragraphs": [
+        "Gardens lay to the right and left. The people were called to enjoy their Lord’s provision and give thanks. After they turned away, a flood changed the gardens. Bitter fruit, tamarisks and a few lote trees replaced the earlier abundance."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A journey in stages",
+      "certainty": "quran",
+      "label": "Qur’an 34:18–19",
+      "paragraphs": [
+        "Visible towns and well-spaced stops allowed safe travel by day or night. The people asked for the distances to be made longer. The passage describes their dispersal and points to lessons for those who are patient and grateful."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Gardens grew on both sides.",
+    "A flood changed the produce.",
+    "The journey between towns had been made easy."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "34:15–17",
+      "usage": "A change in the gardens"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "34:18–19",
+      "usage": "A journey in stages"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 160–162 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
