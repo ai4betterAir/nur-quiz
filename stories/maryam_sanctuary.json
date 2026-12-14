@@ -1,0 +1,65 @@
+{
+  "id": "maryam_sanctuary",
+  "title": "Maryam in the Sanctuary",
+  "subtitle": "A question about unexpected provision",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "maryam_sanctuary",
+  "status": "draft",
+  "editorialNote": "The section headings give the verse references. For the corresponding pages in Ibn Kathīr, Life and Times of the Messengers (A4), see the sources below.",
+  "summary": "A mother’s dedication, a guardian’s care and an unexpected answer frame the early story of Maryam.",
+  "sections": [
+    {
+      "heading": "A child entrusted to care",
+      "certainty": "quran",
+      "label": "Qur’an 3:35–37, 44",
+      "paragraphs": [
+        "The wife of ʿImrān dedicated the child she carried to Allah’s service. She named her daughter Maryam and sought protection for her and her descendants. The choice of a guardian involved casting lots with pens. Zakariyyā took care of her."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An answer that inspired prayer",
+      "certainty": "quran",
+      "label": "Qur’an 3:37–38, 42–43",
+      "paragraphs": [
+        "Zakariyyā kept finding Maryam supplied with provisions in her sanctuary. She said they were from Allah, who gives without measure. Zakariyyā then asked Allah for a good child. The angels called Maryam to devotion and worship."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Zakariyyā became Maryam’s guardian.",
+    "Maryam attributed her provision to Allah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "3:35–37, 44",
+      "usage": "A child entrusted to care"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "3:37–38, 42–43",
+      "usage": "An answer that inspired prayer"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 95–97 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

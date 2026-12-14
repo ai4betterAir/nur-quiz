@@ -593,5 +593,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 6,
     "bankId": "zakariyya_yahya"
+  },
+  {
+    "id": "maryam_sanctuary",
+    "title": "Maryam in the Sanctuary",
+    "subtitle": "A question about unexpected provision",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "maryam_sanctuary"
   }
 ];
