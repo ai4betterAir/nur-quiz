@@ -1,0 +1,65 @@
+{
+  "id": "musa_pilgrimage",
+  "title": "Two Reports About Mūsā",
+  "subtitle": "A traveller’s call and a final request",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "musa_pilgrimage",
+  "status": "draft",
+  "editorialNote": "These accounts are attributed to the narrators identified in the book. They are presented as hadith reports, without a claim to have located a grave.",
+  "summary": "Two narrations recall Mūsā at different moments. One evokes a pilgrim’s voice on a mountain path. The other describes a choice about the end of his life.",
+  "sections": [
+    {
+      "heading": "A voice in the valley",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "Passing the valley of al-Azraq, the Prophet Muḥammad asked its name. He described Mūsā descending a mountain path and calling out to Allah in the words of a pilgrim answering His call."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question about time",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "In this report Mūsā was offered extra years. He asked what would follow them. When told that death would still follow, he chose not to delay and asked Allah to let him be close to the Holy Land."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The first report places Mūsā on a mountain track.",
+    "The second records his wish to be close to the Holy Land."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Report cited by Ibn Kathīr",
+      "locator": "Aḥmad, from Ibn ʿAbbās, cited on p. 136",
+      "usage": "A voice in the valley"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Report cited by Ibn Kathīr",
+      "locator": "Al-Bukhārī, from Abū Hurayrah, cited on p. 137",
+      "usage": "A question about time"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 136–139 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}

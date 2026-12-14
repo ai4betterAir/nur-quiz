@@ -386,5 +386,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "qarun_wealth"
+  },
+  {
+    "id": "musa_pilgrimage",
+    "title": "Two Reports About Mūsā",
+    "subtitle": "A traveller’s call and a final request",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 4,
+    "bankId": "musa_pilgrimage"
   }
 ];
