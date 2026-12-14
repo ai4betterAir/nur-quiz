@@ -1,0 +1,66 @@
+{
+  "id": "zamzam_rediscovered",
+  "title": "Zamzam and the Family of ʿAbd al-Muṭṭalib",
+  "subtitle": "A well reopened for pilgrims",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "zamzam_rediscovered",
+  "status": "draft",
+  "editorialNote": "These are historical reports attributed to Ibn Isḥāq. The rediscovery of the well should be distinguished from the earlier account of Hājar and Ismāʿīl.",
+  "summary": "The final pages of the volume look back at the family of the Prophet Muḥammad. They relate the rediscovery of Zamzam and the marriage of his parents.",
+  "sections": [
+    {
+      "heading": "Water for pilgrims",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "ʿAbd al-Muṭṭalib reported receiving directions in his sleep about a well that would supply pilgrims. Accompanied by his son al-Ḥārith, he dug at the indicated place and found what had been hidden."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two families",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The closing account describes ʿAbd al-Muṭṭalib accompanying another son, ʿAbdullāh, to Wahb of Banū Zuhrah. It records the marriage of ʿAbdullāh and Āminah bint Wahb, the parents of the Prophet Muḥammad."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The rediscovery took place long after the story of Hājar.",
+    "Al-Ḥārith accompanied his father.",
+    "The family account names ʿAbdullāh and Āminah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Ibn Isḥāq, account of the re-excavation of Zamzam, A4 p. 189",
+      "usage": "Water for pilgrims"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Ibn Isḥāq, marriage account, A4 p. 190",
+      "usage": "Two families"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 189–190 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

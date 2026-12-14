@@ -755,5 +755,14 @@ const STORIES = [
     "topicId": "islam_history",
     "questionCount": 4,
     "bankId": "saba_gardens"
+  },
+  {
+    "id": "zamzam_rediscovered",
+    "title": "Zamzam and the Family of ʿAbd al-Muṭṭalib",
+    "subtitle": "A well reopened for pilgrims",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 5,
+    "bankId": "zamzam_rediscovered"
   }
 ];
