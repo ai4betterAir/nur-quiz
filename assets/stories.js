@@ -296,5 +296,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "musa_patience"
+  },
+  {
+    "id": "musa_signs_egypt",
+    "title": "Warnings in Egypt and a Broken Promise",
+    "subtitle": "Who received the credit when the harvest was good?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 8,
+    "bankId": "musa_signs_egypt"
   }
 ];

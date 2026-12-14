@@ -1,0 +1,66 @@
+{
+  "id": "musa_signs_egypt",
+  "title": "Warnings in Egypt and a Broken Promise",
+  "subtitle": "Who received the credit when the harvest was good?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "musa_signs_egypt",
+  "status": "draft",
+  "editorialNote": "The references under each heading identify the passages retold here. The questions follow those passages in the 427-page edition of Life and Times of the Messengers.",
+  "summary": "When harvests failed, Pharaoh’s people blamed Mūsā and his followers. When relief came, they went back on the promise they had made to him.",
+  "sections": [
+    {
+      "heading": "Two ways of explaining a harvest",
+      "certainty": "quran",
+      "label": "Qur’an 7:130–132",
+      "paragraphs": [
+        "Years of drought and a shortage of fruit were meant to make the people take heed. They claimed good times as their due but blamed misfortune on Mūsā and those with him. They even declared in advance that no sign would change their minds."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A promise made in distress",
+      "certainty": "quran",
+      "label": "Qur’an 7:133–136",
+      "paragraphs": [
+        "The signs included a flood, locusts, lice, frogs and blood. The people asked Mūsā to call on his Lord. If the distress ended, they said, they would believe him and let the Children of Israel go with him. Relief came for a time, and they broke their word."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A poor harvest was a warning to reflect.",
+    "The people asked Mūsā to pray for them.",
+    "Their promises did not survive the return of comfort."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:130–132",
+      "usage": "Two ways of explaining a harvest"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:133–136",
+      "usage": "A promise made in distress"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 70–72 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}
