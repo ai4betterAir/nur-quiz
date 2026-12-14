@@ -2,7 +2,7 @@
 const root=document.getElementById("story-content");
 const node=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el};
 const storyId=new URLSearchParams(location.search).get("id")||"year_of_elephant";
-function sourceLine(source){const wrap=node("article","story-source"),title=node("h3"),kind=node("span","source-kind",source.kind),name=source.url?node("a","",source.title):node("span","",source.title);if(source.url){name.href=source.url;name.target="_blank";name.rel="noopener noreferrer"}title.append(kind,name);wrap.append(title,node("small","",source.locator),node("p","",source.usage));if(source.file)wrap.append(node("small","","Local library file: "+source.file));return wrap}
+function sourceLine(source){const wrap=node("article","story-source"),title=node("h3"),kind=node("span","source-kind",source.kind),name=source.url?node("a","",source.title):node("span","",source.title);if(source.url){name.href=source.url;name.target="_blank";name.rel="noopener noreferrer"}title.append(kind,name);wrap.append(title,node("small","",source.locator),node("p","",source.usage));if(source.file)wrap.append(node("small","","Source file · "+source.file.split("/").pop()));return wrap}
 async function load(){if(!/^[a-z0-9_]+$/.test(storyId))throw Error("Choose a valid story.");const response=await fetch("stories/"+storyId+".json");if(!response.ok)throw Error("This story is not available.");const story=await response.json();
 const entry=STORIES.find(item=>item.id===story.id);
 if(!entry)throw Error("The quiz for this story is unavailable.");

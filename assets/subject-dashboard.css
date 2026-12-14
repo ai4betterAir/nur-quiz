@@ -13,3 +13,6 @@
 .story-list a:hover, .story-list a:focus-visible { background:#e3f3e9; text-decoration:underline; }
 .story-list a:focus-visible { outline-offset:-3px; }
 .story-list small { white-space:nowrap; color:#456455; }
+
+.islam-dashboard .gk-grid:has(.story-list[open]) { align-items:start; }
+.islam-dashboard .story-list li[hidden] { display:none; }
