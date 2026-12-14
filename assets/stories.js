@@ -359,5 +359,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 6,
     "bankId": "musa_calf"
+  },
+  {
+    "id": "musa_cow",
+    "title": "The Cow and the Questions",
+    "subtitle": "How each request for detail narrowed the choice",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "musa_cow"
   }
 ];

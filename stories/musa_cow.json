@@ -1,0 +1,66 @@
+{
+  "id": "musa_cow",
+  "title": "The Cow and the Questions",
+  "subtitle": "How each request for detail narrowed the choice",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "musa_cow",
+  "status": "draft",
+  "editorialNote": "The passage leaves the precise part of the cow unspecified. The quiz follows 2:67–73 without choosing between later reports.",
+  "summary": "A simple command was followed by questions about age, colour and work. With each reply the description became more specific.",
+  "sections": [
+    {
+      "heading": "Age and colour",
+      "certainty": "quran",
+      "label": "Qur’an 2:67–69",
+      "paragraphs": [
+        "Mūsā told his people that Allah commanded them to sacrifice a cow. They wondered whether he was mocking them. Their first question brought an answer about age. The cow was neither old nor very young. The next reply described a bright yellow that pleased those who saw it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Work and a hidden truth",
+      "certainty": "quran",
+      "label": "Qur’an 2:70–73",
+      "paragraphs": [
+        "The cow had no blemish and had been used for neither ploughing nor watering fields. The people finally carried out the command. The passage then recalls a disputed death and how Allah brought to light what had been hidden. It points to His power to bring the dead to life."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The cow was of middle age and bright yellow.",
+    "It had been used for neither ploughing nor watering crops.",
+    "The closing verses turn to the power of Allah to give life."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:67–69",
+      "usage": "Age and colour"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:70–73",
+      "usage": "Work and a hidden truth"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 119–121 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}
