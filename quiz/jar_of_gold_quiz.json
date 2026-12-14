@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What did the buyer find inside the jar?",
+    "options": [
+      "Gold",
+      "Rice",
+      "Water",
+      "Seeds"
+    ],
+    "answer": "Gold",
+    "explanation": "The report describes an earthenware jar filled with gold.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "jar_of_gold",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the buyer offer the gold to the seller?",
+    "options": [
+      "He was unable to open the jar",
+      "He had promised the gold to a neighbour",
+      "He wanted to cancel the purchase",
+      "He believed he had paid for the land alone"
+    ],
+    "answer": "He believed he had paid for the land alone",
+    "explanation": "The buyer distinguished between buying the land and buying buried treasure.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "jar_of_gold",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the person hearing the dispute first ask about?",
+    "options": [
+      "Where the nearest market was",
+      "How old the land was",
+      "Whether the two had children",
+      "How much the jar weighed"
+    ],
+    "answer": "Whether the two had children",
+    "explanation": "He looked for a solution involving both families.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "jar_of_gold",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the proposed solution set aside the remaining gold for?",
+    "options": [
+      "A larger jar",
+      "Charity",
+      "A second purchase",
+      "A reward for the judge"
+    ],
+    "answer": "Charity",
+    "explanation": "The proposal included support for the couple and charity with what remained.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "jar_of_gold",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "id": "jar_of_gold",
+  "title": "The Jar of Gold",
+  "subtitle": "A dispute in which both people wanted to give something away",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "jar_of_gold",
+  "status": "draft",
+  "editorialNote": "The account illustrates honesty in a particular dispute. The proposed settlement belongs to this narration and is not a general ruling about found property.",
+  "summary": "A buyer discovered a jar of gold on land he had bought. He and the seller disagreed about who should keep it. Each thought the other had the stronger claim.",
+  "sections": [
+    {
+      "heading": "Two honest claims",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The buyer found an earthenware jar full of gold. He told the seller he had bought the land alone. The seller replied that the sale included everything in the land."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A solution involving both families",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The two brought the matter to another man. He asked whether they had children. Hearing of a son and a daughter, he proposed a marriage, provision for the couple and charity with the remainder."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The buyer distinguished the land from the buried gold.",
+    "The seller thought he had sold everything together.",
+    "The proposed solution included charity."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Al-Bukhārī, from Abū Hurayrah, account of the land sale",
+      "usage": "Two honest claims"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Al-Bukhārī, from Abū Hurayrah, conclusion of the land sale account",
+      "usage": "A solution involving both families"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 148 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -719,5 +719,14 @@ const STORIES = [
     "topicId": "islam_hadith",
     "questionCount": 5,
     "bankId": "loan_thousand_dinars"
+  },
+  {
+    "id": "jar_of_gold",
+    "title": "The Jar of Gold",
+    "subtitle": "A dispute in which both people wanted to give something away",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 4,
+    "bankId": "jar_of_gold"
   }
 ];
