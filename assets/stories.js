@@ -791,5 +791,14 @@ const STORIES = [
     "topicId": "islam_worship",
     "questionCount": 4,
     "bankId": "fasting_meals"
+  },
+  {
+    "id": "merchant_questions",
+    "title": "A Merchant Answers Questions About the Prophet",
+    "subtitle": "The conversation of Abū Sufyān and the emperor",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 4,
+    "bankId": "merchant_questions"
   }
 ];

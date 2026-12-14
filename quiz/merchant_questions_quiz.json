@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Why was Abū Sufyān in al-Shām in this account?",
+    "options": [
+      "He was on a trading journey",
+      "He was looking for a missing animal",
+      "He was building a mosque",
+      "He was collecting a family inheritance"
+    ],
+    "answer": "He was on a trading journey",
+    "explanation": "Abū Sufyān describes himself and his companions as merchants.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "merchant_questions",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the emperor first ask to establish about the visiting merchants?",
+    "options": [
+      "Which man owned the largest shop",
+      "Who had travelled the farthest",
+      "Which man was the oldest",
+      "Who was most closely related to the Prophet"
+    ],
+    "answer": "Who was most closely related to the Prophet",
+    "explanation": "Abū Sufyān stepped forward as the nearest relative in the group.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "merchant_questions",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What reason did Abū Sufyān give for answering truthfully?",
+    "options": [
+      "He was reading answers from a letter",
+      "He was speaking without any witnesses",
+      "He did not want his companions to call him a liar",
+      "He had been promised a bag of gold"
+    ],
+    "answer": "He did not want his companions to call him a liar",
+    "explanation": "His own explanation highlights his concern for his reputation.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "merchant_questions",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which question concerned the Prophet’s conduct before his mission?",
+    "options": [
+      "What goods were for sale in Syria?",
+      "Had he previously been accused of lying?",
+      "How many merchants were on the journey?",
+      "Who could translate the conversation?"
+    ],
+    "answer": "Had he previously been accused of lying?",
+    "explanation": "The inquiry about earlier accusations concerned his record of truthfulness.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "merchant_questions",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

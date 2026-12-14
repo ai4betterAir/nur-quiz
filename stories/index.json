@@ -878,5 +878,15 @@
     "quizBank": "fasting_meals",
     "questionCount": 4,
     "status": "draft"
+  },
+  {
+    "id": "merchant_questions",
+    "title": "A Merchant Answers Questions About the Prophet",
+    "subtitle": "The conversation of Abū Sufyān and the emperor",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "merchant_questions",
+    "questionCount": 4,
+    "status": "draft"
   }
 ]

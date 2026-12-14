@@ -1,0 +1,66 @@
+{
+  "id": "merchant_questions",
+  "title": "A Merchant Answers Questions About the Prophet",
+  "subtitle": "The conversation of Abū Sufyān and the emperor",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "merchant_questions",
+  "status": "draft",
+  "editorialNote": "This is the conversation as narrated by Abū Sufyān through Ibn ʿAbbās. The questions test the account as presented in the chapter on letters.",
+  "summary": "A trading journey took Abū Sufyān to Syria. In the report collected by Ibn Kathīr, the Roman emperor sought information from the visiting group about the Prophet’s reputation.",
+  "sections": [
+    {
+      "heading": "A journey after the treaty",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "After the treaty of Ḥudaybiyyah, Abū Sufyān travelled with merchants from Quraysh to the region of al-Shām. The emperor wanted to hear from someone familiar with the Prophet. Through a translator he asked which visitor was most closely related to him."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The value of a reputation",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The emperor asked the others to correct any false statement. Abū Sufyān explained that he did not want his companions to remember him as a liar. Asked whether the Prophet had been accused of lying before his mission, he replied that he had not."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The travellers were merchants.",
+    "The conversation used an interpreter.",
+    "The emperor asked about the Prophet’s earlier reputation."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Abū Sufyān’s account through Ibn ʿAbbās, PDF pp. 21–22",
+      "usage": "A journey after the treaty"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Abū Sufyān’s answers, PDF p. 22",
+      "usage": "The value of a reputation"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 21–23 (394-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
