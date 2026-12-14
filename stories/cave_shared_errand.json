@@ -1,0 +1,66 @@
+{
+  "id": "cave_shared_errand",
+  "title": "One Errand for a Whole Group",
+  "subtitle": "How the companions of the cave shared responsibility",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "cave_shared_errand",
+  "status": "draft",
+  "editorialNote": "These are al-Saʿdī’s reflections on Sūrah al-Kahf. The class picnic is a present-day example.",
+  "summary": "Al-Saʿdī draws practical lessons from a short exchange among the sleepers. When the group needed food, they agreed that one person could act on behalf of the rest.",
+  "sections": [
+    {
+      "heading": "An answer with a limit",
+      "certainty": "quran",
+      "label": "Qur’an 18:19",
+      "paragraphs": [
+        "The young people differed about how long they had slept. They acknowledged that their Lord knew best. They then turned to a need they could address together and chose someone to obtain food for the group."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Applying the lesson",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "The author points out that a group can appoint a representative to make a purchase. He also draws attention to choosing suitable food without wasting it. For a class picnic, one person could buy the agreed supplies after checking how many people are coming."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "They recognised the limits of their knowledge.",
+    "One person could represent the group.",
+    "Choosing suitable food can go together with avoiding waste."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:19",
+      "usage": "An answer with a limit"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Study of al-Saʿdī’s fourth, fifth and sixth benefits, PDF p. 161",
+      "usage": "Applying the lesson"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 160–161 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -818,5 +818,14 @@ const STORIES = [
     "topicId": "islam_hadith",
     "questionCount": 4,
     "bankId": "zamzam_drinking_reports"
+  },
+  {
+    "id": "cave_shared_errand",
+    "title": "One Errand for a Whole Group",
+    "subtitle": "How the companions of the cave shared responsibility",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 4,
+    "bankId": "cave_shared_errand"
   }
 ];
