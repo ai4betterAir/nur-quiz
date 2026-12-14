@@ -566,5 +566,14 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 4,
     "bankId": "angels_prayer_record"
+  },
+  {
+    "id": "jinn_listen",
+    "title": "The Jinn Who Listened",
+    "subtitle": "A group describes what it heard",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 4,
+    "bankId": "jinn_listen"
   }
 ];
