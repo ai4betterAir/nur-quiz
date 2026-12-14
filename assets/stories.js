@@ -638,5 +638,14 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 5,
     "bankId": "dhul_qarnayn"
+  },
+  {
+    "id": "companions_cave",
+    "title": "The Young People of the Cave",
+    "subtitle": "A silver coin and a question about time",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 6,
+    "bankId": "companions_cave"
   }
 ];

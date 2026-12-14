@@ -1,0 +1,66 @@
+{
+  "id": "companions_cave",
+  "title": "The Young People of the Cave",
+  "subtitle": "A silver coin and a question about time",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "companions_cave",
+  "status": "draft",
+  "editorialNote": "Sūrah al-Kahf records several guesses about the group’s size. The lesson does not turn a disputed count or a proposed cave location into a quiz answer.",
+  "summary": "A group of young believers withdrew to a cave. When they woke, they were hungry. The errand to find food would reveal how much time had passed.",
+  "sections": [
+    {
+      "heading": "Shelter in the cave",
+      "certainty": "quran",
+      "label": "Qur’an 18:9–18",
+      "paragraphs": [
+        "The young people sought their Lord’s mercy and guidance. Allah increased them in guidance and they slept for many years. They were turned to the right and left. Their dog lay with its front legs outstretched at the entrance."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An errand for food",
+      "certainty": "quran",
+      "label": "Qur’an 18:19–26",
+      "paragraphs": [
+        "After waking, one of them was sent into town with silver money to choose good food and avoid drawing attention. Their discovery became a sign concerning resurrection. The passage records differing guesses about their number and directs the reader to Allah’s knowledge."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The young people asked for mercy and guidance.",
+    "A companion took silver money to buy food.",
+    "The passage discourages speculation over their number."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:9–18",
+      "usage": "Shelter in the cave"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:19–26",
+      "usage": "An errand for food"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 130–134 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
