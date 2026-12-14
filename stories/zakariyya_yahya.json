@@ -1,0 +1,66 @@
+{
+  "id": "zakariyya_yahya",
+  "title": "Zakariyyā’s Quiet Prayer and the Gift of Yaḥyā",
+  "subtitle": "A private request and a child given wisdom",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "zakariyya_yahya",
+  "status": "draft",
+  "editorialNote": "The section headings give the verse references. For the corresponding pages in Ibn Kathīr, Life and Times of the Messengers (A4), see the sources below.",
+  "summary": "Zakariyyā was elderly when he asked Allah for a righteous child. The reply gave him both good news and a name. The account goes on to describe the child’s character.",
+  "sections": [
+    {
+      "heading": "A prayer in private",
+      "certainty": "quran",
+      "label": "Qur’an 19:2–11, 3:38–41",
+      "paragraphs": [
+        "Zakariyyā called on his Lord quietly. His bones had grown weak and his hair grey. The angels announced Yaḥyā while he stood in prayer. As a sign he could not speak to people for a short period despite being healthy. He signalled to his people to glorify Allah morning and evening."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A child entrusted with wisdom",
+      "certainty": "quran",
+      "label": "Qur’an 19:12–15",
+      "paragraphs": [
+        "Yaḥyā was told to hold firmly to the Scripture. Allah gave him wisdom while he was still a child. He was compassionate, pure and dutiful to his parents, free from arrogance and rebellion."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Zakariyyā prayed privately.",
+    "Yaḥyā received wisdom as a child.",
+    "He was gentle and dutiful to his parents."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:2–11, 3:38–41",
+      "usage": "A prayer in private"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:12–15",
+      "usage": "A child entrusted with wisdom"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 90–93 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

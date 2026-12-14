@@ -584,5 +584,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "ibrahim_migration_birds"
+  },
+  {
+    "id": "zakariyya_yahya",
+    "title": "Zakariyyā’s Quiet Prayer and the Gift of Yaḥyā",
+    "subtitle": "A private request and a child given wisdom",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "zakariyya_yahya"
   }
 ];
