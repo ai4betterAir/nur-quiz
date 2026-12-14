@@ -1,0 +1,66 @@
+{
+  "id": "building_madinah_mosque",
+  "title": "Building the Mosque in Madinah",
+  "subtitle": "What Anas remembered about a shared task",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "building_madinah_mosque",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr records different reports about the length of the stay and payment for the land. The questions focus on the account of Anas without resolving those differences.",
+  "summary": "Anas ibn Mālik recalled the Prophet’s arrival, the courtyard where he stopped and the work of building a mosque. The report remembers ordinary materials and the people who carried them.",
+  "sections": [
+    {
+      "heading": "Arrival in Madinah",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "Anas described the Prophet riding with Abū Bakr. Members of Banū al-Najjār accompanied them until they reached the courtyard of Abū Ayyūb. The Prophet later spoke with their leaders about the site for a mosque."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Working side by side",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The builders used date palms on the side facing the direction of prayer and stones for the doorposts. They carried stones together. The Prophet joined the work and prayed for the Helpers and the Emigrants."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The procession reached the home of Abū Ayyūb.",
+    "Palm trunks and stone were used in the mosque.",
+    "The Prophet worked with the community."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Al-Bukhārī, from Anas ibn Mālik, printed p. 200",
+      "usage": "Arrival in Madinah"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Anas ibn Mālik, mosque construction account, printed pp. 200–201",
+      "usage": "Working side by side"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 224–225 (416-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

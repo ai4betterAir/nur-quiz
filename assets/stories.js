@@ -764,5 +764,14 @@ const STORIES = [
     "topicId": "islam_seerah",
     "questionCount": 5,
     "bankId": "zamzam_rediscovered"
+  },
+  {
+    "id": "building_madinah_mosque",
+    "title": "Building the Mosque in Madinah",
+    "subtitle": "What Anas remembered about a shared task",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "questionCount": 4,
+    "bankId": "building_madinah_mosque"
   }
 ];
