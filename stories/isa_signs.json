@@ -1,0 +1,66 @@
+{
+  "id": "isa_signs",
+  "title": "ʿĪsā and His Message",
+  "subtitle": "Signs, scripture and the source of power",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "isa_signs",
+  "status": "draft",
+  "editorialNote": "The quiz follows the Islamic account in Qur’an 3:48–51, 4:157–158 and 5:46. The readings appear on A4 pages 97, 118 and 120.",
+  "summary": "The Qur’an describes ʿĪsā as a messenger to the Children of Israel. The signs he brought point to Allah, whose permission he repeatedly acknowledged.",
+  "sections": [
+    {
+      "heading": "Signs for the Children of Israel",
+      "certainty": "quran",
+      "label": "Qur’an 3:48–51",
+      "paragraphs": [
+        "ʿĪsā described shaping a bird from clay and breathing into it. By Allah’s permission it became a living bird. He also described healing and telling people what they ate and kept in their homes. He called them to worship Allah, his Lord and theirs."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Guidance and light",
+      "certainty": "quran",
+      "label": "Qur’an 5:46, 4:157–158",
+      "paragraphs": [
+        "ʿĪsā confirmed the Torah that preceded him. Allah gave him the Injīl, described as guidance and light. Sūrah al-Nisāʾ rejects the claim that he was killed and says Allah raised him to Himself."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The signs occurred by Allah’s permission.",
+    "The Injīl is described as guidance and light.",
+    "The Qur’an describes Allah raising ʿĪsā."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "3:48–51",
+      "usage": "Signs for the Children of Israel"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "5:46, 4:157–158",
+      "usage": "Guidance and light"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 97–120 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

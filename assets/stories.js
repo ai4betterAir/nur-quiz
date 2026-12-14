@@ -611,5 +611,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "maryam_palm"
+  },
+  {
+    "id": "isa_signs",
+    "title": "ʿĪsā and His Message",
+    "subtitle": "Signs, scripture and the source of power",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "isa_signs"
   }
 ];
