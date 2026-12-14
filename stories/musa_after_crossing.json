@@ -1,0 +1,66 @@
+{
+  "id": "musa_after_crossing",
+  "title": "After the Crossing",
+  "subtitle": "What the people saw on the far shore",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "musa_after_crossing",
+  "status": "draft",
+  "editorialNote": "The two men in 5:23 are unnamed in the verse. Their traditional names are outside this quiz.",
+  "summary": "The people had escaped Pharaoh. On the far shore they met a community devoted to idols. Later, the prospect of entering a land with powerful inhabitants brought a new test.",
+  "sections": [
+    {
+      "heading": "An unexpected request",
+      "certainty": "quran",
+      "label": "Qur’an 7:138–141",
+      "paragraphs": [
+        "After crossing the sea, some asked Mūsā to make them a god like the idols they had seen. Mūsā challenged their request and reminded them that Allah had favoured them and rescued them from Pharaoh."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An invitation refused",
+      "certainty": "quran",
+      "label": "Qur’an 5:20–26",
+      "paragraphs": [
+        "The people feared the powerful inhabitants of the Holy Land. Two men urged them to enter through the gate and put their trust in Allah. The people refused, and the land was barred to them for forty years as they wandered."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Mūsā reminded the people of their rescue.",
+    "Two men urged the people to trust Allah.",
+    "The period of wandering lasted forty years."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:138–141",
+      "usage": "An unexpected request"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "5:20–26",
+      "usage": "An invitation refused"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 87–94 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}

@@ -323,5 +323,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 8,
     "bankId": "musa_night_departure"
+  },
+  {
+    "id": "musa_after_crossing",
+    "title": "After the Crossing",
+    "subtitle": "What the people saw on the far shore",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "musa_after_crossing"
   }
 ];
