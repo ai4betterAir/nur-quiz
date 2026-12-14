@@ -1,0 +1,66 @@
+{
+  "id": "early_yemen",
+  "title": "A Camel at the Gate",
+  "subtitle": "The visitors who came with a question about beginnings",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "early_yemen",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 47–50 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "ʿImrān ibn Ḥuṣayn remembered tying his she-camel at the gate. Inside, two groups of visitors heard an offer of good news. What they said next took the conversation back to the beginning of creation.",
+  "sections": [
+    {
+      "heading": "What brought the visitors?",
+      "certainty": "tradition",
+      "label": "Reported account · Al–Bukhārī via ʿImrān ibn Ḥuṣayn · PDF p. 47",
+      "paragraphs": [
+        "The Prophet ﷺ offered good news to a group from Banū Tamīm. They asked for something to be given to them. Then visitors from Yemen came in. They accepted the good news and explained what they had travelled to ask about. How had creation begun?",
+        "In the answer they heard about the Throne over water, a record in the Book and the creation of the heavens and the earth. ʿImrān’s memory of an ordinary arrival leads into a remarkable question."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What was written?",
+      "certainty": "tradition",
+      "label": "Reported account · Al–Bukhārī via Abū Hurayrah · PDF p. 50",
+      "paragraphs": [
+        "A few pages later Ibn Kathīr brings another report about writing. This time Abū Hurayrah transmits a saying about Allah’s mercy prevailing over His anger. The two reports share an image of a record. Only the second gives this particular message about mercy."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The two groups responded to the offer in different ways.",
+    "A shared detail can connect two accounts while each has its own message."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al–Bukhārī via ʿImrān ibn Ḥuṣayn · PDF p. 47",
+      "usage": "What brought the visitors?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al–Bukhārī via Abū Hurayrah · PDF p. 50",
+      "usage": "What was written?"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 47–50 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "early_circle",
+  "title": "The Visitor Who Came for Something Else",
+  "subtitle": "An unexpected guest in a gathering of remembrance",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "early_circle",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 99–100 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Someone sat among people remembering Allah but had come for quite a different reason. When the gathering received good news, an angel raised the question of that one visitor.",
+  "sections": [
+    {
+      "heading": "Who was sitting with them?",
+      "certainty": "tradition",
+      "label": "Reported account · Report collected by Aḥmad about remembrance · PDF pp. 99–100",
+      "paragraphs": [
+        "The report describes angels travelling in search of people who remember Allah. When they find such a gathering they call to one another. The people praise Allah, ask for Paradise and seek protection from the Fire.",
+        "Allah tells the angels that He has forgiven the people. One angel mentions the person who came on another errand. The answer includes that person in the forgiveness granted to the gathering. What seemed like an incidental visit became part of the good news."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A circle of learners",
+      "certainty": "tradition",
+      "label": "Reported account · Report from Abū Hurayrah on studying together · PDF p. 100",
+      "paragraphs": [
+        "In the next account, people meet in a mosque to recite the Qur’an and study it together. Tranquillity descends, mercy covers them and the angels surround them. Think of the people sitting beside you the next time you open a book to learn together."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The exchange singles out a visitor who could easily have been overlooked.",
+    "The second account brings remembrance into a shared study session."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Report collected by Aḥmad about remembrance · PDF pp. 99–100",
+      "usage": "Who was sitting with them?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Report from Abū Hurayrah on studying together · PDF p. 100",
+      "usage": "A circle of learners"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 99–100 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

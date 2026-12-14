@@ -1,0 +1,97 @@
+[
+  {
+    "question": "Who cared for the young Ibn Kathīr after his father died?",
+    "options": [
+      "A neighbour in Makkah",
+      "His brother",
+      "A cousin in Egypt",
+      "His grandfather"
+    ],
+    "answer": "His brother",
+    "explanation": "The biography names his brother ʿAbd al-Wahhāb as his carer and teacher.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_author",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "In which city did Ibn Kathīr continue his education after leaving Mijdal?",
+    "options": [
+      "Cairo",
+      "Baghdad",
+      "Madinah",
+      "Damascus"
+    ],
+    "answer": "Damascus",
+    "explanation": "The biography describes his move to Damascus as a child.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_author",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which subject did ʿAbd al-Wahhāb introduce to his brother?",
+    "options": [
+      "Medicine",
+      "Astronomy",
+      "Islamic jurisprudence",
+      "Architecture"
+    ],
+    "answer": "Islamic jurisprudence",
+    "explanation": "He taught the foundations of fiqh, the study of Islamic rulings.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_author",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does Ibn Kathīr identify as the foundation for his accounts of earlier times?",
+    "options": [
+      "The Qur’an and sound reports from the Prophet",
+      "The longest version of each story",
+      "The oldest map he could find",
+      "The most familiar local names"
+    ],
+    "answer": "The Qur’an and sound reports from the Prophet",
+    "explanation": "In his preface he explains the weight he gives to the Qur’an and authentic Sunnah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_author",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "An older narrative supplies an extra name that the Qur’an and sound reports neither confirm nor contradict. How could a reader follow Ibn Kathīr’s stated method?",
+    "options": [
+      "Reject the name solely because it is extra",
+      "Introduce the name as part of the Qur’anic verse",
+      "Treat the most detailed version as certain",
+      "Attribute the name to that narrative and leave its accuracy open"
+    ],
+    "answer": "Attribute the name to that narrative and leave its accuracy open",
+    "explanation": "Ibn Kathīr allows some background details to be related without relying on them as proof.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_author",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

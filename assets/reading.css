@@ -63,7 +63,7 @@
 
 .reading-shelf {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
   max-width: 1460px;
   margin: 14px auto 8px;
@@ -80,6 +80,22 @@
 .reading-shelf .book-feature strong { margin-left: 0; grid-column: 2; font-size: .93rem; }
 .reading-shelf .book-feature[href="luqman.html"] { background: linear-gradient(110deg, #153c3c, #136364); }
 .reading-shelf .book-feature[href="shamail.html"] { background: linear-gradient(110deg, #142f4c, #215275); }
+.reading-shelf .book-feature[href="early-days.html"] { background: linear-gradient(110deg, #512e20, #814629); }
+@media (min-width: 1280px) {
+  .reading-shelf { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .reading-shelf .book-feature { grid-template-columns: 32px 1fr; padding: 16px; gap: 6px 12px; align-content: stretch; }
+  .reading-shelf .book-feature svg { width: 32px; align-self: start; }
+  .reading-shelf .book-feature b { font-size: 1.07rem; }
+  .reading-shelf .book-feature strong { align-self: end; }
+}
+.book-views:not([hidden]) { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
+.book-views a { padding: 12px 16px; border: 1px solid #99b9a9; border-radius: 22px; color: #054d3d; background: #fff; font-size: .93rem; font-weight: 700; }
+.book-views a[aria-current] { color: white; background: #075441; border-color: #075441; }
+.book-views a:focus-visible { outline: 3px solid #a57b23; outline-offset: 2px; }
+.book-new { display: inline-block; color: #65460e; background: #ffefbe; padding: 2px 7px; font-size: .76rem; margin-right: 6px; border-radius: 5px; vertical-align: middle; }
+@media (max-width: 395px) {
+  .book-views a { font-size: .85rem; padding-inline: 10px; }
+}
 .reading-shelf a:focus-visible { outline: 3px solid #9f7419; outline-offset: 3px; }
 @media (min-width: 931px) and (max-width: 1500px) {
   .reading-shelf { margin-inline: 25px; }

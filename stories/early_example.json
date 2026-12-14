@@ -1,0 +1,85 @@
+{
+  "id": "early_example",
+  "title": "How One Person Can Be an Ummah",
+  "subtitle": "Leadership, example and gratitude in Ibrāhīm’s life",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_example",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 249–255 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "The word ummah often brings a whole community to mind. Why does a verse use it when speaking about one person? Ibn Kathīr takes his readers back to the choices Ibrāhīm made.",
+  "sections": [
+    {
+      "heading": "What came before leadership?",
+      "certainty": "quran",
+      "label": "Qur’an 2:124 · PDF p. 249",
+      "paragraphs": [
+        "Ibrāhīm was tested with commands from his Lord and fulfilled them. Then came the promise that he would be a leader for people. He asked about his descendants too. The reply made an important distinction. The covenant would not include wrongdoers."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A person others could follow",
+      "certainty": "editorial",
+      "label": "Ibn Kathīr’s commentary · PDF p. 255",
+      "paragraphs": [
+        "In his explanation of al-Naḥl 16:120–121, Ibn Kathīr describes Ibrāhīm as an example, a guide who called others to goodness. This is how he explains ummah in this setting. He also describes gratitude reaching the heart, the tongue and the actions of the body."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Passing a kindness on",
+      "certainty": "editorial",
+      "label": "An example today · PDF p. 255",
+      "paragraphs": [
+        "A child is lent a book for the weekend. She notices the kindness, thanks the owner and takes care to return it with every page intact. A small action has given her words of thanks something visible to go with them."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Fulfilling responsibilities comes before the announcement of leadership.",
+    "One person can guide many through a life others can follow.",
+    "Actions can give weight to spoken thanks."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:124",
+      "usage": "What came before leadership?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF p. 255",
+      "usage": "A person others could follow"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF p. 255",
+      "usage": "Basis for the original example “Passing a kindness on”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 249–255 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

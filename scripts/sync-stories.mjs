@@ -77,11 +77,16 @@ const collections = [
     id: "shamail", title: "The Sublime Beauty of the Prophet", page: "shamail.html",
     source: "518423645-The-Sublime-Beauty-of-the-Prophet.pdf", first: "shamail_pages",
     parts: 10, bookends: false
+  },
+  {
+    id: "early-days", title: "Early Days by Ibn Kathīr", page: "early-days.html",
+    source: "Early Days - Ibn Katheer.pdf", first: "early_editors",
+    parts: 12, bookends: false, newPrefix: "early_"
   }
 ];
 const byId = new Map(stories.map(s => [s.id, s]));
 const bookStats = new Map();
-const readingBooks = collections.map(({ id, title, page, source, first, parts, bookends }) => {
+const readingBooks = collections.map(({ id, title, page, source, first, parts, bookends, newPrefix }) => {
   const file = "stories/" + id + "-book.json";
   const chapters = readJSON(file);
   const order = chapters.flatMap(chapter => chapter.lessons);
@@ -100,8 +105,10 @@ const readingBooks = collections.map(({ id, title, page, source, first, parts, b
     const number = end ? "◆" : String(bookends ? index : index + 1).padStart(2, "0");
     const links = chapter.lessons.map(key => {
       const s = byId.get(key);
-      return '          <li id="' + s.id + '"><a href="story.html?id=' + s.id + '">' +
-        '<span>' + escapeText(s.title) + '</span><small>' + s.questionCount + ' questions →</small></a></li>';
+      const badge = newPrefix && key.startsWith(newPrefix) ? '<span class="book-new">New</span>' : '';
+      return '          <li id="' + s.id + '"' +
+        (badge ? ' data-questions="' + s.questionCount + '"' : '') + '><a href="story.html?id=' + s.id + '">' +
+        '<span>' + badge + escapeText(s.title) + '</span><small>' + s.questionCount + ' questions →</small></a></li>';
     });
     return '        <section class="book-chapter">\n          <h3><span>' + number + '</span>' +
       escapeText(chapter.title) + '</h3>\n          <ul>\n' + links.join("\n") +
@@ -116,7 +123,7 @@ const readingBooks = collections.map(({ id, title, page, source, first, parts, b
     '<span class="book-stats">' + stats + '</span>').replace(
     /<div class="book-contents">[\s\S]*?\n      <\/div>/,
     () => '<div class="book-contents">\n' + contents + '\n      </div>'));
-  return { title, page, chapters };
+  return { title, page, chapters, newPrefix };
 });
 function withBookStats(html) {
   const seen = new Set();

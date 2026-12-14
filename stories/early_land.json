@@ -1,0 +1,65 @@
+{
+  "id": "early_land",
+  "title": "Only a Handspan?",
+  "subtitle": "A small boundary in a much larger chapter",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "early_land",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 50 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "In a chapter about the heavens and the earth, the reader suddenly meets a dispute on a much smaller scale. How much does a narrow piece of land matter?",
+  "sections": [
+    {
+      "heading": "A visitor with a dispute",
+      "certainty": "tradition",
+      "label": "Reported account · Al–Bukhārī via Abū Salamah · PDF p. 50",
+      "paragraphs": [
+        "Abū Salamah had a disagreement with some people over land. He visited ʿĀʾishah and told her what had happened. She urged him to keep clear of the disputed land and recalled a warning from the Prophet ﷺ. Even taking a handspan of someone else’s land unjustly was a serious matter."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A strip beside the garden",
+      "certainty": "editorial",
+      "label": "An example today · PDF p. 50",
+      "paragraphs": [
+        "Two pupils mark out vegetable plots for a school project. One moves the string into the next plot to fit another row of beans. The strip is barely as wide as a hand. The other pupil points to the original marks. Now the first pupil can put the string back and ask if the class wants to share some growing space."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A small area can still involve another person’s rights.",
+    "A fair solution starts by respecting the line the pupils agreed on."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al–Bukhārī via Abū Salamah · PDF p. 50",
+      "usage": "A visitor with a dispute"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF p. 50",
+      "usage": "Basis for the original example “A strip beside the garden”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 50 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

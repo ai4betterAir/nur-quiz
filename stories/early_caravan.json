@@ -1,0 +1,66 @@
+{
+  "id": "early_caravan",
+  "title": "Ask the People Who Travelled with Us",
+  "subtitle": "How the brothers tried to make their account verifiable",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_caravan",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 325–327 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "One brother had to remain in Egypt. The others had to explain what had happened to a father who had already lost Yūsuf. Before anyone set out, the brothers withdrew to talk privately.",
+  "sections": [
+    {
+      "heading": "The eldest stays behind",
+      "certainty": "quran",
+      "label": "Qur’an 12:80–81 · PDF pp. 325–326",
+      "paragraphs": [
+        "When they saw that their appeal would not succeed, the brothers held a private discussion. The eldest reminded them of their promise to their father and of how they had failed him over Yūsuf. He decided to stay in Egypt until his father gave permission or Allah decided the matter.",
+        "The rest had to return. Imagine being asked to tell this story at home knowing that two brothers were now absent from the returning group."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A way to check the news",
+      "certainty": "quran",
+      "label": "Qur’an 12:82 · PDF pp. 326–327",
+      "paragraphs": [
+        "The message for Yaʿqūb included an invitation to check. He could ask the people of the town where his sons had been and the travellers in the caravan with whom they returned. Their father would have voices beyond the family’s own account to consult."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A remembered promise shaped the eldest brother’s decision to stay.",
+    "The brothers pointed to people outside the family who could be asked."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:80–81",
+      "usage": "The eldest stays behind"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:82",
+      "usage": "A way to check the news"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 325–327 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

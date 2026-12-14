@@ -1,0 +1,66 @@
+{
+  "id": "early_editors",
+  "title": "The Words Inside the Brackets",
+  "subtitle": "How editors show where one account ends and another begins",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "early_editors",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 11–13 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Imagine finding two copies of the same story. One has an extra sentence. If you put that sentence into the other copy, how will the next reader know where it came from? The people who prepared this edition faced that problem.",
+  "sections": [
+    {
+      "heading": "Two copies on the desk",
+      "certainty": "editorial",
+      "label": "Edition notes · PDF p. 11",
+      "paragraphs": [
+        "The editors had both handwritten and printed copies to compare. Sometimes a passage was missing from one copy. Sometimes the copies disagreed. The editors looked across them to establish the wording. They were also making a shorter book, so they had to decide which details mattered to the meaning of an event."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A change of voice",
+      "certainty": "editorial",
+      "label": "Edition notes · PDF pp. 12–13",
+      "paragraphs": [
+        "Sometimes the author had woven together two versions of a report. The editors went back to the source, separated the versions and put their own linking words inside brackets. They used a footnote to tell readers where the extra material came from.",
+        "They also shortened many chains of transmission, often keeping the name of the companion or the person who heard the account from that companion. A short line of names in this edition can have a longer history."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Comparing copies and shortening a book are different jobs.",
+    "Brackets identify an editorial addition. A footnote can help trace the source."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF p. 11",
+      "usage": "Two copies on the desk"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF pp. 12–13",
+      "usage": "A change of voice"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 11–13 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

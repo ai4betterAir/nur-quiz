@@ -1,0 +1,66 @@
+{
+  "id": "early_greeting",
+  "title": "The Reply Ādam Listened For",
+  "subtitle": "Two early exchanges about mercy",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_greeting",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 141–143 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "When you greet someone, do you pay as much attention to the reply as to your own words? In the account of Ādam and the angels, listening to the answer was part of the task.",
+  "sections": [
+    {
+      "heading": "An early word of praise",
+      "certainty": "tradition",
+      "label": "Reported account · Account from Anas cited by Ibn Ḥibbān · PDF p. 141",
+      "paragraphs": [
+        "In a report about the beginning of Ādam’s life, Anas relates that Ādam sneezed and praised Allah, the Lord of the worlds. The response he received was a prayer of mercy for him. A little later in the chapter, mercy appears again in an exchange of greetings."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Listen to their answer",
+      "certainty": "tradition",
+      "label": "Reported account · Al–Bukhārī via Abū Hurayrah · PDF p. 143",
+      "paragraphs": [
+        "Allah directed Ādam to go to a group of angels, greet them with peace and listen to what they said in return. This would be a greeting for him and his descendants. Ādam offered peace. In their reply the angels added wa raḥmatullāh, asking that Allah’s mercy be with him too.",
+        "Try telling the story from the listener’s point of view. Ādam already knew how to begin. The part he learned by listening was what the angels would add."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The first account connects an ordinary action with praise and mercy.",
+    "The reply carried the greeting a little further by adding mercy."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Account from Anas cited by Ibn Ḥibbān · PDF p. 141",
+      "usage": "An early word of praise"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al–Bukhārī via Abū Hurayrah · PDF p. 143",
+      "usage": "Listen to their answer"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 141–143 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

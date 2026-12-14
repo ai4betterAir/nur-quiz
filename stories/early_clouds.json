@@ -1,0 +1,66 @@
+{
+  "id": "early_clouds",
+  "title": "A Letter About a Rainbow",
+  "subtitle": "Following a question from one reader to another",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "early_clouds",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 78–79 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "An unexpected letter arrived with three questions. One concerned the band of stars across the sky, another a rainbow and the third a place that had seen the sun for only a short time. Who could answer them?",
+  "sections": [
+    {
+      "heading": "Passing the question on",
+      "certainty": "tradition",
+      "label": "Reported account · Account attributed to Ibn ʿAbbās · PDF p. 78",
+      "paragraphs": [
+        "In the account Ibn Kathīr quotes, Heraclius wrote to Muʿāwiyah. Surprised by the questions, Muʿāwiyah asked who might help. Someone suggested ʿAbdullāh ibn ʿAbbās. Muʿāwiyah folded up the message and sent it on. Ibn ʿAbbās wrote back.",
+        "The author traces the report to Ibn ʿAbbās. We can study how this exchange is reported without treating the replies as a modern explanation of how rainbows form."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Hearing the thunder",
+      "certainty": "tradition",
+      "label": "Reported account · Mālik via Ibn al–Zubayr · PDF p. 79",
+      "paragraphs": [
+        "On the next page the reader meets a different response to the sky. When ʿAbdullāh ibn al-Zubayr heard thunder, he paused his conversation and glorified Allah. His words recalled thunder praising Allah and angels standing in awe of Him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "When a question surprised him, the recipient looked for someone who might know more.",
+    "Two similar names belong to different people and different moments."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Account attributed to Ibn ʿAbbās · PDF p. 78",
+      "usage": "Passing the question on"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Mālik via Ibn al–Zubayr · PDF p. 79",
+      "usage": "Hearing the thunder"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 78–79 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "early_hope",
+  "title": "A Cloud on a Difficult Day",
+  "subtitle": "The hope the Prophet ﷺ held for another generation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "early_hope",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 92–93 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "ʿĀʾishah asked the Prophet about a time of great hardship. His answer took her back to a day when his invitation had been rejected. What he hoped for at the end of that day is what makes the account memorable.",
+  "sections": [
+    {
+      "heading": "Looking up",
+      "certainty": "tradition",
+      "label": "Reported account · Al–Bukhārī via ʿĀʾishah · PDF p. 92",
+      "paragraphs": [
+        "The Prophet described leaving in deep sorrow after his appeal went unanswered. By the time he reached Qarn al-Thaʿālib he noticed something overhead. A cloud was shading him. He looked up and saw Jibrīl, who told him that Allah had heard what the people had said and how they had replied."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different future",
+      "certainty": "tradition",
+      "label": "Reported account · The reply to the Angel of the Mountains · PDF pp. 92–93",
+      "paragraphs": [
+        "The Angel of the Mountains greeted the Prophet and offered to act against those who had rejected him. The Prophet declined. He hoped that among their children there would be people who would worship Allah alone. His answer made room for a future the people around him could not yet see."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The answer to ʿĀʾishah’s question includes both sorrow and reassurance.",
+    "His hope extended to children who had yet to grow up."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al–Bukhārī via ʿĀʾishah · PDF p. 92",
+      "usage": "Looking up"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "The reply to the Angel of the Mountains · PDF pp. 92–93",
+      "usage": "A different future"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 92–93 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

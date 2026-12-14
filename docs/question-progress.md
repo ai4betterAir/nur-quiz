@@ -2,7 +2,7 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **1,184 questions**, including 998 linked to 171 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first three book collections added another 138, 144 and 160 questions respectively. That makes 727 additions in 139 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,314 active questions across the site.
+Islamic Studies now has **1,324 questions**, including 1,138 linked to 199 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The four book releases added 138, 144, 160 and 140 questions respectively. That makes 867 additions in 167 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,454 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -10,13 +10,15 @@ Islamic Studies now has **1,184 questions**, including 998 linked to 171 stories
 
 [Read The Sublime Beauty of the Prophet](https://ai4betterair.github.io/nur-quiz/shamail.html) · [See the 34 lessons and report numbers](shamail-plan.md)
 
+[Read the Early Days additions](https://ai4betterair.github.io/nur-quiz/early-days.html?view=new#contents) · [See all 57 lessons and the source pages](early-days-plan.md)
+
 ## Coverage by book
 
 The archive has 11 Islamic PDFs covering 10 works. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
-| Early Days | 4 | 17 | Additional passages on creation, accounts about Adam, Nūḥ’s counsel and the life of Ibrāhīm. Separate variant reports from the Qur’anic accounts. |
+| Early Days | 32 | 157 | The collection combines 25 original lessons (203 questions), four earlier additions (17) and 28 new lessons (140). The separate 63-question bank still needs passage mapping. [Review the inventory](early-days-plan.md). |
 | Life and Times of the Messengers (A4) | 41 | 205 | Selected gaps include the gathering in 7:155–157, further accounts of Yūshaʿ and Banū Isrāʾīl, Juraij, additional historical reports and the chapters on Arabia before the re-excavation of Zamzam. |
 | The Life of the Prophet Muḥammad, volume II | 2 | 9 | Emigration narratives, the pledges of al-ʿAqabah and the early community in Madinah. Check overlap with the existing Hijrah quiz. |
 | Discourses on Islamic Way of Life, volume I | 3 | 12 | The limits of reason, Rajab and the remaining discussions of conduct and worship. Separate the author’s views from direct citations. |
@@ -26,7 +28,7 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | The Sublime Beauty of the Prophet | 34 | 168 | Includes two earlier quizzes with eight questions. Selected accounts cover 53 of 56 chapters plus the introductory biography and two appendices. Chapters 14–16 are excluded. [Review the source list](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 1 | 4 | Regional geography, historical cities and timelines. Check the scanned map labels and dates against the accompanying text. |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **139** | **727** | |
+| **Total** | **167** | **867** | |
 
 The two *Miracles & Merits* files have different page layouts. The two units cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. Selected Atlas pages were checked. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -34,15 +36,15 @@ The two *Miracles & Merits* files have different page layouts. The two units cit
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 83 | 96 |
-| Hadith | 5 | 99 | 104 |
-| Seerah | 28 | 53 | 81 |
+| Qur’an | 13 | 113 | 126 |
+| Hadith | 5 | 119 | 124 |
+| Seerah | 28 | 58 | 86 |
 | Fiqh (Islamic Rulings) | 5 | 4 | 9 |
-| Islamic History | 21 | 13 | 34 |
-| Prophets in Islam | 375 | 241 | 616 |
-| Worship (Ibadah) | 5 | 42 | 47 |
-| Islamic Manners and Character | 5 | 192 | 197 |
-| **Islamic Studies** | **457** | **727** | **1,184** |
+| Islamic History | 21 | 28 | 49 |
+| Prophets in Islam | 375 | 291 | 666 |
+| Worship (Ibadah) | 5 | 52 | 57 |
+| Islamic Manners and Character | 5 | 202 | 207 |
+| **Islamic Studies** | **457** | **867** | **1,324** |
 
 ## Review still needed
 
@@ -1759,3 +1761,339 @@ Al-Tirmidhī, The Sublime Beauty of the Prophet · PDF pp. 371–389 (389-page e
 3. What does the opening footnote of Appendix II ask readers to look for before accepting a claim of a special distinction?
 4. Which subject appears under the fourth category on PDF page 380?
 5. What misunderstanding does the author hope to prevent by discussing the scope of an account?
+
+### 140. [The Words Inside the Brackets](https://ai4betterair.github.io/nur-quiz/story.html?id=early_editors)
+
+Ibn Kathīr, Early Days · PDF pp. 11–13 (357-page edition)
+
+[Answers and explanations](../quiz/early_editors_quiz.json)
+
+1. What two kinds of copies did the editors of Early Days compare?
+2. What did the editors want to preserve when shortening a story?
+3. How did the editors mark words they supplied to separate two narrations?
+4. Where would a reader look for the source of an addition when two narrations are separated?
+5. Why might the chain printed in this edition have fewer names than the one in an earlier source?
+
+### 141. [A Boy Who Learned from His Brother](https://ai4betterair.github.io/nur-quiz/story.html?id=early_author)
+
+Ibn Kathīr, Early Days · PDF pp. 20–31 (357-page edition)
+
+[Answers and explanations](../quiz/early_author_quiz.json)
+
+1. Who cared for the young Ibn Kathīr after his father died?
+2. In which city did Ibn Kathīr continue his education after leaving Mijdal?
+3. Which subject did ʿAbd al-Wahhāb introduce to his brother?
+4. What does Ibn Kathīr identify as the foundation for his accounts of earlier times?
+5. An older narrative supplies an extra name that the Qur’an and sound reports neither confirm nor contradict. How could a reader follow Ibn Kathīr’s stated method?
+
+### 142. [Who Looks After Creation?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_care)
+
+Ibn Kathīr, Early Days · PDF pp. 34–40 (357-page edition)
+
+[Answers and explanations](../quiz/early_care_quiz.json)
+
+1. Which name is paired with Allah creating all things in the passage from al-Zumar 39:62?
+2. Which idea does the translation of al-Wakīl in this reading bring out?
+3. Which qualities appear immediately before mention of the Owner of the Throne in al-Burūj 85:14–15?
+4. Which two things are mentioned together in the part of Āyat al-Kursī about keeping them safe?
+5. Why does the comparison with a gardener have a limit in this reading of Āyat al-Kursī?
+
+### 143. [A Camel at the Gate](https://ai4betterair.github.io/nur-quiz/story.html?id=early_yemen)
+
+Ibn Kathīr, Early Days · PDF pp. 47–50 (357-page edition)
+
+[Answers and explanations](../quiz/early_yemen_quiz.json)
+
+1. What did ʿImrān tie at the gate before listening to the visitors?
+2. Which visitors explained that they had come to ask about the beginning of creation?
+3. In the answer given to the visitors from Yemen, what was beneath the Throne?
+4. What does the report from Abū Hurayrah about the written record say prevails over anger?
+5. How can you tell that the statement about mercy is a separate report from the visitors’ question?
+
+### 144. [Only a Handspan?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_land)
+
+Ibn Kathīr, Early Days · PDF p. 50 (357-page edition)
+
+[Answers and explanations](../quiz/early_land_quiz.json)
+
+1. Whom did Abū Salamah visit to discuss the disagreement over land?
+2. Why is a handspan mentioned in the warning that ʿĀʾishah recalled?
+3. In the school garden example, what did the pupil move to make room for more beans?
+4. Which choice respects the other pupil’s space while still allowing the class to plant more beans?
+5. Which distinction should a reader make between the handspan report and the school garden?
+
+### 145. [When the Waves Rise](https://ai4betterair.github.io/nur-quiz/story.html?id=early_ships)
+
+Ibn Kathīr, Early Days · PDF pp. 54–55 (357-page edition)
+
+[Answers and explanations](../quiz/early_ships_quiz.json)
+
+1. In the passage about looking for Allah’s bounty at sea, what cuts through the water?
+2. What does al-Baqarah 2:164 invite readers to notice about a ship’s cargo?
+3. What image describes the waves above the travellers in Sūrah Luqmān?
+4. What do the passengers do as the waves tower above them in Luqmān 31:32?
+5. Which two qualities does Luqmān 31:31 associate with recognising the signs in a voyage?
+
+### 146. [One Stream, Different Flavours](https://ai4betterair.github.io/nur-quiz/story.html?id=early_garden)
+
+Ibn Kathīr, Early Days · PDF pp. 65–66 (357-page edition)
+
+[Answers and explanations](../quiz/early_garden_quiz.json)
+
+1. What do the neighbouring gardens in Sūrah al-Raʿd share?
+2. Which trees does the passage describe growing together or separately?
+3. What contrast is a reader invited to notice in al-Raʿd 13:4?
+4. How does the rain in al-Naḥl 16:10 benefit grazing animals?
+5. Which observation best connects the two garden passages on PDF pages 65–66?
+
+### 147. [Look Again](https://ai4betterair.github.io/nur-quiz/story.html?id=early_look)
+
+Ibn Kathīr, Early Days · PDF pp. 67–69 (357-page edition)
+
+[Answers and explanations](../quiz/early_look_quiz.json)
+
+1. What does the opening of Sūrah al-Mulk describe as being tested through life and death?
+2. What does al-Mulk 67:3 invite the observer to look for in the heavens?
+3. What is the observer invited to do after looking at the sky once?
+4. What does ḥasīr describe in Ibn Kathīr’s explanation of al-Mulk 67:4?
+5. How does the ending of the search in al-Mulk 67:4 answer the earlier question about flaws?
+
+### 148. [A Letter About a Rainbow](https://ai4betterair.github.io/nur-quiz/story.html?id=early_clouds)
+
+Ibn Kathīr, Early Days · PDF pp. 78–79 (357-page edition)
+
+[Answers and explanations](../quiz/early_clouds_quiz.json)
+
+1. In the letter account, who received the questions from Heraclius?
+2. What did Muʿāwiyah do when the letter’s questions surprised him?
+3. Whose reply is the endpoint of the chain discussed for the rainbow letter on PDF page 78?
+4. Which sound made Ibn al-Zubayr pause his conversation?
+5. Which pairing keeps the two accounts about the sky in the right order?
+
+### 149. [How Do the Angels Form a Row?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_rows)
+
+Ibn Kathīr, Early Days · PDF pp. 80–85 (357-page edition)
+
+[Answers and explanations](../quiz/early_rows_quiz.json)
+
+1. How does al-Anbiyāʾ describe the angels in the passage about Allah’s command?
+2. What act of worship accompanies standing in rows in al-Ṣāffāt 37:164–166?
+3. Which row did the Prophet describe the angels completing first?
+4. What second detail did the companions hear alongside completing the first row?
+5. What does the companions’ question add to the description in al-Ṣāffāt?
+
+### 150. [A Cloud on a Difficult Day](https://ai4betterair.github.io/nur-quiz/story.html?id=early_hope)
+
+Ibn Kathīr, Early Days · PDF pp. 92–93 (357-page edition)
+
+[Answers and explanations](../quiz/early_hope_quiz.json)
+
+1. Who asked the Prophet about a particularly difficult day in the account of the cloud?
+2. What was giving the Prophet shade when he looked up?
+3. What reassurance did Jibrīl bring after the people rejected the Prophet’s appeal?
+4. Whose future did the Prophet mention in his answer to the Angel of the Mountains?
+5. What change of perspective connects the beginning and end of the cloud account?
+
+### 151. [When the Scrolls Are Folded](https://ai4betterair.github.io/nur-quiz/story.html?id=early_gates)
+
+Ibn Kathīr, Early Days · PDF pp. 98–99 (357-page edition)
+
+[Answers and explanations](../quiz/early_gates_quiz.json)
+
+1. Where did the angels stand to record arrivals for Friday prayer?
+2. In what order were the names written on Friday?
+3. What marked the moment the angels folded their scrolls?
+4. Which two groups gather at Fajr in the report Abū Hurayrah connects to 17:78?
+5. Why does Abū Hurayrah invite listeners to read al-Isrāʾ 17:78 after the account of Fajr?
+
+### 152. [The Visitor Who Came for Something Else](https://ai4betterair.github.io/nur-quiz/story.html?id=early_circle)
+
+Ibn Kathīr, Early Days · PDF pp. 99–100 (357-page edition)
+
+[Answers and explanations](../quiz/early_circle_quiz.json)
+
+1. What were the travelling angels looking for in the account of the unexpected visitor?
+2. Which two requests are described in the gathering the angels found?
+3. Why did one angel mention a particular visitor after the announcement of forgiveness?
+4. What was the outcome for the person who came on a different errand?
+5. Which book were the people reading together in the mosque in the second account?
+
+### 153. [We Thought We Knew](https://ai4betterair.github.io/nur-quiz/story.html?id=early_listeners)
+
+Ibn Kathīr, Early Days · PDF pp. 107–109 (357-page edition)
+
+[Answers and explanations](../quiz/early_listeners_quiz.json)
+
+1. Which assumption did the listeners in al-Jinn 72:5 recall making?
+2. What did the speakers in al-Jinn 72:10 say they did not know?
+3. Which everyday need does Ibn Kathīr say the listeners asked about?
+4. Why would it be misleading to give one certain hometown for the listeners from this page alone?
+5. What future role does the report give to those who hear the call to prayer in the open country?
+
+### 154. [Two Promises at the Collection Box](https://ai4betterair.github.io/nur-quiz/story.html?id=early_refuge)
+
+Ibn Kathīr, Early Days · PDF pp. 113–118 (357-page edition)
+
+[Answers and explanations](../quiz/early_refuge_quiz.json)
+
+1. What response does al-Aʿrāf 7:200 give to a troubling suggestion from Satan?
+2. Which activity is specifically mentioned in the instruction to seek refuge in al-Naḥl 16:98?
+3. Which fear does al-Baqarah 2:268 identify in Satan’s warning?
+4. What does Allah promise in the same verse that mentions the threat of poverty?
+5. How did the friend without spare coins help in the classroom story?
+
+### 155. [The Reply Ādam Listened For](https://ai4betterair.github.io/nur-quiz/story.html?id=early_greeting)
+
+Ibn Kathīr, Early Days · PDF pp. 141–143 (357-page edition)
+
+[Answers and explanations](../quiz/early_greeting_quiz.json)
+
+1. What did Ādam do just before praising Allah in the report from Anas?
+2. What did Ādam receive in response to his praise after sneezing?
+3. What was Ādam asked to notice after he greeted the angels?
+4. Which words did the angels add to Ādam’s greeting of peace?
+5. Why did this exchange with the angels matter beyond the moment Ādam greeted them?
+
+### 156. [Fingers in Their Ears](https://ai4betterair.github.io/nur-quiz/story.html?id=early_forgiveness)
+
+Ibn Kathīr, Early Days · PDF pp. 159–160 (357-page edition)
+
+[Answers and explanations](../quiz/early_forgiveness_quiz.json)
+
+1. What did some of Nūḥ’s people put in their ears as he called them?
+2. What else did the people do to shut out Nūḥ’s appeal in 71:7?
+3. Which attitude does Sūrah Nūḥ associate with these gestures of refusal?
+4. Which pair of features does Nūḥ mention after speaking of rain, wealth and children?
+5. Where does Nūḥ direct attention after describing the blessings of rain and gardens in 71:10–14?
+
+### 157. [When the Two Waters Met](https://ai4betterair.github.io/nur-quiz/story.html?id=early_waves)
+
+Ibn Kathīr, Early Days · PDF pp. 167–171 (357-page edition)
+
+[Answers and explanations](../quiz/early_waves_quiz.json)
+
+1. What does the translation of Hūd 11:40 describe as gushing with water when the boarding command came?
+2. Which two moments did Nūḥ connect to Allah’s name as people boarded?
+3. What came up from the ground as rain poured down in the Ark account?
+4. Which details of the vessel appear in al-Qamar 54:13?
+5. Which pair of commands accompanies the fall of the water in Hūd 11:44?
+
+### 158. [Do Fine Shoes Mean Pride?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_counsel)
+
+Ibn Kathīr, Early Days · PDF pp. 174–175 (357-page edition)
+
+[Answers and explanations](../quiz/early_counsel_quiz.json)
+
+1. How was the advice to Nūḥ’s son arranged in the report on PDF page 174?
+2. What does Nūḥ describe as outweighing the heavens and earth in this counsel?
+3. Which two dangers did Nūḥ warn his son against in the reported counsel?
+4. Which item with fine straps did the listener ask about first?
+5. A pupil has new shoes. Which action would raise the concern about kibr described in this report?
+
+### 159. [What ʿĀʾishah Noticed During a Storm](https://ai4betterair.github.io/nur-quiz/story.html?id=early_rain)
+
+Ibn Kathīr, Early Days · PDF pp. 177–192 (357-page edition)
+
+[Answers and explanations](../quiz/early_rain_quiz.json)
+
+1. What role did Hūd claim when his people called him foolish and dishonest?
+2. Which earlier community did Hūd say his people had succeeded in al-Aʿrāf 7:69?
+3. When did ʿĀʾishah see relief on the Prophet’s face in the storm account?
+4. Which two requests are joined in the prayer about the wind?
+5. Why did the Prophet recall ʿĀd when explaining his reaction to a storm?
+
+### 160. [The Travellers at al-Ḥijr](https://ai4betterair.github.io/nur-quiz/story.html?id=early_valley)
+
+Ibn Kathīr, Early Days · PDF p. 205 (357-page edition)
+
+[Answers and explanations](../quiz/early_valley_quiz.json)
+
+1. Where did Ibn ʿUmar remember the travellers stopping near the homes of Thamūd?
+2. Which animals received the dough made at the first stop?
+3. Which feature distinguished the next campsite in Ibn ʿUmar’s account?
+4. Which response did the Prophet associate with entering the former dwellings in this report?
+5. How does Ibn ʿUmar’s account differ in time from the account of Ṣāliḥ and Thamūd?
+
+### 161. [Where Should We Seek Our Provision?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_provider)
+
+Ibn Kathīr, Early Days · PDF p. 207 (357-page edition)
+
+[Answers and explanations](../quiz/early_provider_quiz.json)
+
+1. From whom did Ibrāhīm tell his people to seek their provision in al-ʿAnkabūt 29:17?
+2. Which two responses did Ibrāhīm join to seeking provision in this passage?
+3. What reminder closes Ibrāhīm’s appeal about provision in 29:17?
+4. What activity accompanies the invitation to observe the beginning of creation in 29:20?
+5. What connection does al-ʿAnkabūt 29:19–20 draw between the first creation and the next?
+
+### 162. [A Message at the Door](https://ai4betterair.github.io/nur-quiz/story.html?id=early_door)
+
+Ibn Kathīr, Early Days · PDF p. 234 (357-page edition)
+
+[Answers and explanations](../quiz/early_door_quiz.json)
+
+1. Why was Ismāʿīl away during the visit when Ibrāhīm prayed for the household’s food?
+2. Which two things did Ibrāhīm ask Allah to bless for the household on this visit?
+3. Why does the narration mention grain even though it was absent from the prayer?
+4. Who did Ismāʿīl recognise from the visitor’s message about keeping the threshold firm?
+5. What did Ismāʿīl understand by the instruction to keep the threshold firm?
+
+### 163. [How One Person Can Be an Ummah](https://ai4betterair.github.io/nur-quiz/story.html?id=early_example)
+
+Ibn Kathīr, Early Days · PDF pp. 249–255 (357-page edition)
+
+[Answers and explanations](../quiz/early_example_quiz.json)
+
+1. What did Ibrāhīm do before the announcement of leadership in al-Baqarah 2:124?
+2. Which limit did the reply place on the covenant when Ibrāhīm asked about his descendants?
+3. How does Ibn Kathīr explain ummah when the word describes Ibrāhīm in 16:120?
+4. Which three aspects of gratitude does the commentary on 16:121 bring together?
+5. In the example of the borrowed book, which action goes with saying thank you?
+
+### 164. [After the Good News](https://ai4betterair.github.io/nur-quiz/story.html?id=early_plea)
+
+Ibn Kathīr, Early Days · PDF pp. 265–269 (357-page edition)
+
+[Answers and explanations](../quiz/early_plea_quiz.json)
+
+1. What had changed just before Ibrāhīm pleaded for the people of Lūṭ in Hūd 11:74?
+2. For whom did Ibrāhīm plead after receiving the good news?
+3. Which description follows the plea in Hūd 11:75?
+4. What reason does Hūd 11:76 give for asking Ibrāhīm to leave the matter?
+5. Which detail is supplied by Ibn Kathīr’s explanation of the motive for the plea?
+
+### 165. [Does Your Prayer Tell You That?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_reply)
+
+Ibn Kathīr, Early Days · PDF pp. 282–285 (357-page edition)
+
+[Answers and explanations](../quiz/early_reply_quiz.json)
+
+1. Which act of worship did the people of Madyan mention when questioning Shuʿayb’s advice?
+2. What did the people of Madyan want to keep doing with their property in 11:87?
+3. How do the commentators cited on page 282 understand the apparent praise at the end of the people’s question?
+4. What did the people say restrained them from harming Shuʿayb?
+5. How did Shuʿayb use the reference to his family in his reply?
+
+### 166. [Ask the People Who Travelled with Us](https://ai4betterair.github.io/nur-quiz/story.html?id=early_caravan)
+
+Ibn Kathīr, Early Days · PDF pp. 325–327 (357-page edition)
+
+[Answers and explanations](../quiz/early_caravan_quiz.json)
+
+1. What did Yūsuf’s brothers do when their appeal to take a substitute failed?
+2. Which earlier failure did the eldest brother bring up during the private discussion?
+3. Under what conditions did the eldest brother say he would leave Egypt?
+4. Which group travelling with the brothers could Yaʿqūb ask about the news from Egypt?
+5. Why mention both the town and the caravan in the message for Yaʿqūb?
+
+### 167. [The Greeting That Went Unanswered](https://ai4betterair.github.io/nur-quiz/story.html?id=early_reminder)
+
+Ibn Kathīr, Early Days · PDF p. 356 (357-page edition)
+
+[Answers and explanations](../quiz/early_reminder_quiz.json)
+
+1. Whom did Saʿd approach after his greeting to ʿUthmān went unanswered?
+2. What had occupied ʿUthmān’s attention when Saʿd greeted him?
+3. What changed during ʿUmar’s conversation with ʿUthmān?
+4. Who interrupted the earlier teaching about a supplication in Saʿd’s memory?
+5. How are the two interruptions in Saʿd’s account connected?

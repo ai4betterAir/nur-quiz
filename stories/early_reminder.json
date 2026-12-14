@@ -1,0 +1,67 @@
+{
+  "id": "early_reminder",
+  "title": "The Greeting That Went Unanswered",
+  "subtitle": "How a moment in the mosque led back to Yūnus",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "early_reminder",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 356 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Near the end of Early Days, the story moves from the sea to a mosque. Saʿd ibn Abī Waqqāṣ greeted ʿUthmān and saw him look up. Why was there no reply?",
+  "sections": [
+    {
+      "heading": "Two memories of the same moment",
+      "certainty": "tradition",
+      "label": "Reported account · Aḥmad via Saʿd ibn Abī Waqqāṣ · PDF p. 356",
+      "paragraphs": [
+        "Saʿd went to ʿUmar ibn al-Khaṭṭāb with his concern. ʿUmar asked ʿUthmān what had happened. At first ʿUthmān could not recall missing the greeting. Then he remembered. His attention had been absorbed by a saying of the Prophet ﷺ. He asked Allah for forgiveness.",
+        "The account allows us to see why two people who were both present could remember the same moment differently."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The interrupted teaching",
+      "certainty": "tradition",
+      "label": "Reported account · Saʿd recalls the prayer of Yūnus · PDF p. 356",
+      "paragraphs": [
+        "Saʿd recognised the teaching and remembered another interruption. The Prophet had begun to tell them about a supplication when a visitor from the desert took his attention. Saʿd followed the Prophet to ask about the unfinished teaching. The answer brought him back to the prayer of Yūnus in the fish, the prayer recorded in al-Anbiyāʾ 21:87.",
+        "The first interruption left a greeting unanswered. The earlier one had left a lesson unfinished. In both moments, someone cared enough to follow up."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A question gave the other person a chance to remember and explain.",
+    "Two interruptions frame the account of how a prayer was remembered."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Aḥmad via Saʿd ibn Abī Waqqāṣ · PDF p. 356",
+      "usage": "Two memories of the same moment"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Saʿd recalls the prayer of Yūnus · PDF p. 356",
+      "usage": "The interrupted teaching"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 356 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

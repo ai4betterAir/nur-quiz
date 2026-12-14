@@ -1,0 +1,65 @@
+{
+  "id": "early_forgiveness",
+  "title": "Fingers in Their Ears",
+  "subtitle": "What Nūḥ wanted his people to hear",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_forgiveness",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 159–160 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Nūḥ wanted to tell his people about forgiveness. Some responded by putting their fingers in their ears. What were they missing while they tried so hard to shut out his voice?",
+  "sections": [
+    {
+      "heading": "Turning away",
+      "certainty": "quran",
+      "label": "Qur’an 71:4–7 · PDF pp. 159–160",
+      "paragraphs": [
+        "Nūḥ described the invitation and the response to his Lord. He had wanted his people to receive forgiveness. They blocked their ears and covered themselves with their clothing. The passage also describes something no one could see from the outside as easily, their persistence and pride."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A picture of rain",
+      "certainty": "quran",
+      "label": "Qur’an 71:10–14 · PDF p. 160",
+      "paragraphs": [
+        "Nūḥ urged his people to seek forgiveness from the One who forgives again and again. He spoke of abundant rain, of wealth and children, of gardens and rivers. Then he turned from the land around them to their own lives. Had they thought about the stages through which Allah had created them?"
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The account moves from a visible gesture to the attitude behind it.",
+    "Nūḥ drew attention to blessings both outside people and within their own lives."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "71:4–7",
+      "usage": "Turning away"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "71:10–14",
+      "usage": "A picture of rain"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 159–160 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

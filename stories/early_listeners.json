@@ -1,0 +1,85 @@
+{
+  "id": "early_listeners",
+  "title": "We Thought We Knew",
+  "subtitle": "How the listeners in Sūrah al-Jinn reconsidered an assumption",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "early_listeners",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 107–109 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "What happens when a trusted voice gets something wrong? A group of jinn described an assumption they had made about the things people said. Their words let us follow a change of mind.",
+  "sections": [
+    {
+      "heading": "An assumption comes to light",
+      "certainty": "quran",
+      "label": "Qur’an 72:4–5, 10 · PDF p. 107",
+      "paragraphs": [
+        "The listeners recall that a foolish speaker among them had said something outrageous about Allah. They had assumed that neither human beings nor jinn would tell a lie about Him. They now recognised a problem with that assumption. Later they spoke openly about another limit. They did not know whether harm or guidance was intended for those on earth."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Questions after listening",
+      "certainty": "editorial",
+      "label": "Ibn Kathīr’s commentary · PDF p. 108",
+      "paragraphs": [
+        "Ibn Kathīr mentions different reports about the group’s home. He gives more than one possible place of origin. He also relates how the listeners asked the Prophet ﷺ about what they had been asked to do, what they were to avoid and what they could eat. These details belong to the commentary surrounding the verses."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A voice in the open country",
+      "certainty": "tradition",
+      "label": "Reported account · Al–Bukhārī via Abū Saʿīd al–Khudrī · PDF p. 109",
+      "paragraphs": [
+        "The next page takes us outdoors. A person fond of sheep and the open country is encouraged to let the call to prayer be heard. The report describes those who hear it, including humans, jinn and other creatures, as witnesses for the caller on the Day of Resurrection."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The listeners could admit both an earlier mistake and a present uncertainty.",
+    "A question about daily life can follow a change in understanding.",
+    "A caller who seems to be alone can have listeners beyond those in sight."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "72:4–5, 10",
+      "usage": "An assumption comes to light"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF p. 108",
+      "usage": "Questions after listening"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al–Bukhārī via Abū Saʿīd al–Khudrī · PDF p. 109",
+      "usage": "A voice in the open country"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 107–109 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

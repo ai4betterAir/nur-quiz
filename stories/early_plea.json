@@ -1,0 +1,85 @@
+{
+  "id": "early_plea",
+  "title": "After the Good News",
+  "subtitle": "Why Ibrāhīm kept speaking to his guests",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_plea",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 265–269 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "The visitors had brought welcome news to Ibrāhīm’s family. But the conversation did not end there. Ibrāhīm was concerned about what would happen to another community.",
+  "sections": [
+    {
+      "heading": "Whom did he speak for?",
+      "certainty": "quran",
+      "label": "Qur’an 11:74–75 · PDF p. 265",
+      "paragraphs": [
+        "Once Ibrāhīm’s fear had gone and he had received the good news, he pleaded for the people of Lūṭ. The next verse describes him as forbearing, tender in prayer and often turning back to Allah. The order of the verses lets us see these qualities in the way he responded to his visitors."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why the conversation ended",
+      "certainty": "quran",
+      "label": "Qur’an 11:76 · PDF p. 269",
+      "paragraphs": [
+        "Ibrāhīm was told to leave the matter there. His Lord’s command had already gone forth and the judgement could not be turned back. The passage preserves both his compassion and the limit of what he could change."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The hope behind the plea",
+      "certainty": "editorial",
+      "label": "Ibn Kathīr’s commentary · PDF p. 269",
+      "paragraphs": [
+        "In his commentary Ibn Kathīr explains that Ibrāhīm hoped the people would repent and leave their wrongdoing. This helps a reader distinguish the act described in the verse from the author’s explanation of its motive."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The news about his own family was followed by concern for others.",
+    "The response explains why he was asked to stop pleading.",
+    "The verse records the plea and the commentator explains the hope behind it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:74–75",
+      "usage": "Whom did he speak for?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:76",
+      "usage": "Why the conversation ended"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF p. 269",
+      "usage": "The hope behind the plea"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 265–269 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

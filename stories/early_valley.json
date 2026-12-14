@@ -1,0 +1,65 @@
+{
+  "id": "early_valley",
+  "title": "The Travellers at al-Ḥijr",
+  "subtitle": "A stop near the former dwellings of Thamūd",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "early_valley",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 205 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "The story of Ṣāliḥ in this volume ends with a journey made much later. Ibn ʿUmar remembered a stop near homes that had once belonged to Thamūd. Water had already been drawn and food preparation had begun.",
+  "sections": [
+    {
+      "heading": "A change of campsite",
+      "certainty": "tradition",
+      "label": "Reported account · Aḥmad via ʿAbdullāh ibn ʿUmar · PDF p. 205",
+      "paragraphs": [
+        "On the way to Tabūk, travellers with the Prophet ﷺ stopped at al-Ḥijr. They drew water from the wells, mixed dough and prepared cooking pots. The Prophet told them to empty the pots and give the dough to the camels. He moved the group to a place near the well associated with the she-camel in Ṣāliḥ’s story."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "How to enter a place of sorrow",
+      "certainty": "tradition",
+      "label": "Reported account · Second report via Ibn ʿUmar · PDF p. 205",
+      "paragraphs": [
+        "A second report focuses on the dwellings themselves. The Prophet warned the visitors against entering casually. He spoke of entering in tears and of staying out if they did not feel that sorrow. The place carried a warning for those who came long after its inhabitants."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The later travellers encountered places connected to an earlier community.",
+    "The second account asks what an encounter with the past should stir in a visitor."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Aḥmad via ʿAbdullāh ibn ʿUmar · PDF p. 205",
+      "usage": "A change of campsite"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Second report via Ibn ʿUmar · PDF p. 205",
+      "usage": "How to enter a place of sorrow"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 205 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

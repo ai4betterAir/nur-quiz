@@ -1,0 +1,97 @@
+[
+  {
+    "question": "What two kinds of copies did the editors of Early Days compare?",
+    "options": [
+      "Handwritten and printed copies",
+      "Maps and photographs",
+      "Audio and video recordings",
+      "Letters and drawings"
+    ],
+    "answer": "Handwritten and printed copies",
+    "explanation": "The editors describe working with manuscripts and printed copies.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_editors",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the editors want to preserve when shortening a story?",
+    "options": [
+      "The line breaks in the first manuscript",
+      "Every spelling used in every copy",
+      "Details needed to understand the event",
+      "The exact page count of the longest copy"
+    ],
+    "answer": "Details needed to understand the event",
+    "explanation": "The plan says that shortening the text should preserve important details and meaning.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_editors",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How did the editors mark words they supplied to separate two narrations?",
+    "options": [
+      "They repeated the words twice",
+      "They enclosed them in brackets",
+      "They wrote them backwards",
+      "They put them in the chapter title"
+    ],
+    "answer": "They enclosed them in brackets",
+    "explanation": "The editors explain that they marked their own linking words with brackets.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_editors",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Where would a reader look for the source of an addition when two narrations are separated?",
+    "options": [
+      "On the cover",
+      "In the author’s birthplace entry",
+      "In the list of poetic metres",
+      "In the accompanying footnote"
+    ],
+    "answer": "In the accompanying footnote",
+    "explanation": "The editors describe using footnotes to identify the source of added material.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_editors",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why might the chain printed in this edition have fewer names than the one in an earlier source?",
+    "options": [
+      "A shorter chain was automatically judged stronger",
+      "The editors spoke directly with every companion",
+      "The editors often abbreviated the chain of transmission",
+      "The first narrator always wrote the report down immediately"
+    ],
+    "answer": "The editors often abbreviated the chain of transmission",
+    "explanation": "The revision plan describes shortening chains. The printed length alone cannot establish a report’s strength.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_editors",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

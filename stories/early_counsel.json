@@ -1,0 +1,65 @@
+{
+  "id": "early_counsel",
+  "title": "Do Fine Shoes Mean Pride?",
+  "subtitle": "A question after Nūḥ’s advice to his son",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "early_counsel",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 174–175 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "A listener heard the Prophet ﷺ recount Nūḥ’s advice to his son. Part of it was a warning against pride. The listener wanted to know what that meant for someone who owned a particularly nice pair of shoes.",
+  "sections": [
+    {
+      "heading": "Two things to hold on to",
+      "certainty": "tradition",
+      "label": "Reported account · Aḥmad via ʿAbdullāh ibn ʿAmr · PDF pp. 174–175",
+      "paragraphs": [
+        "In the report, Nūḥ gave his son two positive instructions and two warnings. He urged him to affirm that Allah alone deserves worship and to glorify and praise Allah. He pictured the declaration of faith outweighing the heavens and the earth. He warned against associating partners with Allah and against arrogance, called kibr."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The question about shoes",
+      "certainty": "tradition",
+      "label": "Reported account · The follow–up questions in the same account · PDF p. 174",
+      "paragraphs": [
+        "The listener asked about good shoes with fine straps. Was that pride? The answer was no. A fine garment, a camel to ride and companions sitting nearby were also mentioned. None of those possessions or circumstances settled the question. The Prophet’s answer turned instead to a person’s attitude to truth and the way they looked down on others."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The account pairs the remembrance of Allah with a warning about how we regard others.",
+    "To recognise arrogance, look at how a person treats the truth and other people."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Aḥmad via ʿAbdullāh ibn ʿAmr · PDF pp. 174–175",
+      "usage": "Two things to hold on to"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "The follow–up questions in the same account · PDF p. 174",
+      "usage": "The question about shoes"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 174–175 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

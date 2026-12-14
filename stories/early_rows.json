@@ -1,0 +1,65 @@
+{
+  "id": "early_rows",
+  "title": "How Do the Angels Form a Row?",
+  "subtitle": "A question the companions asked before prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "early_rows",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 80–85 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Imagine joining a group where a line has a gap in the middle and a second line is starting behind it. A question the companions asked gives us a way to picture the rows they had heard about.",
+  "sections": [
+    {
+      "heading": "A place and a purpose",
+      "certainty": "quran",
+      "label": "Qur’an 21:26–28, 37:164–166 · PDF pp. 80, 84",
+      "paragraphs": [
+        "Sūrah al-Anbiyāʾ describes the angels as honoured servants. They act at Allah’s command. In Sūrah al-Ṣāffāt the verses speak of a place known to each, standing in rows and glorifying Allah. The picture becomes clearer when we read about what those in the rows are doing."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The companions ask how",
+      "certainty": "tradition",
+      "label": "Reported account · The companions’ question about rows · PDF pp. 84–85",
+      "paragraphs": [
+        "The Prophet ﷺ asked his companions about arranging themselves as the angels do in the presence of their Lord. They wanted to know how the angels formed their rows. He explained that they completed the first row and kept close together within it."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The verses join the order of the rows with the purpose of worship.",
+    "A well-chosen question turns a description into something we can picture."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "21:26–28, 37:164–166",
+      "usage": "A place and a purpose"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "The companions’ question about rows · PDF pp. 84–85",
+      "usage": "The companions ask how"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 80–85 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

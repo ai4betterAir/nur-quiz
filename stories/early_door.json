@@ -1,0 +1,66 @@
+{
+  "id": "early_door",
+  "title": "A Message at the Door",
+  "subtitle": "The visitor who asked about meat and water",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_door",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 234 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Ismāʿīl was out earning a living when an older visitor called. By the time he returned, the visitor had gone. A few questions and a message about a doorway helped Ismāʿīl recognise who had been there.",
+  "sections": [
+    {
+      "heading": "A visitor asks about the household",
+      "certainty": "tradition",
+      "label": "Reported account · Al–Bukhārī via Ibn ʿAbbās, later visit · PDF p. 234",
+      "paragraphs": [
+        "On this visit Ibrāhīm asked Ismāʿīl’s wife how the household was doing. She spoke of having enough and thanked Allah. What did they eat? Meat, she replied. What did they drink? Water. Ibrāhīm asked Allah to bless both for them.",
+        "The narration pauses over a food missing from the conversation. They had no grain at that time. Had there been grain, the Prophet ﷺ explained, Ibrāhīm would have prayed for a blessing on that too."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Keep the threshold firm",
+      "certainty": "tradition",
+      "label": "Reported account · The message carried to Ismāʿīl · PDF p. 234",
+      "paragraphs": [
+        "The visitor asked her to pass on his greeting and a message about keeping the threshold of the gate firmly in place. On hearing her account, Ismāʿīl recognised his father. He understood the threshold as an image for his wife and the message as encouragement to remain together. The story turns on a family understanding of figurative words."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The words of the prayer respond to what the household actually had.",
+    "Ismāʿīl understood a personal message through the image of a doorway."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al–Bukhārī via Ibn ʿAbbās, later visit · PDF p. 234",
+      "usage": "A visitor asks about the household"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "The message carried to Ismāʿīl · PDF p. 234",
+      "usage": "Keep the threshold firm"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 234 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

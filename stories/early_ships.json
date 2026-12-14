@@ -1,0 +1,66 @@
+{
+  "id": "early_ships",
+  "title": "When the Waves Rise",
+  "subtitle": "Three moments in a voyage",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "early_ships",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 54–55 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Picture a ship leaving the harbour with goods on board. Now picture the passengers looking up at a wall of water. Several verses in the chapter on the seas invite us to think about what happens on board and what we remember once we are safe.",
+  "sections": [
+    {
+      "heading": "Leaving the shore",
+      "certainty": "quran",
+      "label": "Qur’an 16:14, 2:164 · PDF pp. 54–55",
+      "paragraphs": [
+        "Sūrah al-Naḥl describes ships cutting through the water as people go in search of Allah’s bounty. The verse invites the travellers to give thanks. Sūrah al-Baqarah draws our attention to the things those ships carry that benefit people. Someone waiting on land may depend on that voyage too."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Out of sight of land",
+      "certainty": "quran",
+      "label": "Qur’an 31:31–32 · PDF p. 54",
+      "paragraphs": [
+        "Sūrah Luqmān describes the waves rising above the travellers like canopies. They call on Allah alone. The passage follows them all the way back to land. Once they feel safe again, their responses differ.",
+        "The preceding verse names patience and gratitude. Think of those two qualities at different moments of the voyage. Which might be easiest to forget once the danger has passed?"
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A journey at sea can benefit people far from the ship.",
+    "The passage asks readers to remember Allah in safety as well as in difficulty."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "16:14, 2:164",
+      "usage": "Leaving the shore"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "31:31–32",
+      "usage": "Out of sight of land"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 54–55 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

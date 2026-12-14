@@ -6,11 +6,15 @@ function sourceLine(source){const wrap=node("article","story-source"),title=node
 function readingNav(story, quiz, back, kicker) {
   const book = READING_BOOKS.find(item => item.chapters.some(chapter => chapter.lessons.includes(story.id)));
   if (!book) return null;
-  const ids = book.chapters.flatMap(chapter => chapter.lessons);
+  const newOnly = book.newPrefix && story.id.startsWith(book.newPrefix) &&
+    new URLSearchParams(location.search).get("view") === "new";
+  const ids = book.chapters.flatMap(chapter => chapter.lessons)
+    .filter(id => !newOnly || id.startsWith(book.newPrefix));
+  if (newOnly) quiz.href += "&view=new";
   const position = ids.indexOf(story.id);
   const chapter = book.chapters.find(item => item.lessons.includes(story.id));
   kicker.textContent = chapter.title + " · Lesson " + (position + 1) + " of " + ids.length;
-  back.href = book.page + "#" + story.id;
+  back.href = book.page + (newOnly ? "?view=new" : "") + "#" + story.id;
   back.textContent = "Book contents";
   const nav = node("nav", "reading-nav");
   nav.setAttribute("aria-label", book.title);
@@ -18,7 +22,7 @@ function readingNav(story, quiz, back, kicker) {
     const entry = STORIES.find(item => item.id === id);
     if (!entry) return;
     const link = node("a", "reading-" + direction);
-    link.href = "story.html?id=" + entry.id;
+    link.href = "story.html?id=" + entry.id + (newOnly ? "&view=new" : "");
     link.rel = direction;
     link.append(node("small", "", label), node("strong", "", entry.title));
     nav.append(link);

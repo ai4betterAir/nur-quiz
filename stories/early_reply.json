@@ -1,0 +1,85 @@
+{
+  "id": "early_reply",
+  "title": "Does Your Prayer Tell You That?",
+  "subtitle": "Two questions from the people of Madyan",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_reply",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 282–285 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Shuʿayb had spoken about worship and honest dealings. Some of his people answered by asking what his prayer had to do with their property. Their words sounded almost polite until you heard the rest of the exchange.",
+  "sections": [
+    {
+      "heading": "A question with two parts",
+      "certainty": "quran",
+      "label": "Qur’an 11:87 · PDF p. 282",
+      "paragraphs": [
+        "The people asked if Shuʿayb’s prayer required them to abandon what their ancestors had worshipped. They also asked if it meant they could no longer do whatever they liked with their possessions. One question put two assumptions on display, one about inherited customs and another about ownership."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "When praise sounds different",
+      "certainty": "editorial",
+      "label": "Ibn Kathīr’s commentary · PDF p. 282",
+      "paragraphs": [
+        "The speakers went on to call Shuʿayb forbearing and sensible. Read those words alone and they sound like praise. Ibn Kathīr cites commentators who understood them as mockery in this setting. Their earlier questions help explain why the tone matters."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Whose authority carried weight?",
+      "certainty": "quran",
+      "label": "Qur’an 11:91–92 · PDF pp. 284–285",
+      "paragraphs": [
+        "The people said it was Shuʿayb’s family that restrained them from harming him. He asked whether his family carried more weight with them than Allah. He reminded them that his Lord knew everything they did. A conversation about influence had turned into a question about accountability."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The people treated both an old custom and personal ownership as grounds for resisting advice.",
+    "The same words can sound different when we know what came before them.",
+    "Shuʿayb challenged the difference between fear of a family and awareness of Allah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:87",
+      "usage": "A question with two parts"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF p. 282",
+      "usage": "When praise sounds different"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:91–92",
+      "usage": "Whose authority carried weight?"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 282–285 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

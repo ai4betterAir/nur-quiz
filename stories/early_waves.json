@@ -1,0 +1,85 @@
+{
+  "id": "early_waves",
+  "title": "When the Two Waters Met",
+  "subtitle": "Following the Ark from boarding to disembarkation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_waves",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 167–171 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "When the story of the Ark is told, the great waves are easy to remember. Listen for the smaller details too. What did Nūḥ say as the voyage began? Where did the water come from? What words welcomed the passengers back to land?",
+  "sections": [
+    {
+      "heading": "Ready to leave",
+      "certainty": "quran",
+      "label": "Qur’an 11:40–41 · PDF pp. 167–169",
+      "paragraphs": [
+        "The command to board came as water gushed from the tannūr, an oven in this translation. Nūḥ was to take pairs of creatures, the believers and those of his family included in the command. Few had believed. As the passengers boarded, Nūḥ spoke of Allah’s name both for the ship’s movement and for its coming to rest."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "From above and below",
+      "certainty": "quran",
+      "label": "Qur’an 54:10–14 · PDF p. 169",
+      "paragraphs": [
+        "Sūrah al-Qamar takes the listener from Nūḥ’s plea for help to water pouring from the sky. Springs burst from the ground. The waters met, and Nūḥ was carried on a vessel described by its planks and fastenings. The passage speaks of the ship travelling under Allah’s watch."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A welcome on land",
+      "certainty": "quran",
+      "label": "Qur’an 11:44, 48 · PDF pp. 170–171",
+      "paragraphs": [
+        "The earth was told to take in its water and the sky to hold back its rain. As the waters went down, the journey ended. Nūḥ was told to come down with peace and blessings. The words extended beyond him to communities connected with those who travelled with him."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The words at departure look forward to the end of the voyage too.",
+    "The passage gives two sources of water and an image of the vessel under divine care.",
+    "The blessing at the end looks beyond a single passenger."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:40–41",
+      "usage": "Ready to leave"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "54:10–14",
+      "usage": "From above and below"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:44, 48",
+      "usage": "A welcome on land"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 167–171 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

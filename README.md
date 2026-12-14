@@ -25,5 +25,8 @@ The [question assessment](docs/question-assessment.md) lists the 457 Islamic Stu
 | [The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) | [Chapter plan](docs/stories-of-the-prophets-plan.md) | [Al-Saʿdī](stories/saadi-book.json) |
 | [The Wisdom of Hakim Luqman](https://ai4betterair.github.io/nur-quiz/luqman.html) | [Entry inventory](docs/luqman-plan.md) | [Luqmān](stories/luqman-book.json) |
 | [The Sublime Beauty of the Prophet](https://ai4betterair.github.io/nur-quiz/shamail.html) | [Chapter plan and report references](docs/shamail-plan.md) | [Al-Tirmidhī](stories/shamail-book.json) |
+| [Early Days by Ibn Kathīr](https://ai4betterair.github.io/nur-quiz/early-days.html) · [New lessons only](https://ai4betterair.github.io/nur-quiz/early-days.html?view=new#contents) | [Existing and new lessons](docs/early-days-plan.md) | [Early Days](stories/early-days-book.json) |
 
 A book links to the existing story IDs, so the same questions can be used in topic practice and in reading order without double counting. To extend a collection, include its lesson ID in the relevant section and identify the edition in the story sources. Run the sync and validation commands above. Check the book contents, the previous and next links and the correct and incorrect answer explanations.
+
+The Early Days contents use the optional `newPrefix` in the collection configuration to mark the lessons added in this release. The `?view=new` link filters the contents and carries that selection through story navigation and quiz feedback. With JavaScript disabled, the complete contents and lesson links remain available.

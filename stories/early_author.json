@@ -1,0 +1,65 @@
+{
+  "id": "early_author",
+  "title": "A Boy Who Learned from His Brother",
+  "subtitle": "Ibn Kathīr’s early teachers and the choices he made as a historian",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "early_author",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 20–31 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Before he wrote about the earliest generations, Ibn Kathīr was a young student. The biography near the front of the book introduces one of his first teachers, someone in his own family.",
+  "sections": [
+    {
+      "heading": "From a village to Damascus",
+      "certainty": "editorial",
+      "label": "Biographical account · PDF p. 20",
+      "paragraphs": [
+        "Ibn Kathīr grew up in the village of Mijdal. After his father died, his older brother ʿAbd al-Wahhāb looked after him and taught him the foundations of Islamic jurisprudence, the study of religious rulings. Still a child, Ibn Kathīr moved to Damascus. There he studied with a wider circle of teachers."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A historian explains his choices",
+      "certainty": "editorial",
+      "label": "Ibn Kathīr’s commentary · PDF pp. 30–31",
+      "paragraphs": [
+        "In his own preface Ibn Kathīr explains what he does when an older account supplies a name or detail missing from a shorter account. If the extra detail is neither confirmed nor contradicted by revelation, he may mention it while leaving its truth undecided. He places his reliance on the Qur’an and sound reports from the Prophet ﷺ."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The biography traces the beginnings of his education from home to Damascus.",
+    "Mentioning an extra detail does not establish it as evidence."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF p. 20",
+      "usage": "From a village to Damascus"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF pp. 30–31",
+      "usage": "A historian explains his choices"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 20–31 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

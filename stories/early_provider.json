@@ -1,0 +1,65 @@
+{
+  "id": "early_provider",
+  "title": "Where Should We Seek Our Provision?",
+  "subtitle": "Ibrāhīm asks his people to think about everyday needs",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_provider",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 207 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Think of a meal and the people who helped bring it to the table. Ibrāhīm asked his people to think about the source of their provision. His question challenged something they had taken for granted.",
+  "sections": [
+    {
+      "heading": "Provision and thanks",
+      "certainty": "quran",
+      "label": "Qur’an 29:16–17 · PDF p. 207",
+      "paragraphs": [
+        "Ibrāhīm told his people that the idols they worshipped had no power to provide for them. He asked them to seek their provision from Allah, worship Him and give thanks to Him. The passage closes by reminding them to whom they will return."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An invitation to travel",
+      "certainty": "quran",
+      "label": "Qur’an 29:18–20 · PDF p. 207",
+      "paragraphs": [
+        "The following verses speak of the messenger’s responsibility to convey the message clearly. Then the reader is invited to travel and observe how Allah brought creation into being. The passage connects the beginning of life with Allah’s power to bring about the next creation."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The passage links seeking provision with worship and gratitude.",
+    "The invitation to observe leads into a question about resurrection."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "29:16–17",
+      "usage": "Provision and thanks"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "29:18–20",
+      "usage": "An invitation to travel"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 207 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

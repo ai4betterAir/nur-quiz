@@ -1,0 +1,65 @@
+{
+  "id": "early_gates",
+  "title": "When the Scrolls Are Folded",
+  "subtitle": "Two moments remembered by Abū Hurayrah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "early_gates",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 98–99 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "At the gates of a mosque on Friday, people arrive one by one. In a report from Abū Hurayrah, their order of arrival is noticed. Then something changes inside the mosque.",
+  "sections": [
+    {
+      "heading": "Friday at the gates",
+      "certainty": "tradition",
+      "label": "Reported account · Al–Bukhārī via Abū Hurayrah · PDF p. 98",
+      "paragraphs": [
+        "The Prophet ﷺ described angels at each gate writing down the names of people arriving for Friday prayer. They recorded the names in the order people came. When the imam sat down on the pulpit, the angels folded their scrolls and turned to listen to the sermon."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A meeting at dawn",
+      "certainty": "tradition",
+      "label": "Reported account · Abū Hurayrah on the dawn prayer and Qur’an 17:78 · PDF pp. 98–99",
+      "paragraphs": [
+        "In another report, Abū Hurayrah describes the angels of the night and the angels of the day gathering at Fajr. He then invites his listeners to read the verse about the recitation at dawn being witnessed. Here a companion helps his listeners connect a report with a verse of the Qur’an."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The report describes a change from recording arrivals to listening.",
+    "Abū Hurayrah draws attention to who witnesses the dawn recitation."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al–Bukhārī via Abū Hurayrah · PDF p. 98",
+      "usage": "Friday at the gates"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Abū Hurayrah on the dawn prayer and Qur’an 17:78 · PDF pp. 98–99",
+      "usage": "A meeting at dawn"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 98–99 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

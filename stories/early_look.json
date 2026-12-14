@@ -1,0 +1,65 @@
+{
+  "id": "early_look",
+  "title": "Look Again",
+  "subtitle": "An invitation to search the sky twice",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "early_look",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 67–69 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Try looking up at the sky, then lowering your eyes and looking again. What did you notice the second time? A passage in Sūrah al-Mulk asks the reader to take another look with a particular question in mind.",
+  "sections": [
+    {
+      "heading": "A question for the observer",
+      "certainty": "quran",
+      "label": "Qur’an 67:1–4 · PDF pp. 67–68",
+      "paragraphs": [
+        "The surah begins by speaking of Allah’s dominion. It describes death and life as a test of whose deeds are best. Then the reader’s attention turns upwards. Look at the heavens, the passage says in meaning. Can you find a break or a flaw? Look again."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What comes back tired?",
+      "certainty": "editorial",
+      "label": "Ibn Kathīr’s commentary · PDF p. 69",
+      "paragraphs": [
+        "Ibn Kathīr pauses over the Arabic word ḥasīr. He explains that it describes exhaustion. The observer can keep searching until the eyes are tired and still fail to find the flaw they were looking for. The striking ending describes the condition of the person looking."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The opening verses ask readers to consider both their actions and the order they see above them.",
+    "The commentary explains a word by tracing what happens to the observer."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "67:1–4",
+      "usage": "A question for the observer"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF p. 69",
+      "usage": "What comes back tired?"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 67–69 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

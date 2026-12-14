@@ -1,0 +1,85 @@
+{
+  "id": "early_refuge",
+  "title": "Two Promises at the Collection Box",
+  "subtitle": "What to remember when fear gets in the way of generosity",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "early_refuge",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 113–118 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "A pupil intends to give a little of her own pocket money to a class appeal. When the box reaches her desk, she worries that sharing anything will leave her with nothing. What kinds of promises might shape her decision?",
+  "sections": [
+    {
+      "heading": "Before beginning to read",
+      "certainty": "quran",
+      "label": "Qur’an 7:200, 16:98–100 · PDF p. 113",
+      "paragraphs": [
+        "One passage directs a person troubled by an evil suggestion to seek refuge with Allah, who hears and knows. A second mentions seeking refuge when beginning to recite the Qur’an. It connects belief with placing trust in Allah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Fear of having too little",
+      "certainty": "quran",
+      "label": "Qur’an 2:268 · PDF pp. 117–118",
+      "paragraphs": [
+        "Sūrah al-Baqarah sets two messages side by side. Satan threatens people with poverty and urges wrongdoing. Allah promises forgiveness and bounty. The contrast gives the reader a way to recognise what each promise invites a person to trust."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Back at the desk",
+      "certainty": "editorial",
+      "label": "An example today · PDF pp. 117–118",
+      "paragraphs": [
+        "The pupil remembers what she had set aside and decides that she can share that amount. A friend has no spare coins and helps sort the donated books. Neither needs to know how much anyone else gave. This classroom scene is one way to think about the verse."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The passages direct our attention to the One whose help we can seek.",
+    "The warning about poverty and the promise of bounty lead in different directions.",
+    "An example can help us recognise a fear without judging another person’s circumstances."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:200, 16:98–100",
+      "usage": "Before beginning to read"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:268",
+      "usage": "Fear of having too little"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "PDF pp. 117–118",
+      "usage": "Basis for the original example “Back at the desk”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 113–118 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

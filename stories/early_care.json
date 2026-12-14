@@ -1,0 +1,85 @@
+{
+  "id": "early_care",
+  "title": "Who Looks After Creation?",
+  "subtitle": "Reading three passages about Allah’s care",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "early_care",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 34–40 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Think about looking after a single plant. Someone has to remember it tomorrow, next week and through the hottest days of the year. A passage at the beginning of this book asks us to consider the care of everything that exists.",
+  "sections": [
+    {
+      "heading": "Two descriptions in one verse",
+      "certainty": "quran",
+      "label": "Qur’an 39:62 · PDF p. 34",
+      "paragraphs": [
+        "Sūrah al-Zumar names Allah as the Creator of all things. The same verse calls Him al-Wakīl. In this translation that name carries the sense of a guardian entrusted with affairs. The verse joins the beginning of creation to its continuing care."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Forgiveness and love",
+      "certainty": "quran",
+      "label": "Qur’an 85:14–15 · PDF p. 37",
+      "paragraphs": [
+        "When Ibn Kathīr gathers verses about the Throne, one passage brings two other qualities to the reader’s attention. Just before mentioning the Owner of the Throne, Sūrah al-Burūj speaks of forgiveness and love. Reading the verses together keeps those qualities in view."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Care without weariness",
+      "certainty": "quran",
+      "label": "Qur’an 2:255 · PDF p. 40",
+      "paragraphs": [
+        "Āyat al-Kursī speaks of the heavens and the earth together. Keeping them both safe brings Allah no weariness. Now return to the little plant in our example. A gardener needs rest. This verse helps us see the limit of that comparison."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The verse pairs creation with guardianship.",
+    "Read the words on either side of a title to hear the whole description.",
+    "The care described in Āyat al-Kursī brings Allah no fatigue."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "39:62",
+      "usage": "Two descriptions in one verse"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "85:14–15",
+      "usage": "Forgiveness and love"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:255",
+      "usage": "Care without weariness"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 34–40 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "early_garden",
+  "title": "One Stream, Different Flavours",
+  "subtitle": "What grows in neighbouring plots",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "early_garden",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 65–66 (357-page edition). The reading and quiz paraphrase the selected passages for study. Independent review is pending.",
+  "summary": "Two gardens lie side by side. A water channel runs past both. If the water is the same, will everything that grows there taste the same? Sūrah al-Raʿd invites us to look closely.",
+  "sections": [
+    {
+      "heading": "Across the garden boundary",
+      "certainty": "quran",
+      "label": "Qur’an 13:3–4 · PDF p. 65",
+      "paragraphs": [
+        "First the passage takes in mountains and rivers. Then it brings us close enough to see neighbouring plots, vines, crops and date palms. Some palms grow together from a common root and others stand apart. The plots receive the same water, yet their produce differs in taste."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Where the rain goes",
+      "certainty": "quran",
+      "label": "Qur’an 16:10–13 · PDF p. 66",
+      "paragraphs": [
+        "Sūrah al-Naḥl follows rain into a cup of drinking water and into the plants where animals graze. The list grows longer as we read. It includes crops, olives, dates and grapes. A single shower can reach a household in many ways."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The passage sets a shared source of water beside variety in the harvest.",
+    "The verses connect rain with the needs of people and animals."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "13:3–4",
+      "usage": "Across the garden boundary"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "16:10–13",
+      "usage": "Where the rain goes"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 65–66 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
