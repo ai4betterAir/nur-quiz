@@ -710,5 +710,14 @@ const STORIES = [
     "topicId": "islam_hadith",
     "questionCount": 4,
     "bankId": "three_gratitude"
+  },
+  {
+    "id": "loan_thousand_dinars",
+    "title": "A Thousand Dinars Across the Sea",
+    "subtitle": "A promise, a piece of wood and an unexpected delivery",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "loan_thousand_dinars"
   }
 ];

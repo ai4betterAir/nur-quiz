@@ -1,0 +1,66 @@
+{
+  "id": "loan_thousand_dinars",
+  "title": "A Thousand Dinars Across the Sea",
+  "subtitle": "A promise, a piece of wood and an unexpected delivery",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "loan_thousand_dinars",
+  "status": "draft",
+  "editorialNote": "This is a retelling of a particular narration. The unusual delivery in the story is not a recommendation for sending money.",
+  "summary": "A borrower wanted to repay a debt on time but could find no ship. The report follows both men as they try to honour the same agreement.",
+  "sections": [
+    {
+      "heading": "A deadline across the water",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "A man borrowed one thousand dinars for an agreed period. Unable to find a ship back in time, he sealed the money and a letter inside a piece of wood. He entrusted it to Allah, set it out to sea and kept looking for a ship."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second offer",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The lender found the wood and took it home for fuel. Inside he discovered the payment. When the borrower eventually arrived with another thousand dinars, the lender told him what had happened and declined the second payment."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The borrower kept trying to repay his debt.",
+    "The lender acknowledged the first payment.",
+    "Trustworthiness mattered on both sides."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Aḥmad, from Abū Hurayrah, A4 pp. 147–148",
+      "usage": "A deadline across the water"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Aḥmad, from Abū Hurayrah, conclusion on A4 p. 148",
+      "usage": "A second offer"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 147–148 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "question": "How many dinars had the traveller borrowed?",
+    "options": [
+      "Fifty",
+      "One thousand",
+      "One hundred",
+      "Ten"
+    ],
+    "answer": "One thousand",
+    "explanation": "The sum of one thousand dinars is named at the beginning of the report.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "loan_thousand_dinars",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What prevented the borrower from returning on time?",
+    "options": [
+      "He could not find a ship",
+      "He forgot the agreement",
+      "The lender had moved inland",
+      "He had lost the money"
+    ],
+    "answer": "He could not find a ship",
+    "explanation": "He had the money ready but could not secure passage.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "loan_thousand_dinars",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the borrower place alongside the coins in the wood?",
+    "options": [
+      "A ring",
+      "A key",
+      "A map",
+      "A letter"
+    ],
+    "answer": "A letter",
+    "explanation": "The lender later discovered both the money and the letter.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "loan_thousand_dinars",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What shows that the borrower did not simply assume the first delivery had succeeded?",
+    "options": [
+      "He stopped looking for a ship",
+      "He demanded the wood back",
+      "He came in person ready to pay again",
+      "He asked for a larger loan"
+    ],
+    "answer": "He came in person ready to pay again",
+    "explanation": "His later offer showed that he still took responsibility for the debt.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "loan_thousand_dinars",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the lender refuse to keep another thousand dinars?",
+    "options": [
+      "He did not recognise the borrower",
+      "He had already received the repayment",
+      "He had never given a loan",
+      "He wanted a larger amount"
+    ],
+    "answer": "He had already received the repayment",
+    "explanation": "Accepting both sums would have meant taking payment twice.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "loan_thousand_dinars",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]
