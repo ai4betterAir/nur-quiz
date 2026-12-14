@@ -1,0 +1,66 @@
+{
+  "id": "learning_from_musa",
+  "title": "How Mūsā Asked to Learn",
+  "subtitle": "A lesson in asking permission",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "learning_from_musa",
+  "status": "draft",
+  "editorialNote": "The first section identifies the verse. The second gives al-Saʿdī’s reflections and a classroom application, separate from the wording of the verse.",
+  "summary": "Al-Saʿdī pauses over a few words from the journey of Mūsā. A prophet who already knew a great deal asked another person for permission to learn.",
+  "sections": [
+    {
+      "heading": "A question rather than a demand",
+      "certainty": "quran",
+      "label": "Qur’an 18:65–66",
+      "paragraphs": [
+        "Mūsā met a servant whom Allah had given knowledge. He asked whether he could follow him and learn some of what he had been taught. His request acknowledged the knowledge of the person he hoped to learn from."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A lesson for students",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "Al-Saʿdī draws attention to humility and willingness to admit a need for help. He also observes that being determined to be patient and actually remaining patient are different achievements."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Mūsā asked permission to follow a teacher.",
+    "Recognising a gap in knowledge can help learning.",
+    "Good intentions still need practice."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:65–66",
+      "usage": "A question rather than a demand"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Study of al-Saʿdī’s benefits 12–13 and 20–21",
+      "usage": "A lesson for students"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 115–119 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

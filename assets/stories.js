@@ -539,5 +539,14 @@ const STORIES = [
     "topicId": "islam_history",
     "questionCount": 4,
     "bankId": "arabian_geography"
+  },
+  {
+    "id": "learning_from_musa",
+    "title": "How Mūsā Asked to Learn",
+    "subtitle": "A lesson in asking permission",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 4,
+    "bankId": "learning_from_musa"
   }
 ];
