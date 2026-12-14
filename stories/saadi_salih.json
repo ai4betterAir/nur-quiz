@@ -1,0 +1,84 @@
+{
+  "id": "saadi_salih",
+  "title": "Ṣāliḥ and a Question About Ancestors",
+  "subtitle": "Is an old custom proof?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_salih",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 39–42 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "The people once had high hopes for Ṣāliḥ. When he challenged a practice they had inherited, those hopes became an objection to his message.",
+  "sections": [
+    {
+      "heading": "A change in expectations",
+      "certainty": "quran",
+      "label": "Qur’an 11:61–63",
+      "paragraphs": [
+        "Ṣāliḥ reminded Thamūd of the One who brought them from the earth and settled them there. His listeners recalled how much they had expected from him. Could he really be asking them to leave what their fathers worshipped? Ṣāliḥ asked who could help him against Allah if he disobeyed his Lord."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One call in three accounts",
+      "certainty": "quran",
+      "label": "Qur’an 26:105–109, 123–127, 141–145",
+      "paragraphs": [
+        "Read the openings of three accounts in Sūrah al-Shuʿarāʾ. Nūḥ, Hūd and Ṣāliḥ each ask their people to be mindful of Allah and obey the messenger. Each also tells the people where his reward comes from."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A test for inherited ideas",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 40–42",
+      "paragraphs": [
+        "Al-Saʿdī connects the rejection of one messenger to the shared truth all of them carried. He also warns about two misleading shortcuts. The age of a custom cannot establish its truth, and a delay in consequences cannot establish approval."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A familiar custom still needs evidence.",
+    "A delay in consequences is a chance to reconsider."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:61–63",
+      "usage": "A change in expectations"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "26:105–109, 123–127, 141–145",
+      "usage": "One call in three accounts"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 40–42",
+      "usage": "A test for inherited ideas"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 39–42 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

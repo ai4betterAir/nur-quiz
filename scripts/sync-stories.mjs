@@ -59,7 +59,39 @@ const nextCatalog = catalog
   .replace(/^const CATALOG = .*;$/m, () => "const CATALOG = " + JSON.stringify(CATALOG) + ";")
   .replace(/^const TOPIC_GROUPS = .*;$/m, () => "const TOPIC_GROUPS = " + JSON.stringify(TOPIC_GROUPS) + ";");
 const metadata = stories.map(({ status, quizBank, ...rest }) => ({ ...rest, bankId: quizBank }));
-const client = '"use strict";\nconst STORIES = ' + JSON.stringify(metadata, null, 2) + ';\n';
+// Reuse the topic banks for a separate, ordered path through the book.
+const chapters = readJSON("stories/saadi-book.json");
+const order = chapters.flatMap(chapter => chapter.lessons);
+const byId = new Map(stories.map(s => [s.id, s]));
+const bookIds = stories.filter(s => {
+  const story = readJSON("stories/" + s.id + ".json");
+  return story.sources.some(source => source.file?.endsWith("716588991-The-Stories-of-The-Prophets.pdf"));
+}).map(s => s.id);
+if (chapters.length !== 17 || chapters.some(c => !c.title || !c.lessons.length) ||
+    new Set(order).size !== order.length || order.length !== bookIds.length ||
+    bookIds.some(id => !order.includes(id)) || order[0] !== "saadi_reading") {
+  throw new Error("Check the introduction, 15 story chapters, review and unique lesson IDs in stories/saadi-book.json");
+}
+const stats = (chapters.length - 2) + " chapters · " + order.length + " lessons · " +
+  order.reduce((sum, id) => sum + byId.get(id).questionCount, 0) + " questions";
+const withBookStats = html => html.replace(/<span class="book-stats">[^<]*<\/span>/,
+  '<span class="book-stats">' + stats + '</span>');
+const contents = chapters.map((chapter, index) => {
+  const number = index === 0 || index === chapters.length - 1 ? "◆" : String(index).padStart(2, "0");
+  const links = chapter.lessons.map(id => {
+    const s = byId.get(id);
+    return '          <li id="' + s.id + '"><a href="story.html?id=' + s.id + '">' +
+      '<span>' + escapeText(s.title) + '</span><small>' + s.questionCount + ' questions →</small></a></li>';
+  });
+  return '        <section class="book-chapter">\n          <h3><span>' + number + '</span>' +
+    escapeText(chapter.title) + '</h3>\n          <ul>\n' + links.join("\n") +
+    '\n          </ul>\n        </section>';
+}).join("\n");
+update("prophets.html", withBookStats(read("prophets.html")).replace(
+  /<div class="book-contents">[\s\S]*?\n      <\/div>/,
+  () => '<div class="book-contents">\n' + contents + '\n      </div>'));
+const client = '"use strict";\nconst STORIES = ' + JSON.stringify(metadata, null, 2) +
+  ';\nconst SAADI_BOOK = ' + JSON.stringify(chapters) + ';\n';
 update("stories/index.json", JSON.stringify(stories, null, 2) + "\n");
 update("assets/stories.js", client);
 update("assets/catalog.js", nextCatalog);
@@ -78,7 +110,7 @@ let page = read("islamic-history.html")
 for (const s of stories) {
   if (!page.includes('href="story.html?id=' + s.id + '"')) throw new Error("Missing story link " + s.id);
 }
-update("islamic-history.html", page);
+update("islamic-history.html", withBookStats(page));
 update("index.html", read("index.html").replace(/<strong>\d+<\/strong><span>Quiz Questions/,
   "<strong>" + sum + "</strong><span>Quiz Questions"));
 for (const file of ["islamic-history.html", "quiz.html", "story.html", "progress.html", "science.html"]) {

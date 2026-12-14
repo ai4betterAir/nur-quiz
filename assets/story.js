@@ -3,8 +3,36 @@ const root=document.getElementById("story-content");
 const node=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el};
 const storyId=new URLSearchParams(location.search).get("id")||"year_of_elephant";
 function sourceLine(source){const wrap=node("article","story-source"),title=node("h3"),kind=node("span","source-kind",source.kind),name=source.url?node("a","",source.title):node("span","",source.title);if(source.url){name.href=source.url;name.target="_blank";name.rel="noopener noreferrer"}title.append(kind,name);wrap.append(title,node("small","",source.locator),node("p","",source.usage));if(source.file)wrap.append(node("small","","Source file · "+source.file.split("/").pop()));return wrap}
+function readingNav(story, quiz, back, kicker) {
+  const ids = SAADI_BOOK.flatMap(chapter => chapter.lessons);
+  const position = ids.indexOf(story.id);
+  if (position < 0) return null;
+  const chapter = SAADI_BOOK.find(item => item.lessons.includes(story.id));
+  kicker.textContent = chapter.title + " · Lesson " + (position + 1) + " of " + ids.length;
+  back.href = "prophets.html#" + story.id;
+  back.textContent = "Book contents";
+  const nav = node("nav", "reading-nav");
+  nav.setAttribute("aria-label", "The Stories of the Prophets");
+  function adjacent(id, direction, label) {
+    const entry = STORIES.find(item => item.id === id);
+    if (!entry) return;
+    const link = node("a", "reading-" + direction);
+    link.href = "story.html?id=" + entry.id;
+    link.rel = direction;
+    link.append(node("small", "", label), node("strong", "", entry.title));
+    nav.append(link);
+  }
+  adjacent(ids[position - 1], "prev", "← Previous lesson");
+  nav.append(quiz.cloneNode(true), back.cloneNode(true));
+  adjacent(ids[position + 1], "next", "Next lesson →");
+  return nav;
+}
+
 async function load(){if(!/^[a-z0-9_]+$/.test(storyId))throw Error("Choose a valid story.");const response=await fetch("stories/"+storyId+".json");if(!response.ok)throw Error("This story is not available.");const story=await response.json();
 const entry=STORIES.find(item=>item.id===story.id);
 if(!entry)throw Error("The quiz for this story is unavailable.");
-const shell=node("div","story-shell"),crumb=node("p","story-crumb"),home=node("a","","Home"),islamic=node("a","","Islamic Studies");home.href="index.html";islamic.href="islamic-history.html";crumb.append(home," / ",islamic," / ",story.title);const hero=node("section","story-hero"),kicker=node("span","story-kicker","Explore · Read · Check sources"),h1=node("h1","",story.title),subtitle=node("p","",story.subtitle),actions=node("div","story-actions"),quiz=node("a","story-button","Take the "+entry.questionCount+"-question quiz"),back=node("a","story-button secondary","Back to Islamic Studies");quiz.href="quiz.html?subject="+encodeURIComponent(story.subjectId)+"&topic="+encodeURIComponent(story.topicId)+"&story="+encodeURIComponent(story.id)+"&mode=practice&group=all&difficulty=all";back.href="islamic-history.html";actions.append(quiz,back);hero.dataset.story=story.id;hero.append(kicker,h1,subtitle,actions);const disclosure=node("aside","story-disclosure",story.editorialNote),summary=node("section","story-summary");summary.append(node("h2","","Story overview"),node("p","",story.summary));shell.append(crumb,hero,disclosure,summary);for(const section of story.sections){const card=node("section","story-section");card.dataset.certainty=section.certainty;card.append(node("span","story-label",section.label),node("h2","",section.heading));section.paragraphs.forEach(text=>card.append(node("p","",text)));shell.append(card)}const points=node("section","story-points"),list=node("ul");story.keyPoints.forEach(text=>list.append(node("li","",text)));points.append(node("h2","","Key points to remember"),list);const sources=node("section","story-sources");sources.append(node("h2","","Sources and how they were used"),node("p","","External references are identified explicitly. Traditional reports are not presented as Qur’anic wording."));story.sources.forEach(source=>sources.append(sourceLine(source)));shell.append(points,sources);document.title=story.title+" | NoorVerse";root.replaceChildren(shell);h1.tabIndex=-1;h1.focus({preventScroll:true})}
+const shell=node("div","story-shell"),crumb=node("p","story-crumb"),home=node("a","","Home"),islamic=node("a","","Islamic Studies");home.href="index.html";islamic.href="islamic-history.html";crumb.append(home," / ",islamic," / ",story.title);const hero=node("section","story-hero"),kicker=node("span","story-kicker","Explore · Read · Check sources"),h1=node("h1","",story.title),subtitle=node("p","",story.subtitle),actions=node("div","story-actions"),quiz=node("a","story-button","Take the "+entry.questionCount+"-question quiz"),back=node("a","story-button secondary","Back to Islamic Studies");quiz.href="quiz.html?subject="+encodeURIComponent(story.subjectId)+"&topic="+encodeURIComponent(story.topicId)+"&story="+encodeURIComponent(story.id)+"&mode=practice&group=all&difficulty=all";back.href="islamic-history.html";actions.append(quiz,back);hero.dataset.story=story.id;hero.append(kicker,h1,subtitle,actions);const disclosure=node("aside","story-disclosure",story.editorialNote),summary=node("section","story-summary");summary.append(node("h2","","Story overview"),node("p","",story.summary));shell.append(crumb,hero,disclosure,summary);for(const section of story.sections){const card=node("section","story-section");card.dataset.certainty=section.certainty;card.append(node("span","story-label",section.label),node("h2","",section.heading));section.paragraphs.forEach(text=>card.append(node("p","",text)));shell.append(card)}const points=node("section","story-points"),list=node("ul");story.keyPoints.forEach(text=>list.append(node("li","",text)));points.append(node("h2","","Key points to remember"),list);const sources=node("section","story-sources");sources.append(node("h2","","Sources and how they were used"),node("p","","External references are identified explicitly. Traditional reports are not presented as Qur’anic wording."));story.sources.forEach(source=>sources.append(sourceLine(source)));shell.append(points);
+const reading = readingNav(story, quiz, back, kicker);
+if (reading) shell.append(reading);
+shell.append(sources);document.title=story.title+" | NoorVerse";root.replaceChildren(shell);h1.tabIndex=-1;h1.focus({preventScroll:true})}
 load().catch(error=>{const box=node("div","story-error");box.append(node("h1","","Story unavailable"),node("p","",error.message));const link=node("a","story-button","Return to Islamic Studies");link.href="islamic-history.html";box.append(link);root.replaceChildren(box)});

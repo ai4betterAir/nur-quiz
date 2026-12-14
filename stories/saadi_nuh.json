@@ -1,0 +1,84 @@
+{
+  "id": "saadi_nuh",
+  "title": "Nūḥ and the People Others Overlooked",
+  "subtitle": "Whose opinion counts?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_nuh",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 26–32 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "Some leaders took one look at Nūḥ’s companions and thought they knew all they needed to know. Nūḥ challenged what they thought they could see.",
+  "sections": [
+    {
+      "heading": "An objection about people",
+      "certainty": "quran",
+      "label": "Qur’an 11:27–31",
+      "paragraphs": [
+        "The leaders dismissed Nūḥ’s followers as people of low standing. They accused them of making a hasty choice. Nūḥ asked who would help him before Allah if he drove believers away. He would never claim that Allah had no good in store for people the leaders looked down on. Allah knew what was inside them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two moments aboard",
+      "certainty": "quran",
+      "label": "Qur’an 23:28–29",
+      "paragraphs": [
+        "Nūḥ was told to praise Allah for rescue once he and his companions were settled aboard. He was also taught to ask his Lord for a blessed landing. The journey still stretched ahead of them."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the leaders missed",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 28–31",
+      "paragraphs": [
+        "Al-Saʿdī examines the leaders’ argument. An insult aimed at the people who accept a message tells us little about whether the message is true. He also takes the prayer for landing into everyday travel, when a family reaches a place to stay."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Social standing cannot reveal a person’s intentions.",
+    "Remember Allah at the start and end of a journey."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:27–31",
+      "usage": "An objection about people"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "23:28–29",
+      "usage": "Two moments aboard"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 28–31",
+      "usage": "What the leaders missed"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 26–32 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "saadi_confidence",
+  "title": "A Dream Shared in Confidence",
+  "subtitle": "Why Yaʿqūb chose his words carefully",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_confidence",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 129–138 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "Yūsuf told his father about a dream. Yaʿqūb saw both a gift to celebrate and a reason to be careful about sharing the news.",
+  "sections": [
+    {
+      "heading": "More than a warning",
+      "certainty": "quran",
+      "label": "Qur’an 12:4–6",
+      "paragraphs": [
+        "Yūsuf described the sun, moon and eleven stars bowing to him. Yaʿqūb addressed him tenderly and advised him to keep the vision from his brothers. He also spoke of how Allah would complete His favour on Yūsuf and the family of Yaʿqūb, as He had done for Ibrāhīm and Isḥāq before them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "When a warning is useful",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 134–136",
+      "paragraphs": [
+        "Al-Saʿdī distinguishes a truthful warning given to protect someone from spreading a hurtful story. Yaʿqūb spoke to the person who needed the advice. The chapter also asks us to consider what families can share when one member receives a gift, and how important it is to deal fairly with children."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "One choice leads to another",
+      "certainty": "quran",
+      "label": "Qur’an 12:15–18",
+      "paragraphs": [
+        "Later the brothers left Yūsuf in a well. They came home crying, described a wolf attack and brought a shirt stained with false blood. Piling one story on another could not convince their father. He turned to Allah for help."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A warning can be truthful, private and kind.",
+    "A gift to one person can benefit a whole family."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:4–6",
+      "usage": "More than a warning"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 134–136",
+      "usage": "When a warning is useful"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:15–18",
+      "usage": "One choice leads to another"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 129–138 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

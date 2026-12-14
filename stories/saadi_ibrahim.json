@@ -1,0 +1,84 @@
+{
+  "id": "saadi_ibrahim",
+  "title": "Ibrāhīm’s Prayer for Those Who Came Later",
+  "subtitle": "Looking beyond the work in front of you",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_ibrahim",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 43–52 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "Two builders were raising the foundations of the House. Their thoughts reached much further than the stones in front of them, to families who would come long after them.",
+  "sections": [
+    {
+      "heading": "An example to follow",
+      "certainty": "quran",
+      "label": "Qur’an 16:123",
+      "paragraphs": [
+        "The Qur’an tells the Prophet Muḥammad to follow the way of Ibrāhīm, who devoted himself to Allah and turned away from associating partners with Him."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The builders look ahead",
+      "certainty": "quran",
+      "label": "Qur’an 2:127–129, 14:37",
+      "paragraphs": [
+        "While raising the foundations, Ibrāhīm and Ismāʿīl asked Allah to accept their work. They prayed for a community among their descendants devoted to Him. In another prayer, Ibrāhīm described settling some of his family in a valley without crops near the Sacred House. He asked for hearts to incline towards them and for fruits so they might give thanks."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Work that still needs a prayer",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 51–52",
+      "paragraphs": [
+        "Al-Saʿdī asks us to notice the two things the builders did together. They put care into the task and still asked Allah to accept it. He sees another connection in the prayer for fruit. A practical need can serve a greater purpose when a gift leads to gratitude."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Careful work and humility belong together.",
+    "A prayer for daily needs can also express a spiritual hope."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "16:123",
+      "usage": "An example to follow"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:127–129, 14:37",
+      "usage": "The builders look ahead"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 51–52",
+      "usage": "Work that still needs a prayer"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 43–52 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

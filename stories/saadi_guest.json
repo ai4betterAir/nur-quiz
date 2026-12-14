@@ -1,0 +1,103 @@
+{
+  "id": "saadi_guest",
+  "title": "Ibrāhīm Brings the Meal Closer",
+  "subtitle": "Small details of a generous welcome",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "saadi_guest",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 52–55 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "Strangers arrived at Ibrāhīm’s home. A greeting, a quiet trip to his family and a short question show how he made room for his visitors.",
+  "sections": [
+    {
+      "heading": "A quiet welcome",
+      "certainty": "quran",
+      "label": "Qur’an 51:24–28",
+      "paragraphs": [
+        "After exchanging greetings, Ibrāhīm slipped away to his family. He returned with a generous meal, brought it close to his guests and invited them to eat. Their hesitation troubled him, but they reassured him and brought good news."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An invitation with room to choose",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 52–53",
+      "paragraphs": [
+        "Al-Saʿdī notices how much Ibrāhīm did himself. The guests could stay where they were. He brought good food close and offered it with a gentle question. Think of a visitor who is shy about asking for help. Putting a cup of water within reach may be a kindness in itself."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What makes a heart sound?",
+      "certainty": "quran",
+      "label": "Qur’an 26:88–89, 37:83–84",
+      "paragraphs": [
+        "Ibrāhīm is described as coming to his Lord with a sound heart. In another passage, his prayer looks ahead to a Day when wealth and children will be of no benefit except for the one who comes to Allah with a sound heart."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Looking inward",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 54–55",
+      "paragraphs": [
+        "Al-Saʿdī describes a heart filled with goodness and free of arrogance, showing off and doubts that obstruct sound understanding. Two hosts can set out identical meals while hoping for very different things."
+      ],
+      "sourceIds": [
+        "passage-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Make it easy for a guest to accept a kindness.",
+    "Sincerity matters even when others see a good deed."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "51:24–28",
+      "usage": "A quiet welcome"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 52–53",
+      "usage": "An invitation with room to choose"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "26:88–89, 37:83–84",
+      "usage": "What makes a heart sound?"
+    },
+    {
+      "id": "passage-4",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 54–55",
+      "usage": "Looking inward"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 52–55 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

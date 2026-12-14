@@ -1,0 +1,103 @@
+{
+  "id": "saadi_brothers",
+  "title": "Two Brothers with One Task",
+  "subtitle": "How Mūsā made room for Hārūn",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_brothers",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 82–91 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "Mūsā had been given a difficult task. Among his requests to Allah was a remarkable gift for someone else, a share in that mission for his brother.",
+  "sections": [
+    {
+      "heading": "What they hoped to do together",
+      "certainty": "quran",
+      "label": "Qur’an 20:25–36",
+      "paragraphs": [
+        "Mūsā asked for ease and for his words to be understood. He named Hārūn, his brother, as the helper he wanted beside him. He hoped they would glorify Allah often and remember Him together. Allah granted the request."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A listener in mind",
+      "certainty": "quran",
+      "label": "Qur’an 20:42–46",
+      "paragraphs": [
+        "Both brothers were sent with Allah’s signs. They were to speak gently to Pharaoh in the hope that he might take heed or become mindful. Even as the brothers voiced their fear, Allah reassured them that He heard and saw."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A gift for a brother",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 86–89",
+      "paragraphs": [
+        "Al-Saʿdī sees generosity in Mūsā’s request. Hārūn gained an opportunity to share in good. The chapter also treats clarity as a service to the listener. A teacher can put this into practice by checking what a pupil actually understood."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A path back",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 90–91",
+      "paragraphs": [
+        "Later in the chapter, al-Saʿdī brings together four parts of Qur’an 20:82. A person turns back to Allah, believes, acts rightly and continues on the path of guidance. The last part asks what happens after the first good decision."
+      ],
+      "sourceIds": [
+        "passage-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Clear speech serves the listener.",
+    "A shared task can bring people together in remembrance."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "20:25–36",
+      "usage": "What they hoped to do together"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "20:42–46",
+      "usage": "A listener in mind"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 86–89",
+      "usage": "A gift for a brother"
+    },
+    {
+      "id": "passage-4",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 90–91",
+      "usage": "A path back"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 82–91 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

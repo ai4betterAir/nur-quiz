@@ -1,0 +1,84 @@
+{
+  "id": "saadi_river",
+  "title": "A Mother, a Sister and a Promise",
+  "subtitle": "How trust shaped a family’s next step",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_river",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 72–76 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "Mūsā’s mother knew Allah had promised to return her baby. Once he was out of sight, there was still something her family could do.",
+  "sections": [
+    {
+      "heading": "Across the water",
+      "certainty": "quran",
+      "label": "Qur’an 28:7–11",
+      "paragraphs": [
+        "Mūsā’s mother was told to nurse him and, when she feared for him, to put him into the river. Allah promised to bring him back and make him a messenger. Pharaoh’s household took him in. His mother came close to revealing the secret. With her heart strengthened, she asked her daughter to follow him."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A way back home",
+      "certainty": "quran",
+      "label": "Qur’an 28:12–13",
+      "paragraphs": [
+        "The baby would not nurse from the women offered to him. His sister spotted an opening. She offered to direct the household to people who would care for him faithfully. Through these events, mother and child were reunited."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Fear and trust",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 75–76",
+      "paragraphs": [
+        "Al-Saʿdī pauses over the mother’s fear. Feeling afraid for a child is natural and compatible with faith. He also asks us to notice that she sent her daughter even after receiving the promise. Taking the steps available to her was part of trusting Allah."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Fear can coexist with faith.",
+    "Taking a practical step can express trust."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "28:7–11",
+      "usage": "Across the water"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "28:12–13",
+      "usage": "A way back home"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 75–76",
+      "usage": "Fear and trust"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 72–76 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "saadi_work",
+  "title": "Mūsā and the Offer of Work",
+  "subtitle": "A kindness at the well leads to a conversation about trust",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_work",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 77–81 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "When Mūsā helped two women water their flock, he was a traveller in need of help himself. A conversation in their family home soon changed his circumstances.",
+  "sections": [
+    {
+      "heading": "A visitor in the shade",
+      "certainty": "quran",
+      "label": "Qur’an 28:23–25",
+      "paragraphs": [
+        "Mūsā noticed two women waiting with their animals. He listened to their explanation and watered the flock. In the shade he told his Lord how much he needed whatever good Allah might send. One of the women came back with a message. Her father wanted to thank him for the work."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Terms that both sides understood",
+      "certainty": "quran",
+      "label": "Qur’an 28:26–28",
+      "paragraphs": [
+        "One daughter suggested hiring Mūsā. She valued both ability and trustworthiness. Her father proposed an agreement involving work for a stated term, with extra time left to Mūsā’s choice. He said he wished to avoid making life difficult. Mūsā made clear that either term could be completed without a further claim on him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Thanks after the fact",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 79–81",
+      "paragraphs": [
+        "Al-Saʿdī distinguishes helping sincerely from seeking a reward. If thanks or a gift comes afterwards without being requested, that alone need not spoil the original intention. He also directs attention to the person offering work. A fair employer looks for ability and honesty and takes care over the burden placed on a worker."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Unrequested thanks can follow a sincere kindness.",
+    "People who offer work have responsibilities too."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "28:23–25",
+      "usage": "A visitor in the shade"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "28:26–28",
+      "usage": "Terms that both sides understood"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 79–81",
+      "usage": "Thanks after the fact"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 77–81 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "saadi_review",
+  "title": "From the First Question to the Last Prayer",
+  "subtitle": "A closing review of the book",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "saadi_review",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 164–169 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "The collection began with a learner and a teacher. It ends with thanks, a prayer for parents and questions that send us back through the stories.",
+  "sections": [
+    {
+      "heading": "Remembering those who cared for us",
+      "certainty": "quran",
+      "label": "Qur’an 17:23–24",
+      "paragraphs": [
+        "The Qur’an calls for kindness towards parents, including speaking graciously to them in old age. It teaches a prayer asking Allah to show them mercy in remembrance of the care they gave when their child was small."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two sides of a lesson",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 165–168",
+      "paragraphs": [
+        "The compiler gives thanks for the work behind the book and prays for his parents. The summary pairs everyday skills with particular people. Mūsā asked to learn. Yūsuf answered a returning questioner generously. Ibrāhīm welcomed guests. Picture a study circle at someone’s home. All three examples could matter in one evening."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why return to Yūsuf?",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 130, 157–158, 169",
+      "paragraphs": [
+        "One final question asks what makes a story especially fine. The opening of the chapter on Yūsuf calls it one of the finest, tracing changes from fear to safety, captivity to freedom and division to reunion. The reader can follow the same family through them all. At the end, earlier moments of kindness take on new meaning."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Compare how different people responded to a similar challenge.",
+    "Trace a lesson to the passage or discussion that supports it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "17:23–24",
+      "usage": "Remembering those who cared for us"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 165–168",
+      "usage": "Two sides of a lesson"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 130, 157–158, 169",
+      "usage": "Why return to Yūsuf?"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 164–169 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "saadi_cave",
+  "title": "What the Cave Helped People Understand",
+  "subtitle": "Choosing the question that matters",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "saadi_cave",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 159–163 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "The young people had taken shelter to protect their faith. When others learned of them much later, their experience helped answer a question far bigger than how many had entered the cave.",
+  "sections": [
+    {
+      "heading": "Faith before shelter",
+      "certainty": "quran",
+      "label": "Qur’an 18:10–16",
+      "paragraphs": [
+        "The young believers prayed for mercy and guidance. Allah increased them in guidance and strengthened their hearts when they stood up and declared their Lord to be the Lord of the heavens and earth. They withdrew to the cave, trusting in His mercy."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A sign for people outside",
+      "certainty": "quran",
+      "label": "Qur’an 18:19–22",
+      "paragraphs": [
+        "When the sleepers awoke, one went to find food. Allah made their story known so people could understand that His promise is true and that the Hour is certain. People also debated the size of the group. The passage directs attention to what can be supported by knowledge."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Choosing where to ask",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 160–163",
+      "paragraphs": [
+        "Al-Saʿdī begins by placing the marvel of the cave among the many signs of Allah. He ends by asking how a reader spends time. A minor dispute can absorb a whole lesson. For a question worth pursuing, he advises seeking someone who knows the subject and can be trusted."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Take a question to someone with knowledge and integrity.",
+    "An extraordinary event can point to a larger truth."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:10–16",
+      "usage": "Faith before shelter"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:19–22",
+      "usage": "A sign for people outside"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 160–163",
+      "usage": "Choosing where to ask"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 159–163 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

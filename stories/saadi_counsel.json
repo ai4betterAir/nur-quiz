@@ -1,0 +1,84 @@
+{
+  "id": "saadi_counsel",
+  "title": "The Man Who Came Back to Yūsuf",
+  "subtitle": "A forgotten favour and a generous answer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_counsel",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 142–151 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "A former prisoner came back to Yūsuf after years had passed. He needed an answer to a difficult question. He was also the man who had forgotten to pass on Yūsuf’s request.",
+  "sections": [
+    {
+      "heading": "A question travels back to prison",
+      "certainty": "quran",
+      "label": "Qur’an 12:42–46",
+      "paragraphs": [
+        "Yūsuf had asked a companion to mention him to his master, but the request went unremembered for years. When the king told his puzzling dream, that same man asked to be sent to Yūsuf. He addressed Yūsuf as a man of truth and hoped to carry an explanation back to the people."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Food for two periods of time",
+      "certainty": "quran",
+      "label": "Qur’an 12:47–49",
+      "paragraphs": [
+        "Yūsuf spoke of years of good harvests followed by severe years. He explained what to do straight away. The people should plant diligently, eat a little and protect most of the harvest for the difficult period. He also gave them hope of rain and pressing produce again."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A teacher’s response to disappointment",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 147–151",
+      "paragraphs": [
+        "Al-Saʿdī notices what was missing from Yūsuf’s reply. He did not begin by scolding the messenger for forgetting him. He answered generously. The book also distinguishes saving supplies for people’s benefit from holding goods back in a way that harms them."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A helpful teacher can answer without humiliating someone.",
+    "Useful advice explains what to do with new information."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:42–46",
+      "usage": "A question travels back to prison"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:47–49",
+      "usage": "Food for two periods of time"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 147–151",
+      "usage": "A teacher’s response to disappointment"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 142–151 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "saadi_lut",
+  "title": "Lūṭ Asks for Support",
+  "subtitle": "What makes a bystander helpful?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_lut",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 57–62 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "Lūṭ faced a crowd at his door. In the middle of his distress, he asked whether a single person among them would have the good sense to act.",
+  "sections": [
+    {
+      "heading": "A question for the crowd",
+      "certainty": "quran",
+      "label": "Qur’an 11:77–81",
+      "paragraphs": [
+        "When the visitors arrived, Lūṭ was anxious for them. As people rushed towards his home, he urged the crowd to be mindful of Allah and to spare him disgrace before his guests. He asked whether anyone among them had sound judgement. He longed for strong support. The messengers then reassured him."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The neighbour who steps forward",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 59–60",
+      "paragraphs": [
+        "Al-Saʿdī connects good judgement with helping people who are being treated unfairly. He explains that even a person who has done wrong can help prevent a particular wrong. Accepting that help need not imply approval of the person’s other actions."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A careful distinction about speech",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 58–59",
+      "paragraphs": [
+        "The chapter also discusses indirect speech. Al-Saʿdī describes a speaker who intends a truthful meaning while a listener may understand another. He considers the purpose of achieving good or preventing harm. A made-up accusation falls outside his description."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Good judgement can be shown by helping another person.",
+    "Accepting help with a good act does not endorse everything a helper does."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:77–81",
+      "usage": "A question for the crowd"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 59–60",
+      "usage": "The neighbour who steps forward"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 58–59",
+      "usage": "A careful distinction about speech"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 57–62 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

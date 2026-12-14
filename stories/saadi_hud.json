@@ -1,0 +1,84 @@
+{
+  "id": "saadi_hud",
+  "title": "Hūd and the Buildings on the Heights",
+  "subtitle": "Why a familiar example can change a conversation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_hud",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 33–38 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "Imagine looking up at a grand building you pass every day. Hūd asked his people to look again and think about why they had built it.",
+  "sections": [
+    {
+      "heading": "A question about the skyline",
+      "certainty": "quran",
+      "label": "Qur’an 26:128–135",
+      "paragraphs": [
+        "Hūd spoke to ʿĀd about the landmarks they put on high ground for amusement. He asked about the structures they made as though they would live forever. Then he reminded them of gifts they already knew, including livestock, children, gardens and springs."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Teaching from nearby places",
+      "certainty": "quran",
+      "label": "Qur’an 46:27",
+      "paragraphs": [
+        "The Qur’an reminds its listeners of towns all around them and the different signs shown to their people. The listeners could begin with places close to home as they thought about those warnings."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question for the builder",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 34–37",
+      "paragraphs": [
+        "Al-Saʿdī encourages a teacher to begin with what matters most and choose examples people can grasp. He makes a further distinction about buildings. A home that meets a real need and a monument put up for empty display may both be large. The purpose helps explain the difference."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A familiar example can make advice easier to understand.",
+    "Consider what a project is for and whom it serves."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "26:128–135",
+      "usage": "A question about the skyline"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "46:27",
+      "usage": "Teaching from nearby places"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 34–37",
+      "usage": "A question for the builder"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 33–38 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

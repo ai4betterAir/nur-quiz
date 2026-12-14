@@ -2,7 +2,7 @@
 
 The [starting revision](https://github.com/ai4betterAir/nur-quiz/tree/b249dc141cac3cd0f36e173b9b60fc984ea61b8c) contained 587 active questions across 68 banks. All 587 prompts were distinct after trimming and ignoring case. The catalogue excludes three older general knowledge files. General Knowledge had 76 questions, Science 54 and Islamic Studies 457. The home page still displayed 333.
 
-[See the 285 added questions and remaining reading by book](question-progress.md).
+[See the added questions and remaining reading by book](question-progress.md).
 
 ## What was already in Islamic Studies?
 

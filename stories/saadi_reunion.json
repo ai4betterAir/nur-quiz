@@ -1,0 +1,84 @@
+{
+  "id": "saadi_reunion",
+  "title": "What Yūsuf Remembered at the Reunion",
+  "subtitle": "A family finds words for grief and gratitude",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_reunion",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 152–158 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "Years separated a boy in a well from the man welcoming his family into Egypt. At their reunion, Yūsuf chose to speak about kindness he could now recognise along the way.",
+  "sections": [
+    {
+      "heading": "What the brothers could say",
+      "certainty": "quran",
+      "label": "Qur’an 12:81–87",
+      "paragraphs": [
+        "When another brother remained behind in Egypt, the eldest advised the others to tell their father what they knew. They could not claim knowledge of what was hidden. Yaʿqūb grieved deeply for Yūsuf. Still, he sent his sons to seek news of both missing brothers."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A memory from the well",
+      "certainty": "quran",
+      "label": "Qur’an 12:15, 89–100",
+      "paragraphs": [
+        "At the well Yūsuf had received reassurance that one day he would tell his brothers about what they had done. Years later he asked them if they knew what they had done to him and his brother. Recognition followed. When the whole family arrived, he welcomed them into Egypt in safety, by Allah’s will. He remembered being brought out of prison and the journey that brought them together."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What became clear afterwards",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 154–158",
+      "paragraphs": [
+        "Al-Saʿdī reads Yaʿqūb’s grief alongside his patience. His sadness did not stop him turning to Allah or sending his sons to search. For Yūsuf, the early dream and the reassurance in the well were gifts even before he could see how events would fit together."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Grief and hope can coexist.",
+    "Remembering a kindness can change how we tell a hard story."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:81–87",
+      "usage": "What the brothers could say"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:15, 89–100",
+      "usage": "A memory from the well"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 154–158",
+      "usage": "What became clear afterwards"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 152–158 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

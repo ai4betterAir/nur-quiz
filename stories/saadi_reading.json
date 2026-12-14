@@ -1,0 +1,84 @@
+{
+  "id": "saadi_reading",
+  "title": "Reading the Stories with Al-Saʿdī",
+  "subtitle": "Where did these lessons come from?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "saadi_reading",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 6–17 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "Before the first story begins, the compiler describes a second journey. He gathered observations scattered through two works and read them aloud to a teacher in Riyadh.",
+  "sections": [
+    {
+      "heading": "A reader with a purpose",
+      "certainty": "quran",
+      "label": "Qur’an 12:111",
+      "paragraphs": [
+        "At the end of Sūrah Yūsuf, the reader is invited to find a lesson in the stories. Think of two questions to take into a chapter. What happened to this person? What can I learn from the way the person responded?"
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A boy who became a teacher",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 13–16",
+      "paragraphs": [
+        "The short biography takes us to ʿUnayzah. As a boy, ʿAbd al-Raḥmān al-Saʿdī completed his memorisation of the Qur’an at eleven. He continued studying with teachers. In time, people in the same town came to him for lessons and advice. He also supported charitable work."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "From two works to one collection",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 9–11",
+      "paragraphs": [
+        "The compiler drew observations from one work by al-Saʿdī and added related material from another. In Riyadh he read the collection to ʿAbdullāh ibn ʿAqīl over several meetings and received guidance. We can follow that care by distinguishing a verse, a scholar’s explanation and an example we think of ourselves."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A story can teach us how to act.",
+    "A commentary explains a passage in a scholar’s own words."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:111",
+      "usage": "A reader with a purpose"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 13–16",
+      "usage": "A boy who became a teacher"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 9–11",
+      "usage": "From two works to one collection"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 6–17 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

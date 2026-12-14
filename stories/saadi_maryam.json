@@ -1,0 +1,103 @@
+{
+  "id": "saadi_maryam",
+  "title": "Maryam’s Guardian and the Helpers of ʿĪsā",
+  "subtitle": "How care passes from one person to another",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_maryam",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 125–128 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "A guardian visited Maryam and found a gift he had not brought. That visit stirred a prayer of his own. Years later, Maryam’s son would ask others to stand beside him.",
+  "sections": [
+    {
+      "heading": "A visit and a prayer",
+      "certainty": "quran",
+      "label": "Qur’an 3:35–41",
+      "paragraphs": [
+        "Maryam’s mother dedicated her child to Allah. Maryam grew up under the care of Zakariyyā. Each time he visited her place of worship he found provision with her. Maryam told him that Allah provides without measure. There he asked for good offspring. The angels announced Yaḥyā and described him as a prophet among the righteous."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A child speaks",
+      "certainty": "quran",
+      "label": "Qur’an 19:27–33",
+      "paragraphs": [
+        "When Maryam returned to her people carrying her baby, she pointed to him. The people wondered how they could speak with an infant. ʿĪsā spoke of being Allah’s servant and a prophet. He spoke, too, of prayer, charity and kindness to his mother."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Helpers answer",
+      "certainty": "quran",
+      "label": "Qur’an 3:52–53",
+      "paragraphs": [
+        "Later, when ʿĪsā asked who would help him in Allah’s cause, the disciples answered. They declared their faith and prayed to be counted among the witnesses."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Help at different ages",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 126–128",
+      "paragraphs": [
+        "Al-Saʿdī sees a good guardian as a gift because daily care shapes a child’s conduct. He also describes the speech of ʿĪsā as a sign for the young prophet and an honour for Maryam. Later, the disciples’ support helped the message reach others."
+      ],
+      "sourceIds": [
+        "passage-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A guardian can learn from the person in their care.",
+    "The chapter connects several different forms of support."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "3:35–41",
+      "usage": "A visit and a prayer"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:27–33",
+      "usage": "A child speaks"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "3:52–53",
+      "usage": "Helpers answer"
+    },
+    {
+      "id": "passage-4",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 126–128",
+      "usage": "Help at different ages"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 125–128 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

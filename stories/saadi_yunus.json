@@ -1,0 +1,84 @@
+{
+  "id": "saadi_yunus",
+  "title": "Yūnus Before and After the Darkness",
+  "subtitle": "A prayer with a history",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_yunus",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 92–95 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "The prayer of Yūnus is often remembered for where he made it. This chapter also asks what he had been doing before the crisis arrived.",
+  "sections": [
+    {
+      "heading": "A turning point at sea",
+      "certainty": "quran",
+      "label": "Qur’an 37:139–146",
+      "paragraphs": [
+        "Yūnus boarded a laden ship. Lots were drawn, and his lot was among those that lost. A great fish swallowed him. Here the account pauses to say what would have happened had he not been among those who glorified Allah. He was later brought out onto the open shore in a weakened state."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The name in another passage",
+      "certainty": "quran",
+      "label": "Qur’an 21:87–88, 37:147–148",
+      "paragraphs": [
+        "Sūrah al-Anbiyāʾ calls him Dhū al-Nūn, the man of the fish. In the darkness he called on Allah, glorified Him and acknowledged his wrong. Allah answered. Sūrah al-Ṣāffāt also tells of his mission to a hundred thousand people or more, who believed."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two applications",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 93–95",
+      "paragraphs": [
+        "Al-Saʿdī encourages remembrance in times of ease as well as hardship. He also draws a separate lesson from the ship. If several claims are equal and there is no better way to choose, drawing lots can resolve a tie. Imagine choosing which of two equally ready teams will present first."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Build a habit of remembrance in ordinary times.",
+    "A fair draw has a limited purpose when claims are equal."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "37:139–146",
+      "usage": "A turning point at sea"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "21:87–88, 37:147–148",
+      "usage": "The name in another passage"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 93–95",
+      "usage": "Two applications"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 92–95 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

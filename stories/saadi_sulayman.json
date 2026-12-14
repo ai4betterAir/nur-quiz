@@ -1,0 +1,84 @@
+{
+  "id": "saadi_sulayman",
+  "title": "Sulaymān and the Queen’s Careful Answer",
+  "subtitle": "How much can a leader learn from a reply?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_sulayman",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 102–105 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "A queen arrived in a new place and saw something strangely familiar. She was asked whether her own throne looked like the one in front of her. She chose her words carefully.",
+  "sections": [
+    {
+      "heading": "Before the queen arrived",
+      "certainty": "quran",
+      "label": "Qur’an 27:38–41",
+      "paragraphs": [
+        "Sulaymān asked his assembly who could bring the queen’s throne before her people came to him. When he saw it before him, he recognised a favour from his Lord and reflected on gratitude. He then asked that its appearance be changed for her."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A measured reply",
+      "certainty": "quran",
+      "label": "Qur’an 27:42–44",
+      "paragraphs": [
+        "When the queen arrived, she was asked whether her throne looked like the one before her. Her reply conveyed that it looked just like it. Later she entered a hall and took its glass surface for water. Once she learned what it was, she acknowledged her earlier wrong and submitted with Sulaymān to Allah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Learning about another person",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 104–105",
+      "paragraphs": [
+        "Al-Saʿdī draws a lesson for leaders from the exchange about the throne. Hearing a report about someone’s judgement is one thing. Seeing how they handle a question adds another kind of evidence. He also stresses the importance of good advisers."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A familiar appearance may deserve a cautious answer.",
+    "Leadership includes learning about the people we rely on."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "27:38–41",
+      "usage": "Before the queen arrived"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "27:42–44",
+      "usage": "A measured reply"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 104–105",
+      "usage": "Learning about another person"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 102–105 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

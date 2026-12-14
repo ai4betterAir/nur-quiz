@@ -1,0 +1,85 @@
+{
+  "id": "saadi_adam",
+  "title": "Ādam and the Limits of Knowledge",
+  "subtitle": "What to say when we do not know",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_adam",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 18–25 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "A question was put to the angels. They could have said only that they did not know. Their reply also acknowledged who had taught them everything they did know.",
+  "sections": [
+    {
+      "heading": "A lesson in the names",
+      "certainty": "quran",
+      "label": "Qur’an 2:30–33",
+      "paragraphs": [
+        "Allah announced that He would place a successor on earth. The angels asked about what might happen there. Allah taught Ādam the names and then asked the angels to name what was shown to them. They acknowledged the limits of their knowledge. Ādam then told them the names."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "After the mistake",
+      "certainty": "quran",
+      "label": "Qur’an 7:22–23",
+      "paragraphs": [
+        "After eating from the tree, Ādam and his wife heard their Lord’s call. They spoke together, acknowledged the wrong they had done to themselves and asked for forgiveness and mercy."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What a learner can give",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 22–25",
+      "paragraphs": [
+        "Al-Saʿdī describes teaching others as a way to thank Allah for knowledge. If a question goes beyond us, we can say so. When the wisdom behind something escapes us, he advises recognising our limits and trusting Allah’s wisdom.",
+        "He closes by comparing humans and jinn. In his discussion both are accountable for choices and subject to commands, prohibitions, reward and punishment."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Share what you know and admit what you do not.",
+    "A mistake can be followed by a sincere return to Allah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:30–33",
+      "usage": "A lesson in the names"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:22–23",
+      "usage": "After the mistake"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 22–25",
+      "usage": "What a learner can give"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 18–25 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

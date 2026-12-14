@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-**285 new questions in 60 units** bring Islamic Studies to **742 questions**. Of these, 556 now accompany 92 stories and 186 remain in the earlier standalone banks. All 457 original prompts and answer files are unchanged. General Knowledge and Science retain 76 and 54 questions respectively, for 872 active questions across the site.
+Islamic Studies now has **880 questions**, including 694 linked to 115 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The [first book collection](stories-of-the-prophets-plan.md) adds another 138 in 23 lessons and keeps two earlier lessons in its reading order. That makes 423 additions since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,010 active questions across the site.
+
+[Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
 ## Coverage by book
 
@@ -19,8 +21,8 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | The Wisdom of Hakim Luqman | 1 | 4 | Remaining numbered sayings, including advice about friendship and taking care of entrusted property. Check attribution independently. |
 | The Sublime Beauty of the Prophet | 2 | 8 | Meals, fruit, night conversation, fasting and recitation. Keep the edition’s notes on individual reports. |
 | Atlas of the Islamic Conquests | 1 | 4 | Regional geography, historical cities and timelines. Check the scanned map labels and dates against the accompanying text. |
-| The Stories of the Prophets | 2 | 8 | Additional lessons from Nūḥ, Hūd, Ṣāliḥ, Ibrāhīm, Ayyūb and Yūsuf. Compare each lesson with the existing narrative quizzes. |
-| **Total** | **60** | **285** | |
+| The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
+| **Total** | **83** | **423** | |
 
 The two *Miracles & Merits* files have different page layouts. The two units cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. The Atlas and Luqmān collection were checked using selected scanned pages. The Grade 5 maths workbook was excluded.
 
@@ -28,15 +30,15 @@ The two *Miracles & Merits* files have different page layouts. The two units cit
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 49 | 62 |
+| Qur’an | 13 | 67 | 80 |
 | Hadith | 5 | 39 | 44 |
 | Seerah | 28 | 18 | 46 |
 | Fiqh (Islamic Rulings) | 5 | 4 | 9 |
 | Islamic History | 21 | 13 | 34 |
-| Prophets in Islam | 375 | 133 | 508 |
+| Prophets in Islam | 375 | 241 | 616 |
 | Worship (Ibadah) | 5 | 4 | 9 |
-| Islamic Manners and Character | 5 | 25 | 30 |
-| **Islamic Studies** | **457** | **285** | **742** |
+| Islamic Manners and Character | 5 | 37 | 42 |
+| **Islamic Studies** | **457** | **423** | **880** |
 
 ## Review still needed
 
@@ -758,3 +760,302 @@ Al-Saʿdī, The Stories of the Prophets · PDF pp. 160–161 (183-page edition)
 2. What decision did the group make even though the time question remained unsettled?
 3. Which picnic plan illustrates appointing a representative?
 4. Which two considerations does al-Saʿdī bring together when discussing the choice of food?
+
+### 61. [Reading the Stories with Al-Saʿdī](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_reading)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 6–17 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_reading_quiz.json)
+
+1. Which part of a story helps us see how someone met a difficulty?
+2. Which question best follows the invitation in the closing verse of Sūrah Yūsuf?
+3. What did al-Saʿdī learn by heart as a boy?
+4. How did the people of ʿUnayzah later benefit from al-Saʿdī’s studies?
+5. Why did the compiler hold several reading sessions in Riyadh?
+6. A pupil invents a playground example to illustrate a verse. How should it be labelled?
+
+### 62. [Ādam and the Limits of Knowledge](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_adam)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 18–25 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_adam_quiz.json)
+
+1. Who heard Ādam give the names after admitting the limits of their knowledge?
+2. What did Ādam and his wife ask for alongside forgiveness?
+3. You know how to read a word your friend finds hard. How can you share what you know?
+4. What should a student do when asked to explain a passage they have never studied?
+5. How does al-Saʿdī advise responding when the wisdom of a divine command is unclear?
+6. In the final observation on Ādam, what comparison does al-Saʿdī make between humans and jinn?
+
+### 63. [Nūḥ and the People Others Overlooked](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_nuh)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 26–32 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_nuh_quiz.json)
+
+1. What did the leaders assume about how the followers had made their choice?
+2. Who, according to Nūḥ, knew what was in the followers’ hearts?
+3. What danger did Nūḥ point out in sending believers away?
+4. What did Nūḥ ask for as he thought ahead to the end of the voyage?
+5. Which reply best addresses the flaw in the leaders’ argument?
+6. Which everyday moment does al-Saʿdī connect to the prayer for landing?
+
+### 64. [Hūd and the Buildings on the Heights](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_hud)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 33–38 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_hud_quiz.json)
+
+1. Where could the people see the landmarks Hūd spoke about?
+2. Which pair did Hūd mention when reminding his people about water and plants?
+3. What attitude towards time did Hūd question in the builders?
+4. What feature of the towns in verse 46:27 makes the reminder especially familiar?
+5. Which information would best help evaluate two equally large building projects in this discussion?
+6. How could a teacher use the method described here to explain sharing water?
+
+### 65. [Ṣāliḥ and a Question About Ancestors](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_salih)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 39–42 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_salih_quiz.json)
+
+1. How had the people viewed Ṣāliḥ before this disagreement?
+2. What reason did the people give for keeping their form of worship?
+3. Whose command did Ṣāliḥ fear disobeying despite the pressure from his people?
+4. What do the three messengers say about the source of their reward?
+5. Why does al-Saʿdī link the rejection of Ṣāliḥ to the other messengers?
+6. A pupil says an unfair rule must be right because it has lasted for years. What question tests that claim?
+
+### 66. [Ibrāhīm’s Prayer for Those Who Came Later](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_ibrahim)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 43–52 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_ibrahim_quiz.json)
+
+1. Which instruction in Sūrah al-Naḥl does the book cite as evidence that Ibrāhīm’s example continues?
+2. Besides fruit, what did Ibrāhīm ask for the family near the Sacred House in 14:37?
+3. What did Ibrāhīm hope his family would do when given fruits?
+4. How far into the future did the builders’ prayer reach?
+5. Why does al-Saʿdī draw attention to the builders asking for acceptance?
+6. Which example best reflects the link between practical needs and gratitude?
+
+### 67. [Ibrāhīm Brings the Meal Closer](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_guest)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 52–55 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_guest_quiz.json)
+
+1. Where did Ibrāhīm place the food when he served his guests?
+2. What did Ibrāhīm do between greeting the visitors and bringing their meal?
+3. What extra effort did Ibrāhīm spare the guests by bringing the meal to them?
+4. Which invitation gives a shy visitor a choice in the spirit of this chapter?
+5. Which two things are mentioned alongside the sound heart in Ibrāhīm’s prayer?
+6. Which motive best fits al-Saʿdī’s account of a sound heart?
+
+### 68. [Lūṭ Asks for Support](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_lut)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 57–62 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_lut_quiz.json)
+
+1. Whom did Lūṭ challenge to show good judgement?
+2. What did Lūṭ wish he could turn to as the crowd pressed forward?
+3. Someone at school is being picked on. Which response helps them?
+4. How does al-Saʿdī view help from someone who has also done wrong?
+5. What would count as sound judgement in the chapter’s description of a bystander?
+6. What limits does the book place on the indirect speech discussed in this chapter?
+
+### 69. [Shuʿayb and the Market Stall](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_market)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 63–71 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_market_quiz.json)
+
+1. How did Shuʿayb describe the people’s circumstances when he warned them about measuring goods?
+2. What connection surprised the people in their reply to Shuʿayb?
+3. Which phrase best captures the limit Shuʿayb placed on his own efforts at reform?
+4. A customer pays for a full bag of grain. What should the seller hand over?
+5. Which shopkeeper provides the strongest example when teaching fairness?
+6. Which detail supports al-Saʿdī’s conclusion about who was addressed by practical duties?
+
+### 70. [A Mother, a Sister and a Promise](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_river)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 72–76 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_river_quiz.json)
+
+1. How was the girl who followed baby Mūsā related to his mother?
+2. Which came first in the account of the family’s separation?
+3. What quality did the sister highlight about the household she recommended?
+4. Which two events worked together to open a way home for Mūsā?
+5. Which detail most directly challenges the idea that trust requires doing nothing?
+6. What does the chapter suggest about a parent who feels worried for a child?
+
+### 71. [Mūsā and the Offer of Work](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_work)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 77–81 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_work_quiz.json)
+
+1. What prompted the father to invite Mūsā to his home?
+2. What makes the prayer in the shade especially open-ended?
+3. Whose choice was it to complete the additional period of service?
+4. What concern did the father express for Mūsā when offering work?
+5. Why does the timing of the father’s offer matter to the book’s discussion of sincerity?
+6. Which organiser best applies the father’s concern to a class project?
+
+### 72. [Two Brothers with One Task](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_brothers)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 82–91 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_brothers_quiz.json)
+
+1. Which shared practice did Mūsā hope would grow as the brothers worked together?
+2. How did Allah respond to Mūsā’s requests in this passage?
+3. What possible response from Pharaoh was the gentle approach meant to encourage?
+4. How did Hārūn himself benefit from his brother’s request, in al-Saʿdī’s reading?
+5. What is a useful way for a teacher to check whether an explanation was clear?
+6. Which sequence captures the four elements linked to forgiveness in the chapter’s reading of 20:82?
+
+### 73. [Yūnus Before and After the Darkness](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_yunus)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 92–95 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_yunus_quiz.json)
+
+1. How was Yūnus feeling when he reached the open shore?
+2. Which earlier habit does the passage connect to the length of time Yūnus might have remained inside the fish?
+3. Which title in Sūrah al-Anbiyāʾ refers to Yūnus through his experience at sea?
+4. How does Sūrah al-Ṣāffāt convey the size of the community Yūnus was sent to?
+5. Which routine reflects the lesson about times of ease?
+6. Which classroom decision best fits the limited use of lots described by al-Saʿdī?
+
+### 74. [Dāwūd and the Unexpected Visitors](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_dawud)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 96–102 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_dawud_quiz.json)
+
+1. How did the visitors respond when they saw Dāwūd’s alarm?
+2. What advantage did the complainant say the other man had besides his larger flock?
+3. Which relationship did Dāwūd discuss as he moved from this complaint to a wider lesson?
+4. A classmate interrupts to report a problem. What is a fair first step?
+5. Which two judgements does al-Saʿdī keep separate in this scene?
+6. What example does the request for fairness offer someone in charge of a group?
+
+### 75. [Sulaymān and the Queen’s Careful Answer](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_sulayman)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 102–105 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_sulayman_quiz.json)
+
+1. Whom did Sulaymān address when asking about bringing the throne?
+2. Which event came immediately before the instruction to change the throne’s appearance?
+3. What makes the queen’s answer about the throne a careful one?
+4. At the close of the account, to whom did the queen submit with Sulaymān?
+5. Which approach to choosing a group leader most closely applies the chapter’s observation?
+6. What further responsibility does al-Saʿdī mention when considering the people around a leader?
+
+### 76. [Ayyūb Speaks About His Pain](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_ayyub)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 106–109 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_ayyub_quiz.json)
+
+1. Who is invited to take a reminder from the relief granted to Ayyūb in 21:84?
+2. Besides a reminder, what does the passage call the restoration granted to Ayyūb?
+3. What could Ayyūb do with the water besides drink it?
+4. Why is it useful to read Ayyūb’s call at the start of this passage alongside its ending?
+5. What could a child who is hurting learn from this discussion?
+6. Which conclusion stays within what the book’s example of Ayyūb supports?
+
+### 77. [A Shared Meal and a Boat at Sea](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_khidr)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 110–124 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_khidr_quiz.json)
+
+1. What brought the forgotten incident at the rock back into the conversation?
+2. What gift is mentioned alongside the servant’s knowledge in 18:65?
+3. What could two friends copy from the book’s reading of the meal request?
+4. How does al-Saʿdī interpret Mūsā mentioning his fatigue?
+5. How did the people who owned the boat make a living?
+6. What assumption about need does the case of the boat owners challenge?
+
+### 78. [Maryam’s Guardian and the Helpers of ʿĪsā](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_maryam)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 125–128 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_maryam_quiz.json)
+
+1. Which quality of Allah’s giving did Maryam mention to her guardian?
+2. How did the angels describe Yaḥyā’s future role in their announcement?
+3. Who pointed to the baby when the people questioned her?
+4. What family duty did ʿĪsā mention when he spoke as a child?
+5. What did the disciples ask to be counted among after declaring their faith?
+6. Why does the book place particular value on Maryam having a good guardian?
+
+### 79. [A Dream Shared in Confidence](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_confidence)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 129–138 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_confidence_quiz.json)
+
+1. Who first listened to Yūsuf tell the dream in this account?
+2. Which two earlier family members did Yaʿqūb mention when describing Allah’s favour?
+3. Whom did Yaʿqūb include in the promise of favour alongside Yūsuf?
+4. Which feature makes Yaʿqūb’s warning an example of sincere counsel in the chapter?
+5. Which example shows a gift to one child benefiting the whole family?
+6. How does the shirt episode illustrate the danger of one wrong leading to another?
+
+### 80. [The Man Who Came Back to Yūsuf](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_counsel)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 142–151 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_counsel_quiz.json)
+
+1. What quality did the returning man acknowledge when addressing Yūsuf?
+2. What did the returning man hope to do with Yūsuf’s explanation?
+3. When did the people need to begin saving food?
+4. What extra kind of help did Yūsuf give beyond explaining the symbols in the dream?
+5. Which response to a returning student best reflects Yūsuf’s example as a teacher here?
+6. Which consideration matters in the chapter’s discussion of reserving supplies?
+
+### 81. [What Yūsuf Remembered at the Reunion](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_reunion)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 152–158 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_reunion_quiz.json)
+
+1. What limit were the brothers told to place on their account to their father?
+2. Whose news were the sons to seek when Yaʿqūb sent them out again?
+3. Which later moment recalls the reassurance Yūsuf received in the well?
+4. What did Yūsuf wish for his family as he welcomed them to Egypt?
+5. Which combination best illustrates Yaʿqūb’s patience in this reading?
+6. Which two early experiences does al-Saʿdī identify as comforts during Yūsuf’s trials?
+
+### 82. [What the Cave Helped People Understand](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_cave)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 159–163 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_cave_quiz.json)
+
+1. What did Allah strengthen when the young people stood up to speak?
+2. Whom did they call the Lord of the heavens and the earth?
+3. What did the discovery of the sleepers help people understand about the Hour?
+4. Which question concerns the purpose explicitly given for making their story known?
+5. A group needs help understanding a difficult verse. Whom should they ask?
+6. Why might a teacher move on from a long debate about a minor detail of the cave?
+
+### 83. [From the First Question to the Last Prayer](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_review)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 164–169 (183-page edition)
+
+[Answers and explanations](../quiz/saadi_review_quiz.json)
+
+1. Whose care during childhood is remembered in the prayer?
+2. What kind of speech towards parents goes with this prayer?
+3. Which pair does the summary use to illustrate learning and teaching respectively?
+4. At a study circle, which sequence brings the three examples together?
+5. Which account does the book single out as one of the finest for its many changes of circumstance?
+6. Which comparison best explains the chapter’s praise of that story’s structure?

@@ -1,0 +1,103 @@
+{
+  "id": "saadi_khidr",
+  "title": "A Shared Meal and a Boat at Sea",
+  "subtitle": "What small details reveal on the journey of Mūsā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_khidr",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 110–124 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "One request for food brought a forgotten moment back to mind. Later, a boat seemed to tell one story until Mūsā learned more about its owners.",
+  "sections": [
+    {
+      "heading": "A pause for food",
+      "certainty": "quran",
+      "label": "Qur’an 18:60–65",
+      "paragraphs": [
+        "Mūsā and his young companion had passed the place they were seeking. Tired from the journey, Mūsā asked for their meal. His companion suddenly remembered the fish at the rock. They traced their steps back and found a servant Allah had given mercy and knowledge."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A meal for two travellers",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 111–113",
+      "paragraphs": [
+        "Al-Saʿdī notices that Mūsā spoke of the meal as belonging to both travellers. He sees an example of sharing provisions with someone who helps you. He also observes that Mūsā spoke plainly about being tired. Simply describing tiredness need not express discontent."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A livelihood on the water",
+      "certainty": "quran",
+      "label": "Qur’an 18:71–73, 79, 82",
+      "paragraphs": [
+        "Mūsā was alarmed when the boat was damaged. He later heard that it belonged to poor people who worked at sea. A king was taking boats by force. The teacher explained the particular circumstances and said he had not acted on his own initiative."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "What ownership cannot tell us",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 120–124",
+      "paragraphs": [
+        "Al-Saʿdī notes that a person can own something valuable for work and still struggle to meet daily needs. He also stresses the exceptional knowledge behind the teacher’s actions. The episode gives us no licence to damage another person’s property based on a guess."
+      ],
+      "sourceIds": [
+        "passage-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ordinary details can lead to important questions.",
+    "Someone can own a useful tool and still be in need."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:60–65",
+      "usage": "A pause for food"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 111–113",
+      "usage": "A meal for two travellers"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:71–73, 79, 82",
+      "usage": "A livelihood on the water"
+    },
+    {
+      "id": "passage-4",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 120–124",
+      "usage": "What ownership cannot tell us"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 110–124 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "saadi_ayyub",
+  "title": "Ayyūb Speaks About His Pain",
+  "subtitle": "Can a patient person ask for relief?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_ayyub",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 106–109 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "Ayyūb told Allah how deeply he was suffering. In another passage Allah praised him for his patience. Reading those passages together helps answer an important question about asking for help.",
+  "sections": [
+    {
+      "heading": "Who else is the story for?",
+      "certainty": "quran",
+      "label": "Qur’an 21:83–84",
+      "paragraphs": [
+        "Ayyūb turned to his Lord, spoke of his suffering and appealed to Allah’s mercy. Allah answered and removed his distress. The passage describes the restoration of his family and more besides as a mercy and a reminder for people who worship Allah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two uses for the water",
+      "certainty": "quran",
+      "label": "Qur’an 38:41–44",
+      "paragraphs": [
+        "Sūrah Ṣād gives another part of the account. After Ayyūb called on his Lord, he was directed to cool water for washing and drinking. The same passage commends him as patient and describes him turning repeatedly to Allah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Patience with a voice",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 107–108",
+      "paragraphs": [
+        "Al-Saʿdī presents Ayyūb as an example for people going through difficulty. He points to turning to Allah when a trial becomes hard to bear. A child who is hurting can tell a trusted adult what is wrong and ask Allah for ease."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A patient person can describe real suffering.",
+    "The account offers encouragement to others facing hardship."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "21:83–84",
+      "usage": "Who else is the story for?"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "38:41–44",
+      "usage": "Two uses for the water"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 107–108",
+      "usage": "Patience with a voice"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 106–109 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

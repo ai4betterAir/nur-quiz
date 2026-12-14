@@ -1,0 +1,84 @@
+{
+  "id": "saadi_market",
+  "title": "Shuʿayb and the Market Stall",
+  "subtitle": "When advice reaches the weighing scale",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "saadi_market",
+  "status": "draft",
+  "editorialNote": "Based on Al-Saʿdī, The Stories of the Prophets · PDF pp. 63–71 (183-page edition). Verse summaries, book discussions and examples are paraphrased for study.",
+  "summary": "The people of Madyan were puzzled. Why should Shuʿayb’s prayer have anything to do with what they did with their own money? His reply linked the words of an adviser to the way he lived.",
+  "sections": [
+    {
+      "heading": "A challenge about prayer",
+      "certainty": "quran",
+      "label": "Qur’an 11:84–88",
+      "paragraphs": [
+        "Shuʿayb reminded the people that they were prospering. He called them to worship Allah and to give full measure. They asked whether his prayer told him to interfere with their inherited worship and their freedom to use their wealth. He replied that he wanted to put things right as far as he could, relying on Allah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One rule on both sides of the counter",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 64–68",
+      "paragraphs": [
+        "Al-Saʿdī observes that an adviser’s example helps others take the advice seriously. Imagine a seller who insists on receiving a full bag when buying grain. When the same seller hands a bag to a customer, the measure should still be full."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Who heard both instructions?",
+      "certainty": "editorial",
+      "label": "Book discussion · PDF pp. 68–69",
+      "paragraphs": [
+        "The book draws a further conclusion from the audience. Shuʿayb called the same people to faith and to fairness in trade. Al-Saʿdī takes this as evidence that even people who had yet to accept the call to faith were addressed about practical duties."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Honesty applies to an ordinary sale.",
+    "An adviser can make advice easier to trust by practising it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:84–88",
+      "usage": "A challenge about prayer"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 64–68",
+      "usage": "One rule on both sides of the counter"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "PDF pp. 68–69",
+      "usage": "Who heard both instructions?"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 63–71 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

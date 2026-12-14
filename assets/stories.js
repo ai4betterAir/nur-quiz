@@ -827,5 +827,213 @@ const STORIES = [
     "topicId": "islam_manners",
     "questionCount": 4,
     "bankId": "cave_shared_errand"
+  },
+  {
+    "id": "saadi_reading",
+    "title": "Reading the Stories with Al-Saʿdī",
+    "subtitle": "Where did these lessons come from?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 6,
+    "bankId": "saadi_reading"
+  },
+  {
+    "id": "saadi_adam",
+    "title": "Ādam and the Limits of Knowledge",
+    "subtitle": "What to say when we do not know",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_adam"
+  },
+  {
+    "id": "saadi_nuh",
+    "title": "Nūḥ and the People Others Overlooked",
+    "subtitle": "Whose opinion counts?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_nuh"
+  },
+  {
+    "id": "saadi_hud",
+    "title": "Hūd and the Buildings on the Heights",
+    "subtitle": "Why a familiar example can change a conversation",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_hud"
+  },
+  {
+    "id": "saadi_salih",
+    "title": "Ṣāliḥ and a Question About Ancestors",
+    "subtitle": "Is an old custom proof?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_salih"
+  },
+  {
+    "id": "saadi_ibrahim",
+    "title": "Ibrāhīm’s Prayer for Those Who Came Later",
+    "subtitle": "Looking beyond the work in front of you",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_ibrahim"
+  },
+  {
+    "id": "saadi_guest",
+    "title": "Ibrāhīm Brings the Meal Closer",
+    "subtitle": "Small details of a generous welcome",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "saadi_guest"
+  },
+  {
+    "id": "saadi_lut",
+    "title": "Lūṭ Asks for Support",
+    "subtitle": "What makes a bystander helpful?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_lut"
+  },
+  {
+    "id": "saadi_market",
+    "title": "Shuʿayb and the Market Stall",
+    "subtitle": "When advice reaches the weighing scale",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 6,
+    "bankId": "saadi_market"
+  },
+  {
+    "id": "saadi_river",
+    "title": "A Mother, a Sister and a Promise",
+    "subtitle": "How trust shaped a family’s next step",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_river"
+  },
+  {
+    "id": "saadi_work",
+    "title": "Mūsā and the Offer of Work",
+    "subtitle": "A kindness at the well leads to a conversation about trust",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_work"
+  },
+  {
+    "id": "saadi_brothers",
+    "title": "Two Brothers with One Task",
+    "subtitle": "How Mūsā made room for Hārūn",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_brothers"
+  },
+  {
+    "id": "saadi_yunus",
+    "title": "Yūnus Before and After the Darkness",
+    "subtitle": "A prayer with a history",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_yunus"
+  },
+  {
+    "id": "saadi_dawud",
+    "title": "Dāwūd and the Unexpected Visitors",
+    "subtitle": "Listening fairly after a difficult interruption",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_dawud"
+  },
+  {
+    "id": "saadi_sulayman",
+    "title": "Sulaymān and the Queen’s Careful Answer",
+    "subtitle": "How much can a leader learn from a reply?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_sulayman"
+  },
+  {
+    "id": "saadi_ayyub",
+    "title": "Ayyūb Speaks About His Pain",
+    "subtitle": "Can a patient person ask for relief?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_ayyub"
+  },
+  {
+    "id": "saadi_khidr",
+    "title": "A Shared Meal and a Boat at Sea",
+    "subtitle": "What small details reveal on the journey of Mūsā",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_khidr"
+  },
+  {
+    "id": "saadi_maryam",
+    "title": "Maryam’s Guardian and the Helpers of ʿĪsā",
+    "subtitle": "How care passes from one person to another",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_maryam"
+  },
+  {
+    "id": "saadi_confidence",
+    "title": "A Dream Shared in Confidence",
+    "subtitle": "Why Yaʿqūb chose his words carefully",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_confidence"
+  },
+  {
+    "id": "saadi_counsel",
+    "title": "The Man Who Came Back to Yūsuf",
+    "subtitle": "A forgotten favour and a generous answer",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_counsel"
+  },
+  {
+    "id": "saadi_reunion",
+    "title": "What Yūsuf Remembered at the Reunion",
+    "subtitle": "A family finds words for grief and gratitude",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "saadi_reunion"
+  },
+  {
+    "id": "saadi_cave",
+    "title": "What the Cave Helped People Understand",
+    "subtitle": "Choosing the question that matters",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 6,
+    "bankId": "saadi_cave"
+  },
+  {
+    "id": "saadi_review",
+    "title": "From the First Question to the Last Prayer",
+    "subtitle": "A closing review of the book",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 6,
+    "bankId": "saadi_review"
   }
 ];
+const SAADI_BOOK = [{"title":"Introduction","lessons":["saadi_reading"]},{"title":"Ādam","lessons":["saadi_adam"]},{"title":"Nūḥ","lessons":["saadi_nuh"]},{"title":"Hūd","lessons":["saadi_hud"]},{"title":"Ṣāliḥ","lessons":["saadi_salih"]},{"title":"Ibrāhīm","lessons":["saadi_ibrahim","saadi_guest"]},{"title":"Lūṭ","lessons":["saadi_lut"]},{"title":"Shuʿayb","lessons":["saadi_market"]},{"title":"Mūsā and Hārūn","lessons":["saadi_river","saadi_work","saadi_brothers"]},{"title":"Yūnus","lessons":["saadi_yunus"]},{"title":"Dāwūd and Sulaymān","lessons":["saadi_dawud","saadi_sulayman"]},{"title":"Ayyūb","lessons":["saadi_ayyub"]},{"title":"Al-Khiḍr and Mūsā","lessons":["learning_from_musa","saadi_khidr"]},{"title":"ʿĪsā, Maryam, Zakariyyā and Yaḥyā","lessons":["saadi_maryam"]},{"title":"Yūsuf and Yaʿqūb","lessons":["saadi_confidence","saadi_counsel","saadi_reunion"]},{"title":"People of the Cave","lessons":["saadi_cave","cave_shared_errand"]},{"title":"Closing review","lessons":["saadi_review"]}];
