@@ -1,0 +1,78 @@
+[
+  {
+    "question": "How many categories does Ibn Kathīr use in this discussion of reports from earlier communities?",
+    "options": [
+      "Two",
+      "Four",
+      "Seven",
+      "Three"
+    ],
+    "answer": "Three",
+    "explanation": "The three outcomes are agreement, contradiction and an unresolved case.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "reading_reports",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "A story gives an extra place name that the cited sources neither affirm nor contradict. Where does this detail belong in the author’s framework?",
+    "options": [
+      "Among proven contradictions",
+      "Among confirmed facts because it is specific",
+      "Among the unresolved details",
+      "Among explicit scriptural statements"
+    ],
+    "answer": "Among the unresolved details",
+    "explanation": "The absence of confirmation alone does not establish a contradiction.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "reading_reports",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which editorial choice best reflects the distinction between transmission and endorsement?",
+    "options": [
+      "Reject every detail absent from a single passage",
+      "Identify the attribution and explain its uncertainty",
+      "Remove the attribution and state the detail as certain",
+      "Treat repeated retellings as scriptural wording"
+    ],
+    "answer": "Identify the attribution and explain its uncertainty",
+    "explanation": "A report can be described accurately without claiming more certainty than its evidence allows.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "reading_reports",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why would a question asking for the only possible name of an unnamed traveller be misleading?",
+    "options": [
+      "It would make a disputed identification look certain",
+      "A traveller can never be described in a quiz",
+      "Personal names are always absent from scripture",
+      "Every commentary gives the same name"
+    ],
+    "answer": "It would make a disputed identification look certain",
+    "explanation": "The question would turn an uncertain detail into a required factual answer.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "reading_reports",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

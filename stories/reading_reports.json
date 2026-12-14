@@ -1,0 +1,66 @@
+{
+  "id": "reading_reports",
+  "title": "When a Report Is Uncertain",
+  "subtitle": "How to read an extra detail in a story",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "reading_reports",
+  "status": "draft",
+  "editorialNote": "This is an explanation of Ibn Kathīr’s discussion of reports from earlier communities. It is not a method for grading hadith chains.",
+  "summary": "A familiar story can acquire names, dates and places over time. Ibn Kathīr explains how readers should assess reports from earlier communities when comparing them with the Qur’an and Sunnah.",
+  "sections": [
+    {
+      "heading": "Three categories",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "The author distinguishes reports supported by the Qur’an or Sunnah, reports that contradict those sources and reports for which neither conclusion is clear. He keeps the third group distinct from both of the others."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reporting and endorsing",
+      "certainty": "tradition",
+      "label": "Reading the source",
+      "paragraphs": [
+        "When a detail remains uncertain, the reader can describe it as a report without declaring it true or false. The distinction matters when asking whether a particular detail belongs in the text of a quiz answer."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Agreement and contradiction call for different judgements.",
+    "Some details remain undecided.",
+    "Repeating a report does not establish it as fact."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Study of Ibn Kathīr’s classification, A4 p. 153",
+      "usage": "Three categories"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Study of the closing explanation, A4 p. 153",
+      "usage": "Reporting and endorsing"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 153 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

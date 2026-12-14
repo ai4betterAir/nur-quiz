@@ -728,5 +728,14 @@ const STORIES = [
     "topicId": "islam_hadith",
     "questionCount": 4,
     "bankId": "jar_of_gold"
+  },
+  {
+    "id": "reading_reports",
+    "title": "When a Report Is Uncertain",
+    "subtitle": "How to read an extra detail in a story",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 4,
+    "bankId": "reading_reports"
   }
 ];
