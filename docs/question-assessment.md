@@ -16,7 +16,7 @@ An entry in this table establishes that the site cites a book. It does not estab
 
 ## Gaps identified before adding questions
 
-Two saved PDFs were available for comparison. The Windows folder and its full file list were unavailable. These are narrative books, so the coverage measure is a story or passage with an associated quiz. There is no fixed number of remaining exercises. The third book is known from its existing citation only.
+The preliminary table uses the first two available copies. The subsequent ZIP review below supersedes those edition notes. These are narrative books, so the coverage measure is a story or passage with an associated quiz. There is no fixed number of remaining exercises. The third work was subsequently confirmed on PDF page 214.
 
 | Book and PDF pages | Finding and next coverage |
 | --- | --- |
@@ -29,6 +29,25 @@ Two saved PDFs were available for comparison. The Windows folder and its full fi
 | Life and Times, 278–324 | Dhul-Qarnayn, the cave, the two garden accounts, Sabbath, Luqmān and the ditch. |
 | Life and Times, 325–359 | Selected reports about earlier communities, handling sources and the common message of the prophets. |
 | Life and Times, 360–427 | Sabaʾ and Arabian history. Cross-check earlier Elephant and Zamzam questions. Distinguish historical reports from the words of scripture. |
+
+## Assessment of the supplied archive
+
+The archive contains 11 Islamic PDFs, representing 10 works across 3,405 PDF pages including front matter and duplicate editions. The Grade 5 workbook is outside the scope of this update. File numbers below are the leading digits of the uploaded filenames. Citations in the new stories use PDF page numbers in those files.
+
+| Work | PDF pages | Linked stories before this update | Finding |
+| --- | ---: | ---: | --- |
+| Early Days | 357 | 25 | Identical to the saved edition. Check the opening chapters and supplementary Ibrāhīm passages. |
+| Life and Times of the Messengers, A4 (458653555) | 190 | 6 | The last linked passage ends on p. 31. Pick up the missing material on p. 27, then the warnings on pp. 31–33. |
+| The Life of the Prophet Muḥammad II (123391884) | 416 | 1 | P. 214 supplies dating context only for the Elephant unit. The calendar discussion is a separate topic. |
+| Discourses on Islamic Way of Life I (24672456) | 111 | 0 | Existing manners and worship banks overlap broadly. The discussion of competing in good deeds is new. |
+| Winning Hearts & Souls (396497544) | 394 | 0 | The file is named The Valley Came Alive. Its title page and contents cover expeditions and delegations. Avoid repeating the existing campaign prompts. |
+| Miracles & Merits (436474377 and 488642615) | 461 and 337 | 0 | Parallel editions of one work. The report at al-Zawrāʾ occurs on pp. 221 and 164 respectively. Use one quiz. |
+| The Wisdom of Hakim Luqman (466087309) | 75 | 0 | Scanned. Distinguish verses shared with the A4 book from advice attributed to Luqmān. |
+| The Sublime Beauty of the Prophet (518423645) | 389 | 0 | A general description already exists. His speech and smile are distinct topics. |
+| Atlas of the Islamic Conquests (562745479) | 492 | 0 | Scanned. Physical geography and everyday life provide a new angle alongside the earlier history quizzes. |
+| The Stories of the Prophets (716588991) | 183 | 0 | Many events overlap with Ibn Kathīr. Focus on al-Saʿdī’s reflections and learning examples. |
+
+Counts use attached story sources. They cannot establish which books inspired the older unlinked questions. Contents, selected passages and existing prompts were compared. The archive is a collection of readings, not a numbered set of Islamic quiz questions.
 
 ## Original stories and questions
 
