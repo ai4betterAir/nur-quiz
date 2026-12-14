@@ -341,5 +341,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "musa_provision"
+  },
+  {
+    "id": "musa_mountain",
+    "title": "Forty Nights at the Mountain",
+    "subtitle": "An appointment, a request and the tablets",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 6,
+    "bankId": "musa_mountain"
   }
 ];

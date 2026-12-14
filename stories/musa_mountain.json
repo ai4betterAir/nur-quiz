@@ -1,0 +1,66 @@
+{
+  "id": "musa_mountain",
+  "title": "Forty Nights at the Mountain",
+  "subtitle": "An appointment, a request and the tablets",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "musa_mountain",
+  "status": "draft",
+  "editorialNote": "The references under each heading identify the passages retold here. The questions follow those passages in the 427-page edition of Life and Times of the Messengers.",
+  "summary": "Before his appointment with Allah, Mūsā entrusted his people to his brother. At the mountain he asked to see his Lord and received guidance for his community.",
+  "sections": [
+    {
+      "heading": "Before the appointment",
+      "certainty": "quran",
+      "label": "Qur’an 7:142",
+      "paragraphs": [
+        "The appointment began with thirty nights. Ten more completed forty. Mūsā asked Hārūn to take his place among the people, put things right and keep away from the path of those who cause harm."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The mountain and the tablets",
+      "certainty": "quran",
+      "label": "Qur’an 7:143–145",
+      "paragraphs": [
+        "When Mūsā asked to see Allah, he was directed to look at the mountain. It crumbled and Mūsā fell unconscious. On recovering he glorified Allah and turned to Him in repentance. Allah told him to be grateful. The tablets carried guidance that he was to hold firmly."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Thirty nights were completed by ten more.",
+    "Hārūn was entrusted with the people.",
+    "Mūsā was told to receive the guidance with gratitude."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:142",
+      "usage": "Before the appointment"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:143–145",
+      "usage": "The mountain and the tablets"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 100–105 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}
