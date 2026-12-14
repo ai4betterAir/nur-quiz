@@ -1,0 +1,66 @@
+{
+  "id": "dawud_justice",
+  "title": "Dāwūd and the Two Disputants",
+  "subtitle": "Ninety-nine sheep and a single ewe",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "dawud_justice",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr warns about unreliable additions to this story. The questions stay with the dispute and the instruction in Sūrah Ṣād.",
+  "summary": "Two visitors reached Dāwūd by climbing into his private place of worship. Their request for justice concerned a striking imbalance between two owners.",
+  "sections": [
+    {
+      "heading": "A sudden visit",
+      "certainty": "quran",
+      "label": "Qur’an 38:17–24",
+      "paragraphs": [
+        "Mountains and birds joined Dāwūd in praising Allah. He was given wisdom and decisive speech. One day two visitors climbed over the wall of his sanctuary and startled him. One said that his brother had ninety-nine ewes yet wanted his only ewe as well."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A standard for judgement",
+      "certainty": "quran",
+      "label": "Qur’an 38:24–26",
+      "paragraphs": [
+        "Dāwūd said it was wrong to demand the single ewe. Recognising a test, he asked forgiveness and turned back to Allah. He was instructed to judge people truthfully and keep his own desires from leading him away from the right path."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The visitors requested a fair judgement.",
+    "Dāwūd turned to Allah in repentance.",
+    "A judge must guard against personal desire."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "38:17–24",
+      "usage": "A sudden visit"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "38:24–26",
+      "usage": "A standard for judgement"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 162–168 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}

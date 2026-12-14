@@ -422,5 +422,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "talut_river"
+  },
+  {
+    "id": "dawud_justice",
+    "title": "Dāwūd and the Two Disputants",
+    "subtitle": "Ninety-nine sheep and a single ewe",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "dawud_justice"
   }
 ];
