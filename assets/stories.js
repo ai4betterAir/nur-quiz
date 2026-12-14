@@ -440,5 +440,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "sulayman_ant"
+  },
+  {
+    "id": "sulayman_hoopoe",
+    "title": "The Hoopoe and the Queen of Sabaʾ",
+    "subtitle": "How a report became a letter",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "sulayman_hoopoe"
   }
 ];

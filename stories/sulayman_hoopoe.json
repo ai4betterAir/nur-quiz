@@ -1,0 +1,66 @@
+{
+  "id": "sulayman_hoopoe",
+  "title": "The Hoopoe and the Queen of Sabaʾ",
+  "subtitle": "How a report became a letter",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "sulayman_hoopoe",
+  "status": "draft",
+  "editorialNote": "The references under each heading identify the passages retold here. The questions follow those passages in the 427-page edition of Life and Times of the Messengers.",
+  "summary": "A missing bird returned with news about a ruler, her throne and her people. Sulaymān chose to check the news. The queen chose to consult her advisers.",
+  "sections": [
+    {
+      "heading": "News from a missing bird",
+      "certainty": "quran",
+      "label": "Qur’an 27:20–28",
+      "paragraphs": [
+        "While inspecting the birds, Sulaymān noticed the hoopoe was absent. It returned with news from Sabaʾ. A woman with a magnificent throne ruled there, and her people worshipped the sun. Sulaymān sent the bird back with a letter and told it to observe the response."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A queen asks for counsel",
+      "certainty": "quran",
+      "label": "Qur’an 27:29–37",
+      "paragraphs": [
+        "The queen described the letter as noble. It opened in the name of Allah, the Most Compassionate, the Most Merciful. She sought advice from her chiefs, then decided to send a gift and see what her envoys brought back. Sulaymān declined the offer of wealth."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The hoopoe brought news of Sabaʾ.",
+    "Sulaymān tested the report.",
+    "The queen sought advice before deciding."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "27:20–28",
+      "usage": "News from a missing bird"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "27:29–37",
+      "usage": "A queen asks for counsel"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 173–177 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}
