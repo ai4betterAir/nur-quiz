@@ -1,0 +1,66 @@
+{
+  "id": "garden_harvest",
+  "title": "The Garden Owners and the Early Harvest",
+  "subtitle": "A whispered plan to exclude the poor",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "garden_harvest",
+  "status": "draft",
+  "editorialNote": "The section headings give the verse references. For the corresponding pages in Ibn Kathīr, Life and Times of the Messengers (A4), see the sources below.",
+  "summary": "The owners of a garden planned to gather its produce before anyone in need could reach them. By morning their harvest had vanished.",
+  "sections": [
+    {
+      "heading": "A plan made in secret",
+      "certainty": "quran",
+      "label": "Qur’an 68:17–25",
+      "paragraphs": [
+        "The owners resolved to pick the fruit early. As they slept, a calamity struck the garden. They set out the next morning whispering that no poor person should enter that day."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Recognising their mistake",
+      "certainty": "quran",
+      "label": "Qur’an 68:26–33",
+      "paragraphs": [
+        "At first they thought they had lost their way. Then they realised they had been deprived of the harvest. One reminded them that they should have glorified Allah. After blaming one another, they admitted their wrong and placed their hope in their Lord."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The owners agreed to go early.",
+    "They intended to keep poor people away.",
+    "They later acknowledged their wrongdoing."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "68:17–25",
+      "usage": "A plan made in secret"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "68:26–33",
+      "usage": "Recognising their mistake"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 136–138 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

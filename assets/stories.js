@@ -656,5 +656,14 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 5,
     "bankId": "two_vineyards"
+  },
+  {
+    "id": "garden_harvest",
+    "title": "The Garden Owners and the Early Harvest",
+    "subtitle": "A whispered plan to exclude the poor",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 5,
+    "bankId": "garden_harvest"
   }
 ];
