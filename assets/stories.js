@@ -503,5 +503,14 @@ const STORIES = [
     "topicId": "islam_seerah",
     "questionCount": 5,
     "bankId": "year_of_delegations"
+  },
+  {
+    "id": "water_at_zawra",
+    "title": "Water for the Travellers",
+    "subtitle": "Reading two reports from Anas carefully",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 5,
+    "bankId": "water_at_zawra"
   }
 ];

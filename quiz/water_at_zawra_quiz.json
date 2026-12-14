@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What did the travellers need the water for when prayer time arrived?",
+    "options": [
+      "Ablution",
+      "Watering a garden",
+      "Filling a pond",
+      "Cooking grain"
+    ],
+    "answer": "Ablution",
+    "explanation": "The companions specifically asked about water for washing before prayer.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "water_at_zawra",
+    "sourceIds": [
+      "passage-1",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "Which container belongs to the report about roughly seventy people?",
+    "options": [
+      "A wooden barrel",
+      "A large basin",
+      "A stone jar",
+      "A waterskin"
+    ],
+    "answer": "A waterskin",
+    "explanation": "The first report describes a waterskin holding a little water.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "water_at_zawra",
+    "sourceIds": [
+      "passage-1",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "Where does Anas place the report about a shallow cup of water?",
+    "options": [
+      "The valley of al-Azraq",
+      "Sabaʾ",
+      "Al-Zawrāʾ",
+      "Madyan"
+    ],
+    "answer": "Al-Zawrāʾ",
+    "explanation": "Al-Zawrāʾ is named in the second account.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "water_at_zawra",
+    "sourceIds": [
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "In the narration at al-Zawrāʾ, where did Anas see water flowing from?",
+    "options": [
+      "From a cloud above them",
+      "Between the Prophet’s fingers",
+      "Under a palm tree",
+      "From a split rock"
+    ],
+    "answer": "Between the Prophet’s fingers",
+    "explanation": "Anas describes what he saw after the Prophet placed his hand in the water.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "water_at_zawra",
+    "sourceIds": [
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "Why would adding the two PDF editions together give a misleading count of reports?",
+    "options": [
+      "Both editions print the same pair of accounts",
+      "The two editions describe four different journeys",
+      "One edition contains only maps",
+      "The two editions name different prophets"
+    ],
+    "answer": "Both editions print the same pair of accounts",
+    "explanation": "A second layout of the same text is not a second set of narrations.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "water_at_zawra",
+    "sourceIds": [
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  }
+]

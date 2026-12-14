@@ -1,0 +1,76 @@
+{
+  "id": "water_at_zawra",
+  "title": "Water for the Travellers",
+  "subtitle": "Reading two reports from Anas carefully",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "water_at_zawra",
+  "status": "draft",
+  "editorialNote": "These accounts are retold as narrations from Anas. The two editions reproduce the same material and do not constitute independent reports.",
+  "summary": "Two accounts from Anas ibn Mālik describe a small amount of water being sufficient for many people. The details help readers keep the reports separate.",
+  "sections": [
+    {
+      "heading": "A small waterskin",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "Prayer time came while the Prophet and his companions were out. They had no water for ablution. The Prophet brought a waterskin with a little water and invited them to perform ablution. Anas recalled about seventy people."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "The cup at al-Zawrāʾ",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "In the report set at al-Zawrāʾ, the water in a cup was shallow. Anas described water flowing from between the Prophet’s fingers until the group had performed ablution. He put the group at three hundred."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The travellers needed water for ablution.",
+    "One account mentions a waterskin and another a cup.",
+    "The two printed editions preserve the same reports."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "locator": "Anas ibn Mālik, first account on A5 PDF p. 221",
+      "usage": "A small waterskin"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "locator": "Anas ibn Mālik, second account on A5 PDF p. 221",
+      "usage": "The cup at al-Zawrāʾ"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 221 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 164–165 (337-page edition)",
+      "usage": "Parallel passage checked against this edition."
+    }
+  ]
+}
