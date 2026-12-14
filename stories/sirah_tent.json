@@ -1,0 +1,65 @@
+{
+  "id": "sirah_tent",
+  "title": "The Last Person to Drink",
+  "subtitle": "A visit to Umm Maʿbad’s tent",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_tent",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 196 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Umm Maʿbad usually offered food and drink to passers-by. When travellers stopped at her tent during a drought, she had very little to offer.",
+  "sections": [
+    {
+      "heading": "A question about a goat",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 196",
+      "paragraphs": [
+        "In the account collected by Ibn Kathīr, the visitors asked to buy meat or milk. Umm Maʿbad explained the shortage. The Prophet ﷺ noticed a goat that had been left behind. Its owner expected no milk from it, but gave him permission to try."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A vessel to share",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 196",
+      "paragraphs": [
+        "The report describes the Prophet ﷺ mentioning Allah’s name and enough milk flowing to fill a large vessel. Umm Maʿbad drank first and the companions drank too. The Prophet ﷺ waited until the others had enough before drinking himself. He left her with more milk when they moved on."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Prophet ﷺ asked Umm Maʿbad’s permission before milking her goat.",
+    "He served the host and his companions before drinking himself."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A question about a goat · printed p. 172 · PDF p. 196",
+      "usage": "Basis for the section “A question about a goat” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A vessel to share · printed p. 172 · PDF p. 196",
+      "usage": "Basis for the section “A vessel to share” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 196 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

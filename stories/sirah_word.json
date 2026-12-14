@@ -1,0 +1,65 @@
+{
+  "id": "sirah_word",
+  "title": "If All You Have Is a Kind Word",
+  "subtitle": "An early address in Madinah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_word",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 223 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Can someone with empty hands still give? A report of an early address in Madinah considers what even a person with very little can do.",
+  "sections": [
+    {
+      "heading": "What have you sent ahead?",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 223",
+      "paragraphs": [
+        "In the account transmitted by al-Bayhaqī, the Prophet ﷺ began by praising Allah. He spoke of a person facing Allah without an interpreter. What had that person done with the good things they had received? The question invited listeners to think about their deeds while they still had time."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The smallest gift",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 223",
+      "paragraphs": [
+        "The address gives a strikingly small example of charity, a piece of a date. And if a person could find nothing to give, there was still a good word to say. The example leaves space for people with very different means to act generously."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The sermon asks each listener to consider how they have used what Allah gave them.",
+    "Even someone with empty hands can offer a kind word."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "What have you sent ahead? · printed p. 199 · PDF p. 223",
+      "usage": "Basis for the section “What have you sent ahead?” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "The smallest gift · printed p. 199 · PDF p. 223",
+      "usage": "Basis for the section “The smallest gift” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 223 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

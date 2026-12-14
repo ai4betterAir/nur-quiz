@@ -1,0 +1,65 @@
+{
+  "id": "sirah_page",
+  "title": "The Page in Fāṭimah’s House",
+  "subtitle": "One report of ʿUmar’s change of heart",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_page",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 45–46 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Ibn Kathīr records different accounts of how ʿUmar came to Islam. In one telling, a sound at his sister’s door leads to a request to read.",
+  "sections": [
+    {
+      "heading": "At the door",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 45–46",
+      "paragraphs": [
+        "Khabbāb had been reciting when ʿUmar approached the home of his sister Fāṭimah and her husband Saʿīd. An angry confrontation followed. When ʿUmar saw that he had hurt his sister, he regretted his behaviour. He asked for the page they had been reading."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reading for himself",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 45–46",
+      "paragraphs": [
+        "Fāṭimah hesitated. Her brother promised to return the page and washed before she handed it over. It contained words from Sūrah Ṭā Hā. ʿUmar spoke with admiration about what he read. Khabbāb heard his words of admiration and came out to speak to him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "In this account, regret led ʿUmar to ask to read the page himself.",
+    "Ibn Kathīr preserves several accounts of ʿUmar’s path to Islam."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "At the door · printed pp. 21–22 · PDF pp. 45–46",
+      "usage": "Basis for the section “At the door” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Reading for himself · printed pp. 21–22 · PDF pp. 45–46",
+      "usage": "Basis for the section “Reading for himself” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 45–46 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

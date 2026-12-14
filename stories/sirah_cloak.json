@@ -1,0 +1,65 @@
+{
+  "id": "sirah_cloak",
+  "title": "When the Shade Moved",
+  "subtitle": "Recognising the Prophet ﷺ on arrival",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_cloak",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 201 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "For days people had been looking out for the travellers from Makkah. When the two men finally arrived, many in the waiting crowd could not tell which one was the Prophet ﷺ.",
+  "sections": [
+    {
+      "heading": "A call from outside",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 201",
+      "paragraphs": [
+        "After morning prayer, people went out to wait near the edge of the lava plain. They returned home when the heat became too much. One day, just after they had gone indoors, a Jewish man saw the arrival and called out. People hurried back outside."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Under the date palm",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 201",
+      "paragraphs": [
+        "They found the Prophet ﷺ and Abū Bakr under a palm tree. The two were close in age, and many people had never seen the Prophet ﷺ. Then the shade shifted. Abū Bakr stood and held his cloak over the Prophet ﷺ to shield him from the sun. The people now knew which man they had come to greet."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A Jewish observer called out to the people awaiting the travellers.",
+    "Abū Bakr’s care for the Prophet ﷺ helped the crowd recognise him."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A call from outside · printed p. 177 · PDF p. 201",
+      "usage": "Basis for the section “A call from outside” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Under the date palm · printed p. 177 · PDF p. 201",
+      "usage": "Basis for the section “Under the date palm” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 201 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

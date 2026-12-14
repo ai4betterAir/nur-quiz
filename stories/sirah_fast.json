@@ -1,0 +1,65 @@
+{
+  "id": "sirah_fast",
+  "title": "Two Memories of Fasting",
+  "subtitle": "From ʿĀshūrāʾ to the account of Ramaḍān",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_fast",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 274–275 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Ibn Kathīr places two memories of fasting side by side. One concerns an earlier prophet. The other concerns the community growing in Madinah.",
+  "sections": [
+    {
+      "heading": "A question about a day",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 274–275",
+      "paragraphs": [
+        "In a report from Ibn ʿAbbās, the Prophet ﷺ asked Jewish residents of Madinah about their fast on ʿĀshūrāʾ. They explained that Allah had rescued Mūsā on that day. The report describes the Prophet ﷺ fasting on that day too."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A chapter about a month",
+      "certainty": "tradition",
+      "label": "Chronicle and Qur’an 2:183–185 · PDF pp. 274–275",
+      "paragraphs": [
+        "The chronicle places the obligation to fast in Ramaḍān in the second year after the Hijrah, before Badr. It cites al-Baqarah 2:183–185. The verses connect fasting with awareness of Allah and recall the revelation of the Qur’an as guidance. This section follows the history of the community’s practice."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The account of ʿĀshūrāʾ recalls Allah’s rescue of Mūsā.",
+    "The verses on Ramaḍān connect fasting with mindfulness of Allah and the revelation of the Qur’an."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A question about a day · printed pp. 250–251 · PDF pp. 274–275",
+      "usage": "Basis for the section “A question about a day” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A chapter about a month · printed pp. 250–251 · PDF pp. 274–275",
+      "usage": "Basis for the section “A chapter about a month” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 274–275 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

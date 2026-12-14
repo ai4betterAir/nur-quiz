@@ -1,0 +1,65 @@
+{
+  "id": "sirah_valley",
+  "title": "The Valley Bilāl Remembered",
+  "subtitle": "Missing Makkah in a new city",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_valley",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 232–233 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A person can be grateful for a new home and still miss the old one. ʿĀʾishah remembered the words she heard when she visited two people who were ill in Madinah.",
+  "sections": [
+    {
+      "heading": "Names from home",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 232–233",
+      "paragraphs": [
+        "Abū Bakr and Bilāl had both developed fever. ʿĀʾishah asked how they were. When his fever eased, Bilāl spoke in verse of a green valley and wondered whether he would see familiar waters and hills again. His words carried the memory of places near Makkah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A prayer for Madinah",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 232–233",
+      "paragraphs": [
+        "ʿĀʾishah told the Prophet ﷺ what she had heard. He asked Allah to make Madinah as dear to them as Makkah, or dearer, to make it healthy and to bless its provisions. The prayer addressed the longing in Bilāl’s words as well as the illness in the city."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Bilāl’s verses express how much he missed familiar places.",
+    "The Prophet ﷺ prayed for health, provision and love for Madinah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Names from home · printed pp. 208–209 · PDF pp. 232–233",
+      "usage": "Basis for the section “Names from home” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A prayer for Madinah · printed pp. 208–209 · PDF pp. 232–233",
+      "usage": "Basis for the section “A prayer for Madinah” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 232–233 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

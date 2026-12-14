@@ -1,0 +1,98 @@
+[
+  {
+    "question": "How many people shared a camel in Ibn Masʿūd’s account?",
+    "options": [
+      "Three",
+      "Four",
+      "Two",
+      "Five"
+    ],
+    "answer": "Three",
+    "explanation": "Ibn Masʿūd remembers three people taking turns with one camel.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_turns",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the Prophet ﷺ take his turn walking on the journey to Badr?",
+    "options": [
+      "He wanted to travel alone",
+      "He also wanted the reward",
+      "He had lost his place in the group",
+      "He did not know how to ride"
+    ],
+    "answer": "He also wanted the reward",
+    "explanation": "He mentioned both his ability to walk and his desire for reward.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_turns",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which companion appears with the Prophet ﷺ in both versions about sharing a camel?",
+    "options": [
+      "Marthad",
+      "Abū Lubābah",
+      "Al-Zubayr",
+      "ʿAlī"
+    ],
+    "answer": "ʿAlī",
+    "explanation": "The reports agree about ʿAlī while another name varies.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_turns",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How does Ibn Kathīr explain the different names in accounts of sharing a camel on the way to Badr?",
+    "options": [
+      "The two names must refer to the same man",
+      "The camel may have belonged to a different city",
+      "The people sharing may have changed along the way",
+      "The travellers never actually shared"
+    ],
+    "answer": "The people sharing may have changed along the way",
+    "explanation": "A change of companions is offered as a possible explanation.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_turns",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What do both accounts of the Prophet’s journey to Badr support despite giving different names?",
+    "options": [
+      "The same three riders stayed together throughout",
+      "One report must have copied the other",
+      "The Prophet ﷺ shared a mount with others",
+      "Nobody walked during the journey"
+    ],
+    "answer": "The Prophet ﷺ shared a mount with others",
+    "explanation": "Taking turns is common to both accounts. The proposed change of companions remains an interpretation.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_turns",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

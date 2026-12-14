@@ -1,0 +1,65 @@
+{
+  "id": "sirah_friday",
+  "title": "The Prayer His Son Kept Hearing",
+  "subtitle": "A Friday memory of Asʿad",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_friday",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 145–146 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Every Friday, ʿAbd al-Raḥmān noticed the same thing. When the call to prayer sounded, his father would remember one particular person.",
+  "sections": [
+    {
+      "heading": "The walk together",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 145–146",
+      "paragraphs": [
+        "Kaʿb ibn Mālik had lost his sight, so his son ʿAbd al-Raḥmān guided him to the Friday gathering. At the sound of the call, Kaʿb would pray for Asʿad ibn Zurārah and ask Allah to forgive him. For some time the son listened without asking why."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question at last",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 145–146",
+      "paragraphs": [
+        "Eventually he asked. His father remembered Asʿad bringing their group together in Madinah for Friday prayer for the first time. How many had been there? Kaʿb remembered forty men. A repeated prayer had kept the memory of that first gathering alive."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Kaʿb remembered Asʿad’s work whenever he heard the Friday call.",
+    "A son’s question preserved his father’s memory of the gathering."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "The walk together · printed pp. 121–122 · PDF pp. 145–146",
+      "usage": "Basis for the section “The walk together” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A question at last · printed pp. 121–122 · PDF pp. 145–146",
+      "usage": "Basis for the section “A question at last” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 145–146 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

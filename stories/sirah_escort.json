@@ -1,0 +1,65 @@
+{
+  "id": "sirah_escort",
+  "title": "A Companion on the Road",
+  "subtitle": "The courtesy of ʿUthmān ibn Ṭalḥah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_escort",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 169 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Umm Salamah was travelling with her son when she met ʿUthmān ibn Ṭalḥah at al-Tanʿīm. He asked where they were going and whether anyone else was with them.",
+  "sections": [
+    {
+      "heading": "At every stop",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 169",
+      "paragraphs": [
+        "On hearing that she meant to join her husband in Madinah, ʿUthmān took the camel’s halter and accompanied them. At each stop he had the camel kneel, then stepped away so she could get down in privacy. He tended the animal and rested separately under a tree."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "At the village",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 169",
+      "paragraphs": [
+        "Before setting off again he prepared the camel and stood back until she was settled. At Qubāʾ he pointed out the village where Abū Salamah lived. He then returned to Makkah. In telling the story, Umm Salamah singled out the honourable way he had treated her."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿUthmān ibn Ṭalḥah offered practical help on the road to Qubāʾ.",
+    "He respected Umm Salamah’s privacy each time they stopped."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "At every stop · printed p. 145 · PDF p. 169",
+      "usage": "Basis for the section “At every stop” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "At the village · printed p. 145 · PDF p. 169",
+      "usage": "Basis for the section “At the village” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 169 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

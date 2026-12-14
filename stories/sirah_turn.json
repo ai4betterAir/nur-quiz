@@ -1,0 +1,65 @@
+{
+  "id": "sirah_turn",
+  "title": "News During the Morning Prayer",
+  "subtitle": "How a change reached Qubāʾ",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_turn",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 271–272 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "News could reach two congregations at different times. That detail matters when reading about the change in the direction of prayer.",
+  "sections": [
+    {
+      "heading": "The instruction",
+      "certainty": "tradition",
+      "label": "Report and Qur’an 2:144 · PDF pp. 271–272",
+      "paragraphs": [
+        "After the migration, the Prophet ﷺ prayed towards Jerusalem for a time. Ibn Kathīr cites Sūrah al-Baqarah 2:144 about turning towards the Sacred Mosque in Makkah. In the report from al-Barāʾ, the Prophet ﷺ prayed facing the Kaʿbah with others at the afternoon prayer."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another congregation hears",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 271–272",
+      "paragraphs": [
+        "In a report from Ibn ʿUmar, the people at Qubāʾ heard the news during the next morning’s prayer. Someone came to tell them of the new instruction. They turned towards the Kaʿbah while gathered in prayer. The two reports follow different groups of people."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Barāʾ describes the Prophet ﷺ facing the Kaʿbah at the afternoon prayer.",
+    "The congregation at Qubāʾ learned of the change the following morning."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "The instruction · printed pp. 247–248 · PDF pp. 271–272",
+      "usage": "Basis for the section “The instruction” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Another congregation hears · printed pp. 247–248 · PDF pp. 271–272",
+      "usage": "Basis for the section “Another congregation hears” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 271–272 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

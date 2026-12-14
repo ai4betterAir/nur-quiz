@@ -1,0 +1,65 @@
+{
+  "id": "sirah_recital",
+  "title": "A Recitation Before the King",
+  "subtitle": "Jaʿfar speaks for the travellers",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_recital",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 36–37 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "The king had asked about their faith. Jaʿfar ibn Abī Ṭālib answered by describing changes a neighbour or a guest could have noticed.",
+  "sections": [
+    {
+      "heading": "A change in daily life",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 36–37",
+      "paragraphs": [
+        "In Umm Salamah’s account, Jaʿfar spoke of the Prophet’s honesty before describing his message. He had called them to worship Allah alone. He had also taught them to speak truthfully, honour a trust, care for relatives and welcome guests."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A request to hear more",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 36–37",
+      "paragraphs": [
+        "The Negus asked whether they could share something their Prophet ﷺ had brought. Jaʿfar recited from Sūrah Maryam. Umm Salamah remembered tears on the king’s beard and the bishops weeping too. The king refused to hand the travellers back to the envoys."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Jaʿfar explained how faith changed the way people treated relatives and guests.",
+    "His recitation from Sūrah Maryam moved the king and the bishops."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A change in daily life · printed pp. 12–13 · PDF pp. 36–37",
+      "usage": "Basis for the section “A change in daily life” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A request to hear more · printed pp. 12–13 · PDF pp. 36–37",
+      "usage": "Basis for the section “A request to hear more” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 36–37 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

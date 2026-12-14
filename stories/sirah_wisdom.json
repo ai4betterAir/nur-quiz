@@ -1,0 +1,65 @@
+{
+  "id": "sirah_wisdom",
+  "title": "What Suwayd Brought to the Meeting",
+  "subtitle": "Two readings at pilgrimage time",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_wisdom",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 140–141 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Suwayd ibn Ṣāmit thought the Prophet ﷺ might have something like the wisdom he already knew. The Prophet ﷺ invited him to share it first.",
+  "sections": [
+    {
+      "heading": "Luqmān’s wisdom",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 140–141",
+      "paragraphs": [
+        "During a season when visitors gathered in Makkah, Suwayd spoke of a collection associated with Luqmān. When the Prophet ﷺ asked to hear it, Suwayd presented the sayings. The Prophet ﷺ recognised the goodness in what he heard."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another invitation",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 140–141",
+      "paragraphs": [
+        "The Prophet ﷺ then described the Qur’an as guidance and light from Allah. He recited some of it and invited Suwayd to Islam. Suwayd admired the words. Ibn Isḥāq also mentions a later claim by some of Suwayd’s people about his faith. That claim goes further than the reply recorded at the meeting."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Prophet ﷺ listened to Suwayd’s sayings before reciting the Qur’an.",
+    "Suwayd’s recorded admiration and later reports about his faith are different kinds of evidence."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Luqmān’s wisdom · printed pp. 116–117 · PDF pp. 140–141",
+      "usage": "Basis for the section “Luqmān’s wisdom” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Another invitation · printed pp. 116–117 · PDF pp. 140–141",
+      "usage": "Basis for the section “Another invitation” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 140–141 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

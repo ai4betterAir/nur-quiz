@@ -1,8 +1,8 @@
-# Islamic Studies question progress · 14 December 2026
+# Islamic Studies question progress · 15 December 2026
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **1,324 questions**, including 1,138 linked to 199 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The four book releases added 138, 144, 160 and 140 questions respectively. That makes 867 additions in 167 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,454 active questions across the site.
+Islamic Studies now has **1,504 questions**, including 1,318 linked to 235 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The five book releases added 138, 144, 160, 140 and 180 questions respectively. That makes 1,047 additions in 203 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,634 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -12,6 +12,8 @@ Islamic Studies now has **1,324 questions**, including 1,138 linked to 199 stori
 
 [Read the Early Days additions](https://ai4betterair.github.io/nur-quiz/early-days.html?view=new#contents) · [See all 57 lessons and the source pages](early-days-plan.md)
 
+[Explore the new Seerah lessons](https://ai4betterair.github.io/nur-quiz/seerah.html?view=new#contents) · [Review the volume II inventory](seerah-plan.md)
+
 ## Coverage by book
 
 The archive has 11 Islamic PDFs covering 10 works. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
@@ -20,7 +22,7 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | --- | ---: | ---: | --- |
 | Early Days | 32 | 157 | The collection combines 25 original lessons (203 questions), four earlier additions (17) and 28 new lessons (140). The separate 63-question bank still needs passage mapping. [Review the inventory](early-days-plan.md). |
 | Life and Times of the Messengers (A4) | 41 | 205 | Selected gaps include the gathering in 7:155–157, further accounts of Yūshaʿ and Banū Isrāʾīl, Juraij, additional historical reports and the chapters on Arabia before the re-excavation of Zamzam. |
-| The Life of the Prophet Muḥammad, volume II | 2 | 9 | Emigration narratives, the pledges of al-ʿAqabah and the early community in Madinah. Check overlap with the existing Hijrah quiz. |
+| The Life of the Prophet Muḥammad, volume II | 38 | 189 | Two earlier quizzes and 36 new readings from Abyssinia to the close of 2 AH. Further selections could cover the poems and individual biographies. [Source inventory](seerah-plan.md). |
 | Discourses on Islamic Way of Life, volume I | 3 | 12 | The limits of reason, Rajab and the remaining discussions of conduct and worship. Separate the author’s views from direct citations. |
 | Winning Hearts & Souls | 2 | 9 | Individual delegations on PDF pp. 167–239 and the Farewell Pilgrimage from p. 243. A question on the pilgrimage year is already present. |
 | Miracles & Merits of Allah’s Messenger (both editions) | 2 | 9 | Family and companion reports, other signs and accounts of generosity. Cross-check the two editions before selecting further accounts. |
@@ -28,7 +30,7 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | The Sublime Beauty of the Prophet | 34 | 168 | Includes two earlier quizzes with eight questions. Selected accounts cover 53 of 56 chapters plus the introductory biography and two appendices. Chapters 14–16 are excluded. [Review the source list](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 1 | 4 | Regional geography, historical cities and timelines. Check the scanned map labels and dates against the accompanying text. |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **167** | **867** | |
+| **Total** | **203** | **1,047** | |
 
 The two *Miracles & Merits* files have different page layouts. The two units cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. Selected Atlas pages were checked. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -38,13 +40,13 @@ The two *Miracles & Merits* files have different page layouts. The two units cit
 | --- | ---: | ---: | ---: |
 | Qur’an | 13 | 113 | 126 |
 | Hadith | 5 | 119 | 124 |
-| Seerah | 28 | 58 | 86 |
+| Seerah | 28 | 238 | 266 |
 | Fiqh (Islamic Rulings) | 5 | 4 | 9 |
 | Islamic History | 21 | 28 | 49 |
 | Prophets in Islam | 375 | 291 | 666 |
 | Worship (Ibadah) | 5 | 52 | 57 |
 | Islamic Manners and Character | 5 | 202 | 207 |
-| **Islamic Studies** | **457** | **867** | **1,324** |
+| **Islamic Studies** | **457** | **1,047** | **1,504** |
 
 ## Review still needed
 
@@ -2097,3 +2099,435 @@ Ibn Kathīr, Early Days · PDF p. 356 (357-page edition)
 3. What changed during ʿUmar’s conversation with ʿUthmān?
 4. Who interrupted the earlier teaching about a supplication in Saʿd’s memory?
 5. How are the two interruptions in Saʿd’s account connected?
+
+### 168. [A King Who Listened](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_refuge)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 34–36 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_refuge_quiz.json)
+
+1. To which land did the Prophet ﷺ direct the families seeking a just ruler?
+2. Why did the Prophet ﷺ recommend Abyssinia to the Muslims facing persecution?
+3. What did the envoys from Quraysh hope to avoid at the court of the Negus?
+4. How did the Muslims agree to respond when summoned by the Negus?
+5. Which action by the Negus illustrates fairness towards the Muslim newcomers?
+
+### 169. [A Recitation Before the King](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_recital)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 36–37 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_recital_quiz.json)
+
+1. In Umm Salamah’s account, who spoke for the Muslims before the Negus?
+2. Which example illustrates the hospitality Jaʿfar described?
+3. Which sūrah did Jaʿfar recite before the Negus?
+4. What did Umm Salamah notice about the bishops as Jaʿfar recited?
+5. How did Jaʿfar answer the king’s second request differently from the first?
+
+### 170. [A Shirt Waving by the Nile](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_nile)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 38 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_nile_quiz.json)
+
+1. Which ruler did the families in Abyssinia pray for?
+2. Why did a challenge to the rule of the Negus worry the Muslim families?
+3. Which river did al-Zubayr swim across?
+4. What did al-Zubayr wave when he returned with news from across the Nile?
+5. How did the Muslims in Abyssinia respond when the Negus’s rule was challenged?
+
+### 171. [The Page in Fāṭimah’s House](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_page)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 45–46 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_page_quiz.json)
+
+1. Whose home did ʿUmar approach in the account of the page?
+2. What caused ʿUmar to feel regret in the account of his visit to Fāṭimah?
+3. What did ʿUmar promise his sister before she let him read the page?
+4. Which passage moved ʿUmar in the account involving Khabbāb?
+5. How should a reader describe the story of ʿUmar reading at his sister’s house?
+
+### 172. [The Wheat That Belonged to Khadījah](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_wheat)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 51–56 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_wheat_quiz.json)
+
+1. What food was being carried for Khadījah?
+2. How was Ḥakīm related to Khadījah?
+3. Who defended Ḥakīm’s delivery of food to Khadījah during the boycott?
+4. What fact did Abū al-Bakhtarī use to defend the delivery of wheat?
+5. What effect of the boycott does Ḥakīm’s attempt to deliver wheat illustrate?
+
+### 173. [People at the Courtyard](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_courtyard)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 66–67 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_courtyard_quiz.json)
+
+1. Where did Abū Bakr set up the prayer space that attracted listeners?
+2. What did ʿĀʾishah recall about Abū Bakr as he recited?
+3. Why did Quraysh leaders approach Ibn al-Daghinah about Abū Bakr’s recitation?
+4. What did Abū Bakr decide when asked to keep his recitation private or give up protection?
+5. What changed when Abū Bakr moved his prayer space to the courtyard?
+
+### 174. [A Question from Mūsā](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_ease)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 97–98 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_ease_quiz.json)
+
+1. Which prophet asked the Prophet Muḥammad ﷺ about the prayer command during the Night Journey?
+2. How many daily prayers did the Prophet ﷺ first mention to Mūsā on the Night Journey?
+3. For whom did Mūsā suggest asking for ease in the duty of prayer?
+4. In the account of the Night Journey, why did the Prophet ﷺ stop asking for further reductions?
+5. How did Mūsā’s experience with his people influence his advice about prayer?
+
+### 175. [A Share for Old Friends](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_friends)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 113 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_friends_quiz.json)
+
+1. Who tells us how often Khadījah was remembered at home?
+2. What good news for Khadījah did ʿĀʾishah pass on?
+3. Who received portions in memory of Khadījah?
+4. What was shared with Khadījah’s friends in this account?
+5. Which detail could ʿĀʾishah observe despite never having met Khadījah?
+
+### 176. [A Plate of Grapes](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_grapes)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 124–125 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_grapes_quiz.json)
+
+1. What did ʿAddās carry to the visitor in the shade?
+2. What first surprised ʿAddās when the Prophet ﷺ began to eat?
+3. Which city did ʿAddās identify as his home?
+4. Why did the Prophet ﷺ call Yūnus his brother in this report?
+5. What led the Prophet ﷺ to mention Yūnus in his conversation with ʿAddās?
+
+### 177. [What Suwayd Brought to the Meeting](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_wisdom)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 140–141 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_wisdom_quiz.json)
+
+1. Whose wisdom did Suwayd offer to share?
+2. What did the Prophet ﷺ do before presenting his own message to Suwayd?
+3. How did the Prophet ﷺ describe the Qur’an to Suwayd?
+4. What response does the report record from Suwayd after the recitation?
+5. Why distinguish Suwayd’s reply from the later claim about his faith?
+
+### 178. [A Hope for a Divided Town](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_unity)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 142–143 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_unity_quiz.json)
+
+1. In Ibn Isḥāq’s account, which tribe introduced itself at al-ʿAqabah before sharing its hope for unity?
+2. What did the visitors from Khazraj hear after sitting down at al-ʿAqabah?
+3. What troubled the visitors from Khazraj about their community back home?
+4. What did the visitors from Khazraj intend to do on returning from al-ʿAqabah?
+5. What do we learn about the early visitors at al-ʿAqabah even if accounts differ on their number?
+
+### 179. [Promises at the First Pledge](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_pledge)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 144–145 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_pledge_quiz.json)
+
+1. Who recalled being one of twelve men at the first pledge of al-ʿAqabah?
+2. Which commitment at the first pledge of al-ʿAqabah concerned worship?
+3. Why is the first pledge at al-ʿAqabah also called the “women’s pledge”?
+4. Which later occasion helps explain the name “women’s pledge” used for the first pledge at al-ʿAqabah?
+5. A classmate spreads an accusation they know is untrue. Which part of the first pledge at al-ʿAqabah addresses this harm?
+
+### 180. [The Prayer His Son Kept Hearing](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_friday)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 145–146 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_friday_quiz.json)
+
+1. Who accompanied Kaʿb to the Friday gathering?
+2. What prompted Kaʿb to pray for Asʿad each week?
+3. What had Asʿad done for Kaʿb’s group?
+4. How many men did Kaʿb remember at the first Friday gathering organised by Asʿad?
+5. How did ʿAbd al-Raḥmān learn why his father prayed for Asʿad on Fridays?
+
+### 181. [An Invitation to Sit Down](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_listen)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 145–147 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_listen_quiz.json)
+
+1. What was Muṣʿab known as in Madinah?
+2. What did Muṣʿab offer Usayd when he objected?
+3. What did Usayd ask after hearing the Qur’an?
+4. What did Saʿd notice as Usayd returned?
+5. Which sequence fits Usayd’s meeting with Muṣʿab?
+
+### 182. [Who Would Take Responsibility?](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_leaders)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 156–158 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_leaders_quiz.json)
+
+1. When were people asked to give in the account of the second pledge at al-ʿAqabah?
+2. Why did Asʿad urge the group to pause at the second pledge of al-ʿAqabah?
+3. What were the twelve representatives chosen at al-ʿAqabah asked to look after?
+4. Which pairing matches Kaʿb’s account of the twelve representatives?
+5. What practical step followed the discussion of duties at the second pledge of al-ʿAqabah?
+
+### 183. [A Family Separated](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_family)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 168 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_family_quiz.json)
+
+1. Who was on Umm Salamah’s lap when the journey began?
+2. Where did Abū Salamah go while the family was separated?
+3. Who appealed to Umm Salamah’s relatives on her behalf?
+4. What happened after Umm Salamah received permission to leave?
+5. Which image appears both before Umm Salamah’s family was separated and when she could set out again?
+
+### 184. [A Companion on the Road](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_escort)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 169 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_escort_quiz.json)
+
+1. Where did ʿUthmān ibn Ṭalḥah meet Umm Salamah on the road?
+2. How did the escort give Umm Salamah privacy at a stop?
+3. When did ʿUthmān ibn Ṭalḥah resume leading Umm Salamah’s camel after a stop?
+4. Where did ʿUthmān point out Abū Salamah’s village?
+5. Which description best explains Umm Salamah’s praise for her escort?
+
+### 185. [A Tie for the Travel Bag](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_bag)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 186 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_bag_quiz.json)
+
+1. What was unusual about the Prophet’s visit to Abū Bakr to announce permission to migrate?
+2. How did the Prophet ﷺ respond when Abū Bakr offered a mount for the Hijrah?
+3. What did Asmāʾ need to fasten while preparing supplies for the Hijrah?
+4. What did Asmāʾ use to secure the provisions?
+5. Why does ʿĀʾishah mention how Asmāʾ tied the food bag for the Hijrah?
+
+### 186. [Three Different Kinds of Help](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_guide)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 186–187 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_guide_quiz.json)
+
+1. Who brought the travellers news from Makkah during their stay at Thawr?
+2. How did ʿĀmir ibn Fuhayrah help feed the travellers at Thawr?
+3. What did the Prophet ﷺ and Abū Bakr entrust to their guide for the Hijrah?
+4. Which route did the guide take with the travellers after they left Thawr?
+5. What does ʿĀʾishah’s account of the choice of a guide for the Hijrah illustrate?
+
+### 187. [A Little Shade at Midday](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_shade)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 190–191 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_shade_quiz.json)
+
+1. What provided shade at the midday stop Abū Bakr described during the Hijrah?
+2. What did Abū Bakr spread on the ground at the rest stop beside the rock?
+3. Who agreed to supply milk when Abū Bakr stopped by the rock during the Hijrah?
+4. What did Abū Bakr do with the milk before offering it?
+5. Which event came last at the midday rest stop Abū Bakr described during the Hijrah?
+
+### 188. [The Last Person to Drink](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_tent)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 196 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_tent_quiz.json)
+
+1. Why were supplies scarce at Umm Maʿbad’s tent?
+2. What did the Prophet ﷺ ask before trying to milk the goat?
+3. Who received the first drink in the report about milk at Umm Maʿbad’s tent?
+4. What did the travellers leave with Umm Maʿbad?
+5. What example did the Prophet ﷺ set when serving milk at Umm Maʿbad’s tent?
+
+### 189. [When the Shade Moved](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_cloak)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 201 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_cloak_quiz.json)
+
+1. When did the people awaiting the Prophet ﷺ near Madinah usually go out to watch for him?
+2. Who alerted the people near Madinah when the Prophet ﷺ arrived after their daily wait?
+3. Why was it difficult for many people under the date palm to recognise the Prophet ﷺ?
+4. What did Abū Bakr use to shade the Prophet ﷺ?
+5. How did a shift in the shade help the crowd distinguish the Prophet ﷺ from Abū Bakr?
+
+### 190. [A Broken Jug Upstairs](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_jug)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 206–207 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_jug_quiz.json)
+
+1. Who hosted the Prophet ﷺ in the house with two floors?
+2. Why did the Prophet ﷺ prefer the lower floor at Abū Ayyūb’s house?
+3. What broke in the room upstairs at Abū Ayyūb’s home?
+4. How did Abū Ayyūb and his wife soak up the spilled water?
+5. Why did the floor plan of Abū Ayyūb’s house make the spill urgent?
+
+### 191. [The Valley Bilāl Remembered](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_valley)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 232–233 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_valley_quiz.json)
+
+1. Whom did ʿĀʾishah visit when they were ill in Madinah?
+2. What did Bilāl picture in his verses as his fever eased in Madinah?
+3. Who told the Prophet ﷺ about the visit to Abū Bakr and Bilāl during their illness?
+4. What did the Prophet ﷺ ask Allah to bless in Madinah alongside the request for health?
+5. Which part of the Prophet’s prayer for Madinah addressed the emigrants’ homesickness most directly?
+
+### 192. [If All You Have Is a Kind Word](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_word)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 223 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_word_quiz.json)
+
+1. How did the Prophet ﷺ begin his first address in Madinah in the report from al-Bayhaqī?
+2. In the Madinah sermon, what did the image of standing before Allah without an interpreter emphasise?
+3. What small gift illustrates charity in the report of the Prophet’s early address in Madinah?
+4. In the Madinah sermon, what could someone offer if they had nothing to give away?
+5. Which response to a lonely classmate best applies the sermon’s example of giving through speech?
+
+### 193. [What Neighbours Owe Each Other](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_neighbours)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 236–238 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_neighbours_quiz.json)
+
+1. What did the agreement in Madinah encourage groups to offer one another?
+2. What does the Madinah agreement say about someone whose ally acts wrongly?
+3. Whose permission matters in the property clause of the Madinah agreement?
+4. How should a neighbour be treated under the Madinah agreement?
+5. How should the ladder example in the reading about the Madinah agreement be described?
+
+### 194. [Show Me the Market](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_market)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 240–241 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_market_quiz.json)
+
+1. Which Helper was paired with ʿAbd al-Raḥmān ibn ʿAwf?
+2. How did ʿAbd al-Raḥmān acknowledge Saʿd’s generosity?
+3. Where did ʿAbd al-Raḥmān ibn ʿAwf ask Saʿd to direct him?
+4. Which goods appear in the account of ʿAbd al-Raḥmān ibn ʿAwf trading in Madinah?
+5. How did knowing the way to the market help ʿAbd al-Raḥmān ibn ʿAwf settle in Madinah?
+
+### 195. [A Share in the Harvest](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_palms)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 241–242 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_palms_quiz.json)
+
+1. Which trees did the Helpers offer to divide?
+2. How did the Prophet ﷺ respond to the initial proposal about the trees?
+3. What could the newcomers contribute under the plan for the palm groves?
+4. What would the emigrants receive for helping in the palm groves?
+5. What distinguished the two proposals for sharing the benefit of Madinah’s palm groves?
+
+### 196. [A Baby Born in Qubāʾ](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_birth)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 243–244 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_birth_quiz.json)
+
+1. Where did Asmāʾ give birth to her son after migrating?
+2. Which son did Asmāʾ take to the Prophet ﷺ after settling in Qubāʾ?
+3. What did the Prophet ﷺ do for the child when Asmāʾ brought him?
+4. Which fruit appears in both recollections of the welcome for Asmāʾ’s baby?
+5. Which sequence matches Asmāʾ’s account of the birth of ʿAbd Allāh ibn al-Zubayr?
+
+### 197. [A Voice to Gather the People](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_voice)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 245–246 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_voice_quiz.json)
+
+1. In ʿAbd Allāh ibn Zayd’s dream about prayer, what did he see a man carrying?
+2. What did the man in ʿAbd Allāh ibn Zayd’s dream suggest instead of a bell?
+3. Why was Bilāl chosen to deliver the call in this account?
+4. What did ʿUmar report after hearing Bilāl call out the words from ʿAbd Allāh’s dream?
+5. How did ʿAbd Allāh ibn Zayd and Bilāl contribute differently to the call to prayer?
+
+### 198. [News During the Morning Prayer](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_turn)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 271–272 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_turn_quiz.json)
+
+1. Which city had the Prophet ﷺ faced in prayer after arriving in Madinah, before the change?
+2. In al-Barāʾ’s account, at which prayer did the Prophet ﷺ first face the new direction in Madinah?
+3. How did the worshippers at Qubāʾ learn about the change of prayer direction?
+4. What did the congregation at Qubāʾ do on hearing the news about prayer direction?
+5. Why do the reports about the change in prayer direction mention both an afternoon and a morning?
+
+### 199. [Two Memories of Fasting](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_fast)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 274–275 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_fast_quiz.json)
+
+1. In Ibn ʿAbbās’s account, which fast did the Prophet ﷺ ask Jewish residents of Madinah about?
+2. Which event did the Jewish residents of Madinah recall when asked about fasting on ʿĀshūrāʾ?
+3. When does this volume place the obligation to fast Ramaḍān?
+4. What purpose of fasting is highlighted in al-Baqarah 2:183?
+5. Which pairing matches the account of ʿĀshūrāʾ and the passage about Ramaḍān?
+
+### 200. [Everyone Takes a Turn](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_turns)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 282 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_turns_quiz.json)
+
+1. How many people shared a camel in Ibn Masʿūd’s account?
+2. Why did the Prophet ﷺ take his turn walking on the journey to Badr?
+3. Which companion appears with the Prophet ﷺ in both versions about sharing a camel?
+4. How does Ibn Kathīr explain the different names in accounts of sharing a camel on the way to Badr?
+5. What do both accounts of the Prophet’s journey to Badr support despite giving different names?
+
+### 201. [The Necklace That Came Back](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_necklace)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 349–350 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_necklace_quiz.json)
+
+1. Who first gave Zaynab the necklace?
+2. On what occasion had Zaynab received the necklace?
+3. How did the Prophet ﷺ involve others when Zaynab’s necklace arrived after Badr?
+4. What happened to Zaynab’s necklace after the group agreed?
+5. Why is the necklace’s earlier history important to this account?
+
+### 202. [Two Ways to Read a List](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_names)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 353–354 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_names_quiz.json)
+
+1. Which group did Ibn Isḥāq list first in his account of Badr?
+2. Why can Ibn Isḥāq’s total for Badr include someone who was away?
+3. Which letter heading opens the alphabetical list of names associated with Badr?
+4. Why check a note giving two forms of a name on the list for Badr?
+5. Which arrangement would most directly help someone comparing Aws with Khazraj?
+
+### 203. [The Companion Who Stayed Behind](https://ai4betterair.github.io/nur-quiz/story.html?id=sirah_care)
+
+Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 393 (416-page edition)
+
+[Answers and explanations](../quiz/sirah_care_quiz.json)
+
+1. Who stayed to look after Ruqayyah during her illness?
+2. What was happening when the messengers from Badr reached Madinah?
+3. How was ʿUthmān’s service in caring for Ruqayyah recognised after Badr?
+4. Why was ʿUthmān’s absence from Badr consistent with his duty?
+5. What does ʿUthmān’s story show a reader might miss by counting only people physically present at Badr?

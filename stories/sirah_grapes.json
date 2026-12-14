@@ -1,0 +1,65 @@
+{
+  "id": "sirah_grapes",
+  "title": "A Plate of Grapes",
+  "subtitle": "A conversation about Nineveh",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_grapes",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 124–125 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Near Ṭāʾif, the Prophet ﷺ sat in the shade after a painful rejection. Ibn Isḥāq’s account turns to an unexpected conversation over a small gift.",
+  "sections": [
+    {
+      "heading": "A few words before eating",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 124–125",
+      "paragraphs": [
+        "Two brothers saw how the Prophet ﷺ had been treated. They asked their servant ʿAddās to bring him grapes. As the Prophet ﷺ began to eat, he mentioned Allah’s name. ʿAddās was surprised. He was unaccustomed to hearing those words from local people."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A familiar name far from home",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 124–125",
+      "paragraphs": [
+        "Asked about himself, ʿAddās said that he was a Christian from Nineveh. The Prophet ﷺ mentioned Yūnus, also called Jonah. How did someone here know about Yūnus? In this account the Prophet ﷺ called Yūnus his brother and explained that they were both prophets."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A gift of grapes offered comfort after a difficult encounter.",
+    "The name Nineveh helped ʿAddās and the Prophet ﷺ find a shared subject in Yūnus."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A few words before eating · printed pp. 100–101 · PDF pp. 124–125",
+      "usage": "Basis for the section “A few words before eating” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A familiar name far from home · printed pp. 100–101 · PDF pp. 124–125",
+      "usage": "Basis for the section “A familiar name far from home” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 124–125 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

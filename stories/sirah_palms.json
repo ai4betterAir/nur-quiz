@@ -1,0 +1,65 @@
+{
+  "id": "sirah_palms",
+  "title": "A Share in the Harvest",
+  "subtitle": "What the Helpers offered in Madinah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_palms",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 241–242 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Palm trees can feed a household for years. When emigrants arrived after leaving so much behind, the Helpers wanted them to benefit from those trees too.",
+  "sections": [
+    {
+      "heading": "An offer of property",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 241–242",
+      "paragraphs": [
+        "In a report from Abū Hurayrah, the Helpers proposed dividing their date palms between themselves and the newcomers. The Prophet ﷺ declined that proposal. Another account on the following page describes the search for a different way to share."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An offer of work",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 241–242",
+      "paragraphs": [
+        "The alternative brought together people who had groves and people who could work in them. The newcomers could contribute their labour and receive a share of the fruit. The Helpers agreed. They could support the new families while keeping the trees together."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Helpers wanted the emigrants to benefit from their groves.",
+    "Sharing work and fruit allowed the palm trees to stay together."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "An offer of property · printed pp. 217–218 · PDF pp. 241–242",
+      "usage": "Basis for the section “An offer of property” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "An offer of work · printed pp. 217–218 · PDF pp. 241–242",
+      "usage": "Basis for the section “An offer of work” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 241–242 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

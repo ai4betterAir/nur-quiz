@@ -1,0 +1,65 @@
+{
+  "id": "sirah_refuge",
+  "title": "A King Who Listened",
+  "subtitle": "Why the envoys wanted a quick answer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_refuge",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 34–36 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "What would happen if a king heard only one side of a dispute? Umm Salamah remembered a day when the safety of a whole group depended on who was allowed to speak.",
+  "sections": [
+    {
+      "heading": "A place to practise their faith",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 34–36",
+      "paragraphs": [
+        "Muslims in Makkah were suffering because of their faith. The Prophet ﷺ directed some of them to Abyssinia. He spoke of a king who would protect people against injustice. The travellers hoped to live there in safety."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The request from Makkah",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 34–36",
+      "paragraphs": [
+        "Envoys from Quraysh brought gifts for the king and his officials. They hoped the king, known as the Negus, would send the Muslims back without questioning them. Instead he summoned the newcomers. They agreed to explain their beliefs honestly, whatever the result."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Families left Makkah seeking safety for their faith.",
+    "The Negus heard from the people whose future he was being asked to decide."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A place to practise their faith · printed pp. 10–12 · PDF pp. 34–36",
+      "usage": "Basis for the section “A place to practise their faith” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "The request from Makkah · printed pp. 10–12 · PDF pp. 34–36",
+      "usage": "Basis for the section “The request from Makkah” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 34–36 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "sirah_voice",
+  "title": "A Voice to Gather the People",
+  "subtitle": "ʿAbd Allāh ibn Zayd’s dream",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_voice",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 245–246 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "At first, people in Madinah came together at prayer times without a regular summons. What would help everyone know when to gather?",
+  "sections": [
+    {
+      "heading": "An object in a dream",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 245–246",
+      "paragraphs": [
+        "Ibn Isḥāq records that ʿAbd Allāh ibn Zayd described seeing a man with a bell in a dream. He asked whether he could buy it to summon people to prayer. The man offered a different idea and taught him words to call out instead."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two people, two roles",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 245–246",
+      "paragraphs": [
+        "The Prophet ﷺ asked ʿAbd Allāh to teach the words to Bilāl, whose stronger voice would carry the call. When ʿUmar heard Bilāl from his house, he hurried out. He told the Prophet ﷺ that he had seen the same thing in a dream."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿAbd Allāh ibn Zayd reported a dream about calling people to prayer.",
+    "Bilāl’s strong voice helped carry the words to others."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "An object in a dream · printed pp. 221–222 · PDF pp. 245–246",
+      "usage": "Basis for the section “An object in a dream” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Two people, two roles · printed pp. 221–222 · PDF pp. 245–246",
+      "usage": "Basis for the section “Two people, two roles” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 245–246 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "sirah_shade",
+  "title": "A Little Shade at Midday",
+  "subtitle": "Abū Bakr remembers a rest on the road",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_shade",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 190–191 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A patch of shadow beside a rock was enough. After a long stretch of travel, Abū Bakr spotted a place where his companion could rest.",
+  "sections": [
+    {
+      "heading": "Making a place to lie down",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 190–191",
+      "paragraphs": [
+        "It was nearly midday. Abū Bakr searched the landscape for shade, found some beside a rock and smoothed the ground. He spread a piece of leather and invited the Prophet ﷺ to lie down."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A cool drink",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 190–191",
+      "paragraphs": [
+        "Nearby, Abū Bakr met a herdsman. He asked about the flock and whether he could have some milk. The herdsman agreed. Abū Bakr cooled the milk and took it to the Prophet ﷺ, who was awake. After he had drunk, Abū Bakr asked whether they should set out again."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Bakr noticed where the travellers could rest in the heat.",
+    "He took time to prepare a place and offer a cool drink before moving on."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Making a place to lie down · printed pp. 166–167 · PDF pp. 190–191",
+      "usage": "Basis for the section “Making a place to lie down” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A cool drink · printed pp. 166–167 · PDF pp. 190–191",
+      "usage": "Basis for the section “A cool drink” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 190–191 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

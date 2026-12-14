@@ -1,0 +1,65 @@
+{
+  "id": "sirah_leaders",
+  "title": "Who Would Take Responsibility?",
+  "subtitle": "Representatives at the second pledge",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_leaders",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 156–158 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "At the second pledge of al-ʿAqabah, people from Yathrib wanted to know what their commitment would involve. The answer concerned everyday life as well as difficult times.",
+  "sections": [
+    {
+      "heading": "A promise with a cost",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 156–158",
+      "paragraphs": [
+        "One report describes a pledge to give in hardship as well as ease, encourage good and offer the Prophet ﷺ protection. Asʿad ibn Zurārah urged those present to pause and think about what accepting such a responsibility might cost them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Choosing twelve",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 156–158",
+      "paragraphs": [
+        "Kaʿb ibn Mālik recalled the Prophet ﷺ asking the group to select twelve leaders to look after their people’s affairs. Nine came from Khazraj and three from Aws. The gathering would end, but the representatives had work to do when they went home."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Asʿad asked people to consider the cost of what they were promising.",
+    "Twelve representatives took responsibility for their communities."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A promise with a cost · printed pp. 132–134 · PDF pp. 156–158",
+      "usage": "Basis for the section “A promise with a cost” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Choosing twelve · printed pp. 132–134 · PDF pp. 156–158",
+      "usage": "Basis for the section “Choosing twelve” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 156–158 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "sirah_names",
+  "title": "Two Ways to Read a List",
+  "subtitle": "Finding a name among the accounts of Badr",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_names",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 353–354 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A long list can look like a page to skip. Look at how the names are arranged, though, and the page can answer a historian’s question.",
+  "sections": [
+    {
+      "heading": "Who was counted?",
+      "certainty": "tradition",
+      "label": "Reading the historical records · PDF pp. 353–354",
+      "paragraphs": [
+        "Ibn Kathīr describes Ibn Isḥāq listing the Emigrants before the Helpers, then grouping the Helpers by Aws and Khazraj. Ibn Isḥāq’s total includes people who were present and others who were assigned a share. A name in the total by itself cannot tell us where someone stood that day."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "How to find someone",
+      "certainty": "tradition",
+      "label": "Reading the historical records · PDF pp. 353–354",
+      "paragraphs": [
+        "The volume then offers an alphabetical list after naming the Prophet ﷺ. The first letter heading is alif. Some entries mention different forms of a name or note that another writer did not include it. These small notes help readers compare records before treating two spellings as two people."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The list includes people credited with a share as well as those present at Badr.",
+    "The arrangement of names affects how easily readers can answer different questions."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Who was counted? · printed pp. 329–330 · PDF pp. 353–354",
+      "usage": "Basis for the section “Who was counted?” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "How to find someone · printed pp. 329–330 · PDF pp. 353–354",
+      "usage": "Basis for the section “How to find someone” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 353–354 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

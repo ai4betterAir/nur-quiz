@@ -1,0 +1,65 @@
+{
+  "id": "sirah_unity",
+  "title": "A Hope for a Divided Town",
+  "subtitle": "The visitors from Khazraj",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_unity",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 142–143 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "The visitors at al-ʿAqabah had left a divided community behind. What could they take home from a conversation during the pilgrimage season?",
+  "sections": [
+    {
+      "heading": "An invitation to sit",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 142–143",
+      "paragraphs": [
+        "The Prophet ﷺ asked a group of visitors who they were. They identified themselves as men of Khazraj. When they agreed to sit with him, he explained Islam and recited the Qur’an. They had heard their Jewish neighbours speak about the coming of a prophet."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The road home",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 142–143",
+      "paragraphs": [
+        "The visitors accepted the message. They spoke about the bitter divisions among their people and hoped that Allah might bring them together through the Prophet ﷺ. They planned to explain the faith to others on returning home. Accounts differ over the size of this early group, but the hope they expressed is clear."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The visitors hoped Allah would unite people divided by long disagreements.",
+    "They decided to carry what they had learned back to their community."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "An invitation to sit · printed pp. 118–119 · PDF pp. 142–143",
+      "usage": "Basis for the section “An invitation to sit” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "The road home · printed pp. 118–119 · PDF pp. 142–143",
+      "usage": "Basis for the section “The road home” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 142–143 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

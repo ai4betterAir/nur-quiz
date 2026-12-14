@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which group did Ibn Isḥāq list first in his account of Badr?",
+    "options": [
+      "The Helpers of Aws",
+      "The Helpers of Khazraj",
+      "The Emigrants",
+      "The residents of Qubāʾ as a separate group"
+    ],
+    "answer": "The Emigrants",
+    "explanation": "His arrangement starts with the Emigrants and then turns to the Helpers.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_names",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why can Ibn Isḥāq’s total for Badr include someone who was away?",
+    "options": [
+      "It includes every relative of those present",
+      "It counts everyone who lived in Madinah",
+      "It lists the writers of later books",
+      "It includes those credited with a share"
+    ],
+    "answer": "It includes those credited with a share",
+    "explanation": "Receiving a share was also a basis for inclusion.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_names",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which letter heading opens the alphabetical list of names associated with Badr?",
+    "options": [
+      "Mīm",
+      "Bāʾ",
+      "Yāʾ",
+      "Alif"
+    ],
+    "answer": "Alif",
+    "explanation": "Alif is the first letter heading after the introduction.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_names",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why check a note giving two forms of a name on the list for Badr?",
+    "options": [
+      "The second spelling must name a different town",
+      "Each form must represent a new group",
+      "The spelling determines the year",
+      "The spellings may refer to one person"
+    ],
+    "answer": "The spellings may refer to one person",
+    "explanation": "Comparing name variants can prevent counting the same person twice.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_names",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which arrangement would most directly help someone comparing Aws with Khazraj?",
+    "options": [
+      "A single alphabetical list",
+      "A list ordered by the final letter",
+      "Ibn Isḥāq’s grouping by community",
+      "A list ordered by name length"
+    ],
+    "answer": "Ibn Isḥāq’s grouping by community",
+    "explanation": "The community grouping keeps the two groups of Helpers distinct.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_names",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

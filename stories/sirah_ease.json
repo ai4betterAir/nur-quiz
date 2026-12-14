@@ -1,0 +1,65 @@
+{
+  "id": "sirah_ease",
+  "title": "A Question from Mūsā",
+  "subtitle": "The concern behind repeated journeys",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_ease",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 97–98 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "On the Night Journey, the Prophet ﷺ received a command about prayer. On his way back, another prophet had a question for him.",
+  "sections": [
+    {
+      "heading": "What has been asked of you?",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 97–98",
+      "paragraphs": [
+        "In the report cited by Ibn Kathīr, Mūsā asked what Allah had commanded. The answer was fifty prayers each day. Mūsā thought of his own experience with the Children of Israel. He knew how demanding repeated duties could be for a whole community."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Returning to ask for ease",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 97–98",
+      "paragraphs": [
+        "Mūsā advised the Prophet ﷺ to ask Allah to lighten the duty for his people. Several times the Prophet ﷺ returned with a reduction. When the number reached five, Mūsā still had concerns. The Prophet ﷺ chose to accept what Allah had decreed, feeling shy about making yet another request."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Mūsā drew on experience with his own community when giving advice.",
+    "The Prophet ﷺ asked for ease for his people and accepted the final duty of five prayers."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "What has been asked of you? · printed pp. 73–74 · PDF pp. 97–98",
+      "usage": "Basis for the section “What has been asked of you?” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Returning to ask for ease · printed pp. 73–74 · PDF pp. 97–98",
+      "usage": "Basis for the section “Returning to ask for ease” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 97–98 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

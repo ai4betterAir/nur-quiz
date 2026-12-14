@@ -1,0 +1,65 @@
+{
+  "id": "sirah_jug",
+  "title": "A Broken Jug Upstairs",
+  "subtitle": "How Abū Ayyūb and his wife cared for a guest",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_jug",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 206–207 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Which floor of a house would be best for a guest who often received visitors? Abū Ayyūb’s household discovered an unexpected difficulty with their arrangement.",
+  "sections": [
+    {
+      "heading": "The lower floor",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 206–207",
+      "paragraphs": [
+        "While staying in Madinah with Abū Ayyūb, the Prophet ﷺ explained that the lower floor was convenient for him and his visitors. His hosts stayed upstairs. That left the couple directly above the room occupied by their guest."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A sudden spill",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 206–207",
+      "paragraphs": [
+        "One day a large water jug broke upstairs. Abū Ayyūb and his wife feared that water would drip through to the room below. They had no spare cloth at hand, so they used a velvet garment to soak up the spill. The garment mattered less to them than keeping their guest dry."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The lower floor made visits easier for the Prophet’s guests.",
+    "Abū Ayyūb and his wife acted quickly to keep water from reaching the room below."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "The lower floor · printed pp. 182–183 · PDF pp. 206–207",
+      "usage": "Basis for the section “The lower floor” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A sudden spill · printed pp. 182–183 · PDF pp. 206–207",
+      "usage": "Basis for the section “A sudden spill” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 206–207 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

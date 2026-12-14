@@ -1,0 +1,65 @@
+{
+  "id": "sirah_market",
+  "title": "Show Me the Market",
+  "subtitle": "A new livelihood for ʿAbd al-Raḥmān",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_market",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 240–241 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "When a generous offer came his way in Madinah, ʿAbd al-Raḥmān ibn ʿAwf responded with a prayer and a very practical question.",
+  "sections": [
+    {
+      "heading": "A welcome from Saʿd",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 240–241",
+      "paragraphs": [
+        "The Prophet ﷺ established a bond of brotherhood between ʿAbd al-Raḥmān, an emigrant, and Saʿd ibn al-Rabīʿ, one of the Helpers. Saʿd offered him a share of his wealth. ʿAbd al-Raḥmān asked Allah to bless Saʿd’s family and property."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Finding his way",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 240–241",
+      "paragraphs": [
+        "What ʿAbd al-Raḥmān wanted was directions to the market. There he began buying and selling. The report mentions cottage cheese and cooking fat among the goods he brought back. A few days into his new life he had already made a profit."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Saʿd offered to share his wealth with a newcomer.",
+    "ʿAbd al-Raḥmān responded with gratitude and asked where he could put his trading skills to work."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A welcome from Saʿd · printed pp. 216–217 · PDF pp. 240–241",
+      "usage": "Basis for the section “A welcome from Saʿd” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Finding his way · printed pp. 216–217 · PDF pp. 240–241",
+      "usage": "Basis for the section “Finding his way” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 240–241 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

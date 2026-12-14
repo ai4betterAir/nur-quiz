@@ -1,0 +1,65 @@
+{
+  "id": "sirah_turns",
+  "title": "Everyone Takes a Turn",
+  "subtitle": "Sharing the walking on the way to Badr",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_turns",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 282 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "There were more travellers than riding animals. When companions offered to walk in the Prophet’s place, he gave them two reasons for taking his turn.",
+  "sections": [
+    {
+      "heading": "Sharing one camel",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 282",
+      "paragraphs": [
+        "Ibn Isḥāq describes people taking turns riding the camels. In a report from Ibn Masʿūd, three people shared a camel. The companions sharing with the Prophet ﷺ offered to do the walking for him. He told them they were no stronger than he was and that he too wanted the reward."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why the names differ",
+      "certainty": "tradition",
+      "label": "Author’s discussion · PDF p. 282",
+      "paragraphs": [
+        "The accounts agree that ʿAlī shared with the Prophet ﷺ. One names Marthad as another rider and the other names Abū Lubābah. Ibn Kathīr suggests that the group might have changed during the journey. He presents that explanation as a possibility."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Prophet ﷺ wanted to share the effort and reward of walking.",
+    "The author offers a possible explanation for the different names in the reports."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Sharing one camel · printed p. 258 · PDF p. 282",
+      "usage": "Basis for the section “Sharing one camel” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Why the names differ · printed p. 258 · PDF p. 282",
+      "usage": "Basis for the section “Why the names differ” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 282 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

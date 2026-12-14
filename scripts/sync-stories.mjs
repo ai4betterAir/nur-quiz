@@ -33,11 +33,14 @@ for (const story of stories) {
     throw new Error("Unknown story topic for " + story.id);
   }
   const source = readJSON("stories/" + story.id + ".json");
-  sourceFiles.set(story.id, source.sources.filter(s => s.file).map(s => path.basename(s.file)));
+  // A background citation alone does not make the story a quiz from that book.
+  const questions = readJSON("quiz/" + story.quizBank + "_quiz.json");
+  const used = new Set(questions.flatMap(q => q.sourceIds));
+  sourceFiles.set(story.id, source.sources.filter(s => s.file && used.has(s.id)).map(s => path.basename(s.file)));
   for (const key of ["title", "subtitle", "subjectId", "topicId", "quizBank"]) {
     if (story[key] !== source[key]) throw new Error(story.id + " has a mismatched " + key);
   }
-  story.questionCount = bankSize(story.quizBank);
+  story.questionCount = questions.length;
 }
 
 for (const topic of islam.topics) {
@@ -82,6 +85,11 @@ const collections = [
     id: "early-days", title: "Early Days by Ibn Kathīr", page: "early-days.html",
     source: "Early Days - Ibn Katheer.pdf", first: "early_editors",
     parts: 12, bookends: false, newPrefix: "early_"
+  },
+  {
+    id: "seerah", title: "The Life of the Prophet Muḥammad · Vol. II", page: "seerah.html",
+    source: "123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+    first: "sirah_refuge", parts: 12, bookends: false, newPrefix: "sirah_"
   }
 ];
 const byId = new Map(stories.map(s => [s.id, s]));

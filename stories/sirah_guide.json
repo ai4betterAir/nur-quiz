@@ -1,0 +1,65 @@
+{
+  "id": "sirah_guide",
+  "title": "Three Different Kinds of Help",
+  "subtitle": "The people behind a journey",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_guide",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 186–187 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A bag of food was only part of what the travellers needed. In ʿĀʾishah’s account of the Hijrah, several people made quite different contributions.",
+  "sections": [
+    {
+      "heading": "News and milk",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 186–187",
+      "paragraphs": [
+        "While the Prophet ﷺ and Abū Bakr stayed at the cave of Thawr, Abū Bakr’s son ʿAbd Allāh brought news from Makkah. ʿĀmir ibn Fuhayrah tended sheep and brought the flock in the evening. Its milk provided food for the travellers."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Keeping an appointment",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 186–187",
+      "paragraphs": [
+        "The travellers had hired a skilled guide and entrusted him with two riding camels. Although he did not share their faith, they trusted him to bring the mounts after three nights. The guide and ʿĀmir accompanied them along the coastal route."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿAbd Allāh brought news while ʿĀmir brought the flock that supplied milk.",
+    "The travellers trusted their guide’s skill and his promise to bring the mounts."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "News and milk · printed pp. 162–163 · PDF pp. 186–187",
+      "usage": "Basis for the section “News and milk” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Keeping an appointment · printed pp. 162–163 · PDF pp. 186–187",
+      "usage": "Basis for the section “Keeping an appointment” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 186–187 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

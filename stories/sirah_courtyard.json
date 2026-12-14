@@ -1,0 +1,65 @@
+{
+  "id": "sirah_courtyard",
+  "title": "People at the Courtyard",
+  "subtitle": "Abū Bakr’s recitation in Makkah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_courtyard",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 66–67 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Abū Bakr was praying at home, yet people kept stopping to watch. The place he chose for his prayer made a difference to his neighbours.",
+  "sections": [
+    {
+      "heading": "Within sight of others",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 66–67",
+      "paragraphs": [
+        "In ʿĀʾishah’s account, Abū Bakr first worshipped inside his house. Later he made a prayer space in its courtyard. Tears came to his eyes as he recited the Qur’an. Women and children gathered around, watching in wonder."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A choice about protection",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 66–67",
+      "paragraphs": [
+        "Leaders of Quraysh worried about the effect of this public recitation. They approached Ibn al-Daghinah, who had offered Abū Bakr protection on agreed terms. When asked to keep his worship private or return that protection, Abū Bakr gave it back and expressed his reliance on Allah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Moving into the courtyard made Abū Bakr’s recitation visible to his neighbours.",
+    "When challenged, Abū Bakr gave up the protection offered by Ibn al-Daghinah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Within sight of others · printed pp. 42–43 · PDF pp. 66–67",
+      "usage": "Basis for the section “Within sight of others” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A choice about protection · printed pp. 42–43 · PDF pp. 66–67",
+      "usage": "Basis for the section “A choice about protection” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 66–67 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

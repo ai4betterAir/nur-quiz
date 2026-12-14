@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What food was being carried for Khadījah?",
+    "options": [
+      "Lentils",
+      "Dates",
+      "Grapes",
+      "Wheat"
+    ],
+    "answer": "Wheat",
+    "explanation": "The account describes a delivery of wheat.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_wheat",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How was Ḥakīm related to Khadījah?",
+    "options": [
+      "He was her brother",
+      "He was her uncle",
+      "He was her father",
+      "He was her nephew"
+    ],
+    "answer": "He was her nephew",
+    "explanation": "Khadījah was Ḥakīm’s aunt.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_wheat",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who defended Ḥakīm’s delivery of food to Khadījah during the boycott?",
+    "options": [
+      "A messenger from Madinah",
+      "Abū al-Bakhtarī",
+      "Abū Jahl",
+      "The Negus"
+    ],
+    "answer": "Abū al-Bakhtarī",
+    "explanation": "Abū al-Bakhtarī asked about the dispute and defended the delivery.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_wheat",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What fact did Abū al-Bakhtarī use to defend the delivery of wheat?",
+    "options": [
+      "The price had just fallen",
+      "The wheat was a gift from the market",
+      "The food was for a public feast",
+      "The wheat already belonged to Khadījah"
+    ],
+    "answer": "The wheat already belonged to Khadījah",
+    "explanation": "He said her nephew had been keeping her food for her.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_wheat",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What effect of the boycott does Ḥakīm’s attempt to deliver wheat illustrate?",
+    "options": [
+      "Local leaders agreed on every delivery",
+      "Family visits replaced trading restrictions",
+      "Even returning a relative’s belongings became difficult",
+      "All households received equal food supplies"
+    ],
+    "answer": "Even returning a relative’s belongings became difficult",
+    "explanation": "The dispute arose even though the food was simply going back to its owner.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_wheat",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

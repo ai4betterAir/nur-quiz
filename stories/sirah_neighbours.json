@@ -1,0 +1,65 @@
+{
+  "id": "sirah_neighbours",
+  "title": "What Neighbours Owe Each Other",
+  "subtitle": "Reading the agreement in Madinah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_neighbours",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 236–238 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Ibn Kathīr includes a document describing relations among people in Madinah. Some clauses concern whole groups. Others reach right to a neighbour’s door.",
+  "sections": [
+    {
+      "heading": "Advice and responsibility",
+      "certainty": "tradition",
+      "label": "Reported agreement · PDF pp. 236–238",
+      "paragraphs": [
+        "The agreement describes responsibilities of Muslim and Jewish groups. It calls for mutual advice and consultation. A person is not to carry blame simply because an ally has done wrong. Someone who has suffered an injustice should receive help."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "At a neighbour’s door",
+      "certainty": "tradition",
+      "label": "Reported agreement and modern example · PDF pp. 236–238",
+      "paragraphs": [
+        "The text asks people to treat a neighbour with the care they would want themselves. It also protects an owner’s right to give permission over property. Imagine borrowing a neighbour’s ladder. Even if you know each other well, ask before taking it. The ladder is a modern example."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The agreement calls for consultation and help for people who suffer injustice.",
+    "Respect for a neighbour includes asking before using their property."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Advice and responsibility · printed pp. 212–214 · PDF pp. 236–238",
+      "usage": "Basis for the section “Advice and responsibility” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "At a neighbour’s door · printed pp. 212–214 · PDF pp. 236–238",
+      "usage": "Basis for the section “At a neighbour’s door” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 236–238 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "sirah_family",
+  "title": "A Family Separated",
+  "subtitle": "Umm Salamah remembers leaving Makkah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_family",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 168 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "The camel was ready. Umm Salamah had her little son on her lap and her husband was leading them towards Madinah. Then relatives stepped into their path.",
+  "sections": [
+    {
+      "heading": "Three people apart",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 168",
+      "paragraphs": [
+        "Umm Salamah’s relatives insisted she stay. Her husband’s relatives then took their son Salamah. Abū Salamah continued to Madinah, while mother and child were kept apart in Makkah. Umm Salamah recalled going to the valley each morning to grieve."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Someone speaks up",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 168",
+      "paragraphs": [
+        "One day a relative from her uncle’s family saw her distress. He asked her people how they could keep her apart from both her husband and her child. They agreed to let her leave. The other family returned her son. Once again she settled him on her lap and set out."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Opposition from two sets of relatives separated one family.",
+    "A relative who noticed Umm Salamah’s distress spoke up for her."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Three people apart · printed p. 144 · PDF p. 168",
+      "usage": "Basis for the section “Three people apart” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Someone speaks up · printed p. 144 · PDF p. 168",
+      "usage": "Basis for the section “Someone speaks up” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 168 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

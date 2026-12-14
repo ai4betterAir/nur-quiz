@@ -1,0 +1,65 @@
+{
+  "id": "sirah_bag",
+  "title": "A Tie for the Travel Bag",
+  "subtitle": "Asmāʾ finds a use for her waistband",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_bag",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF p. 186 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A visitor arrived at Abū Bakr’s house in the heat of midday. ʿĀʾishah remembered how unusual that hour was for a visit from the Prophet ﷺ.",
+  "sections": [
+    {
+      "heading": "An unexpected visit",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 186",
+      "paragraphs": [
+        "The Prophet ﷺ asked permission to enter. He explained that Allah had given him permission to leave Makkah. Abū Bakr offered one of the two riding animals he had prepared. The Prophet ﷺ said that he would pay for it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One last task",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 186",
+      "paragraphs": [
+        "The household quickly packed food in a leather bag. How could they tie the opening? Asmāʾ, Abū Bakr’s daughter, cut a piece from her waistband and used it to fasten the bag. ʿĀʾishah connects this small act with the name given to Asmāʾ, the woman of the two waistbands."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Bakr had prepared riding animals before the moment of departure.",
+    "Asmāʾ’s solution to a packing problem is remembered in her title."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "An unexpected visit · printed p. 162 · PDF p. 186",
+      "usage": "Basis for the section “An unexpected visit” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "One last task · printed p. 162 · PDF p. 186",
+      "usage": "Basis for the section “One last task” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 186 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

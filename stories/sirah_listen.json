@@ -1,0 +1,65 @@
+{
+  "id": "sirah_listen",
+  "title": "An Invitation to Sit Down",
+  "subtitle": "How Muṣʿab answered an objection",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_listen",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · PDF pp. 145–147 (416-page edition). This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Muṣʿab ibn ʿUmayr was known in Madinah as the reciter. One visitor came to his gathering with no intention of listening to a recitation.",
+  "sections": [
+    {
+      "heading": "Room to disagree",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 145–147",
+      "paragraphs": [
+        "Muṣʿab was staying with Asʿad ibn Zurārah. One day Usayd ibn Ḥuḍayr approached the two men, objecting to their teaching in his neighbourhood. Muṣʿab offered him a choice. He could sit and hear them, then decide for himself whether to accept what they said."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different expression",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 145–147",
+      "paragraphs": [
+        "Usayd thought that was fair. Muṣʿab explained Islam and recited the Qur’an. Usayd asked how to enter the faith and followed the instructions he was given. When he returned, Saʿd ibn Muʿādh noticed a change in his expression before hearing his account."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Muṣʿab gave Usayd room to listen and decide for himself.",
+    "Saʿd saw a change in Usayd even before hearing what had happened."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Room to disagree · printed pp. 121–123 · PDF pp. 145–147",
+      "usage": "Basis for the section “Room to disagree” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A different expression · printed pp. 121–123 · PDF pp. 145–147",
+      "usage": "Basis for the section “A different expression” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 145–147 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}
