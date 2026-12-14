@@ -287,5 +287,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 10,
     "bankId": "believer_pharaoh_family"
+  },
+  {
+    "id": "musa_patience",
+    "title": "Mūsā and a People Under Pressure",
+    "subtitle": "What would change if they were free?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 5,
+    "bankId": "musa_patience"
   }
 ];

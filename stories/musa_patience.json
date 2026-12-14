@@ -1,0 +1,65 @@
+{
+  "id": "musa_patience",
+  "title": "Mūsā and a People Under Pressure",
+  "subtitle": "What would change if they were free?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "musa_patience",
+  "status": "draft",
+  "editorialNote": "The references under each heading identify the passages retold here. The questions follow those passages in the 427-page edition of Life and Times of the Messengers.",
+  "summary": "The Children of Israel told Mūsā that their troubles had begun long before his arrival and had continued since. His reply made room for a question about their own future conduct.",
+  "sections": [
+    {
+      "heading": "A complaint and a reply",
+      "certainty": "quran",
+      "label": "Qur’an 7:127–129",
+      "paragraphs": [
+        "Pharaoh’s chiefs accused Mūsā and his people of spreading disorder. Pharaoh renewed his threats. Mūsā told his people to seek Allah’s help and to be patient. The earth belonged to Allah, who could give it to whomever He willed."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The test after hardship",
+      "certainty": "quran",
+      "label": "Qur’an 7:129, 10:84–86",
+      "paragraphs": [
+        "The people described suffering both before and after Mūsā came. He spoke of the possibility that their enemy would fall and they would succeed him. How would they act then? In Sūrah Yūnus they declare their trust in Allah and ask Him to rescue them by His mercy."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Mūsā urged patience and reliance on Allah.",
+    "The prospect of power raised a question about how they would use it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:127–129",
+      "usage": "A complaint and a reply"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:129, 10:84–86",
+      "usage": "The test after hardship"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 59–61 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}
