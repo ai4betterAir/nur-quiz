@@ -1,0 +1,66 @@
+{
+  "id": "musa_night_departure",
+  "title": "A Night Departure and a Path Through the Sea",
+  "subtitle": "A frightened group sees its pursuers",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "musa_night_departure",
+  "status": "draft",
+  "editorialNote": "The references under each heading identify the passages retold here. The questions follow those passages in the 427-page edition of Life and Times of the Messengers.",
+  "summary": "A command to leave came at night. By sunrise the pursuers were behind them. The companions of Mūsā saw no way forward, but he was certain that Allah would guide him.",
+  "sections": [
+    {
+      "heading": "Homes in Egypt",
+      "certainty": "quran",
+      "label": "Qur’an 10:87–89",
+      "paragraphs": [
+        "Allah told Mūsā and his brother to settle their people in dwellings in Egypt, establish prayer and bring good news to the believers. When their prayer was accepted, they were told to remain steadfast."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two different reactions",
+      "certainty": "quran",
+      "label": "Qur’an 26:52–68",
+      "paragraphs": [
+        "Mūsā was told to lead the people away at night and warned of pursuit. Pharaoh sent callers to the cities. The pursuit came at sunrise. When the groups saw one another, Mūsā’s companions feared capture. Mūsā trusted his Lord to guide him. The sea parted, each part like a great mountain, and Allah rescued Mūsā and all who were with him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The departure took place at night.",
+    "The pursuit began at sunrise.",
+    "All those with Mūsā were rescued."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "10:87–89",
+      "usage": "Homes in Egypt"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "26:52–68",
+      "usage": "Two different reactions"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 77–81 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}

@@ -314,5 +314,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "pharaoh_boast"
+  },
+  {
+    "id": "musa_night_departure",
+    "title": "A Night Departure and a Path Through the Sea",
+    "subtitle": "A frightened group sees its pursuers",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 8,
+    "bankId": "musa_night_departure"
   }
 ];
