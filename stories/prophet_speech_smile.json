@@ -1,0 +1,66 @@
+{
+  "id": "prophet_speech_smile",
+  "title": "Clear Speech and a Welcoming Smile",
+  "subtitle": "What listeners remembered about the Prophet",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "prophet_speech_smile",
+  "status": "draft",
+  "editorialNote": "The report numbers refer to the numbering in this translation of al-Shamāʾil. The classroom question applies the accounts to a present-day example.",
+  "summary": "The accounts in al-Tirmidhī’s collection describe how the Prophet spoke so people could follow him. His companions also remembered how readily he smiled.",
+  "sections": [
+    {
+      "heading": "Making words clear",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "ʿĀʾishah described the Prophet speaking clearly, at a pace people could follow. Anas recalled him repeating an expression three times so that his listeners could understand it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A companion remembers",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "ʿAbdullāh ibn al-Ḥārith recalled that he had never seen anyone smile more often than the Prophet. His observation adds a personal detail to the descriptions of speech."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿĀʾishah described distinct speech.",
+    "Anas connected repetition with understanding.",
+    "A companion remembered the Prophet’s frequent smile."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Al-Shamāʾil, reports 223–224",
+      "usage": "Making words clear"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Al-Shamāʾil, report 227",
+      "usage": "A companion remembers"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 177–181 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

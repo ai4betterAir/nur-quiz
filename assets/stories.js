@@ -521,5 +521,14 @@ const STORIES = [
     "topicId": "islam_manners",
     "questionCount": 4,
     "bankId": "luqman_heart_tongue"
+  },
+  {
+    "id": "prophet_speech_smile",
+    "title": "Clear Speech and a Welcoming Smile",
+    "subtitle": "What listeners remembered about the Prophet",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 4,
+    "bankId": "prophet_speech_smile"
   }
 ];
