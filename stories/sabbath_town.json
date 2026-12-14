@@ -1,0 +1,66 @@
+{
+  "id": "sabbath_town",
+  "title": "A Town by the Sea",
+  "subtitle": "Why speak up when others might not listen?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "sabbath_town",
+  "status": "draft",
+  "editorialNote": "The Qur’an identifies a town beside the sea. The book discusses its name and the fate of the group that questioned the advisers. The questions follow the explicit wording of the verses.",
+  "summary": "A coastal town faced a test concerning the Sabbath. Among the people were those who broke the rule, those who warned them and those who questioned the value of warning them.",
+  "sections": [
+    {
+      "heading": "A test on the Sabbath",
+      "certainty": "quran",
+      "label": "Qur’an 7:163",
+      "paragraphs": [
+        "Fish appeared openly on the Sabbath. On the other days they did not come in the same way. The people were being tested in how they responded to that contrast."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A reason to keep advising",
+      "certainty": "quran",
+      "label": "Qur’an 7:164–166",
+      "paragraphs": [
+        "Some asked why anyone would keep advising people who seemed determined to disobey. The advisers hoped to fulfil their responsibility before Allah and perhaps help the others become mindful of Him. Allah rescued those who opposed the wrongdoing."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Fish appeared openly on the Sabbath.",
+    "The advisers hoped their words might help.",
+    "The account explicitly mentions the rescue of those who opposed wrongdoing."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:163",
+      "usage": "A test on the Sabbath"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:164–166",
+      "usage": "A reason to keep advising"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 138–139 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

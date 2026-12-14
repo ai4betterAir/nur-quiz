@@ -665,5 +665,14 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 5,
     "bankId": "garden_harvest"
+  },
+  {
+    "id": "sabbath_town",
+    "title": "A Town by the Sea",
+    "subtitle": "Why speak up when others might not listen?",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 4,
+    "bankId": "sabbath_town"
   }
 ];
