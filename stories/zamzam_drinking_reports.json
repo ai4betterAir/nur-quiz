@@ -1,0 +1,65 @@
+{
+  "id": "zamzam_drinking_reports",
+  "title": "What Ibn ʿAbbās Remembered About Zamzam",
+  "subtitle": "Reading an observation without adding a rule",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "zamzam_drinking_reports",
+  "status": "draft",
+  "editorialNote": "These are observations in reports 206–208 of the supplied translation. The lesson concerns careful reading and does not issue a ruling on drinking posture.",
+  "summary": "Al-Tirmidhī places several reports about drinking side by side. They invite a reader to distinguish what someone saw on one occasion from a claim about every occasion.",
+  "sections": [
+    {
+      "heading": "A drink of water",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "Ibn ʿAbbās recalled the Prophet drinking Zamzam water while standing. In the second account he explained that he himself handed the water to the Prophet."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Comparing the reports",
+      "certainty": "tradition",
+      "label": "Reported account",
+      "paragraphs": [
+        "The report placed between the two Zamzam accounts mentions seeing the Prophet drink both standing and seated. A detail reported on a particular occasion should not be turned into a claim that he only ever drank in one position."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ibn ʿAbbās identified the water as Zamzam.",
+    "The adjacent accounts mention more than one posture."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Al-Shamāʾil, reports 206 and 208",
+      "usage": "A drink of water"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Al-Shamāʾil, reports 206–208",
+      "usage": "Comparing the reports"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 168–169 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

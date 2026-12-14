@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What kind of water did Ibn ʿAbbās say he gave the Prophet in report 208?",
+    "options": [
+      "Water from the Nile",
+      "Water from a garden well",
+      "Zamzam water",
+      "Rainwater from a roof"
+    ],
+    "answer": "Zamzam water",
+    "explanation": "The report explicitly identifies Zamzam.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "zamzam_drinking_reports",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What was Ibn ʿAbbās’s own role in the event described in report 208?",
+    "options": [
+      "He asked someone to record the time",
+      "He handed the Prophet the water",
+      "He travelled to find the well",
+      "He built a drinking vessel"
+    ],
+    "answer": "He handed the Prophet the water",
+    "explanation": "His first-person account includes his part in offering the water.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "zamzam_drinking_reports",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two postures are mentioned in the intervening report?",
+    "options": [
+      "Standing and sitting",
+      "Walking and running",
+      "Kneeling and lying down",
+      "Walking and reclining"
+    ],
+    "answer": "Standing and sitting",
+    "explanation": "The middle account broadens the picture given by the specific Zamzam reports.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "zamzam_drinking_reports",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the claim that the Prophet always drank standing go beyond these reports?",
+    "options": [
+      "The accounts never describe posture",
+      "The accounts disagree about whether he drank water",
+      "The collection has no eyewitness accounts",
+      "One report also describes him drinking while seated"
+    ],
+    "answer": "One report also describes him drinking while seated",
+    "explanation": "An observation about a particular drink cannot establish an exclusive practice across all occasions.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "zamzam_drinking_reports",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

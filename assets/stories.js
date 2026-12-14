@@ -809,5 +809,14 @@ const STORIES = [
     "topicId": "islam_hadith",
     "questionCount": 4,
     "bankId": "rain_two_fridays"
+  },
+  {
+    "id": "zamzam_drinking_reports",
+    "title": "What Ibn ʿAbbās Remembered About Zamzam",
+    "subtitle": "Reading an observation without adding a rule",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "questionCount": 4,
+    "bankId": "zamzam_drinking_reports"
   }
 ];
