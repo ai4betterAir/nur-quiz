@@ -1,0 +1,65 @@
+{
+  "id": "sulayman_unseen",
+  "title": "The Field and the Staff of Sulaymān",
+  "subtitle": "What was understood and what remained hidden",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "sulayman_unseen",
+  "status": "draft",
+  "editorialNote": "The references under each heading identify the passages retold here. The questions follow those passages in the 427-page edition of Life and Times of the Messengers.",
+  "summary": "One passage describes a judgement about damaged farmland. Another shows how long the jinn could work without knowing that Sulaymān had died.",
+  "sections": [
+    {
+      "heading": "Damage in a field",
+      "certainty": "quran",
+      "label": "Qur’an 21:78–79",
+      "paragraphs": [
+        "Sheep wandered into a field at night. Dāwūd and Sulaymān considered the case. Allah gave Sulaymān understanding of it and praised both men as recipients of knowledge and judgement."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The support gives way",
+      "certainty": "quran",
+      "label": "Qur’an 34:12–14",
+      "paragraphs": [
+        "The jinn worked on tasks for Sulaymān. A creature of the earth gnawed at the staff supporting him. When he fell, it became clear that the jinn had continued to work because they had not known of his death."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Both prophets received knowledge and judgement.",
+    "The jinn did not know the unseen."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "21:78–79",
+      "usage": "Damage in a field"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "34:12–14",
+      "usage": "The support gives way"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 183–189 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}

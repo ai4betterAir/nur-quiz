@@ -458,5 +458,14 @@ const STORIES = [
     "topicId": "islam_prophets",
     "questionCount": 5,
     "bankId": "sulayman_throne"
+  },
+  {
+    "id": "sulayman_unseen",
+    "title": "The Field and the Staff of Sulaymān",
+    "subtitle": "What was understood and what remained hidden",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 4,
+    "bankId": "sulayman_unseen"
   }
 ];
