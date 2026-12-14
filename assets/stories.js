@@ -404,5 +404,14 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 4,
     "bankId": "entering_the_gate"
+  },
+  {
+    "id": "ilyas_al_yasa",
+    "title": "Ilyās and Al-Yasaʿ",
+    "subtitle": "What the verses tell us about two messengers",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "questionCount": 4,
+    "bankId": "ilyas_al_yasa"
   }
 ];

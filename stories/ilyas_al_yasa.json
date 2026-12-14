@@ -1,0 +1,65 @@
+{
+  "id": "ilyas_al_yasa",
+  "title": "Ilyās and Al-Yasaʿ",
+  "subtitle": "What the verses tell us about two messengers",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "ilyas_al_yasa",
+  "status": "draft",
+  "editorialNote": "The book includes several genealogies. The passages cited here support the descriptions in the quiz without settling those genealogies.",
+  "summary": "The account of Ilyās records a question he put to his people. Two shorter passages honour Al-Yasaʿ alongside other servants of Allah.",
+  "sections": [
+    {
+      "heading": "A question about worship",
+      "certainty": "quran",
+      "label": "Qur’an 37:123–132",
+      "paragraphs": [
+        "Ilyās asked how his people could abandon the best of creators, the Lord of both them and their ancestors. Many denied him. The passage describes him as a believing servant and speaks of his good remembrance in later generations."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A name in two lists",
+      "certainty": "quran",
+      "label": "Qur’an 6:86, 38:48",
+      "paragraphs": [
+        "Al-Yasaʿ appears with Ismāʿīl, Yūnus and Lūṭ in Sūrah al-Anʿām. Sūrah Ṣād mentions him with Ismāʿīl and Dhul-Kifl and counts them among the excellent."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ilyās called his people to worship their Creator.",
+    "The Qur’an counts Al-Yasaʿ among the excellent."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "37:123–132",
+      "usage": "A question about worship"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "6:86, 38:48",
+      "usage": "A name in two lists"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 150–155 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}
