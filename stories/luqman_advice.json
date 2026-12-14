@@ -1,0 +1,76 @@
+{
+  "id": "luqman_advice",
+  "title": "Luqmān’s Advice to His Son",
+  "subtitle": "A mustard seed, a steady walk and a quieter voice",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_advice",
+  "status": "draft",
+  "editorialNote": "Both books reproduce the counsel from Sūrah Luqmān. The separate story about the heart and tongue is an attributed teaching account.",
+  "summary": "Luqmān’s advice moves from faith and prayer to the way a person walks and speaks. A tiny seed helps explain why small actions matter.",
+  "sections": [
+    {
+      "heading": "A seed hidden in a rock",
+      "certainty": "quran",
+      "label": "Qur’an 31:12–16",
+      "paragraphs": [
+        "Luqmān received wisdom and was told to be grateful. He warned his son against associating partners with Allah. He described something as small as a mustard seed hidden in a rock, the heavens or the earth. Allah could still bring it to light."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Prayer and manners",
+      "certainty": "quran",
+      "label": "Qur’an 31:17–19",
+      "paragraphs": [
+        "Luqmān urged his son to establish prayer, encourage good, discourage wrong and be patient when difficulties came. He warned against turning away from people in pride, urged a moderate walk and advised lowering the voice."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Even a hidden deed is known to Allah.",
+    "Luqmān combined prayer with patience.",
+    "Walk without showing off and speak with restraint."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "31:12–16",
+      "usage": "A seed hidden in a rock"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "31:17–19",
+      "usage": "Prayer and manners"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 139–141 (190-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 13–15 (75-page edition)",
+      "usage": "Parallel passage checked against this edition."
+    }
+  ]
+}

@@ -674,5 +674,14 @@ const STORIES = [
     "topicId": "islam_quran",
     "questionCount": 4,
     "bankId": "sabbath_town"
+  },
+  {
+    "id": "luqman_advice",
+    "title": "Luqmān’s Advice to His Son",
+    "subtitle": "A mustard seed, a steady walk and a quieter voice",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "questionCount": 5,
+    "bankId": "luqman_advice"
   }
 ];
