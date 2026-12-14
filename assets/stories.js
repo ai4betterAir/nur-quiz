@@ -395,5 +395,14 @@ const STORIES = [
     "topicId": "islam_hadith",
     "questionCount": 4,
     "bankId": "musa_pilgrimage"
+  },
+  {
+    "id": "entering_the_gate",
+    "title": "Entering the Gate",
+    "subtitle": "A word of humility",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 4,
+    "bankId": "entering_the_gate"
   }
 ];

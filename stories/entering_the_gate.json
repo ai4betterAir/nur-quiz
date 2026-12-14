@@ -1,0 +1,65 @@
+{
+  "id": "entering_the_gate",
+  "title": "Entering the Gate",
+  "subtitle": "A word of humility",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "entering_the_gate",
+  "status": "draft",
+  "editorialNote": "The surrounding chapter names Yūshaʿ. The verses used for this quiz do not name the town or the leader.",
+  "summary": "In the chapter on Yūshaʿ, Ibn Kathīr brings together two passages about entering a town. The invitation to enjoy its food came with instructions about both words and actions.",
+  "sections": [
+    {
+      "heading": "The invitation",
+      "certainty": "quran",
+      "label": "Qur’an 2:58, 7:161",
+      "paragraphs": [
+        "The people were told they could eat freely in the town. At the gate they were to bow humbly and ask that their wrongs be forgiven. They were promised forgiveness and an increase for those who did good."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Changing the words",
+      "certainty": "quran",
+      "label": "Qur’an 2:59, 7:162",
+      "paragraphs": [
+        "The next verse in each passage describes those who did wrong replacing the words they had been given with different ones. The account singles out the people who made that change."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The people were to enter humbly and seek forgiveness.",
+    "The verses distinguish the wrongdoers from the rest."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:58, 7:161",
+      "usage": "The invitation"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:59, 7:162",
+      "usage": "Changing the words"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers",
+      "locator": "PDF pp. 140–142 (427-page edition)",
+      "file": "2. Life and Times of the Messengers.pdf",
+      "usage": "Reading order and context for the passages above."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "question": "How were the people asked to pass through the town gate?",
+    "options": [
+      "With humility",
+      "With loud boasting",
+      "In a royal procession",
+      "With their belongings hidden"
+    ],
+    "answer": "With humility",
+    "explanation": "Both passages connect entering the gate with a humble posture.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "entering_the_gate",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What were the people to ask for at the gate?",
+    "options": [
+      "A new king",
+      "More gold",
+      "A longer journey",
+      "Forgiveness"
+    ],
+    "answer": "Forgiveness",
+    "explanation": "The words they were given expressed a request for pardon.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "entering_the_gate",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the wrongdoers change at the gate?",
+    "options": [
+      "The shape of the gate",
+      "The length of their journey",
+      "The words they had been asked to say",
+      "The town’s water supply"
+    ],
+    "answer": "The words they had been asked to say",
+    "explanation": "The two accounts highlight the substitution of a different saying.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "entering_the_gate",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why would it be inaccurate to blame every person entering the town?",
+    "options": [
+      "The account describes an empty town",
+      "The verses specify those who did wrong",
+      "The verses say nobody entered",
+      "Only a single traveller was present"
+    ],
+    "answer": "The verses specify those who did wrong",
+    "explanation": "The qualification in both passages matters when describing responsibility.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "entering_the_gate",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]
