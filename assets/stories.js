@@ -548,5 +548,14 @@ const STORIES = [
     "topicId": "islam_manners",
     "questionCount": 4,
     "bankId": "learning_from_musa"
+  },
+  {
+    "id": "sea_and_stars",
+    "title": "The Sea, the Stars and the Traveller",
+    "subtitle": "Finding a way across land and water",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "questionCount": 4,
+    "bankId": "sea_and_stars"
   }
 ];

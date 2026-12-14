@@ -1,0 +1,65 @@
+{
+  "id": "sea_and_stars",
+  "title": "The Sea, the Stars and the Traveller",
+  "subtitle": "Finding a way across land and water",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "sea_and_stars",
+  "status": "draft",
+  "editorialNote": "The section headings give the verse references. For the corresponding pages in Ibn Kathīr, Early Days, see the sources below.",
+  "summary": "A traveller at sea may look down at the water for food and up at the sky for direction. The passages invite readers to notice both gifts.",
+  "sections": [
+    {
+      "heading": "Two kinds of water",
+      "certainty": "quran",
+      "label": "Qur’an 16:14–18, 35:12",
+      "paragraphs": [
+        "One passage contrasts fresh, pleasant water with salty water. Both provide food. The verses also describe ornaments brought from the water and ships carrying people in search of Allah’s bounty."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Looking up for direction",
+      "certainty": "quran",
+      "label": "Qur’an 6:96–97, 16:15–16",
+      "paragraphs": [
+        "Landmarks help people recognise a route. When darkness makes travel more difficult, stars help travellers find their way on land and at sea. Sūrah al-Anʿām also links the sun and moon to reckoning time."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The sea provides food and ornaments.",
+    "The stars can guide travellers on land and at sea."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "16:14–18, 35:12",
+      "usage": "Two kinds of water"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "6:96–97, 16:15–16",
+      "usage": "Looking up for direction"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 54–69 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
