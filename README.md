@@ -18,6 +18,12 @@ Add the story, question bank and entry in `stories/index.json`. Keep the source 
 
 The [question assessment](docs/question-assessment.md) lists the 457 Islamic Studies prompts present before the December 14 additions and the gaps found in the available books. The [question progress report](docs/question-progress.md) lists each addition, its quiz bank and further reading by book.
 
+## Islamic Studies topic guides
+
+[Read the 18 topic guides](https://ai4betterair.github.io/nur-quiz/study-guides.html) · [Review all 186 references and the changed answers](docs/standalone-sources.md)
+
+A topic guide reuses an existing bank. Mark the story and its index entry with `topicGuide: true` and list it in `stories/study-guides-book.json`. Each question has a one-based `guideSection`, a `sourceNote` shown after answering, and `sourceIds` pointing to that reading’s references. A link with `part=2` practises only the second reading. Without a part, the quiz samples the whole guide. Keep readings to ten questions or fewer so all of them fit in one practice round. The guides may cite several books without changing their contents.
+
 ## Islamic Studies collections
 
 | Read online | Coverage and source notes | Lesson order |

@@ -1,0 +1,96 @@
+{
+  "id": "guide_islam_worship",
+  "title": "A Day, a Month and a Pilgrimage",
+  "subtitle": "Time and direction in worship",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "islam_worship",
+  "topicGuide": true,
+  "status": "source-linked-draft-v1",
+  "editorialNote": "Topic guide for an existing quiz. Page numbers count from the PDF cover. Reports and interpretations are attributed where they matter. Independent scholarly review is pending.",
+  "summary": "The call to prayer helps a community know when to gather. A direction helps people know which way to face. Other acts of worship bring particular times of the year to mind.",
+  "sections": [
+    {
+      "heading": "A day and a month",
+      "label": "Reading 1 · Questions 1–2",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The account of the ascent describes five daily prayers. In the Qur’an, the passage about Ramadan connects this month with revelation and the fast."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2"
+      ],
+      "questionCount": 2
+    },
+    {
+      "heading": "A call, a direction and a journey",
+      "label": "Reading 2 · Questions 3–5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The adhan is the call to prayer. Qiblah means the direction faced in prayer, towards the Sacred Mosque in Makkah. Hajj is the pilgrimage to the House during its appointed time for those able to make the journey."
+      ],
+      "sourceIds": [
+        "ref-3",
+        "ref-4",
+        "ref-5",
+        "ref-6"
+      ],
+      "questionCount": 3
+    }
+  ],
+  "keyPoints": [
+    "Adhan names the call and qiblah names the direction.",
+    "Fasting in Ramadan and the pilgrimage of Hajj have their own times."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "Hadith 349",
+      "url": "https://sunnah.com/bukhari:349",
+      "usage": "Question 1 in this guide."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:185",
+      "url": "https://quran.com/2/185",
+      "usage": "Question 2 in this guide."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:144",
+      "url": "https://quran.com/2/144",
+      "usage": "Question 3 in this guide."
+    },
+    {
+      "id": "ref-4",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "Hadith 604",
+      "url": "https://sunnah.com/bukhari:604",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:197",
+      "url": "https://quran.com/2/197",
+      "usage": "Question 5 in this guide."
+    },
+    {
+      "id": "ref-6",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:97",
+      "url": "https://quran.com/3/97",
+      "usage": "Question 5 in this guide."
+    }
+  ]
+}

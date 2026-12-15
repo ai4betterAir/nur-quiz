@@ -8,10 +8,16 @@
       "Ali"
     ],
     "answer": "Abu Bakr",
-    "explanation": "Abu Bakr was called As-Siddiq for immediately believing the Isra and Mi'raj.",
+    "explanation": "The historical note pairs Abu Bakr with the title as-Siddiq.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_companions",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "Winning Hearts & Souls PDF p. 200"
   },
   {
     "question": "Which companion was given the title Al-Farooq?",
@@ -22,10 +28,16 @@
       "Bilal"
     ],
     "answer": "Umar ibn al-Khattab",
-    "explanation": "Umar was called Al-Farooq because he distinguished between truth and falsehood.",
+    "explanation": "The same historical note uses al-Farooq as a title for Umar ibn al-Khattab.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_companions",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "Winning Hearts & Souls PDF p. 200"
   },
   {
     "question": "Who was the first martyr in Islam?",
@@ -36,10 +48,16 @@
       "Mus'ab"
     ],
     "answer": "Sumayyah",
-    "explanation": "Sumayyah bint Khayyat was the first martyr, killed by Abu Jahl.",
+    "explanation": "The biographical account remembers Sumayyah bint Khayyat as the first martyr in Islam.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_companions",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-2"
+    ],
+    "sourceNote": "Yaqeen Institute Sumayyah, The First Martyr"
   },
   {
     "question": "Which companion compiled the Quran during Abu Bakr's caliphate?",
@@ -50,13 +68,19 @@
       "Ali"
     ],
     "answer": "Zayd ibn Thabit",
-    "explanation": "Zayd ibn Thabit led the compilation of the Quran under Abu Bakr.",
+    "explanation": "At Abu Bakr’s request, Zayd gathered the Qur’anic text from written material and those who had memorised it.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_companions",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-3"
+    ],
+    "sourceNote": "Sahih al-Bukhari Hadith 4986"
   },
   {
-    "question": "Who was the Prophet's standard-bearer at Uhud and was martyred there?",
+    "question": "Which companion does Khabbab remember as leaving only a striped cloak after his death at Uhud?",
     "options": [
       "Mus'ab ibn Umayr",
       "Hamza",
@@ -64,9 +88,15 @@
       "Sa'd ibn Mu'adh"
     ],
     "answer": "Mus'ab ibn Umayr",
-    "explanation": "Mus'ab ibn Umayr carried the flag and was martyred at Uhud.",
+    "explanation": "Khabbab’s account remembers Musʿab ibn Umayr and the single striped cloak he left behind.",
     "learningGroup": "senior",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_companions",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-4"
+    ],
+    "sourceNote": "Islamweb Among the Martyrs of Uhud II, section B"
   }
 ]

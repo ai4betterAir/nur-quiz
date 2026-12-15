@@ -8,10 +8,16 @@
       "An-Nas"
     ],
     "answer": "Al-Fatihah",
-    "explanation": "Al-Fatihah is the first surah (Qur’an 1:1–7).",
+    "explanation": "Al-Fatihah means the Opening. It is the first surah in the order of the Qur’an.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_quran",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "Quran.com Surah list and verse counts"
   },
   {
     "question": "How many surahs are in the Qur’an?",
@@ -22,13 +28,19 @@
       "120"
     ],
     "answer": "114",
-    "explanation": "The Qur’an contains 114 surahs.",
+    "explanation": "The list begins with Al-Fatihah at 1 and ends with An-Nas at 114.",
     "learningGroup": "junior",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_quran",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "Quran.com Surah list and verse counts"
   },
   {
-    "question": "Which surah is the longest?",
+    "question": "Which surah has the most verses in the Qur’an?",
     "options": [
       "Al-Baqarah",
       "Al-Fatihah",
@@ -36,13 +48,19 @@
       "An-Nas"
     ],
     "answer": "Al-Baqarah",
-    "explanation": "Al-Baqarah is the second and longest surah.",
+    "explanation": "Al-Baqarah is the second surah. Its 286 verses give it the highest verse count in the Qur’an.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_quran",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "Quran.com Surah list and verse counts"
   },
   {
-    "question": "Which prophet is named in Surah Yusuf?",
+    "question": "Which prophet tells his father about a dream at the beginning of Surah Yusuf?",
     "options": [
       "Yusuf (AS)",
       "Nuh (AS)",
@@ -50,13 +68,20 @@
       "Hud (AS)"
     ],
     "answer": "Yusuf (AS)",
-    "explanation": "Surah Yusuf (12) recounts Prophet Yusuf's story.",
+    "explanation": "The surah begins Yusuf’s story with a dream he tells his father. He sees eleven stars, the sun and the moon.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_quran",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-2",
+      "ref-3"
+    ],
+    "sourceNote": "Qur’an 12:4 · Early Days PDF p. 297"
   },
   {
-    "question": "Which surah affirms that Allah is One?",
+    "question": "Which of these surahs begins by declaring that Allah is One?",
     "options": [
       "Al-Ikhlas",
       "Al-Fil",
@@ -64,9 +89,15 @@
       "Al-Qari’ah"
     ],
     "answer": "Al-Ikhlas",
-    "explanation": "Surah Al-Ikhlas (112:1) affirms Allah's oneness.",
+    "explanation": "The opening verse of Al-Ikhlas affirms the oneness of Allah.",
     "learningGroup": "junior",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_quran",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-4"
+    ],
+    "sourceNote": "Qur’an 112:1"
   }
 ]

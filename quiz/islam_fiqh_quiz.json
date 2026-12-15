@@ -8,10 +8,16 @@
       "A region"
     ],
     "answer": "Understanding Islamic practical rulings",
-    "explanation": "Fiqh concerns understanding Islamic practical legal rulings.",
+    "explanation": "Fiqh is Islamic jurisprudence. It concerns understanding practical rulings, including those related to worship.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_fiqh",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "Miracles & Merits (A5) PDF pp. 110, 125"
   },
   {
     "question": "What does halal mean?",
@@ -22,10 +28,16 @@
       "A language"
     ],
     "answer": "Permissible",
-    "explanation": "Halal refers to what is permissible.",
+    "explanation": "The book glosses halal as lawful. Something permissible is allowed.",
     "learningGroup": "junior",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_fiqh",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-2"
+    ],
+    "sourceNote": "Miracles & Merits (A5) PDF p. 404"
   },
   {
     "question": "What does haram mean?",
@@ -36,10 +48,16 @@
       "A book title"
     ],
     "answer": "Forbidden",
-    "explanation": "Haram refers to what is prohibited.",
+    "explanation": "Haram describes something prohibited under Islamic law.",
     "learningGroup": "junior",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_fiqh",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-3"
+    ],
+    "sourceNote": "Cambridge Dictionary Entry for haram"
   },
   {
     "question": "What is wudu?",
@@ -50,10 +68,17 @@
       "An organisation"
     ],
     "answer": "Ritual ablution",
-    "explanation": "Wudu is ritual washing associated with prayer (Qur’an 5:6).",
+    "explanation": "Wudu is ritual washing for prayer. The verse describes washing and wiping as part of that preparation.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_fiqh",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-4",
+      "ref-5"
+    ],
+    "sourceNote": "Discourses on Islamic Way of Life, vol. I PDF p. 83 · Qur’an 5:6"
   },
   {
     "question": "What is tayammum?",
@@ -64,9 +89,16 @@
       "A language"
     ],
     "answer": "Dry ritual purification in specified circumstances",
-    "explanation": "Tayammum is described in Qur’an 4:43 and 5:6.",
+    "explanation": "The verse describes purification with clean earth in specified circumstances when water is unavailable. This is tayammum.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_fiqh",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-5",
+      "ref-6"
+    ],
+    "sourceNote": "Qur’an 5:6 · Miracles & Merits (A5) PDF p. 289"
   }
 ]

@@ -8,10 +8,17 @@
       "Ibrahim"
     ],
     "answer": "Muhammad",
-    "explanation": "He is the Seal of the Prophets (Qur'an 33:40); no prophet comes after him.",
+    "explanation": "The verse calls Muhammad the Messenger of Allah and the seal of the prophets. Ibn Kathir also describes him as the final messenger.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1",
+      "ref-2"
+    ],
+    "sourceNote": "Qur’an 33:40 · Early Days PDF p. 247"
   },
   {
     "question": "Where was Prophet Muhammad (PBUH) born?",
@@ -22,13 +29,19 @@
       "Jerusalem"
     ],
     "answer": "Makkah",
-    "explanation": "He was born in Makkah in the Year of the Elephant, into the clan of Banu Hashim.",
+    "explanation": "Makkah is the Prophet’s birthplace. Madinah became his home after the Hijrah.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-3"
+    ],
+    "sourceNote": "Islamic Relief UK Prophet Muhammad and Hajj, birthplace"
   },
   {
-    "question": "Who was the wet nurse of Prophet Muhammad (PBUH) from the tribe of Banu Sa'd?",
+    "question": "Which woman from Banu Saʿd nursed Prophet Muhammad (PBUH) as a baby?",
     "options": [
       "Halimah",
       "Aminah",
@@ -36,10 +49,16 @@
       "Barakah"
     ],
     "answer": "Halimah",
-    "explanation": "Halimah as-Sa'diyyah cared for him in the desert during his early childhood.",
+    "explanation": "Halimah al-Saʿdiyyah cared for the Prophet in infancy. The book names her in its account of his childhood.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-4"
+    ],
+    "sourceNote": "Miracles & Merits (A5) PDF p. 261"
   },
   {
     "question": "Who was the first wife of Prophet Muhammad (PBUH)?",
@@ -50,10 +69,16 @@
       "Hafsah"
     ],
     "answer": "Khadijah",
-    "explanation": "Khadijah (RA) was his first wife and the first person to believe in his message. She was the mother of Fatimah (RA).",
+    "explanation": "The account names Khadijah bint Khuwaylid as the first woman the Prophet married.",
     "learningGroup": "junior",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-5"
+    ],
+    "sourceNote": "Miracles & Merits (A5) PDF p. 62"
   },
   {
     "question": "Where did the first revelation come to Prophet Muhammad (PBUH)?",
@@ -64,13 +89,19 @@
       "In Ta'if"
     ],
     "answer": "In the Cave of Hira",
-    "explanation": "Jibril brought the first verses, beginning with 'Iqra' (Read), in the Cave of Hira (Qur'an 96:1–5). Khadijah (RA) then took him to her cousin Waraqah ibn Nawfal.",
+    "explanation": "Aishah’s account places the first encounter with the angel of revelation in the cave of Hira.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-6"
+    ],
+    "sourceNote": "Sahih al-Bukhari Hadith 3"
   },
   {
-    "question": "Why is one year of the Seerah called the 'Year of Sorrow'?",
+    "question": "Which two losses are remembered in the Seerah as the Year of Sorrow?",
     "options": [
       "Khadijah (RA) and Abu Talib both died",
       "It was the year of the Hijrah",
@@ -78,10 +109,16 @@
       "It was the year of the Conquest of Makkah"
     ],
     "answer": "Khadijah (RA) and Abu Talib both died",
-    "explanation": "In that year the Prophet (PBUH) lost his wife Khadijah (RA) and his uncle and protector Abu Talib. Soon after, he travelled to Ta'if.",
+    "explanation": "Ibn Ishaq’s account places both deaths in the same year. The Prophet lost Khadijah’s companionship and the support of his uncle Abu Talib.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-7"
+    ],
+    "sourceNote": "The Life of the Prophet Muhammad, vol. II PDF p. 105"
   },
   {
     "question": "What is the Prophet's (PBUH) Night Journey and Ascension to the heavens called?",
@@ -92,10 +129,17 @@
       "Badr"
     ],
     "answer": "Isra and Mi'raj",
-    "explanation": "He was taken from Makkah to Al-Aqsa (the Isra) and then up through the heavens (the Mi'raj). The five daily prayers were prescribed on this journey.",
+    "explanation": "Isra refers to the night journey. Miʿraj refers to the ascent described in the reports.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-8",
+      "ref-9"
+    ],
+    "sourceNote": "The Life of the Prophet Muhammad, vol. II PDF pp. 85–86 · Qur’an 17:1"
   },
   {
     "question": "Who stayed with the Prophet (PBUH) in the Cave of Thawr during the Hijrah?",
@@ -106,10 +150,17 @@
       "Hamzah"
     ],
     "answer": "Abu Bakr",
-    "explanation": "Abu Bakr (RA) hid with him in the Cave of Thawr (Qur'an 9:40) before they continued to Madinah.",
+    "explanation": "The verse describes a companion in the cave. The Seerah account identifies him as Abu Bakr.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-10",
+      "ref-11"
+    ],
+    "sourceNote": "The Life of the Prophet Muhammad, vol. II PDF pp. 182–184 · Qur’an 9:40"
   },
   {
     "question": "What happened to Hamzah (RA), the Prophet's (PBUH) uncle, at the Battle of Uhud?",
@@ -120,10 +171,16 @@
       "He became the first caliph"
     ],
     "answer": "He was martyred",
-    "explanation": "Hamzah (RA), known as the 'Lion of Allah', was martyred at Uhud in 3 AH.",
+    "explanation": "The biographical account remembers Hamzah, the Prophet’s uncle, among the martyrs of Uhud.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-12"
+    ],
+    "sourceNote": "Miracles & Merits (A5) PDF p. 426"
   },
   {
     "question": "In which year did the Prophet (PBUH) perform the Farewell Hajj?",
@@ -134,10 +191,16 @@
       "1 AH"
     ],
     "answer": "10 AH",
-    "explanation": "The Farewell Hajj was in 10 AH. During it, the verse 'This day I have perfected your religion for you' was revealed (Qur'an 5:3).",
+    "explanation": "The account distinguishes the pilgrimage of the previous year from the Prophet’s own Farewell Hajj in 10 AH.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-13"
+    ],
+    "sourceNote": "Winning Hearts & Souls PDF pp. 270, 275"
   },
   {
     "question": "Where and when did Prophet Muhammad (PBUH) pass away?",
@@ -148,10 +211,17 @@
       "At Badr, in 2 AH"
     ],
     "answer": "In Madinah, in 11 AH",
-    "explanation": "He passed away in Madinah in 11 AH, in the room of Aishah (RA), and was buried there.",
+    "explanation": "Both books place the Prophet’s death in 11 AH. The account of his final days describes his return to Madinah after the pilgrimage.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-14",
+      "ref-15"
+    ],
+    "sourceNote": "Miracles & Merits (A5) PDF pp. 35, 41 · The Sublime Beauty of the Prophet PDF p. 333"
   },
   {
     "question": "How do the books of Shama'il describe the Prophet's (PBUH) appearance?",
@@ -162,10 +232,17 @@
       "They give no description at all"
     ],
     "answer": "Of medium height, with broad shoulders and the seal of prophethood between them",
-    "explanation": "Books of Shama'il, such as Imam at-Tirmidhi's, describe him as neither very tall nor short, with broad shoulders and the seal of prophethood between his shoulder blades.",
+    "explanation": "The reports describe his medium stature and broad shoulders. Another description locates the seal of prophethood between his shoulders.",
     "learningGroup": "senior",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-16",
+      "ref-17"
+    ],
+    "sourceNote": "The Sublime Beauty of the Prophet PDF pp. 34, 43 · Miracles & Merits (A5) PDF pp. 126, 139–140"
   },
   {
     "question": "Which of these is a well-known miracle of the Prophet (PBUH), besides the Qur'an?",
@@ -176,9 +253,16 @@
       "Building the Ark"
     ],
     "answer": "The splitting of the moon",
-    "explanation": "The splitting of the moon is mentioned in Qur'an 54:1 and in authentic hadith. Other reported miracles include water flowing from between his fingers and food being multiplied.",
+    "explanation": "The opening of Surah al-Qamar mentions the splitting of the moon. The biography collects reports about it.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_last_prophet_muhammad",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-18",
+      "ref-19"
+    ],
+    "sourceNote": "Qur’an 54:1 · The Life of the Prophet Muhammad, vol. II PDF pp. 101–103"
   }
 ]

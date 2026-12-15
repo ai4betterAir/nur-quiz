@@ -8,13 +8,19 @@
       "Seven"
     ],
     "answer": "Five",
-    "explanation": "They are Fajr, Dhuhr, Asr, Maghrib and Isha.",
+    "explanation": "The account of the ascent describes the five daily prayers and the reward promised for them.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_worship",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "Sahih al-Bukhari Hadith 349"
   },
   {
-    "question": "In which month do Muslims observe the Ramadan fast?",
+    "question": "Which month does Qur’an 2:185 name when it teaches Muslims about fasting?",
     "options": [
       "Ramadan",
       "Muharram",
@@ -22,10 +28,16 @@
       "Rajab"
     ],
     "answer": "Ramadan",
-    "explanation": "See Qur’an 2:185.",
+    "explanation": "The verse names Ramadan as the month in which the Qur’an was revealed and prescribes fasting in it.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_worship",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-2"
+    ],
+    "sourceNote": "Qur’an 2:185"
   },
   {
     "question": "What is the direction faced during salah called?",
@@ -36,10 +48,16 @@
       "Adhan"
     ],
     "answer": "Qiblah",
-    "explanation": "Qiblah is the direction towards the Kaaba.",
+    "explanation": "Qiblah is the direction of prayer. Muslims face towards the Sacred Mosque in Makkah.",
     "learningGroup": "junior",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_worship",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-3"
+    ],
+    "sourceNote": "Qur’an 2:144"
   },
   {
     "question": "What is the call to prayer called?",
@@ -50,10 +68,16 @@
       "Sawm"
     ],
     "answer": "Adhan",
-    "explanation": "Adhan announces the prayer time.",
+    "explanation": "The report describes the call used to let the community know that it was time for prayer.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_worship",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-4"
+    ],
+    "sourceNote": "Sahih al-Bukhari Hadith 604"
   },
   {
     "question": "What is the pilgrimage to Makkah at the prescribed time called?",
@@ -64,9 +88,16 @@
       "Sawm"
     ],
     "answer": "Hajj",
-    "explanation": "Hajj is prescribed for those able to undertake it (Qur’an 3:97).",
+    "explanation": "Hajj is the pilgrimage to the House during specified months. The verses distinguish its timing and the condition of ability.",
     "learningGroup": "junior",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_worship",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-5",
+      "ref-6"
+    ],
+    "sourceNote": "Qur’an 2:197 · Qur’an 3:97"
   }
 ]

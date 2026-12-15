@@ -1,0 +1,78 @@
+{
+  "id": "guide_islam_quran",
+  "title": "Finding Your Way Around the Qur’an",
+  "subtitle": "A contents page and a child’s dream",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "islam_quran",
+  "topicGuide": true,
+  "status": "source-linked-draft-v1",
+  "editorialNote": "Topic guide for an existing quiz. Page numbers count from the PDF cover. Reports and interpretations are attributed where they matter. Independent scholarly review is pending.",
+  "summary": "A reader looking for Yusuf’s story can use two clues. The surah number locates the chapter and the verse number brings the reader to the conversation.",
+  "sections": [
+    {
+      "heading": "Opening the book",
+      "label": "Reading 1 · Questions 1–3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Al-Fatihah opens the Qur’an. Al-Baqarah comes next, with 286 verses, more than any other surah. Keep following the list to its final entry, An-Nas, and the count reaches 114."
+      ],
+      "sourceIds": [
+        "ref-1"
+      ],
+      "questionCount": 3
+    },
+    {
+      "heading": "Finding a verse",
+      "label": "Reading 2 · Questions 4–5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "In 12:4, Yusuf tells his father about eleven stars, the sun and the moon. The first number takes us to Surah Yusuf. The second takes us to the verse. Try the same method with 112:1 to find the opening declaration of Allah’s oneness in Al-Ikhlas."
+      ],
+      "sourceIds": [
+        "ref-2",
+        "ref-3",
+        "ref-4"
+      ],
+      "questionCount": 2
+    }
+  ],
+  "keyPoints": [
+    "The surah number comes first in a reference.",
+    "The number of a chapter and its length are two different things."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "reference",
+      "title": "Quran.com",
+      "locator": "Surah list and verse counts",
+      "url": "https://quran.com/surahs",
+      "usage": "Questions 1, 2, 3 in this guide."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:4",
+      "url": "https://quran.com/12/4",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Early Days",
+      "locator": "PDF p. 297",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "112:1",
+      "url": "https://quran.com/112/1",
+      "usage": "Question 5 in this guide."
+    }
+  ]
+}

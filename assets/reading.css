@@ -122,3 +122,26 @@
 @media (max-width: 760px) {
   .reading-shelf { grid-template-columns: 1fr; }
 }
+
+.guide-feature {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  max-width: 1460px;
+  margin: 14px auto;
+  padding: 16px 20px;
+  background: #f6faf5;
+  border: 1px solid #b1cbbf;
+  border-radius: 14px;
+  color: #064a39;
+  text-decoration: none;
+}
+.guide-feature > span { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; }
+.guide-feature b { font-size: 1.12rem; }
+.guide-feature .book-stats { color: #39594f; font-size: .96rem; }
+.guide-feature:hover strong { text-decoration: underline; }
+.guide-feature:focus-visible { outline: 3px solid #9f7419; outline-offset: 3px; }
+@media (max-width: 1500px) { .guide-feature { margin-inline: 25px; } }
+@media (max-width: 930px) { .guide-feature { margin: 12px; padding: 14px; } }

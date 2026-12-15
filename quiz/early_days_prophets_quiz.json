@@ -1,6 +1,6 @@
 [
   {
-    "question": "According to some narrations, what was the first thing Allah created?",
+    "question": "Which object does the report quoted in the discussion of creation in Early Days say was created first and told to write?",
     "options": [
       "The Pen",
       "The Throne",
@@ -8,10 +8,17 @@
       "Light"
     ],
     "answer": "The Pen",
-    "explanation": "Some reports mention the Pen was created first to write the decree.",
+    "explanation": "Ibn Kathir quotes the report about the Pen and discusses different views on the order of creation. This question asks about the report itself.",
     "learningGroup": "open",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF pp. 35–36"
   },
   {
     "question": "From what were the angels created?",
@@ -22,10 +29,16 @@
       "Wind"
     ],
     "answer": "Light",
-    "explanation": "Angels were created from light.",
+    "explanation": "In the report narrated by Aishah, the creation of angels from light is distinguished from that of the jinn.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-2"
+    ],
+    "sourceNote": "Early Days PDF pp. 104, 128"
   },
   {
     "question": "From what were the jinn created?",
@@ -36,13 +49,20 @@
       "Water"
     ],
     "answer": "Smokeless fire",
-    "explanation": "Jinn created from a smokeless flame of fire.",
+    "explanation": "Surah ar-Rahman describes the origin of the jinn as a smokeless flame of fire.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-3",
+      "ref-4"
+    ],
+    "sourceNote": "Qur’an 55:15 · Early Days PDF p. 104"
   },
   {
-    "question": "How long did Adam live according to some reports?",
+    "question": "In one calculation discussed by Ibn Kathir, how many solar years did Adam spend on earth after leaving the Garden?",
     "options": [
       "930 years",
       "950 years",
@@ -50,13 +70,20 @@
       "1200 years"
     ],
     "answer": "930 years",
-    "explanation": "Similar to biblical accounts mentioned.",
+    "explanation": "One proposed explanation gives 930 solar years on earth after leaving the Garden. Ibn Kathir is comparing different accounts of Adam’s lifespan.",
     "learningGroup": "open",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-5"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 151"
   },
   {
-    "question": "Who were Adam's two sons mentioned in the story of the first murder?",
+    "question": "Which names does Early Days give to the two sons of Adam in the story of the offerings?",
     "options": [
       "Qabeel and Habeel",
       "Sheeth and Qabeel",
@@ -64,13 +91,20 @@
       "Ismail and Ishaq"
     ],
     "answer": "Qabeel and Habeel",
-    "explanation": "Qabeel (Cain) killed Habeel (Abel).",
+    "explanation": "The Qur’an refers to two sons of Adam. Qabeel and Habeel are the names used in the chapter heading in Early Days.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-6",
+      "ref-7"
+    ],
+    "sourceNote": "Qur’an 5:27 · Early Days PDF p. 146"
   },
   {
-    "question": "Who was the son of Adam who received the trust after him?",
+    "question": "Which son is named in the Early Days chapter about Adam’s final advice?",
     "options": [
       "Sheeth",
       "Qabeel",
@@ -78,13 +112,20 @@
       "Idris"
     ],
     "answer": "Sheeth",
-    "explanation": "Sheeth (Seth) was given prophethood after Adam.",
+    "explanation": "The chapter on Adam’s death names Sheeth in the heading and explains his name as a gift from Allah.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-8"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 150"
   },
   {
-    "question": "Which prophet is said to have been the first to write with a pen?",
+    "question": "Who is described as the first to write with a pen in the report Ibn Kathir attributes to Ibn Ishaq?",
     "options": [
       "Idris",
       "Adam",
@@ -92,13 +133,20 @@
       "Ibrahim"
     ],
     "answer": "Idris",
-    "explanation": "Idris (Enoch) was the first to write.",
+    "explanation": "Ibn Kathir attributes the statement about writing with a pen to Ibn Ishaq. The Qur’an praises Idris without making that claim.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-9"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 152"
   },
   {
-    "question": "How long did Nuh preach to his people?",
+    "question": "How long does Qur’an 29:14 say Nuh stayed among his people?",
     "options": [
       "950 years",
       "1000 years",
@@ -106,24 +154,39 @@
       "100 years"
     ],
     "answer": "950 years",
-    "explanation": "Nuh lived among his people for 950 years calling them.",
+    "explanation": "The verse describes Nuh remaining among his people for a thousand years less fifty. It gives the period among them, rather than his full lifespan.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-10",
+      "ref-11"
+    ],
+    "sourceNote": "Qur’an 29:14 · Early Days PDF p. 164"
   },
   {
-    "question": "What was the name of Nuh's son who drowned?",
+    "question": "Which name does the supplied edition of Early Days use for the son of Nuh who drowned?",
     "options": [
-      "Kan'an",
+      "Yam",
       "Sam",
       "Ham",
       "Yafith"
     ],
-    "answer": "Kan'an",
-    "explanation": "His disbelieving son refused to board the ark.",
+    "answer": "Yam",
+    "explanation": "This edition calls the son Yam. The Qur’an tells how Nuh called to his son without naming him in these verses.",
     "learningGroup": "open",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-12",
+      "ref-13"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Qur’an 11:42–43 · Early Days PDF p. 168"
   },
   {
     "question": "Which people did Prophet Hud preach to?",
@@ -134,10 +197,17 @@
       "Sodom"
     ],
     "answer": "Ad",
-    "explanation": "Hud was sent to the people of Ad.",
+    "explanation": "Hud called the people of ʿAd to worship Allah alone.",
     "learningGroup": "young",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-14",
+      "ref-15"
+    ],
+    "sourceNote": "Qur’an 7:65 · Early Days PDF p. 177"
   },
   {
     "question": "What was the punishment of the people of Ad?",
@@ -148,10 +218,17 @@
       "Fire"
     ],
     "answer": "A furious wind",
-    "explanation": "A barren wind destroyed them for seven nights and eight days.",
+    "explanation": "The verses describe a powerful wind that continued for seven nights and eight days.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-16",
+      "ref-17"
+    ],
+    "sourceNote": "Qur’an 69:6–7 · Early Days PDF pp. 189–191"
   },
   {
     "question": "Which prophet was sent to Thamud?",
@@ -162,10 +239,17 @@
       "Lut"
     ],
     "answer": "Salih",
-    "explanation": "Salih was the prophet of Thamud.",
+    "explanation": "The verse names Salih as the messenger sent to Thamud.",
     "learningGroup": "young",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-18",
+      "ref-19"
+    ],
+    "sourceNote": "Qur’an 7:73 · Early Days PDF p. 193"
   },
   {
     "question": "What miracle did Salih bring?",
@@ -176,13 +260,20 @@
       "Fire becoming cool"
     ],
     "answer": "The she-camel",
-    "explanation": "Allah brought forth a she-camel from the rock as a sign.",
+    "explanation": "The she-camel was a sign for Thamud. Salih told the people to leave her unharmed.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-18",
+      "ref-20"
+    ],
+    "sourceNote": "Qur’an 7:73 · Early Days PDF pp. 193–194"
   },
   {
-    "question": "What was the punishment of Thamud?",
+    "question": "What does Surah Hud (11:67) describe as overtaking the wrongdoers of Thamud?",
     "options": [
       "A mighty blast",
       "Wind",
@@ -190,10 +281,17 @@
       "Stones"
     ],
     "answer": "A mighty blast",
-    "explanation": "The Qur'an says a mighty blast seized them (11:67) and also describes an earthquake (7:78).",
+    "explanation": "Surah Hud describes the terrible cry that overtook the wrongdoers. Another passage, 7:78, mentions an earthquake.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-21",
+      "ref-22"
+    ],
+    "sourceNote": "Qur’an 11:67 · Early Days PDF p. 194"
   },
   {
     "question": "Who is known as Khalilullah?",
@@ -204,24 +302,39 @@
       "Muhammad"
     ],
     "answer": "Ibrahim",
-    "explanation": "Ibrahim is the Close Friend of Allah.",
+    "explanation": "Khalilullah refers to Ibrahim, whom Allah took as a close friend.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-23",
+      "ref-24"
+    ],
+    "sourceNote": "Qur’an 4:125 · Early Days PDF p. 255"
   },
   {
-    "question": "Who threw Ibrahim into the fire?",
+    "question": "Who demanded that Ibrahim be burned after he challenged idol worship in Qur’an 21:62–68?",
     "options": [
-      "Nimrod",
-      "Firawn",
-      "The king of Egypt",
-      "Abu Lahab"
+      "People who defended the idols",
+      "The visitors of Ibrahim",
+      "The sons of Yaqub",
+      "The people of Madyan"
     ],
-    "answer": "Nimrod",
-    "explanation": "Namrud (Nimrod) ordered Ibrahim to be burned.",
+    "answer": "People who defended the idols",
+    "explanation": "After Ibrahim challenged the worship of idols, his people demanded that he be burned. These verses name no individual ruler.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-25",
+      "ref-26"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Qur’an 21:62–68 · Early Days PDF pp. 215–218"
   },
   {
     "question": "What happened to the fire when Ibrahim was thrown in?",
@@ -232,10 +345,17 @@
       "Nothing"
     ],
     "answer": "It became cool and peaceful",
-    "explanation": "Allah said 'O fire, be coolness and safety for Ibrahim'.",
+    "explanation": "The command made the fire cool and safe for Ibrahim.",
     "learningGroup": "junior",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-27",
+      "ref-28"
+    ],
+    "sourceNote": "Qur’an 21:69 · Early Days PDF p. 218"
   },
   {
     "question": "Who was Ibrahim's first son?",
@@ -246,10 +366,16 @@
       "Yusuf"
     ],
     "answer": "Ismail",
-    "explanation": "Ismail was born to Hajar.",
+    "explanation": "The account of Ibrahim’s sons lists Ismail, born to Hajar, first.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-29"
+    ],
+    "sourceNote": "Early Days PDF p. 263"
   },
   {
     "question": "Where did Ibrahim leave Hajar and Ismail?",
@@ -260,13 +386,20 @@
       "Iraq"
     ],
     "answer": "Makkah (Faran)",
-    "explanation": "In the valley of Makkah, where Zamzam sprang forth.",
+    "explanation": "Early Days identifies Faran with the land of Makkah. Ibrahim’s prayer describes an uncultivated valley near the Sacred House.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-30",
+      "ref-31"
+    ],
+    "sourceNote": "Early Days PDF p. 231 · Qur’an 14:37"
   },
   {
-    "question": "Who discovered Zamzam?",
+    "question": "Who searched between Safa and Marwah for water before Zamzam appeared?",
     "options": [
       "Hajar",
       "Ismail",
@@ -274,10 +407,16 @@
       "Jurhum"
     ],
     "answer": "Hajar",
-    "explanation": "Hajar ran between Safa and Marwah, then Zamzam appeared.",
+    "explanation": "Hajar searched for water between Safa and Marwah. The account then describes an angel at Zamzam and Hajar gathering the water.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-32"
+    ],
+    "sourceNote": "Early Days PDF pp. 231–232"
   },
   {
     "question": "Which prophet was commanded to sacrifice his son?",
@@ -288,13 +427,20 @@
       "Zakariya"
     ],
     "answer": "Ibrahim",
-    "explanation": "The dream of sacrificing Ismail (or Ishaq according to some).",
+    "explanation": "Ibrahim told his son about a dream. The passage describes their submission and the lifting of the test.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-33",
+      "ref-34"
+    ],
+    "sourceNote": "Qur’an 37:102–107 · Early Days PDF pp. 236–237"
   },
   {
-    "question": "What did Allah send to be sacrificed in place of Ibrahim's son?",
+    "question": "Which animal is mentioned in the reports Ibn Kathir discusses about the ransom for Ibrahim’s son?",
     "options": [
       "A ram",
       "A camel",
@@ -302,10 +448,18 @@
       "Nothing"
     ],
     "answer": "A ram",
-    "explanation": "A ram was sacrificed in his place as a great ransom (Qur'an 37:107).",
+    "explanation": "The verse describes a great sacrifice. The account discussed by Ibn Kathir supplies the detail about a ram.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-35",
+      "ref-36"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Qur’an 37:107 · Early Days PDF pp. 238–239"
   },
   {
     "question": "Who was Ibrahim's second son?",
@@ -316,10 +470,16 @@
       "Yaqub"
     ],
     "answer": "Ishaq",
-    "explanation": "Ishaq born to Sarah in old age.",
+    "explanation": "The family account names Ishaq, the son of Sarah, after Ismail.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-29"
+    ],
+    "sourceNote": "Early Days PDF p. 263"
   },
   {
     "question": "Which prophet's people were destroyed by stones from the sky?",
@@ -330,10 +490,17 @@
       "Salih"
     ],
     "answer": "Lut",
-    "explanation": "People of Sodom and Gomorrah.",
+    "explanation": "The passage describes stones falling on the towns of Lut’s people.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 4,
+    "sourceIds": [
+      "ref-37",
+      "ref-38"
+    ],
+    "sourceNote": "Qur’an 11:82–83 · Early Days PDF p. 266"
   },
   {
     "question": "Who was Lut's relation to Ibrahim?",
@@ -344,10 +511,16 @@
       "Uncle"
     ],
     "answer": "Nephew",
-    "explanation": "Lut was the son of Ibrahim's brother.",
+    "explanation": "The family account calls Lut the son of Haran and the nephew of Ibrahim.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 4,
+    "sourceIds": [
+      "ref-39"
+    ],
+    "sourceNote": "Early Days PDF p. 223"
   },
   {
     "question": "Which prophet was sent to Madyan?",
@@ -358,13 +531,20 @@
       "Hud"
     ],
     "answer": "Shuayb",
-    "explanation": "Shuayb preached against cheating in weights.",
+    "explanation": "Shuayb called the people of Madyan to worship Allah and deal fairly.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 4,
+    "sourceIds": [
+      "ref-40",
+      "ref-41"
+    ],
+    "sourceNote": "Qur’an 7:85 · Early Days PDF p. 277"
   },
   {
-    "question": "What was the punishment of Madyan?",
+    "question": "Which two descriptions of the fate of the wrongdoers of Madyan occur in Qur’an 7:91 and 11:94?",
     "options": [
       "Earthquake and cry",
       "Wind",
@@ -372,10 +552,18 @@
       "Fire"
     ],
     "answer": "Earthquake and cry",
-    "explanation": "They were seized by the shout and earthquake.",
+    "explanation": "One passage mentions an earthquake and the other a terrible cry. Ibn Kathir discusses both descriptions together.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 4,
+    "sourceIds": [
+      "ref-42",
+      "ref-43",
+      "ref-44"
+    ],
+    "sourceNote": "Qur’an 7:91 · Qur’an 11:94 · Early Days PDF p. 287"
   },
   {
     "question": "Who was the father of Yusuf?",
@@ -386,13 +574,20 @@
       "Ismail"
     ],
     "answer": "Yaqub",
-    "explanation": "Yaqub (Israel) had 12 sons including Yusuf.",
+    "explanation": "Yusuf’s father was Yaqub. In the account of the dream, Yaqub speaks of their family and the blessings given to them.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 4,
+    "sourceIds": [
+      "ref-45",
+      "ref-46"
+    ],
+    "sourceNote": "Qur’an 12:6 · Early Days PDF pp. 297–298"
   },
   {
-    "question": "How many brothers did Yusuf have?",
+    "question": "In Ibn Kathir’s explanation of the dream, how many brothers did the stars represent?",
     "options": [
       "11",
       "10",
@@ -400,10 +595,17 @@
       "7"
     ],
     "answer": "11",
-    "explanation": "12 sons of Yaqub in total.",
+    "explanation": "In the interpretation given in Early Days, the eleven stars represent Yusuf’s brothers.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 4,
+    "sourceIds": [
+      "ref-47",
+      "ref-48"
+    ],
+    "sourceNote": "Qur’an 12:4 · Early Days PDF p. 298"
   },
   {
     "question": "What did Yusuf interpret in prison?",
@@ -414,13 +616,20 @@
       "Stars"
     ],
     "answer": "Dreams of two prisoners",
-    "explanation": "The cupbearer and the baker.",
+    "explanation": "Two young men in prison each told Yusuf a dream and asked him to explain it.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 4,
+    "sourceIds": [
+      "ref-49",
+      "ref-50"
+    ],
+    "sourceNote": "Qur’an 12:36–41 · Early Days PDF pp. 310–311"
   },
   {
-    "question": "How long was Ayyub ill according to some reports?",
+    "question": "How many years of illness are mentioned in the report quoted on PDF page 337 of Early Days?",
     "options": [
       "18 years",
       "7 years",
@@ -428,10 +637,17 @@
       "40 years"
     ],
     "answer": "18 years",
-    "explanation": "Various reports exist; 18 is commonly mentioned.",
+    "explanation": "The report quoted on this page gives eighteen years. The verses about Ayyub’s illness give no duration.",
     "learningGroup": "open",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 5,
+    "sourceIds": [
+      "ref-51"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 337"
   },
   {
     "question": "What did Yunus recite in the belly of the fish?",
@@ -442,10 +658,17 @@
       "Nothing"
     ],
     "answer": "La ilaha illa anta subhanaka inni kuntu minaz-zalimin",
-    "explanation": "The famous dua of Yunus.",
+    "explanation": "The prayer affirms Allah’s oneness, glorifies Him and acknowledges wrongdoing.",
     "learningGroup": "young",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 5,
+    "sourceIds": [
+      "ref-52",
+      "ref-53"
+    ],
+    "sourceNote": "Qur’an 21:87 · Early Days PDF p. 351"
   },
   {
     "question": "Which prophet is also called Dhul-Nun?",
@@ -456,24 +679,38 @@
       "Ilyas"
     ],
     "answer": "Yunus",
-    "explanation": "Dhul-Nun means companion of the fish.",
+    "explanation": "Dhul-Nun, the companion of the fish, is a title for Yunus in this account.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 5,
+    "sourceIds": [
+      "ref-52",
+      "ref-53"
+    ],
+    "sourceNote": "Qur’an 21:87 · Early Days PDF p. 351"
   },
   {
-    "question": "Who was Dhul-Kifl according to some?",
+    "question": "Which family relationship does Ibn Kathir introduce as one reported view about Dhul-Kifl?",
     "options": [
       "Son of Ayyub",
-      "A separate prophet",
-      "A king",
-      "Companion of Musa"
+      "Brother of Musa",
+      "Son of Yusuf",
+      "Father of Dawud"
     ],
     "answer": "Son of Ayyub",
-    "explanation": "Some said he was the son of Ayyub who took a covenant.",
+    "explanation": "The chapter gives this family connection as one reported view. The verses cited in the chapter do not identify Dhul-Kifl’s father.",
     "learningGroup": "open",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 5,
+    "sourceIds": [
+      "ref-54"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 341"
   },
   {
     "question": "To whom did Iblis refuse to prostrate?",
@@ -484,10 +721,17 @@
       "To no one"
     ],
     "answer": "To Adam",
-    "explanation": "Iblis refused Allah's command to prostrate to Adam.",
+    "explanation": "The command concerned Adam. Iblis refused and acted arrogantly.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 6,
+    "sourceIds": [
+      "ref-55",
+      "ref-56"
+    ],
+    "sourceNote": "Qur’an 2:34 · Early Days PDF p. 122"
   },
   {
     "question": "How many heavens did Allah create?",
@@ -498,10 +742,17 @@
       "Nine"
     ],
     "answer": "Seven",
-    "explanation": "Seven heavens one above the other.",
+    "explanation": "Al-Baqarah describes Allah forming seven heavens.",
     "learningGroup": "junior",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 6,
+    "sourceIds": [
+      "ref-57",
+      "ref-58"
+    ],
+    "sourceNote": "Qur’an 2:29 · Early Days PDF p. 44"
   },
   {
     "question": "What is Al-Lawh Al-Mahfuz?",
@@ -512,10 +763,17 @@
       "A book of poetry"
     ],
     "answer": "The Preserved Tablet",
-    "explanation": "Where all decrees are written.",
+    "explanation": "Al-Lawh al-Mahfuz is the Preserved Tablet. The book uses this translation in its discussion of Adam.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 6,
+    "sourceIds": [
+      "ref-59",
+      "ref-5"
+    ],
+    "sourceNote": "Qur’an 85:21–22 · Early Days PDF p. 151"
   },
   {
     "question": "Who is the angel of revelation?",
@@ -526,13 +784,20 @@
       "Malik"
     ],
     "answer": "Jibril",
-    "explanation": "Jibril brought wahy to the prophets.",
+    "explanation": "Jibril brought the revelation to the Prophet’s heart by Allah’s permission.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 6,
+    "sourceIds": [
+      "ref-60",
+      "ref-61"
+    ],
+    "sourceNote": "Qur’an 2:97 · Early Days PDF p. 86"
   },
   {
-    "question": "Who is the angel of rain and provision?",
+    "question": "Which angel is associated with rain and plants in the report quoted in Early Days?",
     "options": [
       "Mikail",
       "Jibril",
@@ -540,13 +805,20 @@
       "Izrail"
     ],
     "answer": "Mikail",
-    "explanation": "Mikail is associated with rain and plants.",
+    "explanation": "A report quoted by Ibn Kathir associates Mikail with rain and plants.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 6,
+    "sourceIds": [
+      "ref-62"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 89"
   },
   {
-    "question": "Who will blow the Trumpet?",
+    "question": "Which angel is named in the report about the Trumpet in Early Days?",
     "options": [
       "Israfil",
       "Jibril",
@@ -554,10 +826,17 @@
       "Ridwan"
     ],
     "answer": "Israfil",
-    "explanation": "Israfil is appointed to blow the Sur.",
+    "explanation": "The report cited in Early Days names Israfil in connection with the Trumpet.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 6,
+    "sourceIds": [
+      "ref-63"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 90"
   },
   {
     "question": "Who is the keeper of Hell?",
@@ -568,10 +847,17 @@
       "Munkar"
     ],
     "answer": "Malik",
-    "explanation": "Malik is the chief angel of Jahannam.",
+    "explanation": "The verse describes the people calling out to Malik. The book identifies him as the keeper of the Fire.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 6,
+    "sourceIds": [
+      "ref-64",
+      "ref-65"
+    ],
+    "sourceNote": "Qur’an 43:77 · Early Days PDF p. 95"
   },
   {
     "question": "Where did Adam and Hawwa live first?",
@@ -582,13 +868,20 @@
       "Palestine"
     ],
     "answer": "Paradise",
-    "explanation": "They were placed in Jannah then sent to Earth.",
+    "explanation": "Allah allowed Adam and his wife to live in the Garden and eat freely, with one tree excepted.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 7,
+    "sourceIds": [
+      "ref-66",
+      "ref-67"
+    ],
+    "sourceNote": "Qur’an 2:35 · Early Days PDF p. 130"
   },
   {
-    "question": "Which tree were Adam and Hawwa forbidden to approach?",
+    "question": "What does Qur’an 2:35 tell us about the species of the forbidden tree?",
     "options": [
       "The Qur'an does not name it",
       "An olive tree",
@@ -596,10 +889,17 @@
       "A fig tree"
     ],
     "answer": "The Qur'an does not name it",
-    "explanation": "The Qur'an does not say which tree it was. Shaytan falsely called it 'the tree of eternity' to tempt them (Qur'an 20:120).",
+    "explanation": "The verse points to a tree without specifying its species. The commentary records different opinions.",
     "learningGroup": "open",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 7,
+    "sourceIds": [
+      "ref-66",
+      "ref-68"
+    ],
+    "sourceNote": "Qur’an 2:35 · Early Days PDF p. 131"
   },
   {
     "question": "Who whispered to Adam and Hawwa?",
@@ -610,27 +910,42 @@
       "Hawwa herself"
     ],
     "answer": "Iblis",
-    "explanation": "Shaytan tempted them.",
+    "explanation": "The passage describes Satan whispering suggestions to Adam and his wife.",
     "learningGroup": "junior",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 7,
+    "sourceIds": [
+      "ref-69",
+      "ref-70"
+    ],
+    "sourceNote": "Qur’an 7:20 · Early Days PDF p. 133"
   },
   {
-    "question": "How did Iblis enter Paradise according to some reports?",
+    "question": "How did Satan present himself to Adam and his wife in Qur’an 7:21?",
     "options": [
-      "In the mouth of a snake",
-      "As an angel",
-      "Openly",
-      "He didn't"
+      "As a sincere adviser",
+      "As a traveller seeking help",
+      "As a messenger from their family",
+      "As a guardian of the rivers"
     ],
-    "answer": "In the mouth of a snake",
-    "explanation": "A common narration.",
+    "answer": "As a sincere adviser",
+    "explanation": "Satan claimed to be a sincere adviser. The verses tell us what he said without describing how he entered the Garden.",
     "learningGroup": "open",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 7,
+    "sourceIds": [
+      "ref-71",
+      "ref-70"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Qur’an 7:20–21 · Early Days PDF p. 133"
   },
   {
-    "question": "What was the first house built for worship?",
+    "question": "Which House at Bakkah does Qur’an 3:96 identify as the first appointed for people’s worship?",
     "options": [
       "The Kaaba",
       "Masjid al-Aqsa",
@@ -638,13 +953,20 @@
       "None"
     ],
     "answer": "The Kaaba",
-    "explanation": "The Ancient House built by Ibrahim and Ismail, first for mankind.",
+    "explanation": "The verse identifies the House at Bakkah as the first house appointed for people’s worship.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 7,
+    "sourceIds": [
+      "ref-72",
+      "ref-73"
+    ],
+    "sourceNote": "Qur’an 3:96 · Early Days PDF p. 244"
   },
   {
-    "question": "What did Ibrahim pray for at the Kaaba?",
+    "question": "What did Ibrahim and Ismail ask Allah to send in their prayer in Qur’an 2:129?",
     "options": [
       "A messenger from among them",
       "Wealth",
@@ -652,13 +974,20 @@
       "Victory over enemies"
     ],
     "answer": "A messenger from among them",
-    "explanation": "He prayed for a prophet from their descendants.",
+    "explanation": "Ibrahim and Ismail asked Allah to send a messenger who would recite His verses and teach the people.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 7,
+    "sourceIds": [
+      "ref-74",
+      "ref-75"
+    ],
+    "sourceNote": "Qur’an 2:129 · Early Days PDF p. 243"
   },
   {
-    "question": "How old was Ibrahim when Ismail was born according to some?",
+    "question": "According to the historical account quoted in Early Days, how old was Ibrahim when Ismail was born?",
     "options": [
       "86",
       "99",
@@ -666,24 +995,39 @@
       "70"
     ],
     "answer": "86",
-    "explanation": "Common age given.",
+    "explanation": "The age of eighty-six appears in a historical account cited by Ibn Kathir. The Qur’an gives no exact age here.",
     "learningGroup": "open",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 7,
+    "sourceIds": [
+      "ref-76"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF pp. 228, 236"
   },
   {
-    "question": "How old was Sarah when Ishaq was born?",
+    "question": "How did Sarah describe herself when she heard the news of Ishaq in Qur’an 11:71–72?",
     "options": [
-      "90",
-      "70",
-      "50",
-      "100"
+      "An old woman",
+      "A young bride",
+      "A traveller",
+      "A new mother"
     ],
-    "answer": "90",
-    "explanation": "She laughed at the news being old.",
+    "answer": "An old woman",
+    "explanation": "Sarah expressed surprise at having a child in old age. The verse gives no number for her age.",
     "learningGroup": "open",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 7,
+    "sourceIds": [
+      "ref-77",
+      "ref-78"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Qur’an 11:71–72 · Early Days PDF pp. 240–241"
   },
   {
     "question": "Who were the guests of Ibrahim that gave news of Ishaq?",
@@ -694,10 +1038,17 @@
       "Kings"
     ],
     "answer": "Angels",
-    "explanation": "Angels in human form, also going to Lut.",
+    "explanation": "The guests delivered news of Ishaq. The commentary identifies the visitors as angels.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 8,
+    "sourceIds": [
+      "ref-79",
+      "ref-80"
+    ],
+    "sourceNote": "Qur’an 11:69–71 · Early Days PDF p. 240"
   },
   {
     "question": "What food did Ibrahim offer the angels?",
@@ -708,24 +1059,38 @@
       "Nothing"
     ],
     "answer": "Roasted calf",
-    "explanation": "A fat roasted calf.",
+    "explanation": "Ibrahim quickly brought a roasted calf for his visitors.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 8,
+    "sourceIds": [
+      "ref-81",
+      "ref-82"
+    ],
+    "sourceNote": "Qur’an 11:69 · Early Days PDF p. 265"
   },
   {
-    "question": "Why did the people of Lut want the guests?",
+    "question": "How did Lut respond when his people threatened his guests in Surah Hud?",
     "options": [
-      "For evil acts",
-      "To honor them",
-      "To trade",
-      "To kill them"
+      "He urged his people to respect his guests",
+      "He sent his guests to the market",
+      "He asked his guests to leave at once",
+      "He asked his people for payment"
     ],
-    "answer": "For evil acts",
-    "explanation": "They practiced homosexuality.",
+    "answer": "He urged his people to respect his guests",
+    "explanation": "Lut asked his people to respect his guests and appealed to them to act rightly.",
     "learningGroup": "open",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 8,
+    "sourceIds": [
+      "ref-83",
+      "ref-82"
+    ],
+    "sourceNote": "Qur’an 11:77–78 · Early Days PDF p. 265"
   },
   {
     "question": "What happened to the wife of Prophet Lut?",
@@ -736,10 +1101,17 @@
       "She moved to Egypt"
     ],
     "answer": "She was destroyed with those who stayed behind",
-    "explanation": "The Qur'an says she was among those who remained behind and were destroyed (7:83). The 'pillar of salt' story comes from the Bible, not the Qur'an.",
+    "explanation": "The messengers told Lut to leave with his family. His wife was excepted and shared the fate of those who remained.",
     "learningGroup": "open",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 8,
+    "sourceIds": [
+      "ref-84",
+      "ref-38"
+    ],
+    "sourceNote": "Qur’an 11:81 · Early Days PDF p. 266"
   },
   {
     "question": "What did Shuayb mainly forbid?",
@@ -750,10 +1122,17 @@
       "Wine"
     ],
     "answer": "Cheating in measure and weight",
-    "explanation": "And worship of other than Allah.",
+    "explanation": "Shuayb called for full measure and weight and warned against depriving people of what was theirs.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 8,
+    "sourceIds": [
+      "ref-40",
+      "ref-41"
+    ],
+    "sourceNote": "Qur’an 7:85 · Early Days PDF p. 277"
   },
   {
     "question": "Who put Yusuf in the well?",
@@ -764,10 +1143,17 @@
       "A wolf"
     ],
     "answer": "His brothers",
-    "explanation": "Out of jealousy.",
+    "explanation": "Yusuf’s brothers agreed to put him in the well. One of them had proposed it.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 8,
+    "sourceIds": [
+      "ref-85",
+      "ref-86"
+    ],
+    "sourceNote": "Qur’an 12:10–15 · Early Days PDF pp. 299–301"
   },
   {
     "question": "Why did Yaqub's eyes turn white?",
@@ -778,10 +1164,17 @@
       "Sand"
     ],
     "answer": "Grief over Yusuf",
-    "explanation": "He wept in grief for Yusuf until his eyes turned white (Qur'an 12:84).",
+    "explanation": "The verse describes Yaqub’s eyes becoming white with grief over Yusuf.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 8,
+    "sourceIds": [
+      "ref-87",
+      "ref-88"
+    ],
+    "sourceNote": "Qur’an 12:84 · Early Days PDF p. 327"
   },
   {
     "question": "How was Yaqub's sight restored?",
@@ -792,13 +1185,20 @@
       "Time"
     ],
     "answer": "Yusuf's shirt thrown on his face",
-    "explanation": "The shirt that had Yusuf's scent.",
+    "explanation": "The messenger laid Yusuf’s shirt over Yaqub’s face and his sight returned.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 8,
+    "sourceIds": [
+      "ref-89",
+      "ref-90"
+    ],
+    "sourceNote": "Qur’an 12:93–96 · Early Days PDF p. 331"
   },
   {
-    "question": "According to reports, Ayyub was descended from which prophet?",
+    "question": "Which prophet is an ancestor of Ayyub in both family lines listed at the start of the chapter in Early Days?",
     "options": [
       "Ishaq",
       "Ismail",
@@ -806,10 +1206,17 @@
       "Lut"
     ],
     "answer": "Ishaq",
-    "explanation": "From the line of Ishaq.",
+    "explanation": "The genealogies quoted at the beginning of the chapter trace Ayyub’s ancestry to Ishaq. The book also acknowledges differing accounts.",
     "learningGroup": "open",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 9,
+    "sourceIds": [
+      "ref-91"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 336"
   },
   {
     "question": "How does the Qur'an describe Prophet Ayyub in Surah Sad?",
@@ -820,10 +1227,17 @@
       "A great sailor"
     ],
     "answer": "Patient, an excellent servant who often turned to Allah",
-    "explanation": "Allah says: 'Indeed, We found him patient, an excellent servant. Indeed, he often turned back to Allah' (Qur'an 38:44).",
+    "explanation": "Surah Sad praises Ayyub as patient and devoted, someone who often turned back to Allah.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 9,
+    "sourceIds": [
+      "ref-92",
+      "ref-91"
+    ],
+    "sourceNote": "Qur’an 38:44 · Early Days PDF p. 336"
   },
   {
     "question": "How was Ayyub cured?",
@@ -834,13 +1248,20 @@
       "Naturally"
     ],
     "answer": "He struck the ground and water sprang",
-    "explanation": "Allah commanded him to strike, cool water healed him.",
+    "explanation": "Allah instructed Ayyub to strike the ground with his foot. He was given cool water to wash with and drink.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 9,
+    "sourceIds": [
+      "ref-93",
+      "ref-94"
+    ],
+    "sourceNote": "Qur’an 38:42 · Early Days PDF pp. 336–338"
   },
   {
-    "question": "Yunus was sent to which city?",
+    "question": "Which town do the commentators cited in Early Days associate with Yunus?",
     "options": [
       "Nineveh",
       "Babylon",
@@ -848,27 +1269,41 @@
       "Madyan"
     ],
     "answer": "Nineveh",
-    "explanation": "The people of Nineveh.",
+    "explanation": "The commentators quoted in Early Days identify the town as Neenawa, usually written Nineveh in English.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 9,
+    "sourceIds": [
+      "ref-95"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 352"
   },
   {
-    "question": "Did the people of Yunus believe?",
+    "question": "When did the people of Yunus turn to Allah in the account given in Early Days?",
     "options": [
-      "Yes, after he left",
-      "No",
-      "Only some",
-      "Never"
+      "After Yunus left them",
+      "Before Yunus was sent to them",
+      "Only after their town was destroyed",
+      "They never believed"
     ],
-    "answer": "Yes, after he left",
-    "explanation": "They believed when they saw the punishment approaching.",
+    "answer": "After Yunus left them",
+    "explanation": "The Qur’an says their belief benefited them. The commentary places their response after Yunus had left.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 9,
+    "sourceIds": [
+      "ref-96",
+      "ref-97"
+    ],
+    "sourceNote": "Qur’an 10:98 · Early Days PDF pp. 351–352"
   },
   {
-    "question": "How long was Yunus in the fish according to some?",
+    "question": "Which length of time in the fish does Ibn Kathir specifically attribute to Qatadah?",
     "options": [
       "Three days",
       "Forty days",
@@ -876,9 +1311,16 @@
       "A month"
     ],
     "answer": "Three days",
-    "explanation": "Common report.",
+    "explanation": "Ibn Kathir attributes three days to Qatadah. He records other views too, so the duration is not an agreed fact.",
     "learningGroup": "open",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_early_days_prophets",
+    "guideSection": 9,
+    "sourceIds": [
+      "ref-98"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 353"
   }
 ]

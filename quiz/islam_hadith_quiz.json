@@ -8,10 +8,17 @@
       "A lunar month"
     ],
     "answer": "A transmitted report about Prophet Muhammad (PBUH)",
-    "explanation": "Hadith reports preserve accounts of the Prophet's words, actions and approvals.",
+    "explanation": "A hadith can report what the Prophet said, did or approved. A report is passed on by narrators.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_hadith",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1",
+      "ref-2"
+    ],
+    "sourceNote": "White Rose eTheses S. Altammami, §2.4, The Hadith, PDF p. 43 · Sahih al-Bukhari Hadith 1"
   },
   {
     "question": "What does isnad mean?",
@@ -22,10 +29,16 @@
       "Type of food"
     ],
     "answer": "Chain of transmitters",
-    "explanation": "Isnad is the chain of narrators.",
+    "explanation": "The isnad names the people who passed a report from one person to another.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_hadith",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "White Rose eTheses S. Altammami, §2.4, The Hadith, PDF p. 43"
   },
   {
     "question": "What is the matn of a hadith?",
@@ -36,10 +49,16 @@
       "A month"
     ],
     "answer": "Text of the report",
-    "explanation": "Matn is the report's text.",
+    "explanation": "The matn is the message being reported. The chain identifies the transmitters.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_hadith",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "White Rose eTheses S. Altammami, §2.4, The Hadith, PDF p. 43"
   },
   {
     "question": "What is emphasised by the hadith about actions and intentions?",
@@ -50,10 +69,16 @@
       "Learning is unnecessary"
     ],
     "answer": "Intention matters",
-    "explanation": "The hadith emphasises intention (Sahih al-Bukhari 1).",
+    "explanation": "Two people might do the same thing for different reasons. The hadith draws attention to what each intended.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_hadith",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-2"
+    ],
+    "sourceNote": "Sahih al-Bukhari Hadith 1"
   },
   {
     "question": "What does a well-known hadith teach about wishing good for others?",
@@ -64,9 +89,15 @@
       "Seek only praise"
     ],
     "answer": "Love for others what you love for yourself",
-    "explanation": "This encourages concern for others (Sahih al-Bukhari 13; Sahih Muslim 45).",
+    "explanation": "The report encourages a believer to wish for a brother the same good they wish for themselves.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_hadith",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-3"
+    ],
+    "sourceNote": "Sahih al-Bukhari Hadith 13"
   }
 ]

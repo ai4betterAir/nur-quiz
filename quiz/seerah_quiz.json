@@ -8,13 +8,19 @@
       "10 AH"
     ],
     "answer": "8 AH",
-    "explanation": "The Conquest of Makkah occurred in 8 AH after the Treaty of Hudaybiyyah was broken.",
+    "explanation": "The chapter opens by dating the conquest of Makkah to Ramadan in the eighth year after the Hijrah.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_seerah",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "Winning Hearts & Souls PDF p. 33"
   },
   {
-    "question": "Who was the first person to accept Islam among men?",
+    "question": "In the account that distinguishes free adult men from other early believers, who was the first free adult man to accept Islam?",
     "options": [
       "Umar",
       "Abu Bakr",
@@ -22,13 +28,20 @@
       "Uthman"
     ],
     "answer": "Abu Bakr",
-    "explanation": "Abu Bakr as-Siddiq was the first adult male to accept Islam.",
+    "explanation": "Reports distinguish different groups of early believers. In the view cited here Abu Bakr was the first free adult man to accept Islam.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_seerah",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-2"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Islamweb Early believers, answer 86517"
   },
   {
-    "question": "What was the name of the Prophet's (PBUH) famous she-camel?",
+    "question": "Which of these names belonged to a she-camel the Prophet (PBUH) rode during Hajj?",
     "options": [
       "Al-Qaswa",
       "Duldul",
@@ -36,10 +49,17 @@
       "Lazaz"
     ],
     "answer": "Al-Qaswa",
-    "explanation": "Al-Qaswa was his best-known she-camel. In the Seerah, Duldul was his mule, Ya'fur his donkey and Lazaz one of his horses.",
+    "explanation": "The list of the Prophet’s animals includes al-Qaswa. The pilgrimage account also mentions her by name.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_seerah",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-3",
+      "ref-4"
+    ],
+    "sourceNote": "Miracles & Merits (A5) PDF p. 122 · Winning Hearts & Souls PDF p. 280"
   },
   {
     "question": "Which battle is known as the Battle of the Trench?",
@@ -50,13 +70,19 @@
       "Hunayn"
     ],
     "answer": "Khandaq",
-    "explanation": "Ghazwat al-Khandaq (Battle of the Trench) was in 5 AH.",
+    "explanation": "Khandaq means trench. The account uses both names for the same event.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_seerah",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-5"
+    ],
+    "sourceNote": "Miracles & Merits (A5) PDF p. 310"
   },
   {
-    "question": "Whom did the Prophet (PBUH) appoint as the first commander for the Battle of Mu'tah?",
+    "question": "Who was named first in the Prophet’s appointment of leaders for Mu’tah?",
     "options": [
       "Zayd ibn Harithah",
       "Khalid ibn al-Walid",
@@ -64,13 +90,19 @@
       "Abdullah ibn Rawahah"
     ],
     "answer": "Zayd ibn Harithah",
-    "explanation": "He appointed Zayd ibn Harithah, then Ja'far ibn Abi Talib, then Abdullah ibn Rawahah. All three were martyred, and Khalid ibn al-Walid then took command.",
+    "explanation": "The report names Zayd ibn Harithah first, followed by Jaʿfar and then Abdullah ibn Rawahah.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_seerah",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-6"
+    ],
+    "sourceNote": "Sahih al-Bukhari Hadith 4261"
   },
   {
-    "question": "How many years did the Prophet stay in Makkah after prophethood before Hijrah?",
+    "question": "According to Ibn Abbas, how many years did the Prophet receive revelation in Makkah before the Hijrah?",
     "options": [
       "10",
       "13",
@@ -78,9 +110,15 @@
       "23"
     ],
     "answer": "13",
-    "explanation": "13 years in Makkah, then 10 in Madinah.",
+    "explanation": "Ibn Abbas describes thirteen years of revelation in Makkah before the migration to Madinah.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_seerah",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-7"
+    ],
+    "sourceNote": "Sahih al-Bukhari Hadith 3902"
   }
 ]

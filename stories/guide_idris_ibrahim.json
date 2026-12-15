@@ -1,0 +1,123 @@
+{
+  "id": "guide_idris_ibrahim",
+  "title": "Idris and Ibrahim in the Sources",
+  "subtitle": "How a name or location enters an account",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "idris_ibrahim",
+  "topicGuide": true,
+  "status": "source-linked-draft-v1",
+  "editorialNote": "Topic guide for an existing quiz. Page numbers count from the PDF cover. Reports and interpretations are attributed where they matter. Independent scholarly review is pending.",
+  "summary": "How high is a high station? Who was the ruler who questioned Ibrahim? Sometimes a second text adds detail to the first.",
+  "sections": [
+    {
+      "heading": "A meeting and a challenge",
+      "label": "Reading 1 · Questions 1–2",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The Qur’an describes Idris as raised to a high station. The report of the Prophet’s ascent places their meeting in the fourth heaven. In another story Ibrahim challenged his people to question the idols themselves. They knew that the idols could not speak."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "ref-3",
+        "ref-4"
+      ],
+      "questionCount": 2
+    },
+    {
+      "heading": "A ruler and two sons",
+      "label": "Reading 2 · Questions 3–4",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The Qur’an describes a ruler who disputed with Ibrahim about life and death. Ibn Kathir identifies him as Nimrod. In the account of Ibrahim’s family, both Ismail and Ishaq are remembered as prophets."
+      ],
+      "sourceIds": [
+        "ref-5",
+        "ref-6",
+        "ref-7",
+        "ref-8",
+        "ref-9"
+      ],
+      "questionCount": 2
+    }
+  ],
+  "keyPoints": [
+    "A report about a meeting answers a different question from a description of rank.",
+    "A historical identification can add a name to a story."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "19:56–57",
+      "url": "https://quran.com/19/56-57",
+      "usage": "Question 1 in this guide."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Early Days",
+      "locator": "PDF p. 152",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "usage": "Question 1 in this guide."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "21:58–67",
+      "url": "https://quran.com/21/58-67",
+      "usage": "Question 2 in this guide."
+    },
+    {
+      "id": "ref-4",
+      "kind": "primary",
+      "title": "Early Days",
+      "locator": "PDF pp. 215–217",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "usage": "Question 2 in this guide."
+    },
+    {
+      "id": "ref-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:258",
+      "url": "https://quran.com/2/258",
+      "usage": "Question 3 in this guide."
+    },
+    {
+      "id": "ref-6",
+      "kind": "primary",
+      "title": "Early Days",
+      "locator": "PDF p. 220",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "usage": "Question 3 in this guide."
+    },
+    {
+      "id": "ref-7",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "19:54",
+      "url": "https://quran.com/19/54",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-8",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:112",
+      "url": "https://quran.com/37/112",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-9",
+      "kind": "primary",
+      "title": "Early Days",
+      "locator": "PDF p. 263",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "usage": "Question 4 in this guide."
+    }
+  ]
+}

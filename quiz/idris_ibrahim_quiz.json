@@ -1,34 +1,48 @@
 [
   {
-    "question": "Where was Idris raised according to reports?",
+    "question": "Where did the Prophet Muhammad (PBUH) meet Idris in the account of the ascent cited in Early Days?",
     "options": [
-      "To the fourth heaven (or higher)",
-      "Only on Earth",
-      "To Paradise immediately",
-      "Unknown"
+      "In the fourth heaven",
+      "In the first heaven",
+      "In the second heaven",
+      "In the seventh heaven"
     ],
-    "answer": "To the fourth heaven (or higher)",
-    "explanation": "Allah raised him to a high station.",
+    "answer": "In the fourth heaven",
+    "explanation": "The verse describes a high station. The account of the Prophet’s ascent places his meeting with Idris in the fourth heaven.",
     "learningGroup": "open",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_idris_ibrahim",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1",
+      "ref-2"
+    ],
+    "sourceNote": "Qur’an 19:56–57 · Early Days PDF p. 152"
   },
   {
-    "question": "What argument did Ibrahim use against the idol-worshippers?",
+    "question": "How did Ibrahim challenge the claim that the idols could help their worshippers?",
     "options": [
-      "The biggest idol smashed the others",
-      "Fire cannot burn",
-      "Stars never set",
-      "Kings are weak"
+      "He told the people to ask the idols what happened",
+      "He asked the king to move the sun",
+      "He told the people to count the stars",
+      "He asked for a new building"
     ],
-    "answer": "The biggest idol smashed the others",
-    "explanation": "He broke the idols and left the largest one, then told the people to ask it, showing that idols cannot speak or act (Qur'an 21:58–67).",
+    "answer": "He told the people to ask the idols what happened",
+    "explanation": "Ibrahim challenged his people to ask the idols what had happened. Their admission that the idols could not speak exposed the weakness of their argument.",
     "learningGroup": "young",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_idris_ibrahim",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-3",
+      "ref-4"
+    ],
+    "sourceNote": "Qur’an 21:58–67 · Early Days PDF pp. 215–217"
   },
   {
-    "question": "Who was the king Ibrahim debated about giving life and death?",
+    "question": "What name does Ibn Kathir give the ruler who debated Ibrahim about life and death?",
     "options": [
       "Nimrod",
       "Firawn",
@@ -36,10 +50,18 @@
       "Heraclius"
     ],
     "answer": "Nimrod",
-    "explanation": "Nimrod claimed lordship; Ibrahim asked him to bring the sun from the west.",
+    "explanation": "The Qur’an describes a ruler debating with Ibrahim. The name Nimrod comes from the historical identification in the commentary.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_idris_ibrahim",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-5",
+      "ref-6"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Qur’an 2:258 · Early Days PDF p. 220"
   },
   {
     "question": "Which two sons of Ibrahim became prophets?",
@@ -50,9 +72,17 @@
       "Musa and Harun"
     ],
     "answer": "Ismail and Ishaq",
-    "explanation": "Both lines received prophethood.",
+    "explanation": "Surah Maryam identifies Ismail as a messenger and prophet. Surah as-Saffat describes Ishaq as a prophet.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_idris_ibrahim",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-7",
+      "ref-8",
+      "ref-9"
+    ],
+    "sourceNote": "Qur’an 19:54 · Qur’an 37:112 · Early Days PDF p. 263"
   }
 ]

@@ -1,6 +1,6 @@
 [
   {
-    "question": "What was the first major battle between the Muslims and the Quraysh?",
+    "question": "Which encounter between the Muslims and Quraysh took place in Ramadan of 2 AH?",
     "options": [
       "Badr, 2 AH",
       "Uhud",
@@ -8,13 +8,19 @@
       "Hunain"
     ],
     "answer": "Badr, 2 AH",
-    "explanation": "The Battle of Badr took place on 17 Ramadan, 2 AH. About 313 Muslims faced a much larger army.",
+    "explanation": "The encounter at Badr took place in Ramadan of 2 AH and was an early major encounter with Quraysh.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophet_battles",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "Islamic Relief UK The Battle of Badr, date and setting"
   },
   {
-    "question": "What happened at the Battle of Uhud when the archers left their position on the hill?",
+    "question": "What change in the Muslims’ fortunes at Uhud is recalled in Qur’an 3:152–153?",
     "options": [
       "The Muslims suffered a setback",
       "The Muslims won without any losses",
@@ -22,13 +28,19 @@
       "The battle moved to Makkah"
     ],
     "answer": "The Muslims suffered a setback",
-    "explanation": "In 3 AH, many archers left the hill against the Prophet's (PBUH) instruction. The enemy cavalry attacked from behind and the Muslims suffered heavy losses, including Hamzah (RA).",
+    "explanation": "The verses recall a reversal at Uhud and remind the believers that Allah pardoned them.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophet_battles",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-2"
+    ],
+    "sourceNote": "Qur’an 3:152–153"
   },
   {
-    "question": "Whose idea was it to dig a trench to defend Madinah at the Battle of the Ahzab?",
+    "question": "Which companion is credited in a report cited by Ibn Hisham with the suggestion at the Battle of the Trench?",
     "options": [
       "Salman al-Farisi",
       "Abu Bakr",
@@ -36,10 +48,17 @@
       "Bilal ibn Rabah"
     ],
     "answer": "Salman al-Farisi",
-    "explanation": "In 5 AH, Salman al-Farisi (RA) suggested a trench, a defence known in Persia. The Confederate armies could not cross it and withdrew.",
+    "explanation": "Ibn Hisham relates this attribution to Salman al-Farisi without giving a chain of narrators. Treat it as a reported detail.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophet_battles",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-3"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Islamweb Attribution to Salman, answer 384112"
   },
   {
     "question": "What happened at Hudaybiyah in 6 AH?",
@@ -50,13 +69,20 @@
       "A battle against the Romans"
     ],
     "answer": "A peace treaty was signed with the Quraysh",
-    "explanation": "The Qur'an calls it 'a clear victory' (48:1). The treaty allowed the Muslims to perform Umrah the following year.",
+    "explanation": "The timeline places the treaty in 6 AH. The biography describes the agreement that preceded the conquest of Makkah.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophet_battles",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-4",
+      "ref-5"
+    ],
+    "sourceNote": "Islamweb Al-Madeenah Al-Munawwarah II, years 6–7 · Winning Hearts & Souls PDF pp. 33–34"
   },
   {
-    "question": "In which year did the Muslims conquer the fortresses of Khaybar?",
+    "question": "In the Seerah timeline, in which year after the Hijrah did the events at Khaybar take place?",
     "options": [
       "7 AH",
       "2 AH",
@@ -64,10 +90,16 @@
       "1 AH"
     ],
     "answer": "7 AH",
-    "explanation": "Khaybar, a group of fortified settlements north of Madinah, was conquered in 7 AH.",
+    "explanation": "The timeline places Khaybar in the seventh year after the Hijrah, after the treaty of Hudaybiyah.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophet_battles",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-4"
+    ],
+    "sourceNote": "Islamweb Al-Madeenah Al-Munawwarah II, years 6–7"
   },
   {
     "question": "How did the Prophet (PBUH) treat the people of Makkah after the conquest?",
@@ -78,13 +110,19 @@
       "He made them all leave Makkah"
     ],
     "answer": "He granted a general amnesty",
-    "explanation": "The conquest in 8 AH was almost bloodless. He removed the idols from the Kaaba and forgave his former enemies, with only a few exceptions.",
+    "explanation": "The account describes forgiveness for the people of Makkah in general and also mentions exceptions.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophet_battles",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-6"
+    ],
+    "sourceNote": "Winning Hearts & Souls PDF pp. 48, 52"
   },
   {
-    "question": "Which battle came soon after the Conquest of Makkah?",
+    "question": "Which events does Winning Hearts & Souls place soon after the conquest of Makkah?",
     "options": [
       "Hunain, followed by the siege of Ta'if",
       "Badr",
@@ -92,13 +130,19 @@
       "Yamamah"
     ],
     "answer": "Hunain, followed by the siege of Ta'if",
-    "explanation": "At Hunain the Muslims faced the Hawazin tribe. Some fled at first, then the army regrouped and won (Qur'an 9:25–26). The siege of Ta'if followed.",
+    "explanation": "The account puts Hunain after the conquest of Makkah and then describes the events at Ta’if.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophet_battles",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-7"
+    ],
+    "sourceNote": "Winning Hearts & Souls PDF pp. 70–71, 94"
   },
   {
-    "question": "What was the expedition to Tabuk in 9 AH?",
+    "question": "What does the Seerah account describe at Tabuk in 9 AH?",
     "options": [
       "A march against a Byzantine threat, with no battle fought",
       "A battle inside Madinah",
@@ -106,13 +150,21 @@
       "A sea voyage"
     ],
     "answer": "A march against a Byzantine threat, with no battle fought",
-    "explanation": "The army marched to Tabuk in the hard summer of 9 AH. No battle took place, and the hypocrites who stayed behind were exposed (Surah at-Tawbah).",
+    "explanation": "The account dates Tabuk to 9 AH. The expedition concerned a possible Byzantine threat and ended without a battle there.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophet_battles",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-8",
+      "ref-9"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Winning Hearts & Souls PDF pp. 117, 119 · Yaqeen Institute Juz’ 10 with Tesneem Alkiek, transcript at 10:00"
   },
   {
-    "question": "Which of these was a sariyyah, an expedition the Prophet (PBUH) sent but did not lead himself?",
+    "question": "Which of these expeditions did the Prophet (PBUH) send under appointed leaders while he remained behind?",
     "options": [
       "Mu'tah",
       "Badr",
@@ -120,9 +172,16 @@
       "Khandaq"
     ],
     "answer": "Mu'tah",
-    "explanation": "A ghazwah is an expedition the Prophet (PBUH) led himself, such as Badr, Uhud and Khandaq. For Mu'tah he sent an army under Zayd ibn Harithah, Ja'far ibn Abi Talib and Abdullah ibn Rawahah.",
+    "explanation": "Zayd was appointed to lead at Mu’tah. The Prophet described the events to people away from the scene.",
     "learningGroup": "senior",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophet_battles",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-10",
+      "ref-11"
+    ],
+    "sourceNote": "Sahih al-Bukhari Hadith 4261 · Sahih al-Bukhari Hadith 4262"
   }
 ]

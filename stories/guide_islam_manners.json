@@ -1,0 +1,96 @@
+{
+  "id": "guide_islam_manners",
+  "title": "Peace at the Door",
+  "subtitle": "Putting a greeting, a kind word and a trust into practice",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "islam_manners",
+  "topicGuide": true,
+  "status": "source-linked-draft-v1",
+  "editorialNote": "Topic guide for an existing quiz. Page numbers count from the PDF cover. Reports and interpretations are attributed where they matter. Independent scholarly review is pending.",
+  "summary": "Imagine arriving home with a book a friend lent you. Someone greets you at the door. Later a classmate asks you to join in a joke at another child’s expense. What would good manners sound like?",
+  "sections": [
+    {
+      "heading": "Choosing words",
+      "label": "Reading 1 · Questions 1–3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Assalamu alaikum is a wish of peace. The Qur’an calls for kindness to parents, even in the small words spoken to them. It also encourages speaking well to people. A gentle answer at the door is one way to practise these teachings."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "ref-3"
+      ],
+      "questionCount": 3
+    },
+    {
+      "heading": "Returning what belongs to someone",
+      "label": "Reading 2 · Questions 4–5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "An amanah is a trust. The borrowed book is one example. Keep it safe and return it as promised. When classmates make fun of someone, you can choose to leave the joke alone and call the person by a name they like."
+      ],
+      "sourceIds": [
+        "ref-4",
+        "ref-5",
+        "ref-6"
+      ],
+      "questionCount": 2
+    }
+  ],
+  "keyPoints": [
+    "A greeting can offer peace.",
+    "Care for other people’s belongings and dignity."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "Hadith 6227",
+      "url": "https://sunnah.com/bukhari:6227",
+      "usage": "Question 1 in this guide."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:23–24",
+      "url": "https://quran.com/17/23-24",
+      "usage": "Question 2 in this guide."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:83",
+      "url": "https://quran.com/2/83",
+      "usage": "Question 3 in this guide."
+    },
+    {
+      "id": "ref-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:58",
+      "url": "https://quran.com/4/58",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-5",
+      "kind": "primary",
+      "title": "The Sublime Beauty of the Prophet",
+      "locator": "PDF p. 266",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-6",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:11",
+      "url": "https://quran.com/49/11",
+      "usage": "Question 5 in this guide."
+    }
+  ]
+}

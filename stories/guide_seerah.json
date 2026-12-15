@@ -1,0 +1,105 @@
+{
+  "id": "guide_seerah",
+  "title": "A Timeline of the Seerah",
+  "subtitle": "Putting people and events in their setting",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "seerah",
+  "topicGuide": true,
+  "status": "source-linked-draft-v1",
+  "editorialNote": "Topic guide for an existing quiz. Page numbers count from the PDF cover. Reports and interpretations are attributed where they matter. Independent scholarly review is pending.",
+  "summary": "Place the Hijrah in the centre of a timeline. On one side are years of revelation in Makkah. On the other are events the sources date in years after the migration.",
+  "sections": [
+    {
+      "heading": "Names beside the dates",
+      "label": "Reading 1 · Questions 1–3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The account places the conquest of Makkah in Ramadan, 8 AH. Looking back to the earliest believers, some writers name Abu Bakr first among free adult men. The category matters because accounts also discuss women and younger believers. A later pilgrimage account even names the Prophet’s she-camel, al-Qaswa."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "ref-3",
+        "ref-4"
+      ],
+      "questionCount": 3
+    },
+    {
+      "heading": "Reading two kinds of clues",
+      "label": "Reading 2 · Questions 4–6",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Khandaq is the Arabic word behind the name Battle of the Trench. A report about Mu’tah names Zayd ibn Harithah first among those appointed to lead. Ibn Abbas gives a different kind of clue when he counts thirteen years of revelation in Makkah before the Hijrah."
+      ],
+      "sourceIds": [
+        "ref-5",
+        "ref-6",
+        "ref-7"
+      ],
+      "questionCount": 3
+    }
+  ],
+  "keyPoints": [
+    "Look for the starting event when counting years.",
+    "Read the group being described before interpreting a claim about who came first."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Winning Hearts & Souls",
+      "locator": "PDF p. 33",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "usage": "Question 1 in this guide."
+    },
+    {
+      "id": "ref-2",
+      "kind": "reference",
+      "title": "Islamweb",
+      "locator": "Early believers, answer 86517",
+      "url": "https://www.islamweb.net/en/fatwa/86517/abu-bakr-was-the-first-free-man-to-believe-in-prophet-sallallaahu-alayhi-wa-sallam",
+      "usage": "Question 2 in this guide."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Miracles & Merits (A5)",
+      "locator": "PDF p. 122",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "usage": "Question 3 in this guide."
+    },
+    {
+      "id": "ref-4",
+      "kind": "primary",
+      "title": "Winning Hearts & Souls",
+      "locator": "PDF p. 280",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "usage": "Question 3 in this guide."
+    },
+    {
+      "id": "ref-5",
+      "kind": "primary",
+      "title": "Miracles & Merits (A5)",
+      "locator": "PDF p. 310",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-6",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "Hadith 4261",
+      "url": "https://sunnah.com/bukhari:4261",
+      "usage": "Question 5 in this guide."
+    },
+    {
+      "id": "ref-7",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "Hadith 3902",
+      "url": "https://sunnah.com/bukhari:3902",
+      "usage": "Question 6 in this guide."
+    }
+  ]
+}

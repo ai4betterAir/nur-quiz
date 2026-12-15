@@ -1,0 +1,96 @@
+{
+  "id": "guide_islam_fiqh",
+  "title": "Words Used in Worship",
+  "subtitle": "Understanding fiqh, permission and preparation for prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "islam_fiqh",
+  "topicGuide": true,
+  "status": "source-linked-draft-v1",
+  "editorialNote": "Topic guide for an existing quiz. Page numbers count from the PDF cover. Reports and interpretations are attributed where they matter. Independent scholarly review is pending.",
+  "summary": "A student hears the words wudu and tayammum in a lesson about prayer. To understand them, it helps to start with the kind of question being asked.",
+  "sections": [
+    {
+      "heading": "What is allowed?",
+      "label": "Reading 1 · Questions 1–3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Fiqh is the study of practical Islamic rulings. Halal describes what is permissible. Haram describes what is forbidden. Learning these words helps us understand what a book is discussing before we look at the details."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "ref-3"
+      ],
+      "questionCount": 3
+    },
+    {
+      "heading": "Preparing for prayer",
+      "label": "Reading 2 · Questions 4–5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Wudu is ritual washing. In the verse on preparation for prayer, washing and wiping are mentioned. The same verse describes tayammum, a form of purification using clean earth in specified circumstances, including when water is unavailable."
+      ],
+      "sourceIds": [
+        "ref-4",
+        "ref-5",
+        "ref-6"
+      ],
+      "questionCount": 2
+    }
+  ],
+  "keyPoints": [
+    "Halal and haram describe rulings.",
+    "Wudu and tayammum name forms of purification."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Miracles & Merits (A5)",
+      "locator": "PDF pp. 110, 125",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "usage": "Question 1 in this guide."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Miracles & Merits (A5)",
+      "locator": "PDF p. 404",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "usage": "Question 2 in this guide."
+    },
+    {
+      "id": "ref-3",
+      "kind": "reference",
+      "title": "Cambridge Dictionary",
+      "locator": "Entry for haram",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/haram",
+      "usage": "Question 3 in this guide."
+    },
+    {
+      "id": "ref-4",
+      "kind": "primary",
+      "title": "Discourses on Islamic Way of Life, vol. I",
+      "locator": "PDF p. 83",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:6",
+      "url": "https://quran.com/5/6",
+      "usage": "Questions 4, 5 in this guide."
+    },
+    {
+      "id": "ref-6",
+      "kind": "primary",
+      "title": "Miracles & Merits (A5)",
+      "locator": "PDF p. 289",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "usage": "Question 5 in this guide."
+    }
+  ]
+}

@@ -4148,5 +4148,203 @@
     "quizBank": "atlas_measures",
     "questionCount": 5,
     "status": "draft"
+  },
+  {
+    "id": "guide_islam_quran",
+    "title": "Finding Your Way Around the Qur’an",
+    "subtitle": "A contents page and a child’s dream",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "islam_quran",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 5
+  },
+  {
+    "id": "guide_islam_hadith",
+    "title": "Who Passed On the Message?",
+    "subtitle": "Learning the parts of a hadith",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "islam_hadith",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 5
+  },
+  {
+    "id": "guide_last_prophet_muhammad",
+    "title": "From Makkah to Madinah",
+    "subtitle": "People and places from the Prophet’s life",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "last_prophet_muhammad",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 13
+  },
+  {
+    "id": "guide_seerah",
+    "title": "A Timeline of the Seerah",
+    "subtitle": "Putting people and events in their setting",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "seerah",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 6
+  },
+  {
+    "id": "guide_prophet_battles",
+    "title": "Loss, Agreements and Reconciliation",
+    "subtitle": "Events remembered in the Madinan years",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "prophet_battles",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 9
+  },
+  {
+    "id": "guide_islam_fiqh",
+    "title": "Words Used in Worship",
+    "subtitle": "Understanding fiqh, permission and preparation for prayer",
+    "subjectId": "islamic-history",
+    "topicId": "islam_fiqh",
+    "quizBank": "islam_fiqh",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 5
+  },
+  {
+    "id": "guide_companions",
+    "title": "Names the Companions Carried",
+    "subtitle": "A title, a responsibility and a memory",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "quizBank": "companions",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 5
+  },
+  {
+    "id": "guide_ummahat_al_muminin",
+    "title": "Women in the Prophet’s Household",
+    "subtitle": "Names, family ties and the advice of Umm Salamah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "quizBank": "ummahat_al_muminin",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 12
+  },
+  {
+    "id": "guide_islamic_history",
+    "title": "A Letter and a Promise to Return",
+    "subtitle": "How historical records mark time",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "quizBank": "islamic_history",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 4
+  },
+  {
+    "id": "guide_prophets",
+    "title": "What the Prophets Were Given",
+    "subtitle": "Knowledge, family service and patience",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "prophets",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 8
+  },
+  {
+    "id": "guide_iblis_rebellion",
+    "title": "The Refusal of Iblis",
+    "subtitle": "A command, a request and a warning",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "iblis_rebellion",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 5
+  },
+  {
+    "id": "guide_early_days_prophets",
+    "title": "Reading Early Days with Care",
+    "subtitle": "Nine short readings from creation to Yunus",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "early_days_prophets",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 63
+  },
+  {
+    "id": "guide_idris_ibrahim",
+    "title": "Idris and Ibrahim in the Sources",
+    "subtitle": "How a name or location enters an account",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "idris_ibrahim",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 4
+  },
+  {
+    "id": "guide_ishaq_yaqub_yusuf",
+    "title": "From Yusuf’s Dream to the Storehouses",
+    "subtitle": "Following the clues in a family story",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "ishaq_yaqub_yusuf",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 16
+  },
+  {
+    "id": "guide_musa",
+    "title": "Musa and the People at the Water",
+    "subtitle": "Signs in Egypt, at the sea and in the wilderness",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "musa",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 6
+  },
+  {
+    "id": "guide_ilyas_kifl_yusha_samuel_dawud_sulaiman",
+    "title": "From Ilyas to Sulaiman",
+    "subtitle": "Names, leadership and knowledge",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "ilyas_kifl_yusha_samuel_dawud_sulaiman",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 10
+  },
+  {
+    "id": "guide_islam_worship",
+    "title": "A Day, a Month and a Pilgrimage",
+    "subtitle": "Time and direction in worship",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "quizBank": "islam_worship",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 5
+  },
+  {
+    "id": "guide_islam_manners",
+    "title": "Peace at the Door",
+    "subtitle": "Putting a greeting, a kind word and a trust into practice",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "islam_manners",
+    "topicGuide": true,
+    "status": "source-linked-draft-v1",
+    "questionCount": 5
   }
 ]

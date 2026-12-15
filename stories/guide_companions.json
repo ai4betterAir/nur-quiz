@@ -1,0 +1,78 @@
+{
+  "id": "guide_companions",
+  "title": "Names the Companions Carried",
+  "subtitle": "A title, a responsibility and a memory",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "companions",
+  "topicGuide": true,
+  "status": "source-linked-draft-v1",
+  "editorialNote": "Topic guide for an existing quiz. Page numbers count from the PDF cover. Reports and interpretations are attributed where they matter. Independent scholarly review is pending.",
+  "summary": "A short title can point to a person. A task someone carried out can tell us much more about the trust placed in them.",
+  "sections": [
+    {
+      "heading": "Names and titles",
+      "label": "Reading 1 · Questions 1–3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "An account pairs Abu Bakr with the title as-Siddiq and Umar ibn al-Khattab with al-Farooq. A biography of Sumayyah bint Khayyat remembers her as the first martyr in Islam. Each of these clues connects a familiar description with a person."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2"
+      ],
+      "questionCount": 3
+    },
+    {
+      "heading": "Collecting and remembering",
+      "label": "Reading 2 · Questions 4–5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Zayd ibn Thabit described the responsibility Abu Bakr gave him to gather the Qur’anic text. He looked for written material and consulted those who had memorised it. In another account Khabbab remembered Musʿab ibn Umayr through a single striped cloak left after his death at Uhud."
+      ],
+      "sourceIds": [
+        "ref-3",
+        "ref-4"
+      ],
+      "questionCount": 2
+    }
+  ],
+  "keyPoints": [
+    "Titles help identify people across accounts.",
+    "A task or an object can preserve a personal memory."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Winning Hearts & Souls",
+      "locator": "PDF p. 200",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "usage": "Questions 1, 2 in this guide."
+    },
+    {
+      "id": "ref-2",
+      "kind": "reference",
+      "title": "Yaqeen Institute",
+      "locator": "Sumayyah, The First Martyr",
+      "url": "https://yaqeeninstitute.org/watch/series/the-firsts/sumayyah-the-first-martyr",
+      "usage": "Question 3 in this guide."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "Hadith 4986",
+      "url": "https://sunnah.com/bukhari:4986",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-4",
+      "kind": "reference",
+      "title": "Islamweb",
+      "locator": "Among the Martyrs of Uhud II, section B",
+      "url": "https://www.islamweb.net/en/article/157820/among-the-martyrs-of-uhud-ii",
+      "usage": "Question 5 in this guide."
+    }
+  ]
+}

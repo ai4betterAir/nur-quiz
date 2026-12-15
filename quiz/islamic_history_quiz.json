@@ -1,6 +1,6 @@
 [
   {
-    "question": "Who was the king of Persia to whom the Prophet صلى الله عليه وسلم sent a letter?",
+    "question": "What royal title does Winning Hearts & Souls use for the Persian ruler who received the Prophet’s letter?",
     "options": [
       "Kisra",
       "Heraclius",
@@ -8,13 +8,19 @@
       "Muqawqis"
     ],
     "answer": "Kisra",
-    "explanation": "The Prophet sent a letter inviting Kisra (Chosroes) of Persia to Islam.",
+    "explanation": "The chapter on the letter to Persia uses Kisra, a royal title rendered as Chosroes.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islamic_history",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "Winning Hearts & Souls PDF p. 27"
   },
   {
-    "question": "In which battle did the Muslims first face the Quraysh after Hijrah?",
+    "question": "Which of these encounters with Quraysh came earliest after the Hijrah?",
     "options": [
       "Badr",
       "Uhud",
@@ -22,13 +28,19 @@
       "Hunayn"
     ],
     "answer": "Badr",
-    "explanation": "Battle of Badr in 2 AH was the first major battle.",
+    "explanation": "The battle of Badr took place in Ramadan, 2 AH. The date distinguishes it from the other events listed.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islamic_history",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-2"
+    ],
+    "sourceNote": "Islamic Relief UK The Battle of Badr, date and setting"
   },
   {
-    "question": "Which two great commanders accepted Islam a few months before the Conquest of Makkah?",
+    "question": "Which two men travelled with Uthman ibn Talhah to accept Islam in Madinah before the conquest of Makkah?",
     "options": [
       "Khalid ibn al-Walid and Amr ibn al-As",
       "Abu Sufyan and Ikrimah",
@@ -36,10 +48,17 @@
       "Heraclius and Kisra"
     ],
     "answer": "Khalid ibn al-Walid and Amr ibn al-As",
-    "explanation": "Khalid ibn al-Walid and Amr ibn al-As (RA) came to Madinah and accepted Islam in 8 AH, before the conquest. Abu Sufyan accepted Islam at the time of the conquest.",
+    "explanation": "Khalid’s account describes meeting Amr and going on to Madinah. The account places their arrival in Safar of 8 AH, before the conquest in Ramadan.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islamic_history",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-3",
+      "ref-4"
+    ],
+    "sourceNote": "Arab News How Khalid Ibn Al-Waleed Embraced Islam, closing paragraphs · Winning Hearts & Souls PDF p. 33"
   },
   {
     "question": "What was the name of the treaty that allowed Muslims to perform Umrah the following year?",
@@ -50,9 +69,16 @@
       "None"
     ],
     "answer": "Treaty of Hudaybiyyah",
-    "explanation": "Hudaybiyyah treaty in 6 AH led to Umrah in 7 AH.",
+    "explanation": "The agreement postponed the visit that year and allowed the Muslims to return for Umrah the following year.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islamic_history",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-5",
+      "ref-6"
+    ],
+    "sourceNote": "Islamweb Treaty of Hudaybiyah, terms 6–7 · Islamweb Al-Madeenah Al-Munawwarah II, years 6–7"
   }
 ]

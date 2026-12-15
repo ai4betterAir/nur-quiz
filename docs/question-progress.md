@@ -2,7 +2,7 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **2,404 questions**, including 2,218 linked to 415 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. That makes 1,947 additions in 383 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 2,534 active questions across the site.
+Islamic Studies now has **2,404 questions**, all linked to 433 readings. The 415 earlier stories have 2,218 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. That makes 1,947 additions in 383 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 2,534 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -24,13 +24,15 @@ Islamic Studies now has **2,404 questions**, including 2,218 linked to 415 stori
 
 [Read the new Atlas lessons](https://ai4betterair.github.io/nur-quiz/atlas.html?view=new#contents) · [Review the ten sections and page references](atlas-plan.md)
 
+[Explore 18 topic guides](https://ai4betterair.github.io/nur-quiz/study-guides.html) · [Check the evidence and revisions for the 186 original standalone questions](standalone-sources.md)
+
 ## Coverage by book
 
 The archive has 11 Islamic PDFs covering 10 works. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
-| Early Days | 32 | 157 | The collection combines 25 original lessons (203 questions), four earlier additions (17) and 28 new lessons (140). The separate 63-question bank still needs passage mapping. [Review the inventory](early-days-plan.md). |
+| Early Days | 32 | 157 | The collection combines 25 original lessons (203 questions), four earlier additions (17) and 28 new lessons (140). The separate 63-question bank now has a [nine-part guide](https://ai4betterair.github.io/nur-quiz/story.html?id=guide_early_days_prophets). [Review the inventory](early-days-plan.md). |
 | Life and Times of the Messengers (A4) | 77 | 385 | The book page combines six original quizzes (60 questions), 41 earlier additions (205) and 36 new lessons (180), giving 83 lessons and 445 questions. Further study could cover other historical reports and poems. [Source inventory](messengers-plan.md). |
 | The Life of the Prophet Muḥammad, volume II | 38 | 189 | Two earlier quizzes and 36 new readings from Abyssinia to the close of 2 AH. Further selections could cover the poems and individual biographies. [Source inventory](seerah-plan.md). |
 | Discourses on Islamic Way of Life, volume I | 35 | 172 | All eight talks are represented, with four new readings per talk and three earlier quizzes. The lessons select examples and leave detailed legal arguments for further study. [Source inventory](discourses-plan.md). |
@@ -61,7 +63,7 @@ The two *Miracles & Merits* files have different page layouts. All 38 lessons ci
 ## Review still needed
 
 - Review the draft stories, narrations and distractors with a qualified Islamic Studies reviewer. A reference records the basis for a question. It does not certify the grading of a narration.
-- Trace the 186 original standalone questions to their exact source passages where possible. The legacy answers were preserved, including reports whose authenticity needs checking.
+- Check the [priority review queue](standalone-sources.md#independent-review-queue) for attributed reports and questions with competing accounts. The new references establish support for the current wording, not the historical origin of the questions.
 - Check paraphrases and age recommendations during classroom review. Automated checks find duplicate wording and broken answer keys but cannot resolve differences of interpretation.
 
 ## New questions in order of addition

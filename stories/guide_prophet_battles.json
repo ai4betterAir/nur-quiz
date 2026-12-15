@@ -1,0 +1,141 @@
+{
+  "id": "guide_prophet_battles",
+  "title": "Loss, Agreements and Reconciliation",
+  "subtitle": "Events remembered in the Madinan years",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "prophet_battles",
+  "topicGuide": true,
+  "status": "source-linked-draft-v1",
+  "editorialNote": "Topic guide for an existing quiz. Page numbers count from the PDF cover. Reports and interpretations are attributed where they matter. Independent scholarly review is pending.",
+  "summary": "A timeline can record a difficult day, a promise made for the next year and a decision to forgive. Each calls for a different question.",
+  "sections": [
+    {
+      "heading": "Remembering the sequence",
+      "label": "Reading 1 · Questions 1–5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Badr took place in Ramadan, 2 AH. At Uhud the community experienced a setback. The Qur’an recalls both the difficulty and Allah’s pardon. One account of the Trench credits Salman al-Farisi with a suggestion, though the chain for that attribution is incomplete. The treaty at Hudaybiyah came in 6 AH and Khaybar in 7 AH."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "ref-3",
+        "ref-4",
+        "ref-5"
+      ],
+      "questionCount": 5
+    },
+    {
+      "heading": "After Makkah",
+      "label": "Reading 2 · Questions 6–9",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The account of the conquest of Makkah in 8 AH describes a broad amnesty with exceptions. Hunain and Ta’if followed. The expedition to Tabuk in 9 AH ended without a battle there. At Mu’tah, the reports distinguish the people who travelled from the Prophet, who appointed leaders and later told his companions what had happened."
+      ],
+      "sourceIds": [
+        "ref-6",
+        "ref-7",
+        "ref-8",
+        "ref-9",
+        "ref-10",
+        "ref-11"
+      ],
+      "questionCount": 4
+    }
+  ],
+  "keyPoints": [
+    "The terms of a treaty and its later consequences can fall in different years.",
+    "A historical attribution may need a qualification."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "reference",
+      "title": "Islamic Relief UK",
+      "locator": "The Battle of Badr, date and setting",
+      "url": "https://www.islamic-relief.org.uk/giving/islamic-giving/ramadan/battle-of-badr/",
+      "usage": "Question 1 in this guide."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:152–153",
+      "url": "https://quran.com/3/152-153",
+      "usage": "Question 2 in this guide."
+    },
+    {
+      "id": "ref-3",
+      "kind": "reference",
+      "title": "Islamweb",
+      "locator": "Attribution to Salman, answer 384112",
+      "url": "https://islamweb.net/en/fatwa/384112/Salman-Al-Farisis-Advise-to-Dig-the-Trench",
+      "usage": "Question 3 in this guide."
+    },
+    {
+      "id": "ref-4",
+      "kind": "reference",
+      "title": "Islamweb",
+      "locator": "Al-Madeenah Al-Munawwarah II, years 6–7",
+      "url": "https://islamweb.net/en/article/141973/al-madeenah-al-munawwarah-ii",
+      "usage": "Questions 4, 5 in this guide."
+    },
+    {
+      "id": "ref-5",
+      "kind": "primary",
+      "title": "Winning Hearts & Souls",
+      "locator": "PDF pp. 33–34",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-6",
+      "kind": "primary",
+      "title": "Winning Hearts & Souls",
+      "locator": "PDF pp. 48, 52",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "usage": "Question 6 in this guide."
+    },
+    {
+      "id": "ref-7",
+      "kind": "primary",
+      "title": "Winning Hearts & Souls",
+      "locator": "PDF pp. 70–71, 94",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "usage": "Question 7 in this guide."
+    },
+    {
+      "id": "ref-8",
+      "kind": "primary",
+      "title": "Winning Hearts & Souls",
+      "locator": "PDF pp. 117, 119",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "usage": "Question 8 in this guide."
+    },
+    {
+      "id": "ref-9",
+      "kind": "reference",
+      "title": "Yaqeen Institute",
+      "locator": "Juz’ 10 with Tesneem Alkiek, transcript at 10:00",
+      "url": "https://legacy-api.yaqeeninstitute.org/watch/series/quran-30-for-30/juz-10-with-tesneem-alkiek",
+      "usage": "Question 8 in this guide."
+    },
+    {
+      "id": "ref-10",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "Hadith 4261",
+      "url": "https://sunnah.com/bukhari:4261",
+      "usage": "Question 9 in this guide."
+    },
+    {
+      "id": "ref-11",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "Hadith 4262",
+      "url": "https://sunnah.com/bukhari:4262",
+      "usage": "Question 9 in this guide."
+    }
+  ]
+}

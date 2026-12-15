@@ -1,0 +1,96 @@
+{
+  "id": "guide_iblis_rebellion",
+  "title": "The Refusal of Iblis",
+  "subtitle": "A command, a request and a warning",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "iblis_rebellion",
+  "topicGuide": true,
+  "status": "source-linked-draft-v1",
+  "editorialNote": "Topic guide for an existing quiz. Page numbers count from the PDF cover. Reports and interpretations are attributed where they matter. Independent scholarly review is pending.",
+  "summary": "The passages about Iblis include different speakers. Notice the difference between what Iblis asked for and what Allah granted.",
+  "sections": [
+    {
+      "heading": "What a verse says and what a report adds",
+      "label": "Reading 1 · Questions 1–2",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Surah al-Kahf identifies Iblis as one of the jinn. Early Days also records two names, Azazeel and al-Harith, in reports attributed to Ibn Abbas. Those names come from the reports."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2"
+      ],
+      "questionCount": 2
+    },
+    {
+      "heading": "A request for time",
+      "label": "Reading 2 · Questions 3–5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Iblis asked to be given time until the resurrection. The answer refers to an appointed time. Iblis then swore by Allah’s might that he would try to mislead people, except Allah’s devoted servants. Another passage names the front, back, right and left."
+      ],
+      "sourceIds": [
+        "ref-3",
+        "ref-4",
+        "ref-5",
+        "ref-6"
+      ],
+      "questionCount": 3
+    }
+  ],
+  "keyPoints": [
+    "Trace each statement back to its speaker.",
+    "An added name in commentary needs its own attribution."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:50",
+      "url": "https://quran.com/18/50",
+      "usage": "Question 1 in this guide."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Early Days",
+      "locator": "PDF p. 128",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "usage": "Questions 1, 2 in this guide."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "38:79–81",
+      "url": "https://quran.com/38/79-81",
+      "usage": "Question 3 in this guide."
+    },
+    {
+      "id": "ref-4",
+      "kind": "primary",
+      "title": "Early Days",
+      "locator": "PDF p. 129",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "usage": "Questions 3, 4, 5 in this guide."
+    },
+    {
+      "id": "ref-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "38:82–83",
+      "url": "https://quran.com/38/82-83",
+      "usage": "Question 4 in this guide."
+    },
+    {
+      "id": "ref-6",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:16–17",
+      "url": "https://quran.com/7/16-17",
+      "usage": "Question 5 in this guide."
+    }
+  ]
+}

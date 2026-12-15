@@ -40,6 +40,9 @@ for (const story of stories) {
   for (const key of ["title", "subtitle", "subjectId", "topicId", "quizBank"]) {
     if (story[key] !== source[key]) throw new Error(story.id + " has a mismatched " + key);
   }
+  if (Boolean(story.topicGuide) !== Boolean(source.topicGuide)) {
+    throw new Error("Mismatched guide type for " + story.id);
+  }
   story.questionCount = questions.length;
 }
 
@@ -118,6 +121,10 @@ const collections = [
     id: "atlas", title: "Atlas of the Islamic Conquests", page: "atlas.html",
     source: "562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
     first: "atlas_contents", parts: 10, bookends: false, newPrefix: "atlas_"
+  },
+  {
+    id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
+    first: "guide_islam_quran", parts: 8, topicGuides: true
   }
 ];
 const byId = new Map(stories.map(s => [s.id, s]));
@@ -125,14 +132,16 @@ const bookStats = new Map();
 // Keep the original URL for a lesson's first collection. A later collection
 // needs its own return path when it uses the same story and question bank.
 const defaultBooks = new Map();
-const readingBooks = collections.map(({ id, title, page, source, first, parts, bookends, newPrefix }) => {
+const readingBooks = collections.map(({ id, title, page, source, first, parts, bookends, newPrefix, topicGuides }) => {
   const file = "stories/" + id + "-book.json";
   const chapters = readJSON(file);
   const order = chapters.flatMap(chapter => chapter.lessons);
-  // Parallel editions must each match the same reading order.
-  const editions = Array.isArray(source) ? source : [source];
+  // Topic guides combine sources without becoming new chapters of each cited book.
+  // Keep the completeness check for every edition of a book and for all guides.
+  const editions = topicGuides ? ["topic guides"] : Array.isArray(source) ? source : [source];
   for (const edition of editions) {
-    const cited = stories.filter(s => sourceFiles.get(s.id).includes(edition));
+    const cited = stories.filter(s => topicGuides ? s.topicGuide :
+      !s.topicGuide && sourceFiles.get(s.id).includes(edition));
     if (order.length !== cited.length || cited.some(s => !order.includes(s.id))) {
       throw new Error("Check source coverage for " + edition + " in " + file);
     }
@@ -144,7 +153,9 @@ const readingBooks = collections.map(({ id, title, page, source, first, parts, b
   for (const key of order) if (!defaultBooks.has(key)) defaultBooks.set(key, id);
   const storyLink = key => "story.html?id=" + key + (defaultBooks.get(key) === id ? "" : "&amp;book=" + id);
   const count = order.reduce((sum, key) => sum + byId.get(key).questionCount, 0);
-  const stats = (bookends ? (parts - 2) + " chapters" : parts + " sections") +
+  const stats = topicGuides
+    ? parts + " topics · " + order.length + " guides · " + count + " questions"
+    : (bookends ? (parts - 2) + " chapters" : parts + " sections") +
     " · " + order.length + " lessons · " + count + " questions";
   bookStats.set(page, stats);
   const contents = chapters.map((chapter, index) => {
@@ -174,7 +185,7 @@ const readingBooks = collections.map(({ id, title, page, source, first, parts, b
 });
 function withBookStats(html) {
   const seen = new Set();
-  const result = html.replace(/<a class="book-feature" href="([^"]+)">[\s\S]*?<\/a>/g, (card, page) => {
+  const result = html.replace(/<a class="(?:book-feature|guide-feature)" href="([^"]+)">[\s\S]*?<\/a>/g, (card, page) => {
     if (!bookStats.has(page) || seen.has(page) || !card.includes('<span class="book-stats">')) {
       throw new Error("Invalid book link or count for " + page);
     }

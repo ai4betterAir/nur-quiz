@@ -7,6 +7,32 @@ const errors=[];
 const index=read("stories/index.json");
 if(!Array.isArray(index)||!index.length)errors.push("stories/index.json must list at least one story");
 const ids=new Set();
+function checkGuide(story, questions, file) {
+  const sources = new Map(story.sources.map(source => [source.id, source]));
+  if (sources.size !== story.sources.length) errors.push(file + ": duplicate reference id");
+  for (const source of sources.values()) {
+    if (!source.title || !source.locator || !(source.file || source.url?.startsWith("https://"))) {
+      errors.push(file + ": incomplete reference " + source.id);
+    }
+  }
+  for (const [i, part] of story.sections.entries()) {
+    const set = questions.filter(q => q.guideSection === i + 1);
+    if (set.length !== part.questionCount || !set.length || set.length > 10) {
+      errors.push(file + ": invalid practice count for reading " + (i + 1));
+    }
+  }
+  for (const [i, q] of questions.entries()) {
+    const section = story.sections[q.guideSection - 1];
+    const refs = (q.sourceIds || []).map(id => sources.get(id));
+    if (!Number.isInteger(q.guideSection) || !section ||
+        !refs.every(ref => ref && section.sourceIds.includes(ref.id))) {
+      errors.push(file + ": missing reading or reference for question " + (i + 1));
+      continue;
+    }
+    const note = refs.map(ref => ref.title + " " + ref.locator).join(" · ");
+    if (q.sourceNote !== note) errors.push(file + ": citation mismatch for question " + (i + 1));
+  }
+}
 for(const entry of index){
   if(!entry.id||ids.has(entry.id))errors.push(`duplicate or missing story id: ${entry.id||"(missing)"}`);
   ids.add(entry.id);
@@ -21,6 +47,7 @@ for(const entry of index){
   if(!Array.isArray(story.sources)||!story.sources.some(source=>source.kind==="primary"))errors.push(`${storyFile}: no primary source`);
   for(const section of story.sections||[])for(const sourceId of section.sourceIds||[])if(!sourceIds.has(sourceId))errors.push(`${storyFile}: section references unknown source ${sourceId}`);
   if(!Array.isArray(questions)||questions.length!==entry.questionCount)errors.push(`${bankFile}: expected ${entry.questionCount} questions, found ${questions.length}`);
+  if (story.topicGuide) checkGuide(story, questions, bankFile);
   for(const [number,question] of questions.entries()){
     if(question.storyId!==entry.id)errors.push(`${bankFile}[${number}]: storyId does not match`);
     if(!Array.isArray(question.sourceIds)||!question.sourceIds.length)errors.push(`${bankFile}[${number}]: missing sourceIds`);

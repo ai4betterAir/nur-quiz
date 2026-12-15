@@ -8,13 +8,19 @@
       "Rifqa"
     ],
     "answer": "Sarah",
-    "explanation": "Angels gave Ibrahim and Sarah the glad tidings of Ishaq in their old age (Qur'an 11:71).",
+    "explanation": "The account connects the announcement of Ishaq’s birth with Sarah and identifies her as his mother.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1"
+    ],
+    "sourceNote": "Early Days PDF pp. 240–241, 263"
   },
   {
-    "question": "According to reports, who were the twin sons of Ishaq?",
+    "question": "In the report from the People of the Book quoted by Ibn Kathir, who were Ishaq’s twin sons?",
     "options": [
       "Esau (Al-Ees) and Yaqub",
       "Yusuf and Binyamin",
@@ -22,10 +28,17 @@
       "Musa and Harun"
     ],
     "answer": "Esau (Al-Ees) and Yaqub",
-    "explanation": "Yaqub came out holding Esau's heel; Yaqub is Israel.",
+    "explanation": "Ibn Kathir introduces this as a report from the People of the Book. It names the twins Esau, also called al-Ees, and Yaqub.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-2"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 294"
   },
   {
     "question": "What does a hadith call Prophet Yusuf?",
@@ -36,10 +49,16 @@
       "Khalilullah"
     ],
     "answer": "The noble, son of the noble, son of the noble, son of the noble",
-    "explanation": "'The noble, son of the noble, son of the noble, son of the noble: Yusuf son of Yaqub son of Ishaq son of Ibrahim' (Sahih al-Bukhari).",
+    "explanation": "The hadith traces four generations of the family, from Yusuf through Yaqub and Ishaq to Ibrahim.",
     "learningGroup": "senior",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-3"
+    ],
+    "sourceNote": "Early Days PDF p. 298"
   },
   {
     "question": "In Yusuf's dream, how many stars bowed to him along with the sun and the moon?",
@@ -50,13 +69,20 @@
       "Nine stars"
     ],
     "answer": "Eleven stars",
-    "explanation": "Eleven stars, the sun and the moon (Qur'an 12:4). Scholars explain them as his eleven brothers and his parents.",
+    "explanation": "Yusuf described eleven stars, the sun and the moon in his dream.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-4",
+      "ref-5"
+    ],
+    "sourceNote": "Qur’an 12:4 · Early Days PDF p. 297"
   },
   {
-    "question": "Why did Yaqub tell Yusuf not to tell his brothers about the dream?",
+    "question": "Why did Yaqub advise Yusuf to keep his dream from his brothers?",
     "options": [
       "He feared they would be envious and plot against him",
       "The dream was false",
@@ -64,10 +90,17 @@
       "He forgot about it"
     ],
     "answer": "He feared they would be envious and plot against him",
-    "explanation": "Yaqub warned that Shaytan is a clear enemy to people (Qur'an 12:5).",
+    "explanation": "Yaqub feared the brothers would make a plan against Yusuf if they heard the dream.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-6",
+      "ref-3"
+    ],
+    "sourceNote": "Qur’an 12:5 · Early Days PDF p. 298"
   },
   {
     "question": "Who suggested throwing Yusuf in the well instead of killing him?",
@@ -78,10 +111,17 @@
       "Binyamin"
     ],
     "answer": "One of his brothers",
-    "explanation": "The Qur'an says 'one of them' suggested the well instead of killing him (12:10). Reports differ on which brother it was.",
+    "explanation": "One of the brothers proposed leaving Yusuf in a well where travellers might find him. The verse does not give that brother’s name.",
     "learningGroup": "senior",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-7",
+      "ref-8"
+    ],
+    "sourceNote": "Qur’an 12:10 · Early Days PDF pp. 299–300"
   },
   {
     "question": "What lie did Yusuf's brothers tell their father?",
@@ -92,10 +132,17 @@
       "He ran away"
     ],
     "answer": "A wolf ate Yusuf",
-    "explanation": "They brought his shirt stained with false blood (Qur'an 12:18).",
+    "explanation": "The brothers claimed that a wolf had eaten Yusuf while they were away racing.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-9",
+      "ref-10"
+    ],
+    "sourceNote": "Qur’an 12:17 · Early Days PDF p. 301"
   },
   {
     "question": "How did Yaqub respond to his sons' story?",
@@ -106,10 +153,17 @@
       "He went to search immediately"
     ],
     "answer": "He said patience is most fitting and sought Allah's help",
-    "explanation": "He said, 'Patience is most fitting, and Allah's help is sought' (Qur'an 12:18).",
+    "explanation": "Yaqub chose patience and asked Allah for help in the face of what his sons described.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-11",
+      "ref-10"
+    ],
+    "sourceNote": "Qur’an 12:18 · Early Days PDF p. 301"
   },
   {
     "question": "Who bought Yusuf in Egypt?",
@@ -120,13 +174,20 @@
       "Firawn"
     ],
     "answer": "Al-Aziz, a chief official of Egypt",
-    "explanation": "The Aziz of Egypt bought him and told his wife to treat him well (Qur'an 12:21).",
+    "explanation": "The verse refers to the man in Egypt who bought Yusuf. Ibn Kathir explains that the official’s title was al-Aziz.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-12",
+      "ref-13"
+    ],
+    "sourceNote": "Qur’an 12:21,30 · Early Days PDF pp. 303–304"
   },
   {
-    "question": "How was Yusuf's innocence proven in the house?",
+    "question": "What evidence supported Yusuf’s account when the witness suggested examining his shirt?",
     "options": [
       "His shirt was torn from the back",
       "His shirt was torn from the front",
@@ -134,10 +195,17 @@
       "There was no proof"
     ],
     "answer": "His shirt was torn from the back",
-    "explanation": "He was running away and she grabbed him from behind, so his shirt tore at the back (Qur'an 12:25–28).",
+    "explanation": "A witness suggested checking the shirt. The tear at the back supported Yusuf’s account that he was trying to leave.",
     "learningGroup": "young",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-14",
+      "ref-15"
+    ],
+    "sourceNote": "Qur’an 12:26–28 · Early Days PDF p. 307"
   },
   {
     "question": "What did the women do when they saw Yusuf?",
@@ -148,13 +216,20 @@
       "Left immediately"
     ],
     "answer": "Cut their hands in astonishment",
-    "explanation": "They said he is a noble angel.",
+    "explanation": "The guests were so astonished at the sight of Yusuf that they cut their hands without meaning to.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-16",
+      "ref-17"
+    ],
+    "sourceNote": "Qur’an 12:31 · Early Days PDF pp. 308–309"
   },
   {
-    "question": "Yusuf preferred prison over what?",
+    "question": "What did Yusuf say he preferred prison to in Qur’an 12:33?",
     "options": [
       "The women's invitation to sin",
       "Death",
@@ -162,24 +237,38 @@
       "Hunger"
     ],
     "answer": "The women's invitation to sin",
-    "explanation": "He asked Allah to turn their plot away.",
+    "explanation": "Yusuf asked Allah for help and said he preferred prison to doing the wrong he was being pressed to do.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-18",
+      "ref-19"
+    ],
+    "sourceNote": "Qur’an 12:33 · Early Days PDF pp. 308, 310"
   },
   {
-    "question": "How did Yusuf interpret the dreams of his two fellow prisoners?",
+    "question": "What different outcomes did Yusuf explain to the two prisoners?",
     "options": [
-      "One would serve wine to the king; the other would be crucified",
-      "Both would be freed",
-      "Both would be killed",
-      "Both would become kings"
+      "One would serve the king again and the other would face a death sentence",
+      "Both would serve the king",
+      "Both would return to farming",
+      "Both would remain in prison"
     ],
-    "answer": "One would serve wine to the king; the other would be crucified",
-    "explanation": "Qur'an 12:41.",
+    "answer": "One would serve the king again and the other would face a death sentence",
+    "explanation": "The two dreams had different outcomes. One man would return to serving the ruler and the other would face a death sentence.",
     "learningGroup": "senior",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-20",
+      "ref-21"
+    ],
+    "sourceNote": "Qur’an 12:41 · Early Days PDF pp. 311, 313"
   },
   {
     "question": "What did the king's dream of seven fat cows and seven lean cows mean?",
@@ -190,10 +279,17 @@
       "An immediate drought"
     ],
     "answer": "Seven years of plenty, then seven years of famine",
-    "explanation": "Yusuf advised storing the grain in its ears. After the famine, a year of relief would come (Qur'an 12:47–49).",
+    "explanation": "Yusuf described seven good harvests followed by seven difficult years. He advised keeping much of the grain for the lean years.",
     "learningGroup": "young",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-22",
+      "ref-23"
+    ],
+    "sourceNote": "Qur’an 12:43–49 · Early Days PDF pp. 314–315"
   },
   {
     "question": "What did Yusuf ask the king to put him in charge of?",
@@ -204,10 +300,17 @@
       "The prisons"
     ],
     "answer": "The storehouses of the land",
-    "explanation": "He said, 'Appoint me over the storehouses of the land; I am a knowing guardian' (Qur'an 12:55).",
+    "explanation": "Yusuf asked to oversee the storehouses and described himself as a knowledgeable guardian.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-24",
+      "ref-25"
+    ],
+    "sourceNote": "Qur’an 12:55 · Early Days PDF p. 318"
   },
   {
     "question": "When Yusuf's brothers came to Egypt for grain, what happened?",
@@ -218,9 +321,16 @@
       "They brought Binyamin the first time"
     ],
     "answer": "He recognised them, but they did not recognise him",
-    "explanation": "Qur'an 12:58. He then asked them to bring their youngest brother.",
+    "explanation": "The brothers came for supplies. Yusuf knew them straight away, but they did not recognise him.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_ishaq_yaqub_yusuf",
+    "guideSection": 3,
+    "sourceIds": [
+      "ref-26",
+      "ref-27"
+    ],
+    "sourceNote": "Qur’an 12:58 · Early Days PDF p. 319"
   }
 ]

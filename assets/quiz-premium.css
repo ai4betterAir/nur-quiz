@@ -17,3 +17,8 @@
   font-weight: 700;
   line-height: 1.4;
 }
+
+.guide-citation { margin-top: 14px; padding-top: 12px; border-top: 1px solid #b6d1c9; overflow-wrap: anywhere; }
+.guide-citation small { display: block; color: #35544c; font-size: .92rem; line-height: 1.55; }
+.guide-citation .story-explore-link { display: inline-block; margin: 4px 0 0; padding: 10px 0; font-weight: 700; color: #075441; }
+.guide-citation a:focus-visible { outline: 3px solid #946611; outline-offset: 3px; }

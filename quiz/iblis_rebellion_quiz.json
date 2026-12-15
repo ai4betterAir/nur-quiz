@@ -1,6 +1,6 @@
 [
   {
-    "question": "Was Iblis an angel?",
+    "question": "According to Qur’an 18:50, was Iblis an angel?",
     "options": [
       "No, he was a jinn",
       "Yes",
@@ -8,13 +8,20 @@
       "Unknown"
     ],
     "answer": "No, he was a jinn",
-    "explanation": "Created from smokeless fire; angels do not disobey.",
+    "explanation": "The verse identifies Iblis as one of the jinn and describes his disobedience.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_iblis_rebellion",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1",
+      "ref-2"
+    ],
+    "sourceNote": "Qur’an 18:50 · Early Days PDF p. 128"
   },
   {
-    "question": "What was Iblis's original name according to some reports?",
+    "question": "Which two names for Iblis appear in reports attributed to Ibn Abbas in Early Days?",
     "options": [
       "Azazeel or Al-Harith",
       "Malik",
@@ -22,10 +29,17 @@
       "None"
     ],
     "answer": "Azazeel or Al-Harith",
-    "explanation": "Ibn Abbas reports.",
+    "explanation": "Ibn Kathir records two names in accounts attributed to Ibn Abbas. The verse about Iblis does not give these earlier names.",
     "learningGroup": "open",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_iblis_rebellion",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-2"
+    ],
+    "reviewPriority": true,
+    "sourceNote": "Early Days PDF p. 128"
   },
   {
     "question": "What did Iblis ask after being cursed?",
@@ -36,27 +50,41 @@
       "Death"
     ],
     "answer": "Respite until the Day of Resurrection",
-    "explanation": "Allah granted him respite.",
+    "explanation": "Iblis asked for a delay until resurrection. The reply grants a delay until an appointed time.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_iblis_rebellion",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-3",
+      "ref-4"
+    ],
+    "sourceNote": "Qur’an 38:79–81 · Early Days PDF p. 129"
   },
   {
-    "question": "What did Iblis swear by after being given respite?",
+    "question": "What did Iblis swear he would do, according to Qur’an 38:82–83?",
     "options": [
-      "By Your Might I will mislead them all except Your chosen slaves",
-      "Nothing",
-      "To worship Adam",
-      "To leave humans alone"
+      "Try to mislead people except Allah’s devoted servants",
+      "Ask forgiveness for his refusal",
+      "Serve Adam’s descendants",
+      "Leave all people alone"
     ],
-    "answer": "By Your Might I will mislead them all except Your chosen slaves",
-    "explanation": "Qur'an 38:82–83 (Surah Sad).",
+    "answer": "Try to mislead people except Allah’s devoted servants",
+    "explanation": "Iblis swore by Allah’s might that he would try to mislead people, except Allah’s devoted servants.",
     "learningGroup": "senior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_iblis_rebellion",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-5",
+      "ref-4"
+    ],
+    "sourceNote": "Qur’an 38:82–83 · Early Days PDF p. 129"
   },
   {
-    "question": "From which directions did Iblis say he would attack humans?",
+    "question": "Which four directions does Iblis mention in Qur’an 7:17?",
     "options": [
       "Front, behind, right and left",
       "Only from above",
@@ -64,9 +92,16 @@
       "Openly only"
     ],
     "answer": "Front, behind, right and left",
-    "explanation": "Surah Al-A'raf 7:16-17.",
+    "explanation": "The passage describes Iblis approaching people from in front, behind, the right and the left.",
     "learningGroup": "senior",
     "difficulty": "hard",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_iblis_rebellion",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-6",
+      "ref-4"
+    ],
+    "sourceNote": "Qur’an 7:16–17 · Early Days PDF p. 129"
   }
 ]

@@ -1,6 +1,6 @@
 [
   {
-    "question": "Who was the first prophet who was also a king?",
+    "question": "Which prophet is described in Qur’an 2:251 as receiving kingship and wisdom?",
     "options": [
       "Ibrahim",
       "Dawud",
@@ -8,13 +8,20 @@
       "Yusuf"
     ],
     "answer": "Dawud",
-    "explanation": "Prophet Dawud (David) was granted both prophethood and kingship over the Children of Israel.",
+    "explanation": "The verse says Allah gave Dawud kingship and wisdom. Ibn Kathir explains the wisdom here in connection with prophethood.",
     "learningGroup": "young",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophets",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-1",
+      "ref-2"
+    ],
+    "sourceNote": "Qur’an 2:251 · Life and Times of the Messengers (A4) PDF p. 73"
   },
   {
-    "question": "Which prophet was given control over the wind, jinn, and animals?",
+    "question": "Whose story describes the wind, jinn and birds among the gifts Allah granted him?",
     "options": [
       "Musa",
       "Sulaiman",
@@ -22,13 +29,21 @@
       "Nuh"
     ],
     "answer": "Sulaiman",
-    "explanation": "Allah granted Prophet Sulaiman (Solomon) a unique kingdom including command over jinn, wind, and birds.",
+    "explanation": "The passages describe the wind, jinn and birds in Sulaiman’s story. They do not say that he controlled every animal.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophets",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-3",
+      "ref-4",
+      "ref-5"
+    ],
+    "sourceNote": "Qur’an 34:12 · Qur’an 27:16–17 · Life and Times of the Messengers (A4) PDF p. 81"
   },
   {
-    "question": "Who was the first prophet?",
+    "question": "Which prophet did Allah teach the names of all things in Qur’an 2:31?",
     "options": [
       "Idris",
       "Adam",
@@ -36,13 +51,20 @@
       "Ibrahim"
     ],
     "answer": "Adam",
-    "explanation": "Adam (peace be upon him) was the first human and the first prophet.",
+    "explanation": "Allah taught Adam the names. Early Days also cites a report that identifies Adam as a prophet.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophets",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-6",
+      "ref-7"
+    ],
+    "sourceNote": "Qur’an 2:31 · Early Days PDF p. 154"
   },
   {
-    "question": "Which prophet built the Kaaba with his son?",
+    "question": "Which father and son raised the foundations of the Kaaba together?",
     "options": [
       "Nuh and Sam",
       "Ibrahim and Ismail",
@@ -50,10 +72,17 @@
       "Dawud and Sulaiman"
     ],
     "answer": "Ibrahim and Ismail",
-    "explanation": "Prophet Ibrahim and his son Ismail raised the foundations of the Kaaba.",
+    "explanation": "Ibrahim and his son Ismail raised the foundations of the House together and prayed that their work would be accepted.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophets",
+    "guideSection": 1,
+    "sourceIds": [
+      "ref-8",
+      "ref-9"
+    ],
+    "sourceNote": "Qur’an 2:127 · Early Days PDF p. 235"
   },
   {
     "question": "Which prophet was swallowed by a huge fish?",
@@ -64,10 +93,17 @@
       "Zakariya"
     ],
     "answer": "Yunus",
-    "explanation": "Prophet Yunus (Jonah) was swallowed by a huge fish after leaving his people (Qur'an 37:139–142).",
+    "explanation": "Surah as-Saffat names Yunus and tells how a great fish swallowed him.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophets",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-10",
+      "ref-11"
+    ],
+    "sourceNote": "Qur’an 37:139–142 · Early Days PDF p. 351"
   },
   {
     "question": "Which prophet spoke in the cradle?",
@@ -78,10 +114,17 @@
       "Idris"
     ],
     "answer": "Isa",
-    "explanation": "Prophet Isa (Jesus) spoke as a baby to defend his mother Maryam.",
+    "explanation": "Maryam pointed to the child. Isa spoke, identifying himself as a servant of Allah.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophets",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-12",
+      "ref-13"
+    ],
+    "sourceNote": "Qur’an 19:29–30 · Life and Times of the Messengers (A4) PDF p. 99"
   },
   {
     "question": "Who was thrown into the fire but saved by Allah?",
@@ -92,10 +135,17 @@
       "Lut"
     ],
     "answer": "Ibrahim",
-    "explanation": "Nimrod threw Prophet Ibrahim into a fire, but Allah made it cool and safe.",
+    "explanation": "The people called for Ibrahim to be burned. Allah commanded the fire to be cool and safe for him.",
     "learningGroup": "little",
     "difficulty": "easy",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophets",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-14",
+      "ref-15"
+    ],
+    "sourceNote": "Qur’an 21:68–69 · Early Days PDF p. 218"
   },
   {
     "question": "Which prophet was known for his patience during severe illness?",
@@ -106,9 +156,16 @@
       "Harun"
     ],
     "answer": "Ayyub",
-    "explanation": "Prophet Ayyub (Job) remained patient through loss of wealth, children, and health.",
+    "explanation": "Ayyub called upon Allah in distress. The passage praises him for his patience and devotion.",
     "learningGroup": "junior",
     "difficulty": "medium",
-    "classification": "provisional-v1"
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_prophets",
+    "guideSection": 2,
+    "sourceIds": [
+      "ref-16",
+      "ref-17"
+    ],
+    "sourceNote": "Qur’an 38:41–44 · Early Days PDF pp. 336–337"
   }
 ]

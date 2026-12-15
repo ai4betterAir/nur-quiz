@@ -1,0 +1,70 @@
+{
+  "id": "guide_islam_hadith",
+  "title": "Who Passed On the Message?",
+  "subtitle": "Learning the parts of a hadith",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "islam_hadith",
+  "topicGuide": true,
+  "status": "source-linked-draft-v1",
+  "editorialNote": "Topic guide for an existing quiz. Page numbers count from the PDF cover. Reports and interpretations are attributed where they matter. Independent scholarly review is pending.",
+  "summary": "Imagine hearing a report from a teacher. You could ask who passed it on and what exactly was said. Those two questions have different answers.",
+  "sections": [
+    {
+      "heading": "The route and the words",
+      "label": "Reading 1 · Questions 1–3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "A hadith can tell us what the Prophet Muhammad (peace be upon him) said, did or approved. The isnad identifies the chain of people through whom the report came. Its matn is the text they transmitted. Knowing these terms is a first step in reading reports."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2"
+      ],
+      "questionCount": 3
+    },
+    {
+      "heading": "Two reports to remember",
+      "label": "Reading 2 · Questions 4–5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Umar narrated a teaching about the intention behind an action. Imagine two children giving the same gift, one to make a friend happy and one to win praise. A separate report from Anas invites us to wish for others the good we hope for ourselves."
+      ],
+      "sourceIds": [
+        "ref-2",
+        "ref-3"
+      ],
+      "questionCount": 2
+    }
+  ],
+  "keyPoints": [
+    "Isnad identifies the transmitters.",
+    "Matn identifies what they transmitted."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "reference",
+      "title": "White Rose eTheses",
+      "locator": "S. Altammami, §2.4, The Hadith, PDF p. 43",
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/32802/1/Altammami_SH_Computing_PhD_2023.pdf#page=43",
+      "usage": "Questions 1, 2, 3 in this guide."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "Hadith 1",
+      "url": "https://sunnah.com/bukhari:1",
+      "usage": "Questions 1, 4 in this guide."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "Hadith 13",
+      "url": "https://sunnah.com/bukhari:13",
+      "usage": "Question 5 in this guide."
+    }
+  ]
+}
