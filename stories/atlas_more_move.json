@@ -1,0 +1,84 @@
+{
+  "id": "atlas_more_move",
+  "title": "When a Town Moves",
+  "subtitle": "What a new lake can explain about an old name",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_move",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 187–188 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Lay two maps of northwestern Iraq side by side. The name ʿĀnah appears in a different place on each one. Before correcting either map, look for a change in the water nearby.",
+  "sections": [
+    {
+      "heading": "A name beside the Euphrates",
+      "certainty": "commentary",
+      "label": "Atlas notes · Beginning of note 4 on ʿĀnah · PDF p. 187",
+      "paragraphs": [
+        "The entry begins with a town on the Euphrates. The atlas gives two forms of its name, ʿĀnah and ʿĀnat. So far, there is no reason to draw two towns."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The lake on the later map",
+      "certainty": "commentary",
+      "label": "Atlas notes · Continuation of the ʿĀnah note · PDF p. 188",
+      "paragraphs": [
+        "Then the note describes a decision by the Iraqi government in 1970 to build the Qadisiyyah Dam. The project led to the relocation of several communities, including ʿĀnah. The atlas places ʿĀnah al-Jadīdah, or New ʿĀnah, west of the lake that formed behind the dam."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "One date, several events",
+      "certainty": "editorial",
+      "label": "Classroom example · Comparing maps using the ʿĀnah entry · PDF pp. 187–188",
+      "paragraphs": [
+        "A pupil writes “everyone moved in 1970” under the second map. Her partner circles the word “decided” in the entry. They change the caption to give the year of the decision and leave the moving date open."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Different forms of a name may refer to the same place.",
+    "A decision, the work that follows and a move can happen at different times."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Beginning of note 4 on ʿĀnah · PDF p. 187",
+      "usage": "Source for “A name beside the Euphrates”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Continuation of the ʿĀnah note · PDF p. 188",
+      "usage": "Source for “The lake on the later map”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Comparing maps using the ʿĀnah entry · PDF pp. 187–188",
+      "usage": "Basis for the original example “One date, several events”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 187–188 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which city does the atlas give as al-Idrīsī’s birthplace under the name Sabtah?",
+    "options": [
+      "Ceuta",
+      "Alexandria",
+      "Palermo",
+      "Córdoba"
+    ],
+    "answer": "Ceuta",
+    "explanation": "Sabtah and Ceuta are two names for the city in the biographical note.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_silver",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which Sicilian city does the atlas place alongside Baghdad as a centre of learning?",
+    "options": [
+      "Palermo",
+      "Messina",
+      "Catania",
+      "Syracuse"
+    ],
+    "answer": "Palermo",
+    "explanation": "The note singles out Palermo, the capital of Sicily, when discussing scholarship.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_silver",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which material made up much of al-Idrīsī’s lost map for Roger II?",
+    "options": [
+      "Glass",
+      "Wood",
+      "Silver",
+      "Clay"
+    ],
+    "answer": "Silver",
+    "explanation": "The atlas describes a large map made mostly of silver.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_silver",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which geographical work of al-Idrīsī does the atlas say readers can still study in written form?",
+    "options": [
+      "The shorter work written under William I",
+      "The silver map’s original surface",
+      "The royal invitation to Sicily",
+      "The Book of Roger"
+    ],
+    "answer": "The Book of Roger",
+    "explanation": "The Book of Roger survives. The atlas describes the shorter geographical work and the silver map as lost.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_silver",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "An artist draws al-Idrīsī’s lost silver map from a written account. Which label best describes the drawing?",
+    "options": [
+      "A photograph of the surviving silver",
+      "A reconstruction based on a description",
+      "A manuscript page from the Book of Roger",
+      "The original map made for Roger II"
+    ],
+    "answer": "A reconstruction based on a description",
+    "explanation": "The artist used a description to imagine the appearance of an object that no longer survives.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_silver",
+    "sourceIds": [
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  }
+]

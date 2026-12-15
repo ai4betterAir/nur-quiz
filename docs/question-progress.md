@@ -2,7 +2,7 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **3,352 questions** across 617 readings. These include 599 stories with 3,166 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. That makes 2,895 additions in 567 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,482 active questions across the site.
+Islamic Studies now has **3,452 questions** across 637 readings. These include 619 stories with 3,266 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. That makes 2,995 additions in 587 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,582 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [Read the 20 additions](https://ai4betterair.github.io/nur-quiz/prophets.html?view=new#contents) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -22,7 +22,7 @@ Islamic Studies now has **3,352 questions** across 617 readings. These include 5
 
 [Read the new Life and Times lessons](https://ai4betterair.github.io/nur-quiz/messengers.html?view=new#contents) · [Review 107 lessons and source pages](messengers-plan.md)
 
-[Read the new Atlas lessons](https://ai4betterair.github.io/nur-quiz/atlas.html?view=new#contents) · [Review the ten sections and page references](atlas-plan.md)
+[Read the new Atlas lessons](https://ai4betterair.github.io/nur-quiz/atlas.html?view=new#contents) · [Review all 61 lessons and page references](atlas-plan.md)
 
 [Explore 18 topic guides](https://ai4betterair.github.io/nur-quiz/study-guides.html) · [Check the evidence and revisions for the 186 original standalone questions](standalone-sources.md)
 
@@ -40,11 +40,11 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | Miracles & Merits of Allah’s Messenger (both editions) | 58 | 289 | The 38 earlier readings are joined by eight biographies, four stories about conduct and giving, and eight accounts of shared food. [Compare the page references and selection decisions](miracles-plan.md). |
 | The Wisdom of Hakim Luqman | 33 | 196 | The five-question lesson credited to *Life and Times* brings the full collection to 34 lessons and 201 questions. [See the 12 entries revisited and 11 still excluded](luqman-plan.md#second-review-of-the-23-held-entries). |
 | The Sublime Beauty of the Prophet | 54 | 268 | The 34 earlier lessons are joined by 20 on daily life, conversation, worship and character. Selections cover 53 of 56 chapters, the introduction and both appendices. Chapters 14–16 remain excluded. [Source inventory](shamail-plan.md). |
-| Atlas of the Islamic Conquests | 41 | 204 | The four earlier geography questions are joined by 40 readings and 200 questions about places, people, maps and dates. The conflicting dates for Bursa need historical review. [Source inventory](atlas-plan.md). |
+| Atlas of the Islamic Conquests | 61 | 304 | The original geography lesson (4 questions) and two selections (200 and 100 questions) cover all ten sections. Conflicting dates for Bursa and the appointment of Īshūʿyāb remain open for review. [Source inventory](atlas-plan.md). |
 | The Stories of the Prophets | 45 | 266 | The first 25 readings (146 questions) cover all 15 chapters and nine closing prompts. The new 20 readings (120 questions) explore further observations in every chapter. Other observations remain for further study. [Source inventory](stories-of-the-prophets-plan.md). |
-| **Total** | **567** | **2,895** | |
+| **Total** | **587** | **2,995** | |
 
-The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works now have a collection. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
+The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works now have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
 ## Coverage by topic
 
@@ -54,11 +54,11 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 | Hadith | 5 | 517 | 522 |
 | Seerah | 28 | 658 | 686 |
 | Fiqh (Islamic Rulings) | 5 | 54 | 59 |
-| Islamic History | 21 | 313 | 334 |
+| Islamic History | 21 | 413 | 434 |
 | Prophets in Islam | 375 | 417 | 792 |
 | Worship (Ibadah) | 5 | 164 | 169 |
 | Islamic Manners and Character | 5 | 518 | 523 |
-| **Islamic Studies** | **457** | **2,895** | **3,352** |
+| **Islamic Studies** | **457** | **2,995** | **3,452** |
 
 ## Review still needed
 
@@ -6939,3 +6939,243 @@ Al-Saʿdī, The Stories of the Prophets · PDF pp. 160–162
 4. How does al-Saʿdī evaluate the proposal made after the sleepers were discovered?
 5. What change in the young people’s circumstances does the eighth observation emphasise?
 6. How can the proposal in al-Kahf 18:21 help the author’s argument even though he disagrees with it?
+
+### 568. [A Map Made from a List](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_coordinates)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 47
+
+[Answers and explanations](../quiz/atlas_more_coordinates_quiz.json)
+
+1. Which older book helped al-Khwārizmī prepare his list of places?
+2. What did the two coordinates in al-Khwārizmī’s list tell a reader?
+3. What does the figure 2,402 count in the atlas note on al-Khwārizmī?
+4. Whose accounts brought Muslim mapmakers news of distant coasts, according to the atlas?
+5. Why might two maps based on the same earlier book differ in the way they show a region?
+
+### 569. [A Morning in the Market](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_market)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 68
+
+[Answers and explanations](../quiz/atlas_more_market_quiz.json)
+
+1. Why did merchants send caravans between markets in Arabia?
+2. Which two grains does the food note on Arabia name together?
+3. Which pair of places appears among the trading connections of Arabian markets in this chapter?
+4. What helped shape neighbourhoods in early Kufah, Basra and Fustat, according to the atlas?
+5. In the market example, what does the child do to show generosity?
+
+### 570. [The Hall with an Open Side](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_hall)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 125
+
+[Answers and explanations](../quiz/atlas_more_hall_quiz.json)
+
+1. How many sides of a typical īwān have walls?
+2. What does the word “vaulted” describe in the note on an īwān?
+3. A pupil draws a typical īwān beside a courtyard. Which line should be left out of the plan?
+4. Which earlier architectural tradition does the translator connect with the īwān?
+5. By which period does the note say the īwān had become a major feature of Islamic architecture?
+
+### 571. [Following the Hari Rud](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_hari)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 150–151
+
+[Answers and explanations](../quiz/atlas_more_hari_quiz.json)
+
+1. Which city does the atlas describe as a centre for rugs beside the Hari Rud?
+2. Which materials does the atlas list alongside the rugs of Herat?
+3. Which spelling does this edition use for the town on the Turkmenistan side of the border near Sarakhs?
+4. Which school of Islamic law does the entry on Sarakhs associate with al-Sarakhsī?
+5. Which detail in the Hari Rud notes best shows that Sarakhs and Serakhs are separate towns?
+
+### 572. [Two Places Called Juwayn](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_scholars)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 160
+
+[Answers and explanations](../quiz/atlas_more_scholars_quiz.json)
+
+1. How were the two scholars named in the Juwayn district entry related?
+2. Which title does the atlas give to ʿAbd al-Malik al-Juwaynī?
+3. Where did the caravan route through the Juwayn district begin in the atlas account?
+4. A map labels the ruins of Azadwar in Juwayn Valley. In which direction would you look for Joghatay?
+5. A catalogue describes a Juwayn on the Farah Rud. Which entry is the closest match?
+
+### 573. [A River and a Scholar’s Home](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_helmand)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 149, 161
+
+[Answers and explanations](../quiz/atlas_more_helmand_quiz.json)
+
+1. Where does the atlas trace the beginnings of the Helmand River?
+2. Which other name for the Helmand appears in the atlas note?
+3. What kind of landscape does the Helmand reach near the Iran–Afghanistan border?
+4. Which subject was studied by Ibn Ḥibbān, the scholar who grew up in Bust?
+5. Which clue puts the childhood home of Ibn Ḥibbān and the river account on the same map?
+
+### 574. [A City in an Oasis](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_oasis)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 187
+
+[Answers and explanations](../quiz/atlas_more_oasis_quiz.json)
+
+1. Which other name does the atlas give for the oasis city of Tadmur?
+2. What made Palmyra a welcome stop for caravans in the Syrian Desert?
+3. Whom does the atlas credit with expanding Palmyra?
+4. Which journey from Damascus matches the atlas description of the wheat-growing plain?
+5. Which caliph appointed ʿAlqamah ibn ʿUlāthah to govern Hauran, according to the note?
+
+### 575. [When a Town Moves](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_move)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 187–188
+
+[Answers and explanations](../quiz/atlas_more_move_quiz.json)
+
+1. Which river should a reader look for beside the old town of ʿĀnah?
+2. What is ʿĀnat in the entry on ʿĀnah?
+3. What project led to the move described in the ʿĀnah entry?
+4. Where does the atlas place New ʿĀnah in relation to the lake?
+5. Which event can a pupil safely label “1970” using the ʿĀnah note alone?
+
+### 576. [Water for the Fayyūm](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_canal)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 229
+
+[Answers and explanations](../quiz/atlas_more_canal_quiz.json)
+
+1. How does the atlas explain the name Baḥr Yūsuf?
+2. What was there before people enlarged Baḥr Yūsuf into a canal?
+3. When did the natural branch described in the Fayyūm note carry enough water to form a lake to the west?
+4. How did people change the natural channel leading to the Fayyūm?
+5. In a folded-paper model of Baḥr Yūsuf, why does the lower end represent the Fayyūm?
+
+### 577. [The Name Beside the Mosque](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_kairouan)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 253
+
+[Answers and explanations](../quiz/atlas_more_kairouan_quiz.json)
+
+1. Where should a reader look for Kairouan using the two towns named in the atlas?
+2. Which word does the atlas connect to the name Qayrawān?
+3. Who founded Kairouan around 670 CE in the atlas account?
+4. Under which dynasty does the atlas describe Kairouan as especially prosperous?
+5. Why would the name Sidi ʿUqbah alone be insufficient to date all the work on Kairouan’s Great Mosque?
+
+### 578. [A Ride up the Giralda](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_tower)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 267
+
+[Answers and explanations](../quiz/atlas_more_tower_quiz.json)
+
+1. Which Arabic place name in the atlas corresponds to Spanish Sevilla?
+2. Which river runs through the city called Hispalis in the Seville entry?
+3. What feature inside the Giralda allowed a horse to climb, according to the note?
+4. What was the muezzin going up the Giralda to do in the atlas account?
+5. A catalogue calls a place Mālaqah and describes a Mediterranean port. Which entry matches both clues?
+
+### 579. [Two Names for a Coast](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_makran)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 275
+
+[Answers and explanations](../quiz/atlas_more_makran_quiz.json)
+
+1. Which landform does the Makran photograph caption identify?
+2. Across which two countries does the Makran entry trace the coastal strip?
+3. Which two bodies of water help locate Makran in the atlas?
+4. Which historical name should a reader search for in a Greek account of Makran?
+5. Why can Marco Polo’s description of Makran and a present-day map use different regional labels?
+
+### 580. [Which Sea Did the Writer Mean?](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_sea)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 304
+
+[Answers and explanations](../quiz/atlas_more_sea_quiz.json)
+
+1. Which Mediterranean island comes second in area after Sicily?
+2. Which island does the note place directly north of Sardinia?
+3. A reader travels from Sardinia to Corsica. Which country does the reader leave and which one do they enter?
+4. Which island group joins Sicily and Sardinia along the northern side of Baḥr Ifrīqiyyah in the note?
+5. How should a map key explain Baḥr Ifrīqiyyah as used in the atlas note?
+
+### 581. [The Map and the Book](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_silver)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 308
+
+[Answers and explanations](../quiz/atlas_more_silver_quiz.json)
+
+1. Which city does the atlas give as al-Idrīsī’s birthplace under the name Sabtah?
+2. Which Sicilian city does the atlas place alongside Baghdad as a centre of learning?
+3. Which material made up much of al-Idrīsī’s lost map for Roger II?
+4. Which geographical work of al-Idrīsī does the atlas say readers can still study in written form?
+5. An artist draws al-Idrīsī’s lost silver map from a written account. Which label best describes the drawing?
+
+### 582. [Two Meetings on the Danube](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_rivers)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 339
+
+[Answers and explanations](../quiz/atlas_more_rivers_quiz.json)
+
+1. What does a mapmaker mean by a confluence of rivers?
+2. What meaning does the atlas give for the name Beograd?
+3. Which Greek name does the atlas give for Smederevo?
+4. In which direction from Belgrade does the atlas place Smederevo?
+5. A map has labels for the Sava and the Morava but the city names are missing. Which pairing restores them?
+
+### 583. [Two Cities on the Black Sea](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_ports)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 364
+
+[Answers and explanations](../quiz/atlas_more_ports_quiz.json)
+
+1. Which region has Batumi as its capital in the atlas entry?
+2. What does the alternative spelling Batum refer to in this entry?
+3. Which sea do Batumi and Sukhumi share in the atlas descriptions?
+4. What does the term “rail junction” tell us about Sukhumi in the atlas?
+5. Which caption keeps the full meaning of the atlas population entry for Batumi?
+
+### 584. [A Capital on Two Banks](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_banks)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 386–387
+
+[Answers and explanations](../quiz/atlas_more_banks_quiz.json)
+
+1. Which city does the Austria entry name as the country’s capital?
+2. Which river would a reader follow between Vienna and Budapest?
+3. How does the atlas describe the land at Pest across from Buda?
+4. What does the year 1873 mark in the atlas note about Buda and Pest?
+5. A pupil wants to add the Turkish label Budin to a detailed map of Budapest. Where should it go?
+
+### 585. [Two Selims and One Long Reign](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_rulers)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 426
+
+[Answers and explanations](../quiz/atlas_more_rulers_quiz.json)
+
+1. How was Suleiman related to Selim I in the 1520 entry?
+2. Which two titles belong to the same sultan in the 1520 entry?
+3. Why does the Ottoman chronology need two entries for the change of ruler in 1566?
+4. What do I and II distinguish after the name Selim in these Ottoman entries?
+5. Using the years 1520 and 1566 in the Ottoman chronology, about how long was Suleiman’s reign?
+
+### 586. [A Teacher and Two Dates](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_reader)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 477–478, 490
+
+[Answers and explanations](../quiz/atlas_more_reader_quiz.json)
+
+1. Where did Īshūʿyāb teach before becoming a bishop, according to the biography?
+2. What is the connection between Jazal and Īshūʿyāb in the atlas biography?
+3. Which sources does Kamal cite for the reported letters from Īshūʿyāb to the Prophet ﷺ?
+4. What differs between the two printed accounts of the appointment of Īshūʿyāb?
+5. A table jumps from the start of 1 AH to the start of 10 AH. What can it tell us about an event assigned to 5 AH?
+
+### 587. [A Journey in Arabic Miles](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_more_units)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 491
+
+[Answers and explanations](../quiz/atlas_more_units_quiz.json)
+
+1. How long is an Arabic mile in the atlas distance table?
+2. Which unit in the atlas equals three Arabic miles?
+3. How does the atlas distance table relate the barīd to a yawm?
+4. Which unit does the atlas list as a range of five to six farsakhs?
+5. One traveller records a marḥalah and another records eighteen Arabic miles. How do these accounts fit the atlas table?

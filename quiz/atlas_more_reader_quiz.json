@@ -1,0 +1,97 @@
+[
+  {
+    "question": "Where did Īshūʿyāb teach before becoming a bishop, according to the biography?",
+    "options": [
+      "Damascus",
+      "Ctesiphon",
+      "Kufah",
+      "Balad"
+    ],
+    "answer": "Balad",
+    "explanation": "The atlas distinguishes his teaching post in Balad from his later office at al-Madā’in.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_reader",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What is the connection between Jazal and Īshūʿyāb in the atlas biography?",
+    "options": [
+      "It was the title of his book",
+      "It was his name for Ctesiphon",
+      "It was his home village",
+      "It was the school he founded"
+    ],
+    "answer": "It was his home village",
+    "explanation": "The biography places his village of Jazal near Mosul.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_reader",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sources does Kamal cite for the reported letters from Īshūʿyāb to the Prophet ﷺ?",
+    "options": [
+      "A collection of Islamic biographies",
+      "The lunar calendar table",
+      "Nestorian Christian accounts",
+      "An original letter he examined"
+    ],
+    "answer": "Nestorian Christian accounts",
+    "explanation": "Kamal attributes the account to Nestorian sources. He found no mention of the letters in the Islamic sources he consulted, so the report remains unconfirmed.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_reader",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What differs between the two printed accounts of the appointment of Īshūʿyāb?",
+    "options": [
+      "The name of his village",
+      "The CE year paired with the Hijri year",
+      "The city where he became patriarch",
+      "The title of his office"
+    ],
+    "answer": "The CE year paired with the Hijri year",
+    "explanation": "The passages print the same Hijri year alongside different CE years. That discrepancy needs review.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_reader",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "A table jumps from the start of 1 AH to the start of 10 AH. What can it tell us about an event assigned to 5 AH?",
+    "options": [
+      "Which account was copied first",
+      "Whether a letter was authentic",
+      "The exact day it took place",
+      "Which interval should contain it"
+    ],
+    "answer": "Which interval should contain it",
+    "explanation": "The two rows give outer limits. They do not include a row for 5 AH or evidence about the event itself.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_reader",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  }
+]

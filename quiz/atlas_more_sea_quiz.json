@@ -1,0 +1,97 @@
+[
+  {
+    "question": "Which Mediterranean island comes second in area after Sicily?",
+    "options": [
+      "Sardinia",
+      "Crete",
+      "Malta",
+      "Corsica"
+    ],
+    "answer": "Sardinia",
+    "explanation": "The atlas ranks Sardinia second among Mediterranean islands by area.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_sea",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which island does the note place directly north of Sardinia?",
+    "options": [
+      "Cyprus",
+      "Crete",
+      "Sicily",
+      "Corsica"
+    ],
+    "answer": "Corsica",
+    "explanation": "Corsica and Sardinia are neighbours, with Corsica to the north.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_sea",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "A reader travels from Sardinia to Corsica. Which country does the reader leave and which one do they enter?",
+    "options": [
+      "Greece to Spain",
+      "Spain to Greece",
+      "Italy to France",
+      "France to Italy"
+    ],
+    "answer": "Italy to France",
+    "explanation": "The note identifies Sardinia as an Italian region and Corsica as a French island.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_sea",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which island group joins Sicily and Sardinia along the northern side of Baḥr Ifrīqiyyah in the note?",
+    "options": [
+      "The British Isles",
+      "The Canary Islands",
+      "The Azores",
+      "The Balearic Islands"
+    ],
+    "answer": "The Balearic Islands",
+    "explanation": "The Balearic Islands complete the northern group. Tunis and Algeria are across the water.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_sea",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How should a map key explain Baḥr Ifrīqiyyah as used in the atlas note?",
+    "options": [
+      "The ocean west of Africa",
+      "The strait beside Gibraltar",
+      "The whole of the Mediterranean",
+      "A stretch of the Mediterranean"
+    ],
+    "answer": "A stretch of the Mediterranean",
+    "explanation": "The note uses islands to the north and the North African coast to the south to define a particular area.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_sea",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

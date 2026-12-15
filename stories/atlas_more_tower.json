@@ -1,0 +1,84 @@
+{
+  "id": "atlas_more_tower",
+  "title": "A Ride up the Giralda",
+  "subtitle": "Why a muezzin might climb a tower on horseback",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_tower",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 267 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Imagine standing at the foot of a tall minaret. You expect to find a steep flight of steps inside. In the atlas account of Seville, even a horse could make the climb.",
+  "sections": [
+    {
+      "heading": "Three names beside a river",
+      "certainty": "commentary",
+      "label": "Atlas notes · Seville entry, names and river · PDF p. 267",
+      "paragraphs": [
+        "The atlas connects ancient Hispalis, Arabic Ishbīliyah and Spanish Sevilla with the same city on the Guadalquivir. A reader might meet any of these names while tracing the history of Seville."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A path inside the tower",
+      "certainty": "commentary",
+      "label": "Atlas notes · Seville entry, Giralda and other landmarks · PDF p. 267",
+      "paragraphs": [
+        "The Giralda was once a mosque’s minaret. Its interior has a series of sloping ramps. The note explains that the muezzin could ride up to give the adhān, the call to prayer. It also lists the Alcázar and the Golden Tower among Seville’s landmarks."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different city by the sea",
+      "certainty": "commentary",
+      "label": "Atlas notes · Málaga entry · PDF p. 267",
+      "paragraphs": [
+        "The next entry gives another pair of names, Mālaqah and Málaga. This time the atlas takes us to a port on the Mediterranean coast of southern Spain."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Giralda’s ramps help explain how a muezzin could reach the top.",
+    "Seville’s river and Málaga’s coastline help distinguish the entries."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Seville entry, names and river · PDF p. 267",
+      "usage": "Source for “Three names beside a river”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Seville entry, Giralda and other landmarks · PDF p. 267",
+      "usage": "Source for “A path inside the tower”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Málaga entry · PDF p. 267",
+      "usage": "Source for “A different city by the sea”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 267 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

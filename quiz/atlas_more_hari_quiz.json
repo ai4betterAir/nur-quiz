@@ -1,0 +1,97 @@
+[
+  {
+    "question": "Which city does the atlas describe as a centre for rugs beside the Hari Rud?",
+    "options": [
+      "Kufah",
+      "Herat",
+      "Palmyra",
+      "Kabul"
+    ],
+    "answer": "Herat",
+    "explanation": "The entry places Herat in Afghanistan on the Hari Rud.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_hari",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which materials does the atlas list alongside the rugs of Herat?",
+    "options": [
+      "Copper and tin",
+      "Glass and clay",
+      "Cotton and silk",
+      "Wool and leather"
+    ],
+    "answer": "Wool and leather",
+    "explanation": "The note draws attention to two materials that come from animals.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_hari",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which spelling does this edition use for the town on the Turkmenistan side of the border near Sarakhs?",
+    "options": [
+      "Serakhs",
+      "Sistan",
+      "Samarqand",
+      "Sarakhs"
+    ],
+    "answer": "Serakhs",
+    "explanation": "The second letter changes from a to e in the name printed for the town in Turkmenistan.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_hari",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which school of Islamic law does the entry on Sarakhs associate with al-Sarakhsī?",
+    "options": [
+      "Hanbali",
+      "Hanafi",
+      "Shafiʿi",
+      "Maliki"
+    ],
+    "answer": "Hanafi",
+    "explanation": "The scholar is mentioned in the entry as an example of the town’s connection with Hanafi learning.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_hari",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail in the Hari Rud notes best shows that Sarakhs and Serakhs are separate towns?",
+    "options": [
+      "Both occur in one entry",
+      "The spelling changes slightly",
+      "A road links one to the other",
+      "The names share most letters"
+    ],
+    "answer": "A road links one to the other",
+    "explanation": "The road connects two places on opposite sides of the border. Spelling alone might reflect different ways to write one name.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_hari",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

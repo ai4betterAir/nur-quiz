@@ -1,0 +1,84 @@
+{
+  "id": "atlas_more_makran",
+  "title": "Two Names for a Coast",
+  "subtitle": "Reading a caption beside a traveller’s account",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_makran",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 275 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "The photograph caption names a plateau in Pakistan. The note underneath it mentions two countries, a Greek name and an Italian traveller. How much of the coast can one picture show?",
+  "sections": [
+    {
+      "heading": "The place in the photograph",
+      "certainty": "commentary",
+      "label": "Photograph caption · Plateau of Makran caption · PDF p. 275",
+      "paragraphs": [
+        "The caption identifies the scene as part of the Makran plateau in Pakistan. It gives us a location for the picture. To find the extent of Makran, we need the longer note below."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A wider stretch of land",
+      "certainty": "commentary",
+      "label": "Atlas notes · Note 1 on Makran and Gedrosia · PDF p. 275",
+      "paragraphs": [
+        "The atlas describes Makran as a dry coastal strip in southern Balochistan extending across parts of Iran and Pakistan. It faces the Arabian Sea and the Gulf of Oman. The entry gives Gedrosia as the name used by Greek writers."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A traveller’s words",
+      "certainty": "commentary",
+      "label": "Atlas notes · Note 1, account attributed to Marco Polo · PDF p. 275",
+      "paragraphs": [
+        "In the account quoted by the atlas, Marco Polo describes the area in relation to the far west of India. His words help us understand the geography of his day. A modern atlas uses different boundaries."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The photograph shows one part of a larger region.",
+    "A historical region can appear under different names and descriptions over time."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Plateau of Makran caption · PDF p. 275",
+      "usage": "Source for “The place in the photograph”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 1 on Makran and Gedrosia · PDF p. 275",
+      "usage": "Source for “A wider stretch of land”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 1, account attributed to Marco Polo · PDF p. 275",
+      "usage": "Source for “A traveller’s words”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 275 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

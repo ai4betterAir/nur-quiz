@@ -1,0 +1,84 @@
+{
+  "id": "atlas_more_reader",
+  "title": "A Teacher and Two Dates",
+  "subtitle": "Checking a biography against a calendar table",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_reader",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 477–478, 490 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A teacher from a village near Mosul became a church leader. Reading his story brings up two questions for a historian. Who reported his letters, and why do the printed years disagree?",
+  "sections": [
+    {
+      "heading": "A teacher in Balad",
+      "certainty": "commentary",
+      "label": "Atlas text · Biography of Īshūʿyāb al-Jazalī · PDF p. 477",
+      "paragraphs": [
+        "Īshūʿyāb came from Jazal, a village near Mosul. He taught in Balad and later became a bishop. The atlas then describes his appointment as patriarch, a senior church leader, at al-Madā’in, also known as Ctesiphon."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Who mentions the letters?",
+      "certainty": "commentary",
+      "label": "Atlas text · Reported correspondence and Kamal’s assessment · PDF pp. 477–478",
+      "paragraphs": [
+        "Kamal recounts reports from Nestorian Christian sources about letters to the Prophet Muḥammad ﷺ. He then explains that he found no mention of these letters in the Islamic sources he consulted. We can identify who reported the correspondence while leaving its authenticity open."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A check in the back of the book",
+      "certainty": "commentary",
+      "label": "Reference table · Appointment passages and table of the beginnings of lunar years · PDF pp. 477–478, 490",
+      "paragraphs": [
+        "Both passages print 5 AH for the appointment, but one pairs it with 627 CE and the other with 672 CE. The table lists the start of 1 AH in 622 CE and 10 AH in 631 CE. It skips the years in between. This helps us spot a problem, but the table cannot establish the exact appointment date."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Keep a reported account separate from the author’s assessment of it.",
+    "The calendar table helps test a date even when the exact row is missing."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Biography of Īshūʿyāb al-Jazalī · PDF p. 477",
+      "usage": "Source for “A teacher in Balad”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Reported correspondence and Kamal’s assessment · PDF pp. 477–478",
+      "usage": "Source for “Who mentions the letters?”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Appointment passages and table of the beginnings of lunar years · PDF pp. 477–478, 490",
+      "usage": "Source for “A check in the back of the book”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 477–478, 490 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

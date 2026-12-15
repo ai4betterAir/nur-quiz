@@ -1,0 +1,99 @@
+[
+  {
+    "question": "How long is an Arabic mile in the atlas distance table?",
+    "options": [
+      "5,544 metres",
+      "1,848 metres",
+      "1,609 metres",
+      "1,000 metres"
+    ],
+    "answer": "1,848 metres",
+    "explanation": "The entry for a single Arabic mile gives 1,848 metres. The longer figure of 5,544 metres is for a farsakh.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_units",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which unit in the atlas equals three Arabic miles?",
+    "options": [
+      "A barīd",
+      "A farsakh",
+      "A yawm",
+      "A marḥalah"
+    ],
+    "answer": "A farsakh",
+    "explanation": "The farsakh entry groups three Arabic miles together.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_units",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How does the atlas distance table relate the barīd to a yawm?",
+    "options": [
+      "Two barīds make a yawm",
+      "Two yawms make a barīd",
+      "Four barīds make a yawm",
+      "One barīd equals one yawm"
+    ],
+    "answer": "Two barīds make a yawm",
+    "explanation": "The table uses two barīds, or eight farsakhs, for the distance of a yawm.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_units",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which unit does the atlas list as a range of five to six farsakhs?",
+    "options": [
+      "A marḥalah",
+      "A yawm",
+      "A barīd",
+      "An Arabic mile"
+    ],
+    "answer": "A marḥalah",
+    "explanation": "The marḥalah entry allows a range for a stage of travel.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_units",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "One traveller records a marḥalah and another records eighteen Arabic miles. How do these accounts fit the atlas table?",
+    "options": [
+      "The stage must be shorter",
+      "The stage must be longer",
+      "They agree at the upper limit",
+      "They agree at the lower limit"
+    ],
+    "answer": "They agree at the upper limit",
+    "explanation": "A stage spans five to six farsakhs of three Arabic miles each. Eighteen miles is the upper end of that range.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_units",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  }
+]

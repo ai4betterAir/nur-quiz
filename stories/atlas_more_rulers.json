@@ -1,0 +1,84 @@
+{
+  "id": "atlas_more_rulers",
+  "title": "Two Selims and One Long Reign",
+  "subtitle": "Following one family through a page of dates",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_rulers",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 426 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A reader puts a bookmark beside the name Selim near the top of a page. Another Selim appears further down. A small Roman numeral after each name tells us why both entries belong there.",
+  "sections": [
+    {
+      "heading": "The first change of ruler",
+      "certainty": "commentary",
+      "label": "Chronology · Ottoman chronology, 1520 CE entry · PDF p. 426",
+      "paragraphs": [
+        "In the entry for 1520 CE, the atlas records the death of Selim I. His son Suleiman became sultan. The entry gives two titles for Suleiman, the Lawgiver and the Magnificent. A reader should leave space for just one ruler on that line."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The year that appears again",
+      "certainty": "commentary",
+      "label": "Chronology · Ottoman chronology, 1566 CE entries · PDF p. 426",
+      "paragraphs": [
+        "Further down, one entry for 1566 CE records the death of Suleiman the Magnificent. The next records Selim II becoming sultan. The two entries make sense together, even though they carry the same year."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A strip of paper",
+      "certainty": "editorial",
+      "label": "Classroom example · Comparing the 1520 and 1566 entries · PDF p. 426",
+      "paragraphs": [
+        "Write 1520 on one end of a strip and 1566 on the other. The span between those years is about 46 years. Place Suleiman’s name along that length. The two Selims belong at opposite ends."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Two titles may refer to one person, and the same name can belong to different people.",
+    "More than one change can appear under the same year in a chronology."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Ottoman chronology, 1520 CE entry · PDF p. 426",
+      "usage": "Source for “The first change of ruler”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Ottoman chronology, 1566 CE entries · PDF p. 426",
+      "usage": "Source for “The year that appears again”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Comparing the 1520 and 1566 entries · PDF p. 426",
+      "usage": "Basis for the original example “A strip of paper”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 426 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

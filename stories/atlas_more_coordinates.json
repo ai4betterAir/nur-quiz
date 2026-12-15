@@ -1,0 +1,65 @@
+{
+  "id": "atlas_more_coordinates",
+  "title": "A Map Made from a List",
+  "subtitle": "How al-Khwārizmī put thousands of places on a map",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_coordinates",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 47 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Imagine opening a geography book to find page after page of names and numbers. How could a mapmaker turn that list into a picture of the world?",
+  "sections": [
+    {
+      "heading": "Two numbers for a place",
+      "certainty": "commentary",
+      "label": "Atlas notes · Note on Ptolemy and al-Khwārizmī · PDF p. 47",
+      "paragraphs": [
+        "Ptolemy’s Geography became available in Arabic in the ninth century CE. Al-Khwārizmī drew on this earlier work to list 2,402 locations. He gave each a pair of coordinates, its latitude and longitude. A reader could look up the position of an island as well as a city."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "News from the sea",
+      "certainty": "commentary",
+      "label": "Atlas notes · Note on local knowledge and navigation · PDF p. 47",
+      "paragraphs": [
+        "The note points out that al-Khwārizmī could improve earlier descriptions where he had detailed local information. It also describes how Muslim mapmakers combined sailors’ observations with mathematics and the study of the stars. A voyage might end at a harbour, but news of the coast could travel much further."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Coordinates help a mapmaker place a feature on a map.",
+    "First-hand observations can help later scholars improve an earlier work."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note on Ptolemy and al-Khwārizmī · PDF p. 47",
+      "usage": "Source for “Two numbers for a place”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note on local knowledge and navigation · PDF p. 47",
+      "usage": "Source for “News from the sea”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 47 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

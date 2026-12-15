@@ -1,0 +1,65 @@
+{
+  "id": "atlas_more_sea",
+  "title": "Which Sea Did the Writer Mean?",
+  "subtitle": "Drawing the edges of Baḥr Ifrīqiyyah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_sea",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 304 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A reader finds the words “African Sea” in a historical account. Which coast of Africa should she look at? Three island names narrow the search to one part of a much larger sea.",
+  "sections": [
+    {
+      "heading": "Start with Sardinia",
+      "certainty": "commentary",
+      "label": "Atlas notes · Note 4 on Sardinia and Corsica · PDF p. 304",
+      "paragraphs": [
+        "Sicily is the largest island in the Mediterranean. Sardinia, part of Italy, comes second. North of Sardinia lies Corsica, a French island. These neighbouring islands give the reader a starting point."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Follow the old name",
+      "certainty": "commentary",
+      "label": "Atlas notes · Note 5 on the African Sea · PDF p. 304",
+      "paragraphs": [
+        "The next note explains an older Arabic name, Baḥr Ifrīqiyyah. Picture Sicily, Sardinia and the Balearic Islands along the northern side of a stretch of water. Across the water to the south are Tunis and the Algerian coast. That part of the Mediterranean is the sea our reader was looking for."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An old sea name may identify a smaller area within a familiar sea.",
+    "Islands and coastal places help a reader work out the extent of a name."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 4 on Sardinia and Corsica · PDF p. 304",
+      "usage": "Source for “Start with Sardinia”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 5 on the African Sea · PDF p. 304",
+      "usage": "Source for “Follow the old name”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 304 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

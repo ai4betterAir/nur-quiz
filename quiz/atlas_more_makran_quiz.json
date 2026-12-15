@@ -1,0 +1,99 @@
+[
+  {
+    "question": "Which landform does the Makran photograph caption identify?",
+    "options": [
+      "A delta",
+      "A glacier",
+      "An island",
+      "A plateau"
+    ],
+    "answer": "A plateau",
+    "explanation": "The caption places the photographed plateau in Pakistan.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_makran",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Across which two countries does the Makran entry trace the coastal strip?",
+    "options": [
+      "Pakistan and Afghanistan",
+      "Iran and Iraq",
+      "Iran and Pakistan",
+      "India and Bangladesh"
+    ],
+    "answer": "Iran and Pakistan",
+    "explanation": "The longer entry follows the coast of southern Balochistan across parts of Iran and Pakistan.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_makran",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two bodies of water help locate Makran in the atlas?",
+    "options": [
+      "Red Sea and Gulf of Aden",
+      "Black Sea and Sea of Azov",
+      "Mediterranean and Aegean seas",
+      "Arabian Sea and Gulf of Oman"
+    ],
+    "answer": "Arabian Sea and Gulf of Oman",
+    "explanation": "The entry describes the coast along the Arabian Sea and the Gulf of Oman.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_makran",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which historical name should a reader search for in a Greek account of Makran?",
+    "options": [
+      "Gedrosia",
+      "Semendria",
+      "Hispalis",
+      "Ifriqiyyah"
+    ],
+    "answer": "Gedrosia",
+    "explanation": "The atlas links the Greek name Gedrosia with Makran.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_makran",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why can Marco Polo’s description of Makran and a present-day map use different regional labels?",
+    "options": [
+      "The coast moved between two oceans",
+      "They reflect different periods",
+      "The Greek name fixes today’s border",
+      "The photograph shows the whole region"
+    ],
+    "answer": "They reflect different periods",
+    "explanation": "The traveller used the geography familiar in his time. The caption and modern location note serve different purposes.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_makran",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  }
+]

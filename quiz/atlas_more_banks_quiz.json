@@ -1,0 +1,99 @@
+[
+  {
+    "question": "Which city does the Austria entry name as the country’s capital?",
+    "options": [
+      "Budapest",
+      "Vienna",
+      "Belgrade",
+      "Sofia"
+    ],
+    "answer": "Vienna",
+    "explanation": "Vienna is the capital named in the note on Austria.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_banks",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which river would a reader follow between Vienna and Budapest?",
+    "options": [
+      "Rhine",
+      "Sava",
+      "Danube",
+      "Morava"
+    ],
+    "answer": "Danube",
+    "explanation": "The same river appears in the entries for the Austrian and Hungarian capitals.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_banks",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How does the atlas describe the land at Pest across from Buda?",
+    "options": [
+      "A steep mountain pass",
+      "A rocky island",
+      "A high plateau",
+      "Low-lying"
+    ],
+    "answer": "Low-lying",
+    "explanation": "Pest lies on the lower ground across the river from Buda.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_banks",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the year 1873 mark in the atlas note about Buda and Pest?",
+    "options": [
+      "The founding of Vienna",
+      "Their union within Budapest",
+      "The first use of the name Danube",
+      "The first settlement at Buda"
+    ],
+    "answer": "Their union within Budapest",
+    "explanation": "The note associates 1873 with the creation of the united city.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_banks",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A pupil wants to add the Turkish label Budin to a detailed map of Budapest. Where should it go?",
+    "options": [
+      "Over the entire Danube",
+      "Beside Pest on the east bank",
+      "Between Vienna and Belgrade",
+      "Beside Buda on the west bank"
+    ],
+    "answer": "Beside Buda on the west bank",
+    "explanation": "Budin names Buda specifically. The entry locates that part of the city west of the river.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_banks",
+    "sourceIds": [
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  }
+]

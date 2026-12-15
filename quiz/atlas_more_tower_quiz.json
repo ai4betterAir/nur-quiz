@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which Arabic place name in the atlas corresponds to Spanish Sevilla?",
+    "options": [
+      "Gharnāṭah",
+      "Qurṭubah",
+      "Ishbīliyah",
+      "Mālaqah"
+    ],
+    "answer": "Ishbīliyah",
+    "explanation": "The entry gives Ishbīliyah as an Arabic name for Seville, the city once called Hispalis.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_tower",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which river runs through the city called Hispalis in the Seville entry?",
+    "options": [
+      "Ebro",
+      "Guadalquivir",
+      "Tagus",
+      "Douro"
+    ],
+    "answer": "Guadalquivir",
+    "explanation": "The changing names all point to the same city beside the Guadalquivir.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_tower",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What feature inside the Giralda allowed a horse to climb, according to the note?",
+    "options": [
+      "Sloping ramps",
+      "Narrow steps",
+      "Hanging ropes",
+      "Wooden ladders"
+    ],
+    "answer": "Sloping ramps",
+    "explanation": "A horse could walk up the gradual slopes inside the tower.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_tower",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What was the muezzin going up the Giralda to do in the atlas account?",
+    "options": [
+      "Announce a caravan",
+      "Open the city market",
+      "Read a ship’s log",
+      "Give the call to prayer"
+    ],
+    "answer": "Give the call to prayer",
+    "explanation": "The tower served as a minaret from which the muezzin could give the adhān.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_tower",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A catalogue calls a place Mālaqah and describes a Mediterranean port. Which entry matches both clues?",
+    "options": [
+      "Málaga",
+      "Toledo",
+      "Seville",
+      "Córdoba"
+    ],
+    "answer": "Málaga",
+    "explanation": "Mālaqah is the Arabic name given for Málaga. The account of Seville places it on a river.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_tower",
+    "sourceIds": [
+      "passage-1",
+      "passage-3",
+      "book"
+    ]
+  }
+]

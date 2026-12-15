@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which region has Batumi as its capital in the atlas entry?",
+    "options": [
+      "Makran",
+      "Sistan",
+      "Adjara",
+      "Hauran"
+    ],
+    "answer": "Adjara",
+    "explanation": "The note places Adjara in southwestern Georgia and names Batumi as its capital.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_ports",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the alternative spelling Batum refer to in this entry?",
+    "options": [
+      "Buda",
+      "Basra",
+      "Batumi",
+      "Sokhumi"
+    ],
+    "answer": "Batumi",
+    "explanation": "The note gives Batum and Batumi together as names for the city.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_ports",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sea do Batumi and Sukhumi share in the atlas descriptions?",
+    "options": [
+      "Arabian Sea",
+      "Red Sea",
+      "Caspian Sea",
+      "Black Sea"
+    ],
+    "answer": "Black Sea",
+    "explanation": "The atlas locates both cities on the eastern coast of the Black Sea.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_ports",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the term “rail junction” tell us about Sukhumi in the atlas?",
+    "options": [
+      "Two rivers meet there",
+      "A road crosses a mountain",
+      "Railway lines meet there",
+      "A canal begins at the port"
+    ],
+    "answer": "Railway lines meet there",
+    "explanation": "A junction is a meeting point. In this case it is part of the railway network.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_ports",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which caption keeps the full meaning of the atlas population entry for Batumi?",
+    "options": [
+      "Batumi, 121,806 residents in 2002",
+      "Batumi, 121,806 visitors each year",
+      "Adjara, 121,806 residents in 2002",
+      "Batumi, 121,806 residents today"
+    ],
+    "answer": "Batumi, 121,806 residents in 2002",
+    "explanation": "The figure belongs to one city and a particular year. A current population would need a newer source.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_ports",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  }
+]

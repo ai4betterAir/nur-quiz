@@ -1,0 +1,84 @@
+{
+  "id": "atlas_more_canal",
+  "title": "Water for the Fayyūm",
+  "subtitle": "Following a branch of the Nile downhill",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_canal",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 229 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "How could a flood in the Nile valley leave a lake to the west of the river? A clue lies in the shape of the land between the two.",
+  "sections": [
+    {
+      "heading": "Water finds a path",
+      "certainty": "commentary",
+      "label": "Atlas notes · Note 2 on the origin of Baḥr Yūsuf · PDF p. 229",
+      "paragraphs": [
+        "Baḥr Yūsuf means roughly “Joseph’s waterway”. The note traces the canal back to a natural branch of the Nile. When the river rose high enough, water followed the branch and collected in a lake west of the main channel."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Working with the slope",
+      "certainty": "commentary",
+      "label": "Atlas notes · Note 2 on the canal and Birkat Qārūn · PDF p. 229",
+      "paragraphs": [
+        "People widened and deepened the channel. The land already sloped down into the Fayyūm depression, an area lower than the land around it. That slope helped the water flow. The entry ends by tracing the waterway towards Birkat Qārūn."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try a folded map",
+      "certainty": "editorial",
+      "label": "Classroom example · A model of the valley slope · PDF p. 229",
+      "paragraphs": [
+        "Bend a sheet of paper into a shallow valley and tip one end down. A bead placed in the fold rolls towards the lower end. In this model the low end stands for the Fayyūm."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The canal developed from a natural branch of the Nile.",
+    "The slope explains how water could travel towards the basin."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 2 on the origin of Baḥr Yūsuf · PDF p. 229",
+      "usage": "Source for “Water finds a path”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 2 on the canal and Birkat Qārūn · PDF p. 229",
+      "usage": "Source for “Working with the slope”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "A model of the valley slope · PDF p. 229",
+      "usage": "Basis for the original example “Try a folded map”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 229 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

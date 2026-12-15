@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What does a mapmaker mean by a confluence of rivers?",
+    "options": [
+      "A place where a river begins",
+      "A place where rivers join",
+      "A bridge over a river",
+      "A bend around a hill"
+    ],
+    "answer": "A place where rivers join",
+    "explanation": "At a confluence two streams of water meet, as the Sava and Danube do at Belgrade.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_rivers",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What meaning does the atlas give for the name Beograd?",
+    "options": [
+      "High Hill",
+      "White City",
+      "New Market",
+      "River Gate"
+    ],
+    "answer": "White City",
+    "explanation": "The entry gives White City as the meaning of the Serbian name for Belgrade.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_rivers",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which Greek name does the atlas give for Smederevo?",
+    "options": [
+      "Semendria",
+      "Hispalis",
+      "Gedrosia",
+      "Palmyra"
+    ],
+    "answer": "Semendria",
+    "explanation": "The name Semendria appears in the city entry with Smederevo.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_rivers",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "In which direction from Belgrade does the atlas place Smederevo?",
+    "options": [
+      "Southwest",
+      "Northwest",
+      "Northeast",
+      "Southeast"
+    ],
+    "answer": "Southeast",
+    "explanation": "The entry places the city southeast of the Serbian capital on the Danube.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_rivers",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A map has labels for the Sava and the Morava but the city names are missing. Which pairing restores them?",
+    "options": [
+      "Both cities at the mouth of the Morava",
+      "Belgrade by the Morava, Smederevo near the Sava",
+      "Both cities at the mouth of the Sava",
+      "Belgrade by the Sava, Smederevo near the Morava"
+    ],
+    "answer": "Belgrade by the Sava, Smederevo near the Morava",
+    "explanation": "The Danube runs past both. The names of its tributaries distinguish the two locations.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_rivers",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

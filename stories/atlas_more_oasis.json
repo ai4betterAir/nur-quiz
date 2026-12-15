@@ -1,0 +1,65 @@
+{
+  "id": "atlas_more_oasis",
+  "title": "A City in an Oasis",
+  "subtitle": "Two journeys beginning in Damascus",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_oasis",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 187 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "One traveller sets out from Damascus in search of an oasis where caravans used to stop. Another wants to see a plain famous for wheat. Following the same road would take at least one of them the wrong way.",
+  "sections": [
+    {
+      "heading": "Northeast to Tadmur",
+      "certainty": "commentary",
+      "label": "Atlas notes · Note 1 on Palmyra · PDF p. 187",
+      "paragraphs": [
+        "Tadmur, also known as Palmyra, grew around an oasis northeast of Damascus. For travellers crossing the Syrian Desert, the city was an important stop. The atlas recalls its nickname, the Bride of the Desert, and credits Queen Zenobia with expanding the city."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "South to Hauran",
+      "certainty": "commentary",
+      "label": "Atlas notes · Note 2 on Hauran · PDF p. 187",
+      "paragraphs": [
+        "Turn south from Damascus instead and the landscape in the next entry is a plateau formed from lava. The Hauran plain was known for growing wheat. The entry also names ʿAlqamah ibn ʿUlāthah, whom Caliph ʿUmar appointed to govern the region."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Palmyra and Tadmur name one oasis city.",
+    "Direction and crops help distinguish Hauran from the oasis."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 1 on Palmyra · PDF p. 187",
+      "usage": "Source for “Northeast to Tadmur”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 2 on Hauran · PDF p. 187",
+      "usage": "Source for “South to Hauran”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 187 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

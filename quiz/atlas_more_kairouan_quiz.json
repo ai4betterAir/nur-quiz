@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Where should a reader look for Kairouan using the two towns named in the atlas?",
+    "options": [
+      "South of Tunis and east of Sousse",
+      "South of Tunis and west of Sousse",
+      "North of Tunis and east of Sousse",
+      "North of Tunis and west of Sousse"
+    ],
+    "answer": "South of Tunis and west of Sousse",
+    "explanation": "Both directions are needed to match the location in the entry.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_kairouan",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word does the atlas connect to the name Qayrawān?",
+    "options": [
+      "Island",
+      "Garden",
+      "Caravan",
+      "Palace"
+    ],
+    "answer": "Caravan",
+    "explanation": "The note traces the name to the Persian kārvān and gives the senses of a camp or caravan.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_kairouan",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who founded Kairouan around 670 CE in the atlas account?",
+    "options": [
+      "Hārūn al-Rashīd",
+      "ʿUqbah ibn Nāfiʿ",
+      "Ziyādat Allāh I",
+      "ʿAbd al-Malik ibn Marwān"
+    ],
+    "answer": "ʿUqbah ibn Nāfiʿ",
+    "explanation": "The atlas gives ʿUqbah the founding role. His name also appears in the name of the Great Mosque.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_kairouan",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Under which dynasty does the atlas describe Kairouan as especially prosperous?",
+    "options": [
+      "Aghlabids",
+      "Mughals",
+      "Ottomans",
+      "Ayyubids"
+    ],
+    "answer": "Aghlabids",
+    "explanation": "The entry links the city’s prosperity with the period of Aghlabid rule.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_kairouan",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why would the name Sidi ʿUqbah alone be insufficient to date all the work on Kairouan’s Great Mosque?",
+    "options": [
+      "The mosque stood west of Sousse",
+      "The city had two spellings",
+      "A later ruler sponsored major work",
+      "The name came from a trade route"
+    ],
+    "answer": "A later ruler sponsored major work",
+    "explanation": "The name recalls ʿUqbah. The atlas separately credits Ziyādat Allāh I with building work there.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_kairouan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

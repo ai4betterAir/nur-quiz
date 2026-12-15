@@ -1,0 +1,84 @@
+{
+  "id": "atlas_more_hall",
+  "title": "The Hall with an Open Side",
+  "subtitle": "Drawing an īwān from a translator’s description",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_hall",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 125 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A pupil has drawn a courtyard and a row of rooms. She reads the translator’s note and picks up an eraser. What would happen if a whole wall disappeared?",
+  "sections": [
+    {
+      "heading": "A roof and three walls",
+      "certainty": "commentary",
+      "label": "Atlas notes · Translator’s note 3 on the īwān · PDF p. 125",
+      "paragraphs": [
+        "An īwān is a hall with a vaulted roof, a roof that curves overhead. Walls enclose three sides. The remaining end usually opens straight onto a central courtyard. The design appears in homes as well as public buildings."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A design travels",
+      "certainty": "commentary",
+      "label": "Atlas notes · Translator’s note on Persian and Islamic architecture · PDF p. 125",
+      "paragraphs": [
+        "The note traces this form back to Sasanian Persia. Architects continued to develop it, and by the Seljuk period the īwān had become an important feature of Islamic architecture."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The pencil test",
+      "certainty": "editorial",
+      "label": "Classroom example · Plan drawn from the translator’s description · PDF p. 125",
+      "paragraphs": [
+        "On the plan, erase the line between the hall and courtyard. Run your pencil from the courtyard into the hall. You can now reach the back wall without passing through a narrow doorway."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The open end of an īwān often faces a courtyard.",
+    "The shape of the hall links different periods of architectural history."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Translator’s note 3 on the īwān · PDF p. 125",
+      "usage": "Source for “A roof and three walls”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Translator’s note on Persian and Islamic architecture · PDF p. 125",
+      "usage": "Source for “A design travels”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Plan drawn from the translator’s description · PDF p. 125",
+      "usage": "Basis for the original example “The pencil test”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 125 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

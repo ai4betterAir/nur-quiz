@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Where does the atlas trace the beginnings of the Helmand River?",
+    "options": [
+      "The Alps",
+      "The Caucasus",
+      "The Hindu Kush",
+      "The Atlas Mountains"
+    ],
+    "answer": "The Hindu Kush",
+    "explanation": "The river flows down from the Hindu Kush towards Sistan.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_helmand",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which other name for the Helmand appears in the atlas note?",
+    "options": [
+      "Hari Rud",
+      "Hindmand",
+      "Oxus",
+      "Farah Rud"
+    ],
+    "answer": "Hindmand",
+    "explanation": "The note brings together accounts using Hindmand and Helmand.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_helmand",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What kind of landscape does the Helmand reach near the Iran–Afghanistan border?",
+    "options": [
+      "A coral reef",
+      "Wetlands",
+      "A rocky seacoast",
+      "A mountain glacier"
+    ],
+    "answer": "Wetlands",
+    "explanation": "The river empties into the marshes of Hāmūn Helmand.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_helmand",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which subject was studied by Ibn Ḥibbān, the scholar who grew up in Bust?",
+    "options": [
+      "Hadith",
+      "Navigation",
+      "Architecture",
+      "Medicine"
+    ],
+    "answer": "Hadith",
+    "explanation": "The atlas identifies Ibn Ḥibbān as a scholar of reports about the Prophet ﷺ.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_helmand",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which clue puts the childhood home of Ibn Ḥibbān and the river account on the same map?",
+    "options": [
+      "Kabul beside the Kabul River",
+      "Zaranj beside the salty lake",
+      "Herat on the Hari Rud",
+      "Bust on the Helmand"
+    ],
+    "answer": "Bust on the Helmand",
+    "explanation": "One note traces the river past Bust. The other identifies Bust as Ibn Ḥibbān’s birthplace.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_helmand",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

@@ -3,10 +3,12 @@
     "title": "How to read the atlas",
     "lessons": [
       "atlas_contents",
+      "atlas_more_coordinates",
       "atlas_contours",
       "atlas_hijaz",
       "arabian_geography",
-      "atlas_bahrain"
+      "atlas_bahrain",
+      "atlas_more_market"
     ]
   },
   {
@@ -14,15 +16,19 @@
     "lessons": [
       "atlas_jazirah",
       "atlas_madain",
+      "atlas_more_hall",
       "atlas_mosul",
-      "atlas_nishapur"
+      "atlas_nishapur",
+      "atlas_more_hari"
     ]
   },
   {
     "title": "From Lake Van to Bukhara",
     "lessons": [
       "atlas_van",
+      "atlas_more_scholars",
       "atlas_oxus",
+      "atlas_more_helmand",
       "atlas_kabul",
       "atlas_bukhara"
     ]
@@ -32,6 +38,8 @@
     "lessons": [
       "atlas_damascus",
       "atlas_jordan",
+      "atlas_more_oasis",
+      "atlas_more_move",
       "atlas_byblos",
       "atlas_arish"
     ]
@@ -39,10 +47,12 @@
   {
     "title": "Egypt and North Africa",
     "lessons": [
+      "atlas_more_canal",
       "atlas_delta",
       "atlas_fustat",
       "atlas_fezzan",
-      "atlas_maghrib"
+      "atlas_maghrib",
+      "atlas_more_kairouan"
     ]
   },
   {
@@ -51,6 +61,8 @@
       "atlas_gibraltar",
       "atlas_cordoba",
       "atlas_stones",
+      "atlas_more_tower",
+      "atlas_more_makran",
       "atlas_mansura"
     ]
   },
@@ -60,7 +72,9 @@
       "atlas_crete",
       "atlas_palermo",
       "atlas_malta",
-      "atlas_idrisi"
+      "atlas_more_sea",
+      "atlas_idrisi",
+      "atlas_more_silver"
     ]
   },
   {
@@ -69,6 +83,8 @@
       "atlas_bursa",
       "atlas_bosphorus",
       "atlas_edirne",
+      "atlas_more_rivers",
+      "atlas_more_ports",
       "atlas_azov"
     ]
   },
@@ -76,18 +92,22 @@
     "title": "Reading across centuries",
     "lessons": [
       "atlas_vizier",
+      "atlas_more_banks",
       "atlas_bornu",
       "atlas_chronicle",
-      "atlas_columns"
+      "atlas_columns",
+      "atlas_more_rulers"
     ]
   },
   {
     "title": "People, calendars and measures",
     "lessons": [
       "atlas_aqiq",
+      "atlas_more_reader",
       "atlas_benjamin",
       "atlas_calendars",
-      "atlas_measures"
+      "atlas_measures",
+      "atlas_more_units"
     ]
   }
 ]

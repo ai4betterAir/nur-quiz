@@ -120,7 +120,7 @@ const collections = [
   {
     id: "atlas", title: "Atlas of the Islamic Conquests", page: "atlas.html",
     source: "562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
-    first: "atlas_contents", parts: 10, bookends: false, newPrefix: "atlas_"
+    first: "atlas_contents", parts: 10, bookends: false, newPrefix: "atlas_more_"
   },
   {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",

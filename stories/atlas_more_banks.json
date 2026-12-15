@@ -1,0 +1,84 @@
+{
+  "id": "atlas_more_banks",
+  "title": "A Capital on Two Banks",
+  "subtitle": "How Budin, Buda and Pest fit on a map",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_banks",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 386–387 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "An old account mentions Budin. A traveller’s map shows Budapest. Reading the short note on Buda gives us a way to find the older name inside the modern city.",
+  "sections": [
+    {
+      "heading": "A familiar river",
+      "certainty": "commentary",
+      "label": "Atlas notes · Austria entry, Vienna · PDF p. 386",
+      "paragraphs": [
+        "The entry on Austria places its capital, Vienna, beside the Danube. Turn the page and the same river appears in a note on Hungary. A reader following the water can move from one capital to the other."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two names face each other",
+      "certainty": "commentary",
+      "label": "Atlas notes · Note 1 on Buda and Pest · PDF p. 387",
+      "paragraphs": [
+        "Budin is the Turkish name the atlas gives for Buda, on the west bank of the Danube. Low-lying Pest faces it across the river. The note recalls the union of 1873 that brought Buda and Pest together within Budapest."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Putting the label back",
+      "certainty": "editorial",
+      "label": "Classroom example · A map exercise based on the Buda note · PDF p. 387",
+      "paragraphs": [
+        "A pupil marks the whole city with a dot labelled Budapest. On a larger street map there is room for another label. She writes Budin beside Buda on the western side of the river."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Danube appears in the atlas entries for both Vienna and Budapest.",
+    "An older name may refer to just one part of a modern city."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Austria entry, Vienna · PDF p. 386",
+      "usage": "Source for “A familiar river”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 1 on Buda and Pest · PDF p. 387",
+      "usage": "Source for “Two names face each other”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "A map exercise based on the Buda note · PDF p. 387",
+      "usage": "Basis for the original example “Putting the label back”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 386–387 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

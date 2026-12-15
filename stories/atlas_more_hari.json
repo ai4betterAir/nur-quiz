@@ -1,0 +1,65 @@
+{
+  "id": "atlas_more_hari",
+  "title": "Following the Hari Rud",
+  "subtitle": "A rug, a river and two towns a letter apart",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_hari",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 150–151 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Herat is easy to spot in the atlas once you find the right river. Further along, two town names look so similar that a reader might wonder if the printer made a mistake.",
+  "sections": [
+    {
+      "heading": "A city of crafts",
+      "certainty": "commentary",
+      "label": "Atlas notes · Entry on Herat · PDF p. 150",
+      "paragraphs": [
+        "The Hari Rud runs past Herat in Afghanistan. A short entry names some things for which the city was known. Alongside its rugs, the atlas lists wool and leather."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Across the border",
+      "certainty": "commentary",
+      "label": "Atlas notes · Entry on Sarakhs and Serakhs · PDF p. 151",
+      "paragraphs": [
+        "The same river basin includes Sarakhs in Iran. The atlas associates the town with al-Sarakhsī, a scholar of the Hanafi school. On the other side of the border in Turkmenistan stands Serakhs. A road connects the two towns. Here even a small change in spelling is worth a second look."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Hari Rud connects entries on different pages of the atlas.",
+    "A road connects Sarakhs in Iran to Serakhs in Turkmenistan."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Entry on Herat · PDF p. 150",
+      "usage": "Source for “A city of crafts”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Entry on Sarakhs and Serakhs · PDF p. 151",
+      "usage": "Source for “Across the border”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 150–151 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

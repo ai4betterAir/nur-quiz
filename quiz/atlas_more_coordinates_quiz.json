@@ -1,0 +1,97 @@
+[
+  {
+    "question": "Which older book helped al-Khwārizmī prepare his list of places?",
+    "options": [
+      "Ptolemy’s Geography",
+      "The atlas of Ahmad Adil Kamal",
+      "A collection of pilgrim diaries",
+      "The Book of Roger"
+    ],
+    "answer": "Ptolemy’s Geography",
+    "explanation": "An Arabic translation of Ptolemy’s work provided a starting point for al-Khwārizmī.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_coordinates",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the two coordinates in al-Khwārizmī’s list tell a reader?",
+    "options": [
+      "Where a place was",
+      "How large its markets were",
+      "When it was founded",
+      "Who had visited it"
+    ],
+    "answer": "Where a place was",
+    "explanation": "Latitude and longitude together give a position on the earth.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_coordinates",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the figure 2,402 count in the atlas note on al-Khwārizmī?",
+    "options": [
+      "Cities in a single region",
+      "Journeys by sea",
+      "Locations of several kinds",
+      "Islands in one ocean"
+    ],
+    "answer": "Locations of several kinds",
+    "explanation": "The list included mountains, rivers, cities and other features.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_coordinates",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Whose accounts brought Muslim mapmakers news of distant coasts, according to the atlas?",
+    "options": [
+      "Gardeners",
+      "Sailors",
+      "Weavers",
+      "Bookbinders"
+    ],
+    "answer": "Sailors",
+    "explanation": "Navigators brought home observations from their voyages.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_coordinates",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why might two maps based on the same earlier book differ in the way they show a region?",
+    "options": [
+      "Both makers used the same spelling",
+      "One list was bound in leather",
+      "Both readers spoke Arabic",
+      "One maker had better local reports"
+    ],
+    "answer": "One maker had better local reports",
+    "explanation": "The note connects improvements in particular regions with the quality of information available there.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_coordinates",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

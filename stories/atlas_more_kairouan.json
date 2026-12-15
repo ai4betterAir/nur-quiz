@@ -1,0 +1,65 @@
+{
+  "id": "atlas_more_kairouan",
+  "title": "The Name Beside the Mosque",
+  "subtitle": "A founder’s name and a later building project",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_kairouan",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 253 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A visitor sees the name Sidi ʿUqbah at the Great Mosque of Kairouan. A few lines into the atlas entry, a second name appears. Why does the history of one mosque involve both men?",
+  "sections": [
+    {
+      "heading": "Finding the city",
+      "certainty": "commentary",
+      "label": "Atlas notes · Kairouan entry, location and founding · PDF p. 253",
+      "paragraphs": [
+        "Look south of Tunis and west of Sousse for Kairouan, also written Qayrawān. The atlas links the name to the Persian word kārvān, associated with a camp or caravan. It places the founding of the city by ʿUqbah ibn Nāfiʿ around 670 CE."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reading the names in order",
+      "certainty": "commentary",
+      "label": "Atlas notes · Kairouan entry, Great Mosque and Aghlabids · PDF p. 253",
+      "paragraphs": [
+        "The mosque bears ʿUqbah’s name. The atlas associates major building work there with Ziyādat Allāh I, a later Aghlabid ruler. It describes the Aghlabid period as a time of great prosperity for Kairouan. A building can carry the memory of a city’s beginnings through many changes."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The atlas links the city’s name to a Persian word.",
+    "The founder of Kairouan and the later patron of the mosque had different roles."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Kairouan entry, location and founding · PDF p. 253",
+      "usage": "Source for “Finding the city”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Kairouan entry, Great Mosque and Aghlabids · PDF p. 253",
+      "usage": "Source for “Reading the names in order”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 253 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

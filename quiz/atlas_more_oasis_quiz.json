@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which other name does the atlas give for the oasis city of Tadmur?",
+    "options": [
+      "Palmyra",
+      "Aleppo",
+      "Damascus",
+      "Busra"
+    ],
+    "answer": "Palmyra",
+    "explanation": "The account of Palmyra gives Tadmur as the Arabic name.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_oasis",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What made Palmyra a welcome stop for caravans in the Syrian Desert?",
+    "options": [
+      "An oasis",
+      "A snowy pass",
+      "An island ferry",
+      "A sea harbour"
+    ],
+    "answer": "An oasis",
+    "explanation": "An oasis offers water in a dry landscape, making it a useful stop on a long crossing.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_oasis",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Whom does the atlas credit with expanding Palmyra?",
+    "options": [
+      "Queen Bilqīs",
+      "Queen Arwa",
+      "Queen Zenobia",
+      "Queen Shajar al-Durr"
+    ],
+    "answer": "Queen Zenobia",
+    "explanation": "The note on the oasis city connects its growth with Zenobia.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_oasis",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which journey from Damascus matches the atlas description of the wheat-growing plain?",
+    "options": [
+      "Northeast to Tadmur",
+      "South to Hauran",
+      "Northeast to Hauran",
+      "South to Tadmur"
+    ],
+    "answer": "South to Hauran",
+    "explanation": "The author places Hauran to the south. The route northeast leads towards Palmyra.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_oasis",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which caliph appointed ʿAlqamah ibn ʿUlāthah to govern Hauran, according to the note?",
+    "options": [
+      "ʿAlī ibn Abī Ṭālib",
+      "ʿUthmān ibn ʿAffān",
+      "Abū Bakr",
+      "ʿUmar ibn al-Khaṭṭāb"
+    ],
+    "answer": "ʿUmar ibn al-Khaṭṭāb",
+    "explanation": "The Hauran entry attributes the appointment to the second caliph, ʿUmar.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_oasis",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  }
+]

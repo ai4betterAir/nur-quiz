@@ -1,0 +1,98 @@
+[
+  {
+    "question": "How were the two scholars named in the Juwayn district entry related?",
+    "options": [
+      "Uncle and nephew",
+      "Father and son",
+      "Two cousins",
+      "Two brothers"
+    ],
+    "answer": "Father and son",
+    "explanation": "ʿAbdullāh ibn Yūsuf was the father of ʿAbd al-Malik al-Juwaynī.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_scholars",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which title does the atlas give to ʿAbd al-Malik al-Juwaynī?",
+    "options": [
+      "The Lawgiver",
+      "The Magnificent",
+      "Imam al-Ḥaramayn",
+      "The Traveller"
+    ],
+    "answer": "Imam al-Ḥaramayn",
+    "explanation": "The district entry uses Imam al-Ḥaramayn for the younger of the two scholars.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_scholars",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Where did the caravan route through the Juwayn district begin in the atlas account?",
+    "options": [
+      "Mosul",
+      "Bistam",
+      "Kabul",
+      "Zaranj"
+    ],
+    "answer": "Bistam",
+    "explanation": "The note locates the district on a route starting from Bistam.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_scholars",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "A map labels the ruins of Azadwar in Juwayn Valley. In which direction would you look for Joghatay?",
+    "options": [
+      "Southeast",
+      "Northeast",
+      "Northwest",
+      "Southwest"
+    ],
+    "answer": "Southeast",
+    "explanation": "The atlas places Joghatay southeast of the old capital’s ruins.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_scholars",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A catalogue describes a Juwayn on the Farah Rud. Which entry is the closest match?",
+    "options": [
+      "The old capital Azadwar",
+      "The village in Sistan",
+      "The town of Joghatay",
+      "The district near Nishapur"
+    ],
+    "answer": "The village in Sistan",
+    "explanation": "The river identifies the Afghan village. The two scholars belong to the other entry.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_scholars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

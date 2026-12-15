@@ -1,0 +1,65 @@
+{
+  "id": "atlas_more_helmand",
+  "title": "A River and a Scholar’s Home",
+  "subtitle": "How the name Bust leads to a hadith scholar",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_more_helmand",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 149, 161 (492-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "On one page, Bust is a place a river passes. Twelve pages later, a few lines about the same place take us back to the childhood of Ibn Ḥibbān.",
+  "sections": [
+    {
+      "heading": "From the mountains to the wetlands",
+      "certainty": "commentary",
+      "label": "Atlas notes · Notes 2 and 3 on the Hindmand and Zaranj · PDF p. 149",
+      "paragraphs": [
+        "The atlas uses Hindmand and Helmand for the same river. It rises in the Hindu Kush and flows generally southwest, passing Bust on the way to the wetlands of Hāmūn Helmand. The note on Zaranj places that town beside a salty lake in this region."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the ruins tell us",
+      "certainty": "commentary",
+      "label": "Atlas notes · Entry on Bust · PDF p. 161",
+      "paragraphs": [
+        "Look up Bust again. The atlas places the ruins of the city on the Helmand near the road between Kandahar and Herat. Then it adds a detail that a river map alone could never give us. Ibn Ḥibbān, a scholar of hadith, was born in Bust and grew up there."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The name Hindmand can help a reader follow the Helmand in older accounts.",
+    "A place entry may preserve details about a scholar’s early life."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Notes 2 and 3 on the Hindmand and Zaranj · PDF p. 149",
+      "usage": "Source for “From the mountains to the wetlands”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Entry on Bust · PDF p. 161",
+      "usage": "Source for “What the ruins tell us”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 149, 161 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}
