@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Along which coast does the atlas locate the older region of Bahrain?",
+    "options": [
+      "The Gulf coast",
+      "The Black Sea coast",
+      "The Atlantic coast",
+      "The Caspian coast"
+    ],
+    "answer": "The Gulf coast",
+    "explanation": "The older label applied to a broad stretch along the Gulf.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bahrain",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which places mark the ends of the older coastal description of Bahrain?",
+    "options": [
+      "Muscat and Aden",
+      "Gaza and Alexandria",
+      "Basra and Oman",
+      "Aden and Jeddah"
+    ],
+    "answer": "Basra and Oman",
+    "explanation": "The historical note describes the coast between Basra and Oman.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bahrain",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which city does the atlas name as the capital of the island kingdom of Bahrain?",
+    "options": [
+      "Muscat",
+      "Riyadh",
+      "Manama",
+      "Doha"
+    ],
+    "answer": "Manama",
+    "explanation": "Manama is the capital named in the continuation of the note.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bahrain",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which mainland area does the atlas connect with the older name Bahrain?",
+    "options": [
+      "Al-Ahsa",
+      "Sinai",
+      "The Nile delta",
+      "The Hijaz"
+    ],
+    "answer": "Al-Ahsa",
+    "explanation": "Al-Ahsa in eastern Saudi Arabia lay within the wider historical region.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bahrain",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "An old text places a mainland town in Bahrain. What should a reader check first?",
+    "options": [
+      "The present size of the capital",
+      "The spelling of the island’s airport",
+      "The extent of Bahrain in that period",
+      "The number of bridges to Manama"
+    ],
+    "answer": "The extent of Bahrain in that period",
+    "explanation": "The older name could include mainland settlements beyond the modern kingdom.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bahrain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

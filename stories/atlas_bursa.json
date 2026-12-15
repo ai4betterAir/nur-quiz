@@ -1,0 +1,65 @@
+{
+  "id": "atlas_bursa",
+  "title": "Silk from the Mountain Slopes",
+  "subtitle": "Two towns near the Sea of Marmara",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_bursa",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 316 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A photograph of a mosque stands beside a view of Bursa. The notes on the same page take us into the workshops of two Ottoman towns.",
+  "sections": [
+    {
+      "heading": "A city known for silk",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 316",
+      "paragraphs": [
+        "Bursa lies on the slopes of Mount Uludağ in northwestern Turkey, near the Sea of Marmara. The city served as an early Ottoman capital. The atlas says that much of the silk used by the royal household came from Bursa."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Ceramics in a second town",
+      "certainty": "commentary",
+      "label": "Photograph and notes · PDF p. 316",
+      "paragraphs": [
+        "Another caption on the page identifies the Green Mosque of Nicaea and gives the name İznik in brackets. The note on this town mentions its ceramic industry. An old label saying Nicaea and a new label saying İznik could belong to ceramics from the same town."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Bursa’s story includes a court and a silk industry.",
+    "İznik and Nicaea are two names for one town."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 4, Bursa · PDF p. 316",
+      "usage": "Basis for the section “A city known for silk” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Green Mosque photograph and note 3 on Nicaea · PDF p. 316",
+      "usage": "Basis for the section “Ceramics in a second town” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 316 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

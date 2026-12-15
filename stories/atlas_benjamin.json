@@ -1,0 +1,65 @@
+{
+  "id": "atlas_benjamin",
+  "title": "A Letter for Benjamin",
+  "subtitle": "How a promise reached a community in Egypt",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_benjamin",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 487, 489 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "The atlas ends its biographies with a Christian leader in Egypt. In this account, a letter from ʿAmr ibn al-ʿAs made a public return possible after years away.",
+  "sections": [
+    {
+      "heading": "From a village in the delta",
+      "certainty": "commentary",
+      "label": "Atlas text · PDF p. 487",
+      "paragraphs": [
+        "Benjamin came from Barshit in the western Nile delta. The son of wealthy parents, he chose a monastic life. He later became patriarch, a leader of Egypt’s Coptic Christian community. A period of religious conflict led him to go into hiding."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A welcome in Alexandria",
+      "certainty": "commentary",
+      "label": "Atlas text · PDF p. 489",
+      "paragraphs": [
+        "The atlas relates that ʿAmr wrote to the officials of Egypt promising Benjamin protection so he could return to care for his community. Benjamin received a joyful welcome in Alexandria. After his death the Copts chose Agathon to follow him as patriarch."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Benjamin chose religious service early in life.",
+    "The account connects a written promise with his return to community leadership."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Patriarch Benjamin, early life · PDF p. 487",
+      "usage": "Basis for the section “From a village in the delta” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Patriarch Benjamin, return and succession · PDF p. 489",
+      "usage": "Basis for the section “A welcome in Alexandria” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 487, 489 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

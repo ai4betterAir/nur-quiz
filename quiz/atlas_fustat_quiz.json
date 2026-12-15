@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What landmark did neighbours use to give directions in the story of Fustat?",
+    "options": [
+      "A tent",
+      "A bridge",
+      "A tower",
+      "A fountain"
+    ],
+    "answer": "A tent",
+    "explanation": "Neighbours described which side of the tent they lived on.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fustat",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which side of the Nile does the atlas associate with the first settlement of Fustat?",
+    "options": [
+      "West bank",
+      "Both banks at once",
+      "An island in the middle",
+      "East bank"
+    ],
+    "answer": "East bank",
+    "explanation": "The account places the tent on the eastern bank.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fustat",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the old canal near Fustat need restoring?",
+    "options": [
+      "An island had disappeared",
+      "Sediment had filled it",
+      "The river had frozen",
+      "A town had changed its name"
+    ],
+    "answer": "Sediment had filled it",
+    "explanation": "Dirt and sediment had collected in the old waterway.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fustat",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Where were supplies such as wheat meant to go from Fustat in the canal account?",
+    "options": [
+      "Sicily",
+      "Khorasan",
+      "Sindh",
+      "The Hijaz"
+    ],
+    "answer": "The Hijaz",
+    "explanation": "The account links the canal to sending food towards the Hijaz.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fustat",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which person connects the story of Fustat’s landmark with the restoration of its canal?",
+    "options": [
+      "Nizam al-Mulk",
+      "Tariq ibn Ziyad",
+      "Hārūn al-Rashīd",
+      "ʿAmr ibn al-ʿAs"
+    ],
+    "answer": "ʿAmr ibn al-ʿAs",
+    "explanation": "The tent is associated with ʿAmr and the atlas also credits him with ordering the canal restored.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fustat",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

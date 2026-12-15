@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which river forms the delta near the city of Azov?",
+    "options": [
+      "Don",
+      "Danube",
+      "Nile",
+      "Jordan"
+    ],
+    "answer": "Don",
+    "explanation": "The atlas places the port near the mouth of the Don.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_azov",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the expression river port of Azov identify?",
+    "options": [
+      "A town",
+      "A sea",
+      "A mountain",
+      "A peninsula"
+    ],
+    "answer": "A town",
+    "explanation": "A river port is a settlement on the river in this passage.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_azov",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which strait joins the Sea of Azov to the Black Sea?",
+    "options": [
+      "Gibraltar",
+      "Bosphorus",
+      "Kerch",
+      "Dardanelles"
+    ],
+    "answer": "Kerch",
+    "explanation": "The Strait of Kerch is the link between these two seas.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_azov",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which landform lies west of the Sea of Azov in the atlas note?",
+    "options": [
+      "The Nile delta",
+      "The island of Crete",
+      "The Crimean Peninsula",
+      "The Sinai Peninsula"
+    ],
+    "answer": "The Crimean Peninsula",
+    "explanation": "The note identifies the Crimean Peninsula as the western neighbour.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_azov",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sequence links the river at Azov with the larger sea to the south?",
+    "options": [
+      "Don, Black Sea, Kerch, Sea of Azov",
+      "Sea of Azov, Don, Black Sea, Kerch",
+      "Don, Sea of Azov, Kerch, Black Sea",
+      "Kerch, Don, Sea of Azov, Black Sea"
+    ],
+    "answer": "Don, Sea of Azov, Kerch, Black Sea",
+    "explanation": "The Don empties into the Sea of Azov, which connects through Kerch to the Black Sea.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_azov",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

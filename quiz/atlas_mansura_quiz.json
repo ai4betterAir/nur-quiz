@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which river supplied the channel near old Brahmanabad?",
+    "options": [
+      "Jordan",
+      "Indus",
+      "Nile",
+      "Oxus"
+    ],
+    "answer": "Indus",
+    "explanation": "The note describes a channel branching from the Indus in Sindh.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mansura",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What consequence of the river changing course does the atlas describe at Brahmanabad?",
+    "options": [
+      "A new sea surrounded the town",
+      "Less water became available",
+      "The river froze each winter",
+      "The town became an island"
+    ],
+    "answer": "Less water became available",
+    "explanation": "A change in the course of the Indus reduced the local water supply.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mansura",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What subject does the Mansura note associate with a book by ʿAbd al-Wahhab al-Fazari?",
+    "options": [
+      "Architecture",
+      "Poetry",
+      "Navigation",
+      "Medicine"
+    ],
+    "answer": "Medicine",
+    "explanation": "The atlas credits him with a work on medicine.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mansura",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Whose works does the atlas say Ibrahim ibn Habib al-Fazari translated?",
+    "options": [
+      "Brahmagupta’s",
+      "Iqbal’s",
+      "Khayyam’s",
+      "Al-Idrisi’s"
+    ],
+    "answer": "Brahmagupta’s",
+    "explanation": "The note attributes the original works to Brahmagupta and the translations to Ibrahim.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mansura",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two details from the Mansura note could support a study of both environment and scholarship in Sindh?",
+    "options": [
+      "The distance between two cities alone",
+      "Two different spellings of a river",
+      "A change in river course and translations of Indian works",
+      "Two titles of works without their setting"
+    ],
+    "answer": "A change in river course and translations of Indian works",
+    "explanation": "The shifting Indus helps explain local water supplies and the translations show ideas passing between languages.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mansura",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

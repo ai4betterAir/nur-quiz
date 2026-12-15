@@ -1,0 +1,65 @@
+{
+  "id": "atlas_gibraltar",
+  "title": "The Rock That Named a Strait",
+  "subtitle": "Following a name from land to water",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_gibraltar",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 260 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "Gibraltar can mean a rock, a place on a peninsula or a passage of water. A photograph and a note help separate those meanings.",
+  "sections": [
+    {
+      "heading": "A name on land",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 260",
+      "paragraphs": [
+        "The atlas traces Gibraltar to Jabal Tariq, the mountain of Tariq. The name recalls Tariq ibn Ziyad. A photograph shows a mosque beside the Rock of Gibraltar. The same place name extends to the narrow peninsula and its city."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A name on water",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 260",
+      "paragraphs": [
+        "The Strait of Gibraltar separates Spain and Morocco, with Europe on one side and Africa on the other. It also joins the Atlantic Ocean to the Mediterranean Sea. What it separates depends on whether you are looking at the land or the water."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Gibraltar preserves a form of the Arabic name Jabal Tariq.",
+    "A strait can divide land and connect waters at the same time."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Gibraltar, origin and uses of the name · PDF p. 260",
+      "usage": "Basis for the section “A name on land” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Gibraltar, description of the strait · PDF p. 260",
+      "usage": "Basis for the section “A name on water” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 260 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

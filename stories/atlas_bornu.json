@@ -1,0 +1,65 @@
+{
+  "id": "atlas_bornu",
+  "title": "Lake Chad and an Island City",
+  "subtitle": "Two African places on one page of the atlas",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_bornu",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 402 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A lake photograph and a note about an island city appear on the same page. To put them on a map, a reader needs to travel from inland Africa to the Indian Ocean.",
+  "sections": [
+    {
+      "heading": "An inland region",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 402",
+      "paragraphs": [
+        "The atlas places Bornu in the north of Nigeria and discusses its earlier connection with Kanem. In explaining a description by Ibn Khaldun, the note points to land between Lake Chad and Dikwa. A photograph shows the lake that helps locate the region."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A city facing the ocean",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 402",
+      "paragraphs": [
+        "The older centre of Mombasa lies on an island off the coast of Kenya in the Indian Ocean. The atlas records Manbasah as a name used by medieval Arab writers. The old name and the island setting help a reader recognise the city in a travel account."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Lake Chad helps locate the historical region of Bornu.",
+    "Manbasah is an older name for Mombasa."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 1 on Bornu and photograph of Lake Chad · PDF p. 402",
+      "usage": "Basis for the section “An inland region” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 2, Mombasa · PDF p. 402",
+      "usage": "Basis for the section “A city facing the ocean” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 402 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which city does the atlas chronology also call Istanbul?",
+    "options": [
+      "Bursa",
+      "Constantinople",
+      "Sofia",
+      "Plovdiv"
+    ],
+    "answer": "Constantinople",
+    "explanation": "The entry gives Istanbul alongside Constantinople.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_columns",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which year in the Common Era is paired with 857 AH in the atlas entries on Constantinople?",
+    "options": [
+      "1253 CE",
+      "1453 CE",
+      "1553 CE",
+      "1353 CE"
+    ],
+    "answer": "1453 CE",
+    "explanation": "Reading across the row gives the pair 857 AH and 1453 CE.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_columns",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which city is written as Brusa in a row of the atlas chronology?",
+    "options": [
+      "Beirut",
+      "Bukhara",
+      "Basra",
+      "Bursa"
+    ],
+    "answer": "Bursa",
+    "explanation": "The chronicle supplies Bursa as the alternative spelling of Brusa.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_columns",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What should a pupil do with the different years in the Bursa note and the chronicle?",
+    "options": [
+      "Choose the larger number automatically",
+      "Erase the earlier entry",
+      "Average the years",
+      "Keep both references and seek another source"
+    ],
+    "answer": "Keep both references and seek another source",
+    "explanation": "The apparent sequence needs checking against further evidence.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_columns",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How does the 857 AH and 1453 CE pair differ from the two years discussed for Bursa?",
+    "options": [
+      "Every pair is a copying error",
+      "The first pair uses two calendars for one event",
+      "The Bursa years are written in different calendars",
+      "The first pair describes two different cities"
+    ],
+    "answer": "The first pair uses two calendars for one event",
+    "explanation": "The Constantinople entries align two calendars. The Bursa passages raise a separate question about dates given in the same calendar.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_columns",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

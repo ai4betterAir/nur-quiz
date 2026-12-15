@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which mountain does the atlas describe beside Damascus?",
+    "options": [
+      "Qasiyun",
+      "Sinai",
+      "Uludağ",
+      "Ararat"
+    ],
+    "answer": "Qasiyun",
+    "explanation": "Mount Qasiyun is a landmark beside the Syrian capital.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_damascus",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What landscape extends east and northeast of Damascus in the atlas?",
+    "options": [
+      "The Syrian Desert",
+      "The Gulf coast",
+      "The Anatolian lakes",
+      "The Nile delta"
+    ],
+    "answer": "The Syrian Desert",
+    "explanation": "The Syrian Desert extends eastwards from Damascus.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_damascus",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What kind of work at Tell al-Salihah provided evidence of early settlement?",
+    "options": [
+      "A new road map",
+      "A river survey",
+      "An archaeological excavation",
+      "A census of modern residents"
+    ],
+    "answer": "An archaeological excavation",
+    "explanation": "Archaeologists dug at the site south of Damascus.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_damascus",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the date 1950 identify in the atlas note on Tell al-Salihah?",
+    "options": [
+      "The first settlement of Syria",
+      "The founding of Damascus",
+      "The year of the excavation",
+      "The naming of Mount Qasiyun"
+    ],
+    "answer": "The year of the excavation",
+    "explanation": "The excavation took place in 1950 and brought much older evidence to light.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_damascus",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which evidence in the Damascus note helps answer how long people lived in the area?",
+    "options": [
+      "The height of the city",
+      "The direction of the desert",
+      "Finds from Tell al-Salihah",
+      "The name of the mountain"
+    ],
+    "answer": "Finds from Tell al-Salihah",
+    "explanation": "The archaeological finds can be dated. The landmarks help with location.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_damascus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

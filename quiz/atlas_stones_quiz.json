@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What does Wadi al-Hijarah mean in the atlas explanation of Guadalajara?",
+    "options": [
+      "Island of palms",
+      "Mountain of light",
+      "Garden of roses",
+      "River of stones"
+    ],
+    "answer": "River of stones",
+    "explanation": "The note connects the expression with stones in a river.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_stones",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which monument does the Guadalajara note mention over the Henares?",
+    "options": [
+      "A bridge",
+      "A clock tower",
+      "A palace",
+      "A minaret"
+    ],
+    "answer": "A bridge",
+    "explanation": "The atlas mentions a bridge from the Muslim period over the river.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_stones",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "In which country does the atlas locate the later city called Guadalajara?",
+    "options": [
+      "Mexico",
+      "Turkey",
+      "Italy",
+      "Morocco"
+    ],
+    "answer": "Mexico",
+    "explanation": "The note distinguishes the later Mexican city from the earlier Spanish one.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_stones",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "In Spain, Guadalajara names a city and what larger area of which it is the capital?",
+    "options": [
+      "A continent",
+      "An island group",
+      "A province",
+      "An ocean"
+    ],
+    "answer": "A province",
+    "explanation": "The city and its province share the name Guadalajara.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_stones",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which extra detail would identify the Spanish Guadalajara in the atlas most clearly?",
+    "options": [
+      "An address in Mexico",
+      "The shared city name alone",
+      "A reference to North America",
+      "A reference to the Henares River"
+    ],
+    "answer": "A reference to the Henares River",
+    "explanation": "The Henares belongs to the account of the Spanish city and its Arabic river name.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_stones",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

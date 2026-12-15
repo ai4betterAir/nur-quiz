@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which lake is pictured on the page describing Bornu?",
+    "options": [
+      "Lake Tiberias",
+      "Lake Victoria",
+      "Lake Chad",
+      "Lake Van"
+    ],
+    "answer": "Lake Chad",
+    "explanation": "The photograph of Lake Chad accompanies the description of Bornu.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bornu",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which earlier state does the atlas discuss in connection with Bornu?",
+    "options": [
+      "The Sultanate of Delhi",
+      "The Emirate of Crete",
+      "Kanem",
+      "Granada"
+    ],
+    "answer": "Kanem",
+    "explanation": "The note describes the historical relationship of Bornu and Kanem.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bornu",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which ocean lies beside Mombasa Island?",
+    "options": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": "Indian Ocean",
+    "explanation": "Mombasa is on Kenya’s Indian Ocean coast.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bornu",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which city does the atlas associate with the medieval Arabic name Manbasah?",
+    "options": [
+      "Mombasa",
+      "Benghazi",
+      "Cairo",
+      "Tunis"
+    ],
+    "answer": "Mombasa",
+    "explanation": "The historical spelling appears in the note on Mombasa.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bornu",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pairing correctly places both African locations in the atlas?",
+    "options": [
+      "Bornu on the Nile and Mombasa in Nigeria",
+      "Bornu in Kenya and Mombasa in Egypt",
+      "Bornu on the Kenyan coast and Mombasa near Lake Chad",
+      "Bornu near Lake Chad and Mombasa on the Kenyan coast"
+    ],
+    "answer": "Bornu near Lake Chad and Mombasa on the Kenyan coast",
+    "explanation": "Bornu is the inland example and Mombasa is the coastal example.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bornu",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

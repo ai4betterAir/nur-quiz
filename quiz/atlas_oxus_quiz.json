@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which river gives Transoxiana its reference point?",
+    "options": [
+      "Oxus",
+      "Jordan",
+      "Tigris",
+      "Indus"
+    ],
+    "answer": "Oxus",
+    "explanation": "The section describes lands beyond the Oxus.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_oxus",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What other name does the atlas give the Oxus in its main text?",
+    "options": [
+      "Jayhun",
+      "Jaxartes",
+      "Euphrates",
+      "Zeravshan"
+    ],
+    "answer": "Jayhun",
+    "explanation": "The author places Jayhun beside the name Oxus.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_oxus",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which modern river name corresponds to the Jaxartes?",
+    "options": [
+      "Volga",
+      "Amu Darya",
+      "Kabul",
+      "Syr Darya"
+    ],
+    "answer": "Syr Darya",
+    "explanation": "The Sogdiana note gives Syr Darya beside Jaxartes.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_oxus",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two areas did Sogdian traders help connect according to the atlas?",
+    "options": [
+      "Egypt and Greece",
+      "Spain and North Africa",
+      "China and Central Asia",
+      "Arabia and Sicily"
+    ],
+    "answer": "China and Central Asia",
+    "explanation": "The note links Sogdian trade with China and Central Asia.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_oxus",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A map shows Sogdiana between the Oxus and Jaxartes. Which labels would preserve that order on a second map?",
+    "options": [
+      "Syr Darya and Amu Darya",
+      "Amu Darya and Syr Darya",
+      "Zeravshan and Jayhun",
+      "Jayhun and Amu Darya"
+    ],
+    "answer": "Amu Darya and Syr Darya",
+    "explanation": "Oxus corresponds to Amu Darya and Jaxartes to Syr Darya. Jayhun is another name for the first river.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_oxus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

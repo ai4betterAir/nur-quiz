@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which river shares its name with the capital of Afghanistan?",
+    "options": [
+      "Jordan",
+      "Nile",
+      "Orontes",
+      "Kabul"
+    ],
+    "answer": "Kabul",
+    "explanation": "Kabul stands on the banks of the Kabul River.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_kabul",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which feature of Kabul’s location does the atlas connect with its importance to merchants?",
+    "options": [
+      "Nearby trade routes",
+      "A Mediterranean island",
+      "A Red Sea inlet",
+      "An Atlantic harbour"
+    ],
+    "answer": "Nearby trade routes",
+    "explanation": "The city lay near routes used for trade.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_kabul",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which ruler does the atlas credit with moving the capital to Kabul from Kandahar?",
+    "options": [
+      "Hārūn al-Rashīd",
+      "Nizam al-Mulk",
+      "Timur Shah Durrani",
+      "Roger II"
+    ],
+    "answer": "Timur Shah Durrani",
+    "explanation": "The account attributes this change of capital to Timur Shah Durrani.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_kabul",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which city held the capital role immediately before the move to Kabul in this account?",
+    "options": [
+      "Herat",
+      "Bukhara",
+      "Balkh",
+      "Kandahar"
+    ],
+    "answer": "Kandahar",
+    "explanation": "The note describes a transfer from Kandahar to Kabul.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_kabul",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "An old map marks Caubul as the Durrani capital. Which reading fits the atlas?",
+    "options": [
+      "It shows a third capital on the coast",
+      "It shows Kandahar under an earlier spelling",
+      "It shows Kabul after the move from Kandahar",
+      "It shows Kabul before the move as capital"
+    ],
+    "answer": "It shows Kabul after the move from Kandahar",
+    "explanation": "Caubul is an older English spelling of Kabul, the destination of the transfer.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_kabul",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

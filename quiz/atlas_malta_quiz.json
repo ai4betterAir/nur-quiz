@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What is the capital of Malta?",
+    "options": [
+      "Valletta",
+      "Córdoba",
+      "Palma",
+      "Palermo"
+    ],
+    "answer": "Valletta",
+    "explanation": "The map marks Valletta on Malta south of Sicily.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_malta",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What improvement to farming does the atlas describe on Malta during Muslim rule?",
+    "options": [
+      "An ocean crossing",
+      "A system of irrigation",
+      "A change of capital",
+      "A new mountain range"
+    ],
+    "answer": "A system of irrigation",
+    "explanation": "Irrigation helps bring water to cultivated land.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_malta",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which is the largest of Majorca, Minorca and Ibiza?",
+    "options": [
+      "Majorca",
+      "Ibiza",
+      "Minorca",
+      "All three are equal"
+    ],
+    "answer": "Majorca",
+    "explanation": "The atlas identifies Majorca as the largest of these islands.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_malta",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "From Valencia, which direction leads across the sea to the Balearic Islands?",
+    "options": [
+      "Directly north",
+      "Directly south",
+      "East",
+      "West"
+    ],
+    "answer": "East",
+    "explanation": "The islands lie east of the Spanish coast near Valencia.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_malta",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which set of map labels places both cities on the correct islands?",
+    "options": [
+      "Valletta on Sicily and Palma on Ibiza",
+      "Valletta on Malta and Palma on Majorca",
+      "Valletta on Majorca and Palma on Malta",
+      "Valletta on Crete and Palma on Minorca"
+    ],
+    "answer": "Valletta on Malta and Palma on Majorca",
+    "explanation": "The Malta map labels Valletta and the Balearic map places Palma on Majorca.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_malta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

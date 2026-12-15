@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What does the name al-Jazīrah mean in the atlas account?",
+    "options": [
+      "Pass",
+      "Forest",
+      "Garden",
+      "Island"
+    ],
+    "answer": "Island",
+    "explanation": "The land between the rivers reminded people of an island.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jazirah",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two rivers frame the land called Mesopotamia?",
+    "options": [
+      "Oxus and Indus",
+      "Kabul and Nile",
+      "Tigris and Euphrates",
+      "Nile and Jordan"
+    ],
+    "answer": "Tigris and Euphrates",
+    "explanation": "The note follows the Tigris and Euphrates around the region.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jazirah",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which older district does the atlas place in the north of al-Jazīrah?",
+    "options": [
+      "Diyār Bakr",
+      "The Hijaz",
+      "Diyār Rabīʿah",
+      "Diyār Muḍar"
+    ],
+    "answer": "Diyār Bakr",
+    "explanation": "The note puts Diyār Bakr in the north, Diyār Muḍar in the west and Diyār Rabīʿah in the east.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jazirah",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which set of modern countries includes the historical region of al-Jazīrah?",
+    "options": [
+      "Iraq, Syria and Turkey",
+      "Turkey, Iran and Oman",
+      "Iraq, Jordan and Egypt",
+      "Syria, Lebanon and Jordan"
+    ],
+    "answer": "Iraq, Syria and Turkey",
+    "explanation": "The historical region extends into parts of Iraq, Syria and Turkey.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jazirah",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A town is described as being in Diyār Muḍar. Where in the atlas account should a reader look?",
+    "options": [
+      "Western al-Jazīrah between the rivers",
+      "Eastern al-Jazīrah between the rivers",
+      "The islands off the Arabian coast",
+      "Northern al-Jazīrah between the rivers"
+    ],
+    "answer": "Western al-Jazīrah between the rivers",
+    "explanation": "Diyār Muḍar is the western district of the region framed by the Tigris and Euphrates.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jazirah",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

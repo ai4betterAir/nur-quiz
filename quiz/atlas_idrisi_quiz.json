@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which island did al-Idrisi visit at the invitation of Roger II?",
+    "options": [
+      "Cyprus",
+      "Sicily",
+      "Crete",
+      "Malta"
+    ],
+    "answer": "Sicily",
+    "explanation": "The atlas describes an invitation to Sicily from King Roger II.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_idrisi",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair of cities does the atlas associate with al-Idrisi’s early education?",
+    "options": [
+      "Mosul and Raqqah",
+      "Cairo and Damascus",
+      "Córdoba and Marrakesh",
+      "Kabul and Herat"
+    ],
+    "answer": "Córdoba and Marrakesh",
+    "explanation": "The brief biography names Córdoba and Marrakesh as places of study.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_idrisi",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Where is north on al-Idrisi’s map as shown in the atlas?",
+    "options": [
+      "At the top",
+      "On the right",
+      "At the bottom",
+      "On the left"
+    ],
+    "answer": "At the bottom",
+    "explanation": "The reproduced map places south above and north below.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_idrisi",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What stays the same when you rotate a paper map half a turn?",
+    "options": [
+      "Which places are neighbours",
+      "Which town appears farthest left",
+      "Which town appears closest to you",
+      "Which direction faces away from you"
+    ],
+    "answer": "Which places are neighbours",
+    "explanation": "Turning the paper changes its orientation while the places keep their relative positions.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_idrisi",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A pupil compares a north-up sketch of Sicily with the south-up example from al-Idrisi. How can the pupil align their directions?",
+    "options": [
+      "Rotate one sheet half a turn",
+      "Rotate one sheet a quarter turn",
+      "Slide both sheets to the right",
+      "Rotate both sheets half a turn"
+    ],
+    "answer": "Rotate one sheet half a turn",
+    "explanation": "Only one sheet needs to turn through 180 degrees for both north labels to point the same way.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_idrisi",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

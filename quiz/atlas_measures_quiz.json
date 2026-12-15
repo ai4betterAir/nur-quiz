@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What could a traveller describe in farsakhs?",
+    "options": [
+      "The colour of a road",
+      "The weight of a coin",
+      "The area of a field",
+      "The length of a journey"
+    ],
+    "answer": "The length of a journey",
+    "explanation": "The atlas puts the farsakh in its list of distances.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_measures",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which atlas heading would help a reader understand the size of a field in jareebs?",
+    "options": [
+      "Calendar dates",
+      "Areas",
+      "Distances",
+      "Coinage"
+    ],
+    "answer": "Areas",
+    "explanation": "A jareeb measures land area, so it appears with the faddan.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_measures",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which metal does the coinage table associate with the dinar?",
+    "options": [
+      "Gold",
+      "Copper",
+      "Iron",
+      "Silver"
+    ],
+    "answer": "Gold",
+    "explanation": "The dinar entry gives a weight of gold.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_measures",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which coin does the atlas associate with a weight of silver?",
+    "options": [
+      "Dirham",
+      "Fals",
+      "Sovereign",
+      "Dinar"
+    ],
+    "answer": "Dirham",
+    "explanation": "The dirham is the silver coin in this list.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_measures",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A record describes a field in faddans and a payment in dirhams. Which two tables should a reader open in order?",
+    "options": [
+      "Distances then areas",
+      "Coinage then distances",
+      "Areas then distances",
+      "Areas then coinage"
+    ],
+    "answer": "Areas then coinage",
+    "explanation": "The faddan is a land measure and the dirham belongs to the coinage list.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_measures",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

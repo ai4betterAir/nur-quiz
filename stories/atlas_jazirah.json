@@ -1,0 +1,65 @@
+{
+  "id": "atlas_jazirah",
+  "title": "An Island Without an Ocean",
+  "subtitle": "How two rivers gave a region its name",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_jazirah",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 137 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "Look for al-Jazīrah on a map of inland towns and you may wonder why its name means island. Follow the two great rivers and the name starts to make sense.",
+  "sections": [
+    {
+      "heading": "An outline in water",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 137",
+      "paragraphs": [
+        "The Tigris and Euphrates frame the land in the atlas note. The author compares the outline to an island. The note also gives a Greek name for the wider land between these rivers, Mesopotamia. Al-Jazīrah came to describe its northern part."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Three older labels",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 137",
+      "paragraphs": [
+        "On the older regional map imagine Diyār Rabīʿah in the east, Diyār Muḍar in the west and Diyār Bakr in the north. On a present-day political map the region extends across parts of Iraq, Syria and Turkey. The two sets of three labels divide the land differently."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The rivers explain the island comparison.",
+    "Historical districts may cross present borders."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note on al-Jazīrah, the rivers · PDF p. 137",
+      "usage": "Basis for the section “An outline in water” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note on al-Jazīrah, the districts · PDF p. 137",
+      "usage": "Basis for the section “Three older labels” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 137 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

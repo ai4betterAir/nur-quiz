@@ -1,0 +1,65 @@
+{
+  "id": "atlas_bukhara",
+  "title": "A Market and a Place to Rest",
+  "subtitle": "How travellers left their mark near Bukhara",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_bukhara",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 162 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A trader needs a place to sell goods and somewhere to rest along the way. Two neighbouring places in the atlas tell those parts of the story.",
+  "sections": [
+    {
+      "heading": "At the market",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 162",
+      "paragraphs": [
+        "Bukhara lies in the lower basin of the Zeravshan River in Uzbekistan. As traffic along the Silk Road grew, the city flourished as a market. Here traders could meet others whose journeys began far from their own."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Between the city and the river",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 162",
+      "paragraphs": [
+        "Between Bukhara and the Oxus stood Beykand. The atlas describes many sarais there, inns where travellers could stay. Ruins mark the site of the old town. Those inns offer a second clue to the journeys that once brought life to the area."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Bukhara became a market on the Silk Road.",
+    "Inns are evidence of the needs of travellers."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Bukhara and the Silk Road · PDF p. 162",
+      "usage": "Basis for the section “At the market” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 1, Beykand · PDF p. 162",
+      "usage": "Basis for the section “Between the city and the river” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 162 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

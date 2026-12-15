@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What kind of land forms the barrier described in the name Hijaz?",
+    "options": [
+      "A lake",
+      "An island",
+      "A delta",
+      "Mountains"
+    ],
+    "answer": "Mountains",
+    "explanation": "The As-Sarāt mountains divide the lowlands from the interior.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_hijaz",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two regions does the atlas place on opposite sides of the Hijaz?",
+    "options": [
+      "Yemen and Oman",
+      "Iraq and Bahrain",
+      "Tihāmah and Najd",
+      "Sinai and Syria"
+    ],
+    "answer": "Tihāmah and Najd",
+    "explanation": "Tihāmah lies towards the coast and Najd lies inland.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_hijaz",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which region does the text beside Map 2 assign to Madinah?",
+    "options": [
+      "Najd",
+      "Al-ʿArūḍ",
+      "Yemen",
+      "Hijaz"
+    ],
+    "answer": "Hijaz",
+    "explanation": "The atlas places Madinah in the mountain region of the Hijaz.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_hijaz",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What quality of the land does the atlas associate with the name Najd?",
+    "options": [
+      "Deep shade",
+      "Saltiness",
+      "Elevation",
+      "Frequent floods"
+    ],
+    "answer": "Elevation",
+    "explanation": "The note on Najd connects its name with high ground.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_hijaz",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Following the three bands on the atlas from western Arabia inland, which order fits?",
+    "options": [
+      "Hijaz, Najd, Tihāmah",
+      "Tihāmah, Najd, Hijaz",
+      "Najd, Hijaz, Tihāmah",
+      "Tihāmah, Hijaz, Najd"
+    ],
+    "answer": "Tihāmah, Hijaz, Najd",
+    "explanation": "The barrier of the Hijaz lies between the coastal lowlands and the higher interior.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_hijaz",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

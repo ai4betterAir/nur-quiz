@@ -1,0 +1,65 @@
+{
+  "id": "atlas_kabul",
+  "title": "A Capital Changes Its Address",
+  "subtitle": "Kabul’s river, roads and older spelling",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_kabul",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 161–162 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "On an older English map a pupil reads Caubul. The river offers a clue to the city’s familiar name.",
+  "sections": [
+    {
+      "heading": "A city on a river",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 161",
+      "paragraphs": [
+        "Kabul, once written Caubul in English, stands on the Kabul River. The atlas points to the nearby trade routes when explaining why so many people took an interest in this city over the centuries."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A new seat of government",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF pp. 161–162",
+      "paragraphs": [
+        "The note tells how Timur Shah Durrani transferred his capital from Kandahar to Kabul. Both names belong on a map of Afghanistan. A map showing the capital before the move would put its special symbol beside a different city."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An older spelling may hide a familiar city.",
+    "A capital symbol depends on the year of the map."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 4, Kabul and its trade routes · PDF p. 161",
+      "usage": "Basis for the section “A city on a river” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Continuation of note 4, the Durrani capital · PDF pp. 161–162",
+      "usage": "Basis for the section “A new seat of government” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 161–162 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What shares the name Van with a lakeside town in Turkey?",
+    "options": [
+      "A desert",
+      "A lake",
+      "A sea",
+      "An island group"
+    ],
+    "answer": "A lake",
+    "explanation": "The town of Van stands beside Lake Van.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_van",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does saline mean in the description of Lake Van?",
+    "options": [
+      "Salty",
+      "Shallow",
+      "Muddy",
+      "Frozen"
+    ],
+    "answer": "Salty",
+    "explanation": "Saline describes water containing dissolved salts.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_van",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which crops does the atlas mention around Lake Van?",
+    "options": [
+      "Rubber and sugar cane",
+      "Coffee and tea",
+      "Fruit and grain",
+      "Cocoa and bananas"
+    ],
+    "answer": "Fruit and grain",
+    "explanation": "The agricultural land around the lake is described as growing fruit and grain.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_van",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What role does the Deli have in the Lake Van note?",
+    "options": [
+      "It names a local crop",
+      "It feeds the lake",
+      "It names a mountain pass",
+      "It is a lakeside town"
+    ],
+    "answer": "It feeds the lake",
+    "explanation": "The Deli is one of the rivers flowing into the lake.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_van",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A pupil thinks nearby orchards prove Lake Van has fresh water. What evidence should the pupil consider?",
+    "options": [
+      "The atlas describes both salty water and nearby farms",
+      "Ahlat is also a town",
+      "The town shares the lake’s name",
+      "Tatvan is on the shore"
+    ],
+    "answer": "The atlas describes both salty water and nearby farms",
+    "explanation": "The farms and the saline lake exist side by side. The note does not say the farms use lake water.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_van",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

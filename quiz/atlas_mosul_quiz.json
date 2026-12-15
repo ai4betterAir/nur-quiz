@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Near which Iraqi city does the atlas locate the ruins of Nineveh?",
+    "options": [
+      "Basra",
+      "Kufa",
+      "Mosul",
+      "Najaf"
+    ],
+    "answer": "Mosul",
+    "explanation": "The remains of ancient Nineveh are close to Mosul.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mosul",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What is the name of the governorate whose capital is Mosul?",
+    "options": [
+      "Nineveh",
+      "Babil",
+      "Karbala",
+      "Basra"
+    ],
+    "answer": "Nineveh",
+    "explanation": "The governorate preserves the name of the nearby ancient city.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mosul",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "On which river does the atlas place Raqqah?",
+    "options": [
+      "Indus",
+      "Nile",
+      "Jordan",
+      "Euphrates"
+    ],
+    "answer": "Euphrates",
+    "explanation": "Raqqah stands on the Euphrates in northern Syria.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mosul",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the atlas connect Raqqah with the name Madīnat al-Rashīd?",
+    "options": [
+      "A new island appeared nearby",
+      "A river was renamed there",
+      "A governorate moved to Iraq",
+      "A caliph used it as a summer capital"
+    ],
+    "answer": "A caliph used it as a summer capital",
+    "explanation": "The name recalls the summers of Hārūn al-Rashīd in Raqqah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mosul",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two captions correctly distinguish Mosul from Raqqah?",
+    "options": [
+      "Mosul in Syria, Raqqah in Iraq",
+      "Mosul near Nineveh, Raqqah on the Euphrates",
+      "Mosul called Madīnat al-Rashīd, Raqqah in Nineveh",
+      "Mosul on the Nile, Raqqah near Nineveh"
+    ],
+    "answer": "Mosul near Nineveh, Raqqah on the Euphrates",
+    "explanation": "The first clue belongs to northern Iraq and the second to northern Syria.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mosul",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

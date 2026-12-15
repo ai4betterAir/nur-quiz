@@ -1,0 +1,98 @@
+[
+  {
+    "question": "On which island is Palermo?",
+    "options": [
+      "Malta",
+      "Crete",
+      "Cyprus",
+      "Sicily"
+    ],
+    "answer": "Sicily",
+    "explanation": "The atlas describes Palermo as a capital on Sicily.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_palermo",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What kind of building is San Cataldo in the Palermo photograph?",
+    "options": [
+      "A church",
+      "A market",
+      "A school",
+      "A library"
+    ],
+    "answer": "A church",
+    "explanation": "The photograph’s caption identifies San Cataldo as a church.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_palermo",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "In which language did Iqbal write the poem on Sicily discussed in the atlas?",
+    "options": [
+      "Italian",
+      "Spanish",
+      "Greek",
+      "Urdu"
+    ],
+    "answer": "Urdu",
+    "explanation": "The note introduces his Urdu poem about Sicily.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_palermo",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "In Iqbal’s image of the sea as a watery desert, what acts as a guide?",
+    "options": [
+      "Sicily",
+      "A city in Syria",
+      "A mountain in Spain",
+      "A river in Egypt"
+    ],
+    "answer": "Sicily",
+    "explanation": "The poet imagines the island guiding a traveller across open water.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_palermo",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pairing correctly separates a historical role from a poetic image in the Sicily lesson?",
+    "options": [
+      "Palermo as guide, Sicily as river",
+      "Palermo as capital, Sicily as guide",
+      "Palermo as desert, Sicily as capital",
+      "Palermo as ship, Sicily as church"
+    ],
+    "answer": "Palermo as capital, Sicily as guide",
+    "explanation": "The atlas gives Palermo a political role and the poem gives the island an imaginative role.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_palermo",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

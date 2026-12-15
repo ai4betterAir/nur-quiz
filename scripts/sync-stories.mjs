@@ -113,6 +113,11 @@ const collections = [
     id: "messengers", title: "Life and Times of the Messengers", page: "messengers.html",
     source: "458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
     first: "times_editors", parts: 12, bookends: false, newPrefix: "times_"
+  },
+  {
+    id: "atlas", title: "Atlas of the Islamic Conquests", page: "atlas.html",
+    source: "562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+    first: "atlas_contents", parts: 10, bookends: false, newPrefix: "atlas_"
   }
 ];
 const byId = new Map(stories.map(s => [s.id, s]));

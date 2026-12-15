@@ -1,0 +1,65 @@
+{
+  "id": "atlas_vizier",
+  "title": "One Minister, Three Sultans",
+  "subtitle": "How to follow a person through a change of reign",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_vizier",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 387 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "Turn a page in a list of rulers and a new reign may begin. Turn the same page in the career of a minister and the name beside the job may stay the same.",
+  "sections": [
+    {
+      "heading": "The steps in a career",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 387",
+      "paragraphs": [
+        "The atlas traces the career of Sokollu Muhammad Pasha from Bosnia through a series of Ottoman offices. His appointments included governor-general of Rumelia, third vizier and second vizier. In 1565 he became grand vizier, the senior minister."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A longer line on the timeline",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 387",
+      "paragraphs": [
+        "The note gives his years as grand vizier as 1565 to 1579. It names three sultans during that time, Suleiman the Magnificent, Selim II and Murad III. Draw one line for the minister’s term and three shorter pieces above it for the parts of those reigns he served."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An official can hold several posts over a lifetime.",
+    "A single term in office can overlap several reigns."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 3, Sokollu Muhammad Pasha’s appointments · PDF p. 387",
+      "usage": "Basis for the section “The steps in a career” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 3, the grand vizier’s term · PDF p. 387",
+      "usage": "Basis for the section “A longer line on the timeline” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 387 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

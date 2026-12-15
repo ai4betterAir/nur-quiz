@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which region does the atlas associate with Sokollu Muhammad Pasha’s early life?",
+    "options": [
+      "Sicily",
+      "Bosnia",
+      "The Hijaz",
+      "Sindh"
+    ],
+    "answer": "Bosnia",
+    "explanation": "The atlas describes his origins in Bosnia.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_vizier",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which office came immediately before grand vizier in the atlas list of Sokollu’s posts?",
+    "options": [
+      "Third vizier",
+      "Second vizier",
+      "Governor-general of Rumelia",
+      "Governor of Bosnia"
+    ],
+    "answer": "Second vizier",
+    "explanation": "The list puts his term as second vizier just before his appointment in 1565.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_vizier",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How many sultans did Sokollu serve as grand vizier according to the atlas?",
+    "options": [
+      "Three",
+      "Two",
+      "One",
+      "Four"
+    ],
+    "answer": "Three",
+    "explanation": "The note names Suleiman, Selim II and Murad III.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_vizier",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who follows Suleiman the Magnificent in the list of sultans served by Sokollu as grand vizier?",
+    "options": [
+      "Murad III",
+      "Selim II",
+      "Selim I",
+      "Orhan"
+    ],
+    "answer": "Selim II",
+    "explanation": "Selim II appears between Suleiman and Murad III.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_vizier",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which timeline best represents Sokollu’s career as grand vizier from 1565 to 1579?",
+    "options": [
+      "One reign ending before his first appointment",
+      "One term overlapping parts of three reigns",
+      "Three reigns that all ended before 1565",
+      "Three unrelated terms under one ruler"
+    ],
+    "answer": "One term overlapping parts of three reigns",
+    "explanation": "His continuous term crossed two changes of sultan.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_vizier",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

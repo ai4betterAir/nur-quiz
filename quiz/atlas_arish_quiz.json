@@ -1,0 +1,98 @@
+[
+  {
+    "question": "On which peninsula is al-Arish located?",
+    "options": [
+      "Iberian Peninsula",
+      "Sinai",
+      "Arabian Peninsula",
+      "Anatolia"
+    ],
+    "answer": "Sinai",
+    "explanation": "The town lies on Sinai’s Mediterranean shore.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_arish",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Where does the atlas place al-Arish relative to Gaza?",
+    "options": [
+      "Southwest",
+      "Southeast",
+      "Northwest",
+      "Northeast"
+    ],
+    "answer": "Southwest",
+    "explanation": "The note gives a distance of about eighty kilometres to the southwest.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_arish",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What kind of groves appear in the description of al-Arish?",
+    "options": [
+      "Apples",
+      "Date palms",
+      "Almonds",
+      "Olives"
+    ],
+    "answer": "Date palms",
+    "explanation": "The description places date groves near white sand and blue water.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_arish",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which older name for al-Arish is recorded in the atlas?",
+    "options": [
+      "Jubail",
+      "Qurtubah",
+      "Saida",
+      "Laris"
+    ],
+    "answer": "Laris",
+    "explanation": "The note records Laris as an earlier name for this coastal town.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_arish",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which clue would help locate the place called Laris in the atlas most precisely?",
+    "options": [
+      "A coastal town beside blue water",
+      "A beach with white sand and palms",
+      "Southwest of Gaza on the Mediterranean",
+      "A town with large groves of date palms"
+    ],
+    "answer": "Southwest of Gaza on the Mediterranean",
+    "explanation": "The older name belongs to al-Arish. The coast and direction narrow the location more than the scenery does.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_arish",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

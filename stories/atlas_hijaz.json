@@ -1,0 +1,65 @@
+{
+  "id": "atlas_hijaz",
+  "title": "A Name for a Barrier",
+  "subtitle": "A mountain range between two regions of Arabia",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_hijaz",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 66–67 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "On the atlas map, Madinah sits near a change of colour. The explanation for that band of colour begins with the mountains.",
+  "sections": [
+    {
+      "heading": "Across the mountains",
+      "certainty": "commentary",
+      "label": "Atlas text · PDF p. 66",
+      "paragraphs": [
+        "The atlas describes the As-Sarāt range stretching between Syria and Yemen. The mountains divide the low country of Tihāmah from the interior called Najd. The author explains the name Hijaz through this idea of a barrier between two regions."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Read the colours",
+      "certainty": "commentary",
+      "label": "Map and notes · PDF p. 67",
+      "paragraphs": [
+        "The key gives Tihāmah, Hijaz and Najd separate colours. From the western coast towards the interior, a finger crosses those three bands in turn. The text places Madinah in the Hijaz. It connects the name Najd with land that stands high."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A landscape can give a region its name.",
+    "A map key explains what each band of colour means."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Geographical division of the Arabian Peninsula, item 2 · PDF p. 66",
+      "usage": "Basis for the section “Across the mountains” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Map 2, key and accompanying text on Najd · PDF p. 67",
+      "usage": "Basis for the section “Read the colours” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 66–67 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

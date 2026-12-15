@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which of these can take a picture of the land from space for a mapmaker?",
+    "options": [
+      "A ruler",
+      "A satellite",
+      "A printing press",
+      "A compass"
+    ],
+    "answer": "A satellite",
+    "explanation": "Kamal describes satellite photographs as a resource for making maps.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contours",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What do points on the same contour line have in common?",
+    "options": [
+      "Height",
+      "Population",
+      "Distance from the sea",
+      "Town name"
+    ],
+    "answer": "Height",
+    "explanation": "A contour follows a single elevation across the landscape.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contours",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How many maps does the edition note give for the English atlas?",
+    "options": [
+      "143",
+      "151",
+      "134",
+      "115"
+    ],
+    "answer": "151",
+    "explanation": "The small note specifies 151 for the English and Urdu versions.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contours",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why might two readers find 134 and 151 as map counts in Kamal’s atlas?",
+    "options": [
+      "The figures give mountain heights",
+      "A note gives a count for particular editions",
+      "One number counts cities",
+      "One number counts years"
+    ],
+    "answer": "A note gives a count for particular editions",
+    "explanation": "The main text gives 134 and the edition note gives 151.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contours",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair of clues would help a reader study land height and then check the map count for the English edition?",
+    "options": [
+      "Longitude and the binding",
+      "Page size and a compass rose",
+      "Latitude and the author’s name",
+      "Contours and the edition note"
+    ],
+    "answer": "Contours and the edition note",
+    "explanation": "Contours describe the land while the edition note identifies the relevant map count.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contours",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

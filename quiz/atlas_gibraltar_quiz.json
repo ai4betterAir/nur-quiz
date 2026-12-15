@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which building does the atlas photograph identify beside the Rock of Gibraltar?",
+    "options": [
+      "A railway station",
+      "A mosque",
+      "A school",
+      "A museum"
+    ],
+    "answer": "A mosque",
+    "explanation": "The caption identifies the building beside the rock as a mosque.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_gibraltar",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Whose name does the atlas recognise in Jabal Tariq?",
+    "options": [
+      "Tariq ibn Ziyad",
+      "Al-Idrisi",
+      "Ibn Khaldun",
+      "Ibn Battuta"
+    ],
+    "answer": "Tariq ibn Ziyad",
+    "explanation": "The Arabic name for the rock recalls Tariq ibn Ziyad.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_gibraltar",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two countries face one another across the Strait of Gibraltar?",
+    "options": [
+      "Spain and Italy",
+      "Morocco and Egypt",
+      "France and Tunisia",
+      "Spain and Morocco"
+    ],
+    "answer": "Spain and Morocco",
+    "explanation": "Spain lies on the European side and Morocco on the African side.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_gibraltar",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which waters meet through the Strait of Gibraltar?",
+    "options": [
+      "Black Sea and Sea of Marmara",
+      "Red Sea and Arabian Sea",
+      "Atlantic Ocean and Mediterranean Sea",
+      "Mediterranean Sea and Black Sea"
+    ],
+    "answer": "Atlantic Ocean and Mediterranean Sea",
+    "explanation": "The strait connects the Mediterranean with the Atlantic.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_gibraltar",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "An account says a ship sailed through Gibraltar. Which meaning best fits the sentence?",
+    "options": [
+      "The city on the peninsula",
+      "The mosque beside the rock",
+      "The mountain called Jabal Tariq",
+      "The strait between Europe and Africa"
+    ],
+    "answer": "The strait between Europe and Africa",
+    "explanation": "The verb sailed and the word through point to the water passage.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_gibraltar",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

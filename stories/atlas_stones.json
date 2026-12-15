@@ -1,0 +1,65 @@
+{
+  "id": "atlas_stones",
+  "title": "A River of Stones",
+  "subtitle": "What two cities called Guadalajara have in common",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_stones",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 266 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A postcard marked Guadalajara could come from Spain or Mexico. One atlas note takes us back to a river to explain the Spanish name.",
+  "sections": [
+    {
+      "heading": "An Arabic river name",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 266",
+      "paragraphs": [
+        "The note connects Guadalajara in Spain with Wadi al-Hijarah, an Arabic name used for the Henares River. It explains the expression as a river of stones. Among the local monuments from the Muslim period it mentions a bridge over the river."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A name across the ocean",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 266",
+      "paragraphs": [
+        "The Spanish city is also the capital of a province called Guadalajara. The atlas then points to another Guadalajara founded later in Mexico. The name travelled much farther than the river. A full address would tell a reader which city was meant."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The atlas links the Spanish city’s name with a river.",
+    "A shared name alone cannot locate a city on a continent."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 2, Wadi al-Hijarah · PDF p. 266",
+      "usage": "Basis for the section “An Arabic river name” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 2, the two cities · PDF p. 266",
+      "usage": "Basis for the section “A name across the ocean” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 266 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

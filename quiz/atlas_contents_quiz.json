@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What carries most of the story in a historical atlas, according to its author?",
+    "options": [
+      "Speeches",
+      "Maps",
+      "Songs",
+      "Family trees"
+    ],
+    "answer": "Maps",
+    "explanation": "The short texts help readers understand the maps.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contents",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How does Kamal describe the role of maps in a history book?",
+    "options": [
+      "They help explain the text",
+      "They give the publication date",
+      "They replace every chapter",
+      "They list all the authors"
+    ],
+    "answer": "They help explain the text",
+    "explanation": "In a history book the written account leads and maps help explain it.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contents",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which subject appears as Map 1 in Kamal’s atlas?",
+    "options": [
+      "Islands of Sicily",
+      "Rivers of Egypt",
+      "Political divisions of Arabia",
+      "Cities of Spain"
+    ],
+    "answer": "Political divisions of Arabia",
+    "explanation": "The first map entry points to printed page 50 and concerns Arabia.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contents",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which contents column lists the Byzantine Empire on printed page 51 of the atlas?",
+    "options": [
+      "Page numbers",
+      "Headings",
+      "Footnotes",
+      "Maps"
+    ],
+    "answer": "Footnotes",
+    "explanation": "The contents identify it as a note on that page.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contents",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A reader wants the picture of Arabia’s political divisions and the neighbouring explanatory note on Byzantium. Which entries should they follow?",
+    "options": [
+      "Two headings on page 53",
+      "The foreword and publisher’s note",
+      "Two notes on page 51",
+      "Map 1 and the note on page 51"
+    ],
+    "answer": "Map 1 and the note on page 51",
+    "explanation": "The map and note sit in different columns and lead to consecutive printed pages.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contents",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

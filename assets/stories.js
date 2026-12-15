@@ -3374,6 +3374,366 @@ const STORIES = [
     "topicId": "islam_history",
     "questionCount": 5,
     "bankId": "times_zayd"
+  },
+  {
+    "id": "atlas_contents",
+    "title": "Two Ways into a Book",
+    "subtitle": "Why the contents give maps a column of their own",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_contents"
+  },
+  {
+    "id": "atlas_contours",
+    "title": "Making Hills Appear on Paper",
+    "subtitle": "What a survey, a line and an edition note can tell us",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_contours"
+  },
+  {
+    "id": "atlas_hijaz",
+    "title": "A Name for a Barrier",
+    "subtitle": "A mountain range between two regions of Arabia",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_hijaz"
+  },
+  {
+    "id": "atlas_bahrain",
+    "title": "When Bahrain Covered More Ground",
+    "subtitle": "Why a place name can move across a map",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_bahrain"
+  },
+  {
+    "id": "atlas_jazirah",
+    "title": "An Island Without an Ocean",
+    "subtitle": "How two rivers gave a region its name",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_jazirah"
+  },
+  {
+    "id": "atlas_madain",
+    "title": "Seven Cities Under One Name",
+    "subtitle": "Reading both banks of the Tigris",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_madain"
+  },
+  {
+    "id": "atlas_mosul",
+    "title": "A Ruin and a Summer Capital",
+    "subtitle": "Finding traces of two earlier cities",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_mosul"
+  },
+  {
+    "id": "atlas_nishapur",
+    "title": "A School in Nishapur",
+    "subtitle": "A city of learning in historical Khorasan",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_nishapur"
+  },
+  {
+    "id": "atlas_van",
+    "title": "Orchards Beside a Salty Lake",
+    "subtitle": "The towns and fields of eastern Anatolia",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_van"
+  },
+  {
+    "id": "atlas_oxus",
+    "title": "One River, Three Names",
+    "subtitle": "Reading old and new labels in Central Asia",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_oxus"
+  },
+  {
+    "id": "atlas_kabul",
+    "title": "A Capital Changes Its Address",
+    "subtitle": "Kabul’s river, roads and older spelling",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_kabul"
+  },
+  {
+    "id": "atlas_bukhara",
+    "title": "A Market and a Place to Rest",
+    "subtitle": "How travellers left their mark near Bukhara",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_bukhara"
+  },
+  {
+    "id": "atlas_damascus",
+    "title": "Below Mount Qasiyun",
+    "subtitle": "Looking for evidence of early life in Damascus",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_damascus"
+  },
+  {
+    "id": "atlas_jordan",
+    "title": "Two Rivers Going Different Ways",
+    "subtitle": "Following the Jordan and al-ʿAsi through low ground",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_jordan"
+  },
+  {
+    "id": "atlas_byblos",
+    "title": "Two Towns with Two Names Each",
+    "subtitle": "Following the Lebanese coast through the atlas notes",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_byblos"
+  },
+  {
+    "id": "atlas_arish",
+    "title": "White Sand and Date Palms",
+    "subtitle": "Clues to a town on the coast of Sinai",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_arish"
+  },
+  {
+    "id": "atlas_delta",
+    "title": "A Letter at the Mouth of the Nile",
+    "subtitle": "How the shape of a river became a geographical word",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_delta"
+  },
+  {
+    "id": "atlas_fustat",
+    "title": "The Tent People Used for Directions",
+    "subtitle": "How a local landmark became a city name",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_fustat"
+  },
+  {
+    "id": "atlas_fezzan",
+    "title": "Two Photographs of Libya",
+    "subtitle": "A city by the sea and a spring in the Sahara",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_fezzan"
+  },
+  {
+    "id": "atlas_maghrib",
+    "title": "How Wide Is the Maghrib?",
+    "subtitle": "Three regional labels and a narrower use of one name",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_maghrib"
+  },
+  {
+    "id": "atlas_gibraltar",
+    "title": "The Rock That Named a Strait",
+    "subtitle": "Following a name from land to water",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_gibraltar"
+  },
+  {
+    "id": "atlas_cordoba",
+    "title": "Palm Trees Made of Stone",
+    "subtitle": "How a poet pictured the Great Mosque of Córdoba",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_cordoba"
+  },
+  {
+    "id": "atlas_stones",
+    "title": "A River of Stones",
+    "subtitle": "What two cities called Guadalajara have in common",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_stones"
+  },
+  {
+    "id": "atlas_mansura",
+    "title": "When the Indus Changed Course",
+    "subtitle": "Reading the story of a city through its water and books",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_mansura"
+  },
+  {
+    "id": "atlas_crete",
+    "title": "From Cyprus to Candia",
+    "subtitle": "Two eastern islands and a capital with two names",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_crete"
+  },
+  {
+    "id": "atlas_palermo",
+    "title": "A Poet Looks Towards Sicily",
+    "subtitle": "An island remembered from the deck of a ship",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_palermo"
+  },
+  {
+    "id": "atlas_malta",
+    "title": "Two Maps Side by Side",
+    "subtitle": "How to tell Malta from the Balearic Islands",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_malta"
+  },
+  {
+    "id": "atlas_idrisi",
+    "title": "When South Is at the Top",
+    "subtitle": "Learning to read al-Idrisi’s world",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_idrisi"
+  },
+  {
+    "id": "atlas_bursa",
+    "title": "Silk from the Mountain Slopes",
+    "subtitle": "Two towns near the Sea of Marmara",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_bursa"
+  },
+  {
+    "id": "atlas_bosphorus",
+    "title": "A Sea Between Two Straits",
+    "subtitle": "How three seas connect near Istanbul",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_bosphorus"
+  },
+  {
+    "id": "atlas_edirne",
+    "title": "An Emperor in a City Name",
+    "subtitle": "Following Edirne and Plovdiv through old maps",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_edirne"
+  },
+  {
+    "id": "atlas_azov",
+    "title": "A City and a Sea Called Azov",
+    "subtitle": "Fitting a delta, a peninsula and a strait together",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_azov"
+  },
+  {
+    "id": "atlas_vizier",
+    "title": "One Minister, Three Sultans",
+    "subtitle": "How to follow a person through a change of reign",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_vizier"
+  },
+  {
+    "id": "atlas_bornu",
+    "title": "Lake Chad and an Island City",
+    "subtitle": "Two African places on one page of the atlas",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_bornu"
+  },
+  {
+    "id": "atlas_chronicle",
+    "title": "The Letter That Arrived Too Soon",
+    "subtitle": "How historians check dates when accounts disagree",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_chronicle"
+  },
+  {
+    "id": "atlas_columns",
+    "title": "Two Calendars, One Row",
+    "subtitle": "Checking the columns and spotting a date that needs review",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_columns"
+  },
+  {
+    "id": "atlas_aqiq",
+    "title": "Saʿd’s Home in the Valley",
+    "subtitle": "A small note opens a window onto life near Madinah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_aqiq"
+  },
+  {
+    "id": "atlas_benjamin",
+    "title": "A Letter for Benjamin",
+    "subtitle": "How a promise reached a community in Egypt",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_benjamin"
+  },
+  {
+    "id": "atlas_calendars",
+    "title": "Which New Year Comes First?",
+    "subtitle": "Two tables that start from different dates",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_calendars"
+  },
+  {
+    "id": "atlas_measures",
+    "title": "A Field, a Road and a Coin",
+    "subtitle": "Choosing the right reference table at the end of the atlas",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "questionCount": 5,
+    "bankId": "atlas_measures"
   }
 ];
-const READING_BOOKS = [{"id":"saadi","title":"The Stories of the Prophets","page":"prophets.html","chapters":[{"title":"Introduction","lessons":["saadi_reading"]},{"title":"Ādam","lessons":["saadi_adam"]},{"title":"Nūḥ","lessons":["saadi_nuh"]},{"title":"Hūd","lessons":["saadi_hud"]},{"title":"Ṣāliḥ","lessons":["saadi_salih"]},{"title":"Ibrāhīm","lessons":["saadi_ibrahim","saadi_guest"]},{"title":"Lūṭ","lessons":["saadi_lut"]},{"title":"Shuʿayb","lessons":["saadi_market"]},{"title":"Mūsā and Hārūn","lessons":["saadi_river","saadi_work","saadi_brothers"]},{"title":"Yūnus","lessons":["saadi_yunus"]},{"title":"Dāwūd and Sulaymān","lessons":["saadi_dawud","saadi_sulayman"]},{"title":"Ayyūb","lessons":["saadi_ayyub"]},{"title":"Al-Khiḍr and Mūsā","lessons":["learning_from_musa","saadi_khidr"]},{"title":"ʿĪsā, Maryam, Zakariyyā and Yaḥyā","lessons":["saadi_maryam"]},{"title":"Yūsuf and Yaʿqūb","lessons":["saadi_confidence","saadi_counsel","saadi_reunion"]},{"title":"People of the Cave","lessons":["saadi_cave","cave_shared_errand"]},{"title":"Closing review","lessons":["saadi_review"]}]},{"id":"luqman","title":"The Wisdom of Hakim Luqman","page":"luqman.html","chapters":[{"title":"Opening the book","lessons":["luqman_gem_opening","luqman_gem_visitor","luqman_heart_tongue"]},{"title":"A father’s counsel","lessons":["luqman_gem_thanks","luqman_advice"]},{"title":"Company and conversation","lessons":["luqman_gem_rain","luqman_gem_crossing","luqman_gem_dawn","luqman_gem_pause"]},{"title":"Friendship and priorities","lessons":["luqman_gem_messenger","luqman_gem_experience","luqman_gem_boat","luqman_gem_benefit"]},{"title":"Everyday choices","lessons":["luqman_gem_silver","luqman_gem_fire","luqman_gem_hope","luqman_gem_gathering"]},{"title":"Responsibilities and travel","lessons":["luqman_gem_small","luqman_gem_travel","luqman_gem_road"]},{"title":"Questions and replies","lessons":["luqman_gem_manners","luqman_gem_measure"]},{"title":"Pictures in words","lessons":["luqman_gem_firewood","luqman_gem_fields","luqman_gem_limits"]},{"title":"Closing reflection","lessons":["luqman_gem_close"]}]},{"id":"shamail","title":"The Sublime Beauty of the Prophet","page":"shamail.html","chapters":[{"title":"Meeting the compiler","lessons":["shamail_pages"]},{"title":"What witnesses noticed","lessons":["shamail_moon","shamail_hair","shamail_father"]},{"title":"Dress and daily life","lessons":["shamail_garment","shamail_sandals","shamail_letters","shamail_pace","shamail_posture"]},{"title":"At the table","lessons":["shamail_barley","shamail_gourd","shamail_invitation"]},{"title":"Fruit, drink and fragrance","lessons":["shamail_harvest","zamzam_drinking_reports","shamail_fragrance"]},{"title":"Words and laughter","lessons":["prophet_speech_smile","shamail_laughter","shamail_listening"]},{"title":"Worship through the day","lessons":["shamail_bedtime","shamail_night","shamail_morning","shamail_fasts","shamail_recitation","shamail_tears"]},{"title":"Home and character","lessons":["shamail_home","shamail_neighbour","shamail_names","shamail_dates"]},{"title":"Farewell and remembrance","lessons":["shamail_curtain","shamail_legacy","shamail_dream"]},{"title":"Reading the appendices","lessons":["shamail_family","shamail_service","shamail_scope"]}]},{"id":"early-days","title":"Early Days by Ibn Kathīr","page":"early-days.html","chapters":[{"title":"Opening the book","lessons":["early_editors","early_author"]},{"title":"Questions about creation","lessons":["early_care","early_yemen","early_land"]},{"title":"Water, gardens and the sky","lessons":["sea_and_stars","early_ships","early_garden","early_look","early_clouds"]},{"title":"Angels and the people they meet","lessons":["early_rows","early_hope","angels_prayer_record","early_gates","early_circle"]},{"title":"Listening and seeking refuge","lessons":["jinn_listen","early_listeners","early_refuge"]},{"title":"Ādam and the first generations","lessons":["creation_of_adam","early_greeting","qabil_and_habil","prophet_idris"]},{"title":"Nūḥ and his family","lessons":["prophet_nuh","early_forgiveness","early_waves","early_counsel"]},{"title":"Hūd and Ṣāliḥ","lessons":["prophet_hud","early_rain","prophet_salih","early_valley"]},{"title":"Ibrāhīm and the Sacred House","lessons":["ibrahim_idols_and_fire","early_provider","ibrahim_migration_birds","hajar_and_zamzam","early_door","ibrahim_sacrifice","glad_tidings_ishaq","building_the_kaaba","early_example"]},{"title":"Lūṭ, Shuʿayb and the next generation","lessons":["early_plea","prophet_lut","prophet_shuayb","early_reply","prophet_ismaeel","prophet_ishaq_legacy"]},{"title":"Yūsuf and his family","lessons":["yusuf_dream_and_well","yusuf_trial_and_prison","yusuf_king_dream_and_storehouses","yusuf_brothers_return","early_caravan","yusuf_forgiveness_and_reunion"]},{"title":"From Ayyūb to Yūnus","lessons":["prophet_ayyoob","dhul_kifl","people_of_al_rass","people_of_yaseen_town","prophet_yoonus","early_reminder"]}],"newPrefix":"early_"},{"id":"seerah","title":"The Life of the Prophet Muḥammad · Vol. II","page":"seerah.html","chapters":[{"title":"Refuge in Abyssinia","lessons":["sirah_refuge","sirah_recital","sirah_nile"]},{"title":"Neighbours in Makkah","lessons":["sirah_page","sirah_wheat","sirah_courtyard"]},{"title":"Prayer, memory and kindness","lessons":["sirah_ease","sirah_friends","sirah_grapes"]},{"title":"Visitors at pilgrimage time","lessons":["sirah_wisdom","sirah_unity","sirah_pledge"]},{"title":"Teaching and the second pledge","lessons":["sirah_friday","sirah_listen","sirah_leaders"]},{"title":"Families on the move","lessons":["sirah_family","sirah_escort","sirah_bag"]},{"title":"On the road to Madinah","lessons":["sirah_guide","sirah_shade","sirah_tent"]},{"title":"A new home","lessons":["sirah_cloak","sirah_jug","hijri_calendar","building_madinah_mosque","sirah_valley"]},{"title":"Building community","lessons":["sirah_word","sirah_neighbours","sirah_market"]},{"title":"Sharing daily life","lessons":["sirah_palms","sirah_birth","sirah_voice"]},{"title":"Changes in the second year","lessons":["sirah_turn","sirah_fast","sirah_turns"]},{"title":"Families and memories of Badr","lessons":["sirah_necklace","sirah_names","sirah_care"]}],"newPrefix":"sirah_"},{"id":"hearts","title":"Winning Hearts & Souls","page":"hearts.html","chapters":[{"title":"Reading the book and its letters","lessons":["hearts_edition","merchant_questions","hearts_invitation","hearts_envoys"]},{"title":"Inside and around the Kaʿbah","lessons":["hearts_key","hearts_pillars","hearts_sanctuary"]},{"title":"Conversations at Jiʿrānah","lessons":["hearts_consent","hearts_helpers","hearts_sister"]},{"title":"Hardship on the journey to Tabūk","lessons":["hearts_tears","hearts_food","hearts_aylah"]},{"title":"Back in Madinah","lessons":["hearts_truth","hearts_learner","hearts_announcers"]},{"title":"Questions from visiting groups","lessons":["year_of_delegations","hearts_patience","hearts_trust","hearts_questions"]},{"title":"Welcoming visitors","lessons":["hearts_cushion","hearts_jarir","hearts_dates"]},{"title":"Rain, learning and service","lessons":["hearts_rain","hearts_colleagues","hearts_giving"]},{"title":"Following the pilgrims","lessons":["hearts_talbiyah","hearts_crowd","hearts_hills"]},{"title":"Listening at ʿArafah","lessons":["hearts_witness","hearts_milk","hearts_pace"]},{"title":"Service on the pilgrimage","lessons":["hearts_drink","hearts_responsibility","hearts_rider"]},{"title":"The final days","lessons":["hearts_confidence","hearts_waiting","hearts_farewell"]}],"newPrefix":"hearts_"},{"id":"miracles","title":"Miracles & Merits of Allah’s Messenger","page":"miracles.html","chapters":[{"title":"Remembering the Prophet ﷺ","lessons":["miracles_pledge","miracles_cloth","miracles_visit"]},{"title":"People close to him","lessons":["miracles_son","miracles_ship","miracles_knowledge"]},{"title":"A letter, a cup and a memory","lessons":["miracles_letters","miracles_cup","miracles_cheeks"]},{"title":"Kindness in everyday life","lessons":["miracles_errand","miracles_sheep","miracles_home"]},{"title":"Choices in private","lessons":["miracles_traveller","miracles_verse","miracles_date"]},{"title":"Reading the accounts of signs","lessons":["miracles_challenge","miracles_moon","rain_two_fridays","water_at_zawra","miracles_bags"]},{"title":"Enough to share","lessons":["miracles_spring","miracles_bread","miracles_debt"]},{"title":"A trunk, a bird and a camel","lessons":["miracles_trunk","miracles_bird","miracles_camel"]},{"title":"Questions and expectations","lessons":["miracles_conscience","miracles_timing","miracles_palms"]},{"title":"Hope for a community","lessons":["miracles_road","miracles_well","miracles_peace"]},{"title":"Listening for details","lessons":["miracles_garden","miracles_century","miracles_suffah"]},{"title":"Light and provision","lessons":["miracles_daws","miracles_lamps","miracles_meal"]}],"newPrefix":"miracles_"},{"id":"discourses","title":"Discourses on Islamic Way of Life · Vol. I","page":"discourses.html","chapters":[{"title":"The limits of reason","lessons":["discourses_senses","discourses_table","discourses_experiment","discourses_judgement"]},{"title":"The month of Rajab","lessons":["discourses_moon","discourses_calendar","discourses_fast","discourses_kindness"]},{"title":"Being quick to do good","lessons":["discourses_guest","competing_in_good","discourses_company","discourses_mills","discourses_envelope"]},{"title":"Making a recommendation","lessons":["discourses_letter","recommending_fairly","discourses_pressure","discourses_conditions","discourses_choice"]},{"title":"What fasting teaches","lessons":["discourses_welcome","discourses_fridge","fasting_meals","discourses_habits","discourses_anger"]},{"title":"Work, family and care","lessons":["discourses_work","discourses_treasure","discourses_care","discourses_invitation"]},{"title":"Submission in everyday life","lessons":["discourses_grief","discourses_mina","discourses_visitor","discourses_thanks"]},{"title":"Customs and worship","lessons":["discourses_food","discourses_tools","discourses_book","discourses_eid"]}],"newPrefix":"discourses_"},{"id":"messengers","title":"Life and Times of the Messengers","page":"messengers.html","chapters":[{"title":"Reading the book and leaving Egypt","lessons":["times_editors","musa_birth_and_return","musa_escape_to_madyan","musa_called_at_tuwa","musa_harun_before_pharaoh","musa_magicians_believe","musa_patience","believer_pharaoh_family","musa_signs_egypt","pharaoh_boast","musa_night_departure","times_path","times_shore"]},{"title":"In the wilderness and on the water","lessons":["musa_after_crossing","musa_provision","musa_mountain","musa_calf","times_seventy","times_mercy","times_fairness","musa_cow","musa_khidr","times_sparrow","qarun_wealth","musa_pilgrimage"]},{"title":"Yūshaʿ and the Children of Israel","lessons":["times_companion","entering_the_gate","times_green","ilyas_al_yasa","times_thousands","talut_river","times_chest"]},{"title":"Dāwūd, Sulaymān and Jerusalem","lessons":["times_hands","times_night","dawud_justice","sulayman_ant","sulayman_hoopoe","sulayman_throne","times_wind","sulayman_unseen","ruined_town","times_return"]},{"title":"Yaḥyā, Maryam and the birth of ʿĪsā","lessons":["zakariyya_yahya","times_peace","maryam_sanctuary","times_screen","maryam_palm","times_dust"]},{"title":"Revelation and the messengers","lessons":["times_scriptures","isa_table","isa_signs","times_brothers"]},{"title":"Dhul-Qarnayn and the cave","lessons":["times_sunset","dhul_qarnayn","companions_cave","times_tomorrow"]},{"title":"From a debate to a royal court","lessons":["times_discovery","two_vineyards","garden_harvest","sabbath_town","luqman_advice","people_ditch","times_gifts"]},{"title":"Choices in earlier communities","lessons":["times_jurayj","travellers_blocked_cave","three_gratitude","loan_thousand_dinars","jar_of_gold","times_village","times_animals","times_kings","reading_reports"]},{"title":"A common call and the people of Yemen","lessons":["messengers_common_call","times_submission","saba_gardens","times_tubba"]},{"title":"The Sacred House and its visitors","lessons":["times_elephant","times_council","times_basins"]},{"title":"Guests, poetry and the road to Zamzam","lessons":["times_guest","times_verses","times_zayd","zamzam_rediscovered"]}],"newPrefix":"times_"}];
+const READING_BOOKS = [{"id":"saadi","title":"The Stories of the Prophets","page":"prophets.html","chapters":[{"title":"Introduction","lessons":["saadi_reading"]},{"title":"Ādam","lessons":["saadi_adam"]},{"title":"Nūḥ","lessons":["saadi_nuh"]},{"title":"Hūd","lessons":["saadi_hud"]},{"title":"Ṣāliḥ","lessons":["saadi_salih"]},{"title":"Ibrāhīm","lessons":["saadi_ibrahim","saadi_guest"]},{"title":"Lūṭ","lessons":["saadi_lut"]},{"title":"Shuʿayb","lessons":["saadi_market"]},{"title":"Mūsā and Hārūn","lessons":["saadi_river","saadi_work","saadi_brothers"]},{"title":"Yūnus","lessons":["saadi_yunus"]},{"title":"Dāwūd and Sulaymān","lessons":["saadi_dawud","saadi_sulayman"]},{"title":"Ayyūb","lessons":["saadi_ayyub"]},{"title":"Al-Khiḍr and Mūsā","lessons":["learning_from_musa","saadi_khidr"]},{"title":"ʿĪsā, Maryam, Zakariyyā and Yaḥyā","lessons":["saadi_maryam"]},{"title":"Yūsuf and Yaʿqūb","lessons":["saadi_confidence","saadi_counsel","saadi_reunion"]},{"title":"People of the Cave","lessons":["saadi_cave","cave_shared_errand"]},{"title":"Closing review","lessons":["saadi_review"]}]},{"id":"luqman","title":"The Wisdom of Hakim Luqman","page":"luqman.html","chapters":[{"title":"Opening the book","lessons":["luqman_gem_opening","luqman_gem_visitor","luqman_heart_tongue"]},{"title":"A father’s counsel","lessons":["luqman_gem_thanks","luqman_advice"]},{"title":"Company and conversation","lessons":["luqman_gem_rain","luqman_gem_crossing","luqman_gem_dawn","luqman_gem_pause"]},{"title":"Friendship and priorities","lessons":["luqman_gem_messenger","luqman_gem_experience","luqman_gem_boat","luqman_gem_benefit"]},{"title":"Everyday choices","lessons":["luqman_gem_silver","luqman_gem_fire","luqman_gem_hope","luqman_gem_gathering"]},{"title":"Responsibilities and travel","lessons":["luqman_gem_small","luqman_gem_travel","luqman_gem_road"]},{"title":"Questions and replies","lessons":["luqman_gem_manners","luqman_gem_measure"]},{"title":"Pictures in words","lessons":["luqman_gem_firewood","luqman_gem_fields","luqman_gem_limits"]},{"title":"Closing reflection","lessons":["luqman_gem_close"]}]},{"id":"shamail","title":"The Sublime Beauty of the Prophet","page":"shamail.html","chapters":[{"title":"Meeting the compiler","lessons":["shamail_pages"]},{"title":"What witnesses noticed","lessons":["shamail_moon","shamail_hair","shamail_father"]},{"title":"Dress and daily life","lessons":["shamail_garment","shamail_sandals","shamail_letters","shamail_pace","shamail_posture"]},{"title":"At the table","lessons":["shamail_barley","shamail_gourd","shamail_invitation"]},{"title":"Fruit, drink and fragrance","lessons":["shamail_harvest","zamzam_drinking_reports","shamail_fragrance"]},{"title":"Words and laughter","lessons":["prophet_speech_smile","shamail_laughter","shamail_listening"]},{"title":"Worship through the day","lessons":["shamail_bedtime","shamail_night","shamail_morning","shamail_fasts","shamail_recitation","shamail_tears"]},{"title":"Home and character","lessons":["shamail_home","shamail_neighbour","shamail_names","shamail_dates"]},{"title":"Farewell and remembrance","lessons":["shamail_curtain","shamail_legacy","shamail_dream"]},{"title":"Reading the appendices","lessons":["shamail_family","shamail_service","shamail_scope"]}]},{"id":"early-days","title":"Early Days by Ibn Kathīr","page":"early-days.html","chapters":[{"title":"Opening the book","lessons":["early_editors","early_author"]},{"title":"Questions about creation","lessons":["early_care","early_yemen","early_land"]},{"title":"Water, gardens and the sky","lessons":["sea_and_stars","early_ships","early_garden","early_look","early_clouds"]},{"title":"Angels and the people they meet","lessons":["early_rows","early_hope","angels_prayer_record","early_gates","early_circle"]},{"title":"Listening and seeking refuge","lessons":["jinn_listen","early_listeners","early_refuge"]},{"title":"Ādam and the first generations","lessons":["creation_of_adam","early_greeting","qabil_and_habil","prophet_idris"]},{"title":"Nūḥ and his family","lessons":["prophet_nuh","early_forgiveness","early_waves","early_counsel"]},{"title":"Hūd and Ṣāliḥ","lessons":["prophet_hud","early_rain","prophet_salih","early_valley"]},{"title":"Ibrāhīm and the Sacred House","lessons":["ibrahim_idols_and_fire","early_provider","ibrahim_migration_birds","hajar_and_zamzam","early_door","ibrahim_sacrifice","glad_tidings_ishaq","building_the_kaaba","early_example"]},{"title":"Lūṭ, Shuʿayb and the next generation","lessons":["early_plea","prophet_lut","prophet_shuayb","early_reply","prophet_ismaeel","prophet_ishaq_legacy"]},{"title":"Yūsuf and his family","lessons":["yusuf_dream_and_well","yusuf_trial_and_prison","yusuf_king_dream_and_storehouses","yusuf_brothers_return","early_caravan","yusuf_forgiveness_and_reunion"]},{"title":"From Ayyūb to Yūnus","lessons":["prophet_ayyoob","dhul_kifl","people_of_al_rass","people_of_yaseen_town","prophet_yoonus","early_reminder"]}],"newPrefix":"early_"},{"id":"seerah","title":"The Life of the Prophet Muḥammad · Vol. II","page":"seerah.html","chapters":[{"title":"Refuge in Abyssinia","lessons":["sirah_refuge","sirah_recital","sirah_nile"]},{"title":"Neighbours in Makkah","lessons":["sirah_page","sirah_wheat","sirah_courtyard"]},{"title":"Prayer, memory and kindness","lessons":["sirah_ease","sirah_friends","sirah_grapes"]},{"title":"Visitors at pilgrimage time","lessons":["sirah_wisdom","sirah_unity","sirah_pledge"]},{"title":"Teaching and the second pledge","lessons":["sirah_friday","sirah_listen","sirah_leaders"]},{"title":"Families on the move","lessons":["sirah_family","sirah_escort","sirah_bag"]},{"title":"On the road to Madinah","lessons":["sirah_guide","sirah_shade","sirah_tent"]},{"title":"A new home","lessons":["sirah_cloak","sirah_jug","hijri_calendar","building_madinah_mosque","sirah_valley"]},{"title":"Building community","lessons":["sirah_word","sirah_neighbours","sirah_market"]},{"title":"Sharing daily life","lessons":["sirah_palms","sirah_birth","sirah_voice"]},{"title":"Changes in the second year","lessons":["sirah_turn","sirah_fast","sirah_turns"]},{"title":"Families and memories of Badr","lessons":["sirah_necklace","sirah_names","sirah_care"]}],"newPrefix":"sirah_"},{"id":"hearts","title":"Winning Hearts & Souls","page":"hearts.html","chapters":[{"title":"Reading the book and its letters","lessons":["hearts_edition","merchant_questions","hearts_invitation","hearts_envoys"]},{"title":"Inside and around the Kaʿbah","lessons":["hearts_key","hearts_pillars","hearts_sanctuary"]},{"title":"Conversations at Jiʿrānah","lessons":["hearts_consent","hearts_helpers","hearts_sister"]},{"title":"Hardship on the journey to Tabūk","lessons":["hearts_tears","hearts_food","hearts_aylah"]},{"title":"Back in Madinah","lessons":["hearts_truth","hearts_learner","hearts_announcers"]},{"title":"Questions from visiting groups","lessons":["year_of_delegations","hearts_patience","hearts_trust","hearts_questions"]},{"title":"Welcoming visitors","lessons":["hearts_cushion","hearts_jarir","hearts_dates"]},{"title":"Rain, learning and service","lessons":["hearts_rain","hearts_colleagues","hearts_giving"]},{"title":"Following the pilgrims","lessons":["hearts_talbiyah","hearts_crowd","hearts_hills"]},{"title":"Listening at ʿArafah","lessons":["hearts_witness","hearts_milk","hearts_pace"]},{"title":"Service on the pilgrimage","lessons":["hearts_drink","hearts_responsibility","hearts_rider"]},{"title":"The final days","lessons":["hearts_confidence","hearts_waiting","hearts_farewell"]}],"newPrefix":"hearts_"},{"id":"miracles","title":"Miracles & Merits of Allah’s Messenger","page":"miracles.html","chapters":[{"title":"Remembering the Prophet ﷺ","lessons":["miracles_pledge","miracles_cloth","miracles_visit"]},{"title":"People close to him","lessons":["miracles_son","miracles_ship","miracles_knowledge"]},{"title":"A letter, a cup and a memory","lessons":["miracles_letters","miracles_cup","miracles_cheeks"]},{"title":"Kindness in everyday life","lessons":["miracles_errand","miracles_sheep","miracles_home"]},{"title":"Choices in private","lessons":["miracles_traveller","miracles_verse","miracles_date"]},{"title":"Reading the accounts of signs","lessons":["miracles_challenge","miracles_moon","rain_two_fridays","water_at_zawra","miracles_bags"]},{"title":"Enough to share","lessons":["miracles_spring","miracles_bread","miracles_debt"]},{"title":"A trunk, a bird and a camel","lessons":["miracles_trunk","miracles_bird","miracles_camel"]},{"title":"Questions and expectations","lessons":["miracles_conscience","miracles_timing","miracles_palms"]},{"title":"Hope for a community","lessons":["miracles_road","miracles_well","miracles_peace"]},{"title":"Listening for details","lessons":["miracles_garden","miracles_century","miracles_suffah"]},{"title":"Light and provision","lessons":["miracles_daws","miracles_lamps","miracles_meal"]}],"newPrefix":"miracles_"},{"id":"discourses","title":"Discourses on Islamic Way of Life · Vol. I","page":"discourses.html","chapters":[{"title":"The limits of reason","lessons":["discourses_senses","discourses_table","discourses_experiment","discourses_judgement"]},{"title":"The month of Rajab","lessons":["discourses_moon","discourses_calendar","discourses_fast","discourses_kindness"]},{"title":"Being quick to do good","lessons":["discourses_guest","competing_in_good","discourses_company","discourses_mills","discourses_envelope"]},{"title":"Making a recommendation","lessons":["discourses_letter","recommending_fairly","discourses_pressure","discourses_conditions","discourses_choice"]},{"title":"What fasting teaches","lessons":["discourses_welcome","discourses_fridge","fasting_meals","discourses_habits","discourses_anger"]},{"title":"Work, family and care","lessons":["discourses_work","discourses_treasure","discourses_care","discourses_invitation"]},{"title":"Submission in everyday life","lessons":["discourses_grief","discourses_mina","discourses_visitor","discourses_thanks"]},{"title":"Customs and worship","lessons":["discourses_food","discourses_tools","discourses_book","discourses_eid"]}],"newPrefix":"discourses_"},{"id":"messengers","title":"Life and Times of the Messengers","page":"messengers.html","chapters":[{"title":"Reading the book and leaving Egypt","lessons":["times_editors","musa_birth_and_return","musa_escape_to_madyan","musa_called_at_tuwa","musa_harun_before_pharaoh","musa_magicians_believe","musa_patience","believer_pharaoh_family","musa_signs_egypt","pharaoh_boast","musa_night_departure","times_path","times_shore"]},{"title":"In the wilderness and on the water","lessons":["musa_after_crossing","musa_provision","musa_mountain","musa_calf","times_seventy","times_mercy","times_fairness","musa_cow","musa_khidr","times_sparrow","qarun_wealth","musa_pilgrimage"]},{"title":"Yūshaʿ and the Children of Israel","lessons":["times_companion","entering_the_gate","times_green","ilyas_al_yasa","times_thousands","talut_river","times_chest"]},{"title":"Dāwūd, Sulaymān and Jerusalem","lessons":["times_hands","times_night","dawud_justice","sulayman_ant","sulayman_hoopoe","sulayman_throne","times_wind","sulayman_unseen","ruined_town","times_return"]},{"title":"Yaḥyā, Maryam and the birth of ʿĪsā","lessons":["zakariyya_yahya","times_peace","maryam_sanctuary","times_screen","maryam_palm","times_dust"]},{"title":"Revelation and the messengers","lessons":["times_scriptures","isa_table","isa_signs","times_brothers"]},{"title":"Dhul-Qarnayn and the cave","lessons":["times_sunset","dhul_qarnayn","companions_cave","times_tomorrow"]},{"title":"From a debate to a royal court","lessons":["times_discovery","two_vineyards","garden_harvest","sabbath_town","luqman_advice","people_ditch","times_gifts"]},{"title":"Choices in earlier communities","lessons":["times_jurayj","travellers_blocked_cave","three_gratitude","loan_thousand_dinars","jar_of_gold","times_village","times_animals","times_kings","reading_reports"]},{"title":"A common call and the people of Yemen","lessons":["messengers_common_call","times_submission","saba_gardens","times_tubba"]},{"title":"The Sacred House and its visitors","lessons":["times_elephant","times_council","times_basins"]},{"title":"Guests, poetry and the road to Zamzam","lessons":["times_guest","times_verses","times_zayd","zamzam_rediscovered"]}],"newPrefix":"times_"},{"id":"atlas","title":"Atlas of the Islamic Conquests","page":"atlas.html","chapters":[{"title":"How to read the atlas","lessons":["atlas_contents","atlas_contours","atlas_hijaz","arabian_geography","atlas_bahrain"]},{"title":"Between rivers and cities","lessons":["atlas_jazirah","atlas_madain","atlas_mosul","atlas_nishapur"]},{"title":"From Lake Van to Bukhara","lessons":["atlas_van","atlas_oxus","atlas_kabul","atlas_bukhara"]},{"title":"From Damascus to Sinai","lessons":["atlas_damascus","atlas_jordan","atlas_byblos","atlas_arish"]},{"title":"Egypt and North Africa","lessons":["atlas_delta","atlas_fustat","atlas_fezzan","atlas_maghrib"]},{"title":"Names from Spain to Sindh","lessons":["atlas_gibraltar","atlas_cordoba","atlas_stones","atlas_mansura"]},{"title":"Mediterranean islands and maps","lessons":["atlas_crete","atlas_palermo","atlas_malta","atlas_idrisi"]},{"title":"Ottoman cities and waterways","lessons":["atlas_bursa","atlas_bosphorus","atlas_edirne","atlas_azov"]},{"title":"Reading across centuries","lessons":["atlas_vizier","atlas_bornu","atlas_chronicle","atlas_columns"]},{"title":"People, calendars and measures","lessons":["atlas_aqiq","atlas_benjamin","atlas_calendars","atlas_measures"]}],"newPrefix":"atlas_"}];

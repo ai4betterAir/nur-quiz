@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which month begins each Hijri year in the atlas table of lunar years?",
+    "options": [
+      "Ramadan",
+      "Muharram",
+      "Rajab",
+      "Shawwal"
+    ],
+    "answer": "Muharram",
+    "explanation": "The first table starts each row on the first day of Muharram.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_calendars",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which solar months does the atlas list for the starts of 10 AH and 11 AH respectively?",
+    "options": [
+      "April both times",
+      "January then February",
+      "March then April",
+      "April then March"
+    ],
+    "answer": "April then March",
+    "explanation": "The table lists April 631 followed by March 632 for these two lunar year starts.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_calendars",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What date repeats in the solar column of the atlas table of solar year beginnings?",
+    "options": [
+      "1 March",
+      "1 July",
+      "31 December",
+      "1 January"
+    ],
+    "answer": "1 January",
+    "explanation": "The second table holds the first day of January steady.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_calendars",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which Hijri month does the atlas table place 1 January 632 CE in?",
+    "options": [
+      "Ramadan",
+      "Shawwal",
+      "Muharram",
+      "Safar"
+    ],
+    "answer": "Shawwal",
+    "explanation": "The solar-year table places that day in Shawwal of 10 AH.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_calendars",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why can the atlas list January 632 in 10 AH and the start of 11 AH in March 632?",
+    "options": [
+      "Each solar month starts a Hijri year",
+      "The two calendars begin their years on different days",
+      "Both tables begin on 1 January",
+      "Shawwal and Muharram are the same month"
+    ],
+    "answer": "The two calendars begin their years on different days",
+    "explanation": "The January entry precedes the listed beginning of the new Hijri year in March.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_calendars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

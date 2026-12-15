@@ -1,0 +1,65 @@
+{
+  "id": "atlas_columns",
+  "title": "Two Calendars, One Row",
+  "subtitle": "Checking the columns and spotting a date that needs review",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_columns",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 316, 423–424 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "It is easy to slide down a row while copying a date from a table. A careful reader follows a place name across both calendars and then checks a second passage.",
+  "sections": [
+    {
+      "heading": "Read across the page",
+      "certainty": "commentary",
+      "label": "Reference table · PDF p. 424",
+      "paragraphs": [
+        "The chronicle places a Hijri date beside a date in the Common Era, followed by an event. In the entries about Constantinople, also called Istanbul, the year 857 AH sits beside 1453 CE. They are two ways of locating the event in time."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "When the pages raise a question",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF pp. 316, 423",
+      "paragraphs": [
+        "The city note starts Bursa’s time as an Ottoman capital in 1326. The chronicle lists the taking of Brusa, another spelling of Bursa, in 1327. Those entries raise a question about the sequence. Keep both page references and check another historical source before settling on a date."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Read calendar equivalents across a row.",
+    "If two passages appear to disagree, preserve both references for review."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Chronicle of events, Constantinople entry · PDF p. 424",
+      "usage": "Basis for the section “Read across the page” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Bursa note 4 and the Brusa row of the chronicle · PDF pp. 316, 423",
+      "usage": "Basis for the section “When the pages raise a question” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 316, 423–424 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

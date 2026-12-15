@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What grows beside Umm al-Ma’ Spring in the atlas photograph of Fezzan?",
+    "options": [
+      "Apple trees",
+      "Pine trees",
+      "Palm trees",
+      "Tea bushes"
+    ],
+    "answer": "Palm trees",
+    "explanation": "The photograph shows palms around the water.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fezzan",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which city is pictured beside the photograph of Umm al-Ma’ Spring?",
+    "options": [
+      "Alexandria",
+      "Tunis",
+      "Benghazi",
+      "Cairo"
+    ],
+    "answer": "Benghazi",
+    "explanation": "The second caption identifies the coastal city as Benghazi.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fezzan",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which Libyan region does the atlas also call Barqah?",
+    "options": [
+      "Fezzan",
+      "The Nile delta",
+      "The Hijaz",
+      "Cyrenaica"
+    ],
+    "answer": "Cyrenaica",
+    "explanation": "Barqah is another name for the eastern coastal region of Cyrenaica.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fezzan",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "In which part of Libya does the atlas place Fezzan?",
+    "options": [
+      "Southwest",
+      "Eastern coast",
+      "Northeast",
+      "Northwest"
+    ],
+    "answer": "Southwest",
+    "explanation": "Fezzan is a largely Saharan region in the southwest.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fezzan",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why can a picture of a spring correctly illustrate a mostly desert region of Libya?",
+    "options": [
+      "A specific water source can exist within Fezzan’s desert",
+      "The entire Sahara is a lake",
+      "All of Fezzan lies on the coast",
+      "Benghazi is another name for the spring"
+    ],
+    "answer": "A specific water source can exist within Fezzan’s desert",
+    "explanation": "The photograph shows one spring and the regional note describes the wider landscape.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fezzan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

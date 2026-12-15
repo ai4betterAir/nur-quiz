@@ -1,0 +1,65 @@
+{
+  "id": "atlas_idrisi",
+  "title": "When South Is at the Top",
+  "subtitle": "Learning to read al-Idrisi’s world",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_idrisi",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 308 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A reader opens a world map and thinks the page is upside down. Before turning the book, look closely at the direction labels.",
+  "sections": [
+    {
+      "heading": "A scholar travels to Sicily",
+      "certainty": "commentary",
+      "label": "Atlas text · PDF p. 308",
+      "paragraphs": [
+        "Al-Idrisi was born in Sabtah, also known as Ceuta. The atlas describes his education in Córdoba and Marrakesh. King Roger II invited him to Sicily, where his work as a geographer brought distant places together on a map."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Find north first",
+      "certainty": "commentary",
+      "label": "Map and notes · PDF p. 308",
+      "paragraphs": [
+        "On the map reproduced in the atlas, south appears at the top and north at the bottom. Try turning a north-up sketch half a turn on the desk. The towns stay beside the same neighbours, but the direction you look for north on the page changes."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The atlas links al-Idrisi’s education to two cities.",
+    "Check a map’s direction labels before deciding which way is north."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Profile of Muhammad al-Idrisi · PDF p. 308",
+      "usage": "Basis for the section “A scholar travels to Sicily” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Direction note and map attributed to al-Idrisi · PDF p. 308",
+      "usage": "Basis for the section “Find north first” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 308 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

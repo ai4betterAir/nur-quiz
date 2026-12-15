@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which material did Bursa supply to the Ottoman royal household according to the atlas?",
+    "options": [
+      "Paper",
+      "Wool",
+      "Silk",
+      "Stone"
+    ],
+    "answer": "Silk",
+    "explanation": "The Bursa note singles out its royal silk products.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bursa",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which mountain rises beside Bursa?",
+    "options": [
+      "Uludağ",
+      "Ararat",
+      "Sinai",
+      "Qasiyun"
+    ],
+    "answer": "Uludağ",
+    "explanation": "The city lies on the slopes of Uludağ in northwestern Turkey.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bursa",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which other name for Nicaea appears in the Green Mosque caption in the atlas?",
+    "options": [
+      "Bursa",
+      "Filibe",
+      "İznik",
+      "Edirne"
+    ],
+    "answer": "İznik",
+    "explanation": "The caption gives İznik alongside Nicaea.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bursa",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which craft does the note on İznik highlight?",
+    "options": [
+      "Printing maps",
+      "Weaving carpets",
+      "Making silver coins",
+      "Making ceramics"
+    ],
+    "answer": "Making ceramics",
+    "explanation": "The atlas describes the local ceramic industry at Nicaea, or İznik.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bursa",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two labels would fit a display of the products described on the Bursa and Nicaea page?",
+    "options": [
+      "Ceramics from Bursa and silk from İznik",
+      "Silk from Edirne and ceramics from Bursa",
+      "Ceramics from Edirne and silk from Nicaea",
+      "Silk from Bursa and ceramics from İznik"
+    ],
+    "answer": "Silk from Bursa and ceramics from İznik",
+    "explanation": "The Bursa note describes royal silk and the İznik note describes ceramics.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bursa",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

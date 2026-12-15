@@ -1,0 +1,98 @@
+[
+  {
+    "question": "In which direction does the Jordan flow towards the Dead Sea?",
+    "options": [
+      "North",
+      "South",
+      "West",
+      "East"
+    ],
+    "answer": "South",
+    "explanation": "The atlas contrasts the southward Jordan with northward al-ʿAsi.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jordan",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which lies lower in the atlas comparison of two lakes?",
+    "options": [
+      "Both are at sea level",
+      "The Dead Sea",
+      "Both are equally high",
+      "Lake Tiberias"
+    ],
+    "answer": "The Dead Sea",
+    "explanation": "Both lie below sea level and the Dead Sea is lower.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jordan",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What is another name for Lake Tiberias?",
+    "options": [
+      "Sea of Marmara",
+      "Gulf of Aqabah",
+      "Sea of Galilee",
+      "Lake Van"
+    ],
+    "answer": "Sea of Galilee",
+    "explanation": "The Jordan note gives two names for the same lake.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jordan",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which river joins the Jordan after it leaves Lake Tiberias?",
+    "options": [
+      "Oxus",
+      "Nile",
+      "Yarmuk",
+      "Tigris"
+    ],
+    "answer": "Yarmuk",
+    "explanation": "The note places the meeting with the Yarmuk downstream of the lake.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jordan",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sequence follows the Jordan downstream without counting a lake twice?",
+    "options": [
+      "Yarmuk junction, Dead Sea, Sea of Galilee",
+      "Lake Tiberias, Sea of Galilee, Yarmuk junction",
+      "Sea of Galilee, Yarmuk junction, Dead Sea",
+      "Dead Sea, Yarmuk junction, Lake Tiberias"
+    ],
+    "answer": "Sea of Galilee, Yarmuk junction, Dead Sea",
+    "explanation": "The Sea of Galilee is Lake Tiberias. The Yarmuk joins before the Jordan reaches the Dead Sea.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jordan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

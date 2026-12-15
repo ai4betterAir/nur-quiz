@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which area belongs to Ifriqiyyah in the traditional division given in the atlas?",
+    "options": [
+      "Tunisia and western Libya",
+      "Egypt and Sinai",
+      "Syria and Lebanon",
+      "Morocco and Spain"
+    ],
+    "answer": "Tunisia and western Libya",
+    "explanation": "The atlas uses Tunisia and western Libya to locate Ifriqiyyah.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_maghrib",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which present-day country broadly corresponds to al-Maghrib al-Awsat?",
+    "options": [
+      "Egypt",
+      "Algeria",
+      "Mauritania",
+      "Morocco"
+    ],
+    "answer": "Algeria",
+    "explanation": "Al-Awsat is the central region in the three-part description.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_maghrib",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which country does the narrower use of al-Maghrib in the atlas identify?",
+    "options": [
+      "Tunisia",
+      "Libya",
+      "Morocco",
+      "Algeria"
+    ],
+    "answer": "Morocco",
+    "explanation": "The note distinguishes a country name from a wider regional name.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_maghrib",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which country appears in the atlas’s wider grouping alongside Morocco, Algeria and Tunisia?",
+    "options": [
+      "Mauritania",
+      "Somalia",
+      "Egypt",
+      "Sudan"
+    ],
+    "answer": "Mauritania",
+    "explanation": "The wider grouping in this note includes Mauritania.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_maghrib",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why might a map showing only Morocco be insufficient for a passage on the three divisions of the Maghrib?",
+    "options": [
+      "The passage also covers areas east of Morocco",
+      "The passage refers only to Mauritania",
+      "The three names all describe one Moroccan city",
+      "Morocco lies outside every use of the name"
+    ],
+    "answer": "The passage also covers areas east of Morocco",
+    "explanation": "The older three-part description reaches across Algeria towards Tunisia and western Libya.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_maghrib",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

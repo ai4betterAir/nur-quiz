@@ -1,0 +1,98 @@
+[
+  {
+    "question": "How many cities does the atlas group under al-Madā’in?",
+    "options": [
+      "Ten",
+      "Three",
+      "Seven",
+      "Four"
+    ],
+    "answer": "Seven",
+    "explanation": "The account describes seven neighbouring cities.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_madain",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which place does the atlas call the royal quarter of al-Madā’in?",
+    "options": [
+      "Bahrasher",
+      "Asfanbar",
+      "Seleucia",
+      "Sabat"
+    ],
+    "answer": "Asfanbar",
+    "explanation": "Asfanbar is identified as the royal quarter on the east bank.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_madain",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "On which bank of the Tigris does the atlas place Seleucia?",
+    "options": [
+      "Eastern",
+      "An island between them",
+      "Both banks equally",
+      "Western"
+    ],
+    "answer": "Western",
+    "explanation": "Seleucia belongs to the four places on the west bank.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_madain",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which town appears with Balashabad on the western side of al-Madā’in?",
+    "options": [
+      "Ctesiphon",
+      "Rūmiyyah",
+      "Sabat",
+      "Asfanbar"
+    ],
+    "answer": "Sabat",
+    "explanation": "Sabat and Balashabad appear together in the western list.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_madain",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair of places at al-Madā’in stood across the Tigris from one another?",
+    "options": [
+      "Ctesiphon and Asfanbar",
+      "Asfanbar and Rūmiyyah",
+      "Ctesiphon and Seleucia",
+      "Sabat and Bahrasher"
+    ],
+    "answer": "Ctesiphon and Seleucia",
+    "explanation": "Ctesiphon was on the east and Seleucia on the west.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_madain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

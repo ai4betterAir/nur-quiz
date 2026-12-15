@@ -1,0 +1,65 @@
+{
+  "id": "atlas_malta",
+  "title": "Two Maps Side by Side",
+  "subtitle": "How to tell Malta from the Balearic Islands",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_malta",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 303–305 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "The atlas fits two island maps on a single page. Start with a familiar shore on each map and the small dots begin to make sense.",
+  "sections": [
+    {
+      "heading": "Look south of Sicily",
+      "certainty": "commentary",
+      "label": "Map and notes · PDF pp. 303, 305",
+      "paragraphs": [
+        "On the left map Malta appears south of Sicily. Valletta is its capital. The accompanying account describes a new system of irrigation during Muslim rule. Bringing water to fields is part of Malta’s history that a coastline alone cannot show."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Look east of Valencia",
+      "certainty": "commentary",
+      "label": "Map and notes · PDF pp. 304–305",
+      "paragraphs": [
+        "The map on the right has Spain’s eastern coast along one edge. Across the water from Valencia lie the Balearic Islands. The text picks out Majorca, Minorca and Ibiza. Majorca is the largest of the three and the map marks Palma there."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Malta and the Balearic Islands appear in different parts of the Mediterranean.",
+    "Sicily and Valencia provide useful reference points."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Map 122 and the note on Malta · PDF pp. 303, 305",
+      "usage": "Basis for the section “Look south of Sicily” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Map 123 and the Balearic Islands · PDF pp. 304–305",
+      "usage": "Basis for the section “Look east of Valencia” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 303–305 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

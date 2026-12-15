@@ -1,0 +1,65 @@
+{
+  "id": "atlas_aqiq",
+  "title": "Saʿd’s Home in the Valley",
+  "subtitle": "A small note opens a window onto life near Madinah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_aqiq",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 446–447 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "The biography of Saʿd ibn Abi Waqqas pauses over a ring and a favourite scent. At the foot of the page a place name takes us outside his house.",
+  "sections": [
+    {
+      "heading": "A detail you might remember",
+      "certainty": "commentary",
+      "label": "Atlas text · PDF p. 446",
+      "paragraphs": [
+        "The atlas describes Saʿd’s care in choosing his clothes and his fondness for perfume. He wore a signet ring. In his later years, during a time of turmoil, he stayed apart from the disputes at his home in al-ʿAqiq."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The view beyond the door",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF pp. 446–447",
+      "paragraphs": [
+        "Al-ʿAqiq is the name of a stream and a valley west of Madinah. The note mentions springs and date orchards. Farther along, several streams meet and the watercourse takes the name al-ʿAqiq al-Akbar. A small note has turned an address into a landscape."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Personal habits bring detail to a biography.",
+    "A place note can help readers picture the setting of a life."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Life of Saʿd, personal habits and later years · PDF p. 446",
+      "usage": "Basis for the section “A detail you might remember” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 1, al-ʿAqiq and its streams · PDF pp. 446–447",
+      "usage": "Basis for the section “The view beyond the door” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 446–447 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

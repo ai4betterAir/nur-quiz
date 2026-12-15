@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which sea lies beside Sidon in Lebanon?",
+    "options": [
+      "Black Sea",
+      "Arabian Sea",
+      "Red Sea",
+      "Mediterranean Sea"
+    ],
+    "answer": "Mediterranean Sea",
+    "explanation": "Sidon stands on Lebanon’s Mediterranean coast.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_byblos",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which order runs from south to north along the Lebanese coast?",
+    "options": [
+      "Tyre, Beirut, Sidon",
+      "Tyre, Sidon, Beirut",
+      "Beirut, Sidon, Tyre",
+      "Sidon, Beirut, Tyre"
+    ],
+    "answer": "Tyre, Sidon, Beirut",
+    "explanation": "Sidon lies north of Tyre and south of Beirut.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_byblos",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which name does the atlas pair with Byblos?",
+    "options": [
+      "Jubail",
+      "Saida",
+      "Tyre",
+      "Beirut"
+    ],
+    "answer": "Jubail",
+    "explanation": "The note identifies Jubail with the ancient city of Byblos.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_byblos",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which structure does the Byblos note specifically associate with Roman times?",
+    "options": [
+      "A mosque",
+      "A lighthouse",
+      "A castle",
+      "An amphitheatre"
+    ],
+    "answer": "An amphitheatre",
+    "explanation": "The note identifies the amphitheatre remains as Roman.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_byblos",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A traveller visits Sidon, then Byblos, then Saida, then Jubail. How many different towns has the traveller visited?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "answer": "Two",
+    "explanation": "Saida is Sidon and Jubail is Byblos, so each town appears twice.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_byblos",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

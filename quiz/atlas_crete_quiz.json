@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which island does the atlas place just south of the Turkish coast and call Kypros?",
+    "options": [
+      "Malta",
+      "Cyprus",
+      "Sicily",
+      "Majorca"
+    ],
+    "answer": "Cyprus",
+    "explanation": "Kypros is the Greek name given for Cyprus.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_crete",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "On the atlas map, in which direction is Cyprus from Crete?",
+    "options": [
+      "Directly south",
+      "East",
+      "West",
+      "Directly north"
+    ],
+    "answer": "East",
+    "explanation": "The two islands are in the eastern Mediterranean with Cyprus farther east.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_crete",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which name does the atlas pair with al-Khandaq on Crete?",
+    "options": [
+      "Valletta",
+      "Candia",
+      "Kypros",
+      "Palermo"
+    ],
+    "answer": "Candia",
+    "explanation": "The note lists Candia as another name for al-Khandaq.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_crete",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What role did al-Khandaq play in the Muslim emirate on Crete?",
+    "options": [
+      "Neighbouring island",
+      "Capital town",
+      "Name of the sea",
+      "Name of the currency"
+    ],
+    "answer": "Capital town",
+    "explanation": "Al-Khandaq was the seat of the island emirate.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_crete",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair matches an island with a capital that stood on it during the period described?",
+    "options": [
+      "Crete and Kypros",
+      "Cyprus and Candia",
+      "Cyprus and Kypros",
+      "Crete and Candia"
+    ],
+    "answer": "Crete and Candia",
+    "explanation": "Candia was the capital on Crete. Kypros is another name for Cyprus itself.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_crete",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

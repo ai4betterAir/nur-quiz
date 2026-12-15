@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What problem did the compilers encounter when dating events for the atlas?",
+    "options": [
+      "Every account used the same date",
+      "Accounts sometimes gave different dates",
+      "No narrator mentioned a season",
+      "Every letter had a printed stamp"
+    ],
+    "answer": "Accounts sometimes gave different dates",
+    "explanation": "The opening explains that some reported dates conflicted and some were missing.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_chronicle",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which clue does the atlas say can help check a historical date?",
+    "options": [
+      "A religious festival",
+      "The shape of the author’s signature",
+      "The width of a shelf",
+      "The colour of the book cover"
+    ],
+    "answer": "A religious festival",
+    "explanation": "A festival can link an account to a known time in the calendar.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_chronicle",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "A proposed arrival date falls before a letter was written. What can a reader conclude?",
+    "options": [
+      "That arrival date cannot be right",
+      "The day of the week must be wrong",
+      "The letter arrived on a festival",
+      "The writer must have sent two letters"
+    ],
+    "answer": "That arrival date cannot be right",
+    "explanation": "The letter had to exist before anyone could receive it.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_chronicle",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A second date allows enough time for a letter to arrive. What does that show by itself?",
+    "options": [
+      "Both dates are impossible",
+      "The letter arrived twice",
+      "That date is certain",
+      "The date is possible"
+    ],
+    "answer": "The date is possible",
+    "explanation": "A possible delivery time does not independently confirm the exact day.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_chronicle",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Two proposed Fridays allow enough time for delivery. What could help distinguish them using the atlas method?",
+    "options": [
+      "A second copy with the same missing date",
+      "The fact that both days were Fridays",
+      "A festival mentioned in the account that fell on only one Friday",
+      "A description of the envelope’s colour alone"
+    ],
+    "answer": "A festival mentioned in the account that fell on only one Friday",
+    "explanation": "An independent calendar clue can separate dates that fit the same travel time and weekday.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_chronicle",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

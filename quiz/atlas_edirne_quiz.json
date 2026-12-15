@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which city in Thrace was also called Adrianople?",
+    "options": [
+      "İznik",
+      "Bursa",
+      "Plovdiv",
+      "Edirne"
+    ],
+    "answer": "Edirne",
+    "explanation": "The atlas gives Adrianople as another name for Edirne.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_edirne",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which Roman emperor is remembered in the name Hadrianopolis?",
+    "options": [
+      "Constantine",
+      "Augustus",
+      "Hadrian",
+      "Justinian"
+    ],
+    "answer": "Hadrian",
+    "explanation": "The note connects the city’s older name with Emperor Hadrian.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_edirne",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which Bulgarian city did the Ottomans call Filibe?",
+    "options": [
+      "Burgas",
+      "Sofia",
+      "Plovdiv",
+      "Varna"
+    ],
+    "answer": "Plovdiv",
+    "explanation": "Filibe is the Ottoman name given for Plovdiv.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_edirne",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Whose name does the atlas recognise in Philippopolis?",
+    "options": [
+      "Orhan, Ottoman ruler",
+      "Hadrian, emperor of Rome",
+      "Roger, king of Sicily",
+      "Philip, father of Alexander"
+    ],
+    "answer": "Philip, father of Alexander",
+    "explanation": "The note links the older name of Plovdiv to Philip.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_edirne",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair of names on an older map would match Edirne and Plovdiv in that order?",
+    "options": [
+      "Filibe and Adrianople",
+      "Adrianople and Philippopolis",
+      "Philippopolis and Adrianople",
+      "Hadrianopolis and Nicaea"
+    ],
+    "answer": "Adrianople and Philippopolis",
+    "explanation": "Adrianople identifies Edirne while Philippopolis identifies Plovdiv.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_edirne",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

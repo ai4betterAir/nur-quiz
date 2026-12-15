@@ -1,0 +1,65 @@
+{
+  "id": "atlas_crete",
+  "title": "From Cyprus to Candia",
+  "subtitle": "Two eastern islands and a capital with two names",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_crete",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 281, 286 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "Cyprus and Crete appear on the same wide map. The smaller notes help a reader work out which names refer to islands and which belong to towns.",
+  "sections": [
+    {
+      "heading": "South of Turkey",
+      "certainty": "commentary",
+      "label": "Map and notes · PDF p. 281",
+      "paragraphs": [
+        "The opening map places Cyprus and Crete in the eastern Mediterranean. Cyprus, called Kypros in Greek, lies south of the Turkish coast. On the map it appears to the east of Crete. A second name has added no extra island."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A capital on Crete",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 286",
+      "paragraphs": [
+        "The note on Crete describes a Muslim emirate on the island. It identifies its capital as al-Khandaq and gives Candia as another name for the town. In this passage a label for a town sits inside a much larger island story."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Kypros is a name for Cyprus.",
+    "In the account of the emirate, Candia names the capital on Crete."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Map 116 and the Cyprus note · PDF p. 281",
+      "usage": "Basis for the section “South of Turkey” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Crete, note on the emirate · PDF p. 286",
+      "usage": "Basis for the section “A capital on Crete” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 281, 286 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

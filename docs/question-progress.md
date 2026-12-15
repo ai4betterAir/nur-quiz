@@ -2,7 +2,7 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **2,204 questions**, including 2,018 linked to 375 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160 and Book 9 added 180. That makes 1,747 additions in 343 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 2,334 active questions across the site.
+Islamic Studies now has **2,404 questions**, including 2,218 linked to 415 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. That makes 1,947 additions in 383 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 2,534 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -22,6 +22,8 @@ Islamic Studies now has **2,204 questions**, including 2,018 linked to 375 stori
 
 [Read the new Life and Times lessons](https://ai4betterair.github.io/nur-quiz/messengers.html?view=new#contents) · [Review 83 lessons and source pages](messengers-plan.md)
 
+[Read the new Atlas lessons](https://ai4betterair.github.io/nur-quiz/atlas.html?view=new#contents) · [Review the ten sections and page references](atlas-plan.md)
+
 ## Coverage by book
 
 The archive has 11 Islamic PDFs covering 10 works. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
@@ -36,11 +38,11 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | Miracles & Merits of Allah’s Messenger (both editions) | 38 | 189 | Two earlier quizzes and 36 new readings on family, companions, character and signs. Further selections could include more biographies of scribes and parallel accounts of shared meals. [Compare both editions](miracles-plan.md). |
 | The Wisdom of Hakim Luqman | 25 | 148 | The book page also includes a five-question lesson credited to *Life and Times*, giving 26 lessons and 153 questions in reading order. [Review 23 held entries](luqman-plan.md). |
 | The Sublime Beauty of the Prophet | 34 | 168 | Includes two earlier quizzes with eight questions. Selected accounts cover 53 of 56 chapters plus the introductory biography and two appendices. Chapters 14–16 are excluded. [Review the source list](shamail-plan.md). |
-| Atlas of the Islamic Conquests | 1 | 4 | Regional geography, historical cities and timelines. Check the scanned map labels and dates against the accompanying text. |
+| Atlas of the Islamic Conquests | 41 | 204 | The four earlier geography questions are joined by 40 readings and 200 questions about places, people, maps and dates. The conflicting dates for Bursa need historical review. [Source inventory](atlas-plan.md). |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **343** | **1,747** | |
+| **Total** | **383** | **1,947** | |
 
-The two *Miracles & Merits* files have different page layouts. All 38 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. Selected Atlas pages were checked. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
+The two *Miracles & Merits* files have different page layouts. All 38 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works now have a collection. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
 ## Coverage by topic
 
@@ -50,11 +52,11 @@ The two *Miracles & Merits* files have different page layouts. All 38 lessons ci
 | Hadith | 5 | 324 | 329 |
 | Seerah | 28 | 418 | 446 |
 | Fiqh (Islamic Rulings) | 5 | 39 | 44 |
-| Islamic History | 21 | 68 | 89 |
+| Islamic History | 21 | 268 | 289 |
 | Prophets in Islam | 375 | 336 | 711 |
 | Worship (Ibadah) | 5 | 92 | 97 |
 | Islamic Manners and Character | 5 | 312 | 317 |
-| **Islamic Studies** | **457** | **1,747** | **2,204** |
+| **Islamic Studies** | **457** | **1,947** | **2,404** |
 
 ## Review still needed
 
@@ -4219,3 +4221,483 @@ Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 187 (190-page editi
 3. What practical offer did Zayd make when a girl was in danger?
 4. What shows that Zayd’s offer of care could last beyond the emergency?
 5. Which distinction helps keep the two reports about Zayd clear?
+
+### 344. [Two Ways into a Book](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_contents)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 8, 47 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_contents_quiz.json)
+
+1. What carries most of the story in a historical atlas, according to its author?
+2. How does Kamal describe the role of maps in a history book?
+3. Which subject appears as Map 1 in Kamal’s atlas?
+4. Which contents column lists the Byzantine Empire on printed page 51 of the atlas?
+5. A reader wants the picture of Arabia’s political divisions and the neighbouring explanatory note on Byzantium. Which entries should they follow?
+
+### 345. [Making Hills Appear on Paper](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_contours)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 48–49 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_contours_quiz.json)
+
+1. Which of these can take a picture of the land from space for a mapmaker?
+2. What do points on the same contour line have in common?
+3. How many maps does the edition note give for the English atlas?
+4. Why might two readers find 134 and 151 as map counts in Kamal’s atlas?
+5. Which pair of clues would help a reader study land height and then check the map count for the English edition?
+
+### 346. [A Name for a Barrier](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_hijaz)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 66–67 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_hijaz_quiz.json)
+
+1. What kind of land forms the barrier described in the name Hijaz?
+2. Which two regions does the atlas place on opposite sides of the Hijaz?
+3. Which region does the text beside Map 2 assign to Madinah?
+4. What quality of the land does the atlas associate with the name Najd?
+5. Following the three bands on the atlas from western Arabia inland, which order fits?
+
+### 347. [When Bahrain Covered More Ground](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_bahrain)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 67–68 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_bahrain_quiz.json)
+
+1. Along which coast does the atlas locate the older region of Bahrain?
+2. Which places mark the ends of the older coastal description of Bahrain?
+3. Which city does the atlas name as the capital of the island kingdom of Bahrain?
+4. Which mainland area does the atlas connect with the older name Bahrain?
+5. An old text places a mainland town in Bahrain. What should a reader check first?
+
+### 348. [An Island Without an Ocean](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_jazirah)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 137 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_jazirah_quiz.json)
+
+1. What does the name al-Jazīrah mean in the atlas account?
+2. Which two rivers frame the land called Mesopotamia?
+3. Which older district does the atlas place in the north of al-Jazīrah?
+4. Which set of modern countries includes the historical region of al-Jazīrah?
+5. A town is described as being in Diyār Muḍar. Where in the atlas account should a reader look?
+
+### 349. [Seven Cities Under One Name](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_madain)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 124 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_madain_quiz.json)
+
+1. How many cities does the atlas group under al-Madā’in?
+2. Which place does the atlas call the royal quarter of al-Madā’in?
+3. On which bank of the Tigris does the atlas place Seleucia?
+4. Which town appears with Balashabad on the western side of al-Madā’in?
+5. Which pair of places at al-Madā’in stood across the Tigris from one another?
+
+### 350. [A Ruin and a Summer Capital](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_mosul)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 134 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_mosul_quiz.json)
+
+1. Near which Iraqi city does the atlas locate the ruins of Nineveh?
+2. What is the name of the governorate whose capital is Mosul?
+3. On which river does the atlas place Raqqah?
+4. Why does the atlas connect Raqqah with the name Madīnat al-Rashīd?
+5. Which two captions correctly distinguish Mosul from Raqqah?
+
+### 351. [A School in Nishapur](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_nishapur)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 150 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_nishapur_quiz.json)
+
+1. In which direction from Mashhad does the atlas place Nishapur?
+2. Of which historical region was Nishapur once a capital?
+3. Who founded the Nizamiyyah school in Nishapur according to the atlas?
+4. Which two scholars does the Nishapur note associate with the city?
+5. Which conclusion does the atlas note on Nishapur support?
+
+### 352. [Orchards Beside a Salty Lake](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_van)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 158 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_van_quiz.json)
+
+1. What shares the name Van with a lakeside town in Turkey?
+2. What does saline mean in the description of Lake Van?
+3. Which crops does the atlas mention around Lake Van?
+4. What role does the Deli have in the Lake Van note?
+5. A pupil thinks nearby orchards prove Lake Van has fresh water. What evidence should the pupil consider?
+
+### 353. [One River, Three Names](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_oxus)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 160–163 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_oxus_quiz.json)
+
+1. Which river gives Transoxiana its reference point?
+2. What other name does the atlas give the Oxus in its main text?
+3. Which modern river name corresponds to the Jaxartes?
+4. Which two areas did Sogdian traders help connect according to the atlas?
+5. A map shows Sogdiana between the Oxus and Jaxartes. Which labels would preserve that order on a second map?
+
+### 354. [A Capital Changes Its Address](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_kabul)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 161–162 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_kabul_quiz.json)
+
+1. Which river shares its name with the capital of Afghanistan?
+2. Which feature of Kabul’s location does the atlas connect with its importance to merchants?
+3. Which ruler does the atlas credit with moving the capital to Kabul from Kandahar?
+4. Which city held the capital role immediately before the move to Kabul in this account?
+5. An old map marks Caubul as the Durrani capital. Which reading fits the atlas?
+
+### 355. [A Market and a Place to Rest](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_bukhara)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 162 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_bukhara_quiz.json)
+
+1. Where could traders sell goods in the atlas account of Bukhara?
+2. Which trade network helped Bukhara flourish?
+3. What was a sarai in the account of Beykand?
+4. Where did Beykand stand according to the atlas?
+5. Which two details best show the different needs of travellers near Bukhara?
+
+### 356. [Below Mount Qasiyun](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_damascus)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 173 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_damascus_quiz.json)
+
+1. Which mountain does the atlas describe beside Damascus?
+2. What landscape extends east and northeast of Damascus in the atlas?
+3. What kind of work at Tell al-Salihah provided evidence of early settlement?
+4. What does the date 1950 identify in the atlas note on Tell al-Salihah?
+5. Which evidence in the Damascus note helps answer how long people lived in the area?
+
+### 357. [Two Rivers Going Different Ways](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_jordan)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 176 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_jordan_quiz.json)
+
+1. In which direction does the Jordan flow towards the Dead Sea?
+2. Which lies lower in the atlas comparison of two lakes?
+3. What is another name for Lake Tiberias?
+4. Which river joins the Jordan after it leaves Lake Tiberias?
+5. Which sequence follows the Jordan downstream without counting a lake twice?
+
+### 358. [Two Towns with Two Names Each](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_byblos)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 189 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_byblos_quiz.json)
+
+1. Which sea lies beside Sidon in Lebanon?
+2. Which order runs from south to north along the Lebanese coast?
+3. Which name does the atlas pair with Byblos?
+4. Which structure does the Byblos note specifically associate with Roman times?
+5. A traveller visits Sidon, then Byblos, then Saida, then Jubail. How many different towns has the traveller visited?
+
+### 359. [White Sand and Date Palms](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_arish)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 226 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_arish_quiz.json)
+
+1. On which peninsula is al-Arish located?
+2. Where does the atlas place al-Arish relative to Gaza?
+3. What kind of groves appear in the description of al-Arish?
+4. Which older name for al-Arish is recorded in the atlas?
+5. Which clue would help locate the place called Laris in the atlas most precisely?
+
+### 360. [A Letter at the Mouth of the Nile](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_delta)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 235, 239 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_delta_quiz.json)
+
+1. Into which sea do the Nile’s branches empty?
+2. What gave the Nile delta its name according to the atlas?
+3. Which place is labelled Rashid alongside its other name on the Nile delta map?
+4. Which town appears east of Rosetta near the coast on Map 103?
+5. Which change should a reader see when tracing the Nile north towards the Mediterranean on Map 103?
+
+### 361. [The Tent People Used for Directions](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_fustat)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 242–243 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_fustat_quiz.json)
+
+1. What landmark did neighbours use to give directions in the story of Fustat?
+2. Which side of the Nile does the atlas associate with the first settlement of Fustat?
+3. Why did the old canal near Fustat need restoring?
+4. Where were supplies such as wheat meant to go from Fustat in the canal account?
+5. Which person connects the story of Fustat’s landmark with the restoration of its canal?
+
+### 362. [Two Photographs of Libya](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_fezzan)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 248 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_fezzan_quiz.json)
+
+1. What grows beside Umm al-Ma’ Spring in the atlas photograph of Fezzan?
+2. Which city is pictured beside the photograph of Umm al-Ma’ Spring?
+3. Which Libyan region does the atlas also call Barqah?
+4. In which part of Libya does the atlas place Fezzan?
+5. Why can a picture of a spring correctly illustrate a mostly desert region of Libya?
+
+### 363. [How Wide Is the Maghrib?](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_maghrib)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 253 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_maghrib_quiz.json)
+
+1. Which area belongs to Ifriqiyyah in the traditional division given in the atlas?
+2. Which present-day country broadly corresponds to al-Maghrib al-Awsat?
+3. Which country does the narrower use of al-Maghrib in the atlas identify?
+4. Which country appears in the atlas’s wider grouping alongside Morocco, Algeria and Tunisia?
+5. Why might a map showing only Morocco be insufficient for a passage on the three divisions of the Maghrib?
+
+### 364. [The Rock That Named a Strait](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_gibraltar)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 260 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_gibraltar_quiz.json)
+
+1. Which building does the atlas photograph identify beside the Rock of Gibraltar?
+2. Whose name does the atlas recognise in Jabal Tariq?
+3. Which two countries face one another across the Strait of Gibraltar?
+4. Which waters meet through the Strait of Gibraltar?
+5. An account says a ship sailed through Gibraltar. Which meaning best fits the sentence?
+
+### 365. [Palm Trees Made of Stone](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_cordoba)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 263 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_cordoba_quiz.json)
+
+1. In which country is the city also called Qurtubah?
+2. Which river runs through Córdoba according to the atlas?
+3. What did Muhammad Iqbal compare to date palms at the Great Mosque of Córdoba?
+4. Which poet wrote the poem about Córdoba’s mosque discussed in the atlas?
+5. Why would a search for Masjid-i-Qurtubah help someone studying the architecture of Córdoba in poetry?
+
+### 366. [A River of Stones](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_stones)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 266 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_stones_quiz.json)
+
+1. What does Wadi al-Hijarah mean in the atlas explanation of Guadalajara?
+2. Which monument does the Guadalajara note mention over the Henares?
+3. In which country does the atlas locate the later city called Guadalajara?
+4. In Spain, Guadalajara names a city and what larger area of which it is the capital?
+5. Which extra detail would identify the Spanish Guadalajara in the atlas most clearly?
+
+### 367. [When the Indus Changed Course](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_mansura)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 277 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_mansura_quiz.json)
+
+1. Which river supplied the channel near old Brahmanabad?
+2. What consequence of the river changing course does the atlas describe at Brahmanabad?
+3. What subject does the Mansura note associate with a book by ʿAbd al-Wahhab al-Fazari?
+4. Whose works does the atlas say Ibrahim ibn Habib al-Fazari translated?
+5. Which two details from the Mansura note could support a study of both environment and scholarship in Sindh?
+
+### 368. [From Cyprus to Candia](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_crete)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 281, 286 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_crete_quiz.json)
+
+1. Which island does the atlas place just south of the Turkish coast and call Kypros?
+2. On the atlas map, in which direction is Cyprus from Crete?
+3. Which name does the atlas pair with al-Khandaq on Crete?
+4. What role did al-Khandaq play in the Muslim emirate on Crete?
+5. Which pair matches an island with a capital that stood on it during the period described?
+
+### 369. [A Poet Looks Towards Sicily](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_palermo)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 293 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_palermo_quiz.json)
+
+1. On which island is Palermo?
+2. What kind of building is San Cataldo in the Palermo photograph?
+3. In which language did Iqbal write the poem on Sicily discussed in the atlas?
+4. In Iqbal’s image of the sea as a watery desert, what acts as a guide?
+5. Which pairing correctly separates a historical role from a poetic image in the Sicily lesson?
+
+### 370. [Two Maps Side by Side](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_malta)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 303–305 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_malta_quiz.json)
+
+1. What is the capital of Malta?
+2. What improvement to farming does the atlas describe on Malta during Muslim rule?
+3. Which is the largest of Majorca, Minorca and Ibiza?
+4. From Valencia, which direction leads across the sea to the Balearic Islands?
+5. Which set of map labels places both cities on the correct islands?
+
+### 371. [When South Is at the Top](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_idrisi)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 308 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_idrisi_quiz.json)
+
+1. Which island did al-Idrisi visit at the invitation of Roger II?
+2. Which pair of cities does the atlas associate with al-Idrisi’s early education?
+3. Where is north on al-Idrisi’s map as shown in the atlas?
+4. What stays the same when you rotate a paper map half a turn?
+5. A pupil compares a north-up sketch of Sicily with the south-up example from al-Idrisi. How can the pupil align their directions?
+
+### 372. [Silk from the Mountain Slopes](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_bursa)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 316 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_bursa_quiz.json)
+
+1. Which material did Bursa supply to the Ottoman royal household according to the atlas?
+2. Which mountain rises beside Bursa?
+3. Which other name for Nicaea appears in the Green Mosque caption in the atlas?
+4. Which craft does the note on İznik highlight?
+5. Which two labels would fit a display of the products described on the Bursa and Nicaea page?
+
+### 373. [A Sea Between Two Straits](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_bosphorus)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 317 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_bosphorus_quiz.json)
+
+1. What other name does the atlas give the Bosphorus?
+2. Which sea connects directly to the Black Sea through the Bosphorus?
+3. Which strait connects the Sea of Marmara to the Aegean?
+4. Which sea lies immediately beyond the Dardanelles on the Mediterranean side?
+5. Which sequence puts the two straits in order from the Black Sea towards the Aegean?
+
+### 374. [An Emperor in a City Name](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_edirne)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 322 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_edirne_quiz.json)
+
+1. Which city in Thrace was also called Adrianople?
+2. Which Roman emperor is remembered in the name Hadrianopolis?
+3. Which Bulgarian city did the Ottomans call Filibe?
+4. Whose name does the atlas recognise in Philippopolis?
+5. Which pair of names on an older map would match Edirne and Plovdiv in that order?
+
+### 375. [A City and a Sea Called Azov](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_azov)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 365 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_azov_quiz.json)
+
+1. Which river forms the delta near the city of Azov?
+2. What does the expression river port of Azov identify?
+3. Which strait joins the Sea of Azov to the Black Sea?
+4. Which landform lies west of the Sea of Azov in the atlas note?
+5. Which sequence links the river at Azov with the larger sea to the south?
+
+### 376. [One Minister, Three Sultans](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_vizier)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 387 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_vizier_quiz.json)
+
+1. Which region does the atlas associate with Sokollu Muhammad Pasha’s early life?
+2. Which office came immediately before grand vizier in the atlas list of Sokollu’s posts?
+3. How many sultans did Sokollu serve as grand vizier according to the atlas?
+4. Who follows Suleiman the Magnificent in the list of sultans served by Sokollu as grand vizier?
+5. Which timeline best represents Sokollu’s career as grand vizier from 1565 to 1579?
+
+### 377. [Lake Chad and an Island City](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_bornu)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 402 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_bornu_quiz.json)
+
+1. Which lake is pictured on the page describing Bornu?
+2. Which earlier state does the atlas discuss in connection with Bornu?
+3. Which ocean lies beside Mombasa Island?
+4. Which city does the atlas associate with the medieval Arabic name Manbasah?
+5. Which pairing correctly places both African locations in the atlas?
+
+### 378. [The Letter That Arrived Too Soon](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_chronicle)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 410 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_chronicle_quiz.json)
+
+1. What problem did the compilers encounter when dating events for the atlas?
+2. Which clue does the atlas say can help check a historical date?
+3. A proposed arrival date falls before a letter was written. What can a reader conclude?
+4. A second date allows enough time for a letter to arrive. What does that show by itself?
+5. Two proposed Fridays allow enough time for delivery. What could help distinguish them using the atlas method?
+
+### 379. [Two Calendars, One Row](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_columns)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 316, 423–424 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_columns_quiz.json)
+
+1. Which city does the atlas chronology also call Istanbul?
+2. Which year in the Common Era is paired with 857 AH in the atlas entries on Constantinople?
+3. Which city is written as Brusa in a row of the atlas chronology?
+4. What should a pupil do with the different years in the Bursa note and the chronicle?
+5. How does the 857 AH and 1453 CE pair differ from the two years discussed for Bursa?
+
+### 380. [Saʿd’s Home in the Valley](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_aqiq)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 446–447 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_aqiq_quiz.json)
+
+1. What does the atlas say Saʿd ibn Abi Waqqas liked to wear for its scent?
+2. What did the atlas say Saʿd wore on his finger?
+3. Where is the valley of al-ʿAqiq in relation to Madinah?
+4. What happens where the note begins to call the stream al-ʿAqiq al-Akbar?
+5. Which landscape fits the atlas description of Saʿd’s later home at al-ʿAqiq?
+
+### 381. [A Letter for Benjamin](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_benjamin)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 487, 489 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_benjamin_quiz.json)
+
+1. Which community did Patriarch Benjamin lead in the atlas biography?
+2. Where does the atlas locate Barshit, Benjamin’s home village?
+3. To which city did Patriarch Benjamin return in the account of ʿAmr’s letter?
+4. Who succeeded Benjamin as patriarch according to the closing biography?
+5. Why was the promise in ʿAmr’s letter important to Benjamin’s community?
+
+### 382. [Which New Year Comes First?](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_calendars)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 490–491 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_calendars_quiz.json)
+
+1. Which month begins each Hijri year in the atlas table of lunar years?
+2. Which solar months does the atlas list for the starts of 10 AH and 11 AH respectively?
+3. What date repeats in the solar column of the atlas table of solar year beginnings?
+4. Which Hijri month does the atlas table place 1 January 632 CE in?
+5. Why can the atlas list January 632 in 10 AH and the start of 11 AH in March 632?
+
+### 383. [A Field, a Road and a Coin](https://ai4betterair.github.io/nur-quiz/story.html?id=atlas_measures)
+
+Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 491–492 (492-page edition)
+
+[Answers and explanations](../quiz/atlas_measures_quiz.json)
+
+1. What could a traveller describe in farsakhs?
+2. Which atlas heading would help a reader understand the size of a field in jareebs?
+3. Which metal does the coinage table associate with the dinar?
+4. Which coin does the atlas associate with a weight of silver?
+5. A record describes a field in faddans and a payment in dirhams. Which two tables should a reader open in order?

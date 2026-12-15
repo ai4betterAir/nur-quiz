@@ -1,0 +1,98 @@
+[
+  {
+    "question": "In which country is the city also called Qurtubah?",
+    "options": [
+      "Syria",
+      "Egypt",
+      "Turkey",
+      "Spain"
+    ],
+    "answer": "Spain",
+    "explanation": "Qurtubah is Córdoba in southern Spain.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_cordoba",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which river runs through Córdoba according to the atlas?",
+    "options": [
+      "Guadalquivir",
+      "Indus",
+      "Nile",
+      "Jordan"
+    ],
+    "answer": "Guadalquivir",
+    "explanation": "The city note places Córdoba on the Guadalquivir.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_cordoba",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did Muhammad Iqbal compare to date palms at the Great Mosque of Córdoba?",
+    "options": [
+      "Floor tiles",
+      "Windows",
+      "Doors",
+      "Columns"
+    ],
+    "answer": "Columns",
+    "explanation": "The rows of upright columns suggested a grove of palms.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_cordoba",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which poet wrote the poem about Córdoba’s mosque discussed in the atlas?",
+    "options": [
+      "Farid al-Din ʿAttar",
+      "Muhammad Iqbal",
+      "ʿUmar Khayyam",
+      "Saʿdi"
+    ],
+    "answer": "Muhammad Iqbal",
+    "explanation": "The atlas names Iqbal as the poet of Masjid-i-Qurtubah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_cordoba",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why would a search for Masjid-i-Qurtubah help someone studying the architecture of Córdoba in poetry?",
+    "options": [
+      "The poem describes a town on the Nile",
+      "The title gives the river’s older name",
+      "Qurtubah names the city whose mosque Iqbal describes",
+      "Qurtubah is a Spanish word for a palm"
+    ],
+    "answer": "Qurtubah names the city whose mosque Iqbal describes",
+    "explanation": "The place name in the title is Córdoba and the poem compares the mosque’s columns with palms.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_cordoba",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

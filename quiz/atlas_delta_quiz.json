@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Into which sea do the Nile’s branches empty?",
+    "options": [
+      "Red Sea",
+      "Arabian Sea",
+      "Mediterranean Sea",
+      "Black Sea"
+    ],
+    "answer": "Mediterranean Sea",
+    "explanation": "The channels reach the Mediterranean coast of Egypt.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_delta",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What gave the Nile delta its name according to the atlas?",
+    "options": [
+      "The length of the river",
+      "The shape of a Greek letter",
+      "The name of a ruler",
+      "The colour of the water"
+    ],
+    "answer": "The shape of a Greek letter",
+    "explanation": "The spread of channels resembles the capital letter delta.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_delta",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which place is labelled Rashid alongside its other name on the Nile delta map?",
+    "options": [
+      "Alexandria",
+      "Damietta",
+      "Memphis",
+      "Rosetta"
+    ],
+    "answer": "Rosetta",
+    "explanation": "Map 103 prints Rashid beside Rosetta on the western side.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_delta",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which town appears east of Rosetta near the coast on Map 103?",
+    "options": [
+      "Fustat",
+      "Giza",
+      "Memphis",
+      "Damietta"
+    ],
+    "answer": "Damietta",
+    "explanation": "Damietta lies towards the eastern side of the delta near the sea.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_delta",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which change should a reader see when tracing the Nile north towards the Mediterranean on Map 103?",
+    "options": [
+      "A coastline narrowing to a river source",
+      "One main line spreading into several channels",
+      "Several rivers ending in a desert",
+      "Two lakes joining into a single lake"
+    ],
+    "answer": "One main line spreading into several channels",
+    "explanation": "The main river divides into channels and outlines the widening delta.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_delta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

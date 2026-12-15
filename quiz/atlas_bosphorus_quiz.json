@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What other name does the atlas give the Bosphorus?",
+    "options": [
+      "Istanbul Strait",
+      "Strait of Kerch",
+      "Strait of Gibraltar",
+      "Dardanelles"
+    ],
+    "answer": "Istanbul Strait",
+    "explanation": "The note calls the Bosphorus the Istanbul Strait.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bosphorus",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sea connects directly to the Black Sea through the Bosphorus?",
+    "options": [
+      "Red Sea",
+      "Caspian Sea",
+      "Sea of Marmara",
+      "Aegean Sea"
+    ],
+    "answer": "Sea of Marmara",
+    "explanation": "The Bosphorus links the Black Sea with the Sea of Marmara.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bosphorus",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which strait connects the Sea of Marmara to the Aegean?",
+    "options": [
+      "Dardanelles",
+      "Strait of Kerch",
+      "Bosphorus",
+      "Strait of Gibraltar"
+    ],
+    "answer": "Dardanelles",
+    "explanation": "The Dardanelles form the opening towards the Aegean.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bosphorus",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sea lies immediately beyond the Dardanelles on the Mediterranean side?",
+    "options": [
+      "Arabian Sea",
+      "Aegean Sea",
+      "Black Sea",
+      "Sea of Azov"
+    ],
+    "answer": "Aegean Sea",
+    "explanation": "The Dardanelles open into the Aegean, part of the Mediterranean.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bosphorus",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sequence puts the two straits in order from the Black Sea towards the Aegean?",
+    "options": [
+      "Marmara, Bosphorus, Dardanelles",
+      "Bosphorus, Dardanelles, Marmara",
+      "Dardanelles, Marmara, Bosphorus",
+      "Bosphorus, Marmara, Dardanelles"
+    ],
+    "answer": "Bosphorus, Marmara, Dardanelles",
+    "explanation": "The Bosphorus leads into the Sea of Marmara and the Dardanelles lead out towards the Aegean.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bosphorus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

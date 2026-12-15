@@ -1,0 +1,65 @@
+{
+  "id": "atlas_contours",
+  "title": "Making Hills Appear on Paper",
+  "subtitle": "What a survey, a line and an edition note can tell us",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_contours",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 48–49 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A page feels flat under your fingers. A hill on that page can still be recognisable. How did the mapmaker put it there?",
+  "sections": [
+    {
+      "heading": "A view from above",
+      "certainty": "commentary",
+      "label": "Atlas text · PDF p. 48",
+      "paragraphs": [
+        "Kamal describes photographs taken from the air and by satellites. Mapmakers can use these views alongside surveys. They use latitude and longitude to locate places. On a relief map, contour lines join points at the same height, so a reader can follow the shape of the land."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Counting the maps",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 49",
+      "paragraphs": [
+        "Even counting the maps takes care. The introduction gives a figure of 134. A small note beside that number gives 151 for the Urdu and English versions. A reader checking a copy in English has a reason to read right down to the foot of the page."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Position and height answer different questions.",
+    "A note can tell you which figure fits your edition."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Author’s introduction, map production · PDF p. 48",
+      "usage": "Basis for the section “A view from above” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Author’s introduction, map count and note 1 · PDF p. 49",
+      "usage": "Basis for the section “Counting the maps” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF pp. 48–49 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

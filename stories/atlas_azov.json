@@ -1,0 +1,65 @@
+{
+  "id": "atlas_azov",
+  "title": "A City and a Sea Called Azov",
+  "subtitle": "Fitting a delta, a peninsula and a strait together",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_azov",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 365 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "The word Azov appears twice in a short passage. Look for the words that surround it to decide when the author means a city and when he means the sea.",
+  "sections": [
+    {
+      "heading": "At the river’s mouth",
+      "certainty": "commentary",
+      "label": "Atlas text · PDF p. 365",
+      "paragraphs": [
+        "The atlas places the river port of Azov in the delta of the Don. The Don reaches the northeastern side of the Sea of Azov. The reference to a river port helps distinguish the town from the larger body of water."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An opening to the south",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 365",
+      "paragraphs": [
+        "The Crimean Peninsula lies to the west of the Sea of Azov. The Strait of Kerch connects that sea with the Black Sea to the south. The note gives more than one explanation for the sea’s name, including a connection with the town."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Azov can refer to a river port or a sea.",
+    "The Strait of Kerch connects the Sea of Azov and the Black Sea."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Azov and the Don delta · PDF p. 365",
+      "usage": "Basis for the section “At the river’s mouth” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 3, the Sea of Azov · PDF p. 365",
+      "usage": "Basis for the section “An opening to the south” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 365 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

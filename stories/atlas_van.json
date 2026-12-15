@@ -1,0 +1,65 @@
+{
+  "id": "atlas_van",
+  "title": "Orchards Beside a Salty Lake",
+  "subtitle": "The towns and fields of eastern Anatolia",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "atlas_van",
+  "status": "draft",
+  "editorialNote": "Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 158 (492-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "Imagine a page with the word Van printed twice. One label floats above blue water. The other sits on the shore.",
+  "sections": [
+    {
+      "heading": "A lake in the east",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 158",
+      "paragraphs": [
+        "Lake Van lies in eastern Anatolia in Turkey. The atlas describes its water as saline, meaning salty. Van is also the name of one of the towns on the lake. Tatvan and Ahlat share its shores."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What grows nearby?",
+      "certainty": "commentary",
+      "label": "Atlas notes · PDF p. 158",
+      "paragraphs": [
+        "The note moves from the water to the farms that surround it. People grow fruit and grain there. The atlas also names rivers that feed the lake, including the Deli. It is worth separating what the note says about the crops from what it says about the lake water."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A town and a lake can share a name.",
+    "Farms beside a lake tell us little about the salt content of its water."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 1, Lake Van · PDF p. 158",
+      "usage": "Basis for the section “A lake in the east” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "locator": "Note 1, agriculture and rivers · PDF p. 158",
+      "usage": "Basis for the section “What grows nearby?” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ahmad Adil Kamal, Atlas of the Islamic Conquests",
+      "file": "nur_quizbooks/562745479-Atlas-Of-The-Islamic-Conquests-1.pdf",
+      "locator": "PDF p. 158 (492-page edition)",
+      "usage": "Translation and additions by Samih Stretch and Mohsin Farani, Darussalam. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

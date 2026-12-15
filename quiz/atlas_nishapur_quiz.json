@@ -1,0 +1,98 @@
+[
+  {
+    "question": "In which direction from Mashhad does the atlas place Nishapur?",
+    "options": [
+      "North",
+      "South",
+      "West",
+      "East"
+    ],
+    "answer": "West",
+    "explanation": "The place note locates Nishapur west of Mashhad in Iran.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_nishapur",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Of which historical region was Nishapur once a capital?",
+    "options": [
+      "The Hijaz",
+      "Sindh",
+      "The Maghrib",
+      "Khorasan"
+    ],
+    "answer": "Khorasan",
+    "explanation": "The atlas describes Nishapur as a former capital of Khorasan.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_nishapur",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who founded the Nizamiyyah school in Nishapur according to the atlas?",
+    "options": [
+      "Nizam al-Mulk",
+      "ʿUmar Khayyam",
+      "Hārūn al-Rashīd",
+      "Farid al-Din ʿAttar"
+    ],
+    "answer": "Nizam al-Mulk",
+    "explanation": "The note credits Nizam al-Mulk with this school.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_nishapur",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two scholars does the Nishapur note associate with the city?",
+    "options": [
+      "Khayyam and al-Idrisi",
+      "Al-Idrisi and Ibn Battuta",
+      "Khayyam and ʿAttar",
+      "ʿAttar and Ibn Khaldun"
+    ],
+    "answer": "Khayyam and ʿAttar",
+    "explanation": "Both Khayyam and ʿAttar appear in the list of scholars from Nishapur.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_nishapur",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which conclusion does the atlas note on Nishapur support?",
+    "options": [
+      "All its scholars attended one school",
+      "The city had a school and produced scholars",
+      "Its school moved to Merv",
+      "Khayyam founded the Nizamiyyah"
+    ],
+    "answer": "The city had a school and produced scholars",
+    "explanation": "The note names a school and scholars but gives no attendance record for the two men.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_nishapur",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]
