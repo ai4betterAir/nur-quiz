@@ -1,0 +1,65 @@
+{
+  "id": "discourses_book",
+  "title": "A Writer’s Prayer for Someone Else",
+  "subtitle": "Distinguishing a chosen method from a claim of superiority",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "discourses_book",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 8 · PDF pp. 107–108 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "Suppose a writer finishes a helpful book and remembers someone who has died. Usmani uses that imagined moment to explain two different claims about the same project.",
+  "sections": [
+    {
+      "heading": "After the last page",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 107–108",
+      "paragraphs": [
+        "In the speaker’s example, he writes a book so readers can learn about Islam. On completing it he asks Allah to grant the reward of the good work to a deceased person. The term thawāb means reward in this discussion. Usmani presents this as a possible personal choice."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An extra claim",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 107–108",
+      "paragraphs": [
+        "Now imagine the writer declaring that publishing a book is superior to every other way of dedicating reward and is specially prescribed. Usmani questions the basis for that extra claim. The writer’s decision about his own project has turned into a statement about what everyone should prefer."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The speaker describes a personal prayer after completing a book.",
+    "A claim of special religious rank needs a separate basis."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "After the last page · PDF pp. 107–108",
+      "usage": "Basis for the section “After the last page” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "An extra claim · PDF pp. 107–108",
+      "usage": "Basis for the section “An extra claim” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 107–108 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

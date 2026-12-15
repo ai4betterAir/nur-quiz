@@ -103,6 +103,11 @@ const collections = [
       "488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf"
     ],
     first: "miracles_pledge", parts: 12, bookends: false, newPrefix: "miracles_"
+  },
+  {
+    id: "discourses", title: "Discourses on Islamic Way of Life · Vol. I", page: "discourses.html",
+    source: "24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+    first: "discourses_senses", parts: 8, bookends: false, newPrefix: "discourses_"
   }
 ];
 const byId = new Map(stories.map(s => [s.id, s]));

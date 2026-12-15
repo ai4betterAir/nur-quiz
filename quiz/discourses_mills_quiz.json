@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What kind of business did the man in Usmani’s family story own?",
+    "options": [
+      "Mills",
+      "Orchards",
+      "Hotels",
+      "Bookshops"
+    ],
+    "answer": "Mills",
+    "explanation": "The speaker describes an owner of mills in more than one country.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_mills",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which place did the mill owner mention when describing where one son worked?",
+    "options": [
+      "London",
+      "Cairo",
+      "Madinah",
+      "Singapore"
+    ],
+    "answer": "Singapore",
+    "explanation": "Singapore was one of the places mentioned in his account.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_mills",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did Usmani’s father ask about after hearing where the children worked?",
+    "options": [
+      "How the business began",
+      "Which machines the mills used",
+      "How many staff the mills employed",
+      "Whether the children visited"
+    ],
+    "answer": "Whether the children visited",
+    "explanation": "His second question was about opportunities to meet as a family.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_mills",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How long had the mill owner gone without seeing one of his sons?",
+    "options": [
+      "Fifteen years",
+      "Five months",
+      "One year",
+      "Three years"
+    ],
+    "answer": "Fifteen years",
+    "explanation": "He told the visitor that fifteen years had passed.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_mills",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which conclusion stays within the evidence of the mill owner’s story?",
+    "options": [
+      "The owner had never seen any of his children",
+      "Every family working abroad loses contact",
+      "A successful business can leave a family short of time together",
+      "The son in Singapore was certainly the son absent for fifteen years"
+    ],
+    "answer": "A successful business can leave a family short of time together",
+    "explanation": "The story identifies one long separation without saying that every family shares it or naming the absent son’s location.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_mills",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Where did the owner go to inspect his treasure?",
+    "options": [
+      "An underground storeroom",
+      "A crowded market",
+      "A room at an inn",
+      "A ship’s deck"
+    ],
+    "answer": "An underground storeroom",
+    "explanation": "The valuables were kept in a room below ground.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_treasure",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the guard think the treasure was safe during the owner’s secret visit?",
+    "options": [
+      "He could see the owner inside",
+      "He had just counted the coins",
+      "The room was closed as usual",
+      "The owner had sent a message"
+    ],
+    "answer": "The room was closed as usual",
+    "explanation": "The closed room gave the guard no reason to suspect that the owner was there.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_treasure",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What basic supplies were missing from the room full of gold and silver?",
+    "options": [
+      "Books and paper",
+      "Food and water",
+      "Tools and timber",
+      "New coins and scales"
+    ],
+    "answer": "Food and water",
+    "explanation": "The man had valuables but lacked what would satisfy hunger and thirst.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_treasure",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why could the treasure owner not use his money to meet his immediate needs?",
+    "options": [
+      "He had brought only a small amount of silver",
+      "The market had raised its prices",
+      "The guard had taken all the gold",
+      "He had no way to obtain provisions inside"
+    ],
+    "answer": "He had no way to obtain provisions inside",
+    "explanation": "Without access to food or water, the stored treasure could not help him.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_treasure",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which question about wealth does the storeroom story invite the reader to ask?",
+    "options": [
+      "How many valuables would fill a larger room?",
+      "Which metal looks best in a display?",
+      "What real needs can these resources meet?",
+      "How much gold can one person count in a day?"
+    ],
+    "answer": "What real needs can these resources meet?",
+    "explanation": "The speaker asks readers to consider what wealth makes possible in practice.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_treasure",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

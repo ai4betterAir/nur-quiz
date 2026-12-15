@@ -1,0 +1,65 @@
+{
+  "id": "discourses_envelope",
+  "title": "A Small Envelope with a Job",
+  "subtitle": "A family habit of giving",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_envelope",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 3 · PDF p. 41 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "An envelope can hold money. In Usmani’s account of his father, it did a second job each time it came into view.",
+  "sections": [
+    {
+      "heading": "A decision made in advance",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF p. 41",
+      "paragraphs": [
+        "Usmani describes his father putting a portion of what he received into a separate envelope for charity. He followed the routine carefully, even when finding small change was inconvenient. The speaker remembers never seeing that envelope empty."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A reminder to act",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 41",
+      "paragraphs": [
+        "The speaker suggests setting aside an amount within one’s means when income arrives. Seeing the envelope again reminds its owner to find a good use for the money. Usmani describes a personal routine here. The proportions his father chose are examples from one household."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Setting something aside turns an intention into a routine.",
+    "The envelope reminds its owner to finish the act of giving."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A decision made in advance · PDF p. 41",
+      "usage": "Basis for the section “A decision made in advance” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A reminder to act · PDF p. 41",
+      "usage": "Basis for the section “A reminder to act” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 41 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

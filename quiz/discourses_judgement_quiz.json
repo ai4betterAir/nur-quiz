@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which two sources does Usmani name when introducing fixed injunctions?",
+    "options": [
+      "Custom and convenience",
+      "Age and experience",
+      "The Qur’an and Sunnah",
+      "Personal taste and popularity"
+    ],
+    "answer": "The Qur’an and Sunnah",
+    "explanation": "He grounds his first category in the Qur’an and Sunnah.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_judgement",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Usmani separate several kinds of legal question?",
+    "options": [
+      "They are arranged by the age of the questioner",
+      "They come from different towns",
+      "They require the same answer in every case",
+      "They allow different degrees of judgement"
+    ],
+    "answer": "They allow different degrees of judgement",
+    "explanation": "He distinguishes fixed directions from matters that require reasoning about circumstances.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_judgement",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who undertakes ijtihād in the legal discussion in this talk?",
+    "options": [
+      "Anyone who finds a rule unfamiliar",
+      "A qualified jurist",
+      "A majority in a classroom poll",
+      "The first person to suggest a change"
+    ],
+    "answer": "A qualified jurist",
+    "explanation": "The term concerns specialist judgement using the relevant evidence.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_judgement",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What starting question does Usmani suggest before applying independent legal judgement?",
+    "options": [
+      "How recently did someone raise the question?",
+      "Which answer would be the most convenient?",
+      "Does a fixed ruling settle this particular matter?",
+      "Which answer needs the shortest explanation?"
+    ],
+    "answer": "Does a fixed ruling settle this particular matter?",
+    "explanation": "The scope for reasoning depends on what the sources have already settled.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_judgement",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which conclusion best represents Usmani’s response to changing circumstances?",
+    "options": [
+      "All disagreement can be resolved by preference",
+      "New cases may need interpretation within established limits",
+      "Every procedure must be specified in advance",
+      "A recent technology automatically changes every rule"
+    ],
+    "answer": "New cases may need interpretation within established limits",
+    "explanation": "His framework recognises both enduring directions and work for jurists in new situations.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_judgement",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

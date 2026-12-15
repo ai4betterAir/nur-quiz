@@ -1,0 +1,65 @@
+{
+  "id": "discourses_care",
+  "title": "What a Child Asks For",
+  "subtitle": "A discussion of attention and affection",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_care",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 6 · PDF pp. 71–72 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "When a child calls out in distress, what might the child be asking for besides a missing toy or a drink of water? Usmani turns to this familiar moment in his discussion of family life.",
+  "sections": [
+    {
+      "heading": "A voice the child knows",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 71–72",
+      "paragraphs": [
+        "The speaker describes a child looking for a mother’s comfort. He values the time spent listening, caring and teaching at home. In his account, everyday care also gives parents opportunities to teach faith and character. His example comes from his own view of family roles."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Listening after school",
+      "certainty": "editorial",
+      "label": "New example for learners · PDF pp. 71–72",
+      "paragraphs": [
+        "In this new story, Noor’s grandfather notices she has left her favourite game untouched. He sits beside her and asks about her day. Noor tells him she felt left out at lunch. They talk through one way she could ask to join a game tomorrow."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Usmani draws attention to the time invested in a child’s care.",
+    "In the new example a grandparent listens before suggesting a response."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A voice the child knows · PDF pp. 71–72",
+      "usage": "Basis for the section “A voice the child knows” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "editorial",
+      "title": "NoorVerse classroom example",
+      "locator": "Listening after school",
+      "usage": "An original illustration of the reasoning discussed on PDF pp. 71–72."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 71–72 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

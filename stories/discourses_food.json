@@ -1,0 +1,65 @@
+{
+  "id": "discourses_food",
+  "title": "Which Way Should the Meal Travel?",
+  "subtitle": "A practical response to bereavement",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_food",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 8 · PDF p. 105 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A family has just lost someone. A meal is being prepared. The most important detail in Usmani’s comparison is who is cooking for whom.",
+  "sections": [
+    {
+      "heading": "Food for Jaʿfar’s family",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF p. 105",
+      "paragraphs": [
+        "After the death of Jaʿfar ibn Abī Ṭālib, the Prophet ﷺ asked his household to prepare food for Jaʿfar’s family. In the account Usmani cites, the family’s grief is the reason to take a task off their hands."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "When the expectation reverses",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 105",
+      "paragraphs": [
+        "Usmani describes a custom in which grieving relatives instead feel expected to arrange a feast for visitors. They may worry that others will criticise them if they cannot host everyone. He asks listeners to notice who now carries the burden."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The meal in the reported example goes to the grieving household.",
+    "The speaker questions expectations that add work to that household."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Food for Jaʿfar’s family · PDF p. 105",
+      "usage": "Basis for the section “Food for Jaʿfar’s family” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "When the expectation reverses · PDF p. 105",
+      "usage": "Basis for the section “When the expectation reverses” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 105 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

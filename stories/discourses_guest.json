@@ -1,0 +1,65 @@
+{
+  "id": "discourses_guest",
+  "title": "The Guest at the Door",
+  "subtitle": "A picture of a passing intention",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_guest",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 3 · PDF p. 33 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "Suppose a guest comes to the door and you keep saying you will answer later. Usmani uses that picture to ask what we do with a good intention.",
+  "sections": [
+    {
+      "heading": "An unexpected visitor",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 33",
+      "paragraphs": [
+        "The guest in Usmani’s comparison is the sudden wish to do something good. His example is a wish to offer an optional prayer. A person can recognise that it is worthwhile and still dismiss it because it is optional."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The card in the drawer",
+      "certainty": "editorial",
+      "label": "New example for learners · PDF p. 33",
+      "paragraphs": [
+        "In this example, Sami remembers a neighbour who once helped him. He keeps thinking of better paper for a thank-you card. When he finds an old blank card in his drawer, he writes a few sincere lines. The paper was never what mattered to his neighbour."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A guest represents a welcome opportunity.",
+    "Waiting for ideal materials can become an excuse."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "An unexpected visitor · PDF p. 33",
+      "usage": "Basis for the section “An unexpected visitor” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "editorial",
+      "title": "NoorVerse classroom example",
+      "locator": "The card in the drawer",
+      "usage": "An original illustration of the reasoning discussed on PDF p. 33."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 33 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "discourses_fast",
+  "title": "What Is Being Claimed About a Fast?",
+  "subtitle": "Separating an action from a claim about its reward",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "discourses_fast",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 2 · PDF pp. 28–29 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "Two people mention the same date. One describes a day on a calendar. The other promises a special reward for fasting on it. Usmani asks what would support the second statement.",
+  "sections": [
+    {
+      "heading": "A specific comparison",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 28–29",
+      "paragraphs": [
+        "The speaker discusses a claim that fasting on 27 Rajab brings a reward like fasting on ʿĀshūrāʾ or the day of ʿArafah. He considers the reports offered for that comparison too weak to establish it. This is his assessment in the discourse."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Editing a class note",
+      "certainty": "editorial",
+      "label": "New example for learners · PDF pp. 28–29",
+      "paragraphs": [
+        "A pupil writes that a particular reward is guaranteed on that date. A classmate asks for the evidence behind the promise. After reading the passage they revise the note to describe the claim and explain why the speaker questions it. They make no judgement about an individual’s decision to fast."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The speaker asks for evidence of a particular reward.",
+    "A careful summary identifies whose assessment it reports."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A specific comparison · PDF pp. 28–29",
+      "usage": "Basis for the section “A specific comparison” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "editorial",
+      "title": "NoorVerse classroom example",
+      "locator": "Editing a class note",
+      "usage": "An original illustration of the reasoning discussed on PDF pp. 28–29."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 28–29 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "discourses_eid",
+  "title": "Two Greetings After Eid",
+  "subtitle": "What do the people exchanging a greeting believe about it?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "discourses_eid",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 8 · PDF pp. 109–111 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "Two friends meet after Eid prayer and embrace. Another pair does the same thing. Usmani asks what a person watching from across the courtyard could really tell about the two pairs.",
+  "sections": [
+    {
+      "heading": "A spontaneous greeting",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 109–111",
+      "paragraphs": [
+        "In Usmani’s example, two people embrace because they are happy to meet. He describes affection and fellowship as their reasons. They regard it as a natural greeting on a joyful occasion."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A claim about the prayer",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 109–111",
+      "paragraphs": [
+        "The speaker contrasts that greeting with a belief that the prayer would be incomplete without an embrace afterwards. He questions the basis for making the greeting compulsory. The two actions look alike, yet the claims people make about them differ."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The speaker distinguishes affection from a claim of obligation.",
+    "An observer may need to ask what someone actually believes."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A spontaneous greeting · PDF pp. 109–111",
+      "usage": "Basis for the section “A spontaneous greeting” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A claim about the prayer · PDF pp. 109–111",
+      "usage": "Basis for the section “A claim about the prayer” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 109–111 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

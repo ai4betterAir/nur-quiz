@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What feature of the fundraising appeal raises concern in Usmani’s example?",
+    "options": [
+      "The collection takes place indoors",
+      "Someone has explained the cause",
+      "Other people can see who contributes",
+      "The organisers know the date"
+    ],
+    "answer": "Other people can see who contributes",
+    "explanation": "Visibility can make a person worry about how others will react.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_pressure",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why might someone give at a gathering despite being reluctant?",
+    "options": [
+      "To count the money collected",
+      "To obtain a printed receipt",
+      "To avoid embarrassment",
+      "To choose the next meeting date"
+    ],
+    "answer": "To avoid embarrassment",
+    "explanation": "The speaker describes a person giving to save face in front of others.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_pressure",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What change protects each family’s choice in the school appeal example?",
+    "options": [
+      "Displaying the amounts without a total",
+      "Calling names in alphabetical order",
+      "Allowing private responses",
+      "Moving the collection to a bigger room"
+    ],
+    "answer": "Allowing private responses",
+    "explanation": "A family can decide without performing the decision in front of classmates.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_pressure",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What information does the class receive under the revised appeal plan?",
+    "options": [
+      "A list of pupils who gave nothing",
+      "Each family’s planned amount",
+      "The combined total",
+      "A ranking of families"
+    ],
+    "answer": "The combined total",
+    "explanation": "The total reports the result while keeping individual contributions private.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_pressure",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why would a larger collection alone fail to settle the speaker’s concern?",
+    "options": [
+      "It establishes that no one understood the appeal",
+      "It does not show how freely each person chose",
+      "It proves that every family was pressured",
+      "It always means fewer people contributed"
+    ],
+    "answer": "It does not show how freely each person chose",
+    "explanation": "A total measures money collected. Willingness is a different question.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_pressure",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

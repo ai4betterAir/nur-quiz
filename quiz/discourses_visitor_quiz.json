@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What was Usmani about to do when the visitor arrived in his example?",
+    "options": [
+      "Serve a meal",
+      "Start a journey",
+      "Write",
+      "Close a shop"
+    ],
+    "answer": "Write",
+    "explanation": "He had studied his books and picked up his pen.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_visitor",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did Usmani find difficult to recover after repeated interruptions?",
+    "options": [
+      "His train of thought",
+      "A missing payment",
+      "The visitor’s address",
+      "The title of a borrowed book"
+    ],
+    "answer": "His train of thought",
+    "explanation": "His carefully arranged thoughts were harder to put back together.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_visitor",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did Dr Abdul Hayy ask Usmani to consider about his writing and teaching?",
+    "options": [
+      "The price of each book",
+      "Their underlying purpose",
+      "The size of his classroom",
+      "The number of pages published"
+    ],
+    "answer": "Their underlying purpose",
+    "explanation": "His teacher asked what Usmani hoped to achieve through the work.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_visitor",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why might attending to a visitor fulfil the writer’s aim in this example?",
+    "options": [
+      "The visitor would finish the book",
+      "Helping someone could also please Allah",
+      "The visitor had offered to teach the class",
+      "A handshake guaranteed a new idea"
+    ],
+    "answer": "Helping someone could also please Allah",
+    "explanation": "His teacher pointed out that a different action might serve the same intention.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_visitor",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A volunteer preparing a welcome sign sees a newcomer looking lost. Which choice applies the writer’s lesson?",
+    "options": [
+      "Finish decorating every letter before looking up",
+      "Ask the newcomer to return another day",
+      "Pause to help the newcomer find the room",
+      "Hide the sign until the room is full"
+    ],
+    "answer": "Pause to help the newcomer find the room",
+    "explanation": "Helping the person directly serves the purpose of making people welcome.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_visitor",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

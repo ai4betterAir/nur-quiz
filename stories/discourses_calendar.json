@@ -1,0 +1,65 @@
+{
+  "id": "discourses_calendar",
+  "title": "A Date on a Noticeboard",
+  "subtitle": "What the accounts say about the Miʿrāj",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "discourses_calendar",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 2 · PDF p. 27 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "Usmani recalls seeing a sign that made a striking claim about one night. He asks the audience to consider how the writer could know it.",
+  "sections": [
+    {
+      "heading": "A comparison in public",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 27",
+      "paragraphs": [
+        "The sign claimed that the night of the Miʿrāj, the Prophet’s ascension, held greater merit than Laylat al-Qadr, the Night of Power. Usmani questions the evidence for that comparison. A confident notice can leave a reader unsure where the claim began."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The date is a separate question",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 27",
+      "paragraphs": [
+        "The speaker also discusses the familiar date of 27 Rajab. He says that accounts differ, with some mentioning Rabīʿ al-Awwal and others Rajab or another month. His uncertainty here concerns the exact date of the event. A claim ranking nights needs evidence of its own."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The sign makes a claim about merit.",
+    "The speaker separately considers the evidence for the date."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A comparison in public · PDF p. 27",
+      "usage": "Basis for the section “A comparison in public” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "The date is a separate question · PDF p. 27",
+      "usage": "Basis for the section “The date is a separate question” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 27 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

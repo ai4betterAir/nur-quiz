@@ -1,0 +1,65 @@
+{
+  "id": "discourses_mills",
+  "title": "Fifteen Years Between Visits",
+  "subtitle": "A conversation with a mill owner",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_mills",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 3 · PDF p. 37 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A successful businessman had plenty to tell a visitor about his family’s work. A follow-up question brought the conversation to a long silence in family life.",
+  "sections": [
+    {
+      "heading": "Business in several countries",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF p. 37",
+      "paragraphs": [
+        "Usmani recalls his father asking a mill owner about his children. The man owned mills in Pakistan and abroad. His children were busy with businesses in different countries. He mentioned one son in Singapore."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The follow-up question",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF p. 37",
+      "paragraphs": [
+        "Usmani’s father wondered whether the children came home to visit. The owner said he had not seen one son for fifteen years. The speaker invites listeners to consider the purpose of earning a living when the work leaves little opportunity to enjoy time together."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The father’s second question moves from work to relationships.",
+    "Usmani uses one family’s experience to explore the cost of time apart."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Business in several countries · PDF p. 37",
+      "usage": "Basis for the section “Business in several countries” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "The follow-up question · PDF p. 37",
+      "usage": "Basis for the section “The follow-up question” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 37 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

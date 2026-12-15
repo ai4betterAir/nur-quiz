@@ -1,0 +1,65 @@
+{
+  "id": "discourses_work",
+  "title": "Who Counts the Work at Home?",
+  "subtitle": "Looking at the same task in two places",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_work",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 6 · PDF pp. 68–69 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A meal has to be planned, prepared and served. Suppose the cook does the same work in two places but receives wages in only one. What will a list of paid jobs leave out?",
+  "sections": [
+    {
+      "heading": "Two meals",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 68–69",
+      "paragraphs": [
+        "In his discussion of women’s work and family roles, Usmani compares preparing food at home with preparing it for paying customers. He challenges the description of people doing household work as idle. His comparison asks readers to notice work that has no wage attached."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The class display",
+      "certainty": "editorial",
+      "label": "New example for learners · PDF pp. 68–69",
+      "paragraphs": [
+        "In a class exercise, pupils list the work involved in a community dinner. They remember the paid cook but forget the volunteers who washed the dishes. A second list records tasks separately from payment. This lets the class see who contributed without assuming how any family must divide its work."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A wage list can omit real work.",
+    "Separating the task from its payment makes hidden contributions visible."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Two meals · PDF pp. 68–69",
+      "usage": "Basis for the section “Two meals” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "editorial",
+      "title": "NoorVerse classroom example",
+      "locator": "The class display",
+      "usage": "An original illustration of the reasoning discussed on PDF pp. 68–69."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 68–69 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

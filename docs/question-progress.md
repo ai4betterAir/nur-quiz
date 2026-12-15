@@ -2,7 +2,7 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **1,864 questions**, including 1,678 linked to 307 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. The next three each added 180. That makes 1,407 additions in 275 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,994 active questions across the site.
+Islamic Studies now has **2,024 questions**, including 1,838 linked to 339 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. The next three each added 180 and the eighth added 160. That makes 1,567 additions in 307 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 2,154 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -18,6 +18,8 @@ Islamic Studies now has **1,864 questions**, including 1,678 linked to 307 stori
 
 [Read the new Miracles & Merits lessons](https://ai4betterair.github.io/nur-quiz/miracles.html?view=new#contents) · [Compare the pages in both editions](miracles-plan.md)
 
+[Read the new Discourses lessons](https://ai4betterair.github.io/nur-quiz/discourses.html?view=new#contents) · [Review all eight talks and their source pages](discourses-plan.md)
+
 ## Coverage by book
 
 The archive has 11 Islamic PDFs covering 10 works. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
@@ -27,14 +29,14 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | Early Days | 32 | 157 | The collection combines 25 original lessons (203 questions), four earlier additions (17) and 28 new lessons (140). The separate 63-question bank still needs passage mapping. [Review the inventory](early-days-plan.md). |
 | Life and Times of the Messengers (A4) | 41 | 205 | Selected gaps include the gathering in 7:155–157, further accounts of Yūshaʿ and Banū Isrāʾīl, Juraij, additional historical reports and the chapters on Arabia before the re-excavation of Zamzam. |
 | The Life of the Prophet Muḥammad, volume II | 38 | 189 | Two earlier quizzes and 36 new readings from Abyssinia to the close of 2 AH. Further selections could cover the poems and individual biographies. [Source inventory](seerah-plan.md). |
-| Discourses on Islamic Way of Life, volume I | 3 | 12 | The limits of reason, Rajab and the remaining discussions of conduct and worship. Separate the author’s views from direct citations. |
+| Discourses on Islamic Way of Life, volume I | 35 | 172 | All eight talks are represented, with four new readings per talk and three earlier quizzes. The lessons select examples and leave detailed legal arguments for further study. [Source inventory](discourses-plan.md). |
 | Winning Hearts & Souls | 38 | 189 | Two earlier lessons and 36 new readings from the preface and letters to the closing accounts. Further selections could cover other visiting groups and parallel pilgrimage reports. [Source inventory](hearts-plan.md). |
 | Miracles & Merits of Allah’s Messenger (both editions) | 38 | 189 | Two earlier quizzes and 36 new readings on family, companions, character and signs. Further selections could include more biographies of scribes and parallel accounts of shared meals. [Compare both editions](miracles-plan.md). |
 | The Wisdom of Hakim Luqman | 25 | 148 | The book page also includes a five-question lesson credited to *Life and Times*, giving 26 lessons and 153 questions in reading order. [Review 23 held entries](luqman-plan.md). |
 | The Sublime Beauty of the Prophet | 34 | 168 | Includes two earlier quizzes with eight questions. Selected accounts cover 53 of 56 chapters plus the introductory biography and two appendices. Chapters 14–16 are excluded. [Review the source list](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 1 | 4 | Regional geography, historical cities and timelines. Check the scanned map labels and dates against the accompanying text. |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **275** | **1,407** | |
+| **Total** | **307** | **1,567** | |
 
 The two *Miracles & Merits* files have different page layouts. All 38 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. Selected Atlas pages were checked. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -45,12 +47,12 @@ The two *Miracles & Merits* files have different page layouts. All 38 lessons ci
 | Qur’an | 13 | 113 | 126 |
 | Hadith | 5 | 299 | 304 |
 | Seerah | 28 | 418 | 446 |
-| Fiqh (Islamic Rulings) | 5 | 4 | 9 |
+| Fiqh (Islamic Rulings) | 5 | 39 | 44 |
 | Islamic History | 21 | 28 | 49 |
 | Prophets in Islam | 375 | 291 | 666 |
-| Worship (Ibadah) | 5 | 52 | 57 |
-| Islamic Manners and Character | 5 | 202 | 207 |
-| **Islamic Studies** | **457** | **1,407** | **1,864** |
+| Worship (Ibadah) | 5 | 87 | 92 |
+| Islamic Manners and Character | 5 | 292 | 297 |
+| **Islamic Studies** | **457** | **1,567** | **2,024** |
 
 ## Review still needed
 
@@ -3399,3 +3401,387 @@ Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 458–
 3. In Ibn Kathīr’s closing comparison, what did companions report hearing during a meal?
 4. What repeated feature of meals does Ibn Kathīr recall beside the account of glorification?
 5. How should a reader label the two parts of Ibn Kathīr’s comparison of meals?
+
+### 276. [Can an Ear See Colour?](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_senses)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 14–15 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_senses_quiz.json)
+
+1. Which sense would help someone recognise a rose by its fragrance in Usmani’s discussion of the senses?
+2. What is the point of Usmani’s example of trying to see with the ears?
+3. In the classroom example, what can Hana describe before the screen comes down?
+4. What new evidence does Hana gain when the bell is uncovered?
+5. A pupil hears rain tapping on a roof. Which question would sight help answer directly?
+
+### 277. [Who Made the Table?](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_table)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 15 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_table_quiz.json)
+
+1. Which piece of furniture does Usmani use to introduce reasoning about a maker?
+2. How does the speaker investigate the hardness of the table?
+3. What does Usmani infer from the careful finish of the table?
+4. Which source of guidance does Usmani introduce after discussing the limits of intellect?
+5. Which pair correctly labels the evidence in the table example?
+
+### 278. [What Can We Test?](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_experiment)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 22 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_experiment_quiz.json)
+
+1. Which method does Usmani recommend for investigating a technical problem?
+2. What question prompts Usmani’s discussion of experimental subjects?
+3. What do the pupils measure in the example of the two lamps?
+4. Which question in the lamp example requires a judgement about people’s needs?
+5. Why does a lamp experiment fit Usmani’s account of technical learning?
+
+### 279. [Where Does Ijtihād Begin?](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_judgement)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 22–23 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_judgement_quiz.json)
+
+1. Which two sources does Usmani name when introducing fixed injunctions?
+2. Why does Usmani separate several kinds of legal question?
+3. Who undertakes ijtihād in the legal discussion in this talk?
+4. What starting question does Usmani suggest before applying independent legal judgement?
+5. Which conclusion best represents Usmani’s response to changing circumstances?
+
+### 280. [Looking Ahead from Rajab](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_moon)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 26–27 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_moon_quiz.json)
+
+1. Which month begins the discussion of the crescent in Usmani’s second talk?
+2. Which month is named alongside Rajab in the request for blessings?
+3. Why does Layla shade two months together in the calendar example?
+4. Which month does Layla circle as the one she hopes to reach?
+5. Which sentence captures the two requests in the prayer as Usmani explains it?
+
+### 281. [A Date on a Noticeboard](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_calendar)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 27 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_calendar_quiz.json)
+
+1. Where did Usmani say he saw a claim comparing two nights?
+2. Which night was compared with the night of the Miʿrāj on the sign?
+3. Why does Usmani hesitate to present 27 Rajab as the certain date of the Miʿrāj?
+4. Which month besides Rajab does the talk explicitly mention in the discussion of the date?
+5. Even if a date were established, what separate claim on the sign would still need support?
+
+### 282. [What Is Being Claimed About a Fast?](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_fast)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 28–29 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_fast_quiz.json)
+
+1. Which date is at the centre of Usmani’s discussion of a claimed special reward for fasting in Rajab?
+2. Which two days appear in the comparison the speaker examines about fasting in Rajab?
+3. What prompted the pupils to revise their note about the fast?
+4. Which wording best reflects the pupils’ revised note about the Rajab comparison?
+5. Why can a reader accept that someone fasted on a date while questioning a promised reward?
+
+### 283. [A Kind Way to Correct a Mistake](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_kindness)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 30 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_kindness_quiz.json)
+
+1. How does Usmani ask people to teach someone who has misunderstood a custom?
+2. Why might someone honestly assume a familiar custom is required, according to the Rajab talk?
+3. What does the teacher first ask the pupil who describes a family custom as compulsory?
+4. Which activity connects the classroom example with the closing theme of the Rajab talk?
+5. A friend shares a doubtful claim in a group chat. Which reply best reflects the speaker’s teaching approach?
+
+### 284. [The Guest at the Door](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_guest)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 33 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_guest_quiz.json)
+
+1. What does the guest represent in Usmani’s talk on doing good?
+2. Which example does Usmani use to illustrate the arrival of this guest?
+3. What keeps delaying Sami’s thank-you note in the classroom story?
+4. What finally lets Sami express his thanks in the card example?
+5. How is the phrase “it is only optional” used in Usmani’s guest comparison?
+
+### 285. [The Same House Looked Different](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_company)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 35–36 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_company_quiz.json)
+
+1. Whose recollection about a change of company does Usmani share?
+2. What feeling did Ibn al-Mubārak associate with continually seeing finer possessions?
+3. What changed before Ibn al-Mubārak described greater contentment?
+4. What did Ibn al-Mubārak begin to notice about his own circumstances?
+5. Which comparison would best test the explanation offered in the story of Ibn al-Mubārak?
+
+### 286. [Fifteen Years Between Visits](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_mills)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 37 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_mills_quiz.json)
+
+1. What kind of business did the man in Usmani’s family story own?
+2. Which place did the mill owner mention when describing where one son worked?
+3. What did Usmani’s father ask about after hearing where the children worked?
+4. How long had the mill owner gone without seeing one of his sons?
+5. Which conclusion stays within the evidence of the mill owner’s story?
+
+### 287. [A Small Envelope with a Job](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_envelope)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 41 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_envelope_quiz.json)
+
+1. Where did Usmani’s father keep money he had set aside for charity?
+2. Which small difficulty did the speaker’s father sometimes face in keeping his giving routine?
+3. When does Usmani suggest setting aside a manageable portion for charity?
+4. What second job did the envelope do besides holding money?
+5. How should a reader understand the amounts chosen by Usmani’s father?
+
+### 288. [A Letter That Was Thrown Away](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_letter)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 46–47 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_letter_quiz.json)
+
+1. Why did the teacher hesitate to write the letter in Usmani’s story?
+2. Why did the visitor still want a letter from the teacher?
+3. What happened when the intended recipient received the teacher’s letter?
+4. What did the teacher offer when the disappointed visitor returned?
+5. Why does Usmani include a recommendation that failed?
+
+### 289. [When Everyone Is Watching](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_pressure)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 49–50 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_pressure_quiz.json)
+
+1. What feature of the fundraising appeal raises concern in Usmani’s example?
+2. Why might someone give at a gathering despite being reluctant?
+3. What change protects each family’s choice in the school appeal example?
+4. What information does the class receive under the revised appeal plan?
+5. Why would a larger collection alone fail to settle the speaker’s concern?
+
+### 290. [Two Small Conditions in a Letter](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_conditions)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 50 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_conditions_quiz.json)
+
+1. Whose wording did Usmani remember when writing a recommendation?
+2. What does the first condition in Usmani’s example ask the reader to check?
+3. What further consideration is left to the reader of the conditional letter?
+4. Why did the applicant dislike Usmani’s wording?
+5. Which request preserves both safeguards in Usmani’s letter?
+
+### 291. [Was It Advice or a Command?](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_choice)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 51–53 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_choice_quiz.json)
+
+1. Who hoped for reconciliation with Barīrah in the report discussed by Usmani?
+2. What distinction did Barīrah ask the Prophet ﷺ to clarify?
+3. How did the Prophet ﷺ describe his intervention in Barīrah’s case?
+4. What did Barīrah decide after receiving clarification?
+5. A friend chooses a different option after asking your advice. Which response fits Usmani’s lesson from Barīrah?
+
+### 292. [Before the Month Begins](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_welcome)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 58–59 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_welcome_quiz.json)
+
+1. Which month is being welcomed at the gatherings Usmani describes?
+2. What does Usmani suggest doing with commitments that can be reduced before Ramadan?
+3. Which part of her week does Maryam shorten in the timetable example?
+4. What does Maryam plan to do with her quiet period?
+5. Which change would make a general wish to prepare for Ramadan more concrete?
+
+### 293. [The Closed Door](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_fridge)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 60–61 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_fridge_quiz.json)
+
+1. What is in the refrigerator in Usmani’s example of a private decision during a fast?
+2. Why is the door closed in the speaker’s example of fasting?
+3. What guides the person’s decision in Usmani’s example of the closed door?
+4. Which quality does Usmani illustrate with the private decision about cold water?
+5. A pupil can secretly look at a classmate’s answer. What connects that moment with the closed-door example?
+
+### 294. [Three Things to Watch](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_habits)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 63 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_habits_quiz.json)
+
+1. Which three parts of the body does Usmani mention when discussing everyday habits in Ramadan?
+2. Why focus on practising a better habit for a month in the advice Usmani shares?
+3. In the bus example, what starts the chain of unkind messages?
+4. How could the third pupil in the bus example stop the rumour spreading further?
+5. Which reflection best connects the bus example with the fasting talk?
+
+### 295. [An Answer That Ends an Argument](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_anger)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 64 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_anger_quiz.json)
+
+1. Which feeling does Usmani discuss near the end of his fasting talk when describing quarrels?
+2. Which two qualities does the talk encourage in Ramadan when discussing disagreements?
+3. What can a person mention when declining a quarrel in the teaching Usmani relates?
+4. What is the purpose of the short response to a rude remark in the fasting talk?
+5. A classmate makes a rude remark during Ramadan. Which reply best applies this teaching?
+
+### 296. [Who Counts the Work at Home?](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_work)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 68–69 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_work_quiz.json)
+
+1. Which task does Usmani compare at home and in paid work?
+2. What description of people doing household work does the speaker challenge?
+3. Who was missing from the first list in the community dinner example?
+4. What makes the pupils’ second list more informative?
+5. A family shares cooking and cleaning in its own way. Which question applies the task comparison fairly?
+
+### 297. [A Room Full of Treasure](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_treasure)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 70–71 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_treasure_quiz.json)
+
+1. Where did the owner go to inspect his treasure?
+2. Why did the guard think the treasure was safe during the owner’s secret visit?
+3. What basic supplies were missing from the room full of gold and silver?
+4. Why could the treasure owner not use his money to meet his immediate needs?
+5. Which question about wealth does the storeroom story invite the reader to ask?
+
+### 298. [What a Child Asks For](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_care)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 71–72 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_care_quiz.json)
+
+1. In the speaker’s example of family care, whom does a distressed child call for?
+2. What opportunity does the speaker connect with everyday care at home?
+3. What first alerts Noor’s grandfather that something may be wrong?
+4. What does Noor tell her grandfather after he sits down to listen?
+5. How does the grandfather example extend the discussion of care?
+
+### 299. [Was ʿĀʾishah Invited Too?](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_invitation)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 76 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_invitation_quiz.json)
+
+1. Who was named in the Prophet’s question when a companion invited him to a meal?
+2. How did the Prophet ﷺ respond the first two times the host invited him without ʿĀʾishah?
+3. What changed when the Prophet ﷺ accepted the invitation in this account?
+4. What does Usmani explicitly say the invitation report leaves unstated?
+5. A pupil proposes a reason for the repeated question about ʿĀʾishah. How should it be labelled?
+
+### 300. [Words for a Sad Day](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_grief)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 85 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_grief_quiz.json)
+
+1. What possible motive does Usmani ask about when someone hides every sign of sadness?
+2. What response to distress does Usmani encourage in the passage about patience?
+3. Which loss does Usmani recall to illustrate the expression of grief?
+4. What feeling did the Prophet ﷺ express when speaking of parting with Ibrāhīm?
+5. A friend says feeling sad must mean they have failed to be patient. Which reply reflects this reading?
+
+### 301. [Why Leave a Beloved Place?](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_mina)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 90–91 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_mina_quiz.json)
+
+1. Which destination does Usmani name when his pilgrims set out from Makkah on the eighth of Dhul-Ḥijjah?
+2. What makes the departure for Minā a meaningful example in the talk?
+3. Which prayer is paired with Maghrib in Usmani’s example after ʿArafah?
+4. What changes in the second pilgrimage example compared with the usual daily pattern?
+5. What connects the examples of leaving Makkah and praying after ʿArafah?
+
+### 302. [Just as the Pen Touched the Page](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_visitor)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 92 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_visitor_quiz.json)
+
+1. What was Usmani about to do when the visitor arrived in his example?
+2. What did Usmani find difficult to recover after repeated interruptions?
+3. What did Dr Abdul Hayy ask Usmani to consider about his writing and teaching?
+4. Why might attending to a visitor fulfil the writer’s aim in this example?
+5. A volunteer preparing a welcome sign sees a newcomer looking lost. Which choice applies the writer’s lesson?
+
+### 303. [A Grandfather’s Bedtime Habit](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_thanks)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 95 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_thanks_quiz.json)
+
+1. Who explained the bedtime habit to Dr Abdul Hayy?
+2. What was the grandfather recalling before he slept?
+3. Which ordinary comfort does Usmani include in his bedtime examples?
+4. In the rainy-evening example, what makes the child’s thanks specific?
+5. How did the grandfather’s explanation influence Dr Abdul Hayy?
+
+### 304. [Which Way Should the Meal Travel?](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_food)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p. 105 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_food_quiz.json)
+
+1. Whose family was to receive food in the account Usmani cites about bereavement?
+2. Why did the Prophet ﷺ ask for food to be prepared in that account?
+3. What reversal worries Usmani in the custom he describes after a bereavement?
+4. Why might a grieving household feel unable to decline hosting a feast?
+5. Which plan best fits the purpose of the meal for Jaʿfar’s family?
+
+### 305. [Is an Electric Fan a Religious Practice?](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_tools)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 107, 111 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_tools_quiz.json)
+
+1. Which device does Usmani use to illustrate an everyday invention in his final talk?
+2. Which forms of transport appear together in the speaker’s examples of new technology?
+3. What question matters most in Usmani’s discussion of bidʿah?
+4. What does the speaker’s closing summary say about methods left open to choice?
+5. A class uses a projector to display a reading. Which statement keeps it a practical aid in Usmani’s framework?
+
+### 306. [A Writer’s Prayer for Someone Else](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_book)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 107–108 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_book_quiz.json)
+
+1. What project does Usmani imagine finishing in his example of dedicating reward?
+2. What does thawāb mean in the example of the writer’s prayer?
+3. Which added claim does Usmani question in the publishing example?
+4. What changes when the writer tells everyone that his chosen method is superior?
+5. Which conclusion follows from Usmani’s book example without adding a new ruling?
+
+### 307. [Two Greetings After Eid](https://ai4betterair.github.io/nur-quiz/story.html?id=discourses_eid)
+
+Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF pp. 109–111 (111-page edition)
+
+[Answers and explanations](../quiz/discourses_eid_quiz.json)
+
+1. Which occasion provides the setting for Usmani’s example of two friends embracing?
+2. Why do the friends embrace in the first version of the Eid example?
+3. What belief does Usmani question in the second version of the Eid greeting?
+4. What feature stays the same in both versions of the greeting after Eid?
+5. Why would a photograph alone be insufficient to classify the Eid greeting in Usmani’s comparison?

@@ -1,0 +1,65 @@
+{
+  "id": "discourses_conditions",
+  "title": "Two Small Conditions in a Letter",
+  "subtitle": "How to make room for an honest decision",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "discourses_conditions",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 4 · PDF p. 50 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "Someone who had asked Usmani for a recommendation was disappointed by the letter he wrote. Two qualifications seemed to weaken the request. To the writer they mattered.",
+  "sections": [
+    {
+      "heading": "Within your power",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 50",
+      "paragraphs": [
+        "Usmani recalls wording used by his father and by Maulana Ashraf Ali. The first condition asked the reader to help only if the request was within their power. A person can sympathise with a request and still have no authority to grant it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Consistent with your principles",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 50",
+      "paragraphs": [
+        "The other condition left the reader free to consider whether the request suited their principles and circumstances. The applicant wanted a more direct instruction. Usmani explains that a recommendation should consider both the applicant and the person asked to act."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Authority and suitability are separate questions.",
+    "Conditional wording can protect the reader’s freedom to decide."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Within your power · PDF p. 50",
+      "usage": "Basis for the section “Within your power” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Consistent with your principles · PDF p. 50",
+      "usage": "Basis for the section “Consistent with your principles” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 50 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

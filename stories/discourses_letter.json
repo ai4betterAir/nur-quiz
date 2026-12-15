@@ -1,0 +1,65 @@
+{
+  "id": "discourses_letter",
+  "title": "A Letter That Was Thrown Away",
+  "subtitle": "Can an unsuccessful recommendation still help teach something?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_letter",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 4 · PDF pp. 46–47 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A man asked a respected teacher to write on his behalf. The teacher had an unusual reason for hesitating. He knew the person who would receive the letter.",
+  "sections": [
+    {
+      "heading": "An honest warning",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF pp. 46–47",
+      "paragraphs": [
+        "In the story Usmani retells, the intended recipient strongly opposed the teacher. The teacher warned that his endorsement could make matters worse. The visitor believed the teacher’s standing would outweigh the disagreement and asked him to write anyway."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "After the refusal",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF pp. 46–47",
+      "paragraphs": [
+        "The recipient angrily threw the letter away. When the visitor returned, the teacher offered to pray for his difficulty to be resolved. Usmani draws attention to the intention behind helping and warns against making a person feel indebted for a favour."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The teacher warned the visitor about a risk he knew.",
+    "The outcome of a request is separate from the intention behind offering help."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "An honest warning · PDF pp. 46–47",
+      "usage": "Basis for the section “An honest warning” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "After the refusal · PDF pp. 46–47",
+      "usage": "Basis for the section “After the refusal” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 46–47 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "discourses_habits",
+  "title": "Three Things to Watch",
+  "subtitle": "A month of practice with eyes, ears and speech",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "discourses_habits",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 5 · PDF p. 63 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A hurtful rumour can pass through a group without anybody stopping to ask where it began. The talk on fasting offers a way to trace the choices that let it spread.",
+  "sections": [
+    {
+      "heading": "A month to practise",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 63",
+      "paragraphs": [
+        "Usmani asks listeners to consider how they use their eyes, ears and tongues during Ramadan. He recalls advice to concentrate on changing a habit for one month. A practice learned over that time can continue after the month ends."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The message on the bus",
+      "certainty": "editorial",
+      "label": "New example for learners · PDF p. 63",
+      "paragraphs": [
+        "In this example a pupil sees an unkind caption on a phone. Another pupil begins reading it aloud. A third wants to tell the whole class. They can choose to close the image, turn the conversation away from ridicule and leave the rumour out of their next conversation."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The speaker expands the discussion of fasting to everyday conduct.",
+    "A harmful message can be stopped at more than one point."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A month to practise · PDF p. 63",
+      "usage": "Basis for the section “A month to practise” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "editorial",
+      "title": "NoorVerse classroom example",
+      "locator": "The message on the bus",
+      "usage": "An original illustration of the reasoning discussed on PDF p. 63."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 63 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

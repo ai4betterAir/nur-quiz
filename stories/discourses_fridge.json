@@ -1,0 +1,65 @@
+{
+  "id": "discourses_fridge",
+  "title": "The Closed Door",
+  "subtitle": "What a private choice reveals about taqwā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "discourses_fridge",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 5 · PDF pp. 60–61 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "It is a hot day. A person who is fasting is alone in a room with a refrigerator full of cold water. Usmani asks what makes this ordinary scene worth noticing.",
+  "sections": [
+    {
+      "heading": "Who could see?",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 60–61",
+      "paragraphs": [
+        "The door is closed. The person feels thirsty and could take a drink without anyone else in the room seeing. From the outside, people would still assume the fast was continuing. Usmani deliberately removes the prospect of human praise or blame."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What remains?",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 60–61",
+      "paragraphs": [
+        "The person remembers Allah and chooses to keep the fast. The speaker uses this example to explain taqwā, an awareness of Allah that guides conduct. He describes fasting as training in carrying that awareness into decisions people make in private."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The closed door removes a human audience from the example.",
+    "Usmani links the private choice to awareness of Allah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Who could see? · PDF pp. 60–61",
+      "usage": "Basis for the section “Who could see?” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "What remains? · PDF pp. 60–61",
+      "usage": "Basis for the section “What remains?” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 60–61 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

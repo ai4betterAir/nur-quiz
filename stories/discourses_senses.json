@@ -1,0 +1,65 @@
+{
+  "id": "discourses_senses",
+  "title": "Can an Ear See Colour?",
+  "subtitle": "Choosing the right sense for a question",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_senses",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 1 · PDF pp. 14–15 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "Imagine someone asking you to use your ears to find the colour of a ribbon. Usmani opens a discussion of knowledge with a puzzle much like this one.",
+  "sections": [
+    {
+      "heading": "What each sense can tell us",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 14–15",
+      "paragraphs": [
+        "Usmani asks his listeners to think of seeing with their eyes, hearing with their ears and recognising a smell with their noses. Each sense can tell us something valuable. Asking it to do another sense’s job can leave a perfectly good question unanswered."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A bell behind a screen",
+      "certainty": "editorial",
+      "label": "New example for learners · PDF pp. 14–15",
+      "paragraphs": [
+        "In this classroom example a teacher rings a bell behind a screen. Hana hears a clear note. She can describe its sound. When the screen comes down, she can also describe its colour. The bell was there the whole time. What changed was the evidence available to Hana."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Usmani begins with the limits of individual senses.",
+    "A description can grow as we gain new evidence."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "What each sense can tell us · PDF pp. 14–15",
+      "usage": "Basis for the section “What each sense can tell us” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "editorial",
+      "title": "NoorVerse classroom example",
+      "locator": "A bell behind a screen",
+      "usage": "An original illustration of the reasoning discussed on PDF pp. 14–15."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 14–15 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

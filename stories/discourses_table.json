@@ -1,0 +1,65 @@
+{
+  "id": "discourses_table",
+  "title": "Who Made the Table?",
+  "subtitle": "From a visible surface to an unseen maker",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_table",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 1 · PDF p. 15 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A table stands in front of the speaker. Nobody in the room has just watched it being built. How can the listeners still say something about its maker?",
+  "sections": [
+    {
+      "heading": "Looking and touching",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 15",
+      "paragraphs": [
+        "Usmani uses sight to identify the table’s colour. By touching it he notices the hardness of the wood beneath its smooth covering. Both observations concern the finished object in front of him."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reasoning backwards",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 15",
+      "paragraphs": [
+        "The careful finish suggests the work of a skilled carpenter. Usmani calls the ability to draw such a conclusion the intellect. He values it while also arguing that it has limits. In his account of Islamic belief, divine revelation provides guidance where human reasoning alone cannot settle a question."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The table is present, while the work of making it happened earlier.",
+    "Usmani distinguishes observation, inference and revelation."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Looking and touching · PDF p. 15",
+      "usage": "Basis for the section “Looking and touching” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Reasoning backwards · PDF p. 15",
+      "usage": "Basis for the section “Reasoning backwards” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 15 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

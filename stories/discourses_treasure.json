@@ -1,0 +1,65 @@
+{
+  "id": "discourses_treasure",
+  "title": "A Room Full of Treasure",
+  "subtitle": "Why the owner could not buy a drink",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_treasure",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 6 · PDF pp. 70–71 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A wealthy man went down to a storeroom filled with gold and silver. Then he discovered how little the treasure could do for him in that room.",
+  "sections": [
+    {
+      "heading": "A secret inspection",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF pp. 70–71",
+      "paragraphs": [
+        "In an illustrative story Usmani retells, the owner wanted to check on his valuables without alerting the guard. The door could be shut from the inside but opened only from outside. Seeing the room closed, the guard thought everything was in order."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What was missing?",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF pp. 70–71",
+      "paragraphs": [
+        "The owner grew hungry and thirsty. Gold and silver surrounded him, but there was no food or water. He could not use his wealth to get what he needed. Usmani uses the story to ask what gives money its practical value."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The guard did not know the owner had gone inside.",
+    "The story separates possessing wealth from meeting a need."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A secret inspection · PDF pp. 70–71",
+      "usage": "Basis for the section “A secret inspection” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "What was missing? · PDF pp. 70–71",
+      "usage": "Basis for the section “What was missing?” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 70–71 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

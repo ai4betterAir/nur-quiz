@@ -1,0 +1,65 @@
+{
+  "id": "discourses_pressure",
+  "title": "When Everyone Is Watching",
+  "subtitle": "Why a public collection worried the speaker",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "discourses_pressure",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 4 · PDF pp. 49–50 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "At a gathering, a collection begins. A person who had planned to give nothing reaches into a pocket. What can the organiser tell from that gesture alone?",
+  "sections": [
+    {
+      "heading": "An unseen reason",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 49–50",
+      "paragraphs": [
+        "Usmani discusses a concern raised by Maulana Ashraf Ali about appeals in a gathering. Someone might contribute out of embarrassment when everyone else gives. The speaker asks us to consider whether the person felt genuinely free to choose."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different arrangement",
+      "certainty": "editorial",
+      "label": "New example for learners · PDF pp. 49–50",
+      "paragraphs": [
+        "Imagine a school appeal where each pupil must stand and announce an amount. The organisers change the plan. Families can now respond privately, and the class receives only a combined total. The cause stays the same while the pressure to match classmates falls."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A visible gift may have more than one explanation.",
+    "A private choice can reduce the pressure to copy a group."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "An unseen reason · PDF pp. 49–50",
+      "usage": "Basis for the section “An unseen reason” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "editorial",
+      "title": "NoorVerse classroom example",
+      "locator": "A different arrangement",
+      "usage": "An original illustration of the reasoning discussed on PDF pp. 49–50."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 49–50 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

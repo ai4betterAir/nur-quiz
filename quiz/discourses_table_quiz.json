@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which piece of furniture does Usmani use to introduce reasoning about a maker?",
+    "options": [
+      "A bed",
+      "A shelf",
+      "A chair",
+      "A table"
+    ],
+    "answer": "A table",
+    "explanation": "The object before his listeners is a finished table.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_table",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How does the speaker investigate the hardness of the table?",
+    "options": [
+      "By asking its price",
+      "By listening to a description",
+      "By touching it",
+      "By looking at its colour"
+    ],
+    "answer": "By touching it",
+    "explanation": "He uses his hands to examine a physical property.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_table",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does Usmani infer from the careful finish of the table?",
+    "options": [
+      "A skilled carpenter made it",
+      "It came from a particular town",
+      "It was made that morning",
+      "Its owner built it alone"
+    ],
+    "answer": "A skilled carpenter made it",
+    "explanation": "The workmanship suggests a maker even though the speaker did not see the work.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_table",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which source of guidance does Usmani introduce after discussing the limits of intellect?",
+    "options": [
+      "Divine revelation",
+      "The age of the object",
+      "A further sense of touch",
+      "An eyewitness to the carpentry"
+    ],
+    "answer": "Divine revelation",
+    "explanation": "Revelation is the third source in his discussion of knowledge.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_table",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair correctly labels the evidence in the table example?",
+    "options": [
+      "Colour is inferred and construction was witnessed",
+      "Colour is observed and craftsmanship is inferred",
+      "Both the colour and the maker’s name are observed",
+      "Both the maker and the date are known by touch"
+    ],
+    "answer": "Colour is observed and craftsmanship is inferred",
+    "explanation": "The surface is available to the senses. The speaker reasons from it to the work that produced it.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_table",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

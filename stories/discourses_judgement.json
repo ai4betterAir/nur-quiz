@@ -1,0 +1,65 @@
+{
+  "id": "discourses_judgement",
+  "title": "Where Does Ijtihād Begin?",
+  "subtitle": "How the speaker distinguishes different kinds of questions",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "discourses_judgement",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 1 · PDF pp. 22–23 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A listener wonders how enduring guidance can apply when circumstances change. Usmani replies by separating several kinds of legal question.",
+  "sections": [
+    {
+      "heading": "A distinction in the talk",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 22–23",
+      "paragraphs": [
+        "Usmani describes fixed injunctions grounded in the Qur’an and Sunnah. He then discusses matters where jurists weigh evidence and draw conclusions. He also describes situations where no particular procedure has been laid down and judgement is needed to address new circumstances."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The question to ask first",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 22–23",
+      "paragraphs": [
+        "Ijtihād means disciplined independent reasoning by a qualified jurist in this discussion. Before using it, Usmani asks whether a clear, fixed ruling already settles the specific matter. His point is that a new circumstance calls for careful classification before someone proposes a conclusion."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Usmani distinguishes fixed directions from questions needing interpretation.",
+    "The scope for judgement depends on the particular issue."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A distinction in the talk · PDF pp. 22–23",
+      "usage": "Basis for the section “A distinction in the talk” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "The question to ask first · PDF pp. 22–23",
+      "usage": "Basis for the section “The question to ask first” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 22–23 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

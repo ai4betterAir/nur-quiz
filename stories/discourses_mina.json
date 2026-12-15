@@ -1,0 +1,65 @@
+{
+  "id": "discourses_mina",
+  "title": "Why Leave a Beloved Place?",
+  "subtitle": "A pilgrim’s change of priorities",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "discourses_mina",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 7 · PDF pp. 90–91 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A pilgrim loves praying at the Sacred Mosque. Why leave it just when the days of Hajj arrive? Usmani uses that question to explore the purpose behind a familiar practice.",
+  "sections": [
+    {
+      "heading": "From Makkah to Minā",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 90–91",
+      "paragraphs": [
+        "The speaker begins with the value pilgrims attach to prayer at the Sacred Mosque. In his example the eighth of Dhul-Ḥijjah arrives and the pilgrims set out for Minā. Following the pilgrimage means being willing to leave a place one loves."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A change in timing",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 90–91",
+      "paragraphs": [
+        "Usmani next describes the prayers after leaving ʿArafah. In that part of his account, Maghrib is offered together with ʿIshāʾ. His point concerns the attitude of the pilgrim who pays attention to the particular occasion. Usmani uses these examples to explain a principle of worship."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The first example changes the place of worship.",
+    "The second changes the familiar timing of a prayer."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "From Makkah to Minā · PDF pp. 90–91",
+      "usage": "Basis for the section “From Makkah to Minā” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A change in timing · PDF pp. 90–91",
+      "usage": "Basis for the section “A change in timing” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 90–91 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

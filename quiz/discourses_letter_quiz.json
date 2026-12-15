@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Why did the teacher hesitate to write the letter in Usmani’s story?",
+    "options": [
+      "He had lost the visitor’s address",
+      "The recipient was his opponent",
+      "The visitor had not asked for help",
+      "He was about to leave town"
+    ],
+    "answer": "The recipient was his opponent",
+    "explanation": "The teacher thought his involvement could work against the visitor.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_letter",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the visitor still want a letter from the teacher?",
+    "options": [
+      "He wanted a sample of handwriting",
+      "He had already spoken to the recipient",
+      "He needed a receipt for a payment",
+      "He trusted the teacher’s influence"
+    ],
+    "answer": "He trusted the teacher’s influence",
+    "explanation": "The visitor expected the teacher’s reputation to overcome opposition.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_letter",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What happened when the intended recipient received the teacher’s letter?",
+    "options": [
+      "He granted the request immediately",
+      "He threw it away",
+      "He returned it unopened by post",
+      "He copied it for a friend"
+    ],
+    "answer": "He threw it away",
+    "explanation": "The angry response was the risk the teacher had foreseen.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_letter",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the teacher offer when the disappointed visitor returned?",
+    "options": [
+      "To demand a public apology",
+      "To announce the refusal at a meeting",
+      "To send a bill for the letter",
+      "To pray for a solution"
+    ],
+    "answer": "To pray for a solution",
+    "explanation": "The teacher could still remember the visitor’s need in prayer.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_letter",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Usmani include a recommendation that failed?",
+    "options": [
+      "To show that influence guarantees results",
+      "To prove that every letter causes conflict",
+      "To examine the intention behind helping",
+      "To show that the visitor now owed the teacher a favour"
+    ],
+    "answer": "To examine the intention behind helping",
+    "explanation": "Usmani values a sincere effort to help without placing the recipient under an obligation.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_letter",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

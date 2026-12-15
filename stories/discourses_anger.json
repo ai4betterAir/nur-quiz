@@ -1,0 +1,65 @@
+{
+  "id": "discourses_anger",
+  "title": "An Answer That Ends an Argument",
+  "subtitle": "A reminder about speech while fasting",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_anger",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 5 · PDF p. 64 (111-page edition). This lesson explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A sharp comment can turn into a quarrel in seconds. The closing part of the fasting talk considers the few words that might keep that from happening.",
+  "sections": [
+    {
+      "heading": "A moment of provocation",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 64",
+      "paragraphs": [
+        "Usmani describes Ramadan as a month for sympathy and cooperation. He draws attention to angry exchanges and the harm people may do with words. The test in his example begins when somebody else speaks rudely."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A short reply",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF p. 64",
+      "paragraphs": [
+        "In the teaching he relates, the person being provoked can say that they are fasting and decline to quarrel. The reminder sets a limit on the speaker’s own response. It gives the conversation somewhere to end without trading insults."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Usmani connects Ramadan with sympathy and cooperation.",
+    "The short reply helps the speaker step away from an argument."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A moment of provocation · PDF p. 64",
+      "usage": "Basis for the section “A moment of provocation” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A short reply · PDF p. 64",
+      "usage": "Basis for the section “A short reply” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 64 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}
