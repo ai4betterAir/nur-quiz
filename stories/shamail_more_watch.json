@@ -1,0 +1,66 @@
+{
+  "id": "shamail_more_watch",
+  "title": "Zayd Watches a Night Prayer",
+  "subtitle": "What Zayd noticed from close by",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "shamail_more_watch",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 268–269 · PDF pp. 216–217 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "How did the pace of the Prophet’s prayer change during the night? Zayd ibn Khālid remembered the changing length of its parts as clearly as he remembered the total.",
+  "sections": [
+    {
+      "heading": "A short beginning",
+      "certainty": "tradition",
+      "label": "Reported account · Report 268 · PDF p. 216",
+      "paragraphs": [
+        "Abū Hurayrah passed on guidance from the Prophet ﷺ for someone getting up to pray at night. The person should begin with two short cycles of prayer. A cycle is called a rakʿah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An observer close to the entrance",
+      "certainty": "tradition",
+      "label": "Reported account · Report 269 · PDF pp. 216–217",
+      "paragraphs": [
+        "Zayd ibn Khālid wanted to observe the Prophet’s prayer closely. He rested his head on the doorstep or against the tent. The account leaves the precise spot open. Zayd saw the Prophet ﷺ begin with two brisk cycles.",
+        "A much longer pair followed. Later pairs became shorter, each compared with the one before it. The prayer ended with a single cycle of witr, the odd-numbered closing prayer. Zayd counted thirteen cycles altogether on this occasion."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The beginning Zayd saw matches the advice Abū Hurayrah related.",
+    "Zayd described the pace as well as the number of cycles on that night."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 268 · PDF p. 216",
+      "usage": "Account retold in “A short beginning”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 269 · PDF pp. 216–217",
+      "usage": "Account retold in “An observer close to the entrance”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 216–217 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

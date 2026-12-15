@@ -1,12 +1,55 @@
 # Book 3 · The Sublime Beauty of the Prophet
 
-## Assessment
+[Open the full collection](https://ai4betterair.github.io/nur-quiz/shamail.html) · [Read the 20 additions](https://ai4betterair.github.io/nur-quiz/shamail.html?view=new#contents) · [View all 100 new questions in order](question-progress.md#480-three-memories-of-cloth)
+
+The collection now has **54 lessons and 268 questions**. The “New lessons only” view shows the **20 readings and 100 questions** in this second selection.
+
+## Second selection
+
+The [first release](#first-release-inventory) already includes 34 lessons and 168 questions. It covers selected accounts from 53 of 56 chapters, the introduction and both appendices. The remaining opportunities are individual reports within those chapters. This selection draws on 36 numbered reports absent from the first inventory. It adds 20 readings in six sections and preserves the order, IDs and quizzes of the earlier lessons. It keeps the exclusions in the [first plan](#first-release-plan).
+
+### Selection decisions
+
+- Compare memories of cloth, reclining and meals with the existing readings on [clothing](../stories/shamail_garment.json) and [posture](../stories/shamail_posture.json). Use the exchange with Ibn ʿAbbās and two demonstrations to extend the [Zamzam reading](../stories/zamzam_drinking_reports.json).
+- Keep the note on weakness and supporting evidence beside report 205. Show the differences in wording in reports 134, 239, 250 and 356, and preserve Ayyūb’s hesitation in report 284. Use report numbers and PDF pages from the uploaded 389-page edition.
+- Choose the conversation with Zāhir and the place made for Ḥassān. The [poetry on a journey](../stories/shamail_listening.json) and [generosity in Ramadan](../stories/miracles_more_wind.json) already have quizzes.
+- Show how people knew what they related, including what Ibn ʿUmar learned from Ḥafṣah about the prayer at dawn. Keep descriptions of worship tied to their setting. Label modern examples separately. Independent scholarly review remains pending.
+- Check all 100 prompts against the existing banks, verify four choices and an explanation for each, and test both reading paths, Practice and Test on small and large screens.
+
+### Second selection inventory
+
+Each reading has five questions. The 100 questions cover Manners (45), Hadith (25), Worship (25) and Qur’an (5). [Current reading order](../stories/shamail-book.json).
+
+| Lesson | Reports | PDF pages | Topic | Focus and quiz |
+| --- | --- | --- | --- | --- |
+| [Three Memories of Cloth](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_cloth&view=new) | 62–64 | 75–76 | Hadith | What Anas remembered and what Sufyān proposed · [5 questions](../quiz/shamail_more_cloth_quiz.json) |
+| [Two Accounts of Leaning Back](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_cushion&view=new) | 132–134 | 119–120 | Hadith | When a description applies and where a detail varies · [5 questions](../quiz/shamail_more_cushion_quiz.json) |
+| [What Umm Hāniʾ Could Offer](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_bread&view=new) | 151, 173 | 131, 143 | Manners | A host offers a simple meal · [5 questions](../quiz/shamail_more_bread_quiz.json) |
+| [The Guest Who Stepped Back](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_guest&view=new) | 154, 156 | 133–134 | Manners | How Abū Mūsā drew a guest into conversation · [5 questions](../quiz/shamail_more_guest_quiz.json) |
+| [What Was in the House That Morning?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_breakfast&view=new) | 182 | 148–149 | Hadith | Two mornings in ʿĀʾishah’s account · [5 questions](../quiz/shamail_more_breakfast_quiz.json) |
+| [Halfway Through a Meal](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_remember&view=new) | 189, 194 | 155, 158 | Manners | Remembering Allah and expressing thanks · [5 questions](../quiz/shamail_more_remember_quiz.json) |
+| [Whose Turn Comes Next?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_milk&view=new) | 205 | 167 | Manners | Ibn ʿAbbās is given a choice and the edition adds a caution · [5 questions](../quiz/shamail_more_milk_quiz.json) |
+| [The Jug at al-Raḥbah](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_jug&view=new) | 209, 210, 213 | 169–171 | Hadith | How ʿAlī and Anas passed on what they had observed · [5 questions](../quiz/shamail_more_jug_quiz.json) |
+| [Why Did the Rider Laugh?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_ride&view=new) | 233 | 185–186 | Worship | A question about a journey and the hope of forgiveness · [5 questions](../quiz/shamail_more_ride_quiz.json) |
+| [An Encounter in the Market](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_market&view=new) | 239 | 191–192 | Manners | Zāhir and a reply about his worth · [5 questions](../quiz/shamail_more_market_quiz.json) |
+| [A Place for a Poet](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_poet&view=new) | 241, 250 | 193, 198–199 | Hadith | ʿĀʾishah recalls a line of verse and a pulpit for Ḥassān · [5 questions](../quiz/shamail_more_poet_quiz.json) |
+| [Zayd Watches a Night Prayer](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_watch&view=new) | 268–269 | 216–217 | Worship | An opening pair and a changing rhythm · [5 questions](../quiz/shamail_more_watch_quiz.json) |
+| [When the Reciter Stood Up](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_seated&view=new) | 279, 281 | 222–224 | Worship | ʿĀʾishah and Ḥafṣah recall posture and pace · [5 questions](../quiz/shamail_more_seated_quiz.json) |
+| [The Two Cycles Ibn ʿUmar Heard About](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_dawn&view=new) | 284–285 | 225–226 | Worship | Personal observation and Ḥafṣah’s testimony · [5 questions](../quiz/shamail_more_dawn_quiz.json) |
+| [Two Questions About a Month](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_month&view=new) | 308 | 241 | Worship | The number of fasts and the choice of dates · [5 questions](../quiz/shamail_more_month_quiz.json) |
+| [Two Memories of Recitation](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_voice&view=new) | 318–319 | 249–250 | Qur’an | Hearing recitation at night and on a journey · [5 questions](../quiz/shamail_more_voice_quiz.json) |
+| [When the Companions Stayed Seated](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_welcome&view=new) | 335, 337 | 262, 267 | Manners | Respecting a preference and accepting a modest invitation · [5 questions](../quiz/shamail_more_welcome_quiz.json) |
+| [What Anas Never Heard](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_service&view=new) | 345 | 273 | Manners | Anas recalls everyday patience · [5 questions](../quiz/shamail_more_service_quiz.json) |
+| [The Visitor at the Door](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_door&view=new) | 350 | 276 | Manners | Why gentle speech surprised ʿĀʾishah · [5 questions](../quiz/shamail_more_door_quiz.json) |
+| [A Tray for the Prophet](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_tray&view=new) | 356–357 | 281 | Manners | A specific exchange and a wider habit of giving · [5 questions](../quiz/shamail_more_tray_quiz.json) |
+
+## First release assessment
 
 The source is the 389-page PDF of al-Tirmidhī’s *al-Shamāʾil al-Muḥammadiyyah*, Dar as-Sunnah, first English edition in this scan dated March 2020. The contents occupy PDF pages 8–17. PDF numbering includes the cover and is one ahead of the printed page numbers in the main text.
 
 At [the starting revision](https://github.com/ai4betterAir/nur-quiz/tree/dac935dc92d527bda0fe4b5add553b6d000e9167), two lessons explicitly cite this file. [Drinking Zamzam](../stories/zamzam_drinking_reports.json) uses reports 206–208. [Speech and a smile](../stories/prophet_speech_smile.json) uses reports 223–224 and 227. Each contributes four questions. Keep their quiz banks intact and use their existing IDs in the book. Other Seerah and Hadith quizzes already cover broad biographical facts. Prefer details of specific encounters, what different witnesses saw and how the edition presents the evidence.
 
-## Reading plan
+## First release plan
 
 Organise the book into ten sections for NoorVerse. Each new lesson has five questions with answer explanations. The collection has 34 readings with 168 questions, including 32 new lessons and 160 new questions.
 
@@ -28,9 +71,9 @@ Organise the book into ten sections for NoorVerse. Each new lesson has five ques
 - Retain uncertainties about variant wordings and weak reports. Use the book’s own notes where relevant. Independent subject review remains pending.
 - Check for overlap with existing questions. Test reading order, article links, answer choices, explanations, subject counts and both earlier collections. Publish together after validation.
 
-## Lesson inventory
+## First release inventory
 
-[Read the collection](https://ai4betterair.github.io/nur-quiz/shamail.html) · [All questions and answers](question-progress.md) · [Reading order](../stories/shamail-book.json)
+[Original reading order](https://github.com/ai4betterAir/nur-quiz/blob/a54009efd73182005491b530bcdff9541c7e9419/stories/shamail-book.json) · The lesson numbers and counts below refer to the first release.
 
 Each link opens the lesson with its source notes. The table gives the specific passages used within the wider sections above. The two four-question quizzes were already available. The other 32 quizzes are new. Together these lessons draw from 53 of 56 numbered chapters, the introductory biography and both appendices. The selections do not cover every narration.
 
@@ -71,7 +114,7 @@ Each link opens the lesson with its source notes. The table gives the specific p
 | [33. A Pen, a Letter and a Call](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_service) | Appendix I | PDF pp. 351–352<br>PDF pp. 352–353<br>PDF p. 354 | [5](../quiz/shamail_service_quiz.json) |
 | [34. Who Is This Passage About?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_scope) | Appendix II | PDF pp. 371–372<br>PDF pp. 371, 380<br>PDF pp. 386–388 | [5](../quiz/shamail_scope_quiz.json) |
 
-## Reading and review notes
+## First release review notes
 
 - The two readings on chapters 53–54 and Appendix I belong together. Reports 378–381 retain the different ages given in the translation. Al-Nawawī explains how scholars counted the years on PDF page 334 and states his preference for sixty-three.
 - Reports 10, 126, 195, 247, 297, 305, 331, 343 and 361 are examples where the lesson flags the edition’s discussion of strength or supporting evidence. A reviewer should check the Arabic text, translation and grading of each selected report before sign-off.

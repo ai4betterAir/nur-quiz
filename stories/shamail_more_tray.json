@@ -1,0 +1,85 @@
+{
+  "id": "shamail_more_tray",
+  "title": "A Tray for the Prophet",
+  "subtitle": "A visitor remembers a gift going both ways",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_more_tray",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 356–357 · PDF p. 281 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "A visitor could describe exactly what she carried on her tray. When the account reaches the gift she took away, the wording leaves a small question open.",
+  "sections": [
+    {
+      "heading": "What al-Rubayyiʿ brought",
+      "certainty": "tradition",
+      "label": "Reported account · Report 356 · PDF p. 281",
+      "paragraphs": [
+        "Al-Rubayyiʿ bint Muʿawwidh came to the Prophet ﷺ with a tray. On it were fresh ripe dates and pieces of cucumber. The Prophet ﷺ gave her a handful of something valuable in return.",
+        "The report preserves two ways of naming what he gave her. One says jewellery and the other says gold. The account describes one handful and leaves the precise wording open."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A habit ʿĀʾishah remembered",
+      "certainty": "tradition",
+      "label": "Reported account · Report 357 · PDF p. 281",
+      "paragraphs": [
+        "The next report is very short. ʿĀʾishah remembered that the Prophet ﷺ used to accept gifts and give something in return. Her account describes a familiar habit. Al-Rubayyiʿ lets us picture one such exchange through the objects she carried."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Choosing a caption",
+      "certainty": "editorial",
+      "label": "Original learning example · Reports 356–357 · PDF p. 281",
+      "paragraphs": [
+        "Imagine labelling two pictures for a classroom display. One shows a tray arriving. The other shows a gift going back to the visitor. Think about which caption can give a precise list and which should keep two possible wordings."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The visitor remembered both bringing a gift and receiving one.",
+    "The report preserves two descriptions of a single return gift."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 356 · PDF p. 281",
+      "usage": "Account retold in “What al-Rubayyiʿ brought”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 357 · PDF p. 281",
+      "usage": "Account retold in “A habit ʿĀʾishah remembered”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 356–357 · PDF p. 281",
+      "usage": "Basis for the original study activity “Choosing a caption”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF p. 281 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -2,13 +2,13 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **2,892 questions** across 529 readings. These include 511 stories with 2,706 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. That makes 2,435 additions in 479 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,022 active questions across the site.
+Islamic Studies now has **2,992 questions** across 549 readings. These include 531 stories with 2,806 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. That makes 2,535 additions in 499 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,122 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
 [Read the new Luqmān stories](https://ai4betterair.github.io/nur-quiz/luqman.html?view=new#contents) · [See how all 23 held entries were assessed](luqman-plan.md#second-review-of-the-23-held-entries)
 
-[Read The Sublime Beauty of the Prophet](https://ai4betterair.github.io/nur-quiz/shamail.html) · [See the 34 lessons and report numbers](shamail-plan.md)
+[Read the new Sublime Beauty lessons](https://ai4betterair.github.io/nur-quiz/shamail.html?view=new#contents) · [See the 54 lessons and report numbers](shamail-plan.md)
 
 [Read the Early Days additions](https://ai4betterair.github.io/nur-quiz/early-days.html?view=new#contents) · [See all 57 lessons and the source pages](early-days-plan.md)
 
@@ -39,10 +39,10 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | Winning Hearts & Souls | 62 | 309 | The 38 earlier readings are joined by 15 on visitors, teaching and hospitality and nine on pilgrimage. Further study could cover the poetry and other accounts. [Source inventory](hearts-plan.md). |
 | Miracles & Merits of Allah’s Messenger (both editions) | 58 | 289 | The 38 earlier readings are joined by eight biographies, four stories about conduct and giving, and eight accounts of shared food. [Compare the page references and selection decisions](miracles-plan.md). |
 | The Wisdom of Hakim Luqman | 33 | 196 | The five-question lesson credited to *Life and Times* brings the full collection to 34 lessons and 201 questions. [See the 12 entries revisited and 11 still excluded](luqman-plan.md#second-review-of-the-23-held-entries). |
-| The Sublime Beauty of the Prophet | 34 | 168 | Includes two earlier quizzes with eight questions. Selected accounts cover 53 of 56 chapters plus the introductory biography and two appendices. Chapters 14–16 are excluded. [Review the source list](shamail-plan.md). |
+| The Sublime Beauty of the Prophet | 54 | 268 | The 34 earlier lessons are joined by 20 on daily life, conversation, worship and character. Selections cover 53 of 56 chapters, the introduction and both appendices. Chapters 14–16 remain excluded. [Source inventory](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 41 | 204 | The four earlier geography questions are joined by 40 readings and 200 questions about places, people, maps and dates. The conflicting dates for Bursa need historical review. [Source inventory](atlas-plan.md). |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **479** | **2,435** | |
+| **Total** | **499** | **2,535** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works now have a collection. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -50,15 +50,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 170 | 183 |
-| Hadith | 5 | 436 | 441 |
+| Qur’an | 13 | 175 | 188 |
+| Hadith | 5 | 461 | 466 |
 | Seerah | 28 | 658 | 686 |
 | Fiqh (Islamic Rulings) | 5 | 54 | 59 |
 | Islamic History | 21 | 268 | 289 |
 | Prophets in Islam | 375 | 336 | 711 |
-| Worship (Ibadah) | 5 | 117 | 122 |
-| Islamic Manners and Character | 5 | 396 | 401 |
-| **Islamic Studies** | **457** | **2,435** | **2,892** |
+| Worship (Ibadah) | 5 | 142 | 147 |
+| Islamic Manners and Character | 5 | 441 | 446 |
+| **Islamic Studies** | **457** | **2,535** | **2,992** |
 
 ## Review still needed
 
@@ -5863,3 +5863,243 @@ Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Disco
 3. Which statement adds the exclusive religious claim Usmani questions about the study circle?
 4. Why did the organiser in the new study group story book a library room?
 5. Which detail best shows that the study group kept its purpose after moving to Saturday?
+
+### 480. [Three Memories of Cloth](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_cloth)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 62–64 · PDF pp. 75–76
+
+[Answers and explanations](../quiz/shamail_more_cloth_quiz.json)
+
+1. What pattern did Anas remember on the cloth?
+2. Where did the cloth called ḥibarah come from in Anas’s account?
+3. What colour did both Abū Juḥayfah and al-Barāʾ remember seeing?
+4. What else did al-Barāʾ remember when he described the Prophet’s outfit?
+5. Which caption best preserves the uncertainty in Sufyān’s account of the cloth?
+
+### 481. [Two Accounts of Leaning Back](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_cushion)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 132–134 · PDF pp. 119–120
+
+[Answers and explanations](../quiz/shamail_more_cushion_quiz.json)
+
+1. What did Jābir ibn Samurah see the Prophet ﷺ lean on?
+2. Which activity was the Prophet ﷺ describing in the words Abū Juḥayfah related about reclining?
+3. What information would we need before using Jābir’s memory to describe a mealtime posture?
+4. Which detail does Wakīʿ leave out of his version of the cushion report?
+5. An artist wants to label the cushion scene using only details shared by the versions. Which caption works?
+
+### 482. [What Umm Hāniʾ Could Offer](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_bread)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 151, 173 · PDF pp. 131, 143
+
+[Answers and explanations](../quiz/shamail_more_bread_quiz.json)
+
+1. What did Umm Hāniʾ have to go with her dry bread?
+2. How did the Prophet ﷺ respond when Umm Hāniʾ listed the food she had?
+3. What does the word “condiment” tell us about the vinegar in ʿĀʾishah’s report?
+4. What does Umm Hāniʾ’s story tell us that ʿĀʾishah’s brief report about vinegar leaves open?
+5. A friend offers flatbread and a little dip. Which reply follows the example of the guest in the reading?
+
+### 483. [The Guest Who Stepped Back](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_guest)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 154, 156 · PDF pp. 133–134
+
+[Answers and explanations](../quiz/shamail_more_guest_quiz.json)
+
+1. What food was served when the man moved away from Abū Mūsā’s table?
+2. What did Abū Mūsā do when he noticed the guest drawing back?
+3. What had bothered the guest about a chicken he once saw?
+4. What experience did Abū Mūsā share when he invited the guest closer?
+5. At a school lunch, a friend leaves a plate untouched. Which response best follows Abū Mūsā’s first step?
+
+### 484. [What Was in the House That Morning?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_breakfast)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 182 · PDF pp. 148–149
+
+[Answers and explanations](../quiz/shamail_more_breakfast_quiz.json)
+
+1. Which meal did the Prophet ﷺ ask ʿĀʾishah about in the story of ḥays?
+2. What did the Prophet ﷺ say he would do when there was no breakfast in this account?
+3. How had the household received the dish called ḥays?
+4. Which ingredients does this edition name in the dish ʿĀʾishah described?
+5. Which sequence belongs to the particular morning when ʿĀʾishah mentioned the gift?
+
+### 485. [Halfway Through a Meal](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_remember)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 189, 194 · PDF pp. 155, 158
+
+[Answers and explanations](../quiz/shamail_more_remember_quiz.json)
+
+1. What did the person in ʿĀʾishah’s example forget when starting to eat?
+2. Which two parts of the meal are included when someone remembers Allah’s name late?
+3. What does Anas say a person can do after a drink of water?
+4. How small is the example of food for which a person praises Allah in Anas’s account?
+5. Maryam remembers halfway through her sandwich and later drinks water. How do the two reports fit her lunch?
+
+### 486. [Whose Turn Comes Next?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_milk)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 205 · PDF p. 167
+
+[Answers and explanations](../quiz/shamail_more_milk_quiz.json)
+
+1. What did Maymūnah bring for her visitors to drink in this account?
+2. Who was sitting to the right of the Prophet ﷺ when Maymūnah served the drink?
+3. What decision was left to Ibn ʿAbbās during the visit?
+4. How does the request about milk differ from the request about a meal in report 205?
+5. Which description preserves both parts of the footnote to the visit at Maymūnah’s home?
+
+### 487. [The Jug at al-Raḥbah](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_jug)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 209, 210, 213 · PDF pp. 169–171
+
+[Answers and explanations](../quiz/shamail_more_jug_quiz.json)
+
+1. What was in the jug brought to ʿAlī at al-Raḥbah?
+2. What did ʿAlī do after wiping his face, forearms and head at al-Raḥbah?
+3. Which circumstance did ʿAlī specify when explaining his demonstration?
+4. How many breaths did Anas count over the course of a drink in report 210?
+5. What does the later account add to Anas’s description of the Prophet’s drinking?
+
+### 488. [Why Did the Rider Laugh?](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_ride)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 233 · PDF pp. 185–186
+
+[Answers and explanations](../quiz/shamail_more_ride_quiz.json)
+
+1. When did ʿAlī first mention Allah’s name as he prepared to ride?
+2. Which two ideas did the words from Sūrah al-Zukhruf bring together for the rider?
+3. What request did ʿAlī make after praising Allah and declaring His greatness?
+4. Why was the observer’s question about laughter familiar to ʿAlī?
+5. In the Prophet’s explanation of the laughter, what does the person asking for forgiveness recognise?
+
+### 489. [An Encounter in the Market](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_market)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 239 · PDF pp. 191–192
+
+[Answers and explanations](../quiz/shamail_more_market_quiz.json)
+
+1. What did the Prophet ﷺ give Zāhir before he returned to his family?
+2. What was Zāhir doing when the Prophet ﷺ came up behind him?
+3. What made Zāhir change from asking to be released to leaning closer?
+4. What meaning do both versions of the reply to Zāhir’s joke share?
+5. A classmate feels worthless after a craft project goes unsold. Which reply carries the reassurance Zāhir received into this situation?
+
+### 490. [A Place for a Poet](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_poet)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 241, 250 · PDF pp. 193, 198–199
+
+[Answers and explanations](../quiz/shamail_more_poet_quiz.json)
+
+1. In the verse recalled by ʿĀʾishah, what does an unexpected traveller bring?
+2. Whose verse does ʿĀʾishah mention in the report about unexpected news?
+3. What was set up in the mosque for Ḥassān ibn Thābit to stand on?
+4. Which two descriptions of Ḥassān’s words does the pulpit account preserve?
+5. Where does this edition identify Rūḥ al-Qudus as Jibrīl in the account of Ḥassān?
+
+### 491. [Zayd Watches a Night Prayer](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_watch)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 268–269 · PDF pp. 216–217
+
+[Answers and explanations](../quiz/shamail_more_watch_quiz.json)
+
+1. How did the guidance passed on by Abū Hurayrah suggest beginning a night prayer?
+2. Why did Zayd ibn Khālid position himself close to the entrance?
+3. What change did Zayd notice just after the brisk opening pair?
+4. How did the prayer Zayd watched come to an end?
+5. Zayd counted thirteen cycles in all. How should a reader use that number alongside Abū Hurayrah’s guidance?
+
+### 492. [When the Reciter Stood Up](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_seated)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 279, 281 · PDF pp. 222–224
+
+[Answers and explanations](../quiz/shamail_more_seated_quiz.json)
+
+1. In report 279, what was the Prophet’s position when he began reciting?
+2. About how much recitation remained when the Prophet ﷺ stood up in ʿĀʾishah’s account?
+3. What did ʿĀʾishah remember about the second cycle of this prayer?
+4. Why could a shorter sūrah seem unusually long to Ḥafṣah?
+5. Two readings take the same amount of time. In light of Ḥafṣah’s comparison, what else would help us judge which text had more words?
+
+### 493. [The Two Cycles Ibn ʿUmar Heard About](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_dawn)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 284–285 · PDF pp. 225–226
+
+[Answers and explanations](../quiz/shamail_more_dawn_quiz.json)
+
+1. How many cycles did Ibn ʿUmar count from his own observations before mentioning Ḥafṣah’s account?
+2. Which prayer had an extra pair both before and after it in Ibn ʿUmar’s list of eight cycles?
+3. Who told Ibn ʿUmar about the two cycles at dawn?
+4. Which detail did Ayyūb pass on with some hesitation?
+5. Why would it be misleading to say Ibn ʿUmar personally watched all ten cycles in these accounts?
+
+### 494. [Two Questions About a Month](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_month)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 308 · PDF p. 241
+
+[Answers and explanations](../quiz/shamail_more_month_quiz.json)
+
+1. How many days of fasting each month did Muʿādhah ask about?
+2. Who answered Muʿādhah’s questions about fasting each month?
+3. What new information did Muʿādhah seek with her second question?
+4. A pupil records only ʿĀʾishah’s first answer to Muʿādhah. Which detail would the pupil miss?
+5. Which part of the calendar lesson is a modern classroom example?
+
+### 495. [Two Memories of Recitation](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_voice)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 318–319 · PDF pp. 249–250
+
+[Answers and explanations](../quiz/shamail_more_voice_quiz.json)
+
+1. Where was Umm Hāniʾ when she heard the night recitation?
+2. What was the Prophet ﷺ riding when Ibn Mughaffal saw him reciting?
+3. Which sūrah did Ibn Mughaffal identify in his account of the Day of Victory?
+4. Why did Muʿāwiyah ibn Qurrah hold back from demonstrating the sound of the recitation?
+5. Which information could a reader use to look up the exact passage from one of these two accounts?
+
+### 496. [When the Companions Stayed Seated](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_welcome)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 335, 337 · PDF pp. 262, 267
+
+[Answers and explanations](../quiz/shamail_more_welcome_quiz.json)
+
+1. How did Anas describe the companions’ feelings towards the Prophet ﷺ?
+2. Why did the companions remain seated when they saw the Prophet ﷺ approaching in Anas’s account?
+3. Which two situations did the Prophet ﷺ describe using the same humble item?
+4. What small offering did the Prophet ﷺ mention to illustrate a simple invitation?
+5. A shy classmate has asked for a quiet thank-you. Which plan takes her preference seriously?
+
+### 497. [What Anas Never Heard](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_service)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 345 · PDF p. 273
+
+[Answers and explanations](../quiz/shamail_more_service_quiz.json)
+
+1. How long did Anas say he served the Prophet ﷺ in his account of everyday patience?
+2. What feeling does the small sound “uff” express in Anas’s account?
+3. Which two kinds of situation did Anas include when describing the absence of reproach?
+4. Why did Anas mention silk when describing the Prophet ﷺ?
+5. A helper sets out chairs but forgets the name cards. Which reply corrects the omission with patience?
+
+### 498. [The Visitor at the Door](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_door)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 350 · PDF p. 276
+
+[Answers and explanations](../quiz/shamail_more_door_quiz.json)
+
+1. What did the visitor in ʿĀʾishah’s account ask permission to do?
+2. Why did the Prophet’s way of speaking to the visitor surprise ʿĀʾishah?
+3. When did ʿĀʾishah ask about the change she noticed during the visit?
+4. In the answer to ʿĀʾishah, why might people avoid someone with very poor manners?
+5. A club member keeps interrupting. Which reply addresses the problem while remaining courteous?
+
+### 499. [A Tray for the Prophet](https://ai4betterair.github.io/nur-quiz/story.html?id=shamail_more_tray)
+
+Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 356–357 · PDF p. 281
+
+[Answers and explanations](../quiz/shamail_more_tray_quiz.json)
+
+1. Who brought the tray in the report about a handful of jewellery or gold?
+2. What was cut into pieces on al-Rubayyiʿ’s tray?
+3. What do the two wordings in al-Rubayyiʿ’s report describe differently?
+4. What habit did ʿĀʾishah describe in the report that follows the tray story?
+5. Which caption for the return gift keeps the uncertainty in al-Rubayyiʿ’s account?

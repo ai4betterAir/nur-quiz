@@ -1,0 +1,84 @@
+{
+  "id": "shamail_more_month",
+  "title": "Two Questions About a Month",
+  "subtitle": "What the follow-up question uncovered",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "shamail_more_month",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 308 · PDF p. 241 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "Muʿādhah asked ʿĀʾishah a question that could be answered in one word. Her next question drew out a detail that a calendar alone might obscure.",
+  "sections": [
+    {
+      "heading": "How many days?",
+      "certainty": "tradition",
+      "label": "Reported account · Report 308 · PDF p. 241",
+      "paragraphs": [
+        "Muʿādhah wanted to know whether the Prophet ﷺ used to fast on three days of each month. ʿĀʾishah confirmed that he did. Muʿādhah now knew the number of days, but she still had something to ask."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Which days?",
+      "certainty": "tradition",
+      "label": "Reported account · Report 308 · PDF p. 241",
+      "paragraphs": [
+        "Muʿādhah asked when in the month he fasted. ʿĀʾishah explained that he was open to different days. Her answer leaves the dates flexible in this account. She gave Muʿādhah no fixed list of dates to mark."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A calendar in the classroom",
+      "certainty": "editorial",
+      "label": "Original learning example · Report 308 · PDF p. 241",
+      "paragraphs": [
+        "A pupil writes a three in the margin of a blank monthly calendar. Another pupil circles the first three dates and writes “always” beside them. Look again at the two questions. Which parts of those notes can be traced to ʿĀʾishah’s answer?"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "One question established a number and the other explored the choice of days.",
+    "A calendar can suggest more precision than the source gives."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 308 · PDF p. 241",
+      "usage": "Account retold in “How many days?”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 308 · PDF p. 241",
+      "usage": "Account retold in “Which days?”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 308 · PDF p. 241",
+      "usage": "Basis for the original study activity “A calendar in the classroom”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF p. 241 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What pattern did Anas remember on the cloth?",
+    "options": [
+      "Stripes",
+      "Stars",
+      "Squares",
+      "Spots"
+    ],
+    "answer": "Stripes",
+    "explanation": "Anas remembered a striped fabric from Yemen.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_cloth",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Where did the cloth called ḥibarah come from in Anas’s account?",
+    "options": [
+      "Persia",
+      "Yemen",
+      "Egypt",
+      "Syria"
+    ],
+    "answer": "Yemen",
+    "explanation": "Anas called it a Yemeni fabric and also described its stripes.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_cloth",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What colour did both Abū Juḥayfah and al-Barāʾ remember seeing?",
+    "options": [
+      "White",
+      "Red",
+      "Green",
+      "Black"
+    ],
+    "answer": "Red",
+    "explanation": "The witnesses agreed on the colour of the outfit. Al-Barāʾ also remembered the Prophet’s hair.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_cloth",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What else did al-Barāʾ remember when he described the Prophet’s outfit?",
+    "options": [
+      "Hair reaching the shoulders",
+      "A belt tied around the waist",
+      "A cloak folded over one arm",
+      "A patch sewn onto a sleeve"
+    ],
+    "answer": "Hair reaching the shoulders",
+    "explanation": "Al-Barāʾ described the length of the Prophet’s hair alongside the clothing.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_cloth",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which caption best preserves the uncertainty in Sufyān’s account of the cloth?",
+    "options": [
+      "Sufyān saw the cloth being woven in Yemen",
+      "Sufyān thought it might be ḥibarah",
+      "Both witnesses named the same fabric",
+      "Anas identified this particular red outfit"
+    ],
+    "answer": "Sufyān thought it might be ḥibarah",
+    "explanation": "Anas identifies a favourite fabric. Sufyān tentatively connects it to the red outfit in a different account.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_cloth",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

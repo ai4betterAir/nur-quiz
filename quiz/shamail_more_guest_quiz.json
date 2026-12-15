@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What food was served when the man moved away from Abū Mūsā’s table?",
+    "options": [
+      "Chicken",
+      "Lentils",
+      "Grapes",
+      "Fish"
+    ],
+    "answer": "Chicken",
+    "explanation": "The man stepped back when the chicken arrived.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_guest",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did Abū Mūsā do when he noticed the guest drawing back?",
+    "options": [
+      "He called for another dish",
+      "He asked the cook to sit down",
+      "He took away the plates",
+      "He asked what was wrong"
+    ],
+    "answer": "He asked what was wrong",
+    "explanation": "Abū Mūsā gave the man a chance to explain his hesitation.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_guest",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What had bothered the guest about a chicken he once saw?",
+    "options": [
+      "Where the bird had slept",
+      "What the bird had eaten",
+      "Who had bought the bird",
+      "How the bird was carried"
+    ],
+    "answer": "What the bird had eaten",
+    "explanation": "The fuller account says that the man had seen it eat something he considered unclean.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_guest",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What experience did Abū Mūsā share when he invited the guest closer?",
+    "options": [
+      "Buying the food with the guest",
+      "Preparing this dish for the Prophet ﷺ",
+      "Seeing the Prophet ﷺ eat chicken",
+      "Raising the bird in his own yard"
+    ],
+    "answer": "Seeing the Prophet ﷺ eat chicken",
+    "explanation": "Abū Mūsā offered his own observation about the Prophet’s food.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_guest",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "At a school lunch, a friend leaves a plate untouched. Which response best follows Abū Mūsā’s first step?",
+    "options": [
+      "Choose a different dish for them at once",
+      "Tell the cook the serving was too large",
+      "Ask quietly if anything is troubling them",
+      "Explain to the group why they dislike lunch"
+    ],
+    "answer": "Ask quietly if anything is troubling them",
+    "explanation": "The full plate is visible, but the reason is unknown. A private question lets the guest explain.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_guest",
+    "sourceIds": [
+      "passage-1",
+      "passage-3",
+      "book"
+    ]
+  }
+]

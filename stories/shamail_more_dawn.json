@@ -1,0 +1,66 @@
+{
+  "id": "shamail_more_dawn",
+  "title": "The Two Cycles Ibn ʿUmar Heard About",
+  "subtitle": "How a companion made room for someone else’s memory",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "shamail_more_dawn",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 284–285 · PDF pp. 225–226 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "Ibn ʿUmar could list the extra prayers he remembered seeing the Prophet ﷺ perform. At dawn his account changes. He tells us who supplied the detail he missed.",
+  "sections": [
+    {
+      "heading": "Eight cycles he could recall",
+      "certainty": "tradition",
+      "label": "Reported account · Report 285 · PDF pp. 225–226",
+      "paragraphs": [
+        "Ibn ʿUmar counted eight cycles of prayer that he remembered seeing. He placed two before the midday prayer, Ẓuhr, and two after it. There were two after the sunset prayer, Maghrib, and two after the night prayer, ʿIshāʾ.",
+        "He also knew about two cycles at dawn. This time he carefully named Ḥafṣah as the person who had told him about them. He explained that he had not seen those two himself."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What Ḥafṣah related",
+      "certainty": "tradition",
+      "label": "Reported account · Report 284 · PDF p. 225",
+      "paragraphs": [
+        "In report 284, Ibn ʿUmar passes on Ḥafṣah’s account of the Prophet ﷺ praying two cycles at daybreak. Ayyūb, one of the people who transmitted the account, thought the cycles had also been described as short and light. He signalled that he was less certain about that description."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ibn ʿUmar separated his own observations from what Ḥafṣah told him.",
+    "Ayyūb marked a detail he was unsure about."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 285 · PDF pp. 225–226",
+      "usage": "Account retold in “Eight cycles he could recall”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 284 · PDF p. 225",
+      "usage": "Account retold in “What Ḥafṣah related”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 225–226 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

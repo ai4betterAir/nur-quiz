@@ -1,0 +1,84 @@
+{
+  "id": "shamail_more_welcome",
+  "title": "When the Companions Stayed Seated",
+  "subtitle": "Anas explains a greeting that visitors might misunderstand",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_more_welcome",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 335, 337 · PDF pp. 262, 267 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "Imagine seeing a much-loved person enter a gathering and watching everyone stay seated. What could you tell about their feelings from that one moment? Anas knew something a newcomer might miss.",
+  "sections": [
+    {
+      "heading": "A welcome shaped by affection",
+      "certainty": "tradition",
+      "label": "Reported account · Report 335 · PDF p. 262",
+      "paragraphs": [
+        "Anas ibn Mālik said that nobody was dearer to the companions than the Prophet ﷺ. Yet when they saw him coming, they stayed seated. They knew that he disliked people rising for him. Their affection helped them remember the kind of welcome he preferred."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A very small invitation",
+      "certainty": "tradition",
+      "label": "Reported account · Report 337 · PDF p. 267",
+      "paragraphs": [
+        "Anas also related how the Prophet ﷺ spoke of a humble offering. He gave the example of an animal’s hoof. If someone sent it as a gift, he would accept it. If someone invited him to share it, he would accept the invitation too."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A quiet thank-you",
+      "certainty": "editorial",
+      "label": "Original learning example · Report 335 · PDF p. 262",
+      "paragraphs": [
+        "A pupil has helped a class for weeks. She has told her friends that she would love a handwritten note but feels shy in front of a crowd. When the class plans a thank-you, one friend remembers what she said. How could the class show that it listened?"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The companions knew what sort of welcome the Prophet ﷺ preferred.",
+    "A modest offering could be accepted both as a gift and as an invitation to share."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 335 · PDF p. 262",
+      "usage": "Account retold in “A welcome shaped by affection”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 337 · PDF p. 267",
+      "usage": "Account retold in “A very small invitation”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 335 · PDF p. 262",
+      "usage": "Basis for the original study activity “A quiet thank-you”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 262, 267 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

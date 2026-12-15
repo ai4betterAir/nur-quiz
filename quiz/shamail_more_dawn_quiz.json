@@ -1,0 +1,98 @@
+[
+  {
+    "question": "How many cycles did Ibn ʿUmar count from his own observations before mentioning Ḥafṣah’s account?",
+    "options": [
+      "Eight",
+      "Ten",
+      "Six",
+      "Twelve"
+    ],
+    "answer": "Eight",
+    "explanation": "He counted four around Ẓuhr and two each after Maghrib and ʿIshāʾ.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_dawn",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which prayer had an extra pair both before and after it in Ibn ʿUmar’s list of eight cycles?",
+    "options": [
+      "Fajr",
+      "Ẓuhr",
+      "Maghrib",
+      "ʿIshāʾ"
+    ],
+    "answer": "Ẓuhr",
+    "explanation": "He listed two before and two after the midday prayer. He placed the other pairs after the evening prayers.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_dawn",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who told Ibn ʿUmar about the two cycles at dawn?",
+    "options": [
+      "Maymūnah",
+      "Ḥafṣah",
+      "Umm Hāniʾ",
+      "Umm Salamah"
+    ],
+    "answer": "Ḥafṣah",
+    "explanation": "Ibn ʿUmar named Ḥafṣah when relating the part he had missed.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_dawn",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail did Ayyūb pass on with some hesitation?",
+    "options": [
+      "That Ḥafṣah described two cycles",
+      "That the prayer took place at dawn",
+      "That the cycles were short and light",
+      "That Ibn ʿUmar related her account"
+    ],
+    "answer": "That the cycles were short and light",
+    "explanation": "Ayyūb expressed uncertainty specifically about the description of length and lightness.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_dawn",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why would it be misleading to say Ibn ʿUmar personally watched all ten cycles in these accounts?",
+    "options": [
+      "He included a pair reported only by Ayyūb",
+      "He counted the midday pair twice by mistake",
+      "He was unsure which prayer came at sunset",
+      "He learned about the dawn pair from Ḥafṣah"
+    ],
+    "answer": "He learned about the dawn pair from Ḥafṣah",
+    "explanation": "The combined count draws on two witnesses. Ibn ʿUmar explicitly distinguishes the dawn pair from what he saw.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_more_dawn",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

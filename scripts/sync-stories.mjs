@@ -82,7 +82,7 @@ const collections = [
   {
     id: "shamail", title: "The Sublime Beauty of the Prophet", page: "shamail.html",
     source: "518423645-The-Sublime-Beauty-of-the-Prophet.pdf", first: "shamail_pages",
-    parts: 10, bookends: false
+    parts: 10, bookends: false, newPrefix: "shamail_more_"
   },
   {
     id: "early-days", title: "Early Days by Ibn Kathīr", page: "early-days.html",

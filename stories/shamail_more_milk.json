@@ -1,0 +1,85 @@
+{
+  "id": "shamail_more_milk",
+  "title": "Whose Turn Comes Next?",
+  "subtitle": "A choice at Maymūnah’s home",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_more_milk",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 205 · PDF p. 167 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "Ibn ʿAbbās recalled exactly where he and Khālid sat during a visit. Those places mattered when the Prophet ﷺ finished drinking and spoke to him.",
+  "sections": [
+    {
+      "heading": "To the right and to the left",
+      "certainty": "tradition",
+      "label": "Reported account · Report 205 · PDF p. 167",
+      "paragraphs": [
+        "Maymūnah brought milk in a vessel for her visitors. The Prophet ﷺ drank first. Ibn ʿAbbās was on his right and Khālid ibn al-Walīd was on his left.",
+        "The Prophet ﷺ told Ibn ʿAbbās that the next turn was his. He could let Khālid go ahead if he wished. Ibn ʿAbbās wanted very much to drink what remained after the Prophet ﷺ, so he chose to keep his turn."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two requests for blessing",
+      "certainty": "tradition",
+      "label": "Reported account · Report 205 · PDF p. 167",
+      "paragraphs": [
+        "The account goes on to describe two prayers. Both ask Allah to bless what He has provided. The prayer about a meal asks for something better to eat. The one about milk asks for more of it."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A note beside the report",
+      "certainty": "editorial",
+      "label": "Source note · Report 205 · PDF p. 167",
+      "paragraphs": [
+        "The edition’s footnote calls this report weak and also points to supporting evidence. Both parts of that note matter when describing the account. This lesson follows the exchange as the book presents it."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ibn ʿAbbās was offered a choice and expressed his preference.",
+    "The edition mentions both weakness and support for the report."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 205 · PDF p. 167",
+      "usage": "Account retold in “To the right and to the left”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 205 · PDF p. 167",
+      "usage": "Account retold in “Two requests for blessing”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 205 · PDF p. 167",
+      "usage": "Source note summarised in “A note beside the report”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF p. 167 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

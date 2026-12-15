@@ -1,0 +1,85 @@
+{
+  "id": "shamail_more_service",
+  "title": "What Anas Never Heard",
+  "subtitle": "What Anas remembered about mistakes and unfinished tasks",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_more_service",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 345 · PDF p. 273 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "Anas ibn Mālik had a decade of memories to choose from. When he described the character of the Prophet ﷺ, he began with a tiny sound he had never heard directed at him.",
+  "sections": [
+    {
+      "heading": "Even a sound of annoyance",
+      "certainty": "tradition",
+      "label": "Reported account · Report 345 · PDF p. 273",
+      "paragraphs": [
+        "Anas served the Prophet ﷺ for ten years. In all that time, he said, the Prophet ﷺ never said “uff” to him. It is a brief expression of irritation. Anas remembered no scolding question about why he had done a particular thing or why he had left something undone.",
+        "When Anas spoke of the Prophet’s excellent character, he could draw on the way he had been treated in ordinary moments over many years."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Touch and scent",
+      "certainty": "tradition",
+      "label": "Reported account · Report 345 · PDF p. 273",
+      "paragraphs": [
+        "Anas then reached for comparisons his listeners could imagine. He had never felt silk softer than the Prophet’s palm. When he thought of fragrance, even musk and other perfumes fell short of what he remembered of the Prophet’s scent."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The missing name cards",
+      "certainty": "editorial",
+      "label": "Original learning example · Report 345 · PDF p. 273",
+      "paragraphs": [
+        "A helper arrives early to set out chairs and forgets the name cards. The organiser can still get the cards onto the tables. What could the organiser say that would make the next step clear and spare the helper embarrassment?"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Anas remembered the absence of even a small expression of irritation.",
+    "He drew on touch and smell to share his personal memories."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 345 · PDF p. 273",
+      "usage": "Account retold in “Even a sound of annoyance”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 345 · PDF p. 273",
+      "usage": "Account retold in “Touch and scent”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 345 · PDF p. 273",
+      "usage": "Basis for the original study activity “The missing name cards”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF p. 273 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "shamail_more_voice",
+  "title": "Two Memories of Recitation",
+  "subtitle": "What two listeners remembered of the recitation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "shamail_more_voice",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 318–319 · PDF pp. 249–250 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "Umm Hāniʾ could hear the Prophet ﷺ from where she lay. In another account, a companion saw him on a camel. Each witness remembered something different about his recitation.",
+  "sections": [
+    {
+      "heading": "A voice at night",
+      "certainty": "tradition",
+      "label": "Reported account · Report 318 · PDF p. 249",
+      "paragraphs": [
+        "Umm Hāniʾ recalled hearing the Prophet ﷺ recite the Qur’an at night while she was in bed. Her brief report lets us picture where the listener was. She does not name a particular passage."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "On the Day of Victory",
+      "certainty": "tradition",
+      "label": "Reported account · Report 319 · PDF p. 250",
+      "paragraphs": [
+        "ʿAbdullāh ibn Mughaffal remembered seeing the Prophet ﷺ riding a she-camel on the Day of Victory. He recalled the beautiful sound of the recitation and identified the opening of Sūrah al-Fatḥ. The edition points the reader to verses 1–2 of chapter 48."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The sound someone wanted to reproduce",
+      "certainty": "tradition",
+      "label": "Reported account · Report 319 · PDF p. 250",
+      "paragraphs": [
+        "Muʿāwiyah ibn Qurrah, who passed on the second account, said that he could have demonstrated the sound. He held back because he thought people would gather around him. His comment gives us a glimpse of how one listener might have shared a sound with another."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Umm Hāniʾ describes the listener’s setting at night.",
+    "The second account preserves the passage recited and a memory of its sound."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 318 · PDF p. 249",
+      "usage": "Account retold in “A voice at night”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 319 · PDF p. 250",
+      "usage": "Account retold in “On the Day of Victory”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 319 · PDF p. 250",
+      "usage": "Account retold in “The sound someone wanted to reproduce”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 249–250 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

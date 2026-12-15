@@ -17,25 +17,33 @@
     "title": "Dress and daily life",
     "lessons": [
       "shamail_garment",
+      "shamail_more_cloth",
       "shamail_sandals",
       "shamail_letters",
       "shamail_pace",
-      "shamail_posture"
+      "shamail_posture",
+      "shamail_more_cushion"
     ]
   },
   {
     "title": "At the table",
     "lessons": [
       "shamail_barley",
+      "shamail_more_bread",
+      "shamail_more_guest",
       "shamail_gourd",
-      "shamail_invitation"
+      "shamail_more_breakfast",
+      "shamail_invitation",
+      "shamail_more_remember"
     ]
   },
   {
     "title": "Fruit, drink and fragrance",
     "lessons": [
       "shamail_harvest",
+      "shamail_more_milk",
       "zamzam_drinking_reports",
+      "shamail_more_jug",
       "shamail_fragrance"
     ]
   },
@@ -43,7 +51,10 @@
     "title": "Words and laughter",
     "lessons": [
       "prophet_speech_smile",
+      "shamail_more_ride",
       "shamail_laughter",
+      "shamail_more_market",
+      "shamail_more_poet",
       "shamail_listening"
     ]
   },
@@ -52,9 +63,14 @@
     "lessons": [
       "shamail_bedtime",
       "shamail_night",
+      "shamail_more_watch",
+      "shamail_more_seated",
+      "shamail_more_dawn",
       "shamail_morning",
       "shamail_fasts",
+      "shamail_more_month",
       "shamail_recitation",
+      "shamail_more_voice",
       "shamail_tears"
     ]
   },
@@ -62,7 +78,11 @@
     "title": "Home and character",
     "lessons": [
       "shamail_home",
+      "shamail_more_welcome",
       "shamail_neighbour",
+      "shamail_more_service",
+      "shamail_more_door",
+      "shamail_more_tray",
       "shamail_names",
       "shamail_dates"
     ]

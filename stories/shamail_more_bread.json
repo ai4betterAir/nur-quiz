@@ -1,0 +1,84 @@
+{
+  "id": "shamail_more_bread",
+  "title": "What Umm Hāniʾ Could Offer",
+  "subtitle": "A guest asks what there is to eat",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_more_bread",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 151, 173 · PDF pp. 131, 143 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "Umm Hāniʾ had little to offer when the Prophet ﷺ visited. His reply drew attention to something she already had in the house.",
+  "sections": [
+    {
+      "heading": "What was in the house",
+      "certainty": "tradition",
+      "label": "Reported account · Report 173 · PDF p. 143",
+      "paragraphs": [
+        "The Prophet ﷺ asked Umm Hāniʾ whether she had anything to eat. She could think of only dry bread and vinegar. He asked her to bring them. He explained that a home with vinegar already had something to flavour its food."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second memory of vinegar",
+      "certainty": "tradition",
+      "label": "Reported account · Report 151 · PDF p. 131",
+      "paragraphs": [
+        "ʿĀʾishah remembered the Prophet ﷺ speaking highly of vinegar as a condiment. A condiment is something served with food to add flavour. Her short account helps explain why a guest might welcome even a simple piece of bread with vinegar."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A snack after school",
+      "certainty": "editorial",
+      "label": "Original learning example · Report 173 · PDF p. 143",
+      "paragraphs": [
+        "Imagine a friend opening a lunch box to share a snack. There is just a flatbread and a small tub of dip. A guest could make the friend feel at ease by noticing what would go well with the bread."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Umm Hāniʾ offered what she had at hand.",
+    "A guest can show appreciation by naming what they like about a simple meal."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 173 · PDF p. 143",
+      "usage": "Account retold in “What was in the house”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 151 · PDF p. 131",
+      "usage": "Account retold in “A second memory of vinegar”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 173 · PDF p. 143",
+      "usage": "Basis for the original study activity “A snack after school”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 131, 143 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

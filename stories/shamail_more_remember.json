@@ -1,0 +1,84 @@
+{
+  "id": "shamail_more_remember",
+  "title": "Halfway Through a Meal",
+  "subtitle": "What if someone remembers after the first bite?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_more_remember",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 189, 194 · PDF pp. 155, 158 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "A meal has already begun when someone remembers something they meant to say. ʿĀʾishah relates what to do at that moment. Anas remembers another opportunity a little later.",
+  "sections": [
+    {
+      "heading": "Remembering during the meal",
+      "certainty": "tradition",
+      "label": "Reported account · Report 189 · PDF p. 155",
+      "paragraphs": [
+        "ʿĀʾishah passed on the Prophet’s teaching about a person who begins eating and forgets to mention Allah’s name. When the person remembers, they can mention Allah’s name for the beginning and the end of the meal. Even after the first bite there is a way to put the omission right."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "After a bite or a drink",
+      "certainty": "tradition",
+      "label": "Reported account · Report 194 · PDF p. 158",
+      "paragraphs": [
+        "Anas ibn Mālik related that Allah is pleased when a person eats a mouthful and praises Him for it. The Prophet ﷺ also gave the example of someone taking a drink and then praising Allah for it."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two moments at lunch",
+      "certainty": "editorial",
+      "label": "Original learning example · Reports 189, 194 · PDF pp. 155, 158",
+      "paragraphs": [
+        "Maryam is halfway through a sandwich when she remembers how she started. Later, she takes a drink of water. Which memory helps her with the sandwich? Which one reminds her to show gratitude for the water?"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The words for a forgotten beginning include the end as well.",
+    "Anas’s account includes gratitude for a drink as well as food."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 189 · PDF p. 155",
+      "usage": "Account retold in “Remembering during the meal”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 194 · PDF p. 158",
+      "usage": "Account retold in “After a bite or a drink”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 189, 194 · PDF pp. 155, 158",
+      "usage": "Basis for the original study activity “Two moments at lunch”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 155, 158 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

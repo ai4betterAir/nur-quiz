@@ -1,0 +1,66 @@
+{
+  "id": "shamail_more_cloth",
+  "title": "Three Memories of Cloth",
+  "subtitle": "How much can we tell from a colour?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_more_cloth",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 62–64 · PDF pp. 75–76 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "Anas remembered a fabric the Prophet ﷺ liked. Two other witnesses remembered red clothing. One of the people who passed on the story wondered whether the two details belonged together.",
+  "sections": [
+    {
+      "heading": "A fabric with a name",
+      "certainty": "tradition",
+      "label": "Reported account · Report 62 · PDF p. 75",
+      "paragraphs": [
+        "Anas ibn Mālik described a favourite fabric of the Prophet ﷺ. It came from Yemen and had stripes. The name for it in the report is ḥibarah. Imagine trying to pick it out from several folded cloths. Anas has given us both a place of origin and a pattern."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A suggestion about the red outfit",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 63–64 · PDF p. 76",
+      "paragraphs": [
+        "Abū Juḥayfah remembered seeing the Prophet ﷺ in red. Sufyān, who passed on the account, thought the cloth might have been ḥibarah. He presented that identification as his own best guess.",
+        "Al-Barāʾ ibn ʿĀzib also recalled a red outfit. He remembered how the Prophet’s hair reached his shoulders and how handsome he looked. His description leaves the fabric unnamed."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Anas identified a pattern and a place of origin.",
+    "Sufyān signalled when he was making a suggestion."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 62 · PDF p. 75",
+      "usage": "Account retold in “A fabric with a name”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 63–64 · PDF p. 76",
+      "usage": "Account retold in “A suggestion about the red outfit”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 75–76 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

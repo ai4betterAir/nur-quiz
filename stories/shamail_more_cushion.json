@@ -1,0 +1,84 @@
+{
+  "id": "shamail_more_cushion",
+  "title": "Two Accounts of Leaning Back",
+  "subtitle": "A small detail changes the question",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_more_cushion",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 132–134 · PDF pp. 119–120 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "One companion described the Prophet ﷺ leaning back. Another passed on his words about how he ate. Can we tell from the first account whether food was present?",
+  "sections": [
+    {
+      "heading": "The setting of a meal",
+      "certainty": "tradition",
+      "label": "Reported account · Reports 132–133 · PDF pp. 119–120",
+      "paragraphs": [
+        "Abū Juḥayfah passed on a short statement from the Prophet ﷺ about his habit at meals. He said that he did not eat while reclining, which means leaning back against a support. If we left out the word “eat”, the statement would cover much more of his day."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A moment Jābir saw",
+      "certainty": "tradition",
+      "label": "Reported account · Report 134 · PDF p. 120",
+      "paragraphs": [
+        "Jābir ibn Samurah once saw the Prophet ﷺ resting against a cushion. That is the whole scene he describes. Jābir says nothing about a dish, a table or anyone eating."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Which side?",
+      "certainty": "editorial",
+      "label": "Source note · Report 134 · PDF p. 120",
+      "paragraphs": [
+        "Al-Tirmidhī compares the ways this memory was passed on. One version specifies the left side. Wakīʿ and several others related the account without specifying a side. A drawing of the scene would have to make a choice that most versions leave open."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Juḥayfah’s reports concern eating.",
+    "The cushion account leaves the occasion open and the versions differ about the side."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 132–133 · PDF pp. 119–120",
+      "usage": "Account retold in “The setting of a meal”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 134 · PDF p. 120",
+      "usage": "Account retold in “A moment Jābir saw”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 134 · PDF p. 120",
+      "usage": "Source note summarised in “Which side?”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 119–120 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

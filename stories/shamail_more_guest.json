@@ -1,0 +1,85 @@
+{
+  "id": "shamail_more_guest",
+  "title": "The Guest Who Stepped Back",
+  "subtitle": "Abū Mūsā noticed a movement at the table",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_more_guest",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 154, 156 · PDF pp. 133–134 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "A dish arrived and one man drew away. Two accounts of that moment help us understand both the guest’s hesitation and the invitation he received.",
+  "sections": [
+    {
+      "heading": "A question before an invitation",
+      "certainty": "tradition",
+      "label": "Reported account · Report 154 · PDF p. 133",
+      "paragraphs": [
+        "Zahdam al-Jarmī was with Abū Mūsā when chicken was served. A man in the group moved back. Abū Mūsā noticed and asked what was troubling him. The man explained that he had seen a chicken eat something and had sworn off eating chicken himself.",
+        "Abū Mūsā invited him closer. He had a memory of his own to share. He had seen the Prophet ﷺ eat chicken."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The detail the guest supplied",
+      "certainty": "tradition",
+      "label": "Reported account · Report 156 · PDF p. 134",
+      "paragraphs": [
+        "Another telling gives a little more of the guest’s explanation. He had seen the bird eat something he regarded as unclean. That sight had stayed with him. It explains why he drew away as soon as he saw the dish."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What a host can ask",
+      "certainty": "editorial",
+      "label": "Original learning example · Reports 154, 156 · PDF pp. 133–134",
+      "paragraphs": [
+        "Suppose someone leaves their plate untouched at a shared lunch. The host sees a full plate. The guest can explain why. A quiet question gives the guest room to say what they need."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The guest and Abū Mūsā each recalled something they had seen.",
+    "A question can uncover a concern that a host could easily misread."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 154 · PDF p. 133",
+      "usage": "Account retold in “A question before an invitation”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 156 · PDF p. 134",
+      "usage": "Account retold in “The detail the guest supplied”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Reports 154, 156 · PDF pp. 133–134",
+      "usage": "Basis for the original study activity “What a host can ask”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 133–134 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

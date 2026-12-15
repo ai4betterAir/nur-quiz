@@ -1,0 +1,85 @@
+{
+  "id": "shamail_more_seated",
+  "title": "When the Reciter Stood Up",
+  "subtitle": "What two listeners remembered about recitation in prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "shamail_more_seated",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 279, 281 · PDF pp. 222–224 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "One person remembered when the Prophet ﷺ rose to his feet. Another remembered how slowly he recited. Together their accounts give a sense of what it was like to watch and listen.",
+  "sections": [
+    {
+      "heading": "A change before bowing",
+      "certainty": "tradition",
+      "label": "Reported account · Report 279 · PDF p. 222",
+      "paragraphs": [
+        "ʿĀʾishah described the Prophet ﷺ praying while seated. He began reciting in that position. When about thirty or forty verses remained, he stood and continued the recitation on his feet.",
+        "Only after that did he bow and then prostrate. ʿĀʾishah remembered the same sequence in the second cycle of this prayer."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "How long did the sūrah seem?",
+      "certainty": "tradition",
+      "label": "Reported account · Report 281 · PDF pp. 223–224",
+      "paragraphs": [
+        "Ḥafṣah remembered the Prophet ﷺ sitting for voluntary prayer and reciting a sūrah slowly and carefully. She gave a striking comparison. A shorter sūrah recited at that pace could seem to a listener to last longer than a longer one."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A listening experiment",
+      "certainty": "editorial",
+      "label": "Original learning example · Report 281 · PDF pp. 223–224",
+      "paragraphs": [
+        "Imagine hearing one reader take time over a short passage, then hearing someone else hurry through a longer passage. If you only had a clock, could you tell which passage had more words? Think about what else you would need to know."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿĀʾishah placed the change of posture within the recitation.",
+    "Ḥafṣah’s comparison draws attention to the pace of reading."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 279 · PDF p. 222",
+      "usage": "Account retold in “A change before bowing”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 281 · PDF pp. 223–224",
+      "usage": "Account retold in “How long did the sūrah seem?”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 281 · PDF pp. 223–224",
+      "usage": "Basis for the original study activity “A listening experiment”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 222–224 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

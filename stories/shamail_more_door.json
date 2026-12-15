@@ -1,0 +1,85 @@
+{
+  "id": "shamail_more_door",
+  "title": "The Visitor at the Door",
+  "subtitle": "ʿĀʾishah notices a change in tone",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_more_door",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 350 · PDF p. 276 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "A man asked to come in. Before the visit, ʿĀʾishah heard the Prophet ﷺ express a serious concern about him. The tone of the conversation that followed surprised her.",
+  "sections": [
+    {
+      "heading": "Before and during the visit",
+      "certainty": "tradition",
+      "label": "Reported account · Report 350 · PDF p. 276",
+      "paragraphs": [
+        "ʿĀʾishah was with the Prophet ﷺ when a visitor sought permission to enter. The Prophet ﷺ spoke disapprovingly of the man. He then allowed him in. During their conversation the Prophet ﷺ addressed him gently.",
+        "ʿĀʾishah remembered both moments. She waited until the man had left to ask about the difference between the earlier remark and the way he had been received."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why someone might keep away",
+      "certainty": "tradition",
+      "label": "Reported account · Report 350 · PDF p. 276",
+      "paragraphs": [
+        "The Prophet ﷺ answered by describing a serious failing in character. Some people behave so badly that others keep away to protect themselves from that behaviour. His answer gave ʿĀʾishah a reason to think about what a person’s manners can do to those around them."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A calm boundary",
+      "certainty": "editorial",
+      "label": "Original learning example · Report 350 · PDF p. 276",
+      "paragraphs": [
+        "At a club meeting one member keeps interrupting. A young chairperson has to decide how to respond. She wants everyone to have a turn and she also wants her own words to stay courteous."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿĀʾishah noticed both the initial concern and the gentle reception.",
+    "Courteous speech can go together with recognising a problem."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 350 · PDF p. 276",
+      "usage": "Account retold in “Before and during the visit”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 350 · PDF p. 276",
+      "usage": "Account retold in “Why someone might keep away”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 350 · PDF p. 276",
+      "usage": "Basis for the original study activity “A calm boundary”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF p. 276 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

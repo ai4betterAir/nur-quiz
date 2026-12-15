@@ -1,0 +1,85 @@
+{
+  "id": "shamail_more_poet",
+  "title": "A Place for a Poet",
+  "subtitle": "Two ways that verse entered a conversation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_more_poet",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 241, 250 · PDF pp. 193, 198–199 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "ʿĀʾishah was asked whether the Prophet ﷺ ever repeated poetry. She recalled a line about unexpected news. Elsewhere she described how a poet was given a place to speak.",
+  "sections": [
+    {
+      "heading": "An unexpected messenger",
+      "certainty": "tradition",
+      "label": "Reported account · Report 241 · PDF p. 193",
+      "paragraphs": [
+        "ʿĀʾishah remembered the Prophet ﷺ repeating verse associated in this account with ʿAbdullāh ibn Rawāḥah. The line imagines someone bringing you news even though you had given that person no supplies for the journey. A messenger you never equipped could still be the one who told you what you wanted to know."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A place in the mosque",
+      "certainty": "tradition",
+      "label": "Reported account · Report 250 · PDF pp. 198–199",
+      "paragraphs": [
+        "In another memory of ʿĀʾishah, the Prophet ﷺ had a pulpit set up in the mosque for Ḥassān ibn Thābit. A pulpit is a raised place from which to speak. Ḥassān stood there to praise the Prophet ﷺ, or, as another wording has it, to defend him.",
+        "The report speaks of Allah supporting Ḥassān through Rūḥ al-Qudus while he spoke in this way."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A name in the margin",
+      "certainty": "editorial",
+      "label": "Source note · Report 250 · PDF p. 199",
+      "paragraphs": [
+        "The edition adds a note for readers who wonder who is meant by Rūḥ al-Qudus here. It identifies the angel Jibrīl. This is an explanation supplied in the footnote."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿĀʾishah recalled both a line the Prophet ﷺ repeated and a place he made for another speaker.",
+    "The translation preserves two descriptions of Ḥassān’s role."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 241 · PDF p. 193",
+      "usage": "Account retold in “An unexpected messenger”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 250 · PDF pp. 198–199",
+      "usage": "Account retold in “A place in the mosque”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 250 · PDF p. 199",
+      "usage": "Source note summarised in “A name in the margin”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 193, 198–199 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

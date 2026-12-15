@@ -1,0 +1,85 @@
+{
+  "id": "shamail_more_jug",
+  "title": "The Jug at al-Raḥbah",
+  "subtitle": "Two companions teach through ordinary actions",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_more_jug",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Reports 209, 210, 213 · PDF pp. 169–171 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "Al-Nazzāl watched what ʿAlī did with a jug. Another account connects a detail about how Anas drank with something he had observed in the Prophet ﷺ.",
+  "sections": [
+    {
+      "heading": "A handful of water",
+      "certainty": "tradition",
+      "label": "Reported account · Report 209 · PDF pp. 169–170",
+      "paragraphs": [
+        "At al-Raḥbah someone brought ʿAlī a jug of water. Al-Nazzāl ibn Sabrah watched him take some in his hand. ʿAlī washed his hands, rinsed his mouth and nose, and wiped his face, forearms and head. Then he drank from the jug while standing.",
+        "ʿAlī explained that he was showing what he had seen the Prophet ﷺ do when already in a state of ritual purity. That detail gives the demonstration its setting."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A detail Anas counted",
+      "certainty": "tradition",
+      "label": "Reported account · Report 210 · PDF p. 170",
+      "paragraphs": [
+        "Anas described the Prophet ﷺ taking three breaths over the course of a drink. He also recalled the Prophet ﷺ describing how pleasant and refreshing it was to drink that way."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A habit others could see",
+      "certainty": "tradition",
+      "label": "Reported account · Report 213 · PDF p. 171",
+      "paragraphs": [
+        "The reader then learns something about Anas himself. He too took three breaths over a drink. Anas traced the same practice back to the Prophet ﷺ. Someone watching Anas could see the habit he described."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿAlī explained the circumstances of his demonstration.",
+    "Anas’s own habit helped pass on an observation."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 209 · PDF pp. 169–170",
+      "usage": "Account retold in “A handful of water”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 210 · PDF p. 170",
+      "usage": "Account retold in “A detail Anas counted”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 213 · PDF p. 171",
+      "usage": "Account retold in “A habit others could see”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 169–171 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

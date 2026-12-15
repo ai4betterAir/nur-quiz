@@ -1,0 +1,66 @@
+{
+  "id": "shamail_more_breakfast",
+  "title": "What Was in the House That Morning?",
+  "subtitle": "Two exchanges that ʿĀʾishah remembered",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "shamail_more_breakfast",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 182 · PDF pp. 148–149 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "A question about breakfast sometimes had a very short answer. On another day ʿĀʾishah had news of a gift, and the conversation took a different turn.",
+  "sections": [
+    {
+      "heading": "An empty morning table",
+      "certainty": "tradition",
+      "label": "Reported account · Report 182 · PDF p. 148",
+      "paragraphs": [
+        "ʿĀʾishah remembered the Prophet ﷺ coming to her and asking whether there was any breakfast. On mornings when she told him there was none, he would say that he would fast."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The gift in the house",
+      "certainty": "tradition",
+      "label": "Reported account · Report 182 · PDF pp. 148–149",
+      "paragraphs": [
+        "One day ʿĀʾishah spoke about a gift the household had received. The Prophet ﷺ asked what it was. She described ḥays, a dish made in this account from dates mixed with butter and cheese.",
+        "He told her that he had begun the morning fasting. Then he ate some of the dish. ʿĀʾishah gives us the words and actions she remembered on that occasion."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿĀʾishah moves from a familiar exchange to a particular day.",
+    "A gift changed what was available in the house."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 182 · PDF p. 148",
+      "usage": "Account retold in “An empty morning table”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 182 · PDF pp. 148–149",
+      "usage": "Account retold in “The gift in the house”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 148–149 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

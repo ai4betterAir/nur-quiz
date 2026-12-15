@@ -1,0 +1,67 @@
+{
+  "id": "shamail_more_ride",
+  "title": "Why Did the Rider Laugh?",
+  "subtitle": "A question ʿAlī had once asked himself",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "shamail_more_ride",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 233 · PDF pp. 185–186 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "ʿAlī laughed just after asking Allah for forgiveness. The man watching him wanted to know why. On an earlier occasion, ʿAlī had been the one asking that question.",
+  "sections": [
+    {
+      "heading": "A foot in the stirrup",
+      "certainty": "tradition",
+      "label": "Reported account · Report 233 · PDF p. 185",
+      "paragraphs": [
+        "ʿAlī ibn Rabīʿah was there when a riding animal was brought to ʿAlī. As ʿAlī put a foot in the stirrup, he mentioned Allah’s name. Once seated, he recited words from Sūrah al-Zukhruf about Allah making the ride possible and about our return to Him.",
+        "He praised Allah three times and declared Allah’s greatness three times. Then he acknowledged his own wrongdoing and asked Allah for forgiveness."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The question comes round again",
+      "certainty": "tradition",
+      "label": "Reported account · Report 233 · PDF pp. 185–186",
+      "paragraphs": [
+        "Then ʿAlī laughed. When asked why, he remembered watching the Prophet ﷺ do just what he had done. ʿAlī himself had asked the Prophet ﷺ why he laughed.",
+        "The reply was about the person who turns to Allah for forgiveness, knowing that Allah alone forgives sins. The Prophet ﷺ explained that Allah is pleased with such a servant."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The prayer connects an ordinary journey with returning to Allah.",
+    "A question about laughter brought out the meaning of asking for forgiveness."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 233 · PDF p. 185",
+      "usage": "Account retold in “A foot in the stirrup”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 233 · PDF pp. 185–186",
+      "usage": "Account retold in “The question comes round again”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 185–186 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

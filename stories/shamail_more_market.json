@@ -1,0 +1,86 @@
+{
+  "id": "shamail_more_market",
+  "title": "An Encounter in the Market",
+  "subtitle": "How a joke ended with reassurance for Zāhir",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "shamail_more_market",
+  "status": "draft",
+  "editorialNote": "Al-Tirmidhī, The Sublime Beauty of the Prophet · Report 239 · PDF pp. 191–192 (389-page edition). These accounts are paraphrased for study. Report numbers follow this English edition. Independent scholarly review is pending.",
+  "summary": "Zāhir brought gifts from the desert. Before he went back to his family, the Prophet ﷺ would see that he had provisions to take home. Anas also remembered what happened when the two met while Zāhir was selling his goods.",
+  "sections": [
+    {
+      "heading": "A meeting among the goods",
+      "certainty": "tradition",
+      "label": "Reported account · Report 239 · PDF p. 191",
+      "paragraphs": [
+        "Anas described the affection between Zāhir and the Prophet ﷺ. Gifts went one way and provisions went the other. One day, as Zāhir was selling his goods, the Prophet ﷺ came up behind him and embraced him.",
+        "At first Zāhir could not see who it was and asked to be released. Then he turned, recognised the Prophet ﷺ and leaned closer."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What a price could never tell",
+      "certainty": "tradition",
+      "label": "Reported account · Report 239 · PDF pp. 191–192",
+      "paragraphs": [
+        "The Prophet ﷺ playfully asked who would buy Zāhir. Zāhir answered in the language of the market, joking that the Prophet ﷺ would have difficulty finding a buyer for him.",
+        "The report preserves two versions of the reply. Both reassure Zāhir about his worth with Allah. The conversation had started among goods for sale and ended with a very different way of thinking about value."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "After the school fair",
+      "certainty": "editorial",
+      "label": "Original learning example · Report 239 · PDF pp. 191–192",
+      "paragraphs": [
+        "Imagine a student looking at an unsold craft project and saying, “Maybe nobody likes me.” A friend can hear two different concerns in that sentence. One is about a sale. The other is about the student’s own worth."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Zāhir’s reaction changed when he recognised his friend.",
+    "The reply to his joke reassured him of his worth with Allah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 239 · PDF p. 191",
+      "usage": "Account retold in “A meeting among the goods”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 239 · PDF pp. 191–192",
+      "usage": "Account retold in “What a price could never tell”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "locator": "Report 239 · PDF pp. 191–192",
+      "usage": "Basis for the original study activity “After the school fair”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Tirmidhī, The Sublime Beauty of the Prophet",
+      "file": "nur_quizbooks/518423645-The-Sublime-Beauty-of-the-Prophet.pdf",
+      "locator": "PDF pp. 191–192 (389-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
