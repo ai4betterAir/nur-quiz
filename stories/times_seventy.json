@@ -1,0 +1,65 @@
+{
+  "id": "times_seventy",
+  "title": "Seventy at the Meeting",
+  "subtitle": "A prayer in a moment of fear",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "times_seventy",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 50–51 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "Mūsā chose a group from his people for an appointed meeting. When the ground shook, he prayed in words that included himself.",
+  "sections": [
+    {
+      "heading": "A question in the earthquake",
+      "certainty": "quran",
+      "label": "Qur’an 7:155 · PDF pp. 50–51",
+      "paragraphs": [
+        "Seventy men went with Mūsā. A violent shaking seized them. Mūsā asked Allah whether the group would suffer for the actions of the foolish among them. He described what had happened as a trial."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Speaking for the group",
+      "certainty": "quran",
+      "label": "Qur’an 7:155–156 · PDF pp. 50–51",
+      "paragraphs": [
+        "Mūsā addressed Allah as their Protector. He asked for forgiveness and mercy, then asked for good in this life and the next. His prayer repeatedly speaks of what “we” need."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Mūsā distinguishes the group from those who acted foolishly.",
+    "The prayer asks for more than immediate safety."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:155 · PDF pp. 50–51",
+      "usage": "Basis for the section “A question in the earthquake” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:155–156 · PDF pp. 50–51",
+      "usage": "Basis for the section “Speaking for the group” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 50–51 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

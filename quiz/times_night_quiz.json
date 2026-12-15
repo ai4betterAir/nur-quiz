@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What came first in the description of Dāwūd’s night?",
+    "options": [
+      "A journey",
+      "Teaching a class",
+      "A meal for guests",
+      "Sleep"
+    ],
+    "answer": "Sleep",
+    "explanation": "The first half of the night was a period of rest.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_night",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did Dāwūd do during the final sixth of the night in this report?",
+    "options": [
+      "He opened his court",
+      "He set out on a journey",
+      "He began the first period of prayer",
+      "He slept again"
+    ],
+    "answer": "He slept again",
+    "explanation": "After standing in prayer he returned to sleep.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_night",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What usually followed a fasting day in the account of Dāwūd’s fast?",
+    "options": [
+      "A week without fasting",
+      "A day without fasting",
+      "A month of travel",
+      "Two more fasting days"
+    ],
+    "answer": "A day without fasting",
+    "explanation": "The report describes fasting on alternate days.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_night",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which row matches four days of Dāwūd’s pattern starting with a fast?",
+    "options": [
+      "Fast, fast, fast, rest",
+      "Fast, fast, rest, rest",
+      "Fast, rest, rest, fast",
+      "Fast, rest, fast, rest"
+    ],
+    "answer": "Fast, rest, fast, rest",
+    "explanation": "Here rest means a day without fasting. The pattern changes each day.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_night",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which part of the night was longer than either of the other two parts in the report?",
+    "options": [
+      "The second sleep",
+      "All three were equal",
+      "The first sleep",
+      "The period of prayer"
+    ],
+    "answer": "The first sleep",
+    "explanation": "The opening half is longer than the third spent praying or the final sixth spent asleep.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_night",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

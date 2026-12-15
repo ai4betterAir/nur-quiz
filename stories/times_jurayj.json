@@ -1,0 +1,65 @@
+{
+  "id": "times_jurayj",
+  "title": "The Walls Jurayj Asked For",
+  "subtitle": "An accusation, an unexpected witness and an apology",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "times_jurayj",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 145 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "People tore down Jurayj’s place of worship before hearing his side of an accusation. Later they offered to rebuild it in gold. What changed?",
+  "sections": [
+    {
+      "heading": "A surprising witness",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 145",
+      "paragraphs": [
+        "The crowd blamed Jurayj for something he had not done. He asked to see the child at the centre of the accusation. First he prayed. Then he asked the baby who his father was. In the report the child spoke and identified a herdsman."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A simple repair",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 145",
+      "paragraphs": [
+        "The people now asked Jurayj to forgive them. They wanted to replace his place of worship with a building of gold. Jurayj asked for mud, the material used before. They restored the simple building he wanted."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The child’s answer changed what the crowd believed.",
+    "Jurayj chose restoration over a costly replacement."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Report of Abū Hurayrah cited from Aḥmad · PDF p. 145",
+      "usage": "Basis for the section “A surprising witness” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "The crowd’s offer · PDF p. 145",
+      "usage": "Basis for the section “A simple repair” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 145 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

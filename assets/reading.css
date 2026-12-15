@@ -85,8 +85,12 @@
 .reading-shelf .book-feature[href="hearts.html"] { background: linear-gradient(110deg, #292b54, #464d80); }
 .reading-shelf .book-feature[href="miracles.html"] { background: linear-gradient(110deg, #3b401c, #576223); }
 .reading-shelf .book-feature[href="discourses.html"] { background: linear-gradient(110deg, #103856, #126166); }
+.reading-shelf .book-feature[href="messengers.html"] { background: linear-gradient(110deg, #532233, #83364a); }
+@media (min-width: 761px) and (max-width: 1039px) {
+  .reading-shelf .book-feature:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
 @media (min-width: 1040px) {
-  .reading-shelf { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .reading-shelf { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (min-width: 931px) {
   .reading-shelf .book-feature { grid-template-columns: 32px 1fr; padding: 16px; gap: 6px 12px; align-content: stretch; }

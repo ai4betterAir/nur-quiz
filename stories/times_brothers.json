@@ -1,0 +1,65 @@
+{
+  "id": "times_brothers",
+  "title": "Brothers with One Message",
+  "subtitle": "How Ibn Kathīr explains a family comparison",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "times_brothers",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 121, 157 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A report uses a family relationship to explain what the prophets share. Later in the volume Ibn Kathīr returns to the comparison.",
+  "sections": [
+    {
+      "heading": "A family image",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 121, 157",
+      "paragraphs": [
+        "The Prophet Muḥammad ﷺ compares the prophets to brothers who share a father and have different mothers. He describes their religion as one. He also explains his closeness to ʿĪsā by saying that no prophet came between them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the image conveys",
+      "certainty": "commentary",
+      "label": "Commentary · PDF pp. 121, 157",
+      "paragraphs": [
+        "Ibn Kathīr identifies the common foundation as affirming Allah’s oneness. He explains that particular rules given to different communities could vary. His explanation allows for shared faith alongside differences in practice."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The report uses a family comparison to describe unity.",
+    "Ibn Kathīr distinguishes the common foundation from individual rules."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Report of Abū Hurayrah concerning ʿĪsā · PDF pp. 121, 157",
+      "usage": "Basis for the section “A family image” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "The common religion of the prophets · PDF pp. 121, 157",
+      "usage": "Basis for the section “What the image conveys” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 121, 157 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

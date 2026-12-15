@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which script did the editors of Life and Times say they followed for Qur’anic passages?",
+    "options": [
+      "A local trade script",
+      "A Latin transliteration",
+      "A personal shorthand",
+      "The Uthmani script"
+    ],
+    "answer": "The Uthmani script",
+    "explanation": "They refer to the Uthmani script of the Madinah printing.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_editors",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What do the editors say they placed in parentheses beside poetic lines?",
+    "options": [
+      "The age of the reciter",
+      "The metre of the poem",
+      "The price of the manuscript",
+      "The year the reader was born"
+    ],
+    "answer": "The metre of the poem",
+    "explanation": "A metre describes the rhythm of verse.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_editors",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the editors consult to explain uncommon expressions in reports?",
+    "options": [
+      "Maps and travel diaries",
+      "Dictionaries and specialist language works",
+      "Tables of lunar months",
+      "Lists of rulers alone"
+    ],
+    "answer": "Dictionaries and specialist language works",
+    "explanation": "The revision plan describes reference works devoted to difficult words.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_editors",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who is the subject of the short biography mentioned in the revision plan?",
+    "options": [
+      "The first narrator in every report",
+      "The last poet in the book",
+      "Ibn Kathīr",
+      "The manager of the printing press"
+    ],
+    "answer": "Ibn Kathīr",
+    "explanation": "The team prepared an introduction to the author of the work.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_editors",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A pupil can pronounce a line of poetry but wants to understand its rhythm. Which aid is most relevant?",
+    "options": [
+      "The author’s biography",
+      "A definition of one word",
+      "A map of the poet’s town",
+      "The name of the metre"
+    ],
+    "answer": "The name of the metre",
+    "explanation": "The metre identifies a repeating pattern in the verse. The other aids answer different questions.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_editors",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

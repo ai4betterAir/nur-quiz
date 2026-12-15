@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Who brought gifts to the boy in Ṣuhayb’s account?",
+    "options": [
+      "A courtier",
+      "A ship owner",
+      "A shepherd",
+      "A gardener"
+    ],
+    "answer": "A courtier",
+    "explanation": "The visitor served at the king’s court.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_gifts",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the visitor want in exchange for the gifts?",
+    "options": [
+      "A place in the palace",
+      "The return of his sight",
+      "A journey home",
+      "A larger household"
+    ],
+    "answer": "The return of his sight",
+    "explanation": "He hoped the boy could restore his sight.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_gifts",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What prompted the king’s question when the courtier returned?",
+    "options": [
+      "The boy had taken the king’s seat",
+      "The man could see again",
+      "The court had moved to another city",
+      "The man had brought a new crown"
+    ],
+    "answer": "The man could see again",
+    "explanation": "The king noticed the change in the man’s sight.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_gifts",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Whom did the courtier mean when he spoke about his Lord to the king?",
+    "options": [
+      "The king alone",
+      "The boy at the roadside",
+      "Allah, Lord of them both",
+      "An official from another court"
+    ],
+    "answer": "Allah, Lord of them both",
+    "explanation": "He clarified that he meant the Lord of both himself and the king.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_gifts",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How did the courtier’s final answer reflect what the boy taught him?",
+    "options": [
+      "He claimed to have earned it by royal service",
+      "He credited the king’s position",
+      "He credited Allah with the healing",
+      "He credited the value of the gifts"
+    ],
+    "answer": "He credited Allah with the healing",
+    "explanation": "The boy directed attention away from personal power and the courtier carried that lesson with him.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_gifts",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

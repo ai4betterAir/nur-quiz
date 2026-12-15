@@ -1,0 +1,65 @@
+{
+  "id": "times_tubba",
+  "title": "The Advice Tubbaʿ Heard",
+  "subtitle": "A ruler of Yemen changes his plans",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "times_tubba",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 163 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "In a historical account attributed to Ibn Isḥāq, two scholars approached a ruler determined to harm Madinah. They asked him to reconsider.",
+  "sections": [
+    {
+      "heading": "A warning and a question",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 163",
+      "paragraphs": [
+        "Tubbaʿ was a ruler of Yemen. Two Jewish scholars from Banū Qurayẓah warned him against destroying Madinah. The ruler asked them to explain why they thought his plan would fail."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A city of refuge",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 163",
+      "paragraphs": [
+        "According to the account, they described the city as a future refuge for a prophet who would leave Makkah. Tubbaʿ was impressed by their knowledge and abandoned his plan. The chapter relates the exchange through a historian’s account."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A question gave the advisers room to explain their warning.",
+    "The account links Madinah with refuge for a future prophet."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Ibn Isḥāq’s account of Tubbaʿ · PDF p. 163",
+      "usage": "Basis for the section “A warning and a question” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "The scholars’ explanation in the same account · PDF p. 163",
+      "usage": "Basis for the section “A city of refuge” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 163 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

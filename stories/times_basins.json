@@ -1,0 +1,65 @@
+{
+  "id": "times_basins",
+  "title": "Water Before Zamzam Was Found Again",
+  "subtitle": "How a city provided for its visitors",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "times_basins",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 175 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "The story of pilgrims needing water begins long before the closing chapter on Zamzam. How did people welcome visitors when the location of the well had been forgotten?",
+  "sections": [
+    {
+      "heading": "Water and food",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 175",
+      "paragraphs": [
+        "The chapter describes water basins under Quṣayy’s care. The location of Zamzam was then unknown. Ibn Isḥāq relates that Quṣayy reminded Quraysh that the pilgrims were guests. Each year people contributed from their wealth to provide food during the days at Minā."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Whose present day?",
+      "certainty": "commentary",
+      "label": "Commentary · PDF p. 175",
+      "paragraphs": [
+        "Ibn Isḥāq describes an arrangement that continued into his own time. Ibn Kathīr then says that it ended after Ibn Isḥāq’s lifetime. He describes a later arrangement in which people from the public treasury carried food and drink to pilgrims."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The basins helped serve pilgrims while Zamzam’s location was unknown.",
+    "A writer’s phrase about the present refers to the time when that writer lived."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Quṣayy and the pilgrims · PDF p. 175",
+      "usage": "Basis for the section “Water and food” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Ibn Kathīr’s comment on Ibn Isḥāq’s account · PDF p. 175",
+      "usage": "Basis for the section “Whose present day?” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 175 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

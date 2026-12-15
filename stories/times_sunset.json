@@ -1,0 +1,65 @@
+{
+  "id": "times_sunset",
+  "title": "Sunset at the Water’s Edge",
+  "subtitle": "What Dhul-Qarnayn saw from the shore",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "times_sunset",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 125 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "Watching the sun sink towards the sea, you might say that it dipped into the water. Ibn Kathīr uses that familiar sight to explain a traveller’s words.",
+  "sections": [
+    {
+      "heading": "The western journey",
+      "certainty": "quran",
+      "label": "Qur’an 18:86 · PDF p. 125",
+      "paragraphs": [
+        "As Dhul-Qarnayn travelled west, he reached a place where he saw the sun setting. The description connects the setting sun with a spring. The verse presents the scene through what the traveller found there."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A view from the coast",
+      "certainty": "commentary",
+      "label": "Commentary · PDF p. 125",
+      "paragraphs": [
+        "Ibn Kathīr asks the reader to picture someone standing on a coast. From that position the sun appears to enter the sea. He draws attention to the words describing what the traveller found and explains them as an account of how the scene looked."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The journey provides the observer’s point of view.",
+    "The commentator uses a familiar sight to explain the wording."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:86 · PDF p. 125",
+      "usage": "Basis for the section “The western journey” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "On the wording of 18:86 · PDF p. 125",
+      "usage": "Basis for the section “A view from the coast” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 125 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

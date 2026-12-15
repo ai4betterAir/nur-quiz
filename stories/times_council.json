@@ -1,0 +1,65 @@
+{
+  "id": "times_council",
+  "title": "The Door Opposite the Mosque",
+  "subtitle": "How Makkah’s meeting house was used",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "times_council",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 174 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "In the account of Quṣayy ibn Kilāb, a doorway facing the Sacred Mosque led to a building where tribal leaders met to settle disagreements.",
+  "sections": [
+    {
+      "heading": "A shared meeting place",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 174",
+      "paragraphs": [
+        "Quṣayy gathered members of Quraysh in Makkah and allocated areas for their homes. The chapter describes a meeting house he built called Dār al-Nadwah. Its door stood opposite the Sacred Mosque."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "When a problem arose",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 174",
+      "paragraphs": [
+        "Leaders of the tribes would gather there to discuss disputes and settle them. The building also had a place in family life. The account mentions marriage contracts among the formal agreements made there."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Dār al-Nadwah was a meeting house in Makkah.",
+    "The chapter gives examples of both public and family business."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "The account of Quṣayy ibn Kilāb · PDF p. 174",
+      "usage": "Basis for the section “A shared meeting place” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "The business of Dār al-Nadwah · PDF p. 174",
+      "usage": "Basis for the section “When a problem arose” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 174 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

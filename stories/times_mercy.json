@@ -1,0 +1,65 @@
+{
+  "id": "times_mercy",
+  "title": "A Prayer and Its Answer",
+  "subtitle": "Following the change of speaker in Sūrah al-Aʿrāf",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "times_mercy",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 50 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "To follow this conversation, notice where Mūsā’s prayer ends and the reply begins. The subject moves from one gathering to the way people live.",
+  "sections": [
+    {
+      "heading": "Mercy and conduct",
+      "certainty": "quran",
+      "label": "Qur’an 7:156 · PDF p. 50",
+      "paragraphs": [
+        "The reply describes Allah’s mercy as embracing everything. It then speaks of people who are mindful of Allah, give zakāh and believe in His signs. A practical duty appears alongside belief."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Following the light",
+      "certainty": "quran",
+      "label": "Qur’an 7:157 · PDF p. 50",
+      "paragraphs": [
+        "The next verse describes a messenger who calls people to what is right and forbids wrongdoing. It speaks of easing burdens. Those who believe in him, honour him, support him and follow the light sent with him are described as successful."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The reply links faith to an act of giving.",
+    "The next verse describes several ways to respond to a messenger."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:156 · PDF p. 50",
+      "usage": "Basis for the section “Mercy and conduct” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:157 · PDF p. 50",
+      "usage": "Basis for the section “Following the light” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 50 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

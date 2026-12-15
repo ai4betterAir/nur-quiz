@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Where was the thirsty dog in Abū Hurayrah’s report?",
+    "options": [
+      "Beside a well",
+      "Inside a shop",
+      "Up a tree",
+      "On a boat"
+    ],
+    "answer": "Beside a well",
+    "explanation": "The dog was circling a well.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_animals",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the woman use to give the dog water?",
+    "options": [
+      "A wooden spoon",
+      "A shoe",
+      "A leaf",
+      "A clay jar"
+    ],
+    "answer": "A shoe",
+    "explanation": "She turned something she was wearing into a way to carry water.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_animals",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why could the cat in Ibn ʿUmar’s report not find its own food?",
+    "options": [
+      "The woman kept it confined",
+      "The cat was asleep",
+      "The food was across a river",
+      "The cat had gone far away"
+    ],
+    "answer": "The woman kept it confined",
+    "explanation": "The person keeping the cat prevented it from going out to feed.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_animals",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two needs did the person keeping the cat neglect?",
+    "options": [
+      "A basket and a name",
+      "A collar and a bell",
+      "Food and water",
+      "A cushion and a toy"
+    ],
+    "answer": "Food and water",
+    "explanation": "The report expressly mentions the absence of food and drink.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_animals",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What links the dog beside the well and the confined cat?",
+    "options": [
+      "Both had already been given food",
+      "Both depended on someone responding to a need",
+      "Both were lost in a desert",
+      "Both were kept by the same owner"
+    ],
+    "answer": "Both depended on someone responding to a need",
+    "explanation": "The woman at the well helped an animal reach water. The person keeping the cat failed to provide for it.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_animals",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

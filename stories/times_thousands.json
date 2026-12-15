@@ -1,0 +1,65 @@
+{
+  "id": "times_thousands",
+  "title": "Why Did Thousands Leave Home?",
+  "subtitle": "Reading a brief verse alongside a longer account",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "times_thousands",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 68–69 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A crowd leaves home together. One verse tells us what they feared. The accounts printed beside it go further, so the reader needs to keep track of who says what.",
+  "sections": [
+    {
+      "heading": "A large crowd",
+      "certainty": "quran",
+      "label": "Qur’an 2:243 · PDF pp. 68–69",
+      "paragraphs": [
+        "The Qur’an describes thousands leaving their homes for fear of death. Allah caused them to die and restored them to life. The verse closes with a reminder of Allah’s generosity and how often people fail to give thanks."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A more detailed account",
+      "certainty": "commentary",
+      "label": "Commentary · PDF pp. 68–69",
+      "paragraphs": [
+        "In this chapter Ibn Kathīr includes reports that describe an outbreak of disease. One gives the town a name. A reader can learn how earlier writers pictured the scene while remembering that the verse itself mentions neither the disease nor the town by name."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The verse gives a reason for leaving and an outcome.",
+    "Details in a commentary need their own attribution."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:243 · PDF pp. 68–69",
+      "usage": "Basis for the section “A large crowd” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Reports collected under Ḥizqīl · PDF pp. 68–69",
+      "usage": "Basis for the section “A more detailed account” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 68–69 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

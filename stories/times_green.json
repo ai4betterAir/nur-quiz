@@ -1,0 +1,65 @@
+{
+  "id": "times_green",
+  "title": "Where the Ground Turned Green",
+  "subtitle": "A name, a report and a verse",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "times_green",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 65 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "How did al-Khiḍr become known by that name? Ibn Kathīr places a short account of bare ground near a verse about the gifts Allah gave His servant.",
+  "sections": [
+    {
+      "heading": "A change of colour",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 65",
+      "paragraphs": [
+        "The report describes al-Khiḍr sitting on a patch of pale, barren ground. Green plants appeared there. The narrator connects that striking change with the name by which al-Khiḍr was known."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the travellers found",
+      "certainty": "quran",
+      "label": "Qur’an 18:65 · PDF p. 65",
+      "paragraphs": [
+        "When Mūsā and his companion find the servant of Allah, the verse describes mercy granted to him and knowledge taught to him by Allah. These are the gifts the verse singles out at the meeting."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The report explains the name through the colour of the ground.",
+    "The verse describes the servant through mercy and knowledge."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Al-Bukhārī, report of Abū Hurayrah · PDF p. 65",
+      "usage": "Basis for the section “A change of colour” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:65 · PDF p. 65",
+      "usage": "Basis for the section “What the travellers found” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 65 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "times_gifts",
+  "title": "An Offer from the King’s Court",
+  "subtitle": "A boy explains where healing comes from",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "times_gifts",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 142–143 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A man from a royal court came to a boy carrying gifts. The conversation that followed changed how the man answered a question from his king.",
+  "sections": [
+    {
+      "heading": "A condition attached to the gifts",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 142–143",
+      "paragraphs": [
+        "In the account related by Ṣuhayb, a courtier who had lost his sight heard about a boy who had helped people. He offered the boy gifts on condition that his sight was restored. The boy explained that healing came from Allah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Back in his usual seat",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 142–143",
+      "paragraphs": [
+        "The courtier believed and prayed to Allah. The account describes his sight returning. When he sat again in his usual place, the king wanted to know who had restored it. The courtier explained that he meant Allah, Lord of both himself and the king."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The boy refused to claim the power of healing as his own.",
+    "The courtier carried that understanding back into the royal court."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Report of Ṣuhayb on the boy and the king · PDF pp. 142–143",
+      "usage": "Basis for the section “A condition attached to the gifts” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "The courtier’s return · PDF pp. 142–143",
+      "usage": "Basis for the section “Back in his usual seat” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 142–143 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

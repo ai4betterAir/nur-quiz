@@ -1,0 +1,65 @@
+{
+  "id": "times_guest",
+  "title": "As Welcome as the First Guest",
+  "subtitle": "Reading a poem about hospitality",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "times_guest",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 178 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "The poet Ḥātim al-Ṭāʾī asks his listener to take someone else’s word for his hospitality. The person he chooses is a guest who came in from the cold.",
+  "sections": [
+    {
+      "heading": "Ask the visitor",
+      "certainty": "reported",
+      "label": "Poetry · PDF p. 178",
+      "paragraphs": [
+        "In the poem, Ḥātim points to a cold visitor near the fire and food. He asks the listener to find out whether he smiled as warmly as if this person were his first guest. He also mentions giving without scolding the visitor."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The last chair",
+      "certainty": "editorial",
+      "label": "New example for learners · PDF p. 178",
+      "paragraphs": [
+        "At a long community lunch, only one chair is left. A child arrives after everyone else. Safa moves her bag, makes room beside her and offers the child a plate without asking why he is late."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The guest’s experience is evidence of how a welcome felt.",
+    "A kind manner can make an ordinary seat feel like an invitation."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Lines attributed to Ḥātim al-Ṭāʾī · PDF p. 178",
+      "usage": "Basis for the section “Ask the visitor” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "editorial",
+      "title": "NoorVerse classroom example",
+      "locator": "The last chair",
+      "usage": "An original illustration of the reasoning discussed on PDF p. 178."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 178 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

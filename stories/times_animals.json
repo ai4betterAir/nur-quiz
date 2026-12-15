@@ -1,0 +1,65 @@
+{
+  "id": "times_animals",
+  "title": "A Shoe, a Well and a Closed Door",
+  "subtitle": "Two reports about caring for animals",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "times_animals",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 149 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A dog was close to water but could not drink. A cat was close to a person but could not find its own food. The book places these short reports side by side.",
+  "sections": [
+    {
+      "heading": "A dog beside a well",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 149",
+      "paragraphs": [
+        "A woman saw a dog circling a well, desperately thirsty. She took off a shoe and used it to give the dog water. The report tells us that Allah forgave her for this act of kindness."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A cat kept inside",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 149",
+      "paragraphs": [
+        "In the next report a woman kept a cat confined. She gave it neither food nor water and did not release it to find food. The account holds her responsible for the neglect."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Kindness can begin with noticing what an animal cannot reach.",
+    "Keeping an animal in our care brings responsibility for its needs."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Al-Bukhārī, report of Abū Hurayrah · PDF p. 149",
+      "usage": "Basis for the section “A dog beside a well” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Al-Bukhārī, report of Ibn ʿUmar · PDF p. 149",
+      "usage": "Basis for the section “A cat kept inside” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 149 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

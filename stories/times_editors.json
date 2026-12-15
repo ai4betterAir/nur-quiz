@@ -1,0 +1,65 @@
+{
+  "id": "times_editors",
+  "title": "A Clue Beside a Poem",
+  "subtitle": "The small details the editors added for readers",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "times_editors",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 8 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A reader looking for a story may be surprised to see a note about rhythm beside a poem. The editors explain why different parts of the book have different reading aids.",
+  "sections": [
+    {
+      "heading": "Reading aloud",
+      "certainty": "editorial",
+      "label": "Editorial preface · PDF p. 8",
+      "paragraphs": [
+        "For the Qur’anic passages the team describes following the Uthmani script used in the Madinah printing. They also added vowel marks to many reports and to poetry where possible. Beside a poem they put its metre, the pattern of its rhythm, in parentheses."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Looking up a word",
+      "certainty": "editorial",
+      "label": "Editorial preface · PDF p. 8",
+      "paragraphs": [
+        "When the team came across a difficult word, they consulted dictionaries and books explaining unusual language in narrations. They also prepared a short biography for readers who wanted to know about Ibn Kathīr himself."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Vowel marks help with reading and a metre describes a poem’s rhythm.",
+    "Knowing which reference to consult depends on the question a reader has."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "The revision plan, points 8–10 · PDF p. 8",
+      "usage": "Basis for the section “Reading aloud” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "The revision plan, points 11–12 · PDF p. 8",
+      "usage": "Basis for the section “Looking up a word” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 8 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

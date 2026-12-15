@@ -1,0 +1,65 @@
+{
+  "id": "times_elephant",
+  "title": "The Elephant in a Poem",
+  "subtitle": "Two ways of remembering an event",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "times_elephant",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 167 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "After the account of the elephant, the book preserves a poem and an explanation. Each draws attention to a different part of the story.",
+  "sections": [
+    {
+      "heading": "An animal that stops",
+      "certainty": "reported",
+      "label": "Poetry · PDF p. 167",
+      "paragraphs": [
+        "The poem moves from the regular passing of night and day to the surprising sight of an elephant that stops. The poet compares it to a camel held back by reins and to a fallen rock. One image suggests restraint, the other stillness."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What was protected",
+      "certainty": "commentary",
+      "label": "Commentary · PDF p. 167",
+      "paragraphs": [
+        "Ibn Kathīr directs attention to the Kaʿbah. He connects the protection of the Sacred House with the later mission of Muḥammad ﷺ and with its role as the qiblah, the direction faced in prayer. He cautions against treating the event as approval of every practice of Quraysh."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The poet makes the halt vivid through comparisons.",
+    "The commentary explains the importance of the Sacred House."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Poem attributed to Umayyah ibn Abī al-Ṣalt · PDF p. 167",
+      "usage": "Basis for the section “An animal that stops” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Ibn Kathīr on the Sacred House · PDF p. 167",
+      "usage": "Basis for the section “What was protected” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 167 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "times_shore",
+  "title": "A Sign for Those Who Followed",
+  "subtitle": "What the text says about Pharaoh’s end",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "times_shore",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 38–39 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A ruler who had seemed unstoppable was gone. The Qur’anic account asks its readers to think about the timing of his words and what others could learn from his end.",
+  "sections": [
+    {
+      "heading": "A declaration at the last moment",
+      "certainty": "quran",
+      "label": "Qur’an 10:90–91 · PDF pp. 38–39",
+      "paragraphs": [
+        "Pharaoh declared belief as the water overtook him. The reply drew attention to how late this declaration came and recalled his earlier defiance and wrongdoing."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An audience beyond the shore",
+      "certainty": "quran",
+      "label": "Qur’an 10:92 · PDF pp. 38–39",
+      "paragraphs": [
+        "The passage says that Pharaoh’s body would be preserved as a sign for people who came after him. It ends by observing how easily people can overlook signs. The verse gives no modern location for the body."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The account contrasts Pharaoh’s final words with his previous conduct.",
+    "The verse explains the purpose of the sign without naming a museum or an exhibit."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "10:90–91 · PDF pp. 38–39",
+      "usage": "Basis for the section “A declaration at the last moment” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "10:92 · PDF pp. 38–39",
+      "usage": "Basis for the section “An audience beyond the shore” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 38–39 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

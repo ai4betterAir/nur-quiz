@@ -4,10 +4,15 @@ const node=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.class
 const storyId=new URLSearchParams(location.search).get("id")||"year_of_elephant";
 function sourceLine(source){const wrap=node("article","story-source"),title=node("h3"),kind=node("span","source-kind",source.kind),name=source.url?node("a","",source.title):node("span","",source.title);if(source.url){name.href=source.url;name.target="_blank";name.rel="noopener noreferrer"}title.append(kind,name);wrap.append(title,node("small","",source.locator),node("p","",source.usage));if(source.file)wrap.append(node("small","","Source file · "+source.file.split("/").pop()));return wrap}
 function readingNav(story, quiz, back, kicker) {
-  const book = READING_BOOKS.find(item => item.chapters.some(chapter => chapter.lessons.includes(story.id)));
+  const params = new URLSearchParams(location.search);
+  const booksFor = id => READING_BOOKS.filter(item => item.chapters.some(chapter => chapter.lessons.includes(id)));
+  const candidates = booksFor(story.id);
+  const book = candidates.find(item => item.id === params.get("book")) || candidates[0];
   if (!book) return null;
   const newOnly = book.newPrefix && story.id.startsWith(book.newPrefix) &&
-    new URLSearchParams(location.search).get("view") === "new";
+    params.get("view") === "new";
+  const context = id => booksFor(id)[0] === book ? "" : "&book=" + encodeURIComponent(book.id);
+  quiz.href += context(story.id);
   const ids = book.chapters.flatMap(chapter => chapter.lessons)
     .filter(id => !newOnly || id.startsWith(book.newPrefix));
   if (newOnly) quiz.href += "&view=new";
@@ -22,7 +27,7 @@ function readingNav(story, quiz, back, kicker) {
     const entry = STORIES.find(item => item.id === id);
     if (!entry) return;
     const link = node("a", "reading-" + direction);
-    link.href = "story.html?id=" + entry.id + (newOnly ? "&view=new" : "");
+    link.href = "story.html?id=" + entry.id + context(entry.id) + (newOnly ? "&view=new" : "");
     link.rel = direction;
     link.append(node("small", "", label), node("strong", "", entry.title));
     nav.append(link);

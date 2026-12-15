@@ -1,0 +1,65 @@
+{
+  "id": "times_wind",
+  "title": "What Sulaymān Asked For First",
+  "subtitle": "A prayer before a remarkable gift",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "times_wind",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 81 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "The wind is the part many readers remember. Reading the lines before it reveals what Sulaymān asked of Allah first.",
+  "sections": [
+    {
+      "heading": "A return and a request",
+      "certainty": "quran",
+      "label": "Qur’an 38:34–35 · PDF p. 81",
+      "paragraphs": [
+        "After a trial, Sulaymān turned to Allah. His prayer began with a request for forgiveness. He then asked for a kingdom unlike any that would belong to someone after him. He addressed Allah as the Bestower."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A gentle wind",
+      "certainty": "quran",
+      "label": "Qur’an 38:36–40 · PDF p. 81",
+      "paragraphs": [
+        "The passage describes the wind moving gently at Sulaymān’s direction. Builders and divers are also mentioned among those placed at his service. The verses call what he received a gift and close by describing his nearness to Allah and good return."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Sulaymān’s first request was for forgiveness.",
+    "The passage describes authority as something given to him."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "38:34–35 · PDF p. 81",
+      "usage": "Basis for the section “A return and a request” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "38:36–40 · PDF p. 81",
+      "usage": "Basis for the section “A gentle wind” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 81 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

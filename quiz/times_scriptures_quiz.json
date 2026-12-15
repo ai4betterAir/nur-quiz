@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Which scripture comes directly before the Injīl in the sequence of four revelations discussed in Life and Times?",
+    "options": [
+      "The Tawrāh",
+      "The Zabūr",
+      "The scrolls of Ibrāhīm",
+      "The Qur’an"
+    ],
+    "answer": "The Zabūr",
+    "explanation": "The reported sequence places the Zabūr second and the Injīl third.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_scriptures",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the title al-Furqān mean in the timeline of revelation?",
+    "options": [
+      "The Psalms",
+      "The Scrolls",
+      "The Criterion",
+      "The Covenant"
+    ],
+    "answer": "The Criterion",
+    "explanation": "The edition explains the title as the Criterion and applies it to the Qur’an.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_scriptures",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which month is named in the words of 2:185 cited in the timeline discussion?",
+    "options": [
+      "Ramadan",
+      "Muḥarram",
+      "Rajab",
+      "Shawwāl"
+    ],
+    "answer": "Ramadan",
+    "explanation": "The cited verse connects the Qur’an’s revelation with Ramadan.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_scriptures",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What is the most precise timing given by the cited words of 2:185 alone?",
+    "options": [
+      "Four separate nights",
+      "A year for each scripture",
+      "A month",
+      "A particular hour"
+    ],
+    "answer": "A month",
+    "explanation": "The quotation specifies Ramadan without supplying a night for each scripture.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_scriptures",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A poster labels all four proposed nights as dates given in 2:185. How should the attribution change?",
+    "options": [
+      "Remove the distinction between report and verse",
+      "Call each date a separate Qur’anic verse",
+      "Credit all four dates to the verse alone",
+      "Credit the detailed dates to the chronology report"
+    ],
+    "answer": "Credit the detailed dates to the chronology report",
+    "explanation": "The report supplies the detailed dating. The verse cited here establishes a more limited point.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_scriptures",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

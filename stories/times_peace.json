@@ -1,0 +1,65 @@
+{
+  "id": "times_peace",
+  "title": "Three Days, Two Voices",
+  "subtitle": "A comparison inside Sūrah Maryam",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "times_peace",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 93, 99 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "Two passages in the same sūrah describe peace at the same three moments of life. Listening to the pronouns tells us whose voice we are hearing.",
+  "sections": [
+    {
+      "heading": "Peace upon him",
+      "certainty": "quran",
+      "label": "Qur’an 19:15 · PDF pp. 93, 99",
+      "paragraphs": [
+        "After describing Yaḥyā, the passage speaks of peace upon him on the day of his birth, the day of his death and the day he is raised to life. Ibn Kathīr draws attention to how difficult these great changes are for human beings."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Peace upon me",
+      "certainty": "quran",
+      "label": "Qur’an 19:33 · PDF pp. 93, 99",
+      "paragraphs": [
+        "Later in the sūrah, ʿĪsā speaks as a child. He refers to peace upon himself at birth, death and being raised alive. He uses the first person to describe the same three moments."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Both passages look beyond death to resurrection.",
+    "The passage about Yaḥyā speaks of him, while ʿĪsā speaks for himself."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:15 · PDF pp. 93, 99",
+      "usage": "Basis for the section “Peace upon him” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:33 · PDF pp. 93, 99",
+      "usage": "Basis for the section “Peace upon me” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 93, 99 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

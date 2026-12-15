@@ -1,0 +1,65 @@
+{
+  "id": "times_dust",
+  "title": "Why Mention Ādam Here?",
+  "subtitle": "How one account helps explain another",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "times_dust",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 97, 103 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "A passage about ʿĪsā turns to the creation of Ādam. The connection becomes clearer when we remember the news the angels brought Maryam.",
+  "sections": [
+    {
+      "heading": "An unexpected birth",
+      "certainty": "commentary",
+      "label": "Commentary · PDF pp. 97, 103",
+      "paragraphs": [
+        "Ibn Kathīr explains that the angels brought Maryam news of a son who would be born without a father. The surprising part of the news raises a question about how Allah brings life into being."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A comparison with Ādam",
+      "certainty": "quran",
+      "label": "Qur’an 3:59 · PDF pp. 97, 103",
+      "paragraphs": [
+        "The passage compares ʿĪsā’s case before Allah to Ādam’s. It describes the creation of Ādam from dust by Allah’s command. The two accounts have different details, yet both direct attention to the power of the Creator."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The opening question concerns the birth of ʿĪsā.",
+    "The reference to dust in the comparison describes Ādam."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "On Qur’an 3:42–51 · PDF pp. 97, 103",
+      "usage": "Basis for the section “An unexpected birth” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "3:59 · PDF pp. 97, 103",
+      "usage": "Basis for the section “A comparison with Ādam” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 97, 103 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

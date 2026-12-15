@@ -1,0 +1,65 @@
+{
+  "id": "times_chest",
+  "title": "A Sign of Ṭālūt’s Kingship",
+  "subtitle": "The chest and what it carried",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "times_chest",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 71 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "After hearing that Ṭālūt was to be their king, the people were told to expect a sign. It would connect them with two messengers from their past.",
+  "sections": [
+    {
+      "heading": "The promised arrival",
+      "certainty": "quran",
+      "label": "Qur’an 2:247–248 · PDF p. 71",
+      "paragraphs": [
+        "Their prophet told them that a chest, called the tābūt, would come to them. Its arrival would be a sign of Ṭālūt’s kingship. The verse describes angels carrying it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A link with the past",
+      "certainty": "quran",
+      "label": "Qur’an 2:248 · PDF p. 71",
+      "paragraphs": [
+        "The chest came with sakīnah, reassurance from their Lord, and something left by the families of Mūsā and Hārūn. The verse tells us whom the contents were connected with while leaving the individual objects unnamed."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The chest was a sign of an appointment.",
+    "The passage joins reassurance with a link to two earlier families."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:247–248 · PDF p. 71",
+      "usage": "Basis for the section “The promised arrival” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:248 · PDF p. 71",
+      "usage": "Basis for the section “A link with the past” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 71 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

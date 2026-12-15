@@ -2,7 +2,7 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **2,024 questions**, including 1,838 linked to 339 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. The next three each added 180 and the eighth added 160. That makes 1,567 additions in 307 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 2,154 active questions across the site.
+Islamic Studies now has **2,204 questions**, including 2,018 linked to 375 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160 and Book 9 added 180. That makes 1,747 additions in 343 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 2,334 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -20,6 +20,8 @@ Islamic Studies now has **2,024 questions**, including 1,838 linked to 339 stori
 
 [Read the new Discourses lessons](https://ai4betterair.github.io/nur-quiz/discourses.html?view=new#contents) · [Review all eight talks and their source pages](discourses-plan.md)
 
+[Read the new Life and Times lessons](https://ai4betterair.github.io/nur-quiz/messengers.html?view=new#contents) · [Review 83 lessons and source pages](messengers-plan.md)
+
 ## Coverage by book
 
 The archive has 11 Islamic PDFs covering 10 works. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
@@ -27,7 +29,7 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
 | Early Days | 32 | 157 | The collection combines 25 original lessons (203 questions), four earlier additions (17) and 28 new lessons (140). The separate 63-question bank still needs passage mapping. [Review the inventory](early-days-plan.md). |
-| Life and Times of the Messengers (A4) | 41 | 205 | Selected gaps include the gathering in 7:155–157, further accounts of Yūshaʿ and Banū Isrāʾīl, Juraij, additional historical reports and the chapters on Arabia before the re-excavation of Zamzam. |
+| Life and Times of the Messengers (A4) | 77 | 385 | The book page combines six original quizzes (60 questions), 41 earlier additions (205) and 36 new lessons (180), giving 83 lessons and 445 questions. Further study could cover other historical reports and poems. [Source inventory](messengers-plan.md). |
 | The Life of the Prophet Muḥammad, volume II | 38 | 189 | Two earlier quizzes and 36 new readings from Abyssinia to the close of 2 AH. Further selections could cover the poems and individual biographies. [Source inventory](seerah-plan.md). |
 | Discourses on Islamic Way of Life, volume I | 35 | 172 | All eight talks are represented, with four new readings per talk and three earlier quizzes. The lessons select examples and leave detailed legal arguments for further study. [Source inventory](discourses-plan.md). |
 | Winning Hearts & Souls | 38 | 189 | Two earlier lessons and 36 new readings from the preface and letters to the closing accounts. Further selections could cover other visiting groups and parallel pilgrimage reports. [Source inventory](hearts-plan.md). |
@@ -36,7 +38,7 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | The Sublime Beauty of the Prophet | 34 | 168 | Includes two earlier quizzes with eight questions. Selected accounts cover 53 of 56 chapters plus the introductory biography and two appendices. Chapters 14–16 are excluded. [Review the source list](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 1 | 4 | Regional geography, historical cities and timelines. Check the scanned map labels and dates against the accompanying text. |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **307** | **1,567** | |
+| **Total** | **343** | **1,747** | |
 
 The two *Miracles & Merits* files have different page layouts. All 38 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. Selected Atlas pages were checked. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -44,15 +46,15 @@ The two *Miracles & Merits* files have different page layouts. All 38 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 113 | 126 |
-| Hadith | 5 | 299 | 304 |
+| Qur’an | 13 | 158 | 171 |
+| Hadith | 5 | 324 | 329 |
 | Seerah | 28 | 418 | 446 |
 | Fiqh (Islamic Rulings) | 5 | 39 | 44 |
-| Islamic History | 21 | 28 | 49 |
-| Prophets in Islam | 375 | 291 | 666 |
-| Worship (Ibadah) | 5 | 87 | 92 |
-| Islamic Manners and Character | 5 | 292 | 297 |
-| **Islamic Studies** | **457** | **1,567** | **2,024** |
+| Islamic History | 21 | 68 | 89 |
+| Prophets in Islam | 375 | 336 | 711 |
+| Worship (Ibadah) | 5 | 92 | 97 |
+| Islamic Manners and Character | 5 | 312 | 317 |
+| **Islamic Studies** | **457** | **1,747** | **2,204** |
 
 ## Review still needed
 
@@ -3785,3 +3787,435 @@ Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · PDF p
 3. What belief does Usmani question in the second version of the Eid greeting?
 4. What feature stays the same in both versions of the greeting after Eid?
 5. Why would a photograph alone be insufficient to classify the Eid greeting in Usmani’s comparison?
+
+### 308. [A Clue Beside a Poem](https://ai4betterair.github.io/nur-quiz/story.html?id=times_editors)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 8 (190-page edition)
+
+[Answers and explanations](../quiz/times_editors_quiz.json)
+
+1. Which script did the editors of Life and Times say they followed for Qur’anic passages?
+2. What do the editors say they placed in parentheses beside poetic lines?
+3. What did the editors consult to explain uncommon expressions in reports?
+4. Who is the subject of the short biography mentioned in the revision plan?
+5. A pupil can pronounce a line of poetry but wants to understand its rhythm. Which aid is most relevant?
+
+### 309. [Why Leave the Path Open?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_path)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 37 (190-page edition)
+
+[Answers and explanations](../quiz/times_path_quiz.json)
+
+1. How does Sūrah Ṭā Hā describe the path through the sea?
+2. Which two dangers are addressed together in 20:77?
+3. According to Ibn Kathīr, why did Mūsā initially want the sea to close?
+4. What does Ibn Kathīr understand the instruction in 44:24 to mean?
+5. A pupil places the instruction to leave the sea alone before the people crossed. What detail in the commentary corrects the order?
+
+### 310. [A Sign for Those Who Followed](https://ai4betterair.github.io/nur-quiz/story.html?id=times_shore)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 38–39 (190-page edition)
+
+[Answers and explanations](../quiz/times_shore_quiz.json)
+
+1. When does Pharaoh declare belief in Sūrah Yūnus?
+2. What does the reply to Pharaoh recall in 10:91?
+3. For whom was the sign in 10:92 intended?
+4. What caution closes the statement about the sign in 10:92?
+5. A display claims that 10:90–92 identifies a specific museum exhibit. Which detail would need separate evidence?
+
+### 311. [Seventy at the Meeting](https://ai4betterair.github.io/nur-quiz/story.html?id=times_seventy)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 50–51 (190-page edition)
+
+[Answers and explanations](../quiz/times_seventy_quiz.json)
+
+1. How many men did Mūsā select for the meeting in 7:155?
+2. What happened at the appointed meeting in 7:155?
+3. How does Mūsā address Allah when asking forgiveness for the group?
+4. How far ahead does the prayer in 7:156 look?
+5. Which feature of the prayer shows that Mūsā includes himself among those in need of mercy?
+
+### 312. [A Prayer and Its Answer](https://ai4betterair.github.io/nur-quiz/story.html?id=times_mercy)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 50 (190-page edition)
+
+[Answers and explanations](../quiz/times_mercy_quiz.json)
+
+1. What is described as embracing everything in the reply in 7:156?
+2. Which act of giving appears beside belief in Allah’s signs in 7:156?
+3. How does 7:157 describe the Messenger’s effect on people’s burdens?
+4. What are believers asked to follow alongside honouring and supporting the Messenger?
+5. What change would make a summary about belief alone more faithful to 7:156–157?
+
+### 313. [Which Judge Is Wise?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_fairness)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 52 (190-page edition)
+
+[Answers and explanations](../quiz/times_fairness_quiz.json)
+
+1. In the report about Mūsā’s questions, whose case should the wise judge use as a comparison?
+2. What habit marks the knowledgeable person in this report?
+3. What made the two groups’ situations comparable in the class captain example?
+4. What did the captain check before asking for extra time?
+5. What would best show that the captain accepts the principle even if the answer disappoints her?
+
+### 314. [A Sparrow on the Boat](https://ai4betterair.github.io/nur-quiz/story.html?id=times_sparrow)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 56 (190-page edition)
+
+[Answers and explanations](../quiz/times_sparrow_quiz.json)
+
+1. Which bird landed beside Mūsā and al-Khiḍr on the boat?
+2. Why did the crew give the two travellers a free ride?
+3. What does the water in the sparrow’s beak represent in the comparison?
+4. Whose knowledge does al-Khiḍr include alongside Mūsā’s in that small amount?
+5. Why would a drawing of two equal cups miss the point of the sparrow comparison?
+
+### 315. [A Traveller Gets a Name](https://ai4betterair.github.io/nur-quiz/story.html?id=times_companion)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 63 (190-page edition)
+
+[Answers and explanations](../quiz/times_companion_quiz.json)
+
+1. Who asks his companion for a meal in 18:62?
+2. How is the other traveller identified in 18:60 and 18:62?
+3. Which name does Ibn Kathīr give Mūsā’s companion on the journey to meet al-Khiḍr?
+4. What part does Ubayy ibn Kaʿb play in the identification of Yūshaʿ?
+5. Which caption best distinguishes the two sources for Mūsā’s journey?
+
+### 316. [Where the Ground Turned Green](https://ai4betterair.github.io/nur-quiz/story.html?id=times_green)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 65 (190-page edition)
+
+[Answers and explanations](../quiz/times_green_quiz.json)
+
+1. What was the ground like before al-Khiḍr sat down in Abū Hurayrah’s report?
+2. Which change is connected with al-Khiḍr’s name in the report?
+3. Which two gifts are paired in the description of Allah’s servant in 18:65?
+4. How did the servant in 18:65 come to possess the knowledge described there?
+5. A reader wants to illustrate only the detail from Abū Hurayrah’s report about the name. Which caption fits?
+
+### 317. [Why Did Thousands Leave Home?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_thousands)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 68–69 (190-page edition)
+
+[Answers and explanations](../quiz/times_thousands_quiz.json)
+
+1. What fear led the people in 2:243 to leave their homes?
+2. What response to Allah’s generosity is highlighted at the end of 2:243?
+3. Which extra circumstance appears in the accounts collected in the chapter on Ḥizqīl?
+4. Where should a reader look for a proposed town name in the story of the thousands?
+5. Which summary can be supported entirely by 2:243?
+
+### 318. [A Sign of Ṭālūt’s Kingship](https://ai4betterair.github.io/nur-quiz/story.html?id=times_chest)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 71 (190-page edition)
+
+[Answers and explanations](../quiz/times_chest_quiz.json)
+
+1. Who told the people to expect the chest in 2:248?
+2. Which Arabic term does the lesson use for the chest in Ṭālūt’s story?
+3. What does sakīnah convey in the account of the chest?
+4. Which two families are connected with the contents in 2:248?
+5. What would go beyond the wording of 2:248 in a museum label about the chest?
+
+### 319. [A King’s Own Earnings](https://ai4betterair.github.io/nur-quiz/story.html?id=times_hands)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 73 (190-page edition)
+
+[Answers and explanations](../quiz/times_hands_quiz.json)
+
+1. What everyday need illustrates Dāwūd’s personal effort in the report on earnings?
+2. What makes Dāwūd an example in the report about work?
+3. How do Ibn ʿAbbās and Mujāhid explain Dāwūd’s strength in 38:17?
+4. Which example fits the explanation of Dhū al-Ayd cited in the chapter?
+5. Why would translating both passages as statements about physical strength lose part of the meaning?
+
+### 320. [The Last Part of Dāwūd’s Night](https://ai4betterair.github.io/nur-quiz/story.html?id=times_night)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 73 (190-page edition)
+
+[Answers and explanations](../quiz/times_night_quiz.json)
+
+1. What came first in the description of Dāwūd’s night?
+2. What did Dāwūd do during the final sixth of the night in this report?
+3. What usually followed a fasting day in the account of Dāwūd’s fast?
+4. Which row matches four days of Dāwūd’s pattern starting with a fast?
+5. Which part of the night was longer than either of the other two parts in the report?
+
+### 321. [What Sulaymān Asked For First](https://ai4betterair.github.io/nur-quiz/story.html?id=times_wind)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 81 (190-page edition)
+
+[Answers and explanations](../quiz/times_wind_quiz.json)
+
+1. What did Sulaymān request before asking for a kingdom in Sūrah Ṣād?
+2. Which name for Allah does Sulaymān use in his request in 38:35?
+3. How did the wind move at Sulaymān’s direction in 38:36?
+4. Which two kinds of workers appear together in 38:37?
+5. Which detail in the answer to Sulaymān’s prayer echoes his address to Allah as the Bestower?
+
+### 322. [A City with People in Its Streets Again](https://ai4betterair.github.io/nur-quiz/story.html?id=times_return)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 87–88 (190-page edition)
+
+[Answers and explanations](../quiz/times_return_quiz.json)
+
+1. Where were the people living when they received permission to return in the reconstruction account?
+2. What work was assigned to a leader from the house of Dāwūd in that account?
+3. What change in the city would be most striking to the traveller in the reconstruction story?
+4. What question connects the reconstruction story with 2:259?
+5. Which museum caption would need to credit the historical account specifically?
+
+### 323. [Three Days, Two Voices](https://ai4betterair.github.io/nur-quiz/story.html?id=times_peace)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 93, 99 (190-page edition)
+
+[Answers and explanations](../quiz/times_peace_quiz.json)
+
+1. Which event comes first in the three moments named for Yaḥyā in 19:15?
+2. Which event completes the sequence for Yaḥyā in 19:15?
+3. Who speaks about peace upon himself in 19:33?
+4. What does the word “me” signal in the passage about ʿĪsā?
+5. What stays constant when the wording changes from “him” in 19:15 to “me” in 19:33?
+
+### 324. [On the Other Side of the Screen](https://ai4betterair.github.io/nur-quiz/story.html?id=times_screen)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 99 (190-page edition)
+
+[Answers and explanations](../quiz/times_screen_quiz.json)
+
+1. Which direction did Maryam take when she withdrew from her family?
+2. What did Maryam do when the visitor appeared in human form?
+3. How did the visitor introduce himself to Maryam in 19:19?
+4. What two descriptions of the promised child appear together in 19:21?
+5. What did Maryam already do before hearing that she would have a son?
+
+### 325. [Why Mention Ādam Here?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_dust)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 97, 103 (190-page edition)
+
+[Answers and explanations](../quiz/times_dust_quiz.json)
+
+1. What unusual detail about Maryam’s son does the commentary highlight in the announcement?
+2. Whose message to Maryam sets up the comparison discussed in the lesson on 3:59?
+3. Whose creation from dust is mentioned in the comparison in 3:59?
+4. What brings Ādam into being in the account in 3:59?
+5. A pupil writes that the comparison means Ādam and ʿĪsā had identical beginnings. Which correction best fits the passages?
+
+### 326. [What Can a Timeline Show?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_scriptures)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 108 (190-page edition)
+
+[Answers and explanations](../quiz/times_scriptures_quiz.json)
+
+1. Which scripture comes directly before the Injīl in the sequence of four revelations discussed in Life and Times?
+2. What does the title al-Furqān mean in the timeline of revelation?
+3. Which month is named in the words of 2:185 cited in the timeline discussion?
+4. What is the most precise timing given by the cited words of 2:185 alone?
+5. A poster labels all four proposed nights as dates given in 2:185. How should the attribution change?
+
+### 327. [Brothers with One Message](https://ai4betterair.github.io/nur-quiz/story.html?id=times_brothers)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 121, 157 (190-page edition)
+
+[Answers and explanations](../quiz/times_brothers_quiz.json)
+
+1. What relationship illustrates the prophets’ unity in the report of Abū Hurayrah?
+2. What reason does the Prophet ﷺ give for his particular closeness to ʿĪsā?
+3. Which shared foundation does Ibn Kathīr identify when explaining the family comparison?
+4. What could differ between communities according to Ibn Kathīr’s explanation of the prophets as brothers?
+5. Which claim would extend the comparison of the prophets as brothers too far?
+
+### 328. [Sunset at the Water’s Edge](https://ai4betterair.github.io/nur-quiz/story.html?id=times_sunset)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 125 (190-page edition)
+
+[Answers and explanations](../quiz/times_sunset_quiz.json)
+
+1. Which direction was Dhul-Qarnayn travelling in the sunset account?
+2. Which feature of the landscape is associated with the sunset in 18:86?
+3. Where does Ibn Kathīr imagine an observer standing to explain the sunset?
+4. Why does the commentary draw attention to what Dhul-Qarnayn “found”?
+5. Which everyday sentence uses perspective in the same way as Ibn Kathīr’s example?
+
+### 329. [A Promise About Tomorrow](https://ai4betterair.github.io/nur-quiz/story.html?id=times_tomorrow)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 133–134 (190-page edition)
+
+[Answers and explanations](../quiz/times_tomorrow_quiz.json)
+
+1. What does in shāʾ Allāh mean when speaking about tomorrow?
+2. What does 18:24 encourage someone to do after forgetting?
+3. What did Salma do the evening before she planned to deliver the labels?
+4. How did Salma respond when the classroom became unavailable?
+5. Which statement best connects Salma’s preparation with the guidance on future plans?
+
+### 330. [Why Were the Sleepers Found?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_discovery)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 133 (190-page edition)
+
+[Answers and explanations](../quiz/times_discovery_quiz.json)
+
+1. What does the discovery of the sleepers illustrate in 18:21?
+2. What does “the Hour” refer to in the discussion of the sleepers’ discovery?
+3. Why might the sleepers themselves be among those who gained understanding in Ibn Kathīr’s explanation?
+4. Which is the broadest audience considered for “they” in the commentary on 18:21?
+5. What remains the same across the interpretations of “they” offered for 18:21?
+
+### 331. [An Offer from the King’s Court](https://ai4betterair.github.io/nur-quiz/story.html?id=times_gifts)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 142–143 (190-page edition)
+
+[Answers and explanations](../quiz/times_gifts_quiz.json)
+
+1. Who brought gifts to the boy in Ṣuhayb’s account?
+2. What did the visitor want in exchange for the gifts?
+3. What prompted the king’s question when the courtier returned?
+4. Whom did the courtier mean when he spoke about his Lord to the king?
+5. How did the courtier’s final answer reflect what the boy taught him?
+
+### 332. [The Walls Jurayj Asked For](https://ai4betterair.github.io/nur-quiz/story.html?id=times_jurayj)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 145 (190-page edition)
+
+[Answers and explanations](../quiz/times_jurayj_quiz.json)
+
+1. What did Jurayj do immediately before questioning the child in the report?
+2. Whom did the child identify as his father in the account of Jurayj?
+3. How did the crowd propose to show its regret to Jurayj?
+4. Why did Jurayj ask the people to use mud?
+5. Which mistake did the crowd make before the child spoke?
+
+### 333. [One Handspan Nearer](https://ai4betterair.github.io/nur-quiz/story.html?id=times_village)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 148 (190-page edition)
+
+[Answers and explanations](../quiz/times_village_quiz.json)
+
+1. What question kept the traveller in the two-villages report searching for advice?
+2. Which action showed the traveller’s intention near the end of his journey?
+3. What were the angels told to compare in the traveller’s story?
+4. How much nearer was the traveller to his destination when the distances were measured?
+5. Why is it incomplete to describe the account as a reward for walking a particular distance?
+
+### 334. [A Shoe, a Well and a Closed Door](https://ai4betterair.github.io/nur-quiz/story.html?id=times_animals)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 149 (190-page edition)
+
+[Answers and explanations](../quiz/times_animals_quiz.json)
+
+1. Where was the thirsty dog in Abū Hurayrah’s report?
+2. What did the woman use to give the dog water?
+3. Why could the cat in Ibn ʿUmar’s report not find its own food?
+4. Which two needs did the person keeping the cat neglect?
+5. What links the dog beside the well and the confined cat?
+
+### 335. [The King Who Made Bricks](https://ai4betterair.github.io/nur-quiz/story.html?id=times_kings)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 149–150 (190-page edition)
+
+[Answers and explanations](../quiz/times_kings_quiz.json)
+
+1. What work did the former king find by the coast?
+2. What did the brickmaker do with the wages left after his own needs were met?
+3. Why did the local king ride out to meet the brickmaker?
+4. What did the visiting king recognise after hearing the man’s explanation?
+5. Which description best captures the reversal in the story of the two kings?
+
+### 336. [Ibrāhīm’s Answer](https://ai4betterair.github.io/nur-quiz/story.html?id=times_submission)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 158 (190-page edition)
+
+[Answers and explanations](../quiz/times_submission_quiz.json)
+
+1. How is Ibrāhīm described in relation to the Hereafter in 2:130?
+2. To whom did Ibrāhīm say he had submitted in 2:131?
+3. Which two qualities of the Tawrāh appear together in 5:44?
+4. What public duty of the prophets is connected to the Tawrāh in 5:44?
+5. Why does the comparison of 2:131 with 5:44 move beyond a personal declaration?
+
+### 337. [The Advice Tubbaʿ Heard](https://ai4betterair.github.io/nur-quiz/story.html?id=times_tubba)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 163 (190-page edition)
+
+[Answers and explanations](../quiz/times_tubba_quiz.json)
+
+1. Which region did Tubbaʿ rule in Ibn Isḥāq’s account?
+2. Who questioned Tubbaʿ’s plan for Madinah?
+3. What future role did the advisers describe for Madinah?
+4. How did Tubbaʿ respond after hearing the advisers’ reasoning?
+5. Which introduction gives the conversation with Tubbaʿ an accurate source label?
+
+### 338. [The Elephant in a Poem](https://ai4betterair.github.io/nur-quiz/story.html?id=times_elephant)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 167 (190-page edition)
+
+[Answers and explanations](../quiz/times_elephant_quiz.json)
+
+1. What regular pattern appears before the elephant in the poem attributed to Umayyah?
+2. What does the image of a camel held by reins help the reader picture?
+3. Which later role of the Kaʿbah does Ibn Kathīr emphasise in his discussion of the elephant?
+4. Which conclusion would go beyond Ibn Kathīr’s explanation of the protection of the House?
+5. Which detail belongs in a discussion of poetic imagery in the elephant chapter?
+
+### 339. [The Door Opposite the Mosque](https://ai4betterair.github.io/nur-quiz/story.html?id=times_council)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 174 (190-page edition)
+
+[Answers and explanations](../quiz/times_council_quiz.json)
+
+1. Who is credited with building Dār al-Nadwah in this account?
+2. What stood opposite the door of Dār al-Nadwah?
+3. Who would meet at Dār al-Nadwah to resolve a dispute?
+4. Which family agreement is specifically associated with Dār al-Nadwah?
+5. Why would a map label saying “court for disputes only” be incomplete for Dār al-Nadwah?
+
+### 340. [Water Before Zamzam Was Found Again](https://ai4betterair.github.io/nur-quiz/story.html?id=times_basins)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 175 (190-page edition)
+
+[Answers and explanations](../quiz/times_basins_quiz.json)
+
+1. Where did pilgrims get water in the account of Quṣayy before Zamzam was rediscovered?
+2. What did the yearly contributions from Quraysh help provide at Minā?
+3. Who describes a change after Ibn Isḥāq’s lifetime in the account of feeding pilgrims?
+4. Which institution appears in the later arrangement for carrying supplies to pilgrims?
+5. How can one writer say an arrangement still existed while another says it ended?
+
+### 341. [As Welcome as the First Guest](https://ai4betterair.github.io/nur-quiz/story.html?id=times_guest)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 178 (190-page edition)
+
+[Answers and explanations](../quiz/times_guest_quiz.json)
+
+1. Whom does Ḥātim’s poem suggest asking about his hospitality?
+2. How does Ḥātim describe the smile he offered the visitor?
+3. How did Safa make a seat available in the lunch example?
+4. What did Safa avoid doing when the child arrived?
+5. Which question would best test the welcome in Safa’s example using the poet’s approach?
+
+### 342. [A Hundred Verses on a Journey](https://ai4betterair.github.io/nur-quiz/story.html?id=times_verses)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 183 (190-page edition)
+
+[Answers and explanations](../quiz/times_verses_quiz.json)
+
+1. Where was al-Sharīd when the Prophet ﷺ asked him about poetry?
+2. Whose poetry was al-Sharīd invited to recite?
+3. How many verses of poetry did al-Sharīd say he recited on the journey?
+4. What sign led al-Sharīd to stop reciting?
+5. Which description keeps the roles in the travelling recital clear?
+
+### 343. [A Promise to Care for a Child](https://ai4betterair.github.io/nur-quiz/story.html?id=times_zayd)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 187 (190-page edition)
+
+[Answers and explanations](../quiz/times_zayd_quiz.json)
+
+1. Where did Asmāʾ recall seeing Zayd ibn ʿAmr address Quraysh?
+2. What did Zayd say he wished to know in his appeal to Allah?
+3. What practical offer did Zayd make when a girl was in danger?
+4. What shows that Zayd’s offer of care could last beyond the emergency?
+5. Which distinction helps keep the two reports about Zayd clear?

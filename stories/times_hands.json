@@ -1,0 +1,65 @@
+{
+  "id": "times_hands",
+  "title": "A King’s Own Earnings",
+  "subtitle": "Two ways the chapter speaks of hands",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "times_hands",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 73 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "Dāwūd held authority as a king and was a prophet. Yet one account asks us to look closely at something ordinary, the food he ate.",
+  "sections": [
+    {
+      "heading": "Food on the table",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 73",
+      "paragraphs": [
+        "Ibn Kathīr cites a report praising food earned through a person’s own labour. It uses Dāwūd as an example. His daily food came from what he earned by working with his own hands."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different kind of strength",
+      "certainty": "commentary",
+      "label": "Commentary · PDF p. 73",
+      "paragraphs": [
+        "A nearby description of Dāwūd uses the expression Dhū al-Ayd. Ibn Kathīr cites Ibn ʿAbbās and Mujāhid, who explain it as strength in obedience to Allah. The discussion turns to worship and good deeds."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The report about food concerns the value of personal effort.",
+    "The cited explanation of strength concerns devotion."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Report on earning a living · PDF p. 73",
+      "usage": "Basis for the section “Food on the table” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Explanation of Qur’an 38:17 · PDF p. 73",
+      "usage": "Basis for the section “A different kind of strength” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 73 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

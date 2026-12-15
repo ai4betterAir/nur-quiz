@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What regular pattern appears before the elephant in the poem attributed to Umayyah?",
+    "options": [
+      "The change of market prices",
+      "Night following day",
+      "The arrival of caravans",
+      "The annual harvest"
+    ],
+    "answer": "Night following day",
+    "explanation": "The poet begins with the ordered succession of night and day.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_elephant",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the image of a camel held by reins help the reader picture?",
+    "options": [
+      "The need for a drink",
+      "The length of a caravan",
+      "The speed of a journey",
+      "An animal prevented from advancing"
+    ],
+    "answer": "An animal prevented from advancing",
+    "explanation": "The comparison makes the elephant’s unexpected halt easier to imagine.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_elephant",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which later role of the Kaʿbah does Ibn Kathīr emphasise in his discussion of the elephant?",
+    "options": [
+      "Direction of prayer",
+      "Storehouse for grain",
+      "Meeting place for poets",
+      "Starting point of every trade route"
+    ],
+    "answer": "Direction of prayer",
+    "explanation": "He connects the Sacred House with the qiblah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_elephant",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which conclusion would go beyond Ibn Kathīr’s explanation of the protection of the House?",
+    "options": [
+      "The account mattered to later Muslims",
+      "The Kaʿbah became the direction of prayer",
+      "Every practice of Quraysh was approved",
+      "The House had a special place"
+    ],
+    "answer": "Every practice of Quraysh was approved",
+    "explanation": "The author distinguishes protection of the House from endorsement of the community’s practices.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_elephant",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail belongs in a discussion of poetic imagery in the elephant chapter?",
+    "options": [
+      "The significance of the later mission",
+      "The comparison with a fallen rock",
+      "The author’s argument about Quraysh",
+      "The later direction of prayer"
+    ],
+    "answer": "The comparison with a fallen rock",
+    "explanation": "The rock is an image used by the poet. The other details belong to the commentary.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_elephant",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

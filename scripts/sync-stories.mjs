@@ -108,10 +108,18 @@ const collections = [
     id: "discourses", title: "Discourses on Islamic Way of Life · Vol. I", page: "discourses.html",
     source: "24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
     first: "discourses_senses", parts: 8, bookends: false, newPrefix: "discourses_"
+  },
+  {
+    id: "messengers", title: "Life and Times of the Messengers", page: "messengers.html",
+    source: "458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+    first: "times_editors", parts: 12, bookends: false, newPrefix: "times_"
   }
 ];
 const byId = new Map(stories.map(s => [s.id, s]));
 const bookStats = new Map();
+// Keep the original URL for a lesson's first collection. A later collection
+// needs its own return path when it uses the same story and question bank.
+const defaultBooks = new Map();
 const readingBooks = collections.map(({ id, title, page, source, first, parts, bookends, newPrefix }) => {
   const file = "stories/" + id + "-book.json";
   const chapters = readJSON(file);
@@ -128,6 +136,8 @@ const readingBooks = collections.map(({ id, title, page, source, first, parts, b
       order[0] !== first || new Set(order).size !== order.length) {
     throw new Error("Check sections and unique lesson IDs in " + file);
   }
+  for (const key of order) if (!defaultBooks.has(key)) defaultBooks.set(key, id);
+  const storyLink = key => "story.html?id=" + key + (defaultBooks.get(key) === id ? "" : "&amp;book=" + id);
   const count = order.reduce((sum, key) => sum + byId.get(key).questionCount, 0);
   const stats = (bookends ? (parts - 2) + " chapters" : parts + " sections") +
     " · " + order.length + " lessons · " + count + " questions";
@@ -139,7 +149,7 @@ const readingBooks = collections.map(({ id, title, page, source, first, parts, b
       const s = byId.get(key);
       const badge = newPrefix && key.startsWith(newPrefix) ? '<span class="book-new">New</span>' : '';
       return '          <li id="' + s.id + '"' +
-        (badge ? ' data-questions="' + s.questionCount + '"' : '') + '><a href="story.html?id=' + s.id + '">' +
+        (badge ? ' data-questions="' + s.questionCount + '"' : '') + '><a href="' + storyLink(key) + '">' +
         '<span>' + badge + escapeText(s.title) + '</span><small>' + s.questionCount + ' questions →</small></a></li>';
     });
     return '        <section class="book-chapter">\n          <h3><span>' + number + '</span>' +
@@ -147,7 +157,7 @@ const readingBooks = collections.map(({ id, title, page, source, first, parts, b
       '\n          </ul>\n        </section>';
   }).join("\n");
   const html = read(page);
-  if (!html.includes('href="story.html?id=' + first + '"') ||
+  if (!html.includes('href="' + storyLink(first) + '"') ||
       !html.includes('<span class="book-stats">') || !html.includes('<div class="book-contents">')) {
     throw new Error("Missing collection navigation on " + page);
   }
@@ -155,7 +165,7 @@ const readingBooks = collections.map(({ id, title, page, source, first, parts, b
     '<span class="book-stats">' + stats + '</span>').replace(
     /<div class="book-contents">[\s\S]*?\n      <\/div>/,
     () => '<div class="book-contents">\n' + contents + '\n      </div>'));
-  return { title, page, chapters, newPrefix };
+  return { id, title, page, chapters, newPrefix };
 });
 function withBookStats(html) {
   const seen = new Set();

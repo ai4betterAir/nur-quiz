@@ -1,0 +1,65 @@
+{
+  "id": "times_screen",
+  "title": "On the Other Side of the Screen",
+  "subtitle": "Maryam asks for protection and receives news",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "times_screen",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 99 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "Before the account of the palm tree, Sūrah Maryam describes a private moment interrupted by an unexpected visitor.",
+  "sections": [
+    {
+      "heading": "An unexpected arrival",
+      "certainty": "quran",
+      "label": "Qur’an 19:16–18 · PDF p. 99",
+      "paragraphs": [
+        "Maryam withdrew from her family towards the east and placed a screen between herself and them. A visitor appeared in human form. She immediately sought the protection of the Most Merciful."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The visitor explains",
+      "certainty": "quran",
+      "label": "Qur’an 19:19–21 · PDF p. 99",
+      "paragraphs": [
+        "The visitor identified himself as a messenger from her Lord and announced a pure son. Maryam asked how she could have a child. The reply explained that this was easy for Allah and that the child would be a sign for people and a mercy from Him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Maryam sought refuge before she knew why the visitor had come.",
+    "The messenger described both the news and its meaning."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:16–18 · PDF p. 99",
+      "usage": "Basis for the section “An unexpected arrival” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:19–21 · PDF p. 99",
+      "usage": "Basis for the section “The visitor explains” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 99 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

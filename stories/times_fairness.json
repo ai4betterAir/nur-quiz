@@ -1,0 +1,65 @@
+{
+  "id": "times_fairness",
+  "title": "Which Judge Is Wise?",
+  "subtitle": "Questions about judgement and learning",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "times_fairness",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 52 (190-page edition). This lesson draws on selected passages. Independent scholarly review is pending.",
+  "summary": "In a report cited by Ibn Kathīr, Mūsā asks how to recognise several good qualities. Two answers invite us to watch what people do when their own interests are involved.",
+  "sections": [
+    {
+      "heading": "A fair decision",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 52",
+      "paragraphs": [
+        "The report describes a person of good judgement as someone who applies to other people the same standard they would apply to themselves. It also describes the knowledgeable person as someone still eager to learn from others."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The extra day",
+      "certainty": "editorial",
+      "label": "New example for learners · PDF p. 52",
+      "paragraphs": [
+        "A class captain wants an extra day because the school printer stopped working. Another group had exactly the same problem. The captain asks how the teacher handled that group’s work before requesting a decision about her own."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A fair standard must travel both ways.",
+    "A person with knowledge can still learn from other people."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Report cited from Ibn Ḥibbān · PDF p. 52",
+      "usage": "Basis for the section “A fair decision” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "editorial",
+      "title": "NoorVerse classroom example",
+      "locator": "The extra day",
+      "usage": "An original illustration of the reasoning discussed on PDF p. 52."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 52 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}
