@@ -13,7 +13,8 @@
   <link rel="stylesheet" href="assets/story.css?v=2">
   <link rel="icon" type="image/webp" sizes="64x64" href="assets/noorverse-favicon.webp?v=2">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="assets/reading.css?v=1">
+  <link rel="stylesheet" href="assets/reading.css?v=12">
+  <script src="assets/reading-filter.js?v=1" defer></script>
 </head>
 <body class="approved-home story-page">
   <a class="skip" href="#main">Skip to content</a>
@@ -37,7 +38,11 @@
         <p>What makes someone a good friend, a careful speaker or a thoughtful learner? Read a short account, see how it might apply today and try the quiz.</p>
         <div class="story-actions"><a class="story-button" href="story.html?id=luqman_gem_opening">Start reading →</a><a class="story-button secondary" href="#contents">View contents</a></div>
       </section>
-      <div class="book-heading" id="contents"><h2>Contents</h2><span class="book-stats">9 sections · 26 lessons · 153 questions</span></div>
+      <div class="book-heading" id="contents"><h2>Contents</h2><span class="book-stats">9 sections · 34 lessons · 201 questions</span></div>
+      <nav class="book-views" aria-label="Choose lessons" hidden>
+        <a href="luqman.html#contents" aria-current="page">All lessons</a>
+        <a href="luqman.html?view=new#contents">New lessons only</a>
+      </nav>
       <div class="book-contents">
         <section class="book-chapter">
           <h3><span>01</span>Opening the book</h3>
@@ -61,12 +66,14 @@
           <li id="luqman_gem_crossing"><a href="story.html?id=luqman_gem_crossing"><span>A Bridge on the Way Home</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_dawn"><a href="story.html?id=luqman_gem_dawn"><span>Before the House Wakes Up</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_pause"><a href="story.html?id=luqman_gem_pause"><span>The Comment Left Unsent</span><small>6 questions →</small></a></li>
+          <li id="luqman_more_pencils" data-questions="6"><a href="story.html?id=luqman_more_pencils"><span><span class="book-new">New</span>Two Pencils and a Missing Difference</span><small>6 questions →</small></a></li>
           </ul>
         </section>
         <section class="book-chapter">
           <h3><span>04</span>Friendship and priorities</h3>
           <ul>
           <li id="luqman_gem_messenger"><a href="story.html?id=luqman_gem_messenger"><span>Who Should Carry the Message?</span><small>6 questions →</small></a></li>
+          <li id="luqman_more_labels" data-questions="6"><a href="story.html?id=luqman_more_labels"><span><span class="book-new">New</span>Before the Parcels Leave</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_experience"><a href="story.html?id=luqman_gem_experience"><span>Advice That Cost Someone Years</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_boat"><a href="story.html?id=luqman_gem_boat"><span>A Boat for a Wide Ocean</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_benefit"><a href="story.html?id=luqman_gem_benefit"><span>The Empty Chair at the Meeting</span><small>6 questions →</small></a></li>
@@ -76,7 +83,9 @@
           <h3><span>05</span>Everyday choices</h3>
           <ul>
           <li id="luqman_gem_silver"><a href="story.html?id=luqman_gem_silver"><span>When Silence Is Gold</span><small>6 questions →</small></a></li>
+          <li id="luqman_more_sound" data-questions="6"><a href="story.html?id=luqman_more_sound"><span><span class="book-new">New</span>The Voice Behind the Curtain</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_fire"><a href="story.html?id=luqman_gem_fire"><span>Can One Fire Put Out Another?</span><small>6 questions →</small></a></li>
+          <li id="luqman_more_scorecard" data-questions="6"><a href="story.html?id=luqman_more_scorecard"><span><span class="book-new">New</span>The Boy Who Bought the Paint</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_hope"><a href="story.html?id=luqman_gem_hope"><span>How Can One Heart Hold Both?</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_gathering"><a href="story.html?id=luqman_gem_gathering"><span>At the Edge of the Circle</span><small>6 questions →</small></a></li>
           </ul>
@@ -87,6 +96,7 @@
           <li id="luqman_gem_small"><a href="story.html?id=luqman_gem_small"><span>The Small Promise Nobody Noticed</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_travel"><a href="story.html?id=luqman_gem_travel"><span>The Travellers Unpack Together</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_road"><a href="story.html?id=luqman_gem_road"><span>A Pause at the Fork in the Road</span><small>6 questions →</small></a></li>
+          <li id="luqman_more_register" data-questions="6"><a href="story.html?id=luqman_more_register"><span><span class="book-new">New</span>A Kind Way to Say No</span><small>6 questions →</small></a></li>
           </ul>
         </section>
         <section class="book-chapter">
@@ -94,6 +104,7 @@
           <ul>
           <li id="luqman_gem_manners"><a href="story.html?id=luqman_gem_manners"><span>Two Unlikely Teachers</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_measure"><a href="story.html?id=luqman_gem_measure"><span>What a Stranger Cannot See</span><small>6 questions →</small></a></li>
+          <li id="luqman_more_caption" data-questions="6"><a href="story.html?id=luqman_more_caption"><span><span class="book-new">New</span>The Caption Under the Picture</span><small>6 questions →</small></a></li>
           </ul>
         </section>
         <section class="book-chapter">
@@ -102,6 +113,8 @@
           <li id="luqman_gem_firewood"><a href="story.html?id=luqman_gem_firewood"><span>The Bundle That Would Not Tie</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_fields"><a href="story.html?id=luqman_gem_fields"><span>A Field Planted with Words</span><small>6 questions →</small></a></li>
           <li id="luqman_gem_limits"><a href="story.html?id=luqman_gem_limits"><span>When Knowing the Answer Is a Test</span><small>6 questions →</small></a></li>
+          <li id="luqman_more_kites" data-questions="6"><a href="story.html?id=luqman_more_kites"><span><span class="book-new">New</span>The Kite That Flew on Sunday</span><small>6 questions →</small></a></li>
+          <li id="luqman_more_train" data-questions="6"><a href="story.html?id=luqman_more_train"><span><span class="book-new">New</span>One Ticket to the Kitchen</span><small>6 questions →</small></a></li>
           </ul>
         </section>
         <section class="book-chapter">
@@ -111,7 +124,7 @@
           </ul>
         </section>
       </div>
-      <p class="book-note">These study drafts draw on the 75-page English edition of <cite>Wisdom of Hakim Luqmaan · 500 Gems</cite>. The nine sections group selected teachings for NoorVerse. The lessons identify Qur’anic passages, reports attributed to Luqmān and original examples separately.</p>
+      <p class="book-note">These study drafts draw on the 75-page English edition of <cite>Wisdom of Hakim Luqmaan · 500 Gems</cite>. The nine sections group selected teachings for NoorVerse. “New” marks the eight lessons added after a second reading of the book. The source notes distinguish sayings attributed to Luqmān, Qur’anic passages, hadith and original stories. Independent review is pending.</p>
     </div>
   </main>
   <footer class="nur-footer">

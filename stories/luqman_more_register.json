@@ -1,0 +1,93 @@
+{
+  "id": "luqman_more_register",
+  "title": "A Kind Way to Say No",
+  "subtitle": "Gratitude, family ties and an honest answer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "luqman_more_register",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · Entries 32 and 119 · PDF pp. 24 and 52. The book collects sayings attributed to Luqmān. The modern story is an original example. Independent review is pending.",
+  "summary": "Bilal is looking after the attendance sheet. His older brother asks him for one small tick beside a name.",
+  "sections": [
+    {
+      "heading": "One empty square",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "At the end of Saturday’s reading circle, Bilal counted the names. His older brother Ismail arrived just as the last pupil went home. “I missed the session,” he said. “Will you tick my name anyway? I’ll read the pages tonight.”",
+        "Bilal liked helping his brother. Ismail had spent hours teaching him to read. He looked at the heading on the sheet. It said “Present today”."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "A question about respect",
+      "certainty": "tradition",
+      "label": "Reading entries 32 and 119",
+      "paragraphs": [
+        "One entry describes a parent speaking about the care a child owes. The other urges a positive reply to an elder. A reader might wonder whether every request calls for agreement. To explore that question, read two verses from Sūrah Luqmān together."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "Two instructions kept together",
+      "certainty": "quran",
+      "label": "Qur’an 31:14–15",
+      "paragraphs": [
+        "Verse 14 recalls the hardship a mother bears while carrying a child. It calls for gratitude to Allah and to parents. Verse 15 addresses a specific case. If parents press their child to associate partners with Allah, the child must decline that demand and still keep their company with kindness.",
+        "The verses concern parents and worship. Bilal’s story is a separate example of how someone can decline a request and continue to show care."
+      ],
+      "sourceIds": [
+        "parents",
+        "kindness"
+      ]
+    },
+    {
+      "heading": "Two chairs at the kitchen table",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "“I can’t mark you present when you missed the circle,” Bilal said. “I can read the pages with you tonight.” He left the square empty. After dinner he pulled up a second chair and opened the book between them."
+      ],
+      "sourceIds": [
+        "book",
+        "parents",
+        "kindness"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Remember the care you have received and show gratitude for it.",
+    "Qur’an 31:15 keeps kindness to parents in place even when a particular demand must be refused.",
+    "A truthful answer can leave room for another way to help."
+  ],
+  "sources": [
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 24 and 52 of the 75-page edition · Entries 32 and 119",
+      "usage": "These two entries raise questions about duties within families and replies to elders. The limits discussed here come from Sūrah Luqmān."
+    },
+    {
+      "id": "parents",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "Verse 31:14",
+      "url": "https://quran.com/31/14",
+      "usage": "Gratitude to Allah and parents, with a reminder of the hardship a mother bears."
+    },
+    {
+      "id": "kindness",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "Verse 31:15",
+      "url": "https://quran.com/31/15",
+      "usage": "The specific limit on obeying parents in worship and the continuing call to treat them kindly."
+    }
+  ]
+}

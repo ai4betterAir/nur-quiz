@@ -1,0 +1,93 @@
+{
+  "id": "luqman_more_train",
+  "title": "One Ticket to the Kitchen",
+  "subtitle": "How a grown-up can join a game and still help at home",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "luqman_more_train",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · Entry 161 · PDF p. 64. The book collects sayings attributed to Luqmān. The modern story is an original example. Independent review is pending.",
+  "summary": "Nura has set out four chairs in a row and turned the sitting room into a railway station. Her first passenger has a tea towel over his shoulder.",
+  "sections": [
+    {
+      "heading": "The first passenger",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "“Tickets, please!” Nura called. Grandad handed her a scrap of paper. “One ticket to the kitchen. I’m due there to dry the cups.”",
+        "Nura stamped the ticket with a green pencil. Grandad sat down and swayed as the train went around an imaginary bend. He even made the sound of the doors sliding open."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "Why Grandad played along",
+      "certainty": "tradition",
+      "label": "A picture from entry 161",
+      "paragraphs": [
+        "The collection pictures a grown person being like a child among family. Nura’s game explores one way that image might look. Grandad is willing to enter a little girl’s world for a few minutes."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "Two memories from ʿĀʾishah",
+      "certainty": "hadith",
+      "label": "Sunan Abī Dāwūd 2578 · Ṣaḥīḥ al-Bukhārī 676",
+      "paragraphs": [
+        "ʿĀʾishah describes racing the Prophet ﷺ on foot. She won the first time. On a later occasion he won and playfully recalled the earlier race.",
+        "In another report, someone asked what the Prophet ﷺ did at home. ʿĀʾishah described him serving his family. When it was time for prayer, he went out to pray."
+      ],
+      "sourceIds": [
+        "race",
+        "service"
+      ]
+    },
+    {
+      "heading": "The last stop",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "“Kitchen!” Nura announced. Grandad stepped off the train and picked up a cup to dry. Nura carried the clean spoons to the table. When she returned, a new ticket lay on the last chair. It said “Two passengers to the washing line”."
+      ],
+      "sourceIds": [
+        "book",
+        "race",
+        "service"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Taking a child’s game seriously can be a way of showing affection.",
+    "ʿĀʾishah’s accounts give examples of both play and everyday service.",
+    "Joining in a game can make room for helping with the next task."
+  ],
+  "sources": [
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF p. 64 of the 75-page edition · Entry 161",
+      "usage": "The comparison with a child among family members inspires the game. The story does not prescribe different duties by gender."
+    },
+    {
+      "id": "race",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "Hadith 2578 · narrated by ʿĀʾishah",
+      "url": "https://sunnah.com/abudawud:2578",
+      "usage": "Two footraces during the Prophet’s life with ʿĀʾishah."
+    },
+    {
+      "id": "service",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "Hadith 676 · narrated by ʿĀʾishah",
+      "url": "https://sunnah.com/bukhari:676",
+      "usage": "Service to the family at home and leaving for prayer when its time came."
+    }
+  ]
+}

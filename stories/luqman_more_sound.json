@@ -1,0 +1,83 @@
+{
+  "id": "luqman_more_sound",
+  "title": "The Voice Behind the Curtain",
+  "subtitle": "What can we learn about a job we did not choose?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_more_sound",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · Entries 76–77 · PDF p. 36. The book collects sayings attributed to Luqmān. The modern story is an original example. Independent review is pending.",
+  "summary": "Mariam practised the first line of the school play all week. When the list went up, she found her name beside “sound”.",
+  "sections": [
+    {
+      "heading": "The list on the door",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "Mariam wanted to narrate the play. Instead she sat behind a curtain with a tray of pebbles and a sheet of card. She felt disappointed. “I can’t see how I’ll be any use back here,” she told the teacher.",
+        "The teacher gave her a copy of the script. “Read the line after the long walk. What do the travellers hear before they see the village?”"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "The first feeling",
+      "certainty": "tradition",
+      "label": "Two tellings · Entries 76–77",
+      "paragraphs": [
+        "The collection gives two wordings about events we welcome and events we dislike. Both bring the reader back to what goes on in the heart. Mariam knows which job she wanted. She has yet to discover what she can do in the job she has."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "A decision after listening",
+      "certainty": "quran",
+      "label": "Qur’an 3:159",
+      "paragraphs": [
+        "Allah directs the Prophet ﷺ to consult others and, once he has decided, to put his trust in Allah. Mariam has a practical question to take to the actors. Where should the first sound of rain come in?"
+      ],
+      "sourceIds": [
+        "consult"
+      ]
+    },
+    {
+      "heading": "Three pebbles",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "Mariam tried shaking the whole tray. The actors could barely hear the narrator. They talked it over. At the next rehearsal she tipped just three pebbles across the card during a pause. One by one the travellers turned their faces to the sky.",
+        "Mariam still hoped to narrate a play one day. For this performance, she marked the pause on her script."
+      ],
+      "sourceIds": [
+        "book",
+        "consult"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A first feeling can be real even when it tells us little about what will happen next.",
+    "A person can listen to others, make a decision and trust Allah.",
+    "One small experiment can show how to make a contribution."
+  ],
+  "sources": [
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF p. 36 of the 75-page edition · Entries 76–77",
+      "usage": "The two versions use the experience of liking or disliking an outcome. The story illustrates a response to an ordinary disappointment."
+    },
+    {
+      "id": "consult",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "Verse 3:159",
+      "url": "https://quran.com/3/159",
+      "usage": "The verse links consultation and a decision with reliance on Allah."
+    }
+  ]
+}

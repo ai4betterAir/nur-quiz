@@ -77,7 +77,7 @@ const collections = [
   {
     id: "luqman", title: "The Wisdom of Hakim Luqman", page: "luqman.html",
     source: "466087309-The-Wisdom-of-Hakim-Luqman.pdf", first: "luqman_gem_opening",
-    parts: 9, bookends: false
+    parts: 9, bookends: false, newPrefix: "luqman_more_"
   },
   {
     id: "shamail", title: "The Sublime Beauty of the Prophet", page: "shamail.html",

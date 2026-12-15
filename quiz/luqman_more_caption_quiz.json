@@ -1,0 +1,114 @@
+[
+  {
+    "question": "What did Dāwūd ask Luqmān about in the account numbered 131?",
+    "options": [
+      "How he prepared for the evening",
+      "How he chose a travelling companion",
+      "How he found the morning",
+      "How he taught his son to write"
+    ],
+    "answer": "How he found the morning",
+    "explanation": "The account opens with a question about Luqmān’s morning.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_caption",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Amina replace the speech bubble above the first page?",
+    "options": [
+      "The account describes only the weather",
+      "The account describes wonder without giving Dāwūd’s exact thoughts",
+      "The book gives two different quotations of his thoughts",
+      "The report says Dāwūd had left before the reply"
+    ],
+    "answer": "The account describes wonder without giving Dāwūd’s exact thoughts",
+    "explanation": "A description of reflection does not supply words that can be quoted as Dāwūd’s own.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_caption",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which caption can Amina support directly from Qur’an 31:12?",
+    "options": [
+      "Dāwūd asked how Luqmān found the morning",
+      "Allah gave Luqmān wisdom and called him to give thanks",
+      "Qatādah told the story of a dream",
+      "Luqmān was offered a choice between two gifts"
+    ],
+    "answer": "Allah gave Luqmān wisdom and called him to give thanks",
+    "explanation": "The first caption paraphrases the verse. The other details come from accounts outside its text.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_caption",
+    "sourceIds": [
+      "wisdom",
+      "book"
+    ]
+  },
+  {
+    "question": "To whom does entry 134 attribute the account about a choice?",
+    "options": [
+      "Luqmān’s son",
+      "Dāwūd",
+      "Qatādah",
+      "The compiler’s teacher"
+    ],
+    "answer": "Qatādah",
+    "explanation": "Qatādah is named at the start of the entry. Identifying the attribution does not establish the event.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_caption",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What caution from Ibn Kathīr belongs beside the account of the choice in entry 134?",
+    "options": [
+      "He notes a weakness in how this account was transmitted",
+      "He says the Qur’anic verse has two different endings",
+      "He presents the choice as part of the verse itself",
+      "He says Dāwūd personally wrote the account"
+    ],
+    "answer": "He notes a weakness in how this account was transmitted",
+    "explanation": "Ibn Kathīr discusses a weakness in this route of transmission. His caution concerns the report.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_caption",
+    "sourceIds": [
+      "tafsir",
+      "book"
+    ]
+  },
+  {
+    "question": "A display puts the reported choice under “Qur’an 31:12”. Which edit best repairs the source error?",
+    "options": [
+      "Remove the verse but leave its heading above the report",
+      "Move the choice to a separate report caption and include the caution",
+      "Keep the caption and add quotation marks around the choice",
+      "Replace the verse reference with the number of the display page"
+    ],
+    "answer": "Move the choice to a separate report caption and include the caution",
+    "explanation": "The verse and the report support different details. A separate caption makes the source and its limitation visible.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_caption",
+    "sourceIds": [
+      "wisdom",
+      "tafsir",
+      "book"
+    ]
+  }
+]

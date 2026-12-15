@@ -1,0 +1,83 @@
+{
+  "id": "luqman_more_kites",
+  "title": "The Kite That Flew on Sunday",
+  "subtitle": "How trust in Allah can guide what we do after a setback",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "luqman_more_kites",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · Entry 158 · PDF pp. 63–64. The book collects sayings attributed to Luqmān. The modern story is an original example. Independent review is pending.",
+  "summary": "Hasan has checked every knot in his kite. There is just one thing he cannot arrange for Saturday.",
+  "sections": [
+    {
+      "heading": "Still leaves",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "On Saturday morning Hasan carried his kite to the park with his dad. They had planned to try it before lunch. The leaves on the trees hung perfectly still. So did the long red tail.",
+        "“If only we’d come yesterday,” Hasan said. He repeated it all the way back to the gate. His dad sat on a bench. “Is there anything we can still do today?”"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "What Hasan could accept",
+      "certainty": "tradition",
+      "label": "Opening of entry 158",
+      "paragraphs": [
+        "The opening of the saying brings together trust in Allah and acceptance of His decree. Hasan can be sad about the still air. He can also accept that he cannot bring back yesterday’s wind."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "A useful question",
+      "certainty": "hadith",
+      "label": "Ṣaḥīḥ Muslim 2664",
+      "paragraphs": [
+        "In a hadith narrated by Abū Hurayrah, the Prophet ﷺ encourages the believer to pursue what is beneficial, seek Allah’s help and keep trying. After a setback, he warns against dwelling on what might have happened if only things had gone differently."
+      ],
+      "sourceIds": [
+        "effort"
+      ]
+    },
+    {
+      "heading": "A loose knot",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "Hasan asked Allah for help. He spread the kite on the grass and checked it again. One knot on the tail had come loose on the walk. He tied it and asked his dad when they could return.",
+        "A breeze arrived on Sunday. As the kite lifted, Hasan spotted the red tail flicking above the trees. He had fixed the knot on Saturday. The wind had come in its own time."
+      ],
+      "sourceIds": [
+        "book",
+        "effort"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Trust in Allah and useful effort can go together.",
+    "A helpful review leads to a next step. Repeating a regret can keep us stuck.",
+    "Some parts of a plan are within our control and others are beyond it."
+  ],
+  "sources": [
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 63–64 of the 75-page edition · Entry 158",
+      "usage": "The opening connects trust in Allah with acceptance of His decree. The last clause of this translation is left open."
+    },
+    {
+      "id": "effort",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "Hadith 2664 · narrated by Abū Hurayrah",
+      "url": "https://sunnah.com/muslim:2664",
+      "usage": "The encouragement to pursue what helps, seek Allah’s help and avoid dwelling on what might have been."
+    }
+  ]
+}

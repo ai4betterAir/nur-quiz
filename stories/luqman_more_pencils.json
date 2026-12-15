@@ -1,0 +1,73 @@
+{
+  "id": "luqman_more_pencils",
+  "title": "Two Pencils and a Missing Difference",
+  "subtitle": "What to do when the words on a page surprise you",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_more_pencils",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · Entries 27 and 153 · PDF pp. 23 and 62. The book collects sayings attributed to Luqmān. The modern story is an original example. Independent review is pending.",
+  "summary": "Hana and Sami are making an audio recording of two sayings. They disagree about a word, then discover a second puzzle that reading aloud cannot solve.",
+  "sections": [
+    {
+      "heading": "A word in blue",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "“You skipped a word,” Hana said, stopping the recording. Her sheet said “wise”. Sami pointed to the same page. His pencil was under “forbearing”.",
+        "They put the two sheets beside the book. This time Hana read the little words between the two descriptions. Now she knew why their sheets differed."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "Two ways of telling it",
+      "certainty": "tradition",
+      "label": "Reading the edition · Entry 27, PDF p. 23",
+      "paragraphs": [
+        "The first description is of people who show forbearance, meaning they can hold back from reacting in anger. Then the text signals another telling, which describes people as wise. Hana draws a blue line under the words that introduce the other telling. The recording can include both."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "The same ending twice",
+      "certainty": "tradition",
+      "label": "Reading the edition · Entry 153, PDF p. 62",
+      "paragraphs": [
+        "In a saying about anger, the English text names an intelligent person and an ignorant person. Each part ends with the words “in his work”. The page gives no second ending to explain the difference. It would be easy to invent one that sounds convincing."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "A place to stop",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "Sami had already pencilled in a different ending. He rubbed it out. They kept the printed words in their notes and wrote a question for their teacher. Could they check another edition or the original language before explaining the comparison?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A phrase introducing another telling can explain why two readers have different words.",
+    "A repeated phrase is something we can see on the page. Its cause may be unknown.",
+    "Keep a suggestion separate from the words of a source."
+  ],
+  "sources": [
+    {
+      "id": "book",
+      "kind": "primary",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 23 and 62 of the 75-page edition · Entries 27 and 153",
+      "usage": "The two descriptions in entry 27 and the repeated ending in entry 153. Neither passage is used to settle the original wording."
+    }
+  ]
+}

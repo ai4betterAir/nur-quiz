@@ -22,6 +22,7 @@
 .book-note { margin-top: 24px; }
 .book-contents { overflow: hidden; background: white; border: 1px solid #d5e1da; border-radius: 16px; }
 .book-chapter { display: grid; grid-template-columns: minmax(200px, 32%) 1fr; }
+.book-chapter[hidden] { display: none; }
 .book-chapter + .book-chapter { border-top: 1px solid #d9e4da; }
 .book-chapter h3 {
   display: flex;

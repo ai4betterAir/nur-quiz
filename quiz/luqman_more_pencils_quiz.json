@@ -1,0 +1,110 @@
+[
+  {
+    "question": "In the recording story, why did Hana think Sami had missed a word?",
+    "options": [
+      "She had started the recording too late",
+      "Her sheet said “wise” where he read “forbearing”",
+      "She had read the closing line first",
+      "His copy was missing the page about anger"
+    ],
+    "answer": "Her sheet said “wise” where he read “forbearing”",
+    "explanation": "Each child had picked a different description from the same entry.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_pencils",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What tells the two readers that entry 27 preserves a second wording?",
+    "options": [
+      "A second speaker in the room",
+      "A correction written by Hana",
+      "A phrase introducing another narration",
+      "A new number at the top of the page"
+    ],
+    "answer": "A phrase introducing another narration",
+    "explanation": "The book explicitly introduces another telling before giving the description “wise”.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_pencils",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which pupil shows the forbearance mentioned in the first wording of entry 27?",
+    "options": [
+      "A pupil who memorises the poem",
+      "A pupil who spots a spelling error",
+      "A pupil who stays calm when teased",
+      "A pupil who finishes the recording"
+    ],
+    "answer": "A pupil who stays calm when teased",
+    "explanation": "Forbearance is the ability to hold back an angry reaction.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_pencils",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What happens to the ending when entry 153 moves from one person to the other in this edition?",
+    "options": [
+      "It turns the second line into a question",
+      "It switches from work to speech",
+      "It leaves the second line empty",
+      "It uses the same phrase again"
+    ],
+    "answer": "It uses the same phrase again",
+    "explanation": "Both halves end with “in his work”. The labels for the two people change.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_pencils",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which note about entry 153 separates an observation from a proposed explanation?",
+    "options": [
+      "The second ending must refer to speech.",
+      "The translator clearly left out a word.",
+      "The endings match. We need evidence to explain why.",
+      "Both people must act in exactly the same way."
+    ],
+    "answer": "The endings match. We need evidence to explain why.",
+    "explanation": "We can check that the endings match. This page alone cannot tell us whether the repetition was intended.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_pencils",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Sami finds a different ending in a second edition. How should he record it?",
+    "options": [
+      "Replace the first ending without a note",
+      "Combine both endings into one quotation",
+      "List each wording beside the edition it came from",
+      "Choose the version that is easier to record"
+    ],
+    "answer": "List each wording beside the edition it came from",
+    "explanation": "Keeping the versions separate lets another reader check the difference.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_pencils",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

@@ -1,12 +1,73 @@
 # Book 2 · The Wisdom of Hakim Luqman
 
+[Open the full collection](https://ai4betterair.github.io/nur-quiz/luqman.html) · [Read just the eight additions](https://ai4betterair.github.io/nur-quiz/luqman.html?view=new#contents) · [Read the questions in order](question-progress.md#384-two-pencils-and-a-missing-difference)
+
+The collection now has **34 lessons and 201 questions**. The second review added **eight stories and 48 questions** using **12** previously held entries. This brings coverage to **151 of 162** numbered entries. Eleven remain outside the quizzes. Coverage includes passages used for comparison, as well as those used for their teaching. It does not imply authentication of any individual saying.
+
 ## Scope and starting point
 
 Use the supplied 75-page scan of *Wisdom of Hakim Luqmaan · 500 Gems*, English edition 1425 / 2004, edited by Mufti A. H. Elias. The foreword on PDF pages 2–3 explains that a numbered entry may contain several pieces of advice. The numbering runs to 162. The book contains sayings and short reports rather than 500 separate quiz questions.
 
 At the [starting revision](https://github.com/ai4betterAir/nur-quiz/tree/db42ad0a337781673ad7f4111ab4ae626556bbcd), [the heart and tongue](../stories/luqman_heart_tongue.json) has four questions and [Luqmān’s counsel in the Qur’an](../stories/luqman_advice.json) has five. The second lesson also cites Ibn Kathīr and remains counted under that work in the archive inventory. Reuse both in the reading order without adding their questions to the subject twice.
 
-## Writing plan
+## Second review of the 23 held entries
+
+[Original selection](https://github.com/ai4betterAir/nur-quiz/blob/6738e24cd31c8b98b6d9d6ae67ea7d1c3ad47f49/docs/luqman-plan.md) · [First release coverage](#first-release-coverage)
+
+1. Read each passage in the scan and follow its note where available. Check other readings for overlap.
+2. Use the clear part of an entry or ask what a reader can actually establish. Give a separate source for Qur’anic and hadith material. Keep unsupported interpretations out of the answer keys.
+3. Write eight short stories with six questions each. Place them alongside the existing lessons, with a separate view for the additions. Retain the order, keys and progress identifiers of the earlier quizzes.
+4. Check all answers, distractors, source links, navigation, age filters, counts and layouts in the site. Keep the material in draft status for independent review.
+
+### Selected passages
+
+| Entry | PDF page | Scope of the lesson |
+|---|---|---|
+| 27, 153 | 23, 62 | Compare a marked alternative reading in 27 with the repeated ending in 153. Leave the meaning of the eye idiom and any proposed repair to 153 open. |
+| 43 | 26 | Separate an existing promise from an extra offer. The timing question in the English text prompts the example. The duty to honour a pledge is sourced separately to Qur’an 17:34. |
+| 76–77 | 36 | Both wordings ask readers to consider what they welcome and dislike. Compare them without giving either wording priority or promising a particular outcome. |
+| 83 | 38 | Examine how a gift can colour judgement of a different action. Use a school example and Qur’an 4:135. Omit the account of grave harm and its judgement on a person. |
+| 32, 119 | 24, 52 | Take the questions of family duties and responding to an elder. Teach the limits of compliance from Qur’an 31:14–15. Do not infer divine approval of a particular parent or require automatic agreement. |
+| 131, 134 | 56–57 | Separate the reported reaction of Dāwūd from guesses about his thoughts. Compare entry 134 with Qur’an 31:12 and the caution in Ibn Kathīr’s commentary. Omit any claim that the reported choice is established history. |
+| 158 | 63–64 | Use the opening reference to reliance on Allah and acceptance. Leave the final clause about action unresolved. Source the teaching about seeking help and making an effort to Ṣaḥīḥ Muslim 2664. |
+| 161 | 64 | Use the image of a child among family as a prompt for a story about play and service. Leave the gender judgement out. Distinguish the two reports from ʿĀʾishah from the editor’s example. |
+
+### New readings in book order
+
+| Story | Source in the scan | Quiz and answer key |
+|---|---|---|
+| [Two Pencils and a Missing Difference](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_pencils&view=new) | PDF pp. 23 and 62 of the 75-page edition · Entries 27 and 153 | [6 questions](../quiz/luqman_more_pencils_quiz.json) |
+| [Before the Parcels Leave](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_labels&view=new) | PDF p. 26 of the 75-page edition · Entry 43 | [6 questions](../quiz/luqman_more_labels_quiz.json) |
+| [The Voice Behind the Curtain](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_sound&view=new) | PDF p. 36 of the 75-page edition · Entries 76–77 | [6 questions](../quiz/luqman_more_sound_quiz.json) |
+| [The Boy Who Bought the Paint](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_scorecard&view=new) | PDF p. 38 of the 75-page edition · Entry 83 | [6 questions](../quiz/luqman_more_scorecard_quiz.json) |
+| [A Kind Way to Say No](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_register&view=new) | PDF pp. 24 and 52 of the 75-page edition · Entries 32 and 119 | [6 questions](../quiz/luqman_more_register_quiz.json) |
+| [The Caption Under the Picture](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_caption&view=new) | PDF pp. 56–57 of the 75-page edition · Entries 131 and 134 | [6 questions](../quiz/luqman_more_caption_quiz.json) |
+| [The Kite That Flew on Sunday](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_kites&view=new) | PDF pp. 63–64 of the 75-page edition · Entry 158 | [6 questions](../quiz/luqman_more_kites_quiz.json) |
+| [One Ticket to the Kitchen](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_train&view=new) | PDF p. 64 of the 75-page edition · Entry 161 | [6 questions](../quiz/luqman_more_train_quiz.json) |
+
+The PDF page count starts at the cover. The accompanying sources below are distinct from the sayings in the scan.
+
+- The parcel, sound and art stories use [Qur’an 17:34](https://quran.com/17/34), [3:159](https://quran.com/3/159) and [4:135](https://quran.com/4/135) respectively.
+- The attendance story pairs [31:14](https://quran.com/31/14) with [31:15](https://quran.com/31/15). The caption exercise compares [31:12](https://quran.com/31/12) with [Ibn Kathīr’s Arabic commentary](https://quran.ksu.edu.sa/tafseer/katheer/sura31-aya12.html). See his caution about Saʿīd ibn Bashīr’s route from Qatādah following the account mentioned in entry 134.
+- The kite story draws on [Ṣaḥīḥ Muslim 2664](https://sunnah.com/muslim:2664). The train story uses [Sunan Abī Dāwūd 2578](https://sunnah.com/abudawud:2578) and [Ṣaḥīḥ al-Bukhārī 676](https://sunnah.com/bukhari:676). The children, dialogue and classroom situations are original examples.
+
+### Entries still outside the quizzes
+
+| Entry | PDF page | Decision |
+|---|---|---|
+| 12 | 19 | The word “patron” has no clear referent here. A question could suggest that kindness should be reserved for one class of person. |
+| 22 | 21 | The figurative language about divine agency needs qualified interpretation. The practical point about careful speech already has a lesson. |
+| 48 | 27–28 | The sweeping judgements about women would encourage learners to judge character from appearance or mannerisms. |
+| 70 | 35 | Omit the medical claim. The text supplies no clinical evidence for a quiz answer. |
+| 71 | 35 | This variant adds another medical claim. Repetition is insufficient support. |
+| 73 | 35 | Exclude the analogy endorsing physical punishment of children. |
+| 95 | 43 | The English word “masquerading” and the parallel reference to a mask in *Life and Times of the Messengers*, PDF p. 142, do not establish the intended scope. Avoid a general rule about clothing. |
+| 110 | 48 | The front and rear of a matter are left unexplained. Different readings could reverse the intended advice. |
+| 141 | 58 | Exclude the hazardous anecdote. Patience is addressed elsewhere without suggesting imitation. |
+| 145 | 60 | The broad statement about recreation and health is unsuitable for a factual answer. |
+| 148 | 61 | Leave out the medical assertions and the proposed remedy. |
+
+## First release plan
 
 The nine sections are NoorVerse groupings for this edition. Page references count from the cover. The same page sometimes contains the end of one entry and the start of another.
 
@@ -28,11 +89,11 @@ The nine sections are NoorVerse groupings for this edition. Page references coun
 3. Add a contents page and adjacent lesson links. Retain the earlier prophets collection and keep all existing quiz banks intact.
 4. Verify the reading order, answer keys, duplicate prompts, topic totals, layouts and both feedback paths. Release together. Independent subject review remains pending.
 
-## Entry coverage
+## First release coverage
 
 [Open the book](https://ai4betterair.github.io/nur-quiz/luqman.html) · [Browse all question texts and answer files](question-progress.md) · [Check the reading order](../stories/luqman-book.json)
 
-The collection has **26 lessons and 153 questions**. Of these, 144 questions are new and nine are reused. The new lessons draw on **139 of the 162 numbered entries**, as well as the opening and closing pages. The table identifies source material for the reading or its examples. Related sayings can be taught together. A citation here does not mean that every claim in an entry has been adopted or that each saying has a separate question.
+The first release had **26 lessons and 153 questions**. Of these, 144 questions were new and nine were reused. The first 24 new lessons drew on **139 of the 162 numbered entries**, as well as the opening and closing pages. The table identifies source material for the reading or its examples. Related sayings can be taught together. A citation here does not mean that every claim in an entry has been adopted or that each saying has a separate question.
 
 | New reading | PDF pages | Entry numbers or material |
 |---|---:|---|
@@ -61,7 +122,9 @@ The collection has **26 lessons and 153 questions**. Of these, 144 questions are
 | [When Knowing the Answer Is a Test](../stories/luqman_gem_limits.json) | 63–65 | 155–157, 159–160, 162 |
 | [A Lesson to Take Home](../stories/luqman_gem_close.json) | 65–72 | Conclusion, references and publication details |
 
-## Entries held back
+## Entries held back at first release
+
+This table records the earlier assessment. See the [second review](#second-review-of-the-23-held-entries) for current decisions.
 
 | Entry numbers | Reason |
 |---|---|
@@ -76,6 +139,6 @@ The collection has **26 lessons and 153 questions**. Of these, 144 questions are
 - The classroom stories are original applications. Entry 15 is used to discuss fairness during a disagreement that has already happened. Entry 122 is used for the limited point about direct observation. The lesson about elders encourages respectful listening and asking for clarification.
 - The source notes on PDF pages 67–70 are a starting point for a reviewer. Independent checking of the individual reports, translations and age recommendations remains open.
 
-## Maintaining the two books
+## Maintaining the collection
 
 The subject catalogue counts each quiz bank once. Book pages reuse those same banks. The chapter lists drive the contents and adjacent lesson links. The sync script compares every listed lesson to the filename in its source record. Run `npm run sync` after editing the lists, then `npm test` to verify titles, links, counts, answer keys and references. Compare the coverage table to any changes in the selected entry numbers.

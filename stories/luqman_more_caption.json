@@ -1,0 +1,92 @@
+{
+  "id": "luqman_more_caption",
+  "title": "The Caption Under the Picture",
+  "subtitle": "What can a storyteller put in a speech bubble?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "luqman_more_caption",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · Entries 131 and 134 · PDF pp. 56–57. The book collects sayings attributed to Luqmān. The modern story is an original example. Independent review is pending.",
+  "summary": "The class has space for two captions about Luqmān. Amina must decide which words belong under “The Qur’an says” and which need another label.",
+  "sections": [
+    {
+      "heading": "An empty speech bubble",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "Amina drew an open book for the class display. A speech bubble floated above each page. She wanted the first bubble to show what Dāwūd thought after hearing Luqmān’s reply to a question.",
+        "“Where does it give his exact thoughts?” her partner asked. Amina read the account again."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "A pause in the account",
+      "certainty": "tradition",
+      "label": "Attributed report · Entry 131",
+      "paragraphs": [
+        "In the collection, Dāwūd asks Luqmān how he found the morning. After Luqmān replies, the report describes Dāwūd reflecting in wonder. It gives no words for his thoughts. Amina replaced the empty bubble with a short description of his reaction."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "What the verse says",
+      "certainty": "quran",
+      "label": "Qur’an 31:12",
+      "paragraphs": [
+        "The verse says Allah gave Luqmān wisdom and called him to be grateful. Amina could put that much under the Qur’an heading. A story she had heard about how he received wisdom would need its own source."
+      ],
+      "sourceIds": [
+        "wisdom"
+      ]
+    },
+    {
+      "heading": "What a commentary adds",
+      "certainty": "tradition",
+      "label": "Entry 134 · Ibn Kathīr on Qur’an 31:12",
+      "paragraphs": [
+        "Entry 134 attributes to Qatādah a report about Luqmān being offered a choice between wisdom and prophethood. Ibn Kathīr records this account in his commentary and points out a weakness in the way it was passed down. The choice is absent from the verse itself.",
+        "Amina made a second caption headed “A report discussed by Ibn Kathīr”. She included his caution beside it so nobody had to turn the page to find it."
+      ],
+      "sourceIds": [
+        "book",
+        "wisdom",
+        "tafsir"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Describing a reaction is different from quoting a person’s thoughts.",
+    "Read the verse itself before deciding which details to attribute to it.",
+    "When a commentator raises a concern about a report, include that caution with the report."
+  ],
+  "sources": [
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF pp. 56–57 of the 75-page edition · Entries 131 and 134",
+      "usage": "Entry 131 describes Dāwūd’s reaction. Entry 134 gives an account attributed to Qatādah. Note 100 appears on PDF p. 69."
+    },
+    {
+      "id": "wisdom",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "Verse 31:12",
+      "url": "https://quran.com/31/12",
+      "usage": "The verse mentions the gift of wisdom and the instruction to give thanks."
+    },
+    {
+      "id": "tafsir",
+      "kind": "commentary",
+      "title": "Ibn Kathīr, commentary on Sūrah Luqmān",
+      "locator": "Commentary on 31:12 · report from Qatādah through Saʿīd ibn Bashīr · Arabic",
+      "url": "https://quran.ksu.edu.sa/tafseer/katheer/sura31-aya12.html",
+      "usage": "Ibn Kathīr records the account about a choice and flags a weakness in its transmission."
+    }
+  ]
+}

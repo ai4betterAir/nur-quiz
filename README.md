@@ -29,7 +29,7 @@ A topic guide reuses an existing bank. Mark the story and its index entry with `
 | Read online | Coverage and source notes | Lesson order |
 |---|---|---|
 | [The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) | [Chapter plan](docs/stories-of-the-prophets-plan.md) | [Al-Saʿdī](stories/saadi-book.json) |
-| [The Wisdom of Hakim Luqman](https://ai4betterair.github.io/nur-quiz/luqman.html) | [Entry inventory](docs/luqman-plan.md) | [Luqmān](stories/luqman-book.json) |
+| [The Wisdom of Hakim Luqman](https://ai4betterair.github.io/nur-quiz/luqman.html) · [New lessons only](https://ai4betterair.github.io/nur-quiz/luqman.html?view=new#contents) | [Entry inventory](docs/luqman-plan.md) | [Luqmān](stories/luqman-book.json) |
 | [The Sublime Beauty of the Prophet](https://ai4betterair.github.io/nur-quiz/shamail.html) | [Chapter plan and report references](docs/shamail-plan.md) | [Al-Tirmidhī](stories/shamail-book.json) |
 | [Early Days by Ibn Kathīr](https://ai4betterair.github.io/nur-quiz/early-days.html) · [New lessons only](https://ai4betterair.github.io/nur-quiz/early-days.html?view=new#contents) | [Existing and new lessons](docs/early-days-plan.md) | [Early Days](stories/early-days-book.json) |
 | [The Life of the Prophet Muḥammad, volume II](https://ai4betterair.github.io/nur-quiz/seerah.html) · [New lessons only](https://ai4betterair.github.io/nur-quiz/seerah.html?view=new#contents) | [Seerah source inventory](docs/seerah-plan.md) | [Volume II](stories/seerah-book.json) |
@@ -43,6 +43,6 @@ A book links to the existing story IDs, so the same questions can be used in top
 
 For a book with parallel editions, list both filenames in the collection’s `source` array and reference both in each quiz. The sync script compares each edition against the same list of lessons.
 
-Early Days, volume II of the Seerah, Winning Hearts & Souls, Miracles & Merits, Discourses, Life and Times and the Atlas use the optional `newPrefix` in the collection configuration to mark the lessons added with each collection. The `?view=new` link filters the contents and carries that selection through story navigation and quiz feedback. With JavaScript disabled, the complete contents and lesson links remain available.
+The second Luqmān selection, Early Days, volume II of the Seerah, Winning Hearts & Souls, Miracles & Merits, Discourses, Life and Times and the Atlas use the optional `newPrefix` in the collection configuration to mark the lessons added with each collection. The `?view=new` link filters the contents and carries that selection through story navigation and quiz feedback. With JavaScript disabled, the complete contents and lesson links remain available.
 
 When a lesson appears in two books, the first collection keeps the original link. Later collections add `book` to the shared lesson URL. Check [Luqmān’s advice in Life and Times](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_advice&book=messengers) and [the same reading in Luqman](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_advice). In each book, check the adjacent readings, quiz title and return link after answering a question.

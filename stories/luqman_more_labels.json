@@ -1,0 +1,82 @@
+{
+  "id": "luqman_more_labels",
+  "title": "Before the Parcels Leave",
+  "subtitle": "A promise, a favour and a clock that keeps ticking",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_more_labels",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · Entry 43 · PDF p. 26. The book collects sayings attributed to Luqmān. The modern story is an original example. Independent review is pending.",
+  "summary": "Zahra can make beautiful paper flowers. At ten minutes to four, the people collecting parcels are looking for something much plainer.",
+  "sections": [
+    {
+      "heading": "Ten minutes to go",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "Zahra had promised to put a family name on each parcel before the drivers arrived at four. Then she saw a basket of coloured paper. A little paper flower would make each parcel look lovely.",
+        "At ten to four, nine flowers were ready. Six parcels still had no names. “Which of these goes in my car?” asked the first driver. Zahra looked at the string of flowers in her lap."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "Two kinds of work",
+      "certainty": "tradition",
+      "label": "A question from the collection · Entry 43",
+      "paragraphs": [
+        "The saying puts something people promised beside something they hurried to do without promising it. The English wording leaves room for questions about who was waiting. We can still ask which task someone else was counting on."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "What did I agree to do?",
+      "certainty": "quran",
+      "label": "Qur’an 17:34",
+      "paragraphs": [
+        "The verse closes by calling people to honour their commitments and reminding them that they will answer for those commitments. In Zahra’s case, the drivers have planned their route around the labels being ready."
+      ],
+      "sourceIds": [
+        "pledge"
+      ]
+    },
+    {
+      "heading": "A name on every parcel",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "Zahra put the flowers down. She told the driver how many labels were missing and asked her cousin to read out the names while she tied them on. They checked each one against the list. As the driver loaded the last box, Zahra tucked a flower under its string."
+      ],
+      "sourceIds": [
+        "book",
+        "pledge"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A promise helps another person make a plan.",
+    "An extra kindness can wait when a promised task is due.",
+    "If time is running short, tell the person waiting and ask for help."
+  ],
+  "sources": [
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF p. 26 of the 75-page edition · Entry 43",
+      "usage": "The question about timing and commitments prompts the parcel story. The wording leaves the speaker’s circumstances open."
+    },
+    {
+      "id": "pledge",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "Verse 17:34",
+      "url": "https://quran.com/17/34",
+      "usage": "The closing part of the verse concerns keeping commitments and answering for them."
+    }
+  ]
+}

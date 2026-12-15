@@ -1,0 +1,83 @@
+{
+  "id": "luqman_more_scorecard",
+  "title": "The Boy Who Bought the Paint",
+  "subtitle": "Can a kind gift change what a witness saw?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "luqman_more_scorecard",
+  "status": "draft",
+  "editorialNote": "The Wisdom of Hakim Luqman · Entry 83 · PDF p. 38. The book collects sayings attributed to Luqmān. The modern story is an original example. Independent review is pending.",
+  "summary": "Everyone at the club knew who had paid for the paint. Only two people knew what had happened to the winning design.",
+  "sections": [
+    {
+      "heading": "A gift for the club",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "When the club ran out of paint, Safwan used his savings to buy a new set. His cousin Huda helped him carry the tins upstairs. She was proud of him.",
+        "The club held a competition for a garden sign. Everyone could enter one drawing. Huda saw Safwan trace a little wren from Lina’s sketchbook after Lina had gone home. He entered the drawing under his own name. It won."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "What the applause can hide",
+      "certainty": "tradition",
+      "label": "A question prompted by entry 83",
+      "paragraphs": [
+        "A saying in the collection puts generosity alongside serious wrongdoing. It warns against admiring someone’s generosity so much that we overlook harm. In the club, the gift of paint was real. So was Lina’s work on the drawing."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    },
+    {
+      "heading": "When the witness is a cousin",
+      "certainty": "quran",
+      "label": "Qur’an 4:135",
+      "paragraphs": [
+        "The verse calls believers to stand for justice as witnesses for Allah, even if what they say goes against themselves or close relatives. A person’s wealth or poverty must not sway the account."
+      ],
+      "sourceIds": [
+        "justice"
+      ]
+    },
+    {
+      "heading": "What Huda could say",
+      "certainty": "editorial",
+      "label": "An original story",
+      "paragraphs": [
+        "Huda asked to speak to the teacher in private. “I saw Safwan trace the bird from Lina’s book. I don’t know if he asked her first.” The teacher put the award on hold and spoke to both pupils.",
+        "Lina had given Safwan permission to practise tracing. She had expected the bird to stay in his practice book. The club checked the competition rules with both pupils before judging the entries again."
+      ],
+      "sourceIds": [
+        "book",
+        "justice"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A good deed and a separate complaint each deserve a fair hearing.",
+    "Tell the part you witnessed and be clear about what you do not know.",
+    "Permission for one use of a drawing may leave another use undecided."
+  ],
+  "sources": [
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Wisdom of Hakim Luqman",
+      "file": "nur_quizbooks/466087309-The-Wisdom-of-Hakim-Luqman.pdf",
+      "locator": "PDF p. 38 of the 75-page edition · Entry 83",
+      "usage": "The opening warning against envying someone for generosity while overlooking harm prompts a new example. The incident in the story is fictional."
+    },
+    {
+      "id": "justice",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "Verse 4:135",
+      "url": "https://quran.com/4/135",
+      "usage": "The verse calls for truthful witness even when relatives are involved, regardless of wealth."
+    }
+  ]
+}

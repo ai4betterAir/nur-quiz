@@ -2,11 +2,11 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **2,404 questions**, all linked to 433 readings. The 415 earlier stories have 2,218 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. That makes 1,947 additions in 383 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 2,534 active questions across the site.
+Islamic Studies now has **2,452 questions** across 441 readings. These include 423 stories with 2,266 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. That makes 1,995 additions in 391 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 2,582 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
-[Read The Wisdom of Hakim Luqman](https://ai4betterair.github.io/nur-quiz/luqman.html) · [See the 139 entries used and 23 held back](luqman-plan.md)
+[Read the new Luqmān stories](https://ai4betterair.github.io/nur-quiz/luqman.html?view=new#contents) · [See how all 23 held entries were assessed](luqman-plan.md#second-review-of-the-23-held-entries)
 
 [Read The Sublime Beauty of the Prophet](https://ai4betterair.github.io/nur-quiz/shamail.html) · [See the 34 lessons and report numbers](shamail-plan.md)
 
@@ -38,11 +38,11 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | Discourses on Islamic Way of Life, volume I | 35 | 172 | All eight talks are represented, with four new readings per talk and three earlier quizzes. The lessons select examples and leave detailed legal arguments for further study. [Source inventory](discourses-plan.md). |
 | Winning Hearts & Souls | 38 | 189 | Two earlier lessons and 36 new readings from the preface and letters to the closing accounts. Further selections could cover other visiting groups and parallel pilgrimage reports. [Source inventory](hearts-plan.md). |
 | Miracles & Merits of Allah’s Messenger (both editions) | 38 | 189 | Two earlier quizzes and 36 new readings on family, companions, character and signs. Further selections could include more biographies of scribes and parallel accounts of shared meals. [Compare both editions](miracles-plan.md). |
-| The Wisdom of Hakim Luqman | 25 | 148 | The book page also includes a five-question lesson credited to *Life and Times*, giving 26 lessons and 153 questions in reading order. [Review 23 held entries](luqman-plan.md). |
+| The Wisdom of Hakim Luqman | 33 | 196 | The five-question lesson credited to *Life and Times* brings the full collection to 34 lessons and 201 questions. [See the 12 entries revisited and 11 still excluded](luqman-plan.md#second-review-of-the-23-held-entries). |
 | The Sublime Beauty of the Prophet | 34 | 168 | Includes two earlier quizzes with eight questions. Selected accounts cover 53 of 56 chapters plus the introductory biography and two appendices. Chapters 14–16 are excluded. [Review the source list](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 41 | 204 | The four earlier geography questions are joined by 40 readings and 200 questions about places, people, maps and dates. The conflicting dates for Bursa need historical review. [Source inventory](atlas-plan.md). |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **383** | **1,947** | |
+| **Total** | **391** | **1,995** | |
 
 The two *Miracles & Merits* files have different page layouts. All 38 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works now have a collection. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -50,15 +50,15 @@ The two *Miracles & Merits* files have different page layouts. All 38 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 158 | 171 |
-| Hadith | 5 | 324 | 329 |
+| Qur’an | 13 | 170 | 183 |
+| Hadith | 5 | 336 | 341 |
 | Seerah | 28 | 418 | 446 |
 | Fiqh (Islamic Rulings) | 5 | 39 | 44 |
 | Islamic History | 21 | 268 | 289 |
 | Prophets in Islam | 375 | 336 | 711 |
 | Worship (Ibadah) | 5 | 92 | 97 |
-| Islamic Manners and Character | 5 | 312 | 317 |
-| **Islamic Studies** | **457** | **1,947** | **2,404** |
+| Islamic Manners and Character | 5 | 336 | 341 |
+| **Islamic Studies** | **457** | **1,995** | **2,452** |
 
 ## Review still needed
 
@@ -4703,3 +4703,107 @@ Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF pp. 491–492 (492-page 
 3. Which metal does the coinage table associate with the dinar?
 4. Which coin does the atlas associate with a weight of silver?
 5. A record describes a field in faddans and a payment in dirhams. Which two tables should a reader open in order?
+
+### 384. [Two Pencils and a Missing Difference](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_pencils)
+
+The Wisdom of Hakim Luqman · PDF pp. 23 and 62 of the 75-page edition · Entries 27 and 153
+
+[Answers and explanations](../quiz/luqman_more_pencils_quiz.json)
+
+1. In the recording story, why did Hana think Sami had missed a word?
+2. What tells the two readers that entry 27 preserves a second wording?
+3. Which pupil shows the forbearance mentioned in the first wording of entry 27?
+4. What happens to the ending when entry 153 moves from one person to the other in this edition?
+5. Which note about entry 153 separates an observation from a proposed explanation?
+6. Sami finds a different ending in a second edition. How should he record it?
+
+### 385. [Before the Parcels Leave](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_labels)
+
+The Wisdom of Hakim Luqman · PDF p. 26 of the 75-page edition · Entry 43
+
+[Answers and explanations](../quiz/luqman_more_labels_quiz.json)
+
+1. What did Zahra promise to put on each parcel?
+2. Why did the first driver need Zahra’s help to start loading?
+3. Which pair of actions illustrates the timing question in entry 43?
+4. What reminder follows the instruction to honour pledges in Qur’an 17:34?
+5. With six parcels left, which plan best helps Zahra keep her word accurately?
+6. A friend is counting on you to open the hall at noon. You learn you will be late. What should you do first?
+
+### 386. [The Voice Behind the Curtain](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_sound)
+
+The Wisdom of Hakim Luqman · PDF p. 36 of the 75-page edition · Entries 76–77
+
+[Answers and explanations](../quiz/luqman_more_sound_quiz.json)
+
+1. Which part had Mariam practised for before the cast list went up?
+2. What common concern links entries 76 and 77 in the Luqmān collection?
+3. Which sequence reflects the guidance about decisions in Qur’an 3:159?
+4. What did the actors tell Mariam through their first rehearsal?
+5. What did Mariam roll over the card to make soft rain?
+6. Which conclusion fits the ending of Mariam’s story?
+
+### 387. [The Boy Who Bought the Paint](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_scorecard)
+
+The Wisdom of Hakim Luqman · PDF p. 38 of the 75-page edition · Entry 83
+
+[Answers and explanations](../quiz/luqman_more_scorecard_quiz.json)
+
+1. What had Safwan given the club before the drawing competition?
+2. How does the warning in entry 83 connect to the garden sign competition?
+3. Which detail makes Qur’an 4:135 especially relevant to Huda as a witness?
+4. Which statement could Huda make from her own observation before speaking to Lina?
+5. Why did the teacher still need to hear from Lina after Huda described the tracing?
+6. A witness learns that one entrant is much poorer than the other. How should that affect the account under Qur’an 4:135?
+
+### 388. [A Kind Way to Say No](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_register)
+
+The Wisdom of Hakim Luqman · PDF pp. 24 and 52 of the 75-page edition · Entries 32 and 119
+
+[Answers and explanations](../quiz/luqman_more_register_quiz.json)
+
+1. Why was the square beside Ismail’s name still empty?
+2. Which experience does Qur’an 31:14 recall when calling for gratitude to parents?
+3. What specific pressure from parents does Qur’an 31:15 tell a person to resist?
+4. What duty towards parents continues in the situation described in Qur’an 31:15?
+5. Which offer lets Bilal help his brother while keeping the register accurate?
+6. Which caption best distinguishes the Qur’anic passage from Bilal’s story?
+
+### 389. [The Caption Under the Picture](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_caption)
+
+The Wisdom of Hakim Luqman · PDF pp. 56–57 of the 75-page edition · Entries 131 and 134
+
+[Answers and explanations](../quiz/luqman_more_caption_quiz.json)
+
+1. What did Dāwūd ask Luqmān about in the account numbered 131?
+2. Why did Amina replace the speech bubble above the first page?
+3. Which caption can Amina support directly from Qur’an 31:12?
+4. To whom does entry 134 attribute the account about a choice?
+5. What caution from Ibn Kathīr belongs beside the account of the choice in entry 134?
+6. A display puts the reported choice under “Qur’an 31:12”. Which edit best repairs the source error?
+
+### 390. [The Kite That Flew on Sunday](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_kites)
+
+The Wisdom of Hakim Luqman · PDF pp. 63–64 of the 75-page edition · Entry 158
+
+[Answers and explanations](../quiz/luqman_more_kites_quiz.json)
+
+1. What was missing at the park on Saturday morning?
+2. Which two ideas appear together at the start of entry 158?
+3. Who narrates the hadith about pursuing what benefits us in Ṣaḥīḥ Muslim 2664?
+4. Which action in Hasan’s story pairs asking Allah for help with useful effort?
+5. After a missed deadline, which thought turns regret into a useful review?
+6. What does the Sunday ending show about the limits of Hasan’s effort?
+
+### 391. [One Ticket to the Kitchen](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_more_train)
+
+The Wisdom of Hakim Luqman · PDF p. 64 of the 75-page edition · Entry 161
+
+[Answers and explanations](../quiz/luqman_more_train_quiz.json)
+
+1. Where did Grandad ask Nura’s pretend train to take him first?
+2. Which action best shows the family image in entry 161 as Nura’s story uses it?
+3. How did ʿĀʾishah and the Prophet ﷺ race in the report in Sunan Abī Dāwūd 2578?
+4. What gave the Prophet’s playful remark after the later race its meaning?
+5. In ʿĀʾishah’s account in Ṣaḥīḥ al-Bukhārī 676, what did the Prophet ﷺ do at home before leaving for prayer?
+6. Which detail belongs only to the modern example in this lesson?
