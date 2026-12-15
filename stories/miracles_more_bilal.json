@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_bilal",
+  "title": "Bilāl’s Other Responsibility",
+  "subtitle": "A familiar voice and a quieter duty",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_bilal",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 94–95 · 337-page PDF p. 72. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "People could hear Bilāl ibn Rabāḥ whenever he called them to prayer. Another part of his work could easily have passed unnoticed.",
+  "sections": [
+    {
+      "heading": "Two names and a free man",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 94–95 · 337-page PDF p. 72",
+      "paragraphs": [
+        "Ibn Kathīr places Bilāl’s birth in Makkah. He explains why some people called him Ibn Ḥamāmah. Ḥamāmah was his mother. The account recalls how Bilāl held firmly to Islam through hardship and how Abū Bakr secured his freedom."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "What people heard and what children received",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 95 · 337-page PDF p. 72",
+      "paragraphs": [
+        "The author describes Bilāl as an eloquent speaker and one of those who called people to prayer. Then he adds a short detail about money. Bilāl kept funds available and had responsibility for spending on children."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "One line left on the poster",
+      "certainty": "editorial",
+      "label": "Reading reflection · 461-page PDF pp. 94–95 · 337-page PDF p. 72",
+      "paragraphs": [
+        "A class has drawn a mosque and written about Bilāl’s voice. With one line still blank, a pupil suggests adding the work he did for children. Now the poster shows two ways he served the community."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ḥamāmah was Bilāl’s mother.",
+    "Bilāl’s responsibilities included both a public call and the care of funds for children."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Two names and a free man · 461-page PDF pp. 94–95 · 337-page PDF p. 72",
+      "usage": "Account retold in “Two names and a free man”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "What people heard and what children received · 461-page PDF p. 95 · 337-page PDF p. 72",
+      "usage": "Account retold in “What people heard and what children received”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "One line left on the poster · 461-page PDF pp. 94–95 · 337-page PDF p. 72",
+      "usage": "Basis for the original study activity “One line left on the poster”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 94–95 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 72 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

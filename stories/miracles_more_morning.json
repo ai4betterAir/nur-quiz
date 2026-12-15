@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_morning",
+  "title": "A Prayer for the Giver",
+  "subtitle": "What two angels ask Allah each morning",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_morning",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 168 · 337-page PDF p. 125. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "Before a person opens a purse or chooses what to share, Ibn Kathīr invites the reader to consider two prayers. Each asks for a different outcome.",
+  "sections": [
+    {
+      "heading": "A reminder to Bilāl",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 168 · 337-page PDF p. 125",
+      "paragraphs": [
+        "In the chapter about generosity, the author brings together several reports. In one, the Prophet ﷺ encourages Bilāl to spend with trust in Allah’s provision. A nearby passage addresses the fear of losing what we have when we give."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "The two voices",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 168 · 337-page PDF p. 125",
+      "paragraphs": [
+        "In another report, two angels descend each morning. One asks Allah to grant a replacement to the person who gives. The other asks that the miser suffer a loss. The account gives the words of the prayers without setting a price or a repayment date for any gift."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A second notebook",
+      "certainty": "editorial",
+      "label": "Reading reflection · 461-page PDF p. 168 · 337-page PDF p. 125",
+      "paragraphs": [
+        "Musa brings a spare notebook to a collection for new students. He wonders whether another notebook will arrive on his desk tomorrow. His sister reads the account with him. They can find a prayer for the giver. They cannot find a promise about a particular notebook."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The reminder to Bilāl links spending with reliance on Allah.",
+    "The report gives no timetable for receiving a particular reward."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A reminder to Bilāl · 461-page PDF p. 168 · 337-page PDF p. 125",
+      "usage": "Account retold in “A reminder to Bilāl”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The two voices · 461-page PDF p. 168 · 337-page PDF p. 125",
+      "usage": "Account retold in “The two voices”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A second notebook · 461-page PDF p. 168 · 337-page PDF p. 125",
+      "usage": "Basis for the original study activity “A second notebook”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 168 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 125 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

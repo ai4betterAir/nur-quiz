@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_measures",
+  "title": "Two Tellings of the Barley",
+  "subtitle": "Reading two passages from Jābir side by side",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_measures",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 235–236, 242 · 337-page PDF pp. 174, 179. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "Imagine making a list of every meal mentioned in the chapter. Two pages describe a man receiving barley. Should a reader add two meals to the list straight away?",
+  "sections": [
+    {
+      "heading": "The container for ghee",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 235, 242 · 337-page PDF pp. 174, 179",
+      "paragraphs": [
+        "Jābir relates that Umm Mālik regularly took ghee to the Prophet ﷺ. When her children asked for soup, she went to the container she used for those gifts. She found ghee there and was able to feed them. The account later mentions her squeezing the container. This story appears twice in the chapter."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A household shares barley",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 235–236, 242 · 337-page PDF pp. 174, 179",
+      "paragraphs": [
+        "Nearby, Jābir describes a man asking for food and receiving half a wasq, a measure of barley. The man and his wife shared it with a third person. They continued to eat from the supply until they measured it. In one telling the English text calls the third diner their servant. In the other it says their guest."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Four passages, two entries in the notebook",
+      "certainty": "editorial",
+      "label": "Reading reflection · 461-page PDF pp. 235–236, 242 · 337-page PDF pp. 174, 179",
+      "paragraphs": [
+        "Layla draws a row for the ghee and another for the barley. Beside each she puts both page references. In the barley row she records both words for the third diner. The repeated details let her compare the tellings while leaving the difference visible."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Both appearances of the barley account name the same measure.",
+    "A changed word calls for a note before deciding whether a story is a separate event."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The container for ghee · 461-page PDF pp. 235, 242 · 337-page PDF pp. 174, 179",
+      "usage": "Account retold in “The container for ghee”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A household shares barley · 461-page PDF pp. 235–236, 242 · 337-page PDF pp. 174, 179",
+      "usage": "Account retold in “A household shares barley”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Four passages, two entries in the notebook · 461-page PDF pp. 235–236, 242 · 337-page PDF pp. 174, 179",
+      "usage": "Basis for the original study activity “Four passages, two entries in the notebook”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 235–236, 242 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 174, 179 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

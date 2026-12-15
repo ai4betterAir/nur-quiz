@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_flock",
+  "title": "A Young Shepherd’s Answer",
+  "subtitle": "Ibn Masʿūd remembers a trust and a question",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_flock",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 233–234 · 337-page PDF p. 173. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "Two travellers asked a young shepherd for milk. The shortest answer would have been yes. Ibn Masʿūd added something the visitors needed to know about the flock.",
+  "sections": [
+    {
+      "heading": "Someone else’s sheep",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 233 · 337-page PDF p. 173",
+      "paragraphs": [
+        "Ibn Masʿūd recalls tending sheep belonging to ʿUqbah ibn Abī Muʿayṭ. The Prophet ﷺ and Abū Bakr came by. When they asked about milk, the boy explained that the animals had been placed in his care. His answer drew a distinction between looking after something and owning it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A request of his own",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 233–234 · 337-page PDF p. 173",
+      "paragraphs": [
+        "In the account, the Prophet ﷺ asked him to bring a young ewe that had never mated. Ibn Masʿūd describes milk coming from her, enough for the Prophet ﷺ and Abū Bakr to drink. The boy later went to the Prophet ﷺ with a request of his own. He wanted to learn the words he had heard. The Prophet ﷺ prayed for mercy for him and recognised his eagerness to learn."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A box of supplies",
+      "certainty": "editorial",
+      "label": "Reading reflection · 461-page PDF pp. 233–234 · 337-page PDF p. 173",
+      "paragraphs": [
+        "A teacher leaves a box of coloured pencils with Amina to look after until the next class. A friend asks for a set to keep. Amina explains that she can guard the pencils and ask the teacher about the request."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The young shepherd made his responsibility clear to the travellers.",
+    "His curiosity led him back to ask for a lesson."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Someone else’s sheep · 461-page PDF p. 233 · 337-page PDF p. 173",
+      "usage": "Account retold in “Someone else’s sheep”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A request of his own · 461-page PDF pp. 233–234 · 337-page PDF p. 173",
+      "usage": "Account retold in “A request of his own”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A box of supplies · 461-page PDF pp. 233–234 · 337-page PDF p. 173",
+      "usage": "Basis for the original study activity “A box of supplies”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 233–234 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 173 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

@@ -1,12 +1,59 @@
 # Book 7 · Miracles & Merits of Allah’s Messenger
 
-## Assessment
+[Open the full collection](https://ai4betterair.github.io/nur-quiz/miracles.html) · [Read the 20 additions](https://ai4betterair.github.io/nur-quiz/miracles.html?view=new#contents) · [View all 100 new questions in order](question-progress.md#392-a-life-across-two-migrations)
+
+The collection now has **58 lessons and 289 questions**. This release adds **20 readings and 100 questions**. The 38 earlier lessons keep their question banks and their order. The “New lessons only” view shows this second selection. Both layouts count towards a single assessment of the work.
+
+## Second selection
+
+Start with the [38 existing lessons](#first-release-inventory) and their 189 questions. Read both layouts of the supplied Darussalam volume and check other Islamic Studies collections before choosing an episode. Plan eight biographical readings in sections 2–3, four on conduct and generosity in section 4 and eight on shared food in section 7. Write five new questions per reading. Keep the earlier lesson IDs and question banks intact.
+
+### Selection decisions
+
+- Revisit Barakah’s family and journeys without repeating the [visit after the Prophet’s death](../stories/miracles_visit.json). Focus on Anas’s experience of prayer and the work Bilāl did for children. The [announcement of prayer](../stories/sirah_voice.json) already has a quiz.
+- Distinguish a scribe’s work in Madinah from a claim about all revelation. Leave contested dates and the witness list in the account of Thābit out of the questions. The name and lineage given in the notice on p. 108 of the 461-page PDF need further checking. Omit that biography.
+- The [letter and signet](../stories/shamail_letters.json) and [delegation from Najrān](../stories/hearts_trust.json) are already covered. Ask about the keeper of the seal and the recovery attempt. Do not repeat the letter’s requirements, the metal or the order of the ring’s owners.
+- Count the two appearances of Ibn ʿAbbās’s wind comparison once. Give the author’s estimate about al-ʿAbbās a different status from the account of what he carried.
+- Compare both tellings of Umm Mālik’s ghee and the barley. The English text gives different descriptions of a third diner. Do not fix a single identity or count a second meal from the repeated passage. Preserve the author’s uncertainty about the two bowls. Leave the [pooling of food at Tabūk](../stories/hearts_food.json) in its existing quiz.
+
+### Second selection in reading order
+
+Page numbers count from the cover of each PDF. Matching passages in these files represent one work. Each row identifies a teaching focus, not an independent assessment of the report’s authenticity.
+
+| Reading | 461-page PDF | 337-page PDF | Focus |
+|---|---|---|---|
+| [A Life Across Two Migrations](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_barakah&view=new) | 89 | 68 | Family names, caregiving and two migrations · [5 questions](../quiz/miracles_more_barakah_quiz.json) |
+| [Two Names Beside Each Other](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_salma&view=new) | 90–91 | 69 | Salmā, Salamah and their different roles in a family · [5 questions](../quiz/miracles_more_salma_quiz.json) |
+| [Anas Looks Back](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_vineyard&view=new) | 93–94 | 70–71 | A request from Umm Sulaym and two memories of prayer · [5 questions](../quiz/miracles_more_vineyard_quiz.json) |
+| [Bilāl’s Other Responsibility](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_bilal&view=new) | 94–95 | 72 | Family, freedom, the call to prayer and care for children · [5 questions](../quiz/miracles_more_bilal_quiz.json) |
+| [Who Wrote When Ubayy Was Away?](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_reciter&view=new) | 100 | 75–76 | Ubayy, Zayd and the geographical limits of a claim · [5 questions](../quiz/miracles_more_reciter_quiz.json) |
+| [One House in Two Life Stories](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_house&view=new) | 101, 106–107 | 76, 80–81 | Al-Arqam’s home and the new ties ʿĀmir made in Madinah · [5 questions](../quiz/miracles_more_house_quiz.json) |
+| [A Spokesman Takes Up a Pen](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_notes&view=new) | 101–102, 113 | 77, 85 | Thābit’s work for a delegation and a separate writing assignment · [5 questions](../quiz/miracles_more_notes_quiz.json) |
+| [A Ring in Someone’s Care](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_keeper&view=new) | 114–116 | 86–87 | Muʿayqīb’s responsibilities and the later loss of the ring · [5 questions](../quiz/miracles_more_keeper_quiz.json) |
+| [A Guest at the Table](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_courtesy&view=new) | 160, 163 | 119, 121 | Discretion when correcting speech and responding to food · [5 questions](../quiz/miracles_more_courtesy_quiz.json) |
+| [How Far Can a Gift Reach?](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_wind&view=new) | 160, 165 | 119, 123 | A description of giving in Ramadan and the author’s explanation · [5 questions](../quiz/miracles_more_wind_quiz.json) |
+| [What al-ʿAbbās Could Carry](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_bundle&view=new) | 167 | 124 | A gift, a heavy bundle and an estimate · [5 questions](../quiz/miracles_more_bundle_quiz.json) |
+| [A Prayer for the Giver](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_morning&view=new) | 168 | 125 | Spending, trust and the two morning prayers · [5 questions](../quiz/miracles_more_morning_quiz.json) |
+| [The Last Two at the Pot](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_laban&view=new) | 232–233 | 172–173 | Abū Hurayrah’s worry, the guests and the order of serving · [5 questions](../quiz/miracles_more_laban_quiz.json) |
+| [A Young Shepherd’s Answer](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_flock&view=new) | 233–234 | 173 | Ibn Masʿūd’s trust and request to learn · [5 questions](../quiz/miracles_more_flock_quiz.json) |
+| [Did the Gift Arrive?](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_peg&view=new) | 234–235 | 173–174 | Umm Sulaym and Rabībah check what happened to a gift · [5 questions](../quiz/miracles_more_peg_quiz.json) |
+| [Two Tellings of the Barley](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_measures&view=new) | 235–236, 242 | 174, 179 | How the ghee and barley accounts recur with different wording · [5 questions](../quiz/miracles_more_measures_quiz.json) |
+| [The Guests Who Waited](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_bowl&view=new) | 237–238 | 175–176 | Two bowls, different witnesses and a cautious comparison · [5 questions](../quiz/miracles_more_bowl_quiz.json) |
+| [Counting Everyone at Lunch](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_portion&view=new) | 239 | 177 | Setting aside portions for absent people · [5 questions](../quiz/miracles_more_portion_quiz.json) |
+| [A Sack on a Journey](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_sack&view=new) | 241–242 | 178–179 | Abū Hurayrah’s dates and the order of invitations · [5 questions](../quiz/miracles_more_sack_quiz.json) |
+| [The Last Visitors in Line](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_key&view=new) | 243 | 180 | A household store and the view from the back of the group · [5 questions](../quiz/miracles_more_key_quiz.json) |
+
+### Checks before release
+
+Compare names, the order of events and the limits of each claim in both PDFs. Verify question uniqueness, source references, answer choices, explanations, topic counts, links between lessons, practice, tests and the filtered contents on a phone and a larger screen. Keep these readings in draft status pending independent subject review.
+
+## First release assessment
 
 At the [Book 6 release](https://github.com/ai4betterAir/nur-quiz/tree/9ca8e1ff8488797e6f5effd385fe7c7656e81320), two quizzes use this work by Ibn Kathīr. [Rain on Two Fridays](../quiz/rain_two_fridays_quiz.json) has four questions on the requests during two sermons. [Water for the Travellers](../quiz/water_at_zawra_quiz.json) has five on ablution and the vessels mentioned by Anas. Keep their IDs, questions and explanations.
 
 Both PDFs credit Darussalam and identify the work as drawn from *Al-Bidāyah wa-l-Nihāyah*. File 436474377 has 461 pages and file 488642615 has 337. Compare the accounts by wording, names and sequence. Page offsets change throughout the book. Count a shared account once and give both PDF locations. These are two layouts of one work, so their agreement supplies no independent corroboration.
 
-## Reading plan
+## First release plan
 
 Choose three new readings per section. Give each five original questions with explanations. Place the two earlier readings in section 6. Keep this collection in Hadith alongside the earlier quizzes. The headings group related accounts for learners.
 
@@ -27,11 +74,11 @@ Choose three new readings per section. Give each five original questions with ex
 
 These are selected passages across the volume. Avoid repeating questions from *The Sublime Beauty of the Prophet* about the mattress, the reason for prolonged prayer or writing down revelation. Distinguish Qur’anic references from narrators’ recollections and the historian’s comments. Leave disputed chronologies, polemics, medical accounts and detailed conflicts for separate study. The page notes allow readers to locate the accounts. Independent scholarly review is pending.
 
-## Lesson inventory
+## First release inventory
 
-[Read all 38 lessons](https://ai4betterair.github.io/nur-quiz/miracles.html) · [Read the 36 additions](https://ai4betterair.github.io/nur-quiz/miracles.html?view=new#contents)
+[Original 38-lesson selection](https://github.com/ai4betterAir/nur-quiz/tree/932c17899f43b78602a7dea5c3fe31c799e0b6fd/stories/miracles-book.json) · “New” in this table refers to the first release.
 
-The new questions bring Hadith to 304 and Islamic Studies to 1,864. The 189 questions in reading order include the nine earlier questions. Each question links to a passage and both editions. The question counts below link to the answer keys and explanations.
+At that release the new questions brought Hadith to 304 and Islamic Studies to 1,864. The 189 questions in reading order include the nine earlier questions. Each question links to a passage and both editions. The question counts below link to the answer keys and explanations.
 
 | Lesson | Status | 461-page PDF | 337-page PDF | Questions |
 | --- | --- | --- | --- | ---: |

@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_reciter",
+  "title": "Who Wrote When Ubayy Was Away?",
+  "subtitle": "A statement about being first needs a place",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_reciter",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 100 · 337-page PDF pp. 75–76. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "A reader comes across a claim that Ubayy ibn Kaʿb was the first to write down revelation for the Prophet ﷺ. A few lines further on, Ibn Kathīr gives an important clue about where to place that claim.",
+  "sections": [
+    {
+      "heading": "A reciter with a pen",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 100 · 337-page PDF pp. 75–76",
+      "paragraphs": [
+        "The biographical notice honours Ubayy as an outstanding reciter of the Qur’an. It also describes him writing down revelation in the Prophet’s presence. One account says that Zayd ibn Thābit would write when Ubayy was away."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "The importance of Madinah",
+      "certainty": "commentary",
+      "label": "Ibn Kathīr’s comment · 461-page PDF p. 100 · 337-page PDF p. 76",
+      "paragraphs": [
+        "Ibn Kathīr explains that the statement about being first concerns the Prophet’s dictation in Madinah. Earlier passages had been revealed in Makkah, where other Companions wrote them down. Ubayy had been absent from that earlier setting."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A caption for the display",
+      "certainty": "editorial",
+      "label": "Reading reflection · 461-page PDF p. 100 · 337-page PDF pp. 75–76",
+      "paragraphs": [
+        "A pupil’s caption reads “The first person ever to write revelation”. Adding the place and identifying the account makes a more careful caption. “A report names Ubayy as the first to write down revelation in the Prophet’s presence in Madinah.”"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ubayy was known for reciting as well as writing.",
+    "A claim about who was first may depend on the place and period under discussion."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A reciter with a pen · 461-page PDF p. 100 · 337-page PDF pp. 75–76",
+      "usage": "Account retold in “A reciter with a pen”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The importance of Madinah · 461-page PDF p. 100 · 337-page PDF p. 76",
+      "usage": "Author’s discussion summarised in “The importance of Madinah”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A caption for the display · 461-page PDF p. 100 · 337-page PDF pp. 75–76",
+      "usage": "Basis for the original study activity “A caption for the display”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 100 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 75–76 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_peg",
+  "title": "Did the Gift Arrive?",
+  "subtitle": "Why Umm Sulaym went to check a delivery",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_peg",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 234–235 · 337-page PDF pp. 173–174. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "Umm Sulaym expected an empty container to come back from an errand. Instead, the one hanging on the peg was so full that ghee was dripping from it.",
+  "sections": [
+    {
+      "heading": "The errand",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 234 · 337-page PDF p. 173",
+      "paragraphs": [
+        "Umm Sulaym had collected ghee, called samn in the book, and filled a container with it. She asked Rabībah to take it to the Prophet ﷺ. Rabībah delivered the gift. The container was emptied and returned to her. Finding Umm Sulaym away, she hung it on a peg."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "What had happened?",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 234 · 337-page PDF pp. 173–174",
+      "paragraphs": [
+        "When Umm Sulaym came home, the full container made her wonder whether the gift had ever reached its destination. Rabībah suggested asking the Prophet ﷺ. The two went together, and he confirmed the delivery."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "The gift goes further",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 234–235 · 337-page PDF pp. 173–174",
+      "paragraphs": [
+        "In the account, the Prophet ﷺ spoke of Allah providing for Umm Sulaym after she had given the gift. He encouraged her to eat from it and feed others. Back at home she put some into a larger pot and used what was left over a period she recalled as a month or two."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Seeing the container full did not tell Umm Sulaym what had happened earlier.",
+    "A question to the recipient cleared up the doubt."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The errand · 461-page PDF p. 234 · 337-page PDF p. 173",
+      "usage": "Account retold in “The errand”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "What had happened? · 461-page PDF p. 234 · 337-page PDF pp. 173–174",
+      "usage": "Account retold in “What had happened?”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The gift goes further · 461-page PDF pp. 234–235 · 337-page PDF pp. 173–174",
+      "usage": "Account retold in “The gift goes further”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 234–235 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 173–174 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

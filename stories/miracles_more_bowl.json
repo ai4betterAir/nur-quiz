@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_bowl",
+  "title": "The Guests Who Waited",
+  "subtitle": "Two descriptions of food that lasted",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_bowl",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 237–238 · 337-page PDF pp. 175–176. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "One narrator remembers people changing places around a dish. Another remembers guests who would hardly begin. Ibn Kathīr wonders whether the same bowl might appear in both accounts.",
+  "sections": [
+    {
+      "heading": "From morning to midday",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 237 · 337-page PDF pp. 175–176",
+      "paragraphs": [
+        "Samurah ibn Jundab describes a bowl of tharīd, a dish containing meat. People ate from morning until the time of the midday prayer. As one group left, another sat down. Asked whether the bowl was being filled again, Samurah pointed towards the sky."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A family waiting for its host",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 237–238 · 337-page PDF p. 176",
+      "paragraphs": [
+        "ʿAbd al-Raḥmān ibn Abī Bakr describes his father bringing home three guests from al-Ṣuffah. The household offered supper, but the guests wanted to wait for Abū Bakr. He came home late, after the night prayer. When they finally ate, the family saw more food in the dish than they had expected. Abū Bakr later took it to the Prophet ﷺ."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A possibility left open",
+      "certainty": "commentary",
+      "label": "Ibn Kathīr’s comment · 461-page PDF p. 237 · 337-page PDF p. 176",
+      "paragraphs": [
+        "Ibn Kathīr suggests that the bowl in the first account may have been the one in the second. He leaves that identification open. The two stories can be compared without claiming to know that they describe one bowl."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Samurah remembers changing groups of diners. ʿAbd al-Raḥmān remembers guests waiting for his father.",
+    "The possible link between the bowls comes from the author’s comment."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "From morning to midday · 461-page PDF p. 237 · 337-page PDF pp. 175–176",
+      "usage": "Account retold in “From morning to midday”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A family waiting for its host · 461-page PDF pp. 237–238 · 337-page PDF p. 176",
+      "usage": "Account retold in “A family waiting for its host”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A possibility left open · 461-page PDF p. 237 · 337-page PDF p. 176",
+      "usage": "Author’s discussion summarised in “A possibility left open”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 237–238 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 175–176 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

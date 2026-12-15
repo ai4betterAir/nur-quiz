@@ -105,7 +105,7 @@ const collections = [
       "436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
       "488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf"
     ],
-    first: "miracles_pledge", parts: 12, bookends: false, newPrefix: "miracles_"
+    first: "miracles_pledge", parts: 12, bookends: false, newPrefix: "miracles_more_"
   },
   {
     id: "discourses", title: "Discourses on Islamic Way of Life · Vol. I", page: "discourses.html",

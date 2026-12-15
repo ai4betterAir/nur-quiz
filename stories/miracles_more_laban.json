@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_laban",
+  "title": "The Last Two at the Pot",
+  "subtitle": "Abū Hurayrah serves the guests before taking a drink",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_laban",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 232–233 · 337-page PDF pp. 172–173. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "Abū Hurayrah was very hungry. He had just seen a pot of laban, a dairy drink, when the Prophet ﷺ gave him a task that made him wonder whether any would be left for him.",
+  "sections": [
+    {
+      "heading": "A hope behind a question",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 232 · 337-page PDF p. 172",
+      "paragraphs": [
+        "Abū Hurayrah recalls asking Abū Bakr and then ʿUmar about a verse of the Qur’an. He hoped someone would notice his hunger. When the Prophet ﷺ came by, he smiled and invited Abū Hurayrah to follow him. At home they found that someone had sent a gift of laban."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "An invitation to al-Ṣuffah",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 232–233 · 337-page PDF p. 172",
+      "paragraphs": [
+        "The Prophet ﷺ asked him to invite the people of al-Ṣuffah, guests who had little support of their own. Abū Hurayrah tells us quite openly what worried him. If he served everyone else first, he might be left with hardly a drink. He went to invite them anyway."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A smile at the end",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 233 · 337-page PDF pp. 172–173",
+      "paragraphs": [
+        "He carried the pot from one guest to the next. Each drank enough and handed it back. When just the two of them remained, the Prophet ﷺ smiled and invited Abū Hurayrah to sit and drink. He drank until he could take no more. The Prophet ﷺ praised Allah, mentioned His name and drank what remained."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Hurayrah shares his private worry as well as the action he took.",
+    "The Prophet ﷺ remembered the person who had served every guest."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A hope behind a question · 461-page PDF p. 232 · 337-page PDF p. 172",
+      "usage": "Account retold in “A hope behind a question”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "An invitation to al-Ṣuffah · 461-page PDF pp. 232–233 · 337-page PDF p. 172",
+      "usage": "Account retold in “An invitation to al-Ṣuffah”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A smile at the end · 461-page PDF p. 233 · 337-page PDF pp. 172–173",
+      "usage": "Account retold in “A smile at the end”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 232–233 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 172–173 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

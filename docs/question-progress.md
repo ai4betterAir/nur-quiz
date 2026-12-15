@@ -2,7 +2,7 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **2,452 questions** across 441 readings. These include 423 stories with 2,266 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. That makes 1,995 additions in 391 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 2,582 active questions across the site.
+Islamic Studies now has **2,552 questions** across 461 readings. These include 443 stories with 2,366 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. That makes 2,095 additions in 411 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 2,682 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -37,28 +37,28 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | The Life of the Prophet Muḥammad, volume II | 38 | 189 | Two earlier quizzes and 36 new readings from Abyssinia to the close of 2 AH. Further selections could cover the poems and individual biographies. [Source inventory](seerah-plan.md). |
 | Discourses on Islamic Way of Life, volume I | 35 | 172 | All eight talks are represented, with four new readings per talk and three earlier quizzes. The lessons select examples and leave detailed legal arguments for further study. [Source inventory](discourses-plan.md). |
 | Winning Hearts & Souls | 38 | 189 | Two earlier lessons and 36 new readings from the preface and letters to the closing accounts. Further selections could cover other visiting groups and parallel pilgrimage reports. [Source inventory](hearts-plan.md). |
-| Miracles & Merits of Allah’s Messenger (both editions) | 38 | 189 | Two earlier quizzes and 36 new readings on family, companions, character and signs. Further selections could include more biographies of scribes and parallel accounts of shared meals. [Compare both editions](miracles-plan.md). |
+| Miracles & Merits of Allah’s Messenger (both editions) | 58 | 289 | The 38 earlier readings are joined by eight biographies, four stories about conduct and giving, and eight accounts of shared food. [Compare the page references and selection decisions](miracles-plan.md). |
 | The Wisdom of Hakim Luqman | 33 | 196 | The five-question lesson credited to *Life and Times* brings the full collection to 34 lessons and 201 questions. [See the 12 entries revisited and 11 still excluded](luqman-plan.md#second-review-of-the-23-held-entries). |
 | The Sublime Beauty of the Prophet | 34 | 168 | Includes two earlier quizzes with eight questions. Selected accounts cover 53 of 56 chapters plus the introductory biography and two appendices. Chapters 14–16 are excluded. [Review the source list](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 41 | 204 | The four earlier geography questions are joined by 40 readings and 200 questions about places, people, maps and dates. The conflicting dates for Bursa need historical review. [Source inventory](atlas-plan.md). |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **391** | **1,995** | |
+| **Total** | **411** | **2,095** | |
 
-The two *Miracles & Merits* files have different page layouts. All 38 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works now have a collection. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
+The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works now have a collection. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
 ## Coverage by topic
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
 | Qur’an | 13 | 170 | 183 |
-| Hadith | 5 | 336 | 341 |
+| Hadith | 5 | 436 | 441 |
 | Seerah | 28 | 418 | 446 |
 | Fiqh (Islamic Rulings) | 5 | 39 | 44 |
 | Islamic History | 21 | 268 | 289 |
 | Prophets in Islam | 375 | 336 | 711 |
 | Worship (Ibadah) | 5 | 92 | 97 |
 | Islamic Manners and Character | 5 | 336 | 341 |
-| **Islamic Studies** | **457** | **1,995** | **2,452** |
+| **Islamic Studies** | **457** | **2,095** | **2,552** |
 
 ## Review still needed
 
@@ -4807,3 +4807,243 @@ The Wisdom of Hakim Luqman · PDF p. 64 of the 75-page edition · Entry 161
 4. What gave the Prophet’s playful remark after the later race its meaning?
 5. In ʿĀʾishah’s account in Ṣaḥīḥ al-Bukhārī 676, what did the Prophet ﷺ do at home before leaving for prayer?
 6. Which detail belongs only to the modern example in this lesson?
+
+### 392. [A Life Across Two Migrations](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_barakah)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 89 · 337-page PDF p. 68
+
+[Answers and explanations](../quiz/miracles_more_barakah_quiz.json)
+
+1. Which personal name does Ibn Kathīr give the woman known as Umm Ayman?
+2. Where does the name Ayman come from in Barakah’s title Umm Ayman?
+3. A family tree shows Barakah and Zayd ibn Ḥārithah as parents. Which child belongs on that branch?
+4. Who cared for the young Prophet ﷺ alongside his mother Āminah in Barakah’s biography?
+5. Which two destinations belong on a map of Barakah’s migrations in this book?
+
+### 393. [Two Names Beside Each Other](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_salma)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 90–91 · 337-page PDF p. 69
+
+[Answers and explanations](../quiz/miracles_more_salma_quiz.json)
+
+1. Which other name helps identify Salmā in the list of women who served the Prophet ﷺ?
+2. Why should a reader start a fresh biography card when the list moves from Salamah to Salmā?
+3. Which dish does the book say Salmā prepared for the Prophet ﷺ?
+4. What work connects Salmā with Fāṭimah’s children in this account?
+5. Which pair of labels keeps the two accounts of care for Ibrāhīm distinct?
+
+### 394. [Anas Looks Back](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_vineyard)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 93–94 · 337-page PDF pp. 70–71
+
+[Answers and explanations](../quiz/miracles_more_vineyard_quiz.json)
+
+1. What did Umm Sulaym ask the Prophet ﷺ to do for her son Anas?
+2. How many harvests did Anas remember from his vineyard in a single year?
+3. Which part of the prayer for Anas is illustrated by his mention of children and grandchildren?
+4. What did Abū Hurayrah notice about the way Anas prayed?
+5. What makes Ibn Sīrīn’s observation about Anas distinct from Abū Hurayrah’s comparison?
+
+### 395. [Bilāl’s Other Responsibility](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_bilal)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 94–95 · 337-page PDF p. 72
+
+[Answers and explanations](../quiz/miracles_more_bilal_quiz.json)
+
+1. Which city does Ibn Kathīr name as Bilāl ibn Rabāḥ’s birthplace?
+2. Why can the names Bilāl ibn Rabāḥ and Bilāl ibn Ḥamāmah refer to the same person?
+3. Whom does this biography credit with freeing Bilāl?
+4. How does Ibn Kathīr describe Bilāl’s way of speaking in his biography?
+5. Which final line would add a different kind of service to a poster already about Bilāl’s call to prayer?
+
+### 396. [Who Wrote When Ubayy Was Away?](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_reciter)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 100 · 337-page PDF pp. 75–76
+
+[Answers and explanations](../quiz/miracles_more_reciter_quiz.json)
+
+1. Which skill does the biography especially praise alongside Ubayy’s work as a scribe?
+2. Who would write down revelation when Ubayy ibn Kaʿb was absent in the account Ibn Kathīr quotes?
+3. Which place limits the claim about Ubayy being first to write in the Prophet’s presence?
+4. What information rules out using the report about Ubayy to date the very start of writing down revelation?
+5. A report calls someone the first teacher at a particular school. Which edit repeats the mistake in the first caption about Ubayy?
+
+### 397. [One House in Two Life Stories](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_house)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 101, 106–107 · 337-page PDF pp. 76, 80–81
+
+[Answers and explanations](../quiz/miracles_more_house_quiz.json)
+
+1. Who owned the house near al-Ṣafā mentioned in ʿĀmir ibn Fuhayrah’s biography?
+2. Whom does the account link with al-Arqam in brotherhood in Madinah?
+3. How does the mention of al-Arqam’s house help place ʿĀmir’s acceptance of Islam in time?
+4. What responsibility did ʿĀmir ibn Fuhayrah have on the outskirts of Makkah?
+5. Which note keeps the two relationships in ʿĀmir’s new home city straight?
+
+### 398. [A Spokesman Takes Up a Pen](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_notes)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 101–102, 113 · 337-page PDF pp. 77, 85
+
+[Answers and explanations](../quiz/miracles_more_notes_quiz.json)
+
+1. For which group was Thābit ibn Qays a spokesman?
+2. What subject did Thābit’s note cover for the visitors who made a pledge?
+3. Which task did Thābit ibn Qays and Muḥammad ibn Maslamah both perform in the two accounts of visitors?
+4. Which visitors received a written note from Muḥammad ibn Maslamah at the Prophet’s request?
+5. Which detail could a historian enter for the first document but would need to check elsewhere for the Mahrah note?
+
+### 399. [A Ring in Someone’s Care](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_keeper)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 114–116 · 337-page PDF pp. 86–87
+
+[Answers and explanations](../quiz/miracles_more_keeper_quiz.json)
+
+1. Who was entrusted with looking after the Prophet’s ring in the notice about its keeper?
+2. Which responsibility did Abū Bakr and ʿUmar later give Muʿayqīb?
+3. Which journey does Ibn Kathīr mention in the biography of the keeper of the seal?
+4. What happened when people drained the well of Arīs to look for the ring?
+5. Why would a museum be wrong to say that Muʿayqīb lost the ring in the well?
+
+### 400. [A Guest at the Table](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_courtesy)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 160, 163 · 337-page PDF pp. 119, 121
+
+[Answers and explanations](../quiz/miracles_more_courtesy_quiz.json)
+
+1. What did the Prophet ﷺ do with food he did not want in Abū Hurayrah’s account?
+2. Which pair correctly matches the reports about courtesy with their narrators?
+3. How did the Prophet ﷺ address a remark he disapproved of in ʿĀʾishah’s account?
+4. In the club lunch story, which food does Yasmin choose?
+5. Why does Yasmin speak up after quietly choosing her lunch?
+
+### 401. [How Far Can a Gift Reach?](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_wind)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 160, 165 · 337-page PDF pp. 119, 123
+
+[Answers and explanations](../quiz/miracles_more_wind_quiz.json)
+
+1. Which month does Ibn ʿAbbās single out when describing the Prophet’s generosity?
+2. What did the Prophet ﷺ study with Jibrīl at the meetings Ibn ʿAbbās connects with giving?
+3. What does Ibn ʿAbbās use to picture how readily the Prophet ﷺ gave?
+4. Which feature of the wind does Ibn Kathīr draw out in his explanation of generosity?
+5. Two passages in this book attribute the Ramadan wind comparison to Ibn ʿAbbās. How should a reader count the eyewitnesses named here?
+
+### 402. [What al-ʿAbbās Could Carry](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_bundle)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 167 · 337-page PDF p. 124
+
+[Answers and explanations](../quiz/miracles_more_bundle_quiz.json)
+
+1. Where had the wealth in the account of al-ʿAbbās’s heavy bundle come from?
+2. What did al-ʿAbbās use to gather his gift in the mosque?
+3. How did al-ʿAbbās finally manage to leave with the bundle?
+4. Whose reaction does the account describe as al-ʿAbbās left the mosque with his share?
+5. What was the basis of Ibn Kathīr’s later estimate of the load carried by al-ʿAbbās?
+
+### 403. [A Prayer for the Giver](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_morning)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 168 · 337-page PDF p. 125
+
+[Answers and explanations](../quiz/miracles_more_morning_quiz.json)
+
+1. Whom does the Prophet ﷺ encourage to spend with trust in Allah in the passage on generosity?
+2. When does the report say the two angels descend to pray about giving and withholding?
+3. What does one of the two angels ask Allah to grant the person who spends generously?
+4. Which behaviour is connected with the second angel’s prayer for loss?
+5. What can Musa tell a friend after reading the report about the two angels and his notebook?
+
+### 404. [The Last Two at the Pot](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_laban)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 232–233 · 337-page PDF pp. 172–173
+
+[Answers and explanations](../quiz/miracles_more_laban_quiz.json)
+
+1. What did Abū Hurayrah hope someone would notice when he asked about a verse before the visit to the house?
+2. Whom did Abū Hurayrah go to invite when the gift of laban arrived?
+3. Why did Abū Hurayrah hesitate inwardly about inviting so many people to share the laban?
+4. Who was invited to sit and drink once the guests from al-Ṣuffah had finished?
+5. What did the Prophet ﷺ do just before drinking the last of the laban in Abū Hurayrah’s account?
+
+### 405. [A Young Shepherd’s Answer](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_flock)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 233–234 · 337-page PDF p. 173
+
+[Answers and explanations](../quiz/miracles_more_flock_quiz.json)
+
+1. Whose flock was the young Ibn Masʿūd looking after when two travellers asked for milk?
+2. What did Ibn Masʿūd want the visitors to understand when he spoke of being entrusted with the sheep?
+3. What makes the appearance of milk surprising in Ibn Masʿūd’s account of the ewe?
+4. What did Ibn Masʿūd ask for when he went back to the Prophet ﷺ after the visitors had drunk?
+5. Which choice applies the shepherd’s understanding of a trust to Amina’s box of pencils?
+
+### 406. [Did the Gift Arrive?](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_peg)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 234–235 · 337-page PDF pp. 173–174
+
+[Answers and explanations](../quiz/miracles_more_peg_quiz.json)
+
+1. Where did Rabībah hang the container when she came back to an empty house?
+2. What did the word samn refer to in the gift Rabībah delivered?
+3. Why did the container puzzle Umm Sulaym when she returned home?
+4. How did Rabībah suggest settling the doubt about her errand?
+5. What was Umm Sulaym encouraged to do with the ghee she found after the delivery?
+
+### 407. [Two Tellings of the Barley](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_measures)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 235–236, 242 · 337-page PDF pp. 174, 179
+
+[Answers and explanations](../quiz/miracles_more_measures_quiz.json)
+
+1. What were Umm Mālik’s children asking for when she looked in her ghee container?
+2. Which action belongs to Umm Mālik’s story in both appearances of the ghee account?
+3. What amount of barley does each telling say the man received from the Prophet ﷺ?
+4. What varies in the two English tellings of Jābir’s account of a household sharing barley?
+5. Which notebook entry best preserves the evidence about the third person sharing the barley?
+
+### 408. [The Guests Who Waited](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_bowl)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 237–238 · 337-page PDF pp. 175–176
+
+[Answers and explanations](../quiz/miracles_more_bowl_quiz.json)
+
+1. How long did people keep taking turns at the bowl of tharīd in Samurah’s account?
+2. How did Samurah respond when someone asked about refilling the bowl of tharīd?
+3. How many guests did Abū Bakr bring home from al-Ṣuffah in his son’s account?
+4. Why had Abū Bakr’s guests delayed starting their supper?
+5. How definite is Ibn Kathīr about the connection between Samurah’s bowl and the dish in Abū Bakr’s home?
+
+### 409. [Counting Everyone at Lunch](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_portion)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 239 · 337-page PDF p. 177
+
+[Answers and explanations](../quiz/miracles_more_portion_quiz.json)
+
+1. What did the Prophet ﷺ ask the owner before acquiring a sheep for the group of 130?
+2. What did the travellers do with the food remaining in the two bowls after the meal for 130?
+3. Which food was divided into individual pieces at the meal for 130?
+4. How many bowls did the group of 130 eat from in this account?
+5. Which action at a school lunch best matches the provision for absent people in the meal for 130?
+
+### 410. [A Sack on a Journey](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_sack)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 241–242 · 337-page PDF pp. 178–179
+
+[Answers and explanations](../quiz/miracles_more_sack_quiz.json)
+
+1. What did Abū Hurayrah spread out when he brought his sack of dates to the Prophet ﷺ?
+2. What does the number twenty-one count in Abū Hurayrah’s story of the travelling sack?
+3. What does the narrator remember the Prophet ﷺ doing over each date before calling the guests?
+4. When did Abū Hurayrah sit down to eat from the dates with the Prophet ﷺ?
+5. Which memory takes the account of Abū Hurayrah’s date sack beyond the day of the meal?
+
+### 411. [The Last Visitors in Line](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_more_key)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 243 · 337-page PDF p. 180
+
+[Answers and explanations](../quiz/miracles_more_key_quiz.json)
+
+1. Who led Dukayn and the other visitors to the room where the food was kept?
+2. What did ʿUmar mean by four months when the visitors asked for food?
+3. What did ʿUmar take out of his pocket to open the room for Dukayn’s group?
+4. Why was Dukayn able to describe the room after most visitors had taken dates?
+5. Which sentence most carefully preserves Dukayn’s description of the dates in ʿUmar’s room?

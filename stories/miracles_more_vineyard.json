@@ -1,0 +1,75 @@
+{
+  "id": "miracles_more_vineyard",
+  "title": "Anas Looks Back",
+  "subtitle": "A family’s memories and the way Anas prayed",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_vineyard",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 93–94 · 337-page PDF pp. 70–71. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "Umm Sulaym brought her son Anas ibn Mālik to the Prophet ﷺ with a request. Years later, Anas could point to something growing in his vineyard as he remembered the answer.",
+  "sections": [
+    {
+      "heading": "What Umm Sulaym asked",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 93 · 337-page PDF pp. 70–71",
+      "paragraphs": [
+        "Umm Sulaym asked the Prophet ﷺ to pray for Anas. The account describes a prayer for his livelihood, his family, a long life and admission to Paradise. Looking back, Anas spoke of his many children and grandchildren. One telling also mentions a vineyard that produced two harvests in a year."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "What others noticed",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 93–94 · 337-page PDF p. 71",
+      "paragraphs": [
+        "The book then lets other voices describe Anas. Abū Hurayrah remembered how closely his prayer resembled the Prophet’s prayer. Ibn Sīrīn praised the way Anas prayed both on a journey and at home. Each had noticed something that a count of possessions or relatives would miss."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Anas gave examples from his own life when recalling the prayer.",
+    "Abū Hurayrah and Ibn Sīrīn each noticed something about Anas’s worship."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "What Umm Sulaym asked · 461-page PDF p. 93 · 337-page PDF pp. 70–71",
+      "usage": "Account retold in “What Umm Sulaym asked”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "What others noticed · 461-page PDF pp. 93–94 · 337-page PDF p. 71",
+      "usage": "Account retold in “What others noticed”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 93–94 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 70–71 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

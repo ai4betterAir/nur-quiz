@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_wind",
+  "title": "How Far Can a Gift Reach?",
+  "subtitle": "Ibn ʿAbbās remembers Ramadan",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_wind",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 160, 165 · 337-page PDF pp. 119, 123. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "It is easy to count the items in a gift. Ibn ʿAbbās used a striking image for the Prophet’s generosity. It was something that could cross a whole town in moments.",
+  "sections": [
+    {
+      "heading": "The meetings in Ramadan",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 160, 165 · 337-page PDF pp. 119, 123",
+      "paragraphs": [
+        "Ibn ʿAbbās describes the Prophet ﷺ as generous throughout the year. He recalls an especially generous time in Ramadan, when Jibrīl met the Prophet ﷺ to study the Qur’an with him. Ibn ʿAbbās compares the readiness of his giving to a strong wind."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Why a wind?",
+      "certainty": "commentary",
+      "label": "Ibn Kathīr’s comment · 461-page PDF p. 165 · 337-page PDF p. 123",
+      "paragraphs": [
+        "Ibn Kathīr returns to the comparison in the section on generosity. He draws attention to how widely a wind can spread and how much it can bring. A gift placed in one person’s hands is easy to picture. The wind helps a listener imagine giving that reaches far beyond a single doorway."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "The same voice on two pages",
+      "certainty": "editorial",
+      "label": "Reading reflection · 461-page PDF pp. 160, 165 · 337-page PDF pp. 119, 123",
+      "paragraphs": [
+        "A reader finds the comparison twice in this book. In both places the recollection comes from Ibn ʿAbbās. The later discussion adds the author’s explanation of the image. The repeated words do not identify a second eyewitness."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ibn ʿAbbās connects generosity in Ramadan with meetings devoted to the Qur’an.",
+    "Ibn Kathīr explains the reach of the comparison."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The meetings in Ramadan · 461-page PDF pp. 160, 165 · 337-page PDF pp. 119, 123",
+      "usage": "Account retold in “The meetings in Ramadan”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Why a wind? · 461-page PDF p. 165 · 337-page PDF p. 123",
+      "usage": "Author’s discussion summarised in “Why a wind?”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The same voice on two pages · 461-page PDF pp. 160, 165 · 337-page PDF pp. 119, 123",
+      "usage": "Basis for the original study activity “The same voice on two pages”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 160, 165 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 119, 123 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

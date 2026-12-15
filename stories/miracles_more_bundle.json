@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_bundle",
+  "title": "What al-ʿAbbās Could Carry",
+  "subtitle": "A gift in the mosque and an estimate on the page",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_bundle",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 167 · 337-page PDF p. 124. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "Al-ʿAbbās spread out a garment and began filling it. The moment he tried to lift the bundle, he discovered that accepting the gift and carrying it home were two different tasks.",
+  "sections": [
+    {
+      "heading": "An uncle’s request",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 167 · 337-page PDF p. 124",
+      "paragraphs": [
+        "Wealth had arrived from Bahrain and was placed in the mosque. Al-ʿAbbās, the Prophet’s uncle, asked for a share. The Prophet ﷺ allowed him to take some. Al-ʿAbbās used his garment to gather what he hoped to carry away."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A lighter load",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 167 · 337-page PDF p. 124",
+      "paragraphs": [
+        "He could not lift the bundle. He asked for help with it and then took some of the contents out. It was still too heavy. Only after taking out more could he carry it away. The account remembers the Prophet ﷺ watching him leave in amazement."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Who supplied the number?",
+      "certainty": "commentary",
+      "label": "Ibn Kathīr’s comment · 461-page PDF p. 167 · 337-page PDF p. 124",
+      "paragraphs": [
+        "Ibn Kathīr then speaks in his own voice. Thinking about the strength of al-ʿAbbās, he offers an estimate of what the man might have carried. The scene in the mosque gives us no count made as the bundle went out of the door."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-ʿAbbās reduced the load until he could carry it.",
+    "A later estimate has a different basis from an amount counted on the spot."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "An uncle’s request · 461-page PDF p. 167 · 337-page PDF p. 124",
+      "usage": "Account retold in “An uncle’s request”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A lighter load · 461-page PDF p. 167 · 337-page PDF p. 124",
+      "usage": "Account retold in “A lighter load”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Who supplied the number? · 461-page PDF p. 167 · 337-page PDF p. 124",
+      "usage": "Author’s discussion summarised in “Who supplied the number?”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 167 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 124 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

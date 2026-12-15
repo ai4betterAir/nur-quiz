@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_sack",
+  "title": "A Sack on a Journey",
+  "subtitle": "Abū Hurayrah’s travelling provisions",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_sack",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 241–242 · 337-page PDF pp. 178–179. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "When the group was hungry, the Prophet ﷺ asked Abū Hurayrah what he had with him. The answer was a small sack of dates. The story follows the sack long after that first meal.",
+  "sections": [
+    {
+      "heading": "A count at the beginning",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 241–242 · 337-page PDF pp. 178–179",
+      "paragraphs": [
+        "Abū Hurayrah brought his sack and spread out a sheet at the Prophet’s request. The count came to twenty-one dates. He recalls the Prophet ﷺ mentioning Allah’s name over each one and asking for a group of people to be called."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "One invitation after another",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 242 · 337-page PDF p. 179",
+      "paragraphs": [
+        "The first group ate its fill and left. More people were invited. After the guests, the Prophet ﷺ asked Abū Hurayrah to sit down, and the two of them ate. Some dates were still left to put back in the sack."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Behind the saddle",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 242 · 337-page PDF p. 179",
+      "paragraphs": [
+        "Abū Hurayrah describes continuing to take dates from that sack. He carried it behind his saddle. He even remembered how the story ended. During the time of ʿUthmān the sack fell away and was lost."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Twenty-one is the number of dates at the first count.",
+    "Abū Hurayrah’s memory follows the same sack from the shared meal to a much later loss."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A count at the beginning · 461-page PDF pp. 241–242 · 337-page PDF pp. 178–179",
+      "usage": "Account retold in “A count at the beginning”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "One invitation after another · 461-page PDF p. 242 · 337-page PDF p. 179",
+      "usage": "Account retold in “One invitation after another”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Behind the saddle · 461-page PDF p. 242 · 337-page PDF p. 179",
+      "usage": "Account retold in “Behind the saddle”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 241–242 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 178–179 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

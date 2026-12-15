@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_key",
+  "title": "The Last Visitors in Line",
+  "subtitle": "What a visitor saw from near the end of the line",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_key",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 243 · 337-page PDF p. 180. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "Dukayn ibn Saʿīd arrived with a large group looking for food. He was among the last to take a share. His position gave him a particular view of the room when the others had finished.",
+  "sections": [
+    {
+      "heading": "A supply for the family",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 243 · 337-page PDF p. 180",
+      "paragraphs": [
+        "In Dukayn’s account, the Prophet ﷺ asked ʿUmar to give the visitors food. ʿUmar explained that what he had was a supply for himself and his children for four months. When asked again, he got up and led the visitors to a room."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "The door opens",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 243 · 337-page PDF p. 180",
+      "paragraphs": [
+        "ʿUmar took a key from his pocket. Inside the room were dates. He invited the visitors to take what they needed. One after another, people took a share. Dukayn recalls looking at the supply from near the end of the group. To him it looked as if nobody had taken even a single date."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A witness and a count",
+      "certainty": "editorial",
+      "label": "Reading reflection · 461-page PDF p. 243 · 337-page PDF p. 180",
+      "paragraphs": [
+        "Dukayn tells us both that the visitors took dates and that the supply looked untouched. His words describe how the room appeared to him after the sharing. He gives no count of the dates before and after."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The dates had been set aside for a household.",
+    "A witness can report a striking impression without having measured the quantity."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A supply for the family · 461-page PDF p. 243 · 337-page PDF p. 180",
+      "usage": "Account retold in “A supply for the family”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The door opens · 461-page PDF p. 243 · 337-page PDF p. 180",
+      "usage": "Account retold in “The door opens”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A witness and a count · 461-page PDF p. 243 · 337-page PDF p. 180",
+      "usage": "Basis for the original study activity “A witness and a count”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 243 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 180 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_keeper",
+  "title": "A Ring in Someone’s Care",
+  "subtitle": "Muʿayqīb and the objects entrusted to him",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_keeper",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 114–116 · 337-page PDF pp. 86–87. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "A ring small enough to slip from a hand could give a letter its official mark. Who looked after such an important object? Ibn Kathīr names its keeper in a short biography.",
+  "sections": [
+    {
+      "heading": "One trust after another",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 114 · 337-page PDF p. 86",
+      "paragraphs": [
+        "Muʿayqīb ibn Abī Fāṭimah is remembered as the keeper of the Prophet’s ring, which served as a seal. The book traces his journey to Abyssinia and then to Madinah. Later, Abū Bakr and ʿUmar entrusted him with the treasury, where the community’s funds were kept."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "The well of Arīs",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 115–116 · 337-page PDF p. 87",
+      "paragraphs": [
+        "The book returns to the ring in a different passage. By then the account has moved forward to the time of ʿUthmān. The ring fell into the well of Arīs. People tried to recover it and even drained the well. They could not find it."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Two labels in a museum",
+      "certainty": "editorial",
+      "label": "Reading reflection · 461-page PDF pp. 114–116 · 337-page PDF pp. 86–87",
+      "paragraphs": [
+        "One label describes the person once responsible for the seal. A second tells of the ring’s loss years later. Joining those labels into a claim that the keeper dropped the ring would place him in a scene where the report never mentions him."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The ring and the treasury represent two responsibilities given to Muʿayqīb.",
+    "Two passages about one object may describe different people and different times."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "One trust after another · 461-page PDF p. 114 · 337-page PDF p. 86",
+      "usage": "Account retold in “One trust after another”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The well of Arīs · 461-page PDF pp. 115–116 · 337-page PDF p. 87",
+      "usage": "Account retold in “The well of Arīs”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Two labels in a museum · 461-page PDF pp. 114–116 · 337-page PDF pp. 86–87",
+      "usage": "Basis for the original study activity “Two labels in a museum”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 114–116 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 86–87 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

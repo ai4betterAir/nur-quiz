@@ -1,0 +1,75 @@
+{
+  "id": "miracles_more_salma",
+  "title": "Two Names Beside Each Other",
+  "subtitle": "How a few letters help a reader tell two people apart",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_salma",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 90–91 · 337-page PDF p. 69. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "On one page a list of names moves from Salamah to Salmā. Turn the page and a story about a favourite dish begins. Which woman does the story follow?",
+  "sections": [
+    {
+      "heading": "Two entries in a row",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 90 · 337-page PDF p. 69",
+      "paragraphs": [
+        "The book names Salamah as a nursemaid to Ibrāhīm, the Prophet’s son. A new entry then introduces Salmā. It gives two clues to her identity. She was known as Umm Rāfiʿ and was married to Abū Rāfiʿ."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A dish and a different kind of care",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 91 · 337-page PDF p. 69",
+      "paragraphs": [
+        "The account continues with Salmā cooking a dish called ḥarīrah that the Prophet ﷺ enjoyed. Ibn Kathīr also describes her work as a midwife at the births of Ibrāhīm and of children of Fāṭimah. Both women appear in the story of Ibrāhīm’s care, each with a different role."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The words introducing Salmā mark the beginning of a new biography.",
+    "The same child can link two accounts without making the two carers the same person."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Two entries in a row · 461-page PDF p. 90 · 337-page PDF p. 69",
+      "usage": "Account retold in “Two entries in a row”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A dish and a different kind of care · 461-page PDF p. 91 · 337-page PDF p. 69",
+      "usage": "Account retold in “A dish and a different kind of care”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 90–91 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 69 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_portion",
+  "title": "Counting Everyone at Lunch",
+  "subtitle": "How the people who missed a serving were remembered",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_portion",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 239 · 337-page PDF p. 177. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "ʿAbd al-Raḥmān ibn Abī Bakr remembered a meal shared by 130 people. What stayed with him was the care taken over a portion for each person, including those who were away.",
+  "sections": [
+    {
+      "heading": "A question for the owner",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 239 · 337-page PDF p. 177",
+      "paragraphs": [
+        "A man arrived with sheep. The Prophet ﷺ asked whether what the man offered was for sale or a gift. The man explained that it was for sale, and the Prophet ﷺ bought a sheep from him. The meal was prepared for the group."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A piece for each person",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 239 · 337-page PDF p. 177",
+      "paragraphs": [
+        "The narrator describes the Prophet ﷺ dividing the cooked liver so that each person would have a piece. Anyone present received it directly. A portion for someone away was put aside. The group ate from two bowls, and what remained travelled with them on a camel."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "The last seat at lunch",
+      "certainty": "editorial",
+      "label": "Reading reflection · 461-page PDF p. 239 · 337-page PDF p. 177",
+      "paragraphs": [
+        "A school group has lunch while one pupil returns the library books. Before the fruit goes round, another pupil saves a piece for her. A glance at the occupied seats alone would have left someone out."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The owner was asked whether he wanted payment.",
+    "A serving plan can include people who are absent when the food is shared."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A question for the owner · 461-page PDF p. 239 · 337-page PDF p. 177",
+      "usage": "Account retold in “A question for the owner”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A piece for each person · 461-page PDF p. 239 · 337-page PDF p. 177",
+      "usage": "Account retold in “A piece for each person”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The last seat at lunch · 461-page PDF p. 239 · 337-page PDF p. 177",
+      "usage": "Basis for the original study activity “The last seat at lunch”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 239 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 177 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

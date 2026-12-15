@@ -1,0 +1,75 @@
+{
+  "id": "miracles_more_house",
+  "title": "One House in Two Life Stories",
+  "subtitle": "How a place can link two biographies",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_house",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 101, 106–107 · 337-page PDF pp. 76, 80–81. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "A house near al-Ṣafā appears in two short accounts. The first tells us whose home it was. The second uses the same house to tell us something about when another man accepted Islam.",
+  "sections": [
+    {
+      "heading": "Al-Arqam’s home",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 101 · 337-page PDF p. 76",
+      "paragraphs": [
+        "The house belonged to al-Arqam ibn Abī al-Arqam, an early Muslim in Makkah. The account describes the Prophet ﷺ staying there out of public view. Later, in the account of brotherhood between Muslims in Madinah, the book links al-Arqam with ʿAbd Allāh ibn Unays."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Before and after the journey",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 106–107 · 337-page PDF pp. 80–81",
+      "paragraphs": [
+        "Ibn Kathīr places ʿĀmir ibn Fuhayrah’s acceptance of Islam before the Prophet ﷺ began using that house. ʿĀmir looked after Abū Bakr’s sheep outside Makkah and accompanied the travellers on the migration to Madinah. There he stayed with Saʿd ibn Khaythamah. The Prophet ﷺ joined him in brotherhood with Aws ibn Muʿādh."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "One familiar place can help a reader put events in order.",
+    "The account names both ʿĀmir’s host and the person joined with him in brotherhood."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Al-Arqam’s home · 461-page PDF p. 101 · 337-page PDF p. 76",
+      "usage": "Account retold in “Al-Arqam’s home”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Before and after the journey · 461-page PDF pp. 106–107 · 337-page PDF pp. 80–81",
+      "usage": "Account retold in “Before and after the journey”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 101, 106–107 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 76, 80–81 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

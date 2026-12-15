@@ -1,0 +1,103 @@
+[
+  {
+    "question": "Which skill does the biography especially praise alongside Ubayy’s work as a scribe?",
+    "options": [
+      "Building houses",
+      "Trading cloth",
+      "Reciting the Qur’an",
+      "Preparing food"
+    ],
+    "answer": "Reciting the Qur’an",
+    "explanation": "The book describes Ubayy as a leading reciter.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_more_reciter",
+    "sourceIds": [
+      "passage-1",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "Who would write down revelation when Ubayy ibn Kaʿb was absent in the account Ibn Kathīr quotes?",
+    "options": [
+      "Bilāl ibn Rabāḥ",
+      "Anas ibn Mālik",
+      "ʿĀmir ibn Fuhayrah",
+      "Zayd ibn Thābit"
+    ],
+    "answer": "Zayd ibn Thābit",
+    "explanation": "The report names Zayd as the person who wrote in Ubayy’s absence.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_more_reciter",
+    "sourceIds": [
+      "passage-1",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "Which place limits the claim about Ubayy being first to write in the Prophet’s presence?",
+    "options": [
+      "Abyssinia",
+      "Makkah",
+      "Bahrain",
+      "Madinah"
+    ],
+    "answer": "Madinah",
+    "explanation": "The author explicitly locates this work of dictation in Madinah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_more_reciter",
+    "sourceIds": [
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "What information rules out using the report about Ubayy to date the very start of writing down revelation?",
+    "options": [
+      "Zayd could sometimes take his place",
+      "Several names appear in the biography",
+      "Companions had already written passages in Makkah",
+      "Ubayy also knew how to recite"
+    ],
+    "answer": "Companions had already written passages in Makkah",
+    "explanation": "The earlier writing in Makkah falls outside the setting of the Madinah report.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_more_reciter",
+    "sourceIds": [
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "A report calls someone the first teacher at a particular school. Which edit repeats the mistake in the first caption about Ubayy?",
+    "options": [
+      "Saying which report supplied the information",
+      "Checking when the school opened",
+      "Calling that person the first teacher in the whole city",
+      "Giving the name of the school"
+    ],
+    "answer": "Calling that person the first teacher in the whole city",
+    "explanation": "Removing the original boundary makes a wider claim than the evidence supports.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_more_reciter",
+    "sourceIds": [
+      "passage-2",
+      "passage-3",
+      "book",
+      "book2"
+    ]
+  }
+]

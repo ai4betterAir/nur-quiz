@@ -1,0 +1,95 @@
+{
+  "id": "miracles_more_courtesy",
+  "title": "A Guest at the Table",
+  "subtitle": "How much needs to be said?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_more_courtesy",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 160, 163 · 337-page PDF pp. 119, 121. These two PDFs contain the same work. The reading paraphrases selected passages. Independent review is pending.",
+  "summary": "A guest leaves one dish untouched. The cook looks up. What might happen if the guest began listing everything he disliked about it?",
+  "sections": [
+    {
+      "heading": "At the table",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 163 · 337-page PDF p. 121",
+      "paragraphs": [
+        "Abū Hurayrah remembered that the Prophet ﷺ would eat food he liked and leave food he did not want. He recalled no fault-finding over the meal. A guest could follow that example by quietly choosing from the food on offer."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "When a word was needed",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 160 · 337-page PDF p. 119",
+      "paragraphs": [
+        "In a separate report, ʿĀʾishah described how the Prophet ﷺ addressed a remark that he disapproved of. He could raise the problem in general terms, leaving the speaker unnamed. Here there was a reason to speak. He could draw attention to what was said while protecting the person’s dignity."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Lunch at the club",
+      "certainty": "editorial",
+      "label": "Reading reflection · 461-page PDF pp. 160, 163 · 337-page PDF pp. 119, 121",
+      "paragraphs": [
+        "Yasmin prefers the rice to the soup. She thanks the host and takes rice. Later she hears children joking about the cook. “Let’s thank everyone who made lunch,” she suggests. Her two choices show when a quiet action and a spoken reminder can each help."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Hurayrah describes conduct at a meal.",
+    "ʿĀʾishah’s report gives an example of addressing a problem without naming a person."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "At the table · 461-page PDF p. 163 · 337-page PDF p. 121",
+      "usage": "Account retold in “At the table”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "When a word was needed · 461-page PDF p. 160 · 337-page PDF p. 119",
+      "usage": "Account retold in “When a word was needed”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Lunch at the club · 461-page PDF pp. 160, 163 · 337-page PDF pp. 119, 121",
+      "usage": "Basis for the original study activity “Lunch at the club”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 160, 163 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 119, 121 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}
