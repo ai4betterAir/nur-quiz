@@ -1,0 +1,84 @@
+{
+  "id": "saadi_more_journey",
+  "title": "Before the Journey Begins",
+  "subtitle": "What a travelling companion needs to know",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_more_journey",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 111–112 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Before Mūsā met al-Khiḍr, he explained something important to his young companion. Al-Saʿdī asks how those words might have helped someone getting ready for a long journey.",
+  "sections": [
+    {
+      "heading": "The destination and the distance",
+      "certainty": "quran",
+      "label": "Qur’an 18:60 · PDF p. 112",
+      "paragraphs": [
+        "Mūsā told his companion he would keep going until he reached the meeting place of the two seas, even if the journey took years. His companion could hear both where they were heading and the scale of the commitment."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why a teacher would travel",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on al-Khiḍr and Mūsā, first and second benefits · PDF p. 111",
+      "paragraphs": [
+        "Mūsā had been teaching and guiding the Children of Israel. He left familiar surroundings and travelled far to increase his own knowledge. Al-Saʿdī points out that a teacher needs to keep learning in order to teach others well."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A reason to share the plan",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on al-Khiḍr and Mūsā, fourth benefit · PDF pp. 111–112",
+      "paragraphs": [
+        "The author says there are times when explaining a journey’s purpose is helpful. A companion can prepare properly and understand the task ahead. Hearing why someone would travel to learn may also encourage another person to seek knowledge."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The journey required commitment from a person who was already teaching others.",
+    "A clear purpose can help companions prepare and encourage others to learn."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:60",
+      "usage": "Source for “The destination and the distance”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on al-Khiḍr and Mūsā, first and second benefits · PDF p. 111",
+      "usage": "Source for “Why a teacher would travel”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on al-Khiḍr and Mūsā, fourth benefit · PDF pp. 111–112",
+      "usage": "Source for “A reason to share the plan”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 111–112 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

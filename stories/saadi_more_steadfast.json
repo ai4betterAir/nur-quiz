@@ -1,0 +1,84 @@
+{
+  "id": "saadi_more_steadfast",
+  "title": "What Maryam Believed",
+  "subtitle": "Looking beyond the unusual events",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "saadi_more_steadfast",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 126–128 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "The story of Maryam contains events that surprised the people around her. Al-Saʿdī also draws attention to a quieter part of her life, the things she believed and the worship she kept up.",
+  "sections": [
+    {
+      "heading": "The care Maryam received",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Maryam, third benefit · PDF pp. 126–127",
+      "paragraphs": [
+        "The chapter remembers a disagreement about who would look after Maryam. Allah placed Maryam in the care of Zakariyyā. Among the other favours the author recalls are the provision she received and the birth of ʿĪsā."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The qualities the author notices",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Maryam, sixth benefit · PDF p. 127",
+      "paragraphs": [
+        "Al-Saʿdī then looks at Maryam’s own qualities. She affirmed the words of her Lord and His books. She was devoted to worship. The author connects this description with firm knowledge, steady worship and deep respect for Allah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "How the story reached its listener",
+      "certainty": "quran",
+      "label": "Qur’an 3:44 · PDF p. 128",
+      "paragraphs": [
+        "The verse describes these events as news of the unseen revealed to the Prophet Muḥammad ﷺ. The account of Maryam’s guardianship reaches a listener who was not present when the people discussed it."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The chapter distinguishes gifts Maryam received from qualities she showed.",
+    "The verse identifies revelation as the source of news about the earlier event."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Maryam, third benefit · PDF pp. 126–127",
+      "usage": "Source for “The care Maryam received”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Maryam, sixth benefit · PDF p. 127",
+      "usage": "Source for “The qualities the author notices”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "3:44",
+      "usage": "Source for “How the story reached its listener”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 126–128 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

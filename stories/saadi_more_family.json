@@ -1,0 +1,103 @@
+{
+  "id": "saadi_more_family",
+  "title": "Three Gifts That Keep Giving",
+  "subtitle": "How a prayer reaches across generations",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "saadi_more_family",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 48–50 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "In old age Ibrāhīm gave thanks for two sons. A few paragraphs later, al-Saʿdī invites the reader to look at the same bond from the other end. What can a child still do for a parent who has died?",
+  "sections": [
+    {
+      "heading": "A father gives thanks",
+      "certainty": "quran",
+      "label": "Qur’an 14:39 · PDF p. 49",
+      "paragraphs": [
+        "Ibrāhīm praised Allah for granting him Ismāʿīl and Isḥāq in his old age. He closed this part of his prayer by remembering that his Lord hears those who call upon Him."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Looking back and looking ahead",
+      "certainty": "quran",
+      "label": "Qur’an 46:15 · PDF p. 49",
+      "paragraphs": [
+        "The chapter then quotes a prayer made at the age of forty. The speaker asks for help in thanking Allah for blessings given to the speaker and to both parents. The prayer looks forward too. The speaker asks to do good that pleases Allah and to have upright descendants."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What can continue?",
+      "certainty": "tradition",
+      "label": "Reported account · Abū Hurayrah, Muslim 1631 as cited by al-Saʿdī · PDF p. 50",
+      "paragraphs": [
+        "A report quoted here describes three ways good can continue after a person dies. Charity can go on helping people. Others can keep using knowledge they learned. A righteous child can still pray for the parent."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A book on a shelf",
+      "certainty": "editorial",
+      "label": "Original learning example · A library example based on continuing charity · PDF p. 50",
+      "paragraphs": [
+        "Imagine a pupil reading a book someone placed in a shared library years ago. The person who gave the book may never have met this reader."
+      ],
+      "sourceIds": [
+        "passage-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "One prayer gives thanks for children. Another remembers parents and asks for goodness in the next generation.",
+    "The cited report includes the prayer of a child among the good things that can continue after death."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "14:39",
+      "usage": "Source for “A father gives thanks”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "46:15",
+      "usage": "Source for “Looking back and looking ahead”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Abū Hurayrah, Muslim 1631 as cited by al-Saʿdī · PDF p. 50",
+      "usage": "Source for “What can continue?”"
+    },
+    {
+      "id": "passage-4",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "A library example based on continuing charity · PDF p. 50",
+      "usage": "Basis for the original example “A book on a shelf”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 48–50 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

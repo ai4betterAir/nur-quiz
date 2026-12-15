@@ -23,6 +23,6 @@ if (additions.length) {
     document.querySelector(".story-actions a").href = additions[0].querySelector("a").href;
     const total = additions.reduce((sum, li) => sum + Number(li.dataset.questions), 0);
     document.querySelector(".book-stats").textContent =
-      sections + " sections · " + additions.length + " new lessons · " + total + " questions";
+      sections + " " + (views.dataset.unit || "sections") + " · " + additions.length + " new lessons · " + total + " questions";
   }
 }

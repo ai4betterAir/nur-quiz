@@ -1,0 +1,85 @@
+{
+  "id": "saadi_more_road",
+  "title": "Which Way to Madyan?",
+  "subtitle": "A traveller’s prayer and a student’s question",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_more_road",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF p. 78 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Mūsā knew the name of the place he wanted to reach. He still needed to find the way. Al-Saʿdī takes that moment on the road and brings it into a room where a student is trying to decide between two explanations.",
+  "sections": [
+    {
+      "heading": "Facing Madyan",
+      "certainty": "quran",
+      "label": "Qur’an 28:22 · PDF p. 78",
+      "paragraphs": [
+        "As Mūsā turned towards Madyan, he expressed his hope that his Lord would guide him along the right way."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different kind of uncertainty",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Mūsā and Hārūn, seventeenth benefit · PDF p. 78",
+      "paragraphs": [
+        "Al-Saʿdī explains that Mūsā did not know the path and that Allah guided him. Then he asks us to picture a person who needs to act on a matter or explain it to someone else.",
+        "The person has sincerely looked for the truth but cannot decide which of two views is better supported. The author encourages such a person to ask Allah for guidance as Mūsā did."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What should go on the poster?",
+      "certainty": "editorial",
+      "label": "Original learning example · A classroom example about comparing evidence · PDF p. 78",
+      "paragraphs": [
+        "Huda finds two different dates for the opening of a library. She checks both accounts and asks Allah for guidance. A closer look at the original notices shows that one date marked the start of building work. The other marked the day readers were first welcomed."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Mūsā had a destination while the way there was still uncertain.",
+    "The author brings sincere investigation and a prayer for guidance together."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "28:22",
+      "usage": "Source for “Facing Madyan”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Mūsā and Hārūn, seventeenth benefit · PDF p. 78",
+      "usage": "Source for “A different kind of uncertainty”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "A classroom example about comparing evidence · PDF p. 78",
+      "usage": "Basis for the original example “What should go on the poster?”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF p. 78 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

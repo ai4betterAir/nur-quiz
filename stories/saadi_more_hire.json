@@ -1,0 +1,85 @@
+{
+  "id": "saadi_more_hire",
+  "title": "Who Can Do the Job?",
+  "subtitle": "Two things to check before handing over a task",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "saadi_more_hire",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 80–81 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A person can know exactly how to do a job and still handle a trust badly. Someone else may be honest and willing, yet need help with the work. What would make someone a good choice?",
+  "sections": [
+    {
+      "heading": "A recommendation in Madyan",
+      "certainty": "quran",
+      "label": "Qur’an 28:26 · PDF p. 80",
+      "paragraphs": [
+        "A young woman suggested that her father employ Mūsā. In explaining what makes someone worth hiring, she brought strength and trustworthiness together."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What does this particular job need?",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Mūsā and Hārūn, twenty-third benefit · PDF pp. 80–81",
+      "paragraphs": [
+        "Al-Saʿdī applies the recommendation to skilled work, service and the supervision of others. Strength here includes the ability to carry out the particular task. The person must also be someone others can trust with it.",
+        "If either quality is missing, even a job that looked simple can go wrong."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The borrowing desk",
+      "certainty": "editorial",
+      "label": "Original learning example · A classroom example about ability and trust · PDF pp. 80–81",
+      "paragraphs": [
+        "Samir volunteers to look after the class library desk. He can find a book quickly and enter the correct return date. When his friend asks him to erase a late return from the record, Samir keeps the record accurate and helps his friend speak to the teacher."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ability depends on what the work involves.",
+    "Trustworthiness matters especially when a friend asks for a favour."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "28:26",
+      "usage": "Source for “A recommendation in Madyan”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Mūsā and Hārūn, twenty-third benefit · PDF pp. 80–81",
+      "usage": "Source for “What does this particular job need?”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "A classroom example about ability and trust · PDF pp. 80–81",
+      "usage": "Basis for the original example “The borrowing desk”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 80–81 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

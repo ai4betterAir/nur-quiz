@@ -72,7 +72,7 @@ const collections = [
   {
     id: "saadi", title: "The Stories of the Prophets", page: "prophets.html",
     source: "716588991-The-Stories-of-The-Prophets.pdf", first: "saadi_reading",
-    parts: 17, bookends: true
+    parts: 17, bookends: true, newPrefix: "saadi_more_"
   },
   {
     id: "luqman", title: "The Wisdom of Hakim Luqman", page: "luqman.html",

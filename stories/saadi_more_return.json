@@ -1,0 +1,85 @@
+{
+  "id": "saadi_more_return",
+  "title": "When a Favourite Activity Can Wait",
+  "subtitle": "What to do when something enjoyable takes over",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "saadi_more_return",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 102–103 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A person can be so absorbed in a favourite activity that a more important commitment slips away. In the chapter about Sulaymān, al-Saʿdī considers how people direct their attention back to Allah.",
+  "sections": [
+    {
+      "heading": "A gift to Dāwūd",
+      "certainty": "quran",
+      "label": "Qur’an 38:30 · PDF p. 102",
+      "paragraphs": [
+        "Allah describes giving Sulaymān to Dāwūd. The verse praises Sulaymān as an excellent servant who turned back to Allah again and again."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Where good actions begin",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Dāwūd and Sulaymān, seventeenth to nineteenth benefits · PDF pp. 102–103",
+      "paragraphs": [
+        "Al-Saʿdī pauses over the generosity of Allah. He gives people the qualities and opportunities that help them do good. Then He praises and rewards them for the good they do.",
+        "The author also draws a practical lesson from Sulaymān’s story. If an activity starts drawing a person away from worship, it is time to set it aside and turn to what is more beneficial."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "One more row",
+      "certainty": "editorial",
+      "label": "Original learning example · A home example about setting a task aside · PDF p. 103",
+      "paragraphs": [
+        "Mariam is weaving a pattern with coloured threads. She keeps thinking that one more row will finish the border. When it is time to pray, she clips the loose ends together and marks the row. Later she can carry on from the same spot."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Saʿdī asks us to recognise the help behind our good actions.",
+    "Planning where to pause can keep an absorbing activity from taking over."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "38:30",
+      "usage": "Source for “A gift to Dāwūd”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Dāwūd and Sulaymān, seventeenth to nineteenth benefits · PDF pp. 102–103",
+      "usage": "Source for “Where good actions begin”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "A home example about setting a task aside · PDF p. 103",
+      "usage": "Basis for the original example “One more row”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 102–103 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

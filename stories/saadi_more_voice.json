@@ -1,0 +1,85 @@
+{
+  "id": "saadi_more_voice",
+  "title": "Finding a Time to Be Heard",
+  "subtitle": "How Nūḥ made room for different listeners",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_more_voice",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 27–29 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Someone who is silent in a crowd may be ready to listen in a quieter moment. Al-Saʿdī draws attention to the care Nūḥ took over when and how to speak to his people.",
+  "sections": [
+    {
+      "heading": "More than one opportunity",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Nūḥ, second benefit · PDF p. 27",
+      "paragraphs": [
+        "Nūḥ spoke to groups and to individuals. He kept looking for times when his invitation might reach them. His patience showed in the way he kept trying as well as in the gentle words he chose.",
+        "He described good things people could hope for, warned them about the consequences of turning away and explained the evidence behind his call."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the speaker hoped to gain",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Nūḥ, fourth benefit · PDF pp. 28–29",
+      "paragraphs": [
+        "Al-Saʿdī distinguishes worship that a person carries out privately from good that reaches other people, such as teaching. He sees the same need for sincerity in both. Nūḥ made it clear that he wanted no payment from his people for bringing them the message."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "After the group lesson",
+      "certainty": "editorial",
+      "label": "Original learning example · A classroom example about choosing the moment · PDF p. 27",
+      "paragraphs": [
+        "At the end of a lesson, Hana notices that a younger pupil still looks puzzled. She waits until the group has left and offers to go through one example with him. He points to the exact word that confused him."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Patience can shape a speaker’s timing, tone and choice of explanation.",
+    "The author asks teachers to consider why they are teaching as well as how."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Nūḥ, second benefit · PDF p. 27",
+      "usage": "Source for “More than one opportunity”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Nūḥ, fourth benefit · PDF pp. 28–29",
+      "usage": "Source for “What the speaker hoped to gain”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "A classroom example about choosing the moment · PDF p. 27",
+      "usage": "Basis for the original example “After the group lesson”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 27–29 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

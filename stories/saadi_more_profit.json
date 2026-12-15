@@ -1,0 +1,85 @@
+{
+  "id": "saadi_more_profit",
+  "title": "What Is Left in the Till?",
+  "subtitle": "Shuʿayb’s advice after a sale",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "saadi_more_profit",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 65–69 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A shopkeeper can add up the day’s takings and still miss an important question. How much of the money in the till is really theirs to keep?",
+  "sections": [
+    {
+      "heading": "What remains",
+      "certainty": "quran",
+      "label": "Qur’an 11:86 · PDF p. 65",
+      "paragraphs": [
+        "Shuʿayb urged his people to value what Allah left for them after they had dealt fairly. The verse directs their attention to the good in what remains if they believe."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A gain that can turn into a loss",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Shuʿayb, third and tenth benefits · PDF pp. 65, 69",
+      "paragraphs": [
+        "Al-Saʿdī connects this counsel with being content with lawful earnings. A trader who keeps looking at what belongs to other people may try to make a little more by cheating.",
+        "The author points to an irony. A person trying to enlarge their share by deception may lose the very prosperity they were trying to increase."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The extra coin",
+      "certainty": "editorial",
+      "label": "Original learning example · A shop example based on Shuʿayb’s counsel · PDF pp. 65, 69",
+      "paragraphs": [
+        "A child buys a notebook for three coins and hands the seller four. The child hurries towards the door without collecting the change. The seller calls the child back and returns one coin. Three remain in the till from this sale."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The commentary asks the trader to value a lawful return.",
+    "An extra coin in the till can still belong to the customer."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:86",
+      "usage": "Source for “What remains”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Shuʿayb, third and tenth benefits · PDF pp. 65, 69",
+      "usage": "Source for “A gain that can turn into a loss”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "A shop example based on Shuʿayb’s counsel · PDF pp. 65, 69",
+      "usage": "Basis for the original example “The extra coin”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 65–69 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

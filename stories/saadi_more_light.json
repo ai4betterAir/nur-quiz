@@ -1,0 +1,66 @@
+{
+  "id": "saadi_more_light",
+  "title": "A Family Written in Light",
+  "subtitle": "Why the lights in Yūsuf’s dream differ in size",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_more_light",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 130–131 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Yūsuf saw the sun, the moon and eleven stars bowing before him. Al-Saʿdī asks what the lights in the sky can do for a traveller trying to find the way.",
+  "sections": [
+    {
+      "heading": "Light for a traveller",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Yūsuf and Yaʿqūb, the lights in the dream · PDF p. 130",
+      "paragraphs": [
+        "The lights in the sky are beautiful, but they also help people find their way through darkness. Al-Saʿdī sees a comparison here with people whose knowledge guides others. He mentions prophets and scholars among those who bring that benefit to people on earth."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two lights and a family",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on the correspondence between the lights and the family · PDF p. 131",
+      "paragraphs": [
+        "The parents are the starting point of this family. Al-Saʿdī connects them with the two larger, brighter lights and connects the stars with Yūsuf’s brothers. In this discussion he leaves open which parent the sun represents and which the moon represents.",
+        "He reads the bowing in the dream as an indication of the honour Yūsuf would come to hold in his family’s eyes."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The author draws on the way light helps someone find a path.",
+    "The chapter pairs the two greater lights with the parents while leaving their individual order open."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Yūsuf and Yaʿqūb, the lights in the dream · PDF p. 130",
+      "usage": "Source for “Light for a traveller”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on the correspondence between the lights and the family · PDF p. 131",
+      "usage": "Source for “Two lights and a family”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 130–131 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

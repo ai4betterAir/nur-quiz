@@ -1,0 +1,85 @@
+{
+  "id": "saadi_more_turn",
+  "title": "The First Step Back",
+  "subtitle": "What draws a person towards a wrong choice?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "saadi_more_turn",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 22–23 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A mistake can begin long before anyone sees it. Al-Saʿdī asks us to notice what Iblīs felt towards Ādam and what drew Ādam and his wife towards the tree. Then he asks how soon we should act when we recognise a wrong.",
+  "sections": [
+    {
+      "heading": "What came before the choice?",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Ādam, fourth benefit · PDF p. 22",
+      "paragraphs": [
+        "Al-Saʿdī links the refusal of Iblīs to pride and envy of Ādam. In the case of Ādam and his wife, he points to the pull of something they wanted. Their desire drew them towards the tree they had been told to avoid.",
+        "The author also points to Allah’s mercy. A person who has fallen can rise again."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A prayer in the plural",
+      "certainty": "quran",
+      "label": "Qur’an 7:23 · PDF p. 23",
+      "paragraphs": [
+        "Ādam and his wife spoke to their Lord together. They acknowledged the harm they had done to themselves. They knew how much they needed both His forgiveness and His mercy."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why tell us their words?",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Ādam, fifth benefit · PDF p. 23",
+      "paragraphs": [
+        "Al-Saʿdī sees a reason for preserving this prayer in the story. When someone realises they have done wrong, they have an example to follow at once. They can admit what happened and turn sincerely to Allah."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Pride, envy and a desire for something forbidden can each shape a decision.",
+    "Recognising a wrong is a reason to turn back promptly."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Ādam, fourth benefit · PDF p. 22",
+      "usage": "Source for “What came before the choice?”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:23",
+      "usage": "Source for “A prayer in the plural”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Ādam, fifth benefit · PDF p. 23",
+      "usage": "Source for “Why tell us their words?”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 22–23 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

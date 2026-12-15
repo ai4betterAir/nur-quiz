@@ -1,0 +1,85 @@
+{
+  "id": "saadi_more_comfort",
+  "title": "A Place Beside a Friend",
+  "subtitle": "What can a story offer someone who is waiting?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "saadi_more_comfort",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 107–108 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Someone in difficulty may need company long before an answer comes. Al-Saʿdī asks what the story of Ayyūb can give a reader who is still waiting for relief.",
+  "sections": [
+    {
+      "heading": "What Ayyūb was carrying",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Ayyūb, first and second benefits · PDF p. 107",
+      "paragraphs": [
+        "The chapter describes hardships that affected Ayyūb’s family, wealth and health. It also recalls the loneliness of a time when people close to him had drawn away. Throughout those changes, he kept turning to Allah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The reader who is still waiting",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Ayyūb, third benefit · PDF pp. 107–108",
+      "paragraphs": [
+        "The author describes Ayyūb as an example for those practising patience. Then he adds something for the reader still going through a test. Another person’s story can bring comfort while the reader’s own story is unfinished."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The seat by the window",
+      "certainty": "editorial",
+      "label": "Original learning example · A classroom example about offering comfort · PDF pp. 107–108",
+      "paragraphs": [
+        "Idris returns to school after a difficult time at home. His classmates want to know when everything will be back to normal. Yusuf has no answer to that question. At lunch he leaves a seat beside him and asks Idris if he would like company.",
+        "They spend part of the break drawing together. Idris decides for himself how much to say."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The book recognises that hardship can include loneliness.",
+    "In the example, a classmate offers company without making a promise about the future."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Ayyūb, first and second benefits · PDF p. 107",
+      "usage": "Source for “What Ayyūb was carrying”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Ayyūb, third benefit · PDF pp. 107–108",
+      "usage": "Source for “The reader who is still waiting”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "A classroom example about offering comfort · PDF pp. 107–108",
+      "usage": "Basis for the original example “The seat by the window”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 107–108 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

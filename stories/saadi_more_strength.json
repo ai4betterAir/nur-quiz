@@ -1,0 +1,85 @@
+{
+  "id": "saadi_more_strength",
+  "title": "What Made Dāwūd Strong?",
+  "subtitle": "A name to remember when hurtful words are spoken",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_more_strength",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 97–98 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "The passage begins with words directed at the Prophet Muḥammad ﷺ. Then another prophet enters the account. Why is Dāwūd remembered at this particular moment?",
+  "sections": [
+    {
+      "heading": "What came just before?",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Dāwūd and Sulaymān, first benefit · PDF p. 97",
+      "paragraphs": [
+        "Al-Saʿdī points out that the opening of Sūrah Ṣād recalls hurtful things people said to the Prophet Muḥammad ﷺ. He explains that hearing about earlier messengers could reassure him and strengthen his heart.",
+        "Their patience, worship and willingness to turn back to Allah gave those who came later examples of goodness to follow."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An example by name",
+      "certainty": "quran",
+      "label": "Qur’an 38:17 · PDF pp. 97–98",
+      "paragraphs": [
+        "The Prophet ﷺ is told to be patient with what they say and to remember Allah’s servant Dāwūd. The verse describes Dāwūd as strong and as someone who repeatedly turned back to Allah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Where the strength lies",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Dāwūd and Sulaymān, second benefit · PDF p. 98",
+      "paragraphs": [
+        "Al-Saʿdī understands the strength of Dāwūd to include both heart and body in the service of Allah. He explains that returning to Allah belongs in days of ease as well as days of difficulty."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The position of Dāwūd’s story helps explain why it would bring reassurance.",
+    "The author connects strength with using the heart and body in obedience to Allah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Dāwūd and Sulaymān, first benefit · PDF p. 97",
+      "usage": "Source for “What came just before?”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "38:17",
+      "usage": "Source for “An example by name”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Dāwūd and Sulaymān, second benefit · PDF p. 98",
+      "usage": "Source for “Where the strength lies”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 97–98 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

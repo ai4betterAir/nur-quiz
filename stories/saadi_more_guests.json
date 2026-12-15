@@ -1,0 +1,85 @@
+{
+  "id": "saadi_more_guests",
+  "title": "One Visit, Two Messages",
+  "subtitle": "Why a chapter about Lūṭ pauses at Ibrāhīm’s home",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "saadi_more_guests",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 61–62 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "The visitors had news that would delight one household and a serious message about another community. Al-Saʿdī pauses to explain why both belong in his discussion of Lūṭ.",
+  "sections": [
+    {
+      "heading": "A close connection",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Lūṭ, fifth benefit · PDF p. 61",
+      "paragraphs": [
+        "Lūṭ believed in Ibrāhīm and followed him. To describe that closeness, al-Saʿdī invites us to think of a student and a teacher. It helps explain why the news of Lūṭ’s people mattered so much to Ibrāhīm.",
+        "The messengers visited Ibrāhīm with news of a child. They also explained why they had been sent to the people of Lūṭ."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two responses to the news",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on the visitors and the two prophets · PDF p. 61",
+      "paragraphs": [
+        "Ibrāhīm discussed the fate of the people with the messengers until he was reassured. Al-Saʿdī suggests that Lūṭ too may initially have felt compassion for them as his own people. By the end, after seeing their conduct, Lūṭ felt the outcome was slow in coming."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "An answer about time",
+      "certainty": "quran",
+      "label": "Qur’an 11:81 · PDF p. 62",
+      "paragraphs": [
+        "The messengers indicated that the appointed time was morning. They drew attention to how close that morning already was."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Saʿdī uses the example of teacher and student to explain the connection between the two prophets.",
+    "The author signals a possibility when he describes how Lūṭ may have felt at first."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Lūṭ, fifth benefit · PDF p. 61",
+      "usage": "Source for “A close connection”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on the visitors and the two prophets · PDF p. 61",
+      "usage": "Source for “Two responses to the news”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:81",
+      "usage": "Source for “An answer about time”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 61–62 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

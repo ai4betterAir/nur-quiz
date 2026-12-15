@@ -1,0 +1,85 @@
+{
+  "id": "saadi_more_load",
+  "title": "How Much Can a Traveller Carry?",
+  "subtitle": "Two questions at the storehouses of Egypt",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "saadi_more_load",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF p. 151 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "People were travelling to Egypt for supplies. How could Yūsuf give a full measure, look after his guests and still make sure a traveller went away with a manageable load?",
+  "sections": [
+    {
+      "heading": "People arrive from far away",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Yūsuf and Yaʿqūb, thirty-fourth benefit · PDF p. 151",
+      "paragraphs": [
+        "Al-Saʿdī describes how Yūsuf developed agriculture in Egypt. Crops became plentiful. When people in other lands lost their supplies, news of the abundance in Egypt brought them there.",
+        "In describing Yūsuf’s fairness, the author points to two limits. A person should receive what they needed, and the load should be within the capacity of the traveller and the animal carrying it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What Yūsuf told his visitors",
+      "certainty": "quran",
+      "label": "Qur’an 12:59 · PDF p. 151",
+      "paragraphs": [
+        "Yūsuf reminded his visitors that he gave full measure and took good care of his guests."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Packing for the walk home",
+      "certainty": "editorial",
+      "label": "Original learning example · A classroom example about a fair share and a manageable load · PDF p. 151",
+      "paragraphs": [
+        "A volunteer has packed four bags of books for a reading group. Noor has come to collect all four, but can comfortably carry only two. The volunteer keeps two ready for a second trip. The group still receives all four bags."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Need and carrying capacity both matter in the author’s account of Yūsuf’s arrangements.",
+    "A full share can be delivered in more than one manageable load."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Yūsuf and Yaʿqūb, thirty-fourth benefit · PDF p. 151",
+      "usage": "Source for “People arrive from far away”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:59",
+      "usage": "Source for “What Yūsuf told his visitors”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "A classroom example about a fair share and a manageable load · PDF p. 151",
+      "usage": "Basis for the original example “Packing for the walk home”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF p. 151 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

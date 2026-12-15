@@ -2,9 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **3,232 questions** across 597 readings. These include 579 stories with 3,046 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. That makes 2,775 additions in 547 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,362 active questions across the site.
+Islamic Studies now has **3,352 questions** across 617 readings. These include 599 stories with 3,166 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. That makes 2,895 additions in 567 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,482 active questions across the site.
 
-[Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
+[Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [Read the 20 additions](https://ai4betterair.github.io/nur-quiz/prophets.html?view=new#contents) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
 [Read the new Luqmān stories](https://ai4betterair.github.io/nur-quiz/luqman.html?view=new#contents) · [See how all 23 held entries were assessed](luqman-plan.md#second-review-of-the-23-held-entries)
 
@@ -41,8 +41,8 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | The Wisdom of Hakim Luqman | 33 | 196 | The five-question lesson credited to *Life and Times* brings the full collection to 34 lessons and 201 questions. [See the 12 entries revisited and 11 still excluded](luqman-plan.md#second-review-of-the-23-held-entries). |
 | The Sublime Beauty of the Prophet | 54 | 268 | The 34 earlier lessons are joined by 20 on daily life, conversation, worship and character. Selections cover 53 of 56 chapters, the introduction and both appendices. Chapters 14–16 remain excluded. [Source inventory](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 41 | 204 | The four earlier geography questions are joined by 40 readings and 200 questions about places, people, maps and dates. The conflicting dates for Bursa need historical review. [Source inventory](atlas-plan.md). |
-| The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **547** | **2,775** | |
+| The Stories of the Prophets | 45 | 266 | The first 25 readings (146 questions) cover all 15 chapters and nine closing prompts. The new 20 readings (120 questions) explore further observations in every chapter. Other observations remain for further study. [Source inventory](stories-of-the-prophets-plan.md). |
+| **Total** | **567** | **2,895** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works now have a collection. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -50,15 +50,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 230 | 243 |
-| Hadith | 5 | 511 | 516 |
+| Qur’an | 13 | 254 | 267 |
+| Hadith | 5 | 517 | 522 |
 | Seerah | 28 | 658 | 686 |
 | Fiqh (Islamic Rulings) | 5 | 54 | 59 |
 | Islamic History | 21 | 313 | 334 |
-| Prophets in Islam | 375 | 381 | 756 |
-| Worship (Ibadah) | 5 | 152 | 157 |
-| Islamic Manners and Character | 5 | 476 | 481 |
-| **Islamic Studies** | **457** | **2,775** | **3,232** |
+| Prophets in Islam | 375 | 417 | 792 |
+| Worship (Ibadah) | 5 | 164 | 169 |
+| Islamic Manners and Character | 5 | 518 | 523 |
+| **Islamic Studies** | **457** | **2,895** | **3,352** |
 
 ## Review still needed
 
@@ -6679,3 +6679,263 @@ Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 179
 3. From where did Ibn Judʿān’s caller issue the nightly invitation?
 4. Which detail comes from the prose description of the invitation before Umayyah’s later lines?
 5. What food links Umayyah’s first comparison with the bowls in his later poem?
+
+### 548. [The First Step Back](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_turn)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 22–23
+
+[Answers and explanations](../quiz/saadi_more_turn_quiz.json)
+
+1. Which feeling towards Ādam does al-Saʿdī mention alongside the pride of Iblīs?
+2. What does al-Saʿdī draw attention to when explaining the choice to approach the tree?
+3. In the prayer of Ādam and his wife, whom did they say they had harmed?
+4. What does the use of “we” in the prayer in al-Aʿrāf 7:23 help us notice?
+5. What does al-Saʿdī emphasise about the timing of repentance in Ādam’s story?
+6. A pupil feels envious and takes credit for a friend’s work. Which response addresses both parts of the lesson?
+
+### 549. [Finding a Time to Be Heard](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_voice)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 27–29
+
+[Answers and explanations](../quiz/saadi_more_voice_quiz.json)
+
+1. What guided Nūḥ’s choice of a moment to speak, according to al-Saʿdī?
+2. How does the author describe Nūḥ’s manner of speaking to his people?
+3. Alongside encouragement and warning, what did Nūḥ offer to help his listeners understand?
+4. Why does al-Saʿdī place teaching beside an act of private worship in the chapter on Nūḥ?
+5. When does Hana offer to go through an example with the younger pupil?
+6. Which detail in Hana’s example best illustrates the author’s point about adapting to a listener?
+
+### 550. [What Did They Do with Their Gifts?](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_gifts)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 37–38
+
+[Answers and explanations](../quiz/saadi_more_gifts_quiz.json)
+
+1. Which third gift is named with hearing and sight in the passage about ʿĀd in al-Aḥqāf?
+2. What response prevented the people in al-Aḥqāf 46:26 from benefiting from those gifts?
+3. What had the people once done about the very thing that later surrounded them?
+4. Which ability does al-Saʿdī discuss as he reflects on the gifts given to ʿĀd?
+5. In Hūd 11:101, who had wronged the people described in the verse?
+6. Which observation best captures the connection al-Saʿdī draws between skill and faith in Hūd’s chapter?
+
+### 551. [Time to Put Things Right](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_time)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 40–41
+
+[Answers and explanations](../quiz/saadi_more_time_quiz.json)
+
+1. In the discussion of Ṣāliḥ’s people, what does the word “respite” mean?
+2. What change in conduct does al-Saʿdī describe during the period of respite?
+3. Why would it be a mistake to take the delay in Ṣāliḥ’s chapter as evidence that the wrong went unseen?
+4. How many extra turns did Bilal give his team on Tuesday?
+5. What helped Bilal see how he had changed the game on different days?
+6. What use did Bilal make of the time before the teacher checked the scores?
+
+### 552. [Three Gifts That Keep Giving](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_family)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 48–50
+
+[Answers and explanations](../quiz/saadi_more_family_quiz.json)
+
+1. For which two sons did Ibrāhīm give thanks in the prayer in 14:39?
+2. What does Ibrāhīm recall about Allah at the end of the verse thanking Him for his sons?
+3. What age is mentioned in the prayer that al-Saʿdī quotes from al-Aḥqāf 46:15?
+4. Whose blessings does the speaker recall alongside their own in the prayer for upright descendants?
+5. Which action by a child is singled out in the report al-Saʿdī quotes from Muslim 1631?
+6. What makes the shared library book an example of continuing charity in this reading?
+
+### 553. [One Visit, Two Messages](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_guests)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 61–62
+
+[Answers and explanations](../quiz/saadi_more_guests_quiz.json)
+
+1. Which familiar relationship does al-Saʿdī use to illustrate the bond between Ibrāhīm and Lūṭ?
+2. Why does the book connect the visitors’ two messages in the chapter on Lūṭ?
+3. How does al-Saʿdī describe Ibrāhīm at the end of his discussion with the visitors?
+4. Which detail does al-Saʿdī put forward as a possibility about Lūṭ’s early feelings?
+5. Which part of the day did the messengers name as the appointed time in Hūd 11:81?
+6. Why is the reminder that morning is near significant in al-Saʿdī’s account of Lūṭ?
+
+### 554. [What Is Left in the Till?](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_profit)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 65–69
+
+[Answers and explanations](../quiz/saadi_more_profit_quiz.json)
+
+1. In the counsel from Hūd 11:86, what is Shuʿayb asking traders to value?
+2. What habit does al-Saʿdī connect with being satisfied by lawful earnings?
+3. What reversal does al-Saʿdī point out in his tenth observation on Shuʿayb?
+4. What did the child buy in the story about the extra coin?
+5. Why did the seller call the child back to the counter?
+6. Which part of the payment illustrates what the seller can fairly keep in the notebook story?
+
+### 555. [Which Way to Madyan?](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_road)
+
+Al-Saʿdī, The Stories of the Prophets · PDF p. 78
+
+[Answers and explanations](../quiz/saadi_more_road_quiz.json)
+
+1. Towards which place was Mūsā heading when he hoped for guidance along the right way?
+2. What was still uncertain for Mūsā even after he had chosen his destination?
+3. Which difficulty does al-Saʿdī compare with finding the way to Madyan?
+4. What has the student in al-Saʿdī’s comparison already done before asking for help with two views?
+5. Why did Huda find two dates in the library notices?
+6. Which detail in Huda’s search best matches the combined approach in the reading?
+
+### 556. [Who Can Do the Job?](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_hire)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 80–81
+
+[Answers and explanations](../quiz/saadi_more_hire_quiz.json)
+
+1. To whom did the young woman in Madyan make her recommendation about employing Mūsā?
+2. How does al-Saʿdī apply the idea of strength to different kinds of work?
+3. Which example shows how far al-Saʿdī extends the advice about employing Mūsā?
+4. Where does Samir volunteer in the classroom example?
+5. Which action most directly shows Samir’s skill at the borrowing desk?
+6. Samir knows how to change a record. What shows that he can be trusted with that ability?
+
+### 557. [From One Voice to Many](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_cry)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 94–95
+
+[Answers and explanations](../quiz/saadi_more_cry_quiz.json)
+
+1. Who accepts responsibility for wrongdoing at the end of Yūnus’s prayer?
+2. Which thought comes immediately before Yūnus acknowledges his wrong in the prayer in 21:87?
+3. What family word does the Prophet ﷺ use for Yūnus in the report about his prayer?
+4. Whom does the cited report especially encourage to remember the prayer of Yūnus?
+5. Which group is mentioned at the close of al-Anbiyāʾ 21:88 after the answer to Yūnus?
+6. What change in scope is visible when al-Anbiyāʾ 21:87 and 21:88 are read together?
+
+### 558. [What Made Dāwūd Strong?](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_strength)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 97–98
+
+[Answers and explanations](../quiz/saadi_more_strength_quiz.json)
+
+1. Who faced the hurtful remarks that al-Saʿdī discusses before turning to Dāwūd?
+2. What effect could accounts of earlier messengers have on the listener in this passage?
+3. Which prophet is named as an example in Ṣād 38:17 after the call to be patient?
+4. What habit appears alongside strength in the description of Dāwūd in Ṣād 38:17?
+5. How does al-Saʿdī explain the strength praised in Dāwūd?
+6. Which reading habit follows al-Saʿdī’s approach to the mention of Dāwūd in Sūrah Ṣād?
+
+### 559. [When a Favourite Activity Can Wait](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_return)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 102–103
+
+[Answers and explanations](../quiz/saadi_more_return_quiz.json)
+
+1. To whom does Ṣād 38:30 describe Sulaymān as a gift?
+2. Which description of Sulaymān does al-Saʿdī highlight in his discussion of Ṣād 38:30?
+3. What does al-Saʿdī find particularly generous about the way Allah rewards good deeds?
+4. When does the chapter advise a person to reconsider an enjoyable activity?
+5. How does Mariam remember where to restart her weaving?
+6. What makes Mariam’s plan useful when she feels tempted to weave one more row?
+
+### 560. [A Place Beside a Friend](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_comfort)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 107–108
+
+[Answers and explanations](../quiz/saadi_more_comfort_quiz.json)
+
+1. Besides family circumstances and wealth, what part of Ayyūb’s life does the first observation describe as affected?
+2. Which detail in the account of Ayyūb helps explain why the reading discusses loneliness?
+3. What can Ayyūb’s experience offer a reader whose own difficulty continues, according to al-Saʿdī?
+4. What did Yusuf save for his friend Idris at lunchtime?
+5. Who decides how much Idris shares about home during the break?
+6. Which response to a pupil who is still having a difficult week follows the example in this reading?
+
+### 561. [Before the Journey Begins](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_journey)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 111–112
+
+[Answers and explanations](../quiz/saadi_more_journey_quiz.json)
+
+1. How long was Mūsā prepared to keep travelling if reaching his destination took that long?
+2. What could Mūsā’s companion learn from the way Mūsā spoke about the length of the journey?
+3. What work was Mūsā already doing for the Children of Israel before travelling to learn?
+4. Why does al-Saʿdī see a connection between studying further and teaching well?
+5. What practical benefit can a companion gain from knowing a journey’s purpose in advance?
+6. Beyond helping a companion prepare, what wider benefit does the author see in explaining a journey to seek knowledge?
+
+### 562. [The Missing Reason](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_wait)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 118–120
+
+[Answers and explanations](../quiz/saadi_more_wait_quiz.json)
+
+1. What makes patience difficult in the question al-Khiḍr puts to Mūsā in 18:68?
+2. What does al-Saʿdī say can help a learner persevere with an unfamiliar task?
+3. What should an observer check before judging someone’s intention in the nineteenth observation?
+4. Why does the author also warn against asking too much of a learner?
+5. What did the pupils draw before seeing the labels on the jars?
+6. What did Layla discover about the delay in showing the labels?
+
+### 563. [What Maryam Believed](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_steadfast)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 126–128
+
+[Answers and explanations](../quiz/saadi_more_steadfast_quiz.json)
+
+1. What question about Maryam did people disagree over in the account of her early care?
+2. Which event does al-Saʿdī include among the favours Maryam received alongside guardianship and provision?
+3. What does the sixth observation say Maryam affirmed alongside her Lord’s words?
+4. Which combination captures al-Saʿdī’s description of Maryam’s devotion?
+5. How does Āl ʿImrān 3:44 describe the way news of Maryam’s earlier life reached the Prophet ﷺ?
+6. Which item belongs in a column headed “What Maryam practised” on a class chart?
+
+### 564. [A Family Written in Light](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_light)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 130–131
+
+[Answers and explanations](../quiz/saadi_more_light_quiz.json)
+
+1. Beyond their beauty, what use of the lights in the sky interests al-Saʿdī in Yūsuf’s story?
+2. Who helps others in a way al-Saʿdī compares with the guidance of light in darkness?
+3. Why does al-Saʿdī associate the two larger lights with Yūsuf’s parents?
+4. Who are represented by the stars in al-Saʿdī’s explanation of Yūsuf’s dream?
+5. What does al-Saʿdī leave open in his discussion of the two larger lights?
+6. What does the act of bowing in the dream suggest about Yūsuf’s future in the author’s explanation?
+
+### 565. [How Much Can a Traveller Carry?](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_load)
+
+Al-Saʿdī, The Stories of the Prophets · PDF p. 151
+
+[Answers and explanations](../quiz/saadi_more_load_quiz.json)
+
+1. What did Yūsuf develop in Egypt in the account of how crops became plentiful?
+2. Why did travellers who had lost their supplies come to Egypt in this account?
+3. Besides the traveller’s need, what practical limit mattered when distributing provisions?
+4. Which quality did Yūsuf mention alongside giving full measure in his words to his visitors?
+5. How many bags does Noor leave ready for a second trip?
+6. How does the volunteer respect both the group’s full share and Noor’s carrying limit?
+
+### 566. [Remembering the Harder Days](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_thanks)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 156–158
+
+[Answers and explanations](../quiz/saadi_more_thanks_quiz.json)
+
+1. Which change in his own circumstances did Yūsuf recall as an example of Allah’s kindness in 12:100?
+2. From where did Yūsuf say Allah had brought his family in his words at the reunion?
+3. To whom did Yūsuf attribute the stirring up of discord between himself and his brothers in 12:100?
+4. Why does al-Saʿdī suggest remembering an earlier difficulty after receiving relief?
+5. What distinction does the author draw between the favours in Yūsuf’s changing circumstances?
+6. What hope about a person’s deeds closes al-Saʿdī’s reflections on Yūsuf?
+
+### 567. [When Fear Gave Way to Safety](https://ai4betterair.github.io/nur-quiz/story.html?id=saadi_more_refuge)
+
+Al-Saʿdī, The Stories of the Prophets · PDF pp. 160–162
+
+[Answers and explanations](../quiz/saadi_more_refuge_quiz.json)
+
+1. Why does the chapter note say the People of the Cave are included in a book about prophets?
+2. Which two things does al-Saʿdī say were protected during the young people’s sleep?
+3. What did the group that prevailed in the discussion about the sleepers propose building?
+4. How does al-Saʿdī evaluate the proposal made after the sleepers were discovered?
+5. What change in the young people’s circumstances does the eighth observation emphasise?
+6. How can the proposal in al-Kahf 18:21 help the author’s argument even though he disagrees with it?

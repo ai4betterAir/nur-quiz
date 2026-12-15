@@ -1,0 +1,86 @@
+{
+  "id": "saadi_more_refuge",
+  "title": "When Fear Gave Way to Safety",
+  "subtitle": "What changed outside the cave?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "saadi_more_refuge",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 160–162 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "The young people had sought shelter because they were afraid. Later, people in the community wanted to honour them. The chapter asks us to consider what changed between those two moments.",
+  "sections": [
+    {
+      "heading": "What was preserved?",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on the People of the Cave, first and second benefits and the chapter note · PDF p. 160",
+      "paragraphs": [
+        "A note at the start of the chapter explains that the young people were not prophets. Their story has a place in this book because of what readers can learn from it.",
+        "The young people sought refuge in Allah. The author explains that Allah protected both their faith and their bodies during their long sleep."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A proposal after their discovery",
+      "certainty": "quran",
+      "label": "Qur’an 18:21 · PDF p. 162",
+      "paragraphs": [
+        "Among the people who learned about the sleepers, those who prevailed in the discussion proposed building a place of worship over them. The verse reports words spoken by people in the account."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reading the proposal carefully",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on the People of the Cave, seventh and eighth benefits · PDF p. 162",
+      "paragraphs": [
+        "Al-Saʿdī disapproves of the proposal. He mentions it to show how far public attitudes had changed. People now spoke of honouring the very young people who had once gone into hiding out of fear.",
+        "For the author, the remarkable change is that Allah exchanged their fear for safety and respect."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The opening note explains why these young people appear in a collection about prophets.",
+    "The author can use a proposal as evidence of people’s feelings while disagreeing with the proposal itself."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on the People of the Cave, first and second benefits and the chapter note · PDF p. 160",
+      "usage": "Source for “What was preserved?”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:21",
+      "usage": "Source for “A proposal after their discovery”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on the People of the Cave, seventh and eighth benefits · PDF p. 162",
+      "usage": "Source for “Reading the proposal carefully”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 160–162 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

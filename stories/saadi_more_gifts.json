@@ -1,0 +1,84 @@
+{
+  "id": "saadi_more_gifts",
+  "title": "What Did They Do with Their Gifts?",
+  "subtitle": "Hūd’s people had more than impressive buildings",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "saadi_more_gifts",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 37–38 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "When people picture ʿĀd, they may think of great buildings. A passage in the chapter on Hūd asks us to look much closer. It names gifts people carry with them every day.",
+  "sections": [
+    {
+      "heading": "The gifts they carried",
+      "certainty": "quran",
+      "label": "Qur’an 46:26 · PDF p. 37",
+      "paragraphs": [
+        "The passage recalls a people firmly established in the land. Allah gave them hearing, sight and hearts. Yet these gifts did them no good when they continued to deny His signs. What they had mocked eventually surrounded them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What strength could achieve",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Hūd, fourth benefit · PDF p. 37",
+      "paragraphs": [
+        "Al-Saʿdī includes intelligence and practical skill in his reflection. Someone can be clever at making things and still fail to respond to the truth. He asks the reader to think about the connection between ability and faith in Allah and His messengers."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Where did the harm come from?",
+      "certainty": "quran",
+      "label": "Qur’an 11:101 · PDF p. 38",
+      "paragraphs": [
+        "Another verse quoted here explains that the people wronged themselves. Those they had called upon besides Allah could offer them no help when His command came."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Hearing a message and accepting it are different acts.",
+    "The author asks how a person puts their intelligence and practical skills to use."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "46:26",
+      "usage": "Source for “The gifts they carried”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Hūd, fourth benefit · PDF p. 37",
+      "usage": "Source for “What strength could achieve”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:101",
+      "usage": "Source for “Where did the harm come from?”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 37–38 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

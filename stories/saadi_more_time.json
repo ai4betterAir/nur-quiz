@@ -1,0 +1,67 @@
+{
+  "id": "saadi_more_time",
+  "title": "Time to Put Things Right",
+  "subtitle": "A delay in the story of Ṣāliḥ",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "saadi_more_time",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 40–41 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Suppose someone keeps doing something unfair and nothing seems to happen. Does the delay tell us whether the action was right? Al-Saʿdī asks us to think carefully about the passage of time.",
+  "sections": [
+    {
+      "heading": "What happened over time",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on Ṣāliḥ, second benefit · PDF pp. 40–41",
+      "paragraphs": [
+        "In his discussion of Ṣāliḥ’s people, the author describes wrongdoing that grew more serious over time. He draws attention to the repeated intervals of respite that Allah gave them.",
+        "Respite means having time before a consequence comes. Al-Saʿdī reminds readers that Allah was aware of what happened throughout that time."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The extra turns",
+      "certainty": "editorial",
+      "label": "Original learning example · A classroom example about delayed consequences · PDF pp. 40–41",
+      "paragraphs": [
+        "Bilal keeps the score sheet for a lunchtime game. On Monday he gives his team an extra turn. Nobody notices. On Tuesday he gives them two. On Wednesday he finds the old score sheets and can see exactly what he did.",
+        "The teacher has yet to check the sheets. Bilal brings them to the group, explains the extra turns and helps the players correct the scores before the next game."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The author distinguishes a delay in consequences from approval of the conduct.",
+    "An opportunity to correct a mistake can come before anyone else discovers it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on Ṣāliḥ, second benefit · PDF pp. 40–41",
+      "usage": "Source for “What happened over time”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "A classroom example about delayed consequences · PDF pp. 40–41",
+      "usage": "Basis for the original example “The extra turns”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 40–41 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

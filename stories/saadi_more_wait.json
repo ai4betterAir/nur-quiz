@@ -1,0 +1,86 @@
+{
+  "id": "saadi_more_wait",
+  "title": "The Missing Reason",
+  "subtitle": "Why it can be hard to wait for an explanation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "saadi_more_wait",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 118–120 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A learner can see what is happening and still have no idea why it is happening. In the account of Mūsā and al-Khiḍr, a question about patience leads al-Saʿdī to consider what learners and teachers need from one another.",
+  "sections": [
+    {
+      "heading": "A question about patience",
+      "certainty": "quran",
+      "label": "Qur’an 18:68 · PDF p. 118",
+      "paragraphs": [
+        "Al-Khiḍr asked how Mūsā could be patient about something he did not yet understand. The question draws attention to the difficulty of waiting when the reason for what one sees is missing."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two responsibilities",
+      "certainty": "editorial",
+      "label": "Commentary · Al-Saʿdī on al-Khiḍr and Mūsā, eighteenth, nineteenth and twenty-fourth benefits · PDF pp. 118–120",
+      "paragraphs": [
+        "Knowing a task’s purpose, benefit and likely outcome can make patience easier. The author advises the observer to check what is happening before judging someone’s intention.",
+        "He also asks people to make things manageable for others. An excessive burden can drive a person away from learning."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The unlabelled jars",
+      "certainty": "editorial",
+      "label": "Original learning example · A classroom example about waiting for evidence · PDF pp. 118–120",
+      "paragraphs": [
+        "A teacher puts two jars of seeds on a table and covers the labels. Layla thinks the teacher has forgotten to tell them which seeds are which. The teacher asks everyone to draw the seeds first.",
+        "Then the teacher uncovers the labels. The class compares its drawings. Without the names, pupils had paid closer attention to the shapes. Layla now understands why the teacher waited."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Understanding what a task is for can make waiting easier.",
+    "An observer can check the facts while a teacher can make the next step manageable."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:68",
+      "usage": "Source for “A question about patience”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Saʿdī on al-Khiḍr and Mūsā, eighteenth, nineteenth and twenty-fourth benefits · PDF pp. 118–120",
+      "usage": "Source for “Two responsibilities”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "A classroom example about waiting for evidence · PDF pp. 118–120",
+      "usage": "Basis for the original example “The unlabelled jars”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 118–120 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

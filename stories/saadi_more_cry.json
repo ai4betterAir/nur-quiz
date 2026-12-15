@@ -1,0 +1,84 @@
+{
+  "id": "saadi_more_cry",
+  "title": "From One Voice to Many",
+  "subtitle": "How the account of Yūnus opens out",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "saadi_more_cry",
+  "status": "draft",
+  "editorialNote": "Al-Saʿdī, The Stories of the Prophets · PDF pp. 94–95 (183-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "At first we hear one person calling to Allah in darkness. By the end of the next verse, a much wider group has come into view. Al-Saʿdī asks his readers to notice that change.",
+  "sections": [
+    {
+      "heading": "One person speaks",
+      "certainty": "quran",
+      "label": "Qur’an 21:87 · PDF p. 94",
+      "paragraphs": [
+        "Yūnus addressed Allah directly in the darkness. He affirmed that Allah alone deserves worship and glorified Him. Then he spoke about himself, acknowledging that he had been among those who did wrong."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A prayer others can use",
+      "certainty": "tradition",
+      "label": "Reported account · Al-Tirmidhī 3505 and Aḥmad as cited by al-Saʿdī · PDF p. 94",
+      "paragraphs": [
+        "In the report, the Prophet ﷺ refers to Yūnus as his brother. He encourages people in hardship to remember the words Yūnus used when he called upon Allah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The promise widens",
+      "certainty": "quran",
+      "label": "Qur’an 21:88 · PDF p. 95",
+      "paragraphs": [
+        "Allah answered Yūnus and delivered him from distress. The closing words then speak about how Allah rescues the believers. A reader who came to learn what happened to one prophet is invited to reflect on a promise that reaches beyond him."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The speaker in the prayer acknowledges his own wrong.",
+    "The answer to Yūnus leads into a promise for believers."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "21:87",
+      "usage": "Source for “One person speaks”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "locator": "Al-Tirmidhī 3505 and Aḥmad as cited by al-Saʿdī · PDF p. 94",
+      "usage": "Source for “A prayer others can use”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "21:88",
+      "usage": "Source for “The promise widens”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al-Saʿdī, The Stories of the Prophets",
+      "file": "nur_quizbooks/716588991-The-Stories-of-The-Prophets.pdf",
+      "locator": "PDF pp. 94–95 (183-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
