@@ -1,0 +1,98 @@
+[
+  {
+    "question": "In the description of the cave, which way did the sun incline as it rose?",
+    "options": [
+      "Straight into the middle",
+      "Directly behind the sleepers",
+      "To the right",
+      "To the left"
+    ],
+    "answer": "To the right",
+    "explanation": "Al-Kahf 18:17 describes the morning sun to the right and the setting sun to the left.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_threshold",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Where did the dog stretch out its front legs?",
+    "options": [
+      "In the centre of the market",
+      "At the entrance",
+      "Under a town gate",
+      "Beside a stream"
+    ],
+    "answer": "At the entrance",
+    "explanation": "The dog was near the opening while the sleepers lay further inside.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_threshold",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What surprising impression might an observer have formed about the sleepers?",
+    "options": [
+      "They were eating",
+      "They were walking",
+      "They were talking",
+      "They appeared awake"
+    ],
+    "answer": "They appeared awake",
+    "explanation": "The passage contrasts their appearance with their actual sleep.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_threshold",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does Ibn Kathīr infer from the description of sunlight at the cave?",
+    "options": [
+      "Its doorway was made of stone",
+      "Its floor sloped towards a river",
+      "Its entrance faced north",
+      "Its roof had a second opening"
+    ],
+    "answer": "Its entrance faced north",
+    "explanation": "He uses the morning and evening light to reason about the direction of the opening.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_threshold",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which label on a drawing of the cave would need a note saying that the reports differ?",
+    "options": [
+      "The sleepers’ place inside",
+      "The sun’s direction at sunset",
+      "The dog’s position",
+      "The dog’s colour"
+    ],
+    "answer": "The dog’s colour",
+    "explanation": "The verses give the positions and light. The commentary mentions disagreement over the dog’s colour.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_threshold",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  }
+]

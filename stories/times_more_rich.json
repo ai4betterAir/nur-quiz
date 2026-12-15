@@ -1,0 +1,85 @@
+{
+  "id": "times_more_rich",
+  "title": "When Is Someone Rich?",
+  "subtitle": "Two questions about what a person possesses",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "times_more_rich",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 52 (190-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Suppose you could see everything a person owned. Would that be enough to tell you whether they felt rich? In an account about Mūsā, the answer takes us inside a person’s heart.",
+  "sections": [
+    {
+      "heading": "Power and plenty",
+      "certainty": "tradition",
+      "label": "Reported account · Ibn Ḥibbān’s report through Abū Hurayrah · PDF p. 52",
+      "paragraphs": [
+        "In this report, Mūsā asks Allah about different qualities. When he asks about the strongest person, the answer describes someone with the power to act who chooses to forgive.",
+        "Then Mūsā asks who is richest. The answer points to someone content with what they have been given. The report goes on to describe a wealth that belongs to the soul."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What feels missing?",
+      "certainty": "editorial",
+      "label": "Commentary · Ibn Ḥibbān’s explanation of manqūṣ · PDF p. 52",
+      "paragraphs": [
+        "In the answer about poverty there is an unusual word, manqūṣ. Ibn Ḥibbān explains it through the outlook of someone who sees every gift as too little and keeps looking for more."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two pencil cases",
+      "certainty": "editorial",
+      "label": "Original learning example · Classroom reflection on contentment · PDF p. 52",
+      "paragraphs": [
+        "Sana has six coloured pencils. She is delighted that she can mix the colours she needs. Rafi has twelve. As soon as he gets a new colour, all he can think about is the next one missing from his set."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The report associates strength with forgiveness when a person has a choice.",
+    "The number of things someone owns tells only part of the story."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Ibn Ḥibbān’s report through Abū Hurayrah · PDF p. 52",
+      "usage": "Source for “Power and plenty”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Ibn Ḥibbān’s explanation of manqūṣ · PDF p. 52",
+      "usage": "Source for “What feels missing?”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Classroom reflection on contentment · PDF p. 52",
+      "usage": "Basis for the original example “Two pencil cases”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 52 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

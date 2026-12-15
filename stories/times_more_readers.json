@@ -1,0 +1,66 @@
+{
+  "id": "times_more_readers",
+  "title": "Two Recitations",
+  "subtitle": "When a familiar verse sounds different",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "times_more_readers",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 150 (190-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Ibn Masʿūd heard a man recite a verse of the Qur’an. He recognised the verse, but something about the way the man recited it surprised him.",
+  "sections": [
+    {
+      "heading": "Two readers visit the Prophet ﷺ",
+      "certainty": "tradition",
+      "label": "Reported account · Al-Bukhārī’s report from ʿAbdullāh ibn Masʿūd · PDF p. 150",
+      "paragraphs": [
+        "Ibn Masʿūd remembered hearing the Prophet ﷺ recite that verse differently. He took the other reader with him and explained the difference to the Prophet ﷺ.",
+        "Ibn Masʿūd noticed displeasure in the Prophet’s face. Then came the answer. The Prophet ﷺ confirmed that both readers were right. He warned them against quarrelling and reminded them of the harm disputes had caused earlier communities."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Writing a careful caption",
+      "certainty": "editorial",
+      "label": "Original learning example · Classroom reflection on the two recitations · PDF p. 150",
+      "paragraphs": [
+        "A class is making a display. One pupil wants to write that any way of reading a verse is correct. A second pupil suggests a narrower caption. In this incident the Prophet ﷺ confirmed both recitations he was asked about. That caption stays within the evidence of the report."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ibn Masʿūd took the other reader with him to seek clarification.",
+    "The answer confirmed both readings in this incident and warned against quarrelling."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Al-Bukhārī’s report from ʿAbdullāh ibn Masʿūd · PDF p. 150",
+      "usage": "Source for “Two readers visit the Prophet ﷺ”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Classroom reflection on the two recitations · PDF p. 150",
+      "usage": "Basis for the original example “Writing a careful caption”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 150 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

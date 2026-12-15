@@ -1,0 +1,67 @@
+{
+  "id": "times_more_garden",
+  "title": "A Boast and a Pair of Empty Hands",
+  "subtitle": "A conversation between two companions",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "times_more_garden",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 134–135 (190-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A vineyard owner counted what he had and compared it with what his companion had. By the end of the account he was looking down at the remains of the gardens and turning his hands in regret.",
+  "sections": [
+    {
+      "heading": "A comparison between friends",
+      "certainty": "quran",
+      "label": "Qur’an 18:34–38 · PDF p. 134",
+      "paragraphs": [
+        "The owner boasted of having more wealth and a stronger following. He even thought that if he returned to his Lord he would find something better there.",
+        "His companion took the conversation back to the beginning. He reminded the owner of the One who created him from dust, then from a drop, and formed him into a man. The companion declared his own faith in Allah alone."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A warning about water",
+      "certainty": "quran",
+      "label": "Qur’an 18:39–42 · PDF pp. 134–135",
+      "paragraphs": [
+        "The companion described what could happen to a flourishing garden. Its water might sink so deep into the ground that no one could reach it.",
+        "Then the fruit was ruined. The owner turned his hands in sorrow over everything he had spent on the gardens. He wished he had never associated anyone with his Lord."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The companion answered a boast about possessions with a reminder about creation.",
+    "The water sinking was a possibility the companion raised. The ruined harvest is what the account describes next."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:34–38",
+      "usage": "Source for “A comparison between friends”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:39–42",
+      "usage": "Source for “A warning about water”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 134–135 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

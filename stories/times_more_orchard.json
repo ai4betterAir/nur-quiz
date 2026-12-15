@@ -1,0 +1,85 @@
+{
+  "id": "times_more_orchard",
+  "title": "The Voice They Remembered",
+  "subtitle": "What the garden owners said to one another",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "times_more_orchard",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 136–137 (190-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "When the owners saw their ruined garden, one of them reminded the others of something he had said earlier. Soon everyone was speaking. They would have to decide what to do about a plan they had made together.",
+  "sections": [
+    {
+      "heading": "A reminder among the owners",
+      "certainty": "quran",
+      "label": "Qur’an 68:26–30 · PDF p. 136",
+      "paragraphs": [
+        "The owners realised that the crop they had counted on was gone. The most sensible among them asked whether he had already urged them to glorify Allah. This time they praised their Lord and admitted that they had done wrong.",
+        "Then the owners started blaming one another. It is a painful moment in the conversation. They had made their plan together."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What they still hoped for",
+      "certainty": "quran",
+      "label": "Qur’an 68:31–33 · PDF pp. 136–137",
+      "paragraphs": [
+        "The owners spoke together again. They acknowledged that they had gone too far and hoped their Lord might give them a better garden in exchange. The passage tells us what they hoped for. It leaves the next harvest out of the story."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "An earlier omission",
+      "certainty": "editorial",
+      "label": "Commentary · Commentary on the oath in al-Qalam 68:17–18 · PDF p. 137",
+      "paragraphs": [
+        "Looking back to the start of the story, the commentary points out that the owners made a firm promise about the harvest without adding “if Allah wills”. Compare that confidence with their words of hope at the end."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "One owner remembered a warning that the others had overlooked.",
+    "The story moves from certainty about the harvest to hope in Allah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "68:26–30",
+      "usage": "Source for “A reminder among the owners”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "68:31–33",
+      "usage": "Source for “What they still hoped for”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Commentary on the oath in al-Qalam 68:17–18 · PDF p. 137",
+      "usage": "Source for “An earlier omission”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 136–137 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **3,112 questions** across 573 readings. These include 555 stories with 2,926 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. That makes 2,655 additions in 523 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,242 active questions across the site.
+Islamic Studies now has **3,232 questions** across 597 readings. These include 579 stories with 3,046 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. That makes 2,775 additions in 547 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,362 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -20,7 +20,7 @@ Islamic Studies now has **3,112 questions** across 573 readings. These include 5
 
 [Read the new Discourses lessons](https://ai4betterair.github.io/nur-quiz/discourses.html?view=new#contents) · [Review all eight talks and their source pages](discourses-plan.md)
 
-[Read the new Life and Times lessons](https://ai4betterair.github.io/nur-quiz/messengers.html?view=new#contents) · [Review 83 lessons and source pages](messengers-plan.md)
+[Read the new Life and Times lessons](https://ai4betterair.github.io/nur-quiz/messengers.html?view=new#contents) · [Review 107 lessons and source pages](messengers-plan.md)
 
 [Read the new Atlas lessons](https://ai4betterair.github.io/nur-quiz/atlas.html?view=new#contents) · [Review the ten sections and page references](atlas-plan.md)
 
@@ -33,7 +33,7 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
 | Early Days | 56 | 277 | The 25 original lessons (203 questions) and 56 additions (277) give 81 readings with 480 questions. The latest 24 readings cover all 12 sections. The separate 63-question bank now has a [nine-part guide](https://ai4betterair.github.io/nur-quiz/story.html?id=guide_early_days_prophets). [Review the inventory](early-days-plan.md). |
-| Life and Times of the Messengers (A4) | 77 | 385 | The book page combines six original quizzes (60 questions), 41 earlier additions (205) and 36 new lessons (180), giving 83 lessons and 445 questions. Further study could cover other historical reports and poems. [Source inventory](messengers-plan.md). |
+| Life and Times of the Messengers (A4) | 101 | 505 | The six original quizzes (60 questions) and 101 additions (505) give 107 readings with 565 questions. The latest 24 readings cover all 12 sections. Further study could cover other historical reports and poems. [Source inventory](messengers-plan.md). |
 | The Life of the Prophet Muḥammad, volume II | 62 | 309 | The 38 earlier lessons are joined by two readings in each of 12 sections, including four selections of verse. Other biographies and poems remain for further study. [Source inventory](seerah-plan.md). |
 | Discourses on Islamic Way of Life, volume I | 55 | 272 | The 35 earlier readings are joined by 20 across all eight talks. The collection uses selected accounts and applications. Detailed rulings remain outside its scope. [Source inventory](discourses-plan.md). |
 | Winning Hearts & Souls | 62 | 309 | The 38 earlier readings are joined by 15 on visitors, teaching and hospitality and nine on pilgrimage. Further study could cover the poetry and other accounts. [Source inventory](hearts-plan.md). |
@@ -42,7 +42,7 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | The Sublime Beauty of the Prophet | 54 | 268 | The 34 earlier lessons are joined by 20 on daily life, conversation, worship and character. Selections cover 53 of 56 chapters, the introduction and both appendices. Chapters 14–16 remain excluded. [Source inventory](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 41 | 204 | The four earlier geography questions are joined by 40 readings and 200 questions about places, people, maps and dates. The conflicting dates for Bursa need historical review. [Source inventory](atlas-plan.md). |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **523** | **2,655** | |
+| **Total** | **547** | **2,775** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works now have a collection. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -50,15 +50,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 190 | 203 |
-| Hadith | 5 | 486 | 491 |
+| Qur’an | 13 | 230 | 243 |
+| Hadith | 5 | 511 | 516 |
 | Seerah | 28 | 658 | 686 |
 | Fiqh (Islamic Rulings) | 5 | 54 | 59 |
-| Islamic History | 21 | 283 | 304 |
-| Prophets in Islam | 375 | 376 | 751 |
-| Worship (Ibadah) | 5 | 147 | 152 |
-| Islamic Manners and Character | 5 | 461 | 466 |
-| **Islamic Studies** | **457** | **2,655** | **3,112** |
+| Islamic History | 21 | 313 | 334 |
+| Prophets in Islam | 375 | 381 | 756 |
+| Worship (Ibadah) | 5 | 152 | 157 |
+| Islamic Manners and Character | 5 | 476 | 481 |
+| **Islamic Studies** | **457** | **2,775** | **3,232** |
 
 ## Review still needed
 
@@ -6391,3 +6391,291 @@ Ibn Kathīr, Early Days · PDF p. 355
 3. Which sequence follows the change of setting in the two passages about Yūnus?
 4. What does Ibn Kathīr emphasise when he explains al-ʿarāʾ in the account of Yūnus?
 5. Why is the description of the shore important for understanding the next image in al-Ṣāffāt 37:146?
+
+### 524. [Which Term Did He Complete?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_answer)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 16
+
+[Answers and explanations](../quiz/times_more_answer_quiz.json)
+
+1. Whom did Mūsā call as witness to the agreement in Madyan?
+2. What did Saʿīd say when he first heard the question about Mūsā’s stay?
+3. Who answered Saʿīd’s question about the term Mūsā completed?
+4. Which quality did Ibn ʿAbbās mention after identifying the longer term?
+5. Which detail about Mūsā’s service comes from the answer reported by Saʿīd beyond what the agreement itself tells us?
+
+### 525. [Why Choose a Festival?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_meeting)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 22–23
+
+[Answers and explanations](../quiz/times_more_meeting_quiz.json)
+
+1. Who asked Mūsā to set an appointment for the public challenge?
+2. What kind of ground did Pharaoh ask for at the meeting?
+3. What did Pharaoh expect both sides to agree to about the appointment?
+4. Why did an existing local custom make the festival a useful choice for Mūsā?
+5. Why does Ibn Kathīr draw attention to the brightness of the late morning?
+
+### 526. [When Is Someone Rich?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_rich)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 52
+
+[Answers and explanations](../quiz/times_more_rich_quiz.json)
+
+1. In the account of Mūsā’s questions, how does a person in a position of power show strength?
+2. What does the answer to Mūsā’s question about the richest person emphasise?
+3. What does Ibn Ḥibbān’s explanation of manqūṣ draw attention to?
+4. What does Sana enjoy doing with her six pencils?
+5. Which change in Rafi’s behaviour would best show the contentment in the reading?
+
+### 527. [A Question After a Sermon](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_learn)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 55–56
+
+[Answers and explanations](../quiz/times_more_learn_quiz.json)
+
+1. What was Mūsā doing when someone asked him who knew the most?
+2. Why was Mūsā corrected after his answer about knowledge, according to the report?
+3. What did Mūsā want to find out as soon as he heard of the other servant?
+4. What did the man by the rock check when Mūsā gave his name?
+5. How does Mūsā’s role change between the sermon and his request in al-Kahf 18:66?
+
+### 528. [How Many Names Can One Man Have?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_names)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 65–66
+
+[Answers and explanations](../quiz/times_more_names_quiz.json)
+
+1. Which traveller does the discussion of Balyā and Īlyā concern?
+2. What does the book say scholars disputed alongside al-Khiḍr’s personal name?
+3. How could a pupil most accurately label Balyā, Īlyā and al-Muʿammar on one card?
+4. Which part of the journey does Ibn Kathīr cite in arguing that al-Khiḍr received revelation?
+5. What tells us that Ibn Kathīr favours one view about al-Khiḍr’s prophethood?
+
+### 529. [A Prayer Beyond the River](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_prayer)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 71
+
+[Answers and explanations](../quiz/times_more_prayer_quiz.json)
+
+1. What worried some of Ṭālūt’s people once they were across the river?
+2. What future meeting were the more confident speakers certain of after the crossing?
+3. What did the people ask Allah to pour over them in their prayer?
+4. Which words connect the end of al-Baqarah 2:249 with the group’s prayer in the next verse?
+5. Which two gifts are paired in the passage about Dāwūd after the group’s prayer?
+
+### 530. [Before the Ride Was Ready](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_voice)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 74
+
+[Answers and explanations](../quiz/times_more_voice_quiz.json)
+
+1. What were people getting ready for Dāwūd while he recited?
+2. How far had Dāwūd got with his recitation by the time the saddle was ready?
+3. Whose Qur’an recitation did the Prophet ﷺ hear in ʿĀʾishah’s account?
+4. What feature of Abū Mūsā’s recitation prompted the comparison with the family of Dāwūd?
+5. Which pair of observations belongs to the two accounts in the order told here?
+
+### 531. [A Meal on a Grand Scale](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_basin)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 83
+
+[Answers and explanations](../quiz/times_more_basin_quiz.json)
+
+1. What are Sulaymān’s huge bowls compared to in Sabaʾ?
+2. What unusual feature of the cooking pots is mentioned alongside the bowls?
+3. How is the family of Dāwūd asked to show gratitude in the passage about Sulaymān’s workers?
+4. What happens to the water in al-Aʿshā’s image of a reservoir?
+5. What use does the commentary give for the fixed pots made for Sulaymān?
+
+### 532. [A Poet Looks at the Dawn](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_age)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 90–91
+
+[Answers and explanations](../quiz/times_more_age_quiz.json)
+
+1. Which part of his body did Zakariyyā describe as growing weak in his prayer?
+2. What did Zakariyyā remember about his past prayers while describing his age?
+3. What does the light of dawn against the night help Ibn Durayd’s reader picture?
+4. What quality has the branch in Ibn Durayd’s poem lost as it dried?
+5. Which image belongs to the poem quoted in the commentary on Zakariyyā’s prayer?
+
+### 533. [A Question in Najrān](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_name)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 102
+
+[Answers and explanations](../quiz/times_more_name_quiz.json)
+
+1. Which name in the way Maryam’s people addressed her puzzled the listeners in Najrān?
+2. Why did the people in Najrān bring up the time when Mūsā lived?
+3. Who carried the question from Najrān back to the Prophet ﷺ?
+4. What custom did the Prophet ﷺ recall in answering the question from Najrān?
+5. Which detail helps the child tell the two people called Ibrāhīm apart on the family tree?
+
+### 534. [A House on a Wave](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_waves)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 115
+
+[Answers and explanations](../quiz/times_more_waves_quiz.json)
+
+1. Whose short stay is used as a picture of life in this world?
+2. Why would a wave make such a poor place for a permanent home in the saying?
+3. What does Sābiq al-Barbarī put beneath the imagined house on the water?
+4. What does the growing thirst represent in the saying about drinking from the sea?
+5. Which example best fits the image of thirst in the reading?
+
+### 535. [When Is a Learner Ready?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_teach)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 116–117
+
+[Answers and explanations](../quiz/times_more_teach_quiz.json)
+
+1. Whom does ʿĪsā address in the account about sharing difficult teachings?
+2. What risk does the teaching account identify when a learner is already prepared?
+3. What does the third category cover in the account attributed to ʿĪsā?
+4. What does Amal’s teacher help her understand first?
+5. Why does Zayn receive a longer explanation than Amal in the classroom example?
+
+### 536. [The Ruler’s Reply](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_kind)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 125
+
+[Answers and explanations](../quiz/times_more_kind_quiz.json)
+
+1. What decision faced Dhul-Qarnayn when he reached the people in the west?
+2. Which two things go together in Dhul-Qarnayn’s description of the person who receives the best reward?
+3. How did Dhul-Qarnayn promise to speak to the person who believed and did good?
+4. In Ibn Kathīr’s reading, why does the immediate consequence come first in the reply about wrongdoing?
+5. What change of order does Ibn Kathīr notice between Dhul-Qarnayn’s two replies?
+
+### 537. [The View from the Entrance](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_threshold)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 130–132
+
+[Answers and explanations](../quiz/times_more_threshold_quiz.json)
+
+1. In the description of the cave, which way did the sun incline as it rose?
+2. Where did the dog stretch out its front legs?
+3. What surprising impression might an observer have formed about the sleepers?
+4. What does Ibn Kathīr infer from the description of sunlight at the cave?
+5. Which label on a drawing of the cave would need a note saying that the reports differ?
+
+### 538. [A Boast and a Pair of Empty Hands](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_garden)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 134–135
+
+[Answers and explanations](../quiz/times_more_garden_quiz.json)
+
+1. Besides his wealth, what did the vineyard owner boast about to his companion?
+2. What did the vineyard owner expect if he returned to his Lord?
+3. Where did the companion begin his reply to the owner’s boast?
+4. Which possible change to the vineyard’s water did the companion warn about?
+5. What did the vineyard owner do with his hands as he thought of what he had spent?
+
+### 539. [The Voice They Remembered](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_orchard)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 136–137
+
+[Answers and explanations](../quiz/times_more_orchard_quiz.json)
+
+1. What had the most sensible garden owner urged the others to do?
+2. What did the owners start doing to one another after praising their Lord and admitting their wrong?
+3. What did the owners hope Allah might give them in exchange for the ruined garden?
+4. Which words does the commentary say the owners omitted when making their harvest plan?
+5. Which ending would keep a retelling of the garden owners’ story faithful to the passage?
+
+### 540. [Two Recitations](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_readers)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 150
+
+[Answers and explanations](../quiz/times_more_readers_quiz.json)
+
+1. What caught Ibn Masʿūd’s attention as he listened to another reader?
+2. How did Ibn Masʿūd seek an answer to the difference he heard?
+3. What did the Prophet ﷺ tell the two readers about their recitations?
+4. Why did the Prophet ﷺ mention earlier communities in his reply to the readers?
+5. Which caption for the class display keeps the conclusion within Ibn Masʿūd’s report?
+
+### 541. [How Would People Know to Gather?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_call)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 151
+
+[Answers and explanations](../quiz/times_more_call_quiz.json)
+
+1. How did the book describe the earliest gatherings for prayer in Madinah before a signal was introduced?
+2. What did people in Madinah want the proposed prayer signal to do?
+3. Which suggestion in the discussion about prayer was a visible signal?
+4. Which call does the passage associate with people ready to stand for prayer?
+5. How does the account distinguish the two moments at which Bilāl called?
+
+### 542. [When a Name Is a Title](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_titles)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 161
+
+[Answers and explanations](../quiz/times_more_titles_quiz.json)
+
+1. How does the answer reported through Ibn ʿAbbās identify Sabaʾ in the question put to the Prophet ﷺ?
+2. How does the report divide the ten sons of Sabaʾ between the two regions?
+3. When does the book describe the rulers of Yemen wearing their crowns?
+4. Which pair of royal titles matches Persia and Abyssinia in that order in the commentary?
+5. Why might a historian find the word Tubbaʿ in accounts of different reigns?
+
+### 543. [The Changing Harvest](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_trees)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 160–162
+
+[Answers and explanations](../quiz/times_more_trees_quiz.json)
+
+1. What were the people of Sabaʾ invited to do alongside eating from their Lord’s provision?
+2. How does the passage describe the taste of the fruit in the changed gardens of Sabaʾ?
+3. Which trees are specifically described as few in the new gardens of Sabaʾ?
+4. What feature of the landscape helped explain the location of the dam at Maʾrib in the commentary?
+5. Which note about Sabaʾ comes from the commentary on the valley?
+
+### 544. [An Unexpected Request](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_camels)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 164–165
+
+[Answers and explanations](../quiz/times_more_camels_quiz.json)
+
+1. Who accompanied ʿAbd al-Muṭṭalib on his visit to Abrahah in Ibn Isḥāq’s account?
+2. Where did Abrahah sit when he came down to join his visitor?
+3. What part did the translator play at the meeting with Abrahah?
+4. Why did ʿAbd al-Muṭṭalib ask Abrahah about his camels while the Sacred House was in danger?
+5. What did ʿAbd al-Muṭṭalib hold when he prayed with others after the meeting?
+
+### 545. [Quṣayy’s Choice](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_duties)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 175
+
+[Answers and explanations](../quiz/times_more_duties_quiz.json)
+
+1. Which son received Quṣayy’s responsibilities as his father grew old?
+2. What did Quṣayy hope to achieve by choosing ʿAbd al-Dār?
+3. When did the disagreement over Quṣayy’s decision arise?
+4. What did members of the alliance dip their hands into when making their pledge?
+5. Which pair of duties went to the family of ʿAbd Manāf after the talks?
+
+### 546. [Two Poets and a Purse](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_poets)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 178
+
+[Answers and explanations](../quiz/times_more_poets_quiz.json)
+
+1. What does al-Mutalammis say can make even a small sum last?
+2. Which outcome most concerns al-Mutalammis in his lines on spending?
+3. Why did Ḥātim object when he heard the poem about saving?
+4. Which idea did al-Qāḍī Abū al-Faraj especially praise in Ḥātim’s reply?
+5. Which pair best describes the two dangers the poets focus on, in order?
+
+### 547. [An Invitation from the Rooftop](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_table)
+
+Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 179
+
+[Answers and explanations](../quiz/times_more_table_quiz.json)
+
+1. Which drink did Ibn Judʿān offer with dates and sawīq in the earlier account?
+2. Whose hospitality did Umayyah praise when comparing two households’ food?
+3. From where did Ibn Judʿān’s caller issue the nightly invitation?
+4. Which detail comes from the prose description of the invitation before Umayyah’s later lines?
+5. What food links Umayyah’s first comparison with the bowls in his later poem?

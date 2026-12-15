@@ -1,0 +1,85 @@
+{
+  "id": "times_more_waves",
+  "title": "A House on a Wave",
+  "subtitle": "Three pictures of wanting more",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "times_more_waves",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 115 (190-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Imagine finding the perfect spot to build a house, only to watch it roll away towards the shore. A group of sayings in this book invites us to think about how long the things we want will last.",
+  "sections": [
+    {
+      "heading": "The visitor and the builder",
+      "certainty": "tradition",
+      "label": "Reported account · Sayings attributed to ʿĪsā in the collection · PDF p. 115",
+      "paragraphs": [
+        "One saying attributed to ʿĪsā asks people to live in the world like guests. Even as a guest enjoys a warm welcome, the time to leave draws closer.",
+        "Another asks us to imagine trying to make a home on a wave. Before the builder can settle in, the ground beneath the house has already moved."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What would hold the house up?",
+      "certainty": "editorial",
+      "label": "Commentary · Lines by Sābiq al-Barbarī quoted beside the saying · PDF p. 115",
+      "paragraphs": [
+        "The poet Sābiq al-Barbarī pictures a building on water with mud beneath it. His question makes the reader look down at the foundation. What could hold such a house steady?"
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The thirsty drinker",
+      "certainty": "tradition",
+      "label": "Reported account · Account attributed to ʿĪsā through Abū ʿAbdullāh al-Ṣūfī · PDF p. 115",
+      "paragraphs": [
+        "A further saying compares the chase after worldly things to a person drinking from the sea. In the picture, each drink leaves the person wanting another. These are sayings ascribed to ʿĪsā in the book, and the images are the focus of this reading."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The guest and the wave invite us to think about what lasts.",
+    "The thirsty drinker illustrates a desire that grows each time it is fed."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Sayings attributed to ʿĪsā in the collection · PDF p. 115",
+      "usage": "Source for “The visitor and the builder”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Lines by Sābiq al-Barbarī quoted beside the saying · PDF p. 115",
+      "usage": "Source for “What would hold the house up?”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Account attributed to ʿĪsā through Abū ʿAbdullāh al-Ṣūfī · PDF p. 115",
+      "usage": "Source for “The thirsty drinker”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 115 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

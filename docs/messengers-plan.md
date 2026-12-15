@@ -1,12 +1,59 @@
 # Book 9 · Life and Times of the Messengers
 
-## Assessment before adding questions
+[Open the full collection](https://ai4betterair.github.io/nur-quiz/messengers.html) · [Read the 24 additions](https://ai4betterair.github.io/nur-quiz/messengers.html?view=new#contents) · [View all 120 new questions in order](question-progress.md#524-which-term-did-he-complete)
+
+The collection now has **107 readings and 565 questions**. The “New lessons only” view shows the latest 24 readings and 120 questions across all 12 sections. They add 40 questions on the Qur’an, 30 on history, 25 on hadith, 15 on manners, five on prophets and five on worship.
+
+## Second selection
+
+### Assessment and plan
+
+The [first release](#first-release-inventory) covers all 12 sections in 83 readings and 445 questions. Keep these readings in order, including the shared Luqmān lesson. Add two readings to each section, with five questions per reading.
+
+- The Madyan quiz already asks what the agreement required. Follow the narrator who investigated how long Mūsā actually stayed. Before the journey to al-Khiḍr, ask what happened after the sermon.
+- Look for new details in familiar scenes. Follow the sunlight at the cave, listen to the conversation in the vineyard and examine what grew in the gardens of Sabaʾ after the flood.
+- In the final sections, revisit the accounts of hospitality through poetry, the food on the table and the invitation to eat. The earlier lessons already cover a guest’s welcome and a reciter on the road.
+- Use the supplied 190-page A4 edition, counting the cover as page 1. Distinguish Qur’anic verses from commentary, attributed accounts, poems and original applications. Leave disputed chronologies and genealogies open. Independent scholarly review is pending.
+- Check for repeated questions, verify each answer against its passage, and test the complete book and the new readings in both quiz modes.
+
+### Second selection inventory
+
+[Current reading order](../stories/messengers-book.json). The selections span the volume. Additional reports and poems remain outside the collection.
+
+| Lesson | Section | PDF pages | Topic | Focus and quiz |
+| --- | ---: | --- | --- | --- |
+| [Which Term Did He Complete?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_answer&view=new) | 1 | 16 | Hadith | How Saʿīd checked an answer about Madyan · [5 questions](../quiz/times_more_answer_quiz.json) |
+| [Why Choose a Festival?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_meeting&view=new) | 1 | 22–23 | Prophets | The people, the place and the morning light · [5 questions](../quiz/times_more_meeting_quiz.json) |
+| [When Is Someone Rich?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_rich&view=new) | 2 | 52 | Manners | Contentment and the wish for more · [5 questions](../quiz/times_more_rich_quiz.json) |
+| [A Question After a Sermon](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_learn&view=new) | 2 | 55–56 | Hadith | The question that led Mūsā to seek a teacher · [5 questions](../quiz/times_more_learn_quiz.json) |
+| [How Many Names Can One Man Have?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_names&view=new) | 3 | 65–66 | History | How Ibn Kathīr handles different accounts of al-Khiḍr · [5 questions](../quiz/times_more_names_quiz.json) |
+| [A Prayer Beyond the River](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_prayer&view=new) | 3 | 71 | Qur’an | From discouragement to a prayer for patience · [5 questions](../quiz/times_more_prayer_quiz.json) |
+| [Before the Ride Was Ready](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_voice&view=new) | 4 | 74 | Hadith | Two accounts of recitation · [5 questions](../quiz/times_more_voice_quiz.json) |
+| [A Meal on a Grand Scale](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_basin&view=new) | 4 | 83 | Qur’an | Bowls, cooking pots and thanks · [5 questions](../quiz/times_more_basin_quiz.json) |
+| [A Poet Looks at the Dawn](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_age&view=new) | 5 | 90–91 | Qur’an | The images in Zakariyyā’s prayer and a poem · [5 questions](../quiz/times_more_age_quiz.json) |
+| [A Question in Najrān](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_name&view=new) | 5 | 102 | Hadith | A familiar name in Maryam’s story · [5 questions](../quiz/times_more_name_quiz.json) |
+| [A House on a Wave](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_waves&view=new) | 6 | 115 | Manners | A traveller, a house and a thirsty drinker · [5 questions](../quiz/times_more_waves_quiz.json) |
+| [When Is a Learner Ready?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_teach&view=new) | 6 | 116–117 | Manners | Matching an explanation to a learner · [5 questions](../quiz/times_more_teach_quiz.json) |
+| [The Ruler’s Reply](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_kind&view=new) | 7 | 125 | Qur’an | How Dhul-Qarnayn speaks about reward · [5 questions](../quiz/times_more_kind_quiz.json) |
+| [The View from the Entrance](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_threshold&view=new) | 7 | 130–132 | Qur’an | The sunlight and the position of the sleepers · [5 questions](../quiz/times_more_threshold_quiz.json) |
+| [A Boast and a Pair of Empty Hands](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_garden&view=new) | 8 | 134–135 | Qur’an | How a conversation changes in the vineyard · [5 questions](../quiz/times_more_garden_quiz.json) |
+| [The Voice They Remembered](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_orchard&view=new) | 8 | 136–137 | Qur’an | A reminder, blame and hope for a better garden · [5 questions](../quiz/times_more_orchard_quiz.json) |
+| [Two Recitations](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_readers&view=new) | 9 | 150 | Hadith | How Ibn Masʿūd resolved a difference · [5 questions](../quiz/times_more_readers_quiz.json) |
+| [How Would People Know to Gather?](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_call&view=new) | 9 | 151 | Worship | Suggestions for calling people to prayer · [5 questions](../quiz/times_more_call_quiz.json) |
+| [When a Name Is a Title](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_titles&view=new) | 10 | 161 | History | Sabaʾ, Tubbaʿ and the titles of rulers · [5 questions](../quiz/times_more_titles_quiz.json) |
+| [The Changing Harvest](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_trees&view=new) | 10 | 160–162 | Qur’an | What grew in the two gardens after the flood · [5 questions](../quiz/times_more_trees_quiz.json) |
+| [An Unexpected Request](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_camels&view=new) | 11 | 164–165 | History | ʿAbd al-Muṭṭalib and the camels · [5 questions](../quiz/times_more_camels_quiz.json) |
+| [Quṣayy’s Choice](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_duties&view=new) | 11 | 175 | History | How the families shared duties in Makkah · [5 questions](../quiz/times_more_duties_quiz.json) |
+| [Two Poets and a Purse](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_poets&view=new) | 12 | 178 | History | A disagreement about spending and saving · [5 questions](../quiz/times_more_poets_quiz.json) |
+| [An Invitation from the Rooftop](https://ai4betterair.github.io/nur-quiz/story.html?id=times_more_table&view=new) | 12 | 179 | History | The change to Ibn Judʿān’s table · [5 questions](../quiz/times_more_table_quiz.json) |
+
+## First release assessment
 
 At [the Book 8 release](https://github.com/ai4betterAir/nur-quiz/tree/e8221120a245b21f41d519dbdaa7f70e1517bfe9), 47 lessons cited this volume in their quizzes. The six original lessons from Mūsā’s childhood to the believer in Pharaoh’s family contain 60 questions. The earlier archive update added 205 questions in 41 lessons. Preserve all 265 questions, including the five on Luqmān that can also be read in his own collection.
 
 The source is the 190-page A4 edition of Ibn Kathīr’s *Life and Times of the Messengers* from *Al-Bidāyah wa al-Nihāyah*, translated and researched by the Darussalam Research Center. File 458653555 in the supplied archive identifies the edition on PDF page 2. The contents on pages 3–6 guide the sequence below. Section titles are for NoorVerse readers. Page numbers count from the front cover.
 
-## Reading plan
+## First release plan
 
 Add 36 lessons with five new questions each. Each section combines new selections with existing lessons in reading order. The question lists and answer keys below identify the material covered. Introductory notes, historical reports and comparisons need different kinds of attribution.
 
@@ -25,17 +72,17 @@ Add 36 lessons with five new questions each. Each section combines new selection
 | 11. The Sacred House and its visitors | 164–175 | Poetry about the elephant, the meeting house and serving pilgrims |
 | 12. Guests, poetry and the road to Zamzam | 176–190 | Ḥātim’s welcome, a travelling reciter and Zayd’s care for a child |
 
-## Scope and review
+## First release scope and review
 
 The new questions explore selected passages across the volume. For example, the sea passage focuses on the instructions for the path, since the departure quiz already tests the time of departure and the appearance of the water. The ʿĀshūrāʾ fast and Luqmān’s greeting at a gathering already appear in other quizzes. The elephant lesson studies a poet’s images and the author’s explanation of the event.
 
 Some passages remain outside this selection, including competing genealogies, disputed dates, detailed accounts of persecution, and many of the poems. The lessons separate Qur’anic statements from interpretation and attributed reports. A report’s inclusion records what appears in the book. Independent scholarly and classroom review remains pending.
 
-## Lesson inventory
+## First release inventory
 
-[Read all 83 lessons](https://ai4betterair.github.io/nur-quiz/messengers.html) · [Read the 36 additions](https://ai4betterair.github.io/nur-quiz/messengers.html?view=new#contents)
+[First release reading order](https://github.com/ai4betterAir/nur-quiz/blob/2c53ba43d21b66c25890dda05ab77ed9cbe1eb96/stories/messengers-book.json) · “New” in this table refers to the first release.
 
-The collection has 445 questions, including 265 retained and 180 new. The total for Islamic Studies is 2,204. The question counts link to the answers and explanations. “Original” identifies the six quizzes that predate the archive update.
+The first release brought the book to 445 questions, including 265 retained and 180 new. The question counts link to the answers and explanations. “Original” identifies the six quizzes that predate the archive update.
 
 | Lesson | Status | PDF pages | Questions |
 | --- | --- | --- | ---: |

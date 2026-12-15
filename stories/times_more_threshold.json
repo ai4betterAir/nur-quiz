@@ -1,0 +1,67 @@
+{
+  "id": "times_more_threshold",
+  "title": "The View from the Entrance",
+  "subtitle": "Tracing the sunlight across the cave",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "times_more_threshold",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 130–132 (190-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "If you could draw the cave from the description in al-Kahf, where would you put the sleepers? Where would you draw the dog? One detail about the direction of the entrance takes an extra step of reasoning.",
+  "sections": [
+    {
+      "heading": "Sunrise and sunset",
+      "certainty": "quran",
+      "label": "Qur’an 18:17–18 · PDF p. 130",
+      "paragraphs": [
+        "At sunrise the sun inclined to the right of the cave. At sunset it passed to the left. The young people lay in an open space inside. An observer might have thought they were awake even as they slept.",
+        "Near the entrance, their dog had stretched out its front legs."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A compass on the drawing",
+      "certainty": "editorial",
+      "label": "Commentary · Ibn Kathīr’s explanation of the entrance · PDF pp. 131–132",
+      "paragraphs": [
+        "Ibn Kathīr works from the description of the sun to picture a north-facing entrance. If we add a compass to our drawing, that direction comes from his interpretation.",
+        "He also mentions disagreements over the dog’s name and colour. He sees little benefit in settling those details. The description of the animal at the entrance is enough to place it in the scene."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The verses give us the path of the sun and the positions of the sleepers and their dog.",
+    "The compass direction is an inference in the commentary."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "18:17–18",
+      "usage": "Source for “Sunrise and sunset”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Ibn Kathīr’s explanation of the entrance · PDF pp. 131–132",
+      "usage": "Source for “A compass on the drawing”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 130–132 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

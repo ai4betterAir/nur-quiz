@@ -1,0 +1,66 @@
+{
+  "id": "times_more_voice",
+  "title": "Before the Ride Was Ready",
+  "subtitle": "Two memories of the gift of recitation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "times_more_voice",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 74 (190-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "How long does it take to get an animal ready for a journey? In one account that short wait tells us something about the recitation of Dāwūd.",
+  "sections": [
+    {
+      "heading": "The wait before setting out",
+      "certainty": "tradition",
+      "label": "Reported account · Aḥmad’s report from Abū Hurayrah · PDF p. 74",
+      "paragraphs": [
+        "Dāwūd asked for his riding animal to be saddled. By the time the saddle was in place, he had already finished his recitation. In the report, the Prophet ﷺ describes how Allah made reciting easy for Dāwūd."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A voice that recalled Dāwūd",
+      "certainty": "tradition",
+      "label": "Reported account · Aḥmad’s report from ʿĀʾishah · PDF p. 74",
+      "paragraphs": [
+        "In another memory, the Prophet ﷺ heard Abū Mūsā al-Ashʿarī reciting the Qur’an. In praising what he heard, he compared the gift of Abū Mūsā’s voice with the recitation associated with the family of Dāwūd.",
+        "One account gives us a sense of time. The other helps us imagine the beauty of a voice."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The first narrator measures the time by an ordinary task.",
+    "Abū Mūsā’s recitation drew a comparison with the family of Dāwūd."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Aḥmad’s report from Abū Hurayrah · PDF p. 74",
+      "usage": "Source for “The wait before setting out”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Aḥmad’s report from ʿĀʾishah · PDF p. 74",
+      "usage": "Source for “A voice that recalled Dāwūd”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 74 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

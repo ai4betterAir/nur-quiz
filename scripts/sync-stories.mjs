@@ -115,7 +115,7 @@ const collections = [
   {
     id: "messengers", title: "Life and Times of the Messengers", page: "messengers.html",
     source: "458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
-    first: "times_editors", parts: 12, bookends: false, newPrefix: "times_"
+    first: "times_editors", parts: 12, bookends: false, newPrefix: "times_more_"
   },
   {
     id: "atlas", title: "Atlas of the Islamic Conquests", page: "atlas.html",

@@ -1,0 +1,67 @@
+{
+  "id": "times_more_prayer",
+  "title": "A Prayer Beyond the River",
+  "subtitle": "What changed after Ṭālūt’s people crossed?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "times_more_prayer",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 71 (190-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "The river was behind them, yet some people felt they could go no further. Listen for the way the speakers change as the passage moves from worry to prayer.",
+  "sections": [
+    {
+      "heading": "Two voices on the far bank",
+      "certainty": "quran",
+      "label": "Qur’an 2:249 · PDF p. 71",
+      "paragraphs": [
+        "Some of those with Ṭālūt looked at the challenge ahead and said they lacked the strength to face it. Others were sure that they would meet their Lord. They reminded the group that numbers alone could never decide the outcome.",
+        "The verse closes with a reminder that Allah is with those who are patient."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Speaking together",
+      "certainty": "quran",
+      "label": "Qur’an 2:250–251 · PDF p. 71",
+      "paragraphs": [
+        "Now the people turn to Allah. They ask Him to pour patience over them and grant them victory. The word “us” makes this a prayer for everyone standing together.",
+        "The next verse tells how Allah gave Dāwūd kingship and wisdom and taught him what He willed."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Those who spoke with confidence remembered their meeting with Allah.",
+    "The group asked for patience together before the outcome was known."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:249",
+      "usage": "Source for “Two voices on the far bank”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:250–251",
+      "usage": "Source for “Speaking together”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 71 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "question": "Whom does ʿĪsā address in the account about sharing difficult teachings?",
+    "options": [
+      "The disciples",
+      "The royal advisers",
+      "A group of merchants",
+      "The garden owners"
+    ],
+    "answer": "The disciples",
+    "explanation": "The book presents this as advice attributed to ʿĪsā and addressed to his disciples.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_teach",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What risk does the teaching account identify when a learner is already prepared?",
+    "options": [
+      "Giving the learner extra time to reflect",
+      "Letting the learner ask a second question",
+      "Repeating a word the learner has just heard",
+      "Withholding an explanation the learner can use"
+    ],
+    "answer": "Withholding an explanation the learner can use",
+    "explanation": "The account points out that a ready learner can be treated unfairly by being denied an explanation.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_teach",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the third category cover in the account attributed to ʿĪsā?",
+    "options": [
+      "A matter clearly recognised as sound",
+      "A matter still unclear to the person",
+      "A matter chosen for a particular age group",
+      "A matter whose error is already clear"
+    ],
+    "answer": "A matter still unclear to the person",
+    "explanation": "The third category concerns an unresolved question, which the account advises referring to Allah.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_teach",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does Amal’s teacher help her understand first?",
+    "options": [
+      "A list of names",
+      "A timetable",
+      "A new word",
+      "A whole commentary"
+    ],
+    "answer": "A new word",
+    "explanation": "Amal is just learning the words of the verse, so her teacher starts there.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_teach",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Zayn receive a longer explanation than Amal in the classroom example?",
+    "options": [
+      "He asked to leave the class sooner",
+      "He arrived at the lesson earlier",
+      "He brought a larger notebook",
+      "He already understands the words"
+    ],
+    "answer": "He already understands the words",
+    "explanation": "The teacher matches the explanation to what each learner already understands.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_teach",
+    "sourceIds": [
+      "passage-1",
+      "passage-3",
+      "book"
+    ]
+  }
+]

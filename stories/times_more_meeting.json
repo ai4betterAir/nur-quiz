@@ -1,0 +1,66 @@
+{
+  "id": "times_more_meeting",
+  "title": "Why Choose a Festival?",
+  "subtitle": "A place where everyone could see",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "times_more_meeting",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 22–23 (190-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "The public meeting between Mūsā and Pharaoh needed a time and a place. Even the brightness of the sky mattered to the people who would stand and watch.",
+  "sections": [
+    {
+      "heading": "Arranging the meeting",
+      "certainty": "quran",
+      "label": "Qur’an 20:56–59 · PDF pp. 22–23",
+      "paragraphs": [
+        "Pharaoh challenged Mūsā to set an appointment that both sides would keep. He wanted an open space where the two sides could meet on equal terms. Mūsā chose their festival and called for the people to gather after sunrise."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why so many witnesses?",
+      "certainty": "editorial",
+      "label": "Commentary · Ibn Kathīr on Ṭā Hā 20:59 · PDF p. 23",
+      "paragraphs": [
+        "The festival was already a day when people came together. Ibn Kathīr explains that Mūsā wanted a crowd to see the signs of Allah for themselves.",
+        "He also draws attention to the light. He understands the time as late morning, when the sun would be bright and the people could see plainly what happened."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Pharaoh asked for a meeting both sides would attend.",
+    "The commentary connects the festival with the size of the gathering and the hour with what people could see."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "20:56–59",
+      "usage": "Source for “Arranging the meeting”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Ibn Kathīr on Ṭā Hā 20:59 · PDF p. 23",
+      "usage": "Source for “Why so many witnesses?”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 22–23 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

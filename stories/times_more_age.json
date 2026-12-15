@@ -1,0 +1,67 @@
+{
+  "id": "times_more_age",
+  "title": "A Poet Looks at the Dawn",
+  "subtitle": "Grey hair, morning light and a dry branch",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "times_more_age",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF pp. 90–91 (190-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A line of light appears against the dark sky. What could that have to do with the prayer of an elderly prophet? A poet helps the reader picture a change that Zakariyyā describes.",
+  "sections": [
+    {
+      "heading": "A change inside and outside",
+      "certainty": "quran",
+      "label": "Qur’an 19:4 · PDF pp. 90–91",
+      "paragraphs": [
+        "Zakariyyā spoke to his Lord about the weakness he felt in his bones and the grey that had spread across his head. One change was hidden deep inside him. The other was plain to see.",
+        "He also recalled how good Allah had been to him when he called on Him in the past."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Ibn Durayd’s pictures of age",
+      "certainty": "editorial",
+      "label": "Commentary · Ibn Kathīr’s quotation of Ibn Durayd · PDF pp. 90–91",
+      "paragraphs": [
+        "The poet pictures the first light of morning appearing against the last darkness of night. White hair stands out against dark hair in much the same way. He also pictures fire spreading through coals.",
+        "Then he turns to a branch. Once it was fresh and bent easily. Now it has dried out. The reader can almost feel the difference by imagining the two branches in one hand."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Zakariyyā mentions his weakness and remembers earlier answers to prayer.",
+    "The commentary brings in a poet to help us picture the signs of age."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:4",
+      "usage": "Source for “A change inside and outside”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Ibn Kathīr’s quotation of Ibn Durayd · PDF pp. 90–91",
+      "usage": "Source for “Ibn Durayd’s pictures of age”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF pp. 90–91 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

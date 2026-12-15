@@ -1,0 +1,85 @@
+{
+  "id": "times_more_name",
+  "title": "A Question in Najrān",
+  "subtitle": "Why an old name puzzled a group of listeners",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "times_more_name",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Life and Times of the Messengers (A4) · PDF p. 102 (190-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A visitor to Najrān heard a question about the way Maryam’s people addressed her. The answer turned on a custom that many families still recognise.",
+  "sections": [
+    {
+      "heading": "A familiar name",
+      "certainty": "quran",
+      "label": "Qur’an 19:28 · PDF p. 102",
+      "paragraphs": [
+        "Maryam’s people addressed her as the sister of Hārūn. Readers may remember another Hārūn, the brother of Mūsā. That familiar name caught the attention of listeners in Najrān."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question brought home",
+      "certainty": "tradition",
+      "label": "Reported account · Aḥmad’s report from al-Mughīrah ibn Shuʿbah · PDF p. 102",
+      "paragraphs": [
+        "The Prophet ﷺ had sent al-Mughīrah ibn Shuʿbah to Najrān. People there asked him about the expression. They knew that Mūsā had lived long before ʿĪsā, Maryam’s son.",
+        "On his return, al-Mughīrah took the question to the Prophet ﷺ. He reminded him of a custom among earlier people. They gave children the names of prophets and righteous people who had lived before them."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two names on a family tree",
+      "certainty": "editorial",
+      "label": "Original learning example · A family example based on the naming custom · PDF p. 102",
+      "paragraphs": [
+        "A child points to two entries called Ibrāhīm on a family tree. One is his grandfather and the other is his cousin. The cousin was named in honour of the grandfather. The dates beside the two names help the child tell them apart."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The listeners noticed how far apart two generations of prophets had lived.",
+    "The same name can be given to people who live centuries apart."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:28",
+      "usage": "Source for “A familiar name”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "Aḥmad’s report from al-Mughīrah ibn Shuʿbah · PDF p. 102",
+      "usage": "Source for “A question brought home”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "locator": "A family example based on the naming custom · PDF p. 102",
+      "usage": "Basis for the original example “Two names on a family tree”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Life and Times of the Messengers (A4)",
+      "file": "nur_quizbooks/458653555-2-Life-and-Times-of-the-Messengers-A4.pdf",
+      "locator": "PDF p. 102 (190-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}
