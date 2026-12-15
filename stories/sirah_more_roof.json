@@ -1,0 +1,66 @@
+{
+  "id": "sirah_more_roof",
+  "title": "Before the Call at Dawn",
+  "subtitle": "A neighbour remembers Bilāl’s morning routine",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_roof",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 224 · PDF p. 248. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "Before the call to prayer rose over the rooftops, a woman from Banū al-Najjār heard Bilāl make a personal supplication.",
+  "sections": [
+    {
+      "heading": "Waiting above the neighbourhood",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 224 · PDF p. 248",
+      "paragraphs": [
+        "The woman described her home as one of the tallest near the mosque. Bilāl used its roof for the early morning call to prayer. He would arrive before dawn and sit there, watching for daybreak."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Words before the call",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 224 · PDF p. 248",
+      "paragraphs": [
+        "When Bilāl saw dawn break, he stretched, praised Allah and asked for Allah’s help so that Quraysh might embrace His religion. Only then did he give the call to prayer.",
+        "The woman remembered how consistently he did this. The book explains that her comment about never finding him miss it concerned those words he said before the call."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The house’s height made its roof a useful place to give the call.",
+    "The neighbour distinguished a personal supplication from the call that followed."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Waiting above the neighbourhood · printed p. 224 · PDF p. 248",
+      "usage": "Account retold in “Waiting above the neighbourhood”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Words before the call · printed p. 224 · PDF p. 248",
+      "usage": "Account retold in “Words before the call”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 248 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

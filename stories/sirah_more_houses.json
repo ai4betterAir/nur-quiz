@@ -1,0 +1,66 @@
+{
+  "id": "sirah_more_houses",
+  "title": "Why Two Houses Appear in the Story",
+  "subtitle": "Lodging, visiting and a late arrival in Qubāʾ",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_houses",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 178 · PDF p. 202. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "Two people might remember seeing the same visitor at different houses. A detail about daily life in Qubāʾ helps explain how that could happen.",
+  "sections": [
+    {
+      "heading": "Two homes mentioned",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 178 · PDF p. 202",
+      "paragraphs": [
+        "Ibn Isḥāq records that the Prophet ﷺ stayed with Kulthūm ibn al-Hadm in Qubāʾ. He also records a report naming Saʿd ibn Khaythamah as the host.",
+        "Those who named Kulthūm explained that the Prophet ﷺ would go out from his house to sit with people in Saʿd’s home. Saʿd was unmarried, and his home was known locally as the bachelors’ house. This is one explanation preserved in the book."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why ʿAlī arrived later",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 178 · PDF p. 202",
+      "paragraphs": [
+        "Ibn Isḥāq also relates that ʿAlī ibn Abī Ṭālib stayed behind in Makkah for three days and nights. People had entrusted belongings to the Prophet ﷺ. ʿAlī returned those belongings to their owners. He then joined the Prophet ﷺ and stayed with Kulthūm in Qubāʾ."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "One explanation distinguishes the house where the Prophet ﷺ lodged from a house where he met people.",
+    "ʿAlī completed a responsibility in Makkah before joining the others."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Two homes mentioned · printed p. 178 · PDF p. 202",
+      "usage": "Account retold in “Two homes mentioned”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Why ʿAlī arrived later · printed p. 178 · PDF p. 202",
+      "usage": "Account retold in “Why ʿAlī arrived later”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 202 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "sirah_more_feast",
+  "title": "Giving Before the Celebration",
+  "subtitle": "A notice about the end of Ramadan in 2 AH",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_feast",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed pp. 252, 369 · PDF pp. 276, 393. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "As the month drew to a close, the community heard an announcement about giving. A short note near the end of the book helps explain who would benefit.",
+  "sections": [
+    {
+      "heading": "An announcement and a gathering",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 252 · PDF p. 276",
+      "paragraphs": [
+        "Ibn Jarīr’s account places the instruction to give zakāt al-fiṭr in the second year after the Hijrah. One report puts the public announcement a day or two before Eid al-Fiṭr, the festival marking the end of Ramadan.",
+        "The same account describes the Prophet ﷺ leading people out for the Eid prayer. This edition explains the word muṣallā as a place set aside for prayer."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A note near the end of the book",
+      "certainty": "commentary",
+      "label": "Edition note · printed p. 369 · PDF p. 393",
+      "paragraphs": [
+        "The closing summary for that year mentions giving again. Note 80 describes zakāt al-fiṭr as provisions from those with the means to give to people in need at the end of Ramadan. The note also describes a separate payment linked to the amount of certain possessions a person owns."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ibn Jarīr links the announcement and the gathering for Eid to the same year.",
+    "The edition’s note explains how provisions would reach people in need."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "An announcement and a gathering · printed p. 252 · PDF p. 276",
+      "usage": "Account retold in “An announcement and a gathering”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A note near the end of the book · printed p. 369 · PDF p. 393",
+      "usage": "Edition note summarised in “A note near the end of the book”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 276, 393 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

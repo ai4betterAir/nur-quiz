@@ -1,0 +1,66 @@
+{
+  "id": "sirah_more_goodbye",
+  "title": "A Surprising Goodbye",
+  "subtitle": "Umm ʿAbd Allāh remembers an unexpected exchange",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_goodbye",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 20 · PDF p. 44. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "Umm ʿAbd Allāh was preparing to leave Makkah. When ʿUmar stopped to speak to her, she heard a gentleness she had never heard from him before.",
+  "sections": [
+    {
+      "heading": "While ʿĀmir was away",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 20 · PDF p. 44",
+      "paragraphs": [
+        "Umm ʿAbd Allāh bint Abī Ḥathmah recalled getting ready for the journey to Abyssinia. Her husband ʿĀmir had gone to fetch something they needed. ʿUmar, who had opposed the Muslims, asked if she was leaving.",
+        "She told him how hard life had become and that she hoped Allah would open a way for them. ʿUmar wished her Allah’s company on the journey. She thought he seemed sad to see them go."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two different expectations",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 20 · PDF p. 44",
+      "paragraphs": [
+        "When ʿĀmir returned, she wished he had seen the change in ʿUmar. Her husband asked whether she hoped ʿUmar might accept Islam. She did. ʿĀmir found that almost impossible to imagine after the harshness he had seen."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Umm ʿAbd Allāh noticed something new in a familiar person.",
+    "She and ʿĀmir drew on different experiences when thinking about ʿUmar’s future."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "While ʿĀmir was away · printed p. 20 · PDF p. 44",
+      "usage": "Account retold in “While ʿĀmir was away”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Two different expectations · printed p. 20 · PDF p. 44",
+      "usage": "Account retold in “Two different expectations”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 44 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

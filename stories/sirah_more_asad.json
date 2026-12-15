@@ -1,0 +1,66 @@
+{
+  "id": "sirah_more_asad",
+  "title": "Who Would Follow Asʿad?",
+  "subtitle": "A community asks for a new leader",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_asad",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed pp. 218–219 · PDF pp. 242–243. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "After Asʿad ibn Zurārah died, Banū al-Najjār had a question for the Prophet ﷺ. His reply later helped a historian check a detail about Asʿad’s life.",
+  "sections": [
+    {
+      "heading": "A request from Banū al-Najjār",
+      "certainty": "tradition",
+      "label": "Reported account · printed pp. 218–219 · PDF pp. 242–243",
+      "paragraphs": [
+        "Ibn Isḥāq relates that Banū al-Najjār asked the Prophet ﷺ to appoint someone to succeed Asʿad. He addressed them as his uncles, reminded them that he was living among them and offered to be their leader himself.",
+        "The account explains that he wished to avoid singling out one member above the others. The people took pride in the answer they received."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A clue for a biographer",
+      "certainty": "commentary",
+      "label": "Ibn Kathīr’s comment · printed p. 219 · PDF p. 243",
+      "paragraphs": [
+        "Ibn al-Athīr noticed that the request helped answer another question. Some earlier writers had identified Asʿad as the leader of Banū Sāʿidah. If Banū al-Najjār had asked for his successor, whose leader had he been? Ibn al-Athīr concluded that Asʿad led Banū al-Najjār. Ibn Kathīr agreed with him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Banū al-Najjār asked who would lead them after Asʿad.",
+    "The identity of the people asking became evidence for a later biographer."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A request from Banū al-Najjār · printed pp. 218–219 · PDF pp. 242–243",
+      "usage": "Account retold in “A request from Banū al-Najjār”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A clue for a biographer · printed p. 219 · PDF p. 243",
+      "usage": "Author’s discussion summarised in “A clue for a biographer”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 242–243 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

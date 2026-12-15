@@ -1,0 +1,85 @@
+{
+  "id": "sirah_more_earlier",
+  "title": "What About the Earlier Prayers?",
+  "subtitle": "How Ibn Kathīr reads two verses about the qiblah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_earlier",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed pp. 248, 250 · PDF pp. 272, 274. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "A community had begun facing a different direction in prayer. What did that change mean for the prayers people had offered before it?",
+  "sections": [
+    {
+      "heading": "A direction the Prophet ﷺ hoped for",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 248 · PDF p. 272",
+      "paragraphs": [
+        "The account describes the Prophet ﷺ looking towards the sky as he hoped to face the Kaʿbah in prayer. The book cites al-Baqarah 2:144, which directs him towards the Sacred Mosque.",
+        "The passage also records a question about why the direction had changed. In response it cites al-Baqarah 2:142, which reminds readers that east and west belong to Allah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Looking back at earlier prayers",
+      "certainty": "commentary",
+      "label": "Ibn Kathīr’s comment · printed p. 250 · PDF p. 274",
+      "paragraphs": [
+        "Ibn Kathīr discusses the reassurance in al-Baqarah 2:143. He connects it with the prayers that people had offered towards Jerusalem under the earlier direction. Those prayers still mattered. He draws attention to Allah’s kindness and mercy towards people."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two notes in the margin",
+      "certainty": "editorial",
+      "label": "Reading reflection · printed pp. 248, 250 · PDF pp. 272, 274",
+      "paragraphs": [
+        "A reader could put “Which way now?” beside verse 144 and “What about the prayers already offered?” beside the discussion of verse 143. The two questions help keep the change and the reassurance together."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The passage about east and west answers a question about the change.",
+    "Ibn Kathīr connects the reassurance in verse 143 with prayers already offered."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A direction the Prophet ﷺ hoped for · printed p. 248 · PDF p. 272",
+      "usage": "Account retold in “A direction the Prophet ﷺ hoped for”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Looking back at earlier prayers · printed p. 250 · PDF p. 274",
+      "usage": "Author’s discussion summarised in “Looking back at earlier prayers”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Two notes in the margin · printed pp. 248, 250 · PDF pp. 272, 274",
+      "usage": "Basis for the original study activity “Two notes in the margin”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 272, 274 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

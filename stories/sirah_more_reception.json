@@ -1,0 +1,84 @@
+{
+  "id": "sirah_more_reception",
+  "title": "Preparing for a Wedding Feast",
+  "subtitle": "How ʿAlī planned to pay for a celebration",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_reception",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 366 · PDF p. 390. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "As ʿAlī ibn Abī Ṭālib prepared to marry Fāṭimah, he thought of a way to earn the money for a feast. It began with a conversation with a jeweller.",
+  "sections": [
+    {
+      "heading": "A plan for the journey",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 366 · PDF p. 390",
+      "paragraphs": [
+        "In the account Ibn Kathīr cites from al-Bukhārī and Muslim, ʿAlī arranged to travel with a jeweller from Banū Qaynuqāʿ. They planned to collect fragrant rushes, sweet-smelling plants that ʿAlī hoped to sell to jewellers. He intended the earnings to pay for a wedding feast for Fāṭimah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Getting ready",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 366 · PDF p. 390",
+      "paragraphs": [
+        "ʿAlī recalled gathering fresh fodder, sacks and ropes. He had left two camels beside the home of one of the Helpers while he collected what he needed."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the list tells us",
+      "certainty": "editorial",
+      "label": "Reading reflection · printed p. 366 · PDF p. 390",
+      "paragraphs": [
+        "The list lets us picture preparations for travel and trade. The plan tells us what ʿAlī hoped to achieve. The details in this selection do not establish how much money the sale actually brought in."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿAlī planned to sell fragrant plants to raise money for a feast.",
+    "His recollection of gathering supplies describes the preparation for the journey."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A plan for the journey · printed p. 366 · PDF p. 390",
+      "usage": "Account retold in “A plan for the journey”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Getting ready · printed p. 366 · PDF p. 390",
+      "usage": "Account retold in “Getting ready”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "What the list tells us · printed p. 366 · PDF p. 390",
+      "usage": "Basis for the original study activity “What the list tells us”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 390 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "sirah_more_tents",
+  "title": "A Poem Heard in Makkah",
+  "subtitle": "What Asmāʾ learnt from a travelling song",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_tents",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed pp. 168, 173 · PDF pp. 192, 197. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "For three nights, Asmāʾ had no news of the Prophet ﷺ on his journey from Makkah. Then a voice began singing about two travellers.",
+  "sections": [
+    {
+      "heading": "A voice in the streets",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 168 · PDF p. 192",
+      "paragraphs": [
+        "In the account attributed to Asmāʾ, people could hear the singer as they followed the sound through Makkah, yet they could see no one. The account describes the singer as one of the jinn.",
+        "The verses praised two companions who had rested at the tents of Umm Maʿbad and then continued their journey. Asmāʾ said the words helped those listening work out that the Prophet ﷺ was heading towards Madinah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the longer poem adds",
+      "certainty": "tradition",
+      "label": "Verse in paraphrase · printed p. 173 · PDF p. 197",
+      "paragraphs": [
+        "Further on, the book gives a longer version of the verses. It invites the listener to ask about a goat and a bowl. It even imagines the goat telling the story if someone could ask it. The familiar scene at the tents has become a story told in verse."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Asmāʾ described hearing news about the journey in a song.",
+    "The longer version imagines an animal as a witness to the visit."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A voice in the streets · printed p. 168 · PDF p. 192",
+      "usage": "Account retold in “A voice in the streets”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "What the longer poem adds · printed p. 173 · PDF p. 197",
+      "usage": "Verse paraphrased in “What the longer poem adds”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 192, 197 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "sirah_more_camps",
+  "title": "The Boy Who Asked His Father",
+  "subtitle": "Two speakers at the camps of Minā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_camps",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 104 · PDF p. 128. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "A boy heard the Prophet ﷺ address visitors at Minā. Then another man spoke up. Why was he following the first speaker from group to group?",
+  "sections": [
+    {
+      "heading": "Listening beside his father",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 104 · PDF p. 128",
+      "paragraphs": [
+        "In a recollection passed on by Ibn Isḥāq, Rabīʿah was still a boy when he went to Minā with his father. He watched the Prophet ﷺ stop at the camps of visiting tribes. The Prophet ﷺ invited people to worship Allah alone and asked for their protection so that he could explain the message entrusted to him."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question about the second speaker",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 104 · PDF p. 128",
+      "paragraphs": [
+        "A man wearing a cloak from Aden followed behind. As soon as the Prophet ﷺ finished speaking, this man urged the listeners to disregard his words. Rabīʿah asked his father who the second speaker was. His father identified him as Abū Lahab, an uncle of the Prophet ﷺ."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Rabīʿah remembered hearing the appeal and the objection in turn.",
+    "His father supplied a family connection the boy could not tell by watching."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Listening beside his father · printed p. 104 · PDF p. 128",
+      "usage": "Account retold in “Listening beside his father”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A question about the second speaker · printed p. 104 · PDF p. 128",
+      "usage": "Account retold in “A question about the second speaker”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 128 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

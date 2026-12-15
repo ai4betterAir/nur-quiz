@@ -1,0 +1,84 @@
+{
+  "id": "sirah_more_namesakes",
+  "title": "Finding Two Women in a Long List",
+  "subtitle": "Two ways of naming each participant at al-ʿAqabah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_namesakes",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed pp. 133, 142 · PDF pp. 157, 166. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "Two women appear in the account of the second pledge. Nine pages later, two entries in a list begin with Umm. How can we tell whether the names belong to the same women?",
+  "sections": [
+    {
+      "heading": "The women in the travelling party",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 133 · PDF p. 157",
+      "paragraphs": [
+        "In the account of the gathering at al-ʿAqabah, the two women are introduced by their own names and their fathers’ names. They are Nusaybah bint Kaʿb and Asmāʾ bint ʿAmr. The account also identifies Nusaybah as the mother of ʿUmārah and Asmāʾ as the mother of Manīʿ."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The women in the register",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 142 · PDF p. 166",
+      "paragraphs": [
+        "The longer register begins each entry with the name by which the woman was known as a mother. It introduces Umm ʿUmārah and then gives her name as Nusaybah, daughter of Kaʿb. Further down comes Umm Manīʿ, Asmāʾ, daughter of ʿAmr."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Matching the entries",
+      "certainty": "editorial",
+      "label": "Reading reflection · printed pp. 133, 142 · PDF pp. 157, 166",
+      "paragraphs": [
+        "Here bint means daughter of and Umm means mother of. Try writing one card for each woman, with her own name on one side and the name beginning with Umm on the other. You can check each match against the father’s name in both passages."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Umm ʿUmārah is Nusaybah bint Kaʿb.",
+    "Umm Manīʿ is Asmāʾ bint ʿAmr."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "The women in the travelling party · printed p. 133 · PDF p. 157",
+      "usage": "Account retold in “The women in the travelling party”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "The women in the register · printed p. 142 · PDF p. 166",
+      "usage": "Account retold in “The women in the register”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Matching the entries · printed pp. 133, 142 · PDF pp. 157, 166",
+      "usage": "Basis for the original study activity “Matching the entries”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 157, 166 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

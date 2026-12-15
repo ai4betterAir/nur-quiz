@@ -1,0 +1,85 @@
+{
+  "id": "sirah_more_work",
+  "title": "Words to Work By",
+  "subtitle": "Listening to a chant at the building site",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_work",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 202 · PDF p. 226. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "The workers chanted as they built the mosque. In two versions of their chant, the last two groups named trade places.",
+  "sections": [
+    {
+      "heading": "A worker looks around",
+      "certainty": "tradition",
+      "label": "Verse in paraphrase · printed p. 202 · PDF p. 226",
+      "paragraphs": [
+        "Ibn Isḥāq’s account describes the Emigrants and the Helpers busy together. One worker put a thought into verse. How could they sit idle while the Prophet ﷺ was working?",
+        "The workers chanted about the life to come and asked Allah to show mercy to the Helpers and the Emigrants. In the wording attributed here to the Prophet ﷺ, the Emigrants come first and the Helpers second."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the translator noticed",
+      "certainty": "commentary",
+      "label": "Edition note · printed p. 202 · PDF p. 226",
+      "paragraphs": [
+        "Note 43 in this edition draws attention to the order of the two Arabic names. Switching them changes the metre, the rhythmic pattern of the verse. English readers can see the change in order even if the rhythm of the original is harder to hear in translation."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A small listening exercise",
+      "certainty": "editorial",
+      "label": "Reading reflection · printed p. 202 · PDF p. 226",
+      "paragraphs": [
+        "Try reading the two group names aloud in one order and then the other. Listen for the rhythm. The order changes, while the prayer still embraces everyone in both groups."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "One worker used verse to urge everyone to contribute.",
+    "Changing the order of two names can affect rhythm while leaving the prayer’s meaning intact."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A worker looks around · printed p. 202 · PDF p. 226",
+      "usage": "Verse paraphrased in “A worker looks around”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "What the translator noticed · printed p. 202 · PDF p. 226",
+      "usage": "Edition note summarised in “What the translator noticed”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A small listening exercise · printed p. 202 · PDF p. 226",
+      "usage": "Basis for the original study activity “A small listening exercise”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 226 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "sirah_more_king",
+  "title": "The King They Prayed For",
+  "subtitle": "A name, a title and a gathering for prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_king",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 18 · PDF p. 42. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "The refugees knew the ruler of Abyssinia as the Negus. Years later, the Companions heard a personal name when the Prophet ﷺ asked them to pray for him.",
+  "sections": [
+    {
+      "heading": "News of a death",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 18 · PDF p. 42",
+      "paragraphs": [
+        "Abū Hurayrah recalls that the Prophet ﷺ announced the ruler’s death on the day it happened. He went out with the people to the place of prayer. They formed rows, and he said “Allāhu akbar” four times.",
+        "In Jābir’s account, the Prophet ﷺ spoke of the good man who had died. He called him their brother and named him Aṣḥamah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why the two names?",
+      "certainty": "commentary",
+      "label": "Ibn Kathīr’s comment · printed p. 18 · PDF p. 42",
+      "paragraphs": [
+        "The book explains that Negus was a royal title in Abyssinia. Different rulers could hold that title. Ibn Kathīr gives Aṣḥamah as this ruler’s name and records variations in how the name was passed down."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Hurayrah remembers how the people gathered to pray.",
+    "Jābir’s report gives a personal name for the king."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "News of a death · printed p. 18 · PDF p. 42",
+      "usage": "Account retold in “News of a death”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Why the two names? · printed p. 18 · PDF p. 42",
+      "usage": "Author’s discussion summarised in “Why the two names?”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 42 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

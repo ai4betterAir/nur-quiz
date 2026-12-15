@@ -1,0 +1,85 @@
+{
+  "id": "sirah_more_profit",
+  "title": "A Different Kind of Profit",
+  "subtitle": "What Ṣuhayb was willing to leave behind",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_profit",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 149 · PDF p. 173. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "A man who had once lived in poverty was about to leave his wealth behind. When news of his choice reached the Prophet ﷺ, he spoke of a gain.",
+  "sections": [
+    {
+      "heading": "A question on leaving Makkah",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 149 · PDF p. 173",
+      "paragraphs": [
+        "Ibn Hishām relates an account of Ṣuhayb’s wish to migrate. Some members of Quraysh reminded him how little he had when he arrived among them. He had since acquired wealth and standing. They objected to his leaving with his money.",
+        "Ṣuhayb asked whether they would let him go if he handed the wealth over to them. They agreed."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "News reaches the Prophet ﷺ",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 149 · PDF p. 173",
+      "paragraphs": [
+        "When the Prophet ﷺ heard what had happened, he described Ṣuhayb as having made a profit. The report gives that judgement twice."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two ways to keep an account",
+      "certainty": "editorial",
+      "label": "Reading reflection · printed p. 149 · PDF p. 173",
+      "paragraphs": [
+        "Imagine two columns in a notebook. One shows what Ṣuhayb gave up. The other shows what the agreement allowed him to do. Looking at both makes it easier to understand why the story uses the language of profit."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The objection concerned Ṣuhayb taking his wealth away with him.",
+    "The Prophet’s words invite us to consider what the journey meant to Ṣuhayb."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A question on leaving Makkah · printed p. 149 · PDF p. 173",
+      "usage": "Account retold in “A question on leaving Makkah”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "News reaches the Prophet ﷺ · printed p. 149 · PDF p. 173",
+      "usage": "Account retold in “News reaches the Prophet ﷺ”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Two ways to keep an account · printed p. 149 · PDF p. 173",
+      "usage": "Basis for the original study activity “Two ways to keep an account”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 173 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "sirah_more_girls",
+  "title": "A Song for a New Neighbour",
+  "subtitle": "A greeting from the girls of Banū al-Najjār",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_girls",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 181 · PDF p. 205. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "What would it mean to have the Prophet ﷺ living nearby? A group of girls put their answer into a song.",
+  "sections": [
+    {
+      "heading": "A wish in a song",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 181 · PDF p. 205",
+      "paragraphs": [
+        "In a report from Anas, the Prophet ﷺ passed through a neighbourhood of Banū al-Najjār. Girls were beating drums and singing. They began by naming their community and sang about how happy they would be to have Muḥammad ﷺ as a neighbour. He replied that Allah knew how much he loved them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question in another telling",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 181 · PDF p. 205",
+      "paragraphs": [
+        "An earlier telling on the same page includes a question. The Prophet ﷺ asked the girls whether they loved him. They said yes, and he returned their affection. Ibn Kathīr draws attention to the unusual route by which this version reached him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reading the two tellings",
+      "certainty": "editorial",
+      "label": "Reading reflection · printed p. 181 · PDF p. 205",
+      "paragraphs": [
+        "Both passages preserve the warmth of the welcome. A careful retelling can keep the question with the version that records it. That way a reader knows exactly which detail came from which passage."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The song connects a community’s name with a wish for a neighbour.",
+    "The response in both accounts expresses affection."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A wish in a song · printed p. 181 · PDF p. 205",
+      "usage": "Account retold in “A wish in a song”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A question in another telling · printed p. 181 · PDF p. 205",
+      "usage": "Account retold in “A question in another telling”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Reading the two tellings · printed p. 181 · PDF p. 205",
+      "usage": "Basis for the original study activity “Reading the two tellings”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 205 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

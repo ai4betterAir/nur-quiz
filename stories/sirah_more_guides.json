@@ -1,0 +1,66 @@
+{
+  "id": "sirah_more_guides",
+  "title": "Two Men Given a Fresh Start",
+  "subtitle": "Saʿd’s story about a meeting on the road",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_guides",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed pp. 175–176 · PDF pp. 199–200. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "Two men were used to hearing an unkind name for themselves. On the way to Madinah they heard a different one, followed by a request for their help.",
+  "sections": [
+    {
+      "heading": "A memory passed from father to son",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 175 · PDF p. 199",
+      "paragraphs": [
+        "At al-ʿArj, a traveller asked Saʿd’s son what his father remembered of guiding the Prophet ﷺ. His father had described meeting the Prophet ﷺ and Abū Bakr when they were looking for a shorter way to Madinah.",
+        "Saʿd knew of two men from Aslam who might give directions. The two had a poor reputation, but the Prophet ﷺ agreed to meet them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A new way to address them",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 176 · PDF p. 200",
+      "paragraphs": [
+        "Saʿd recalled that the Prophet ﷺ explained Islam to the men and they accepted it. Asked who they were, they used a nickname that spoke of disgrace. The Prophet ﷺ instead described the pair as honoured. He asked them to lead the way towards Madinah. The account then follows the party to the outskirts of Qubāʾ."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Saʿd’s son passed on a memory of his father’s journey.",
+    "The change in how the two men were addressed was followed by a practical responsibility."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A memory passed from father to son · printed p. 175 · PDF p. 199",
+      "usage": "Account retold in “A memory passed from father to son”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A new way to address them · printed p. 176 · PDF p. 200",
+      "usage": "Account retold in “A new way to address them”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 199–200 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

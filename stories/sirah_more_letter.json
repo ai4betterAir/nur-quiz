@@ -1,0 +1,67 @@
+{
+  "id": "sirah_more_letter",
+  "title": "A Letter Read More Than Once",
+  "subtitle": "How Hishām came to see himself in a passage",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_letter",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 148 · PDF p. 172. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "Hishām ibn al-ʿĀṣ kept turning a written message in his hands. He could read the words. What he struggled to see was how they applied to him.",
+  "sections": [
+    {
+      "heading": "What ʿUmar sent",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 148 · PDF p. 172",
+      "paragraphs": [
+        "ʿUmar recalled a time when some people thought that those who had turned away under pressure had lost the possibility of repentance. Some of the people concerned had begun to believe this about themselves.",
+        "The report then cites Sūrat al-Zumar 39:53–55. These verses call people who have wronged themselves to keep hope in Allah’s mercy and turn back to Him. ʿUmar copied the passage and sent it to Hishām."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reading at Dhū Ṭuwā",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 148 · PDF p. 172",
+      "paragraphs": [
+        "Hishām described reading the message at Dhū Ṭuwā. He turned it this way and that, then asked Allah to help him understand. He realised how directly the words spoke to the discouraging things he and others had been saying about themselves.",
+        "In this telling, Hishām describes going to his camel and setting out for Madinah to join the Prophet ﷺ. The book also preserves a different account of his journey."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿUmar sent a written passage about mercy and returning to Allah.",
+    "Hishām recognised how the passage addressed a fear he had shared with others."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "What ʿUmar sent · printed p. 148 · PDF p. 172",
+      "usage": "Account retold in “What ʿUmar sent”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Reading at Dhū Ṭuwā · printed p. 148 · PDF p. 172",
+      "usage": "Account retold in “Reading at Dhū Ṭuwā”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 172 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

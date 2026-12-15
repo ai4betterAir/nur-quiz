@@ -1,0 +1,66 @@
+{
+  "id": "sirah_more_sisters",
+  "title": "A Familiar Sound at the Door",
+  "subtitle": "Two moments remembered in the story of Khadījah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_sisters",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed pp. 88–89 · PDF pp. 112–113. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "On one occasion Khadījah was approaching with a vessel. Years later, someone else asked to come in and brought her to mind.",
+  "sections": [
+    {
+      "heading": "A greeting to pass on",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 88 · PDF p. 112",
+      "paragraphs": [
+        "Abū Hurayrah relates that Jibrīl told the Prophet ﷺ that Khadījah was coming with a vessel. The report gives different descriptions of its contents. Jibrīl asked him to convey greetings to her from her Lord and from Jibrīl himself."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A visitor at the door",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 89 · PDF p. 113",
+      "paragraphs": [
+        "ʿĀʾishah remembered a day when Hālah bint Khuwaylid, Khadījah’s sister, asked permission to enter. Something in the way she asked reminded the Prophet ﷺ of Khadījah asking to come in. He recognised Hālah and spoke her name.",
+        "ʿĀʾishah also spoke frankly about her own feelings. She had felt jealous at the strength of the memory."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Hurayrah tells of a greeting intended for Khadījah.",
+    "ʿĀʾishah remembers how Hālah’s request brought her sister to mind."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A greeting to pass on · printed p. 88 · PDF p. 112",
+      "usage": "Account retold in “A greeting to pass on”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A visitor at the door · printed p. 89 · PDF p. 113",
+      "usage": "Account retold in “A visitor at the door”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 112–113 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

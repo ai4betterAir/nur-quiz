@@ -1,0 +1,85 @@
+{
+  "id": "sirah_more_cargo",
+  "title": "What Would You Pack for Life’s Journey?",
+  "subtitle": "An image from a poem attributed to al-Aʿshā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_cargo",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed pp. 52–53 · PDF pp. 76–77. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "Imagine packing for a long journey. In verses attributed to al-Aʿshā ibn Qays, the most important thing to carry is something no one can weigh.",
+  "sections": [
+    {
+      "heading": "A restless traveller",
+      "certainty": "tradition",
+      "label": "Verse in paraphrase · printed p. 52 · PDF p. 76",
+      "paragraphs": [
+        "The speaker looks back on years spent chasing wealth. He remembers the energy of youth and how much has slipped away with time. Then he turns to his mount. Even in the heat of midday, the animal moves briskly towards the person he hopes to visit.",
+        "The poem praises the Prophet Muḥammad ﷺ for a generosity that lasts. Giving today leaves him ready to give again tomorrow."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Provisions for a longer journey",
+      "certainty": "tradition",
+      "label": "Verse in paraphrase · printed pp. 52–53 · PDF pp. 76–77",
+      "paragraphs": [
+        "The poet asks his listener to imagine arriving after death and meeting travellers who packed wisely. Their precious cargo is piety, a life lived with awareness of Allah. The closing advice brings the journey back to everyday choices, including keeping ties with relatives and treating people in poverty with respect."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reading the image",
+      "certainty": "editorial",
+      "label": "Reading reflection · printed pp. 52–53 · PDF pp. 76–77",
+      "paragraphs": [
+        "A drawing could show bags on a mount. To show the poem’s deeper meaning, an artist might add a small scene of a traveller stopping to help someone in need."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The speaker looks back on a lifetime spent pursuing wealth.",
+    "The image of provisions invites readers to think about the choices they carry through life."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A restless traveller · printed p. 52 · PDF p. 76",
+      "usage": "Verse paraphrased in “A restless traveller”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Provisions for a longer journey · printed pp. 52–53 · PDF pp. 76–77",
+      "usage": "Verse paraphrased in “Provisions for a longer journey”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Reading the image · printed pp. 52–53 · PDF pp. 76–77",
+      "usage": "Basis for the original study activity “Reading the image”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 76–77 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

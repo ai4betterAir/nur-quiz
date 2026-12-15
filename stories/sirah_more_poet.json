@@ -1,0 +1,67 @@
+{
+  "id": "sirah_more_poet",
+  "title": "How Did They Find Each Other?",
+  "subtitle": "An introduction that Kaʿb ibn Mālik never forgot",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_poet",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed pp. 130–131 · PDF pp. 154–155. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "Two travellers in Makkah were looking for a man they had never seen. A local person asked them a different question. Did they know his uncle?",
+  "sections": [
+    {
+      "heading": "A familiar face in the mosque",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 130 · PDF p. 154",
+      "paragraphs": [
+        "Kaʿb ibn Mālik recalled travelling with al-Barāʾ ibn Maʿrūr. Al-Barāʾ wanted to ask the Prophet ﷺ about a difference over the direction of prayer during the journey. Neither man knew him by sight.",
+        "They did know al-ʿAbbās, his uncle, who had visited their town on business. A man from Makkah told them to look for al-ʿAbbās in the mosque. The Prophet ﷺ would be sitting beside him."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A name recognised",
+      "certainty": "tradition",
+      "label": "Reported account · printed pp. 130–131 · PDF pp. 154–155",
+      "paragraphs": [
+        "The two greeted them and sat down. The Prophet ﷺ asked al-ʿAbbās if he knew the visitors. Al-ʿAbbās named al-Barāʾ as a leader of his people and introduced Kaʿb. The Prophet ﷺ recognised Kaʿb’s name and asked if he was the poet. Kaʿb never forgot that question.",
+        "Al-Barāʾ then raised his concern. After hearing the reply, he resumed praying in the same direction as his companions."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The travellers used a familiar face to find someone they had never met.",
+    "Kaʿb remembered being recognised through his poetry."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A familiar face in the mosque · printed p. 130 · PDF p. 154",
+      "usage": "Account retold in “A familiar face in the mosque”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A name recognised · printed pp. 130–131 · PDF pp. 154–155",
+      "usage": "Account retold in “A name recognised”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF pp. 154–155 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

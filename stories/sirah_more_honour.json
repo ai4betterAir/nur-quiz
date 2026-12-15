@@ -1,0 +1,66 @@
+{
+  "id": "sirah_more_honour",
+  "title": "A Welcome Returned",
+  "subtitle": "The day the Prophet ﷺ wished to serve his guests himself",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_honour",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 19 · PDF p. 43. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "Visitors had come from the court of the Negus. As the Prophet ﷺ rose to attend to them, his Companions offered to take his place.",
+  "sections": [
+    {
+      "heading": "The guests arrive",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 19 · PDF p. 43",
+      "paragraphs": [
+        "Ibn Kathīr quotes al-Bayhaqī’s account of representatives sent by the Negus. The Prophet ﷺ got up to serve them. His Companions were ready to do the work for him. He explained why this visit mattered to him.",
+        "The visitors’ people had honoured his Companions when they needed a welcome in Abyssinia. Now he had the chance to return that kindness in person."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Read the next paragraph too",
+      "certainty": "editorial",
+      "label": "Reading reflection · printed p. 19 · PDF p. 43",
+      "paragraphs": [
+        "Al-Bayhaqī passes on another telling. The names of those who transmitted the account change, but the visitors, the offer to help and the Prophet’s reason are the same. A reader making a timeline can note two tellings beside one visit."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The welcome for the king’s representatives recalled an earlier kindness in Abyssinia.",
+    "A story can reach a writer through more than one chain of people."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "The guests arrive · printed p. 19 · PDF p. 43",
+      "usage": "Account retold in “The guests arrive”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "Read the next paragraph too · printed p. 19 · PDF p. 43",
+      "usage": "Basis for the original study activity “Read the next paragraph too”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 43 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "sirah_more_visitor",
+  "title": "The Young Man Who Spoke Up",
+  "subtitle": "A conversation with Iyās ibn Muʿādh",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sirah_more_visitor",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II · printed p. 117 · PDF p. 141. Retold from the 416-page edition. Independent scholarly review is pending.",
+  "summary": "A group arrived in Makkah hoping to make an agreement. One young visitor thought the conversation they had along the way was worth more than the agreement itself.",
+  "sections": [
+    {
+      "heading": "An unexpected offer",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 117 · PDF p. 141",
+      "paragraphs": [
+        "Ibn Isḥāq tells of visitors from Banū ʿAbd al-Ashhal who had come to seek a pact with Quraysh. A young man named Iyās ibn Muʿādh was among them. The Prophet ﷺ heard about the group, went over and sat down with them.",
+        "He asked whether they would like something better than what they had come to seek. When they asked what he meant, he spoke about his mission, invited them to worship Allah alone and recited from the Qur’an."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different response",
+      "certainty": "tradition",
+      "label": "Reported account · printed p. 117 · PDF p. 141",
+      "paragraphs": [
+        "Iyās told his companions that what they had heard was better than the purpose of their journey. Abū al-Ḥaysar, another member of the group, rebuked him and insisted they had come for something else. Iyās fell silent. The account leaves us with two very different responses to the same invitation."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The visitors had a particular agreement in mind when they arrived.",
+    "Iyās was willing to reconsider what mattered most to him."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "An unexpected offer · printed p. 117 · PDF p. 141",
+      "usage": "Account retold in “An unexpected offer”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "locator": "A different response · printed p. 117 · PDF p. 141",
+      "usage": "Account retold in “A different response”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, The Life of the Prophet Muḥammad, volume II",
+      "file": "nur_quizbooks/123391884-The-Life-History-of-Prophet-Muhammad-PBUH-by-Ibn-Kathir-Volume-2.pdf",
+      "locator": "PDF p. 141 (416-page edition)",
+      "usage": "English translation by Trevor Le Gassick. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

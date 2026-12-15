@@ -1,0 +1,99 @@
+[
+  {
+    "question": "Which drink appears with milk and wine in the first description of the vessels in this reading?",
+    "options": [
+      "Grape juice",
+      "Date juice",
+      "Water",
+      "Honey"
+    ],
+    "answer": "Water",
+    "explanation": "The first list contains water. Honey appears in the other description.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_more_cups",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which drink appears in the later list of vessels in place of water?",
+    "options": [
+      "Milk",
+      "Wine",
+      "Honey",
+      "Date juice"
+    ],
+    "answer": "Honey",
+    "explanation": "The later passage names wine, milk and honey. Milk and wine appear in both lists.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_more_cups",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the Prophet ﷺ choose in both accounts of the vessels on the Night Journey?",
+    "options": [
+      "Honey",
+      "Water",
+      "Wine",
+      "Milk"
+    ],
+    "answer": "Milk",
+    "explanation": "The choice of milk is a detail the two accounts share.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_more_cups",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who was included alongside the Prophet ﷺ in Jibrīl’s response in both descriptions?",
+    "options": [
+      "His community",
+      "Only the travellers in Jerusalem",
+      "Only the people who brought the vessels",
+      "The rulers of neighbouring lands"
+    ],
+    "answer": "His community",
+    "explanation": "In the two passages, Jibrīl’s words extend beyond the Prophet ﷺ to his community.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_more_cups",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What additional difference does Ibn Kathīr discuss when comparing accounts of the vessels?",
+    "options": [
+      "Whether a choice was made",
+      "Whether the Prophet ﷺ took milk",
+      "Who made the choice",
+      "Where the choice took place"
+    ],
+    "answer": "Where the choice took place",
+    "explanation": "The author discusses reports placing the choice in Jerusalem or in heaven. That question is separate from the choice of drink.",
+    "learningGroup": "senior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_more_cups",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  }
+]
