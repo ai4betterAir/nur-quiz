@@ -1,0 +1,75 @@
+{
+  "id": "miracles_bread",
+  "title": "Ten Guests at a Time",
+  "subtitle": "The bread Anas carried to the mosque",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_bread",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 236–237 · 337-page PDF p. 175. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Anas set out with some bread. When he returned home, a crowd was coming too. Abū Ṭalḥah wondered how the food could possibly stretch that far.",
+  "sections": [
+    {
+      "heading": "An errand with bread",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 236–237 · 337-page PDF p. 175",
+      "paragraphs": [
+        "Abū Ṭalḥah thought he heard hunger in the Prophet’s weakened voice. He asked Umm Sulaym what food she had. She wrapped barley bread and sent Anas with it. He found the Prophet ﷺ with people in the mosque."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Room for the next group",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 236–237 · 337-page PDF p. 175",
+      "paragraphs": [
+        "The Prophet ﷺ brought the people along. At home he asked for the bread to be broken up. Umm Sulaym added what she had in a small container. He prayed over the food and called people in ten at a time. Each group ate its fill. Anas remembered the total as seventy or eighty."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Ṭalḥah responded to something he noticed in a voice.",
+    "Anas distinguishes the size of each group from his estimate of the total."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "An errand with bread · 461-page PDF pp. 236–237 · 337-page PDF p. 175",
+      "usage": "Basis for the section “An errand with bread” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Room for the next group · 461-page PDF pp. 236–237 · 337-page PDF p. 175",
+      "usage": "Basis for the section “Room for the next group” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 236–237 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 175 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

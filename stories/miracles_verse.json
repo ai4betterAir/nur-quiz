@@ -1,0 +1,75 @@
+{
+  "id": "miracles_verse",
+  "title": "One Verse Until Morning",
+  "subtitle": "Abū Dharr recalls a night of prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_verse",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 187 · 337-page PDF p. 139. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "How much can one verse give a person to think about? Abū Dharr remembered a night when a single passage occupied the Prophet ﷺ until morning.",
+  "sections": [
+    {
+      "heading": "The verse he heard",
+      "certainty": "tradition",
+      "label": "Report of Abū Dharr · 461-page PDF p. 187 · 337-page PDF p. 139",
+      "paragraphs": [
+        "Abū Dharr described the Prophet ﷺ standing in prayer and reciting a verse from Sūrah al-Māʾidah through the night. The book identifies it as 5:118. The account tells us how long he stayed with it without counting repetitions."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Two possibilities in the verse",
+      "certainty": "quran",
+      "label": "Qur’an 5:118 and reflection · 461-page PDF p. 187 · 337-page PDF p. 139",
+      "paragraphs": [
+        "The verse speaks of Allah’s servants. It places punishment and forgiveness side by side, ending with Allah’s might and wisdom. A reader can follow the movement from what may happen to people to the qualities of the One who judges."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Dharr describes a particular night of prayer.",
+    "The closing words of 5:118 emphasise might and wisdom."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The verse he heard · 461-page PDF p. 187 · 337-page PDF p. 139",
+      "usage": "Basis for the section “The verse he heard” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Two possibilities in the verse · 461-page PDF p. 187 · 337-page PDF p. 139",
+      "usage": "Basis for the section “Two possibilities in the verse” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 187 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 139 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

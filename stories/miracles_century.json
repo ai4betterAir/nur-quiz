@@ -1,0 +1,75 @@
+{
+  "id": "miracles_century",
+  "title": "A Hundred Years from Which Night?",
+  "subtitle": "Reading Ibn ʿUmar and Jābir together",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_century",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 388 · 337-page PDF pp. 283–284. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A number can sound like a prediction of the end of the world if the listener misses the rest of the sentence. Two reports help define what the number refers to.",
+  "sections": [
+    {
+      "heading": "The starting point",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 388 · 337-page PDF pp. 283–284",
+      "paragraphs": [
+        "Ibn ʿUmar described the Prophet ﷺ leading the night prayer, ʿIshāʾ, late in his life. Afterwards he drew attention to that very night. A hundred years later, he said, none of the people then living on earth would remain."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A different question",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 388 · 337-page PDF pp. 283–284",
+      "paragraphs": [
+        "Jābir remembered hearing a related statement about a month before the Prophet’s passing. Someone had asked about the Last Hour. The reply placed knowledge of the Hour with Allah. The hundred years concerned the people alive at that time."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The starting point is the night of the address.",
+    "The time span concerns a generation of people."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The starting point · 461-page PDF p. 388 · 337-page PDF pp. 283–284",
+      "usage": "Basis for the section “The starting point” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A different question · 461-page PDF p. 388 · 337-page PDF pp. 283–284",
+      "usage": "Basis for the section “A different question” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 388 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 283–284 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

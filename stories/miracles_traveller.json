@@ -1,0 +1,75 @@
+{
+  "id": "miracles_traveller",
+  "title": "A Short Rest in the Shade",
+  "subtitle": "Ibn Masʿūd offers to make a bed more comfortable",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_traveller",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 177 · 337-page PDF p. 131. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A mark left by a simple rug led to a conversation about the length of a human life. Ibn Masʿūd recalled the mark, his offer and a traveller in a story.",
+  "sections": [
+    {
+      "heading": "An offer of comfort",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 177 · 337-page PDF p. 131",
+      "paragraphs": [
+        "The Prophet ﷺ had been lying on a rug. When Ibn Masʿūd noticed the mark on his skin, he rubbed the spot and asked permission to spread something underneath him for protection."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "On the road again",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 177 · 337-page PDF p. 131",
+      "paragraphs": [
+        "The Prophet ﷺ compared his place in this world to that of a traveller. On a hot road, a tree offers shade for a welcome rest. The traveller pauses there and then leaves the tree behind. It is the short stay that gives the image its force."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ibn Masʿūd noticed discomfort and offered help.",
+    "A rest stop can be valuable even though it is brief."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "An offer of comfort · 461-page PDF p. 177 · 337-page PDF p. 131",
+      "usage": "Basis for the section “An offer of comfort” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "On the road again · 461-page PDF p. 177 · 337-page PDF p. 131",
+      "usage": "Basis for the section “On the road again” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 177 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 131 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

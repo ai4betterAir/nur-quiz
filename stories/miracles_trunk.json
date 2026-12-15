@@ -1,0 +1,75 @@
+{
+  "id": "miracles_trunk",
+  "title": "Three Steps and a Sound",
+  "subtitle": "A change in the mosque on Friday",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_trunk",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 246–247 · 337-page PDF p. 182. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "The idea was simple. A raised place would help the gathering hear the Friday sermon. The account remembers a sound that came from the place the speaker had left.",
+  "sections": [
+    {
+      "heading": "The former support",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 246–247 · 337-page PDF p. 182",
+      "paragraphs": [
+        "The Prophet ﷺ used to lean on a date palm trunk while addressing the people. A companion suggested building a pulpit so that listeners could hear him better. With his agreement, they made one with three steps."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A pause in the sermon",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 246–247 · 337-page PDF p. 182",
+      "paragraphs": [
+        "As the Prophet ﷺ went towards the new pulpit, those present heard the trunk cry. The report describes him coming down and placing his hands on it until it grew quiet. He then returned to the pulpit. Later, Ubayy ibn Kaʿb kept the old trunk until it decayed."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The new pulpit helped the gathering hear the sermon.",
+    "The account follows what happened to the earlier support."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The former support · 461-page PDF pp. 246–247 · 337-page PDF p. 182",
+      "usage": "Basis for the section “The former support” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A pause in the sermon · 461-page PDF pp. 246–247 · 337-page PDF p. 182",
+      "usage": "Basis for the section “A pause in the sermon” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 246–247 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 182 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

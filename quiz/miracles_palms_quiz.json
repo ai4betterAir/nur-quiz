@@ -1,0 +1,103 @@
+[
+  {
+    "question": "Which trees marked the destination in the migration dream reported by Abū Mūsā?",
+    "options": [
+      "Cedar trees",
+      "Fig trees",
+      "Date palms",
+      "Olive trees"
+    ],
+    "answer": "Date palms",
+    "explanation": "The traveller in the dream was going to a land of date palms.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_palms",
+    "sourceIds": [
+      "passage-1",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "From which city did the journey in Abū Mūsā’s account of the dream begin?",
+    "options": [
+      "Makkah",
+      "Jerusalem",
+      "Madinah",
+      "Alexandria"
+    ],
+    "answer": "Makkah",
+    "explanation": "The dream described migration away from Makkah.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_palms",
+    "sourceIds": [
+      "passage-1",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "Which place first came to mind in the account of the dream about date palms?",
+    "options": [
+      "Tabūk",
+      "Aylah",
+      "Al-Yamāmah",
+      "Al-Ḥīrah"
+    ],
+    "answer": "Al-Yamāmah",
+    "explanation": "The first thought was al-Yamāmah, before the destination became clear.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_palms",
+    "sourceIds": [
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "What name does the report use for the actual destination before explaining that it was Madinah?",
+    "options": [
+      "Ṭāʾif",
+      "Najrān",
+      "Ḥunayn",
+      "Yathrib"
+    ],
+    "answer": "Yathrib",
+    "explanation": "The account identifies Yathrib as the earlier name for Madinah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_palms",
+    "sourceIds": [
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "Why would a map of the migration dream go wrong if it stopped at the first place suggested by the palms?",
+    "options": [
+      "It would place Makkah at the end of the road",
+      "It would mistake the narrator for a town",
+      "It would turn one town into three stops",
+      "It would mark a guess as the destination"
+    ],
+    "answer": "It would mark a guess as the destination",
+    "explanation": "The report distinguishes the initial identification from the place eventually reached.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_palms",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  }
+]

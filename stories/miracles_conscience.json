@@ -1,0 +1,75 @@
+{
+  "id": "miracles_conscience",
+  "title": "Before Wābiṣah Asked",
+  "subtitle": "A question about right and wrong",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_conscience",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 297–298 · 337-page PDF p. 219. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Wābiṣah had thought carefully about the questions he wanted to ask. When his turn came, the Prophet ﷺ offered to name the subject first.",
+  "sections": [
+    {
+      "heading": "An invitation to come closer",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 297–298 · 337-page PDF p. 219",
+      "paragraphs": [
+        "Others were gathered around the Prophet ﷺ asking questions. When Wābiṣah tried to approach, some people held him back. The Prophet ﷺ invited him closer and gave him a choice. Would Wābiṣah ask, or would the Prophet ﷺ tell him what he had come about? Wābiṣah chose to listen."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Peace and unease",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 297–298 · 337-page PDF p. 219",
+      "paragraphs": [
+        "The Prophet ﷺ identified his concern as righteousness and sin. Wābiṣah confirmed it. In the report, righteousness brings a sense of calm, while a wrong can leave a person unsettled even after others voice approval. The contrast invites honest reflection about one’s own motives."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Prophet ﷺ made room for a listener in a crowd.",
+    "Approval from others may leave a deeper concern unresolved."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "An invitation to come closer · 461-page PDF pp. 297–298 · 337-page PDF p. 219",
+      "usage": "Basis for the section “An invitation to come closer” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Peace and unease · 461-page PDF pp. 297–298 · 337-page PDF p. 219",
+      "usage": "Basis for the section “Peace and unease” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 297–298 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 219 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

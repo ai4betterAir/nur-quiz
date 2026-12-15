@@ -1,0 +1,75 @@
+{
+  "id": "miracles_knowledge",
+  "title": "Heavier Than a Mountain",
+  "subtitle": "Two ways of seeing Ibn Masʿūd",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_knowledge",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 96–97 · 337-page PDF p. 73. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "People noticed how thin ʿAbdullāh ibn Masʿūd’s legs were. The reply they heard invited them to think about what really carries weight.",
+  "sections": [
+    {
+      "heading": "A companion who helped",
+      "certainty": "tradition",
+      "label": "Biographical account · 461-page PDF pp. 96–97 · 337-page PDF p. 73",
+      "paragraphs": [
+        "Ibn Masʿūd helped the Prophet ﷺ prepare for ablution. He carried his sandals and got his mount ready for a journey. Ibn Kathīr also describes him as a scholar of tafsīr, the explanation of the Qur’an."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Two comparisons",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 96–97 · 337-page PDF p. 73",
+      "paragraphs": [
+        "When companions marvelled at the thinness of his legs, the Prophet ﷺ said they would weigh more than Mount Uḥud on the scales. ʿUmar used a different image. He described Ibn Masʿūd as a vessel full of knowledge. Each comparison points to something a glance could miss."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ibn Masʿūd combined everyday service with scholarship.",
+    "The mountain and the vessel come from different speakers."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A companion who helped · 461-page PDF pp. 96–97 · 337-page PDF p. 73",
+      "usage": "Basis for the section “A companion who helped” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Two comparisons · 461-page PDF pp. 96–97 · 337-page PDF p. 73",
+      "usage": "Basis for the section “Two comparisons” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 96–97 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 73 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "miracles_camel",
+  "title": "The Camel That Came Back",
+  "subtitle": "A surprising end to Jābir’s sale",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_camel",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 268–269 · 337-page PDF p. 198. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "First Jābir wondered if his camel could finish the journey. Later he struggled to hold it back. There was another surprise waiting in Madinah.",
+  "sections": [
+    {
+      "heading": "From the back to the front",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 268–269 · 337-page PDF p. 198",
+      "paragraphs": [
+        "Jābir ibn ʿAbdullāh described his camel growing exhausted. The Prophet ﷺ came to him and prayed for him. In one version the animal then went ahead of the other camels, and Jābir had difficulty slowing it down."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A sale and a gift",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 268–269 · 337-page PDF p. 198",
+      "paragraphs": [
+        "The Prophet ﷺ bought the camel. The accounts give different prices. Jābir was able to ride it to Madinah. There he brought it to the Prophet ﷺ. He received more than the agreed price and was given the camel back as well."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Jābir describes a striking change in the camel’s pace.",
+    "The narrations differ over the price of the sale."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "From the back to the front · 461-page PDF pp. 268–269 · 337-page PDF p. 198",
+      "usage": "Basis for the section “From the back to the front” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A sale and a gift · 461-page PDF pp. 268–269 · 337-page PDF p. 198",
+      "usage": "Basis for the section “A sale and a gift” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 268–269 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 198 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

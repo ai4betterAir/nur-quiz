@@ -1,0 +1,75 @@
+{
+  "id": "miracles_letters",
+  "title": "Fifteen Days of Study",
+  "subtitle": "Why Zayd learned to read a community’s letters",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_letters",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 105 · 337-page PDF p. 79. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Letters arrived in a language their recipient needed someone to read. Ibn Kathīr’s portrait of Zayd ibn Thābit explains why a young learner was entrusted with this work.",
+  "sections": [
+    {
+      "heading": "An eager learner",
+      "certainty": "tradition",
+      "label": "Biographical account · 461-page PDF p. 105 · 337-page PDF p. 79",
+      "paragraphs": [
+        "Zayd was eleven when the Prophet ﷺ arrived in Madinah. In his account of the scribes, Ibn Kathīr describes Zayd’s strong memory and understanding. These qualities mattered when he was given a new task."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Reading incoming letters",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 105 · 337-page PDF p. 79",
+      "paragraphs": [
+        "The Prophet ﷺ asked Zayd to learn the language used by the Jewish community in its letters to him. Zayd reported learning it in fifteen days. The passage identifies a specific purpose for his study, reading the letters aloud to the Prophet ﷺ. It does not describe a test of every possible language skill."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The age in the biography refers to the arrival in Madinah.",
+    "The report gives both a time and a purpose for Zayd’s study."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "An eager learner · 461-page PDF p. 105 · 337-page PDF p. 79",
+      "usage": "Basis for the section “An eager learner” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Reading incoming letters · 461-page PDF p. 105 · 337-page PDF p. 79",
+      "usage": "Basis for the section “Reading incoming letters” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 105 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 79 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

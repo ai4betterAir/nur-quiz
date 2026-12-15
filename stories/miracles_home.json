@@ -1,0 +1,75 @@
+{
+  "id": "miracles_home",
+  "title": "Before It Was Time to Pray",
+  "subtitle": "Three questions about life at home",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_home",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 169–170 · 337-page PDF p. 126. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "What would a visitor miss by seeing the Prophet ﷺ only in public? Several people asked ʿĀʾishah what ordinary family life was like.",
+  "sections": [
+    {
+      "heading": "A question about time",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 169–170 · 337-page PDF p. 126",
+      "paragraphs": [
+        "Al-Aswad asked how the Prophet ﷺ spent time with his family. ʿĀʾishah said he helped them. When it was time for prayer, he went out to pray. Her answer lets us picture the rhythm of a day."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A question about manner",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 169–170 · 337-page PDF p. 126",
+      "paragraphs": [
+        "Another question brought out examples of the work. He mended sandals and sewed his garment. When ʿAmrah asked about his manner with the family, ʿĀʾishah remembered gentleness, cheerfulness and a ready smile. Together the answers tell us what he did and how he treated people."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The reports describe practical help at home.",
+    "ʿAmrah’s question brings out the manner in which the family was treated."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A question about time · 461-page PDF pp. 169–170 · 337-page PDF p. 126",
+      "usage": "Basis for the section “A question about time” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A question about manner · 461-page PDF pp. 169–170 · 337-page PDF p. 126",
+      "usage": "Basis for the section “A question about manner” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 169–170 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 126 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

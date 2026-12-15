@@ -1,0 +1,75 @@
+{
+  "id": "miracles_spring",
+  "title": "A Stream as Thin as a Strap",
+  "subtitle": "Muʿādh remembers the spring at Tabūk",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_spring",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 229–230 · 337-page PDF p. 170. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "How do you describe a stream so small that water must be gathered a little at a time? Muʿādh ibn Jabal chose an object every traveller knew.",
+  "sections": [
+    {
+      "heading": "Arriving at the spring",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 229–230 · 337-page PDF p. 170",
+      "paragraphs": [
+        "The Prophet ﷺ told the travellers to wait for him before touching the water at Tabūk. Two men had already reached it when the others arrived. Muʿādh compared the narrow trickle to the strap of a sandal."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A different landscape",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 229–230 · 337-page PDF p. 170",
+      "paragraphs": [
+        "The party scooped water bit by bit into a container. The Prophet ﷺ washed his face and hands and returned the water to the spring. Muʿādh describes an abundant flow from which the people drank. The Prophet ﷺ told him he might one day see gardens filling the area if he lived long enough."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The sandal strap describes the first trickle.",
+    "The gardens belong to a statement about the future."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Arriving at the spring · 461-page PDF pp. 229–230 · 337-page PDF p. 170",
+      "usage": "Basis for the section “Arriving at the spring” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A different landscape · 461-page PDF pp. 229–230 · 337-page PDF p. 170",
+      "usage": "Basis for the section “A different landscape” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 229–230 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 170 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

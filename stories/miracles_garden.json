@@ -1,0 +1,75 @@
+{
+  "id": "miracles_garden",
+  "title": "The Handhold in the Garden",
+  "subtitle": "A dream told by ʿAbdullāh ibn Salām",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_garden",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 363–364 · 337-page PDF p. 266. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Qays ibn ʿUbād heard people in the mosque praise a quiet worshipper. He decided to speak with the man himself. The conversation led to a remarkable dream.",
+  "sections": [
+    {
+      "heading": "From the mosque to a garden",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 363–364 · 337-page PDF p. 266",
+      "paragraphs": [
+        "The man was ʿAbdullāh ibn Salām. He cautioned against speaking without knowledge. Then he described a dream he had related to the Prophet ﷺ. In a spacious green garden stood an iron pillar reaching high into the sky, with something to hold at the top."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Help with the climb",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 363–364 · 337-page PDF p. 266",
+      "paragraphs": [
+        "At first ʿAbdullāh felt unable to climb. A young helper lifted his clothing from behind and encouraged him. He reached the handhold. In the interpretation he recalled, the Prophet ﷺ connected the garden and pillar with Islam and the firm grip with remaining steadfast in faith."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Qays went to the person whose story he wanted to understand.",
+    "The account distinguishes the images in the dream from their interpretation."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "From the mosque to a garden · 461-page PDF pp. 363–364 · 337-page PDF p. 266",
+      "usage": "Basis for the section “From the mosque to a garden” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Help with the climb · 461-page PDF pp. 363–364 · 337-page PDF p. 266",
+      "usage": "Basis for the section “Help with the climb” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 363–364 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 266 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

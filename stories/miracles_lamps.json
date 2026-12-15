@@ -1,0 +1,75 @@
+{
+  "id": "miracles_lamps",
+  "title": "When the Paths Separated",
+  "subtitle": "Two companions walk home in the dark",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_lamps",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 434–435 · 337-page PDF pp. 317–318. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "For the first part of the walk, one light was enough. What happened when the two friends needed to go their separate ways?",
+  "sections": [
+    {
+      "heading": "Leaving together",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 434–435 · 337-page PDF pp. 317–318",
+      "paragraphs": [
+        "Anas ibn Mālik related that ʿAbbād ibn Bishr and Usayd ibn Ḥuḍayr came out of the Prophet’s home on a very dark night. In the account, one of their walking sticks gave off a light like a lamp. They both walked by that light."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Two ways home",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 434–435 · 337-page PDF pp. 317–318",
+      "paragraphs": [
+        "At the point where they parted, each companion’s staff gave light. Anas describes the first staff simply as belonging to one of them. He names the companions, yet leaves open which of them had the light first."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The report describes one shared light on the first stretch.",
+    "The number of lights changed when the men parted."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Leaving together · 461-page PDF pp. 434–435 · 337-page PDF pp. 317–318",
+      "usage": "Basis for the section “Leaving together” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Two ways home · 461-page PDF pp. 434–435 · 337-page PDF pp. 317–318",
+      "usage": "Basis for the section “Two ways home” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 434–435 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 317–318 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

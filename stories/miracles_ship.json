@@ -1,0 +1,75 @@
+{
+  "id": "miracles_ship",
+  "title": "The Man Called a Ship",
+  "subtitle": "How Safīnah explained his name",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_ship",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 83–84 · 337-page PDF p. 64. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A student asked a companion his name. Instead of listing all the names people had used for him, he told the story of a journey.",
+  "sections": [
+    {
+      "heading": "A question at Baṭn Nakhlah",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 83–84 · 337-page PDF p. 64",
+      "paragraphs": [
+        "Saʿīd ibn Jumhān said he spent three nights asking Safīnah about reports from the Prophet ﷺ. When asked his name, the companion preferred the name the Prophet ﷺ had given him. Saʿīd wanted to know how it came about."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "One bundle for many people",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 83–84 · 337-page PDF p. 64",
+      "paragraphs": [
+        "On a journey the companions found their provisions heavy. At the Prophet’s request, Safīnah spread out his cloth. The travellers piled their supplies onto it for him to carry. A ship carries a great load, and the Arabic word for a ship is safīnah. That was the name he chose to share."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A question about a name led to a travel story.",
+    "The name recalls carrying provisions for others."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A question at Baṭn Nakhlah · 461-page PDF pp. 83–84 · 337-page PDF p. 64",
+      "usage": "Basis for the section “A question at Baṭn Nakhlah” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "One bundle for many people · 461-page PDF pp. 83–84 · 337-page PDF p. 64",
+      "usage": "Basis for the section “One bundle for many people” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 83–84 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 64 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

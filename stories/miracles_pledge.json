@@ -1,0 +1,75 @@
+{
+  "id": "miracles_pledge",
+  "title": "Two Gatherings and a Pledge",
+  "subtitle": "Anas remembers the day after the Prophet’s passing",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_pledge",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 29 · 337-page PDF p. 24. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Anas ibn Mālik recalled a quiet Abū Bakr and a gathering listening to ʿUmar. How did the choice made by a smaller gathering become known to the wider community?",
+  "sections": [
+    {
+      "heading": "A voice from the pulpit",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 29 · 337-page PDF p. 24",
+      "paragraphs": [
+        "The day after the Prophet ﷺ passed away, ʿUmar spoke while Abū Bakr remained silent. ʿUmar remembered Abū Bakr as the Prophet’s companion and one of the two who had been together. He urged the listeners to pledge their support to him."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "The wider gathering",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 29 · 337-page PDF p. 24",
+      "paragraphs": [
+        "A group had already given Abū Bakr the pledge of allegiance, called bayʿah, at the meeting place of Banū Sāʿidah. Anas recalled ʿUmar encouraging Abū Bakr to go up to the pulpit. The people gathered there could now give their pledge too."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Anas distinguishes two stages of the pledge.",
+    "The pulpit gave the wider gathering a chance to take part."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A voice from the pulpit · 461-page PDF p. 29 · 337-page PDF p. 24",
+      "usage": "Basis for the section “A voice from the pulpit” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The wider gathering · 461-page PDF p. 29 · 337-page PDF p. 24",
+      "usage": "Basis for the section “The wider gathering” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 29 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 24 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

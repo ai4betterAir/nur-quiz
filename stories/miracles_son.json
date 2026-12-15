@@ -1,0 +1,75 @@
+{
+  "id": "miracles_son",
+  "title": "A Visit to Little Ibrāhīm",
+  "subtitle": "What Anas noticed in a smoky house",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_son",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 77 · 337-page PDF p. 59. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "The house was smoky, but Anas remembered a father’s tenderness most clearly. He had gone along when the Prophet ﷺ visited his young son.",
+  "sections": [
+    {
+      "heading": "Outside the centre of Madinah",
+      "certainty": "tradition",
+      "label": "Biographical account · 461-page PDF p. 77 · 337-page PDF p. 59",
+      "paragraphs": [
+        "Ibrāhīm, the son of the Prophet ﷺ and Māriyah, was being nursed in the upper districts of Madinah called al-ʿAwālī. Anas described accompanying the Prophet ﷺ there."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A brief embrace",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 77 · 337-page PDF p. 59",
+      "paragraphs": [
+        "The husband of the woman nursing Ibrāhīm was a blacksmith. Anas recalled the smoke inside the house. The Prophet ﷺ would go in, take his little boy in his arms and kiss him before returning. Anas told this story when speaking of the Prophet’s mercy towards children."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Anas places the visit in al-ʿAwālī.",
+    "He illustrates compassion with a small act of affection."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Outside the centre of Madinah · 461-page PDF p. 77 · 337-page PDF p. 59",
+      "usage": "Basis for the section “Outside the centre of Madinah” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A brief embrace · 461-page PDF p. 77 · 337-page PDF p. 59",
+      "usage": "Basis for the section “A brief embrace” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 77 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 59 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "miracles_peace",
+  "title": "A Grandson and a Promise of Peace",
+  "subtitle": "Al-Ḥasan ibn ʿAlī and the work of reconciliation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_peace",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 358–359 · 337-page PDF pp. 262–263. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A child once stood beside his grandfather on the pulpit. Years later, two messengers came to that same child, now a leader, to discuss peace.",
+  "sections": [
+    {
+      "heading": "Beside his grandfather",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 358–359 · 337-page PDF pp. 262–263",
+      "paragraphs": [
+        "Abū Bakrah recalled the Prophet ﷺ taking his grandson al-Ḥasan ibn ʿAlī onto the pulpit. He spoke of the boy’s nobility and of Allah bringing peace through him between two large groups of Muslims."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A question about responsibility",
+      "certainty": "tradition",
+      "label": "Historical account · 461-page PDF pp. 358–359 · 337-page PDF pp. 262–263",
+      "paragraphs": [
+        "In the later account, Muʿāwiyah sent two representatives to seek an agreement with al-Ḥasan. Al-Ḥasan asked who would take responsibility for what they offered. The representatives gave their assurances, and he reached a peace agreement with Muʿāwiyah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Bakrah remembered the promise of reconciliation.",
+    "The later discussion addresses who would stand behind an agreement."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Beside his grandfather · 461-page PDF pp. 358–359 · 337-page PDF pp. 262–263",
+      "usage": "Basis for the section “Beside his grandfather” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A question about responsibility · 461-page PDF pp. 358–359 · 337-page PDF pp. 262–263",
+      "usage": "Basis for the section “A question about responsibility” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 358–359 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 262–263 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

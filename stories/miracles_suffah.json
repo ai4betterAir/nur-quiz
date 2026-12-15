@@ -1,0 +1,75 @@
+{
+  "id": "miracles_suffah",
+  "title": "A Measure of Dates to Share",
+  "subtitle": "Ṭalḥah remembers arriving in Madinah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_suffah",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 401–402 · 337-page PDF pp. 293–294. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Ṭalḥah ibn ʿAmr arrived in Madinah without knowing anyone there. His account introduces us to someone who shared a daily meal with him.",
+  "sections": [
+    {
+      "heading": "At al-Ṣuffah",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 401–402 · 337-page PDF pp. 293–294",
+      "paragraphs": [
+        "Ṭalḥah stayed at al-Ṣuffah. He and another man shared a measure of dates each day. After a prayer, one resident spoke about the difficulty of eating dates alone and about the worn condition of their rough cotton clothes."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "What could be offered?",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 401–402 · 337-page PDF pp. 293–294",
+      "paragraphs": [
+        "The Prophet ﷺ told them he would have given them bread or meat if he had it. He spoke of a future when people would have bowls of food and costly clothing. Ṭalḥah also remembered turning to the Anṣār, the Helpers in Madinah, who supported them."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The account starts with two people sharing what they had.",
+    "The speaker separates present hardship from future plenty."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "At al-Ṣuffah · 461-page PDF pp. 401–402 · 337-page PDF pp. 293–294",
+      "usage": "Basis for the section “At al-Ṣuffah” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "What could be offered? · 461-page PDF pp. 401–402 · 337-page PDF pp. 293–294",
+      "usage": "Basis for the section “What could be offered?” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 401–402 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 293–294 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

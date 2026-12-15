@@ -1,0 +1,75 @@
+{
+  "id": "miracles_date",
+  "title": "The Date That Kept Him Awake",
+  "subtitle": "What was known and what was uncertain",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_date",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 189 · 337-page PDF p. 141. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "It was only one date. Hours after eating it, the Prophet ﷺ was still concerned about where it might have come from.",
+  "sections": [
+    {
+      "heading": "A question after a restless night",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 189 · 337-page PDF p. 141",
+      "paragraphs": [
+        "A report passed down through ʿAmr ibn Shuʿayb’s family describes the Prophet ﷺ finding a date beside him at night and eating it. Some of his wives noticed that he had not slept. They spoke to him about it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Whose date was it?",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 189 · 337-page PDF p. 141",
+      "paragraphs": [
+        "There were also dates intended for charity. He explained his concern that the one he ate might have come from that supply. The account leaves its origin uncertain. Nearby, Ibn Kathīr records a saying about leaving what causes doubt for what is clear."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The concern involved fruit set aside for charity.",
+    "The report expresses a possibility about the date’s origin."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A question after a restless night · 461-page PDF p. 189 · 337-page PDF p. 141",
+      "usage": "Basis for the section “A question after a restless night” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Whose date was it? · 461-page PDF p. 189 · 337-page PDF p. 141",
+      "usage": "Basis for the section “Whose date was it?” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 189 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 141 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

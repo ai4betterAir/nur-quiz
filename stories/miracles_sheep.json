@@ -1,0 +1,75 @@
+{
+  "id": "miracles_sheep",
+  "title": "A Flock Between Two Mountains",
+  "subtitle": "The message a visitor carried home",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_sheep",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 165–166 · 337-page PDF p. 123. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A man came with a request and returned home with something to tell his people. Anas recalled both the scale of the gift and the impression it made.",
+  "sections": [
+    {
+      "heading": "Looking across the valley",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 165–166 · 337-page PDF p. 123",
+      "paragraphs": [
+        "A man asked the Prophet ﷺ for something. Anas describes the sheep the man received by asking us to picture the space between two mountains filled with them. He gives the listener a landscape in place of an exact count."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "What the visitor said",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 165–166 · 337-page PDF p. 123",
+      "paragraphs": [
+        "The man urged his people to embrace Islam. What struck him was the readiness to give so much without fear of poverty. Anas went on to explain that someone might first come hoping for material help and later value faith more than anything offered."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The landscape helps readers imagine the scale of the gift.",
+    "Anas distinguishes the visitor’s words from a wider observation about motives."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Looking across the valley · 461-page PDF pp. 165–166 · 337-page PDF p. 123",
+      "usage": "Basis for the section “Looking across the valley” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "What the visitor said · 461-page PDF pp. 165–166 · 337-page PDF p. 123",
+      "usage": "Basis for the section “What the visitor said” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 165–166 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 123 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "miracles_bags",
+  "title": "Two Bags of Water",
+  "subtitle": "What the travellers gave in return",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_bags",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 226–227 · 337-page PDF p. 168. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "The travellers needed water. The woman they met had already travelled a long way to collect it. The report remembers what each side had to offer.",
+  "sections": [
+    {
+      "heading": "A question on the road",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 226–227 · 337-page PDF p. 168",
+      "paragraphs": [
+        "They found a woman riding a camel between two bags of water. Asked how far her family lived from the water, she described a journey of a day and a night. She also told the Prophet ﷺ that she cared for orphans."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "After everyone drank",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 226–227 · 337-page PDF p. 168",
+      "paragraphs": [
+        "The report describes the bags being taken down and the Prophet ﷺ wiping their openings. Forty thirsty men drank and the travellers filled their containers. Then the Prophet ﷺ asked them to contribute what they had. They gathered food and dates for the woman to take home."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The woman faced a long journey to collect water.",
+    "The account includes what the group gave the woman after drinking."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A question on the road · 461-page PDF pp. 226–227 · 337-page PDF p. 168",
+      "usage": "Basis for the section “A question on the road” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "After everyone drank · 461-page PDF pp. 226–227 · 337-page PDF p. 168",
+      "usage": "Basis for the section “After everyone drank” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 226–227 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 168 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

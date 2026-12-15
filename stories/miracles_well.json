@@ -1,0 +1,75 @@
+{
+  "id": "miracles_well",
+  "title": "The Volunteer at the Gate",
+  "subtitle": "Abū Mūsā spends a day at the well of Arīs",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_well",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 341–342 · 337-page PDF pp. 249–250. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Abū Mūsā hoped to spend the day with the Prophet ﷺ. A series of questions led him from the mosque to a garden and a task he chose for himself.",
+  "sections": [
+    {
+      "heading": "A place by the water",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 341–342 · 337-page PDF pp. 249–250",
+      "paragraphs": [
+        "The companions pointed Abū Mūsā in the right direction. He found the Prophet ﷺ sitting on the edge of the well of Arīs with his legs hanging down. After greeting him, Abū Mūsā went back to the garden gate and decided to be the doorkeeper that day."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Three visitors",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 341–342 · 337-page PDF pp. 249–250",
+      "paragraphs": [
+        "Each time a visitor arrived, Abū Mūsā asked him to wait and sought permission. Abū Bakr sat on the Prophet’s right and ʿUmar on his left. By the time ʿUthmān arrived the space there was full, so he sat opposite. Each received glad news of Paradise."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Mūsā took the initiative to look after the gate.",
+    "He sought permission before admitting each visitor."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A place by the water · 461-page PDF pp. 341–342 · 337-page PDF pp. 249–250",
+      "usage": "Basis for the section “A place by the water” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Three visitors · 461-page PDF pp. 341–342 · 337-page PDF pp. 249–250",
+      "usage": "Basis for the section “Three visitors” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 341–342 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 249–250 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

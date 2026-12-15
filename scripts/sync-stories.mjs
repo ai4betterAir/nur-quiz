@@ -95,6 +95,14 @@ const collections = [
     id: "hearts", title: "Winning Hearts & Souls", page: "hearts.html",
     source: "396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
     first: "hearts_edition", parts: 12, bookends: false, newPrefix: "hearts_"
+  },
+  {
+    id: "miracles", title: "Miracles & Merits of Allah’s Messenger", page: "miracles.html",
+    source: [
+      "436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf"
+    ],
+    first: "miracles_pledge", parts: 12, bookends: false, newPrefix: "miracles_"
   }
 ];
 const byId = new Map(stories.map(s => [s.id, s]));
@@ -103,11 +111,17 @@ const readingBooks = collections.map(({ id, title, page, source, first, parts, b
   const file = "stories/" + id + "-book.json";
   const chapters = readJSON(file);
   const order = chapters.flatMap(chapter => chapter.lessons);
-  const cited = stories.filter(s => sourceFiles.get(s.id).includes(source));
+  // Parallel editions must each match the same reading order.
+  const editions = Array.isArray(source) ? source : [source];
+  for (const edition of editions) {
+    const cited = stories.filter(s => sourceFiles.get(s.id).includes(edition));
+    if (order.length !== cited.length || cited.some(s => !order.includes(s.id))) {
+      throw new Error("Check source coverage for " + edition + " in " + file);
+    }
+  }
   if (chapters.length !== parts || chapters.some(c => !c.title || !c.lessons.length) ||
-      order[0] !== first || new Set(order).size !== order.length ||
-      order.length !== cited.length || cited.some(s => !order.includes(s.id))) {
-    throw new Error("Check sections, source coverage and unique lesson IDs in " + file);
+      order[0] !== first || new Set(order).size !== order.length) {
+    throw new Error("Check sections and unique lesson IDs in " + file);
   }
   const count = order.reduce((sum, key) => sum + byId.get(key).questionCount, 0);
   const stats = (bookends ? (parts - 2) + " chapters" : parts + " sections") +

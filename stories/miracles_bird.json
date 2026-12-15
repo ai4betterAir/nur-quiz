@@ -1,0 +1,75 @@
+{
+  "id": "miracles_bird",
+  "title": "Back to the Tree",
+  "subtitle": "Two chicks on a journey",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_bird",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 259 · 337-page PDF p. 191. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "The travellers could have continued on their way. A small bird drew their attention back to a tree they had passed.",
+  "sections": [
+    {
+      "heading": "Something missing",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 259 · 337-page PDF p. 191",
+      "paragraphs": [
+        "In a report from ʿAbdullāh ibn Masʿūd, travellers came upon two chicks in a tree and took them. The parent bird came close to the ground. The account draws attention to the missing young and the people who had taken them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Putting things right",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 259 · 337-page PDF p. 191",
+      "paragraphs": [
+        "The travellers acknowledged what they had done. The Prophet ﷺ told them to return the chicks. They put the young birds back where they had found them. The account ends with the parent bird no longer coming back to the group."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Taking the chicks separated them from their parent.",
+    "The travellers corrected their own action."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Something missing · 461-page PDF p. 259 · 337-page PDF p. 191",
+      "usage": "Basis for the section “Something missing” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Putting things right · 461-page PDF p. 259 · 337-page PDF p. 191",
+      "usage": "Basis for the section “Putting things right” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 259 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 191 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

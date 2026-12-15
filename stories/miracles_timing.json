@@ -1,0 +1,75 @@
+{
+  "id": "miracles_timing",
+  "title": "Was a Year Promised?",
+  "subtitle": "A question about returning to Makkah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_timing",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 301–302 · 337-page PDF p. 222. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A traveller can be sure of a destination and still be mistaken about the date. Ibn Kathīr draws out that distinction in his discussion of al-Fatḥ.",
+  "sections": [
+    {
+      "heading": "A vision of entry",
+      "certainty": "tradition",
+      "label": "Qur’an 48:27 and commentary · 461-page PDF pp. 301–302 · 337-page PDF p. 222",
+      "paragraphs": [
+        "The book connects al-Fatḥ 48:27 with the events at Ḥudaybiyyah in 6 AH. The vision concerns the Prophet ﷺ and his companions entering the Sacred Mosque in safety. The passage pictures some with their heads shaved and others with their hair shortened."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "The extra assumption",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 301–302 · 337-page PDF p. 222",
+      "paragraphs": [
+        "A questioner remembered the promise of reaching the Kaʿbah and making ṭawāf. Had the Prophet ﷺ said it would happen that very year? The questioner agreed he had not. Ibn Kathīr places the fulfilment at the return for ʿumrah in 7 AH."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The promise concerned a safe entry.",
+    "The date expected by the questioner was an inference."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A vision of entry · 461-page PDF pp. 301–302 · 337-page PDF p. 222",
+      "usage": "Basis for the section “A vision of entry” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The extra assumption · 461-page PDF pp. 301–302 · 337-page PDF p. 222",
+      "usage": "Basis for the section “The extra assumption” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 301–302 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 222 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

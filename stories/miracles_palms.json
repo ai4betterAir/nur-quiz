@@ -1,0 +1,75 @@
+{
+  "id": "miracles_palms",
+  "title": "Which Land Had the Palms?",
+  "subtitle": "A remembered dream about migration",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_palms",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 308 · 337-page PDF p. 226. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Date palms are a memorable clue. Is it enough to name a town? Abū Mūsā’s report lets us follow a first thought and a later recognition.",
+  "sections": [
+    {
+      "heading": "The land in the dream",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 308 · 337-page PDF p. 226",
+      "paragraphs": [
+        "Abū Mūsā related that the Prophet ﷺ described a dream of migrating from Makkah. In the land he was going to, he saw date palms. The report gives a feature of the destination before giving a name."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Two names to keep apart",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 308 · 337-page PDF p. 226",
+      "paragraphs": [
+        "The Prophet ﷺ recalled first thinking of al-Yamāmah. The place turned out to be Yathrib, an earlier name for Madinah. Reading the whole sentence matters. Stopping at the first name would change the destination in the story."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The palms are the remembered feature of the land.",
+    "Al-Yamāmah was the first thought and Yathrib was the destination."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The land in the dream · 461-page PDF p. 308 · 337-page PDF p. 226",
+      "usage": "Basis for the section “The land in the dream” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Two names to keep apart · 461-page PDF p. 308 · 337-page PDF p. 226",
+      "usage": "Basis for the section “Two names to keep apart” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 308 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 226 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "miracles_errand",
+  "title": "A Pause by the Market",
+  "subtitle": "How the Prophet ﷺ reminded Anas",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_errand",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 159 · 337-page PDF p. 118. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Anas remembered saying one thing and intending another. His account of an errand also tells us how someone can give a reminder with kindness.",
+  "sections": [
+    {
+      "heading": "A busy street",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 159 · 337-page PDF p. 118",
+      "paragraphs": [
+        "When the Prophet ﷺ sent Anas on an errand, Anas said he would not go. He later explained that he meant to do what he had been asked. On the way he passed some children playing in the market."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "A familiar voice",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 159 · 337-page PDF p. 118",
+      "paragraphs": [
+        "Anas turned around and saw the Prophet ﷺ laughing. He called him Unays, an affectionate form of his name, and asked whether he had gone where he was sent. Anas replied that he was on his way. The question gave him a chance to get back to his task."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Anas explains what he intended despite his first reply.",
+    "The reminder used a familiar name and a direct question."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A busy street · 461-page PDF p. 159 · 337-page PDF p. 118",
+      "usage": "Basis for the section “A busy street” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A familiar voice · 461-page PDF p. 159 · 337-page PDF p. 118",
+      "usage": "Basis for the section “A familiar voice” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 159 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 118 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

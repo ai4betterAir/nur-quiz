@@ -1,0 +1,75 @@
+{
+  "id": "miracles_daws",
+  "title": "A Light on the Mountain Path",
+  "subtitle": "Ṭufayl’s concern for the people of Daws",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_daws",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 434 · 337-page PDF p. 317. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Ṭufayl hoped his people would listen when he returned home. On a mountain path near their dwellings, he worried about how they might interpret what they saw.",
+  "sections": [
+    {
+      "heading": "A request before leaving",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 434 · 337-page PDF p. 317",
+      "paragraphs": [
+        "Ṭufayl al-Dawsī asked the Prophet ﷺ for a sign that might help his people accept Islam. The Prophet ﷺ prayed for him. On his way back, Ṭufayl saw a light like a lamp shining in front of him near the homes of his people."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "How would it look to others?",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 434 · 337-page PDF p. 317",
+      "paragraphs": [
+        "Ṭufayl feared that people would mistake the light for a punishment. He asked Allah for it to be elsewhere. The report says its position changed. Ibn Kathīr connects this story with the Prophet’s prayer asking Allah to guide Daws and bring them to him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ṭufayl thought about the people who would receive his message.",
+    "The prayer mentioned in the account asks for guidance for Daws."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A request before leaving · 461-page PDF p. 434 · 337-page PDF p. 317",
+      "usage": "Basis for the section “A request before leaving” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "How would it look to others? · 461-page PDF p. 434 · 337-page PDF p. 317",
+      "usage": "Basis for the section “How would it look to others?” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 434 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 317 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

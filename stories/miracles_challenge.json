@@ -1,0 +1,75 @@
+{
+  "id": "miracles_challenge",
+  "title": "The Challenge in the Opening Pages",
+  "subtitle": "How Ibn Kathīr introduces the Qur’an as a sign",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_challenge",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 197 · 337-page PDF pp. 146–147. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "At the start of his discussion of signs, Ibn Kathīr asks readers to consider a text they can hear and read. He begins with the Qur’an itself.",
+  "sections": [
+    {
+      "heading": "Who is addressed?",
+      "certainty": "commentary",
+      "label": "Qur’an 17:88 and commentary · 461-page PDF p. 197 · 337-page PDF pp. 146–147",
+      "paragraphs": [
+        "Ibn Kathīr draws attention to the way the Qur’an is composed. He cites al-Isrāʾ 17:88, which speaks of human beings and jinn joining forces. Even with one another’s help, the verse says, they could not produce its like."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "From the whole to a part",
+      "certainty": "commentary",
+      "label": "Ibn Kathīr’s discussion · 461-page PDF p. 197 · 337-page PDF pp. 146–147",
+      "paragraphs": [
+        "In his explanation the author then discusses a challenge involving ten sūrahs and another involving a single sūrah. He places these lengths side by side to explain why he regards the Qur’an as the foremost sign. This is a summary of the author’s argument across passages."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Isrāʾ 17:88 considers even a joint effort.",
+    "Ibn Kathīr discusses different lengths when explaining the challenge."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Who is addressed? · 461-page PDF p. 197 · 337-page PDF pp. 146–147",
+      "usage": "Basis for the section “Who is addressed?” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "From the whole to a part · 461-page PDF p. 197 · 337-page PDF pp. 146–147",
+      "usage": "Basis for the section “From the whole to a part” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 197 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 146–147 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

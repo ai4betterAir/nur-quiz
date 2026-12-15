@@ -1,0 +1,75 @@
+{
+  "id": "miracles_moon",
+  "title": "What Stayed in the Sky?",
+  "subtitle": "How Ibn Kathīr checks a storyteller’s extra detail",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_moon",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 214–215 · 337-page PDF pp. 159–160. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Sometimes a familiar story grows in the telling. Ibn Kathīr pauses over one extra detail when discussing the opening of Sūrah al-Qamar.",
+  "sections": [
+    {
+      "heading": "A request in Makkah",
+      "certainty": "tradition",
+      "label": "Report and Qur’an 54:1–5 · 461-page PDF pp. 214–215 · 337-page PDF pp. 159–160",
+      "paragraphs": [
+        "In the account from Anas, the people of Makkah asked the Prophet ﷺ for a sign. Ibn Kathīr connects the account of the moon with the opening verses of al-Qamar. He brings together reports from a number of companions."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Keeping the accounts distinct",
+      "certainty": "commentary",
+      "label": "Ibn Kathīr’s discussion · 461-page PDF pp. 214–215 · 337-page PDF pp. 159–160",
+      "paragraphs": [
+        "Ibn Kathīr describes the mountain of Ḥirāʾ between the two visible parts of the moon. Both remained in the sky. He rejects a storyteller’s addition about the moon passing through clothing. In his account, people also asked arriving travellers what they had seen."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ibn Kathīr connects a report from Anas with al-Qamar.",
+    "He explicitly rejects an added detail about clothing."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A request in Makkah · 461-page PDF pp. 214–215 · 337-page PDF pp. 159–160",
+      "usage": "Basis for the section “A request in Makkah” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Keeping the accounts distinct · 461-page PDF pp. 214–215 · 337-page PDF pp. 159–160",
+      "usage": "Basis for the section “Keeping the accounts distinct” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 214–215 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 159–160 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "miracles_visit",
+  "title": "Why Umm Ayman Wept",
+  "subtitle": "A visit remembered by Anas",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_visit",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 46 · 337-page PDF pp. 36–37. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Two friends came to offer comfort. By the end of their visit, all three were in tears.",
+  "sections": [
+    {
+      "heading": "A familiar home",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 46 · 337-page PDF pp. 36–37",
+      "paragraphs": [
+        "Anas remembered accompanying the Prophet ﷺ on a visit to Umm Ayman. He recalled how she could make the Prophet ﷺ laugh. After the Prophet’s death, Abū Bakr invited ʿUmar to go with him to see her."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "Listening to her answer",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 46 · 337-page PDF pp. 36–37",
+      "paragraphs": [
+        "When Umm Ayman wept, her visitors reminded her of the goodness awaiting the Prophet ﷺ with Allah. She already understood that. What grieved her was that revelation from heaven to the Prophet ﷺ had come to an end. Hearing her explanation, both visitors wept with her."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Umm Ayman explained her grief in her own words.",
+    "Her visitors shared her sadness once they understood it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A familiar home · 461-page PDF p. 46 · 337-page PDF pp. 36–37",
+      "usage": "Basis for the section “A familiar home” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Listening to her answer · 461-page PDF p. 46 · 337-page PDF pp. 36–37",
+      "usage": "Basis for the section “Listening to her answer” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 46 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF pp. 36–37 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

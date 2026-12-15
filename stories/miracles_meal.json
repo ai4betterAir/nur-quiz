@@ -1,0 +1,75 @@
+{
+  "id": "miracles_meal",
+  "title": "Two Accounts of Food",
+  "subtitle": "Reading the closing comparison with care",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_meal",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 458–459 · 337-page PDF p. 335. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Near the end of the book, Ibn Kathīr brings together passages about food. One comes from the Qur’an. The other recalls what companions of the Prophet Muḥammad ﷺ reported hearing.",
+  "sections": [
+    {
+      "heading": "A prayer for provision",
+      "certainty": "quran",
+      "label": "Qur’an 5:112–115 · 461-page PDF pp. 458–459 · 337-page PDF p. 335",
+      "paragraphs": [
+        "In al-Māʾidah 5:112–115, ʿĪsā responds to his disciples by calling them to be mindful of Allah. When he prays for provision, he includes both the first and the last of his people. His prayer recognises Allah as the best provider."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "What the companions heard",
+      "certainty": "commentary",
+      "label": "Ibn Kathīr’s comparison · 461-page PDF pp. 458–459 · 337-page PDF p. 335",
+      "paragraphs": [
+        "Ibn Kathīr turns to reports about meals in the company of the Prophet Muḥammad ﷺ. He mentions companions hearing food glorify Allah. He also recalls occasions when a small quantity fed a great many people. The shared theme of provision links the accounts, while their speakers and settings remain distinct."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The prayer of ʿĪsā appears in a Qur’anic passage.",
+    "Ibn Kathīr then draws a comparison with accounts from the companions."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "A prayer for provision · 461-page PDF pp. 458–459 · 337-page PDF p. 335",
+      "usage": "Basis for the section “A prayer for provision” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "What the companions heard · 461-page PDF pp. 458–459 · 337-page PDF p. 335",
+      "usage": "Basis for the section “What the companions heard” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 458–459 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 335 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

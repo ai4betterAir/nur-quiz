@@ -2,7 +2,7 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **1,684 questions**, including 1,498 linked to 271 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. The next two each added 180. That makes 1,227 additions in 239 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,814 active questions across the site.
+Islamic Studies now has **1,864 questions**, including 1,678 linked to 307 stories and 186 standalone questions. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. The next three each added 180. That makes 1,407 additions in 275 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 1,994 active questions across the site.
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -16,6 +16,8 @@ Islamic Studies now has **1,684 questions**, including 1,498 linked to 271 stori
 
 [Read the new Winning Hearts & Souls lessons](https://ai4betterair.github.io/nur-quiz/hearts.html?view=new#contents) · [Review the 38 lessons and source pages](hearts-plan.md)
 
+[Read the new Miracles & Merits lessons](https://ai4betterair.github.io/nur-quiz/miracles.html?view=new#contents) · [Compare the pages in both editions](miracles-plan.md)
+
 ## Coverage by book
 
 The archive has 11 Islamic PDFs covering 10 works. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
@@ -27,28 +29,28 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | The Life of the Prophet Muḥammad, volume II | 38 | 189 | Two earlier quizzes and 36 new readings from Abyssinia to the close of 2 AH. Further selections could cover the poems and individual biographies. [Source inventory](seerah-plan.md). |
 | Discourses on Islamic Way of Life, volume I | 3 | 12 | The limits of reason, Rajab and the remaining discussions of conduct and worship. Separate the author’s views from direct citations. |
 | Winning Hearts & Souls | 38 | 189 | Two earlier lessons and 36 new readings from the preface and letters to the closing accounts. Further selections could cover other visiting groups and parallel pilgrimage reports. [Source inventory](hearts-plan.md). |
-| Miracles & Merits of Allah’s Messenger (both editions) | 2 | 9 | Family and companion reports, other signs and accounts of generosity. Cross-check the two editions before selecting further accounts. |
+| Miracles & Merits of Allah’s Messenger (both editions) | 38 | 189 | Two earlier quizzes and 36 new readings on family, companions, character and signs. Further selections could include more biographies of scribes and parallel accounts of shared meals. [Compare both editions](miracles-plan.md). |
 | The Wisdom of Hakim Luqman | 25 | 148 | The book page also includes a five-question lesson credited to *Life and Times*, giving 26 lessons and 153 questions in reading order. [Review 23 held entries](luqman-plan.md). |
 | The Sublime Beauty of the Prophet | 34 | 168 | Includes two earlier quizzes with eight questions. Selected accounts cover 53 of 56 chapters plus the introductory biography and two appendices. Chapters 14–16 are excluded. [Review the source list](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 1 | 4 | Regional geography, historical cities and timelines. Check the scanned map labels and dates against the accompanying text. |
 | The Stories of the Prophets | 25 | 146 | All 15 story chapters and all nine closing questions are represented. Selected reflections are adapted for learners. Remaining work includes subject review and optional expansion of individual observations. |
-| **Total** | **239** | **1,227** | |
+| **Total** | **275** | **1,407** | |
 
-The two *Miracles & Merits* files have different page layouts. The two units cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. Selected Atlas pages were checked. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
+The two *Miracles & Merits* files have different page layouts. All 38 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. Selected Atlas pages were checked. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
 ## Coverage by topic
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
 | Qur’an | 13 | 113 | 126 |
-| Hadith | 5 | 119 | 124 |
+| Hadith | 5 | 299 | 304 |
 | Seerah | 28 | 418 | 446 |
 | Fiqh (Islamic Rulings) | 5 | 4 | 9 |
 | Islamic History | 21 | 28 | 49 |
 | Prophets in Islam | 375 | 291 | 666 |
 | Worship (Ibadah) | 5 | 52 | 57 |
 | Islamic Manners and Character | 5 | 202 | 207 |
-| **Islamic Studies** | **457** | **1,227** | **1,684** |
+| **Islamic Studies** | **457** | **1,407** | **1,864** |
 
 ## Review still needed
 
@@ -2965,3 +2967,435 @@ Ibn Kathīr, Winning Hearts & Souls · PDF pp. 393–394 (394-page edition)
 3. Who was addressing the people when Abū Bakr reached the mosque after the Prophet’s passing?
 4. What reminder did Abū Bakr draw from Āl ʿImrān 3:144 in his address?
 5. How did Abū Bakr’s words in the mosque differ in purpose from his farewell in the room?
+
+### 240. [Two Gatherings and a Pledge](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_pledge)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 29 · 337-page PDF p. 24
+
+[Answers and explanations](../quiz/miracles_pledge_quiz.json)
+
+1. Who addressed the gathering while Abū Bakr was silent in Anas’s account?
+2. What connection did ʿUmar emphasise when he spoke about Abū Bakr?
+3. Where had a group already pledged support to Abū Bakr?
+4. What does bayʿah mean in the account of Abū Bakr’s appointment?
+5. Why does Anas mention both a meeting place and a pulpit in his account of the pledge?
+
+### 241. [The Cloak That Was Set Aside](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_cloth)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 38–39 · 337-page PDF p. 31
+
+[Answers and explanations](../quiz/miracles_cloth_quiz.json)
+
+1. How many white cloths did ʿĀʾishah mention in her description of the Prophet’s shroud?
+2. Which fabric did ʿĀʾishah identify in her account of the shroud?
+3. What did ʿAbdullāh ibn Abī Bakr first plan to do with the unused cloak?
+4. What became of the money when ʿAbdullāh sold the cloak?
+5. Which detail would correct a claim that the purchased cloak formed part of the shroud?
+
+### 242. [Why Umm Ayman Wept](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_visit)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 46 · 337-page PDF pp. 36–37
+
+[Answers and explanations](../quiz/miracles_visit_quiz.json)
+
+1. Whom did Abū Bakr invite ʿUmar to visit after the Prophet’s passing?
+2. What cheerful memory did Anas share about Umm Ayman?
+3. What loss did Umm Ayman say was making her weep?
+4. How did Abū Bakr and ʿUmar respond to Umm Ayman’s explanation?
+5. A friend is grieving. Which action follows the example of the visitors to Umm Ayman?
+
+### 243. [A Visit to Little Ibrāhīm](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_son)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 77 · 337-page PDF p. 59
+
+[Answers and explanations](../quiz/miracles_son_quiz.json)
+
+1. Which child did the Prophet ﷺ visit in al-ʿAwālī?
+2. Why was little Ibrāhīm staying in the upper districts of Madinah?
+3. What work did the husband of Ibrāhīm’s nurse do?
+4. How did the Prophet ﷺ greet his son in the house Anas described?
+5. Which part of the visit best illustrates the quality Anas wanted to describe?
+
+### 244. [The Man Called a Ship](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_ship)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 83–84 · 337-page PDF p. 64
+
+[Answers and explanations](../quiz/miracles_ship_quiz.json)
+
+1. What did Saʿīd want Safīnah to explain about his name?
+2. How long did Saʿīd say he stayed asking Safīnah about reports?
+3. What did Safīnah spread out to gather the travellers’ provisions?
+4. What does the Arabic word safīnah mean in this story?
+5. Why would it be misleading to say Safīnah earned his name by sailing?
+
+### 245. [Heavier Than a Mountain](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_knowledge)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 96–97 · 337-page PDF p. 73
+
+[Answers and explanations](../quiz/miracles_knowledge_quiz.json)
+
+1. What did Ibn Masʿūd prepare when the Prophet ﷺ wanted to ride?
+2. Which field of learning does Ibn Kathīr highlight in his account of Ibn Masʿūd?
+3. Which mountain did the Prophet ﷺ mention when people noticed Ibn Masʿūd’s thin legs?
+4. What did ʿUmar’s image of a full vessel convey about Ibn Masʿūd?
+5. A pupil is overlooked because of their appearance. Which response fits the account of Ibn Masʿūd?
+
+### 246. [Fifteen Days of Study](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_letters)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 105 · 337-page PDF p. 79
+
+[Answers and explanations](../quiz/miracles_letters_quiz.json)
+
+1. How old was Zayd ibn Thābit when the Prophet ﷺ arrived in Madinah?
+2. Which strengths does Ibn Kathīr highlight in his portrait of Zayd the scribe?
+3. Why was Zayd asked to learn the language of the Jewish community’s correspondence?
+4. How long did Zayd report studying for the task of reading the correspondence?
+5. Which claim goes beyond the report about Zayd’s fifteen days of study?
+
+### 247. [A Crack in a Wooden Cup](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_cup)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 119–120 · 337-page PDF p. 90
+
+[Answers and explanations](../quiz/miracles_cup_quiz.json)
+
+1. What was the Prophet’s wide cup in Anas’s keeping made of?
+2. Which metal held the split together in ʿĀṣim al-Aḥwal’s description of the cup?
+3. Which part of the cup did Ibn Sīrīn describe as iron?
+4. Why did Anas leave the ring as it was?
+5. A museum label says Anas fitted a gold ring to the cup. What correction does the report suggest?
+
+### 248. [A Morning Greeting](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_cheeks)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 137 · 337-page PDF p. 102
+
+[Answers and explanations](../quiz/miracles_cheeks_quiz.json)
+
+1. Which prayer had Jābir ibn Samurah just prayed before the children came to greet the Prophet ﷺ?
+2. Who came to meet the Prophet ﷺ as he went towards his family in Jābir’s memory?
+3. How did the Prophet ﷺ greet the children in Jābir ibn Samurah’s account?
+4. What did Jābir notice besides the fragrance of the Prophet’s hand?
+5. Why did Jābir mention a perfume bottle when describing the children’s greeting?
+
+### 249. [A Pause by the Market](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_errand)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 159 · 337-page PDF p. 118
+
+[Answers and explanations](../quiz/miracles_errand_quiz.json)
+
+1. What were the children doing when Anas passed through the market on an errand?
+2. What did Anas say he really intended when he first declined the errand?
+3. What affectionate form of Anas’s name did the Prophet ﷺ use during the errand?
+4. How did Anas respond when reminded of his errand?
+5. A pupil gets distracted while collecting books. Which reminder best fits the example of the errand?
+
+### 250. [A Flock Between Two Mountains](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_sheep)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 165–166 · 337-page PDF p. 123
+
+[Answers and explanations](../quiz/miracles_sheep_quiz.json)
+
+1. What did the visitor receive in Anas’s account of the gift between two mountains?
+2. How did Anas convey the size of the flock the man received?
+3. What impressed the visitor about the way the Prophet ﷺ gave the sheep?
+4. What did the recipient of the flock encourage his people to do?
+5. What change of motive does Anas describe after recounting the gift of sheep?
+
+### 251. [Before It Was Time to Pray](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_home)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 169–170 · 337-page PDF p. 126
+
+[Answers and explanations](../quiz/miracles_home_quiz.json)
+
+1. Who answered al-Aswad’s question about the Prophet’s time with his family?
+2. What brought the period of household help to a close in al-Aswad’s report?
+3. Which pair of tasks illustrates the Prophet’s work at home in ʿĀʾishah’s account?
+4. What did ʿĀʾishah emphasise in her reply to ʿAmrah about family life?
+5. Which observation best combines the reports about service at home?
+
+### 252. [A Short Rest in the Shade](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_traveller)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 177 · 337-page PDF p. 131
+
+[Answers and explanations](../quiz/miracles_traveller_quiz.json)
+
+1. What left a mark on the Prophet’s skin in Ibn Masʿūd’s account of the traveller comparison?
+2. What did Ibn Masʿūd ask permission to do after noticing the mark?
+3. In the comparison shared with Ibn Masʿūd, where does the traveller pause?
+4. Which action completes the comparison of worldly life to a rest in the shade?
+5. What makes the journey an apt comparison for the Prophet’s view of worldly life?
+
+### 253. [One Verse Until Morning](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_verse)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 187 · 337-page PDF p. 139
+
+[Answers and explanations](../quiz/miracles_verse_quiz.json)
+
+1. Who described a night spent reciting the verse identified as al-Māʾidah 5:118?
+2. How long did Abū Dharr say the Prophet ﷺ remained with this verse?
+3. Which two possibilities are mentioned together in the verse Abū Dharr heard?
+4. Which two attributes close al-Māʾidah 5:118?
+5. Which note keeps the account of the prayer separate from the wording of 5:118?
+
+### 254. [The Date That Kept Him Awake](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_date)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 189 · 337-page PDF p. 141
+
+[Answers and explanations](../quiz/miracles_date_quiz.json)
+
+1. What did the Prophet ﷺ find beside him in the account of a restless night?
+2. Who noticed that the Prophet ﷺ had been awake that night in the account of the date?
+3. What made the origin of the date a concern?
+4. Which statement most accurately describes the source of the date he ate?
+5. Two identical boxes contain donated and personal snacks. What would apply the lesson of the single date?
+
+### 255. [The Challenge in the Opening Pages](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_challenge)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 197 · 337-page PDF pp. 146–147
+
+[Answers and explanations](../quiz/miracles_challenge_quiz.json)
+
+1. What does Ibn Kathīr discuss first in his chapter on signs of prophethood?
+2. Which two groups does al-Isrāʾ 17:88 mention working together?
+3. Which number of sūrahs does Ibn Kathīr discuss before the challenge involving just one?
+4. What changes across the examples in Ibn Kathīr’s discussion of the Qur’anic challenge?
+5. Why would it be inaccurate to attribute all three lengths in the author’s discussion to 17:88 alone?
+
+### 256. [What Stayed in the Sky?](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_moon)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 214–215 · 337-page PDF pp. 159–160
+
+[Answers and explanations](../quiz/miracles_moon_quiz.json)
+
+1. Who asked for a sign in the account from Anas discussed with Sūrah al-Qamar?
+2. Which sūrah’s opening does Ibn Kathīr discuss alongside this request for a sign in Makkah?
+3. What landmark did Ibn Kathīr describe between the two visible parts of the moon?
+4. Whom did people question to compare observations in the account of the moon?
+5. Why does Ibn Kathīr mention an unusual claim about clothing in his discussion of the moon?
+
+### 257. [Two Bags of Water](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_bags)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 226–227 · 337-page PDF p. 168
+
+[Answers and explanations](../quiz/miracles_bags_quiz.json)
+
+1. How many bags of water did the woman on the camel have with her?
+2. How far from the water did the woman say her family lived?
+3. How many thirsty men does the report about the woman’s two water bags mention?
+4. What did the travellers gather for the woman after they drank?
+5. Which sequence matches the account of the two water bags?
+
+### 258. [A Stream as Thin as a Strap](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_spring)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 229–230 · 337-page PDF p. 170
+
+[Answers and explanations](../quiz/miracles_spring_quiz.json)
+
+1. What everyday object did Muʿādh use to describe the trickle at Tabūk?
+2. What were the travellers asked to do before using the spring at Tabūk?
+3. How was the first water gathered from the spring in Muʿādh’s report?
+4. What did Muʿādh report after the water was returned to the spring?
+5. Which detail at Tabūk was a future possibility mentioned to Muʿādh?
+
+### 259. [Ten Guests at a Time](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_bread)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 236–237 · 337-page PDF p. 175
+
+[Answers and explanations](../quiz/miracles_bread_quiz.json)
+
+1. What did Umm Sulaym send with Anas to the mosque?
+2. Why did Abū Ṭalḥah ask about food after hearing the Prophet ﷺ speak?
+3. How many guests were invited in at a time for Umm Sulaym’s meal?
+4. What happened to the bread before the groups began eating?
+5. Which record of the meal preserves the uncertainty in Anas’s account?
+
+### 260. [A Harvest and a Debt](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_debt)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 241 · 337-page PDF p. 178
+
+[Answers and explanations](../quiz/miracles_debt_quiz.json)
+
+1. Whose outstanding debt worried Jābir in the account of the harvest?
+2. What resource did Jābir have available to meet the debt?
+3. What did the Prophet ﷺ do beside more than one collection of Jābir’s dates?
+4. What did the creditors receive in Jābir’s account?
+5. Why did the dates left over surprise Jābir?
+
+### 261. [Three Steps and a Sound](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_trunk)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 246–247 · 337-page PDF p. 182
+
+[Answers and explanations](../quiz/miracles_trunk_quiz.json)
+
+1. What did the Prophet ﷺ lean on before the new pulpit was built?
+2. Why did a companion suggest a raised pulpit for Fridays?
+3. How did the Prophet ﷺ respond to the sound from the trunk?
+4. Who later kept the trunk from the mosque in this account?
+5. Which detail describes the new pulpit rather than the support it replaced?
+
+### 262. [Back to the Tree](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_bird)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 259 · 337-page PDF p. 191
+
+[Answers and explanations](../quiz/miracles_bird_quiz.json)
+
+1. How many young birds did the travellers take in Ibn Masʿūd’s account?
+2. Where did the travellers find the chicks?
+3. What did the travellers do when the missing chicks were noticed?
+4. What action did the Prophet ﷺ ask the travellers to take for the chicks?
+5. What makes the ending of the account about the chicks an example of taking responsibility?
+
+### 263. [The Camel That Came Back](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_camel)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 268–269 · 337-page PDF p. 198
+
+[Answers and explanations](../quiz/miracles_camel_quiz.json)
+
+1. What problem did Jābir’s camel have early in this journey?
+2. In one version, what difficulty did Jābir have after the Prophet ﷺ prayed for him?
+3. Where did Jābir bring the camel to complete the sale?
+4. What did Jābir receive at the end of the sale?
+5. Which detail should a reader leave open when comparing the versions of Jābir’s camel sale?
+
+### 264. [Before Wābiṣah Asked](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_conscience)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 297–298 · 337-page PDF p. 219
+
+[Answers and explanations](../quiz/miracles_conscience_quiz.json)
+
+1. Why was it difficult for Wābiṣah to approach the Prophet ﷺ?
+2. What did Wābiṣah choose when offered two ways to begin the conversation?
+3. What subject had brought Wābiṣah to the gathering?
+4. What can persist even when others approve an action in Wābiṣah’s report?
+5. A pupil feels uneasy after friends approve taking credit for a team project. Which response fits Wābiṣah’s account?
+
+### 265. [Was a Year Promised?](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_timing)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 301–302 · 337-page PDF p. 222
+
+[Answers and explanations](../quiz/miracles_timing_quiz.json)
+
+1. Which place does the vision discussed in al-Fatḥ 48:27 concern?
+2. What condition of the travellers does the vision in al-Fatḥ 48:27 emphasise?
+3. Which act around the Kaʿbah did the questioner remember being promised?
+4. When does Ibn Kathīr place the fulfilment of the promise associated with Ḥudaybiyyah?
+5. What did the Prophet’s question about the year help the listener reconsider?
+
+### 266. [Which Land Had the Palms?](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_palms)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 308 · 337-page PDF p. 226
+
+[Answers and explanations](../quiz/miracles_palms_quiz.json)
+
+1. Which trees marked the destination in the migration dream reported by Abū Mūsā?
+2. From which city did the journey in Abū Mūsā’s account of the dream begin?
+3. Which place first came to mind in the account of the dream about date palms?
+4. What name does the report use for the actual destination before explaining that it was Madinah?
+5. Why would a map of the migration dream go wrong if it stopped at the first place suggested by the palms?
+
+### 267. [The Road from al-Ḥīrah](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_road)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 312–313 · 337-page PDF pp. 229–230
+
+[Answers and explanations](../quiz/miracles_road_quiz.json)
+
+1. What did ʿAdī say when first asked whether he had seen al-Ḥīrah?
+2. Why did the journey from al-Ḥīrah seem surprising to ʿAdī?
+3. What difficulty did the person with gold and silver face in the account told to ʿAdī?
+4. What did ʿAdī later say he had witnessed about the traveller from al-Ḥīrah?
+5. How should a reader distinguish the two time frames in ʿAdī’s account?
+
+### 268. [The Volunteer at the Gate](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_well)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 341–342 · 337-page PDF pp. 249–250
+
+[Answers and explanations](../quiz/miracles_well_quiz.json)
+
+1. Where did Abū Mūsā find the Prophet ﷺ after asking at the mosque?
+2. What task did Abū Mūsā choose for himself in the garden?
+3. What did Abū Mūsā do before letting visitors into the garden at Arīs?
+4. Why did ʿUthmān sit opposite the others at the well?
+5. Which seating plan matches Abū Mūsā’s description at the well of Arīs?
+
+### 269. [A Grandson and a Promise of Peace](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_peace)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 358–359 · 337-page PDF pp. 262–263
+
+[Answers and explanations](../quiz/miracles_peace_quiz.json)
+
+1. Which grandson stood beside the Prophet ﷺ in Abū Bakrah’s account of peacemaking?
+2. What role did the Prophet ﷺ foresee for al-Ḥasan in this report?
+3. Who sent two representatives to discuss peace with al-Ḥasan?
+4. What did al-Ḥasan want the representatives to clarify?
+5. Which event does the book connect to the earlier words about al-Ḥasan on the pulpit?
+
+### 270. [The Handhold in the Garden](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_garden)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 363–364 · 337-page PDF p. 266
+
+[Answers and explanations](../quiz/miracles_garden_quiz.json)
+
+1. Where did Qays first notice the man who told him about a green garden?
+2. What stood in the middle of ʿAbdullāh ibn Salām’s dream garden?
+3. What helped ʿAbdullāh begin the climb in his dream?
+4. What did the firm grip at the top represent in the interpretation of ʿAbdullāh’s dream?
+5. Which pairing separates an image in the dream from its later explanation?
+
+### 271. [A Hundred Years from Which Night?](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_century)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 388 · 337-page PDF pp. 283–284
+
+[Answers and explanations](../quiz/miracles_century_quiz.json)
+
+1. Which prayer had just ended in Ibn ʿUmar’s report about a hundred years?
+2. When did the hundred years in Ibn ʿUmar’s account begin?
+3. When did Jābir remember hearing the statement about a generation’s lifespan?
+4. Who knows the time of the Last Hour according to the reply Jābir recalled?
+5. Why does the figure of a hundred years in these reports give no date for the Last Hour?
+
+### 272. [A Measure of Dates to Share](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_suffah)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 401–402 · 337-page PDF pp. 293–294
+
+[Answers and explanations](../quiz/miracles_suffah_quiz.json)
+
+1. What food did Ṭalḥah share each day with another resident at al-Ṣuffah?
+2. What problem besides food did the resident at al-Ṣuffah mention?
+3. Which foods did the Prophet ﷺ say he would have offered the residents if available?
+4. Who supported Ṭalḥah and his companions when they turned to them in Madinah?
+5. Which detail belongs to the future described to the people of al-Ṣuffah?
+
+### 273. [A Light on the Mountain Path](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_daws)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 434 · 337-page PDF p. 317
+
+[Answers and explanations](../quiz/miracles_daws_quiz.json)
+
+1. Which people did Ṭufayl hope to help when he returned home?
+2. Where did Ṭufayl notice the lamp-like light in the account of his return?
+3. What misunderstanding worried Ṭufayl when the light appeared?
+4. What did the Prophet ﷺ ask Allah to grant Daws in the prayer Ibn Kathīr recalls?
+5. Which lesson about communication fits Ṭufayl’s concern on the mountain path?
+
+### 274. [When the Paths Separated](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_lamps)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 434–435 · 337-page PDF pp. 317–318
+
+[Answers and explanations](../quiz/miracles_lamps_quiz.json)
+
+1. Where had ʿAbbād and Usayd been just before their night walk in Anas’s report?
+2. What gave light to the companions as they first walked together?
+3. When did each companion’s staff give light according to Anas?
+4. Which detail does Anas leave unspecified in the story of the two walking sticks?
+5. Which pair of drawings would follow the sequence of the night walk?
+
+### 275. [Two Accounts of Food](https://ai4betterair.github.io/nur-quiz/story.html?id=miracles_meal)
+
+Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 458–459 · 337-page PDF p. 335
+
+[Answers and explanations](../quiz/miracles_meal_quiz.json)
+
+1. What did ʿĪsā first urge his disciples to do in the passage about a meal in al-Māʾidah?
+2. Whom does ʿĪsā include in the phrase about generations in his prayer in al-Māʾidah?
+3. In Ibn Kathīr’s closing comparison, what did companions report hearing during a meal?
+4. What repeated feature of meals does Ibn Kathīr recall beside the account of glorification?
+5. How should a reader label the two parts of Ibn Kathīr’s comparison of meals?

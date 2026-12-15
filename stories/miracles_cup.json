@@ -1,0 +1,75 @@
+{
+  "id": "miracles_cup",
+  "title": "A Crack in a Wooden Cup",
+  "subtitle": "What two observers remembered about a repair",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_cup",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF pp. 119–120 · 337-page PDF p. 90. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "A cup in Anas’s keeping had a crack and a story. Two accounts on neighbouring lines mention different metals. Which detail belongs to which account?",
+  "sections": [
+    {
+      "heading": "The cup with Anas",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 119–120 · 337-page PDF p. 90",
+      "paragraphs": [
+        "ʿĀṣim al-Aḥwal saw the Prophet’s wide wooden cup with Anas ibn Mālik. He described a split held together with silver. Anas remembered using the cup to serve the Prophet ﷺ."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "An idea left aside",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF pp. 119–120 · 337-page PDF p. 90",
+      "paragraphs": [
+        "Ibn Sīrīn mentioned an iron ring in the cup. Anas considered putting in a ring of gold or silver. Abū Ṭalḥah advised him to leave what the Prophet ﷺ had done unchanged. Anas followed that advice. A proposed change is different from a repair someone actually saw."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿĀṣim describes a silver fastening.",
+    "Ibn Sīrīn tells us why a proposed replacement was left aside."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "The cup with Anas · 461-page PDF pp. 119–120 · 337-page PDF p. 90",
+      "usage": "Basis for the section “The cup with Anas” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "An idea left aside · 461-page PDF pp. 119–120 · 337-page PDF p. 90",
+      "usage": "Basis for the section “An idea left aside” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF pp. 119–120 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 90 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

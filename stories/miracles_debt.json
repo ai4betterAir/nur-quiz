@@ -1,0 +1,75 @@
+{
+  "id": "miracles_debt",
+  "title": "A Harvest and a Debt",
+  "subtitle": "Jābir seeks help for his father’s obligations",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_debt",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 241 · 337-page PDF p. 178. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Jābir looked at the dates his family could harvest and thought of the people still waiting to be paid. He feared the harvest would fall short.",
+  "sections": [
+    {
+      "heading": "What the family owed",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 241 · 337-page PDF p. 178",
+      "paragraphs": [
+        "Jābir’s father had passed away owing a substantial debt. The date harvest was the resource Jābir could offer. He explained the difficulty to the Prophet ﷺ, who went with him to help him face the creditors, the people to whom the money was owed."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "After the payments",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 241 · 337-page PDF p. 178",
+      "paragraphs": [
+        "Jābir recalled the Prophet ﷺ walking around one collection of dates and praying, then doing the same around another. The creditors received what they were owed. To Jābir’s surprise, a similar amount of dates remained with the family."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Jābir asked for support when the harvest seemed insufficient.",
+    "The account distinguishes payment in full from the dates left over."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "What the family owed · 461-page PDF p. 241 · 337-page PDF p. 178",
+      "usage": "Basis for the section “What the family owed” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "After the payments · 461-page PDF p. 241 · 337-page PDF p. 178",
+      "usage": "Basis for the section “After the payments” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 241 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 178 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}

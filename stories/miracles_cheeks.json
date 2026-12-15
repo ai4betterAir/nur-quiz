@@ -1,0 +1,75 @@
+{
+  "id": "miracles_cheeks",
+  "title": "A Morning Greeting",
+  "subtitle": "Jābir ibn Samurah remembers a touch and a scent",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "miracles_cheeks",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger · 461-page PDF p. 137 · 337-page PDF p. 102. This reading paraphrases the selected account for study. Independent review is pending.",
+  "summary": "Jābir ibn Samurah could describe a greeting using two senses. The memory began at the morning prayer.",
+  "sections": [
+    {
+      "heading": "Leaving together",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 137 · 337-page PDF p. 102",
+      "paragraphs": [
+        "Jābir said he prayed Fajr with the Prophet ﷺ. As the Prophet ﷺ went towards his family, Jābir left with him. A group of children came to meet them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book",
+        "book2"
+      ]
+    },
+    {
+      "heading": "One child at a time",
+      "certainty": "tradition",
+      "label": "Reported account · 461-page PDF p. 137 · 337-page PDF p. 102",
+      "paragraphs": [
+        "The Prophet ﷺ gently stroked the children’s cheeks in turn. Jābir noticed the cool touch of his hand and a lovely scent. To explain the fragrance, Jābir compared it to a hand just taken from a bottle of perfume. He did not say he saw a bottle there."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book",
+        "book2"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Jābir places the greeting after Fajr.",
+    "He uses a comparison to help listeners imagine a scent."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "Leaving together · 461-page PDF p. 137 · 337-page PDF p. 102",
+      "usage": "Basis for the section “Leaving together” and its questions."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "locator": "One child at a time · 461-page PDF p. 137 · 337-page PDF p. 102",
+      "usage": "Basis for the section “One child at a time” and its questions."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger (A5)",
+      "file": "nur_quizbooks/436474377-Miracles-and-Merits-of-Allah-s-Messenger-PBUH-A5.pdf",
+      "locator": "PDF p. 137 (461-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    },
+    {
+      "id": "book2",
+      "kind": "local",
+      "title": "Ibn Kathīr, Miracles & Merits of Allah’s Messenger",
+      "file": "nur_quizbooks/488642615-Miracles-Merits-Of-Allah-s-Messenger-Ibn-Katheer-pdf.pdf",
+      "locator": "PDF p. 102 (337-page edition)",
+      "usage": "Parallel passage checked in the second PDF of the same work."
+    }
+  ]
+}
