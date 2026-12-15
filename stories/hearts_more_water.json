@@ -1,0 +1,66 @@
+{
+  "id": "hearts_more_water",
+  "title": "A Task Worth Protecting",
+  "subtitle": "Two ways of helping the people who served pilgrims",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_water",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 283, 352. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "Sometimes helping with a job means picking up a bucket. Sometimes it means making sure the people who do the work can carry on.",
+  "sections": [
+    {
+      "heading": "At the well",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 283",
+      "paragraphs": [
+        "Jābir describes the Prophet ﷺ coming to Banū ʿAbd al-Muṭṭalib as they drew water at Zamzam. He told them he would gladly have drawn water alongside them. He was concerned that if he joined in, others might take over and the family would lose its place in this service.",
+        "The water carriers gave him a bucket and he drank from it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A request about the nights at Minā",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 352",
+      "paragraphs": [
+        "Ibn ʿUmar tells of a related responsibility. Al-ʿAbbās needed to provide water for the pilgrims. He asked the Prophet ﷺ if he could stay in Makkah during the nights of Minā to do that work. The Prophet ﷺ gave him permission."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Prophet ﷺ took account of what might happen to the water carriers’ work if others took over.",
+    "Al-ʿAbbās was able to stay near the work he needed to do."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "At the well · PDF p. 283",
+      "usage": "Account retold in “At the well”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A request about the nights at Minā · PDF p. 352",
+      "usage": "Account retold in “A request about the nights at Minā”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 283, 352 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

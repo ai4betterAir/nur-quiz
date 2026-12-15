@@ -1,0 +1,66 @@
+{
+  "id": "hearts_more_landmarks",
+  "title": "A Prayer Place Changed by Rain",
+  "subtitle": "How Sālim remembered stops along a journey",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_landmarks",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 283–284. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "A traveller kept looking for particular places along the road. Mūsā ibn ʿUqbah wanted to understand why.",
+  "sections": [
+    {
+      "heading": "Why Sālim stopped",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 283",
+      "paragraphs": [
+        "Mūsā saw Sālim ibn ʿAbdullāh seek out places to pray. Sālim explained that his father, ʿAbdullāh ibn ʿUmar, used to pray there. His father had seen the Prophet ﷺ pray at those places.",
+        "Mūsā compared what Sālim said with another account from Nāfiʿ. They agreed on the places apart from one mosque at Sharaf al-Rawḥāʾ."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A basin beside the valley",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 283–284",
+      "paragraphs": [
+        "Nāfiʿ also passed on Ibn ʿUmar’s description of a stop on the return journey. The Prophet ﷺ would rest overnight, his camel kneeling by a basin at the eastern edge of the valley. Ibn ʿUmar used to pray there. Later, heavy rain washed material into the basin and buried his prayer spot."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The reason Sālim chose particular places came from his father’s memory.",
+    "Mūsā recorded one difference when comparing two descriptions of the road."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Why Sālim stopped · PDF p. 283",
+      "usage": "Account retold in “Why Sālim stopped”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A basin beside the valley · PDF pp. 283–284",
+      "usage": "Account retold in “A basin beside the valley”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 283–284 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

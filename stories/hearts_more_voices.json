@@ -1,0 +1,85 @@
+{
+  "id": "hearts_more_voices",
+  "title": "When the Conversation Grew Louder",
+  "subtitle": "Two proposals about the riders of Banū Tamīm",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_voices",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 168–169. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "A discussion about a leader took an unexpected turn. The speakers began to talk about why one of them had disagreed.",
+  "sections": [
+    {
+      "heading": "Two names put forward",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 168",
+      "paragraphs": [
+        "In a report from ʿAbdullāh ibn al-Zubayr, riders from Banū Tamīm came to the Prophet ﷺ. Abū Bakr suggested al-Qaʿqāʿ ibn Maʿbad as their leader. ʿUmar put forward al-Aqraʿ ibn Ḥābis.",
+        "Abū Bakr thought ʿUmar had spoken just to oppose him. ʿUmar said that was never his intention. As the two discussed it, their voices rose."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two verses to read with care",
+      "certainty": "commentary",
+      "label": "Ibn Kathīr’s comment · PDF pp. 168–169",
+      "paragraphs": [
+        "The report cites the opening of Sūrat al-Ḥujurāt, which warns believers against putting themselves ahead of Allah and His Messenger (49:1). Ibn Kathīr also points to his explanation of the next verse, about keeping voices below the voice of the Prophet ﷺ (49:2)."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "At a class meeting",
+      "certainty": "editorial",
+      "label": "Reading reflection · PDF p. 168",
+      "paragraphs": [
+        "Imagine that you suggest a class captain and your friend proposes someone else. You heard the name your friend proposed. How could you find out the reason? You might ask what made that person a good choice."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The report records both a suspicion and ʿUmar’s reply to it.",
+    "A different suggestion alone tells us little about a person’s intention."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Two names put forward · PDF p. 168",
+      "usage": "Account retold in “Two names put forward”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Two verses to read with care · PDF pp. 168–169",
+      "usage": "Author’s discussion summarised in “Two verses to read with care”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "At a class meeting · PDF p. 168",
+      "usage": "Basis for the original study activity “At a class meeting”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 168–169 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

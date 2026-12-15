@@ -1,0 +1,66 @@
+{
+  "id": "hearts_more_lesson",
+  "title": "A Lesson to Carry Home",
+  "subtitle": "A request from ʿAbd al-Qays",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_lesson",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 171–172. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "Some of the people who needed this lesson were far from Madinah. The visitors planned to share what they learned when they returned.",
+  "sections": [
+    {
+      "heading": "A narrow window for travel",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 171",
+      "paragraphs": [
+        "Ibn ʿAbbās tells how the Prophet ﷺ welcomed the visiting group from ʿAbd al-Qays and put them at ease. They explained that people of Muḍar stood between their home and Madinah. They could make the journey only during the sacred months.",
+        "They wanted guidance they could practise in the hope of entering Paradise. They would also teach it to the people who had stayed at home."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question inside the answer",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 171–172",
+      "paragraphs": [
+        "The Prophet ﷺ began with belief in Allah. He asked what that meant, then spoke of bearing witness that Allah alone deserves worship. Among the actions he mentioned were performing the prayers well, giving zakah and fasting in Ramadan. These are some of the teachings the visitors could carry home."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The journey was possible only at certain times of year.",
+    "The visitors wanted to live by the teaching and to share it with others."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A narrow window for travel · PDF p. 171",
+      "usage": "Account retold in “A narrow window for travel”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A question inside the answer · PDF pp. 171–172",
+      "usage": "Account retold in “A question inside the answer”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 171–172 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

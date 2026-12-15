@@ -97,7 +97,7 @@ const collections = [
   {
     id: "hearts", title: "Winning Hearts & Souls", page: "hearts.html",
     source: "396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
-    first: "hearts_edition", parts: 12, bookends: false, newPrefix: "hearts_"
+    first: "hearts_edition", parts: 12, bookends: false, newPrefix: "hearts_more_"
   },
   {
     id: "miracles", title: "Miracles & Merits of Allah’s Messenger", page: "miracles.html",

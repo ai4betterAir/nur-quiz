@@ -1,0 +1,65 @@
+{
+  "id": "hearts_more_visitors",
+  "title": "Two Groups of Guests",
+  "subtitle": "Bilāl’s part in two visits",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_visitors",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 223–224. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "One group was ready to go home. Another had settled into a house in Madinah. Bilāl appears in both accounts.",
+  "sections": [
+    {
+      "heading": "Speaking for a community",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 223",
+      "paragraphs": [
+        "Al-Wāqidī relates that four visitors from Banū Thaʿlabah came as representatives. They brought word that their people had accepted Islam. The Prophet ﷺ arranged a place for them to stay. After several days they came to say goodbye. He asked Bilāl to provide for them as he usually did for visiting groups."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Guests in Ramlah’s home",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 223–224",
+      "paragraphs": [
+        "In a second account related by al-Wāqidī, ten people from Banū Muḥārib stayed at the home of Ramlah bint al-Ḥārith. A father and son were among the visitors. Bilāl came to see the group in the morning and again in the evening. Their hosts’ care continued throughout the visit."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The four visitors spoke on behalf of people back home.",
+    "The account of Ramlah’s house describes regular visits from Bilāl."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Speaking for a community · PDF p. 223",
+      "usage": "Account retold in “Speaking for a community”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Guests in Ramlah’s home · PDF pp. 223–224",
+      "usage": "Account retold in “Guests in Ramlah’s home”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 223–224 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

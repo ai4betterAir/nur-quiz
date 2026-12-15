@@ -1,0 +1,66 @@
+{
+  "id": "hearts_more_seat",
+  "title": "Room for Wāʾil",
+  "subtitle": "A visitor from a family of rulers",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_seat",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 209–210. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "What could a visitor learn from where he was invited to sit? The account of Wāʾil begins before he enters the room.",
+  "sections": [
+    {
+      "heading": "An expected visitor",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 209",
+      "paragraphs": [
+        "Ibn Kathīr cites Abū ʿUmar ibn ʿAbd al-Barr on Wāʾil ibn Ḥujr. Wāʾil was a leader in Ḥaḍramawt, where his father had been king. The book also relates that the Prophet ﷺ had told his Companions to expect a visitor from a family of kings."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A place close by",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 209–210",
+      "paragraphs": [
+        "When Wāʾil arrived, the Prophet ﷺ drew him near, moved his seat closer and spread his garment for him. He asked Allah to bless Wāʾil, his children and his grandchildren.",
+        "The account then turns to arrangements for Wāʾil’s people. Three documents were written for him. Muʿāwiyah ibn Abī Sufyān set off in his company."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The welcome included a place to sit near the Prophet ﷺ.",
+    "The prayer for Wāʾil extended to two more generations."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "An expected visitor · PDF p. 209",
+      "usage": "Account retold in “An expected visitor”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A place close by · PDF pp. 209–210",
+      "usage": "Account retold in “A place close by”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 209–210 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

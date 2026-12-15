@@ -1,0 +1,65 @@
+{
+  "id": "hearts_more_friend",
+  "title": "A Familiar Face in Madinah",
+  "subtitle": "A meeting between Jabbār and Kaʿb",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_friend",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF p. 224. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "Jabbār ibn Sulmā already knew someone in Madinah. What happened when the two friends met?",
+  "sections": [
+    {
+      "heading": "A friend to walk with",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 224",
+      "paragraphs": [
+        "Al-Wāqidī mentions the poet Labīd ibn Rabīʿah among the visitors from Banū Kilāb. Another visitor, Jabbār ibn Sulmā, was a friend of Kaʿb ibn Mālik. Kaʿb welcomed Jabbār, honoured him with gifts and walked with him to meet the Prophet ﷺ. The account describes a greeting of peace."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "News of a teacher",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 224",
+      "paragraphs": [
+        "The visitors spoke of a man who had travelled among their own people. Al-Ḍaḥḥāk ibn Sufyān had taught them from the Book of Allah and the Sunnah, the Prophet’s example. They described how people had responded to his invitation and how zakah had helped people in need among them."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Kaʿb’s welcome included going with his friend to the meeting.",
+    "The visitors reported on teaching that had already taken place at home."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A friend to walk with · PDF p. 224",
+      "usage": "Account retold in “A friend to walk with”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "News of a teacher · PDF p. 224",
+      "usage": "Account retold in “News of a teacher”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF p. 224 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "hearts_more_tent",
+  "title": "Who Would Bring the News?",
+  "subtitle": "The morning al-Mughīrah had the camels",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_tent",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF p. 156. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "Two men were eager to bring the Prophet ﷺ the same piece of good news. Who would go in, and who would go back to the guests?",
+  "sections": [
+    {
+      "heading": "A meeting at Qanāt",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 156",
+      "paragraphs": [
+        "The Companions took turns taking their camels out to graze. Ibn Isḥāq tells how, on al-Mughīrah ibn Shuʿbah’s turn, he met a group from Thaqīf at Qanāt, near Madinah. They had come to discuss accepting Islam and wanted a written guarantee for their people.",
+        "Al-Mughīrah hurried towards the Prophet ﷺ. On the way, Abū Bakr heard his news and asked to be the one to tell him. Al-Mughīrah agreed and turned back to the visitors."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Food at the tent",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 156",
+      "paragraphs": [
+        "The Prophet ﷺ had a tent set up for the visitors in the mosque. Khālid ibn Saʿīd carried messages between them and the Prophet ﷺ. When he brought them food, they waited for him to eat some before they began. The same man wrote out their guarantee."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Mughīrah met the visitors while doing his share of an everyday task.",
+    "Khālid helped at mealtimes and put the agreement in writing."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A meeting at Qanāt · PDF p. 156",
+      "usage": "Account retold in “A meeting at Qanāt”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Food at the tent · PDF p. 156",
+      "usage": "Account retold in “Food at the tent”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF p. 156 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

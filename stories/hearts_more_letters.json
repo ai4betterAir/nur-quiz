@@ -1,0 +1,66 @@
+{
+  "id": "hearts_more_letters",
+  "title": "Messages on the Road to Yemen",
+  "subtitle": "What al-Barāʾ saw when ʿAlī met Hamdān",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_letters",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 240–241. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "A letter was read aloud in Yemen. A different letter carried news of the meeting back to the Prophet ﷺ.",
+  "sections": [
+    {
+      "heading": "A place in the line",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 240",
+      "paragraphs": [
+        "Al-Barāʾ recalled travelling to Yemen with Khālid ibn al-Walīd. When ʿAlī ibn Abī Ṭālib arrived and Khālid was called back, al-Barāʾ hoped to stay with ʿAlī. He was able to do so.",
+        "The people came out to meet them. ʿAlī led his companions in prayer and arranged them in a single row. He stepped forward and read a letter from the Prophet ﷺ to the people."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "News travels back",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 240–241",
+      "paragraphs": [
+        "Al-Barāʾ relates that the people of Hamdān accepted Islam. ʿAlī wrote to tell the Prophet ﷺ what had happened. On reading the news, the Prophet ﷺ prostrated. When he raised his head, he twice wished peace upon Hamdān."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The letter read aloud came from the Prophet ﷺ.",
+    "ʿAlī wrote the return message about the people’s response."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A place in the line · PDF p. 240",
+      "usage": "Account retold in “A place in the line”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "News travels back · PDF pp. 240–241",
+      "usage": "Account retold in “News travels back”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 240–241 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

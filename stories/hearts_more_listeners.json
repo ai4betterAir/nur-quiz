@@ -1,0 +1,85 @@
+{
+  "id": "hearts_more_listeners",
+  "title": "The Listeners Beyond the Crowd",
+  "subtitle": "A pause in the address on the Day of Sacrifice",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_listeners",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF p. 347. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "Why would people who knew where they were hesitate before naming their town? Abū Bakrah remembered the silence as clearly as the questions.",
+  "sections": [
+    {
+      "heading": "Waiting for the next words",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 347",
+      "paragraphs": [
+        "Abū Bakrah recalls the Prophet ﷺ addressing the pilgrims on the Day of Sacrifice. He asked them to name the day. They replied that Allah and His Messenger knew best. A silence followed, long enough for them to wonder whether he was about to give the day a different name.",
+        "A similar exchange followed about the month and then the town. The familiar names were confirmed, including Dhū al-Ḥijjah and Makkah. The listeners were ready to hear what the Prophet ﷺ would say about the sacredness of people’s lives and property."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A message for someone far away",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 347",
+      "paragraphs": [
+        "The Prophet ﷺ asked those present to pass the message to those who were absent. He gave a reason that might surprise a listener. Someone who heard the message later might understand it better than the person who carried it to them."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "When a friend misses a lesson",
+      "certainty": "editorial",
+      "label": "Reading reflection · PDF p. 347",
+      "paragraphs": [
+        "Suppose you heard a teacher’s explanation and a friend was away. You remember the main point but are unsure about one detail. You could share what you remember accurately and check the uncertain part with the teacher."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The listeners wondered whether a familiar name was about to change.",
+    "Someone hearing the message later might understand it particularly well."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "Waiting for the next words · PDF p. 347",
+      "usage": "Account retold in “Waiting for the next words”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A message for someone far away · PDF p. 347",
+      "usage": "Account retold in “A message for someone far away”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "When a friend misses a lesson · PDF p. 347",
+      "usage": "Basis for the original study activity “When a friend misses a lesson”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF p. 347 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

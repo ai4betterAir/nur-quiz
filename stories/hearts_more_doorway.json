@@ -1,0 +1,66 @@
+{
+  "id": "hearts_more_doorway",
+  "title": "On Either Side of a Doorway",
+  "subtitle": "A visitor remembers walking in and walking out",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_doorway",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF p. 216. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "ʿAbd al-Raḥmān ibn Abī ʿAqīl recalled two very different feelings at the same door.",
+  "sections": [
+    {
+      "heading": "The camel by the door",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 216",
+      "paragraphs": [
+        "ʿAbd al-Raḥmān travelled with a delegation. They made their camel kneel by the door. As he remembers it, they went in feeling intense dislike for the person they had come to see. By the time they came out, the Prophet ﷺ was dearer to them than anyone."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question about Sulaymān",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 216",
+      "paragraphs": [
+        "One of the visitors asked why the Prophet ﷺ did not ask his Lord for a kingdom like that of Sulaymān. The Prophet ﷺ smiled. He explained that each prophet was granted a special supplication, a request to Allah.",
+        "He had saved his for his ummah, his community. He spoke of interceding for them on the Day of Resurrection. Interceding here means making a plea on behalf of others."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿAbd al-Raḥmān describes a change in the visitors’ feelings during the meeting.",
+    "The answer to a question about a kingdom looked ahead to the community’s needs."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "The camel by the door · PDF p. 216",
+      "usage": "Account retold in “The camel by the door”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A question about Sulaymān · PDF p. 216",
+      "usage": "Account retold in “A question about Sulaymān”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF p. 216 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

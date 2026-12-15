@@ -1,0 +1,65 @@
+{
+  "id": "hearts_more_stone",
+  "title": "Following a Remembered Example",
+  "subtitle": "Two explanations from ʿUmar during ṭawāf",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "hearts_more_stone",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Winning Hearts & Souls · PDF pp. 288–289. Retold from the 394-page edition. Independent scholarly review is pending.",
+  "summary": "ʿUmar ibn al-Khaṭṭāb paused at the Black Stone. As he explained what he was doing, he turned to a second question about the way the pilgrims walked.",
+  "sections": [
+    {
+      "heading": "What ʿUmar had seen",
+      "certainty": "tradition",
+      "label": "Reported account · PDF pp. 288–289",
+      "paragraphs": [
+        "In reports cited from al-Bukhārī, ʿUmar spoke directly to the Black Stone at the Kaʿbah. He knew it was a stone and had no power of its own to help or harm. He kissed it because he had seen the Prophet ﷺ do so."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question about pace",
+      "certainty": "tradition",
+      "label": "Reported account · PDF p. 289",
+      "paragraphs": [
+        "ʿUmar also spoke about ramal, a brisk walk during ṭawāf, the circling of the Kaʿbah. He recalled an earlier occasion when the Muslims wanted onlookers to see their strength. That particular reason had passed. Yet he wished to keep the practice because he remembered the Prophet ﷺ doing it."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿUmar explained that the stone had no power of its own.",
+    "He distinguished an earlier reason for walking briskly from his reason for continuing."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "What ʿUmar had seen · PDF pp. 288–289",
+      "usage": "Account retold in “What ʿUmar had seen”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "locator": "A question about pace · PDF p. 289",
+      "usage": "Account retold in “A question about pace”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Winning Hearts & Souls",
+      "file": "nur_quizbooks/396497544-The-Valley-Came-Alive-A4-Paper-Version-1.pdf",
+      "locator": "PDF pp. 288–289 (394-page edition)",
+      "usage": "Translation and research by the Darussalam Research Center. Page numbers refer to the supplied PDF."
+    }
+  ]
+}
