@@ -110,7 +110,7 @@ const collections = [
   {
     id: "discourses", title: "Discourses on Islamic Way of Life · Vol. I", page: "discourses.html",
     source: "24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
-    first: "discourses_senses", parts: 8, bookends: false, newPrefix: "discourses_"
+    first: "discourses_senses", parts: 8, bookends: false, newPrefix: "discourses_more_"
   },
   {
     id: "messengers", title: "Life and Times of the Messengers", page: "messengers.html",

@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_scale",
+  "title": "The Jeweller’s Broken Scale",
+  "subtitle": "A comparison Usmani borrows from Ibn Khaldūn",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_more_scale",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 1 · PDF p. 18 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A delicate balance can tell a jeweller about a tiny piece of gold. What would happen if someone tried to weigh a great block of stone on it?",
+  "sections": [
+    {
+      "heading": "A complaint about a balance",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 18",
+      "paragraphs": [
+        "Usmani retells a comparison from Ibn Khaldūn. Someone puts a heavy block on a scale designed for gold. The scale breaks. Imagine the owner complaining that the instrument is useless. Think about the work this little balance could do before the stone was put on it."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the stone stands for",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 18",
+      "paragraphs": [
+        "In the comparison, the balance stands for human reason. Usmani values careful thinking. He also asks us to recognise when a question goes beyond what reason on its own can settle. The stone represents a task beyond the instrument’s capacity."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A measuring job at school",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 18",
+      "paragraphs": [
+        "Zara has a short ruler and a long measuring tape. She needs the width of a bookmark and the length of the hall. She can choose a suitable tool for each job before she begins."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The weight of the stone explains why the balance broke.",
+    "Usmani uses the contrast between the two loads to illustrate the limits of reason."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A complaint about a balance · PDF p. 18",
+      "usage": "Speaker’s explanation summarised in “A complaint about a balance”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "What the stone stands for · PDF p. 18",
+      "usage": "Speaker’s explanation summarised in “What the stone stands for”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A measuring job at school · PDF p. 18",
+      "usage": "Basis for the original study activity “A measuring job at school”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 18 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

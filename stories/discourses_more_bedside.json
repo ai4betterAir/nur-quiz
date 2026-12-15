@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_bedside",
+  "title": "A Different Kind of Evening",
+  "subtitle": "When someone needs care at the usual time for recitation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_more_bedside",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 7 · PDF pp. 87–88 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A son looks back over his day. He missed the quiet time he usually spends reading the Qur’an. Much of the day and night was spent beside his father.",
+  "sections": [
+    {
+      "heading": "A routine interrupted",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 87",
+      "paragraphs": [
+        "Usmani considers a person who regularly performs good deeds and then falls ill. He describes the reassurance that the person can still receive credit for the good they used to do. He then asks how scholars have applied that idea to a person who must look after someone else."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The son’s day",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 87–88",
+      "paragraphs": [
+        "The speaker gives the example of a son caring for his sick father. His usual voluntary prayers, recitation and other regular acts of remembrance have been interrupted. Usmani explains that scholars extend the reassurance to the son because the responsibility of caring for his father now occupies his time."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A friend looks at the attendance list",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF pp. 87–88",
+      "paragraphs": [
+        "In a new example, Omar misses his voluntary reading circle while helping at home. A friend notices a blank space next to his name. The friend checks how Omar is doing and offers to share the pages they read together. A register cannot show everything Omar did that evening."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The speaker applies a teaching about an interrupted routine to a person responsible for care.",
+    "An absence from a group tells us little about what someone needed to do elsewhere."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A routine interrupted · PDF p. 87",
+      "usage": "Speaker’s explanation summarised in “A routine interrupted”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "The son’s day · PDF pp. 87–88",
+      "usage": "Speaker’s explanation summarised in “The son’s day”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A friend looks at the attendance list · PDF pp. 87–88",
+      "usage": "Basis for the original study activity “A friend looks at the attendance list”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 87–88 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

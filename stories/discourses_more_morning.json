@@ -1,0 +1,66 @@
+{
+  "id": "discourses_more_morning",
+  "title": "A Few Minutes Before Suḥūr",
+  "subtitle": "Finding time for voluntary worship in Ramadan",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "discourses_more_morning",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 5 · PDF p. 64 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A household already wakes before dawn during Ramadan. Usmani asks what someone who wants to pray at night could do with that familiar routine.",
+  "sections": [
+    {
+      "heading": "A chance already in the day",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 64",
+      "paragraphs": [
+        "Usmani mentions people who find little opportunity during the rest of the year for tahajjud, a voluntary night prayer. During Ramadan they already wake for suḥūr, the pre-dawn meal. He suggests that someone able to do so could rise a little earlier and pray before eating."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Beyond the early morning",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 64",
+      "paragraphs": [
+        "The talk links Ramadan closely with recitation of the Qur’an. Usmani recalls the Prophet ﷺ reciting to Jibrīl in Ramadan. He also describes remembering Allah while sitting or walking and seeking forgiveness regularly.",
+        "At the close of the talk he brings the discussion back to conduct. Even with extra time devoted to worship, a person still needs to take care to avoid wrongdoing."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The existing routine of getting up for suḥūr creates an opportunity for voluntary prayer.",
+    "The speaker places extra worship alongside attention to daily conduct."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A chance already in the day · PDF p. 64",
+      "usage": "Speaker’s explanation summarised in “A chance already in the day”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Beyond the early morning · PDF p. 64",
+      "usage": "Speaker’s explanation summarised in “Beyond the early morning”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 64 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

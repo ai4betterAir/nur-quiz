@@ -1,0 +1,66 @@
+{
+  "id": "discourses_more_custom",
+  "title": "Who Is Missing from the Gathering?",
+  "subtitle": "How an invitation can turn into a test of belonging",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_more_custom",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 2 · PDF pp. 29–30 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A family is missing from a gathering. Someone starts guessing what their absence says about them. What could the guests actually know?",
+  "sections": [
+    {
+      "heading": "A custom in the Rajab talk",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 29–30",
+      "paragraphs": [
+        "Usmani discusses a custom he calls Koonda. He describes people treating the custom as so important that they look down on anyone who does not take part. He is especially concerned when the pressure to observe a custom draws attention away from obligations such as prayer."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An empty place at the table",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF pp. 29–30",
+      "paragraphs": [
+        "In a new neighbourhood story, Hiba helps set out plates for a supper. One family has not arrived. A guest suggests that the family no longer cares about the neighbours. Hiba knows only that the chairs are empty.",
+        "Hiba’s mother sends a friendly message asking if everything is all right. The family replies that they are looking after a relative. Hiba offers to put some food aside for them."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Usmani asks what happens when social expectations overshadow religious duties.",
+    "Hiba learns more by checking on a family than by guessing why they stayed away."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A custom in the Rajab talk · PDF pp. 29–30",
+      "usage": "Speaker’s explanation summarised in “A custom in the Rajab talk”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "An empty place at the table · PDF pp. 29–30",
+      "usage": "Basis for the original study activity “An empty place at the table”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 29–30 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

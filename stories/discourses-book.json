@@ -4,6 +4,8 @@
     "lessons": [
       "discourses_senses",
       "discourses_table",
+      "discourses_more_scale",
+      "discourses_more_record",
       "discourses_experiment",
       "discourses_judgement"
     ]
@@ -13,7 +15,9 @@
     "lessons": [
       "discourses_moon",
       "discourses_calendar",
+      "discourses_more_honour",
       "discourses_fast",
+      "discourses_more_custom",
       "discourses_kindness"
     ]
   },
@@ -24,14 +28,19 @@
       "competing_in_good",
       "discourses_company",
       "discourses_mills",
+      "discourses_more_hotel",
+      "discourses_more_prize",
+      "discourses_more_gifts",
       "discourses_envelope"
     ]
   },
   {
     "title": "Making a recommendation",
     "lessons": [
+      "discourses_more_favour",
       "discourses_letter",
       "recommending_fairly",
+      "discourses_more_hearing",
       "discourses_pressure",
       "discourses_conditions",
       "discourses_choice"
@@ -42,35 +51,46 @@
     "lessons": [
       "discourses_welcome",
       "discourses_fridge",
+      "discourses_more_window",
       "fasting_meals",
       "discourses_habits",
-      "discourses_anger"
+      "discourses_more_market",
+      "discourses_anger",
+      "discourses_more_morning"
     ]
   },
   {
     "title": "Work, family and care",
     "lessons": [
+      "discourses_more_home",
       "discourses_work",
       "discourses_treasure",
       "discourses_care",
+      "discourses_more_circle",
       "discourses_invitation"
     ]
   },
   {
     "title": "Submission in everyday life",
     "lessons": [
+      "discourses_more_ease",
       "discourses_grief",
+      "discourses_more_bedside",
       "discourses_mina",
       "discourses_visitor",
+      "discourses_more_water",
       "discourses_thanks"
     ]
   },
   {
     "title": "Customs and worship",
     "lessons": [
+      "discourses_more_gesture",
       "discourses_food",
+      "discourses_more_example",
       "discourses_tools",
       "discourses_book",
+      "discourses_more_meeting",
       "discourses_eid"
     ]
   }

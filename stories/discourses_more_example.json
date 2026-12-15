@@ -1,0 +1,85 @@
+{
+  "id": "discourses_more_example",
+  "title": "After the Speech",
+  "subtitle": "What listeners notice when the talk is over",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_more_example",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 8 · PDF p. 106 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A hall is full and the speaker has everyone’s attention. As the event ends, the speaker faces a test of the very advice he gave.",
+  "sections": [
+    {
+      "heading": "What makes advice effective?",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 106",
+      "paragraphs": [
+        "Usmani reflects on the effect of the Prophet’s words on the Companions. He then asks why many speeches to large audiences can leave daily habits unchanged. One reason he gives is a gap between the advice speakers offer and the way they live.",
+        "He asks speakers to examine their sincerity and their genuine concern for the people listening."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The last chair",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 106",
+      "paragraphs": [
+        "In a new school story, a team captain urges everyone to help tidy up after an event. When it finishes, he reaches the door and notices that one new pupil has been left with all the chairs. He turns back, stacks chairs alongside her and asks the others to help finish the job."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The next event",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 106",
+      "paragraphs": [
+        "At the next meeting the captain asks the team to plan the clean-up before they open the doors. Two pupils volunteer to stay, and the captain puts his own name beside theirs. The new pupil gets to leave on time."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Usmani asks speakers to consider whether they live by their own advice.",
+    "The captain’s decisions show what his words mean in practice."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "What makes advice effective? · PDF p. 106",
+      "usage": "Speaker’s explanation summarised in “What makes advice effective?”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "The last chair · PDF p. 106",
+      "usage": "Basis for the original study activity “The last chair”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "The next event · PDF p. 106",
+      "usage": "Basis for the original study activity “The next event”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 106 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

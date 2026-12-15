@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_ease",
+  "title": "Which Path Takes More Effort?",
+  "subtitle": "Choosing between two good ways to do a job",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "discourses_more_ease",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 7 · PDF p. 84 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A team can finish a useful task in either of two ways. One will take much longer. Is that a reason to choose it?",
+  "sections": [
+    {
+      "heading": "A question about difficulty",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 84",
+      "paragraphs": [
+        "Usmani describes people who look for a difficult task because they expect difficulty itself to bring more reward. In the report he cites, the Prophet ﷺ chose the easier course when faced with a choice between two acceptable alternatives. The speaker explains that accepting ease can express humility before Allah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Labelling a shelf",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 84",
+      "paragraphs": [
+        "Two volunteers want to label a shelf of reading books at the mosque. They can use a sheet of clear labels the librarian has already prepared or copy the same words by hand. Both methods are allowed. The volunteers check that the prepared labels match the books and use them. They spend the remaining time helping a younger reader."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "One change to the story",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 84",
+      "paragraphs": [
+        "Imagine that two prepared labels carry the wrong titles. The volunteers now need to correct them. The job still calls for accurate labels, whichever method the volunteers use."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The speaker questions whether choosing extra difficulty is a measure of devotion.",
+    "The volunteers first check that the easier option meets the need."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A question about difficulty · PDF p. 84",
+      "usage": "Speaker’s explanation summarised in “A question about difficulty”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Labelling a shelf · PDF p. 84",
+      "usage": "Basis for the original study activity “Labelling a shelf”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "One change to the story · PDF p. 84",
+      "usage": "Basis for the original study activity “One change to the story”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 84 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_home",
+  "title": "Before the Flour Was Ready",
+  "subtitle": "The work behind an ordinary family meal",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_more_home",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 6 · PDF p. 67 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A plate of bread is on the table. Which jobs had to happen before anyone could sit down to eat?",
+  "sections": [
+    {
+      "heading": "A household in the talk",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF p. 67",
+      "paragraphs": [
+        "Usmani describes how ʿAlī and Fāṭimah shared responsibilities in their household. In his account, ʿAlī looked after work outside the home. Among the things Fāṭimah did were sweeping, bringing water, grinding grain into flour and preparing food."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Tracing a loaf backwards",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 67",
+      "paragraphs": [
+        "A class imagines starting with a piece of bread and following its ingredients back. Before baking, someone made the dough. Before mixing, someone brought water and prepared flour. The class draws arrows between these jobs. The drawing is their own exercise based on the tasks in the talk."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Supper on a busy day",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 67",
+      "paragraphs": [
+        "In Yusuf’s family, one adult is working late today. Yusuf washes vegetables while his older sister prepares the table and their father cooks. Tomorrow they will look at who is available and divide the jobs again."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The talk names several steps of household work that a finished meal can hide.",
+    "The class uses the example to trace tasks, and Yusuf’s family makes its own plan."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A household in the talk · PDF p. 67",
+      "usage": "Account retold in “A household in the talk”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Tracing a loaf backwards · PDF p. 67",
+      "usage": "Basis for the original study activity “Tracing a loaf backwards”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Supper on a busy day · PDF p. 67",
+      "usage": "Basis for the original study activity “Supper on a busy day”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 67 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

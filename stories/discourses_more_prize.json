@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_prize",
+  "title": "The Invitation That Never Arrived",
+  "subtitle": "A question a teacher put to himself after Fajr",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_more_prize",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 3 · PDF pp. 38–39 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "There was no envelope at the door and no messenger waiting outside. A teacher used an imaginary invitation to think about a real decision.",
+  "sections": [
+    {
+      "heading": "A familiar morning",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF pp. 38–39",
+      "paragraphs": [
+        "Usmani recalls how his teacher Dr Abdul Hayy normally spent time after Fajr, the dawn prayer, reciting the Qur’an and remembering Allah. One morning he felt low and considered missing his usual routine."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An imagined visitor",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF p. 39",
+      "paragraphs": [
+        "He asked himself how he would react if the head of state invited him to receive a prize. He thought he would hurry to accept. Then he considered the time he had set aside to turn to Allah and the reward he hoped for from Him. He went ahead with his usual recitation and remembrance."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Trying the question",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 39",
+      "paragraphs": [
+        "Bilāl keeps postponing a thank-you note. He wonders whether he would find time if a friend offered to play his favourite game. He decides to write the first line while the thought is fresh. His question helps him examine his own priorities."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The prize was part of a question the teacher asked himself.",
+    "Imagining a different invitation helped him think about how much he valued his morning routine."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A familiar morning · PDF pp. 38–39",
+      "usage": "Account retold in “A familiar morning”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "An imagined visitor · PDF p. 39",
+      "usage": "Account retold in “An imagined visitor”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Trying the question · PDF p. 39",
+      "usage": "Basis for the original study activity “Trying the question”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 38–39 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What was the delicate scale in Ibn Khaldūn’s example designed to weigh?",
+    "options": [
+      "Gold",
+      "Blocks of stone",
+      "Baskets of dates",
+      "Sacks of flour"
+    ],
+    "answer": "Gold",
+    "explanation": "A jeweller’s balance is suited to small amounts of gold.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_more_scale",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What happened when the large stone was put on the jeweller’s balance?",
+    "options": [
+      "The owner measured the stone exactly",
+      "The balance broke",
+      "The stone split in two",
+      "The gold fell out of a bag"
+    ],
+    "answer": "The balance broke",
+    "explanation": "The stone was too heavy for the delicate instrument.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_more_scale",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the balance represent in Usmani’s explanation of Ibn Khaldūn’s comparison?",
+    "options": [
+      "The price of gold",
+      "Human reason",
+      "A person’s generosity",
+      "The weight of a promise"
+    ],
+    "answer": "Human reason",
+    "explanation": "The scale helps Usmani explain how valuable our ability to reason can be within its limits.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_more_scale",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the broken balance give too little evidence for the owner’s complaint?",
+    "options": [
+      "It was tested on a load beyond its capacity",
+      "The owner had already measured the gold",
+      "The jeweller forgot to compare two prices",
+      "The stone was worth less than the gold"
+    ],
+    "answer": "It was tested on a load beyond its capacity",
+    "explanation": "Failing a task far beyond its design tells us little about how well the balance could weigh gold.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_more_scale",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which choice best applies the lesson of the balance to Zara’s measuring jobs?",
+    "options": [
+      "Use the width of the bookmark to guess the length of the hall",
+      "Use the ruler for the bookmark and the tape for the hall",
+      "Judge both tools by how well they fit a pocket",
+      "Reject the ruler because it cannot span the hall"
+    ],
+    "answer": "Use the ruler for the bookmark and the tape for the hall",
+    "explanation": "Zara can match each tool to the size of the job before she starts.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_more_scale",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  }
+]

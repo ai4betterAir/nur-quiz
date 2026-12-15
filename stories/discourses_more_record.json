@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_record",
+  "title": "The Missing Entry",
+  "subtitle": "A computer, a library and a question about knowledge",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_more_record",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 1 · PDF pp. 18–19 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "The library screen shows a book on the shelf. The shelf is empty. Can checking the same screen again tell us where the book went?",
+  "sections": [
+    {
+      "heading": "A question for a computer",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 18",
+      "paragraphs": [
+        "Usmani invites his listeners to picture a computer asked for information it has never been given. In his illustration it may return no answer, or it may produce a misleading one. He is asking what happens when an essential piece of knowledge is missing."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Where guidance comes from",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 18–19",
+      "paragraphs": [
+        "Usmani then asks where people can turn for guidance that reasoning alone cannot supply. He points to revelation from Allah through His messengers. In the next passage he discusses the Qur’an as guidance when judging between people."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The library trolley",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 18",
+      "paragraphs": [
+        "In a school library, a volunteer moves a book to a display trolley before updating its location on the screen. Maryam keeps refreshing the catalogue. Her friend asks the volunteer whether any books have been moved. Soon they are standing beside the trolley with the book in their hands."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The computer illustrates what can go wrong when information is missing.",
+    "Asking someone who saw the move gives the children a new source of information."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A question for a computer · PDF p. 18",
+      "usage": "Speaker’s explanation summarised in “A question for a computer”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Where guidance comes from · PDF pp. 18–19",
+      "usage": "Speaker’s explanation summarised in “Where guidance comes from”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "The library trolley · PDF p. 18",
+      "usage": "Basis for the original study activity “The library trolley”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 18–19 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

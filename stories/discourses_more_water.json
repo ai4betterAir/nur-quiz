@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_water",
+  "title": "The First Sip",
+  "subtitle": "A teacher’s advice about noticing a blessing",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "discourses_more_water",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 7 · PDF pp. 94–95 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "Two people could describe the same cup of water. One might tell you how cold it was. The other might remember how thirsty they felt just before drinking.",
+  "sections": [
+    {
+      "heading": "A teacher and a pupil",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF p. 94",
+      "paragraphs": [
+        "Usmani recalls advice from Ḥājī Imdādullāh to Ashraf ʿAlī. The teacher spoke of cold water and described the whole body, down to each hair, responding with gratitude to Allah. He wanted his pupil to notice how a blessing felt."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why thirst matters in the example",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 95",
+      "paragraphs": [
+        "Usmani explains how striking the relief of a cool drink can be when someone is thirsty. He also relates that water was specially brought for the Prophet ﷺ from a well called Ghars outside Madinah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A moment by the drinking fountain",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF pp. 94–95",
+      "paragraphs": [
+        "On the way back from play, Layla fills her cup. She pauses to notice the relief of the first sip and thanks Allah. She then holds the tap for a younger pupil who finds it hard to reach."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The teacher uses vivid words to describe gratitude felt throughout the body.",
+    "Layla’s story shows one way to notice an everyday blessing and help someone else enjoy it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A teacher and a pupil · PDF p. 94",
+      "usage": "Account retold in “A teacher and a pupil”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Why thirst matters in the example · PDF p. 95",
+      "usage": "Speaker’s explanation summarised in “Why thirst matters in the example”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A moment by the drinking fountain · PDF pp. 94–95",
+      "usage": "Basis for the original study activity “A moment by the drinking fountain”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 94–95 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_meeting",
+  "title": "If the Meeting Moves to Saturday",
+  "subtitle": "A regular study circle and a change of room",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "discourses_more_meeting",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 8 · PDF p. 110 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A group has met every Friday for so long that a new member thinks the day and building are part of the lesson. The organiser opens the booking diary.",
+  "sections": [
+    {
+      "heading": "A Friday gathering",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 110",
+      "paragraphs": [
+        "Usmani describes people gathering after ʿAṣr on Fridays to learn and discuss religious teaching. In his explanation, arranging a time to study is a practical way of bringing people together."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What would change the claim?",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 110",
+      "paragraphs": [
+        "The speaker then imagines someone saying that only a particular mosque and only Friday have been prescribed for this work as a Sunnah. He challenges the basis for attaching that exclusive religious status to the arrangements. The purpose of learning can be distinguished from the time a room is available."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A note to the members",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 110",
+      "paragraphs": [
+        "In a new example, a study group learns that its usual room will be closed for repairs. The organiser books a room in the library for Saturday. She writes to members explaining why the date has changed and confirms they will continue with the same chapter."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Usmani distinguishes the purpose of learning from decisions about organising a meeting.",
+    "A regular timetable alone cannot establish an exclusive religious requirement."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A Friday gathering · PDF p. 110",
+      "usage": "Speaker’s explanation summarised in “A Friday gathering”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "What would change the claim? · PDF p. 110",
+      "usage": "Speaker’s explanation summarised in “What would change the claim?”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A note to the members · PDF p. 110",
+      "usage": "Basis for the original study activity “A note to the members”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 110 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

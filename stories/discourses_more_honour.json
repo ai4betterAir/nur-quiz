@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_honour",
+  "title": "A Night Remembered",
+  "subtitle": "Two questions about the Miʿrāj",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "discourses_more_honour",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 2 · PDF pp. 27–28 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A pupil is preparing a class display on the Miʿrāj, the Prophet’s ascent. One card describes the event. Another makes a claim about what people should do each year. Do the cards need the same evidence?",
+  "sections": [
+    {
+      "heading": "The importance of the event",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 27",
+      "paragraphs": [
+        "Usmani describes the Miʿrāj as a great honour Allah gave the Prophet ﷺ. His discussion of uncertainty over the date leaves his admiration for the event intact."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Looking for a yearly instruction",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 27–28",
+      "paragraphs": [
+        "The speaker asks whether the Prophet ﷺ directed people to mark an anniversary with a particular observance. He also considers what the Companions did in later years. Usmani says he has found no evidence in those examples for the special annual practice he is discussing."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Editing two cards",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF pp. 27–28",
+      "paragraphs": [
+        "Salma keeps her card about the honour of the Miʿrāj. On the other card she replaces the words “Everyone must do this every year” with a question asking what evidence there is for a yearly instruction. Now the class can investigate the second claim separately."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The speaker distinguishes the significance of an event from a claim about a yearly practice.",
+    "Salma checks what each sentence on the display would require her to show."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "The importance of the event · PDF p. 27",
+      "usage": "Speaker’s explanation summarised in “The importance of the event”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Looking for a yearly instruction · PDF pp. 27–28",
+      "usage": "Speaker’s explanation summarised in “Looking for a yearly instruction”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Editing two cards · PDF pp. 27–28",
+      "usage": "Basis for the original study activity “Editing two cards”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 27–28 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

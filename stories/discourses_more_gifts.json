@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_gifts",
+  "title": "Two Gifts on the Same Table",
+  "subtitle": "Two donors and a question the display cannot answer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_more_gifts",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 3 · PDF p. 41 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "Imagine two gifts arriving for a good cause. One is much larger than the other. What would you still need to know before praising one giver above the other?",
+  "sections": [
+    {
+      "heading": "Two people with different means",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 41",
+      "paragraphs": [
+        "Usmani compares two people whose incomes differ greatly. Each gives the same share of what they have. Seen side by side, the amounts look very different. Usmani tells listeners that the smaller gift might be greater in Allah’s sight because of the giver’s sincerity."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A man who felt he had nothing to give",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 41",
+      "paragraphs": [
+        "Another listener felt unable to give anything. The speaker asked him to consider whether he could spare even a tiny coin from what he had. His point was to help the man find a way to act within his means while he still wished to help."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A fundraiser at school",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 41",
+      "paragraphs": [
+        "Mina’s class wants to thank everyone who contributed to a fundraiser. A poster ranks the donors by the size of their gifts. Mina suggests celebrating what the class achieved together and leaving the ranking off. The class has a record of the gifts. It has no record of anyone’s intentions."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The same share of two different incomes can look very different on a collection table.",
+    "An amount alone tells us little about a person’s intention."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Two people with different means · PDF p. 41",
+      "usage": "Speaker’s explanation summarised in “Two people with different means”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A man who felt he had nothing to give · PDF p. 41",
+      "usage": "Speaker’s explanation summarised in “A man who felt he had nothing to give”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A fundraiser at school · PDF p. 41",
+      "usage": "Basis for the original study activity “A fundraiser at school”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 41 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

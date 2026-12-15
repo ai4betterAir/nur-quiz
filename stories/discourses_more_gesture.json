@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_gesture",
+  "title": "A Gesture in a Sermon",
+  "subtitle": "A small space and a large question about time",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "discourses_more_gesture",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 8 · PDF p. 100 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A speaker can explain an idea in words. Sometimes a movement of the hand gives listeners an image they will remember long afterwards.",
+  "sections": [
+    {
+      "heading": "Two fingers held close",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF p. 100",
+      "paragraphs": [
+        "In a report discussed by Usmani, the Prophet ﷺ raised his index and middle fingers close together. The small space between them illustrated the nearness of his mission and the Day of Resurrection."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What to do with that image",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 100",
+      "paragraphs": [
+        "The talk then turns to the time each person has to prepare to give an account of their deeds. Usmani asks listeners to think about their own limited lifetime. The gesture conveys nearness without giving anyone a date to put on a calendar."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "An unfinished apology",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 100",
+      "paragraphs": [
+        "Hamza remembers that he took credit for a teammate’s idea. He had meant to correct the mistake at the end of term. He decides to write to the team today, names the person who suggested the idea and asks for the project record to be corrected."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The space between two fingers illustrates nearness.",
+    "Usmani directs attention to the choices people can make in the time they have."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Two fingers held close · PDF p. 100",
+      "usage": "Account retold in “Two fingers held close”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "What to do with that image · PDF p. 100",
+      "usage": "Speaker’s explanation summarised in “What to do with that image”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "An unfinished apology · PDF p. 100",
+      "usage": "Basis for the original study activity “An unfinished apology”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 100 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

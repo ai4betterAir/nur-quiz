@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_circle",
+  "title": "A Place to Meet After School",
+  "subtitle": "Advice Usmani remembered from his father",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_more_circle",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 6 · PDF p. 75 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "A group of friends often complains about what happens after school. One day they ask each other what they would like to do instead.",
+  "sections": [
+    {
+      "heading": "Changing the surroundings",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 75",
+      "paragraphs": [
+        "Usmani recalls advice from his father, Mufti Muhammad Shafi. When people were unhappy with their social surroundings, he encouraged them to bring together friends who shared their values. They could start building the kind of company they wished to keep."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An idea for Thursday",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 75",
+      "paragraphs": [
+        "Rania and her friends find that their conversations after school often turn into jokes about absent classmates. Rania enjoys reading with younger children. She discovers that two friends would like to do that too. With the librarian’s help, they arrange a Thursday reading hour."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A new friend joins",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 75",
+      "paragraphs": [
+        "The following week, a pupil who enjoys drawing asks to join. She makes picture cards for the youngest readers. The friends share an aim even though each brings a different skill."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The advice calls for taking a step towards better company.",
+    "The pupils agree on what they want to do together and make room for different skills."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Changing the surroundings · PDF p. 75",
+      "usage": "Speaker’s explanation summarised in “Changing the surroundings”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "An idea for Thursday · PDF p. 75",
+      "usage": "Basis for the original study activity “An idea for Thursday”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A new friend joins · PDF p. 75",
+      "usage": "Basis for the original study activity “A new friend joins”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 75 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

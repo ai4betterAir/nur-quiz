@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_favour",
+  "title": "Does a Favour Create a Debt?",
+  "subtitle": "What the person who speaks up can hope for",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_more_favour",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 4 · PDF pp. 46–47 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "Someone asks for help in a gathering. The person hearing the request could decide it himself. Why would he invite others to speak up too?",
+  "sections": [
+    {
+      "heading": "A request in a gathering",
+      "certainty": "tradition",
+      "label": "Account related in the talk · PDF p. 46",
+      "paragraphs": [
+        "Usmani cites a report from Abū Mūsā al-Ashʿarī. When someone in need approached the Prophet ﷺ, he would turn to those present and invite them to speak in support of the person. He explained that they could receive a reward for doing so. The outcome remained with Allah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "After offering help",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF pp. 46–47",
+      "paragraphs": [
+        "Usmani asks what the person making a good recommendation hopes to gain. He encourages helping for Allah’s sake. Asking the person helped to pay back the favour would put a new burden on someone who had come with a need."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "An introduction at the club",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF pp. 46–47",
+      "paragraphs": [
+        "A new pupil asks Safa where to borrow a school uniform. Safa introduces her to the coordinator. Later, when Safa needs someone to cover her turn at the club desk, she remembers the introduction. She can ask for help and leave the pupil free to say no."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "In the report, people in the gathering could share in the good of helping.",
+    "A kind introduction gives Safa no claim on another pupil’s time."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A request in a gathering · PDF p. 46",
+      "usage": "Account retold in “A request in a gathering”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "After offering help · PDF pp. 46–47",
+      "usage": "Speaker’s explanation summarised in “After offering help”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "An introduction at the club · PDF pp. 46–47",
+      "usage": "Basis for the original study activity “An introduction at the club”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF pp. 46–47 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}

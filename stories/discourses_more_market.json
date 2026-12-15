@@ -1,0 +1,84 @@
+{
+  "id": "discourses_more_market",
+  "title": "The Boxes Behind the Counter",
+  "subtitle": "A question about fair dealing in Ramadan",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "discourses_more_market",
+  "status": "draft",
+  "editorialNote": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I · Discourse 5 · PDF p. 63 (111-page edition). This reading explores the speaker’s reasoning. Independent scholarly review is pending.",
+  "summary": "Two shopkeepers put boxes out of sight. One is saving an order for a customer. The other wants people to believe supplies are scarce. What difference does the purpose make?",
+  "sections": [
+    {
+      "heading": "A month of fellow feeling",
+      "certainty": "editorial",
+      "label": "Usmani’s explanation · PDF p. 63",
+      "paragraphs": [
+        "Usmani describes Ramadan as a time to practise patience and sympathy for others. He gives an example of traders holding back goods so they can charge more when customers have difficulty finding what they need. He asks how that behaviour fits the spirit of the month."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two sets of boxes",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 63",
+      "paragraphs": [
+        "In a classroom market, Farah has a list of customers who have already ordered supplies. She labels their boxes and leaves them behind the counter for collection. In the next stall, Tariq hides unreserved boxes and tells shoppers that almost nothing is left. He hopes they will agree to a higher price."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the class checks",
+      "certainty": "editorial",
+      "label": "Original learning example · PDF p. 63",
+      "paragraphs": [
+        "A pupil passing the stalls sees boxes behind both counters. Before making a judgement, she checks which boxes were promised to customers and what each shopkeeper told shoppers about the available stock."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Usmani criticises holding goods back to profit from other people’s difficulty.",
+    "The class checks the orders and the sellers’ words before drawing a conclusion."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "A month of fellow feeling · PDF p. 63",
+      "usage": "Speaker’s explanation summarised in “A month of fellow feeling”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "Two sets of boxes · PDF p. 63",
+      "usage": "Basis for the original study activity “Two sets of boxes”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "locator": "What the class checks · PDF p. 63",
+      "usage": "Basis for the original study activity “What the class checks”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Mufti Muhammad Taqi Usmani, Discourses on Islamic Way of Life, volume I",
+      "file": "nur_quizbooks/24672456-discourses-on-islamic-way-of-life-v1-mufti-taqi-usmani.pdf",
+      "locator": "PDF p. 63 (111-page edition)",
+      "usage": "Translated by Iqbal Hussain Ansari. Page numbers refer to the supplied PDF."
+    }
+  ]
+}
