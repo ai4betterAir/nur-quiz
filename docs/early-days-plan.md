@@ -1,12 +1,59 @@
 # Book 4 · Early Days by Ibn Kathīr
 
-## Before adding material
+[Open the full collection](https://ai4betterair.github.io/nur-quiz/early-days.html) · [Read the 24 additions](https://ai4betterair.github.io/nur-quiz/early-days.html?view=new#contents) · [View all 120 new questions in order](question-progress.md#500-the-book-before-the-book)
+
+The collection now has **81 readings and 480 questions**. The “New lessons only” view shows the latest 24 readings and 120 questions across all 12 sections. They add 40 questions on prophets, 25 on hadith, 20 on manners, 15 on history, 15 on the Qur’an and five on worship.
+
+## Second selection
+
+The [first release](#first-release-inventory) has 57 readings and 360 questions in 12 sections. The [separate 63-question bank](../quiz/early_days_prophets_quiz.json) now has a [nine-part topic guide](../stories/guide_early_days_prophets.json) and a [source review](standalone-sources.md). Its questions stay in topic practice, outside the book total.
+
+### Selection decisions
+
+- Keep every existing bank and the relative order of the 57 readings. Add at least one lesson to each section. The two opening lessons cover the publisher’s workflow and a day of sermons. The [editorial marks](../stories/early_editors.json) and [the meeting in Damascus](../stories/hearts_edition.json) already have questions.
+- Follow new passages about provision, the eclipse, Jibrīl and responding to anger. Keep the earlier lessons about the Friday gathering, the first greeting, the Ark and the she-camel intact.
+- Return to familiar stories for different details. Compare the two interpretations of *qarn* without fixing a date. Distinguish the Qur’anic account of Yūsuf’s shirt from a commentator’s suggestion about a missing tear. Keep the visitors’ assumptions about Ayyūb separate from what they observed.
+- Use PDF page numbers in the supplied 357-page translation, starting with the cover. Identify verses, reports, explanatory comments and newly written examples in each reading. These selections span the book and leave other passages for future study. Independent scholarly review is pending.
+- Check all new prompts against the question banks, verify references and answer explanations, and test both reading paths and both quiz modes.
+
+### Second selection inventory
+
+Each reading adds five questions. [Current reading order](../stories/early-days-book.json).
+
+| Lesson | Section | PDF pages | Topic | Focus and quiz |
+| --- | ---: | --- | --- | --- |
+| [The Book Before the Book](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_edition&view=new) | 1 | 9–10, 16 | History | Two prefaces on the work of abridging, checking and translating · [5 questions](../quiz/early_more_edition_quiz.json) |
+| [A Day of Listening](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_sermon&view=new) | 1 | 32–33 | Hadith | Abū Zayd’s account of the pauses and Abū Saʿīd’s memory of sunset · [5 questions](../quiz/early_more_sermon_quiz.json) |
+| [What Follows the Rain?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_pasture&view=new) | 2 | 45–46 | Qur’an | Water, pasture and those who benefit in 21:30 and 79:30–33 · [5 questions](../quiz/early_more_pasture_quiz.json) |
+| [Where Does the List End?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_rivers&view=new) | 3 | 60 | Qur’an | Why a passage about rivers leads to counting blessings in 14:32–34 · [5 questions](../quiz/early_more_rivers_quiz.json) |
+| [When the Light Changes](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_eclipse&view=new) | 3 | 76 | Qur’an | The signs in 41:37 and the sermon on an eclipse · [5 questions](../quiz/early_more_eclipse_quiz.json) |
+| [Two Questions About Jibrīl](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_horizon&view=new) | 4 | 87 | Hadith | Masrūq asks ʿĀʾishah about two verses and the Prophet ﷺ asks about visits · [5 questions](../quiz/early_more_horizon_quiz.json) |
+| [The Road to a Study Circle](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_help&view=new) | 4 | 100 | Manners | Relieving hardship, helping a companion and learning together · [5 questions](../quiz/early_more_help_quiz.json) |
+| [When Voices Rose](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_anger&view=new) | 5 | 112–113 | Manners | Two men argue and the Prophet ﷺ offers a way to pause · [5 questions](../quiz/early_more_anger_quiz.json) |
+| [At the Door and at the Table](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_home&view=new) | 5 | 114–115 | Worship | Jābir on remembering Allah during everyday routines · [5 questions](../quiz/early_more_home_quiz.json) |
+| [What Was Mūsā Asking Ādam?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_debate&view=new) | 6 | 139–140 | Hadith | The exchange in a report and the later discussion of repentance · [5 questions](../quiz/early_more_debate_quiz.json) |
+| [The Errand of Ādam’s Sons](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_fruit&view=new) | 6 | 150 | Prophets | A memory of hearing Ubayy ibn Kaʿb in Madinah · [5 questions](../quiz/early_more_fruit_quiz.json) |
+| [How Long Is a Qarn?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_word&view=new) | 7 | 154–155 | History | How two readings of a word affect a historical calculation · [5 questions](../quiz/early_more_word_quiz.json) |
+| [What the Leaders Could See](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_worth&view=new) | 7 | 162–163 | Prophets | How Nūḥ answers a judgement about his followers in 11:27–31 · [5 questions](../quiz/early_more_worth_quiz.json) |
+| [Three Ways to Say Thank You](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_thanks&view=new) | 7 | 173 | Manners | A verse about Nūḥ and the image in a line of poetry · [5 questions](../quiz/early_more_thanks_quiz.json) |
+| [Buildings on the Heights](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_heights&view=new) | 8 | 184 | Prophets | Hūd asks about purpose and permanence in 26:128–135 · [5 questions](../quiz/early_more_heights_quiz.json) |
+| [Beyond the Garden Walls](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_orchard&view=new) | 8 | 197 | Prophets | Ṣāliḥ asks about security and leadership in 26:146–152 · [5 questions](../quiz/early_more_orchard_quiz.json) |
+| [As the Walls Grew Taller](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_stone&view=new) | 9 | 243, 245 | History | The use and placement of Maqām Ibrāhīm · [5 questions](../quiz/early_more_stone_quiz.json) |
+| [A Question About the Foundations](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_design&view=new) | 9 | 247–248 | Hadith | ʿĀʾishah asks why a change to the Kaʿbah was deferred · [5 questions](../quiz/early_more_design_quiz.json) |
+| [What Did the Questioner Mean?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_honour&view=new) | 9 | 256–257 | Hadith | Three answers to a question about honour · [5 questions](../quiz/early_more_honour_quiz.json) |
+| [How Far Away Is a Warning?](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_near&view=new) | 10 | 283–284 | Prophets | Shuʿayb on the nearness of Lūṭ’s people and the invitation in 11:89–90 · [5 questions](../quiz/early_more_near_quiz.json) |
+| [What the Brothers Brought Home](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_shirt&view=new) | 11 | 301–302 | Prophets | The evening story in 12:16–18 and a detail added by commentators · [5 questions](../quiz/early_more_shirt_quiz.json) |
+| [Before the Messenger Arrived](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_scent&view=new) | 11 | 330–331 | Prophets | What Yaʿqūb noticed in 12:94–96 and the explanation attributed to Ibn ʿAbbās · [5 questions](../quiz/early_more_scent_quiz.json) |
+| [The Two Visitors](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_visitors&view=new) | 12 | 337–338 | Manners | A report about Ayyūb, a mistaken judgement and his wife’s care · [5 questions](../quiz/early_more_visitors_quiz.json) |
+| [From the Depths to the Shore](https://ai4betterair.github.io/nur-quiz/story.html?id=early_more_darkness&view=new) | 12 | 355 | Prophets | How the commentators read 21:87 alongside 37:143–146 · [5 questions](../quiz/early_more_darkness_quiz.json) |
+
+## First release assessment
 
 The [starting revision](https://github.com/ai4betterAir/nur-quiz/tree/8f693cdda4f191c153ea64c9b0230e9752111980) contains **29 lessons with 220 questions** citing the 357-page English PDF of *Early Days* from *Al-Bidāyah wa-l-Nihāyah*. That includes 25 original lessons with 203 questions and four later additions with 17 questions. All 29 lessons are included with their existing quiz banks.
 
 A [separate bank](../quiz/early_days_prophets_quiz.json) contains 63 standalone prompts under the Early Days name. They lack individual passage references. Leave them in topic practice and check them for overlap, without counting them as verified lessons from this edition. Compare the other Islamic Studies quizzes as well, especially al-Saʿdī’s accounts of the prophets.
 
-## Reading plan
+## First release plan
 
 Use the PDF contents on pages 3–6. The rows are twelve teaching sections, with selections across the volume. Each new reading has five questions. The 28 new readings add 140 questions for a combined collection of 57 lessons with 360 questions. The contents page offers both reading orders.
 
@@ -31,11 +78,11 @@ Use the PDF contents on pages 3–6. The rows are twelve teaching sections, with
 - Prefer new episodes and questions that turn on a different detail from previous lessons. Avoid building quizzes around uncertain dates, unverified names, disputed durations or the volume’s historical models of nature.
 - Check prompt overlap, distinct answer choices, explanations and links. Verify the topic totals, the full and filtered contents, lesson navigation, feedback, and live publication. Independent subject review is still needed.
 
-## Lesson inventory
+## First release inventory
 
-[New lessons only](https://ai4betterair.github.io/nur-quiz/early-days.html?view=new#contents) · [All lessons](https://ai4betterair.github.io/nur-quiz/early-days.html) · [Question register](question-progress.md)
+[First release reading order](https://github.com/ai4betterAir/nur-quiz/blob/c52b5335d671d745f59771227bcb11370072a82c/stories/early-days-book.json) · [All lessons](https://ai4betterair.github.io/nur-quiz/early-days.html) · [Question register](question-progress.md)
 
-The page column identifies the passages selected from the supplied PDF. The lessons link to the source notes, and each number in the final column opens the exact question bank. The collection is a guided selection across the volume. It does not convert every passage or independently authenticate every report.
+“New” in this table refers to the first release. The page column identifies the passages selected from the supplied PDF. The lessons link to the source notes, and each number in the final column opens the exact question bank. The collection is a guided selection across the volume. It does not convert every passage or independently authenticate every report.
 
 | Lesson in book order | Status | PDF pages | Questions and answers |
 | --- | --- | --- | ---: |
@@ -97,7 +144,7 @@ The page column identifies the passages selected from the supplied PDF. The less
 | [56. Prophet Yūnus: The Call in the Darkness](https://ai4betterair.github.io/nur-quiz/story.html?id=prophet_yoonus) | Existing | 351–357 | [10](../quiz/prophet_yoonus_quiz.json) |
 | [57. The Greeting That Went Unanswered](https://ai4betterair.github.io/nur-quiz/story.html?id=early_reminder) | New | 356 | [5](../quiz/early_reminder_quiz.json) |
 
-## Follow-up review
+## First release review notes
 
 The lesson about the letter on PDF page 78 asks about the reported exchange and its attribution. The discussion of the sky distinguishes these accounts from scientific explanations. The land dispute and the collection box include original classroom examples. The account of the threshold on page 234 focuses on the later visit and the family’s understanding of the message.
 

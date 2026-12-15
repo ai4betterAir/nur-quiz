@@ -1,0 +1,85 @@
+{
+  "id": "early_more_help",
+  "title": "The Road to a Study Circle",
+  "subtitle": "What happens on the way to learning",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "early_more_help",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 100 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A report from Abū Hurayrah begins with someone facing a difficulty. By the end, people are learning together in a mosque. Follow the different ways people help one another along the way.",
+  "sections": [
+    {
+      "heading": "Easing another person’s difficulty",
+      "certainty": "tradition",
+      "label": "Reported account · Aḥmad via Abū Hurayrah, first part · PDF p. 100",
+      "paragraphs": [
+        "The Prophet ﷺ spoke about someone helping a believer through a hardship in this world. He described relief from Allah on the Day of Resurrection for the person who gave that help. He also spoke of Allah helping a servant for as long as that servant is helping a brother."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two paths and a gathering",
+      "certainty": "tradition",
+      "label": "Reported account · Aḥmad via Abū Hurayrah, continuation · PDF p. 100",
+      "paragraphs": [
+        "The next image is a person setting out in search of knowledge. Allah makes a path to Paradise easier for that learner. Then we see people gathered in a mosque, reciting and studying the Qur’an together. They receive tranquillity and mercy, and angels surround them.",
+        "A final reminder concerns family background. If someone falls behind in doing good, a distinguished family name will never make up the distance."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A seat beside a classmate",
+      "certainty": "editorial",
+      "label": "Original learning example · Reflection on helping and learning · PDF p. 100",
+      "paragraphs": [
+        "Yasmin reaches a study group early. A new pupil is still searching through the book for today’s passage. Yasmin opens her copy at the right place and invites the pupil to read alongside her."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Relieving a difficulty can be part of the journey towards learning.",
+    "The closing reminder directs attention to a learner’s own deeds."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Aḥmad via Abū Hurayrah, first part · PDF p. 100",
+      "usage": "Source for “Easing another person’s difficulty”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Aḥmad via Abū Hurayrah, continuation · PDF p. 100",
+      "usage": "Source for “Two paths and a gathering”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Reflection on helping and learning · PDF p. 100",
+      "usage": "Basis for the original example “A seat beside a classmate”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 100 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

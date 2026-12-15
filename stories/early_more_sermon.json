@@ -1,0 +1,66 @@
+{
+  "id": "early_more_sermon",
+  "title": "A Day of Listening",
+  "subtitle": "Prayers mark the pauses in two memories",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "early_more_sermon",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 32–33 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "How would you describe a long day of listening if you had no written timetable? Abū Zayd remembered each time the Prophet ﷺ stepped down from the pulpit. Abū Saʿīd remembered an image drawn from the setting sun.",
+  "sections": [
+    {
+      "heading": "The speaker returns",
+      "certainty": "tradition",
+      "label": "Reported account · Aḥmad via Abū Zayd al-Anṣārī · PDF p. 32",
+      "paragraphs": [
+        "The Prophet ﷺ led the dawn prayer, Fajr, then climbed the pulpit to speak. At midday he came down for Ẓuhr. He went back up, spoke until the afternoon prayer, ʿAṣr, and came down to pray again. One more time he returned to speak, continuing until sunset.",
+        "Abū Zayd recalled that the Prophet ﷺ spoke about the past, the present and the future. He observed that the listeners who remembered most knew most about what had been said."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An image at sunset",
+      "certainty": "tradition",
+      "label": "Reported account · Aḥmad via Abū Saʿīd al-Khudrī · PDF pp. 32–33",
+      "paragraphs": [
+        "In a separate account, Abū Saʿīd remembered a sermon after ʿAṣr. Some listeners retained what they heard and others forgot. As the sun set, the Prophet ﷺ invited them to compare the little that was left of the day with the part already gone. He used that comparison to speak about the remaining life of this world."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Zayd used the prayers to mark the stages of the day.",
+    "Abū Saʿīd remembered a comparison that the listeners could see for themselves."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Aḥmad via Abū Zayd al-Anṣārī · PDF p. 32",
+      "usage": "Source for “The speaker returns”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Aḥmad via Abū Saʿīd al-Khudrī · PDF pp. 32–33",
+      "usage": "Source for “An image at sunset”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 32–33 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

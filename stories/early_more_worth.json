@@ -1,0 +1,84 @@
+{
+  "id": "early_more_worth",
+  "title": "What the Leaders Could See",
+  "subtitle": "How Nūḥ answered a judgement about his followers",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_more_worth",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 162–163 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Some leaders saw little to admire in the circumstances of Nūḥ and his followers. Nūḥ asked them to consider whether there might be something their eyes had missed.",
+  "sections": [
+    {
+      "heading": "A question in answer to an accusation",
+      "certainty": "quran",
+      "label": "Qur’an 11:27–28 · PDF p. 162",
+      "paragraphs": [
+        "The leaders claimed that Nūḥ and his followers had no special merit over them. They accused them of lying. Nūḥ asked them to imagine that he had clear evidence from his Lord and had received mercy, but that this mercy was hidden from their view. Could he force them to accept what they disliked?"
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The way he spoke",
+      "certainty": "editorial",
+      "label": "Commentary · Commentary on Hūd 11:27–28 · PDF p. 162",
+      "paragraphs": [
+        "Ibn Kathīr explains what the leaders thought they could judge, including appearance, possessions and circumstances. Then he draws attention to Nūḥ’s courtesy. Even after their accusation, Nūḥ addressed them as his people and invited them to think through a question."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Claims Nūḥ declined to make",
+      "certainty": "quran",
+      "label": "Qur’an 11:31 · PDF p. 163",
+      "paragraphs": [
+        "Nūḥ made clear that he held no claim to Allah’s treasures, knowledge of the unseen or the status of an angel. He also refused to say that Allah would withhold all good from the believers whom the leaders looked down on. To pass such a judgement would be unjust."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The leaders judged what was visible to them.",
+    "Nūḥ answered gently and recognised limits on what he could claim."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:27–28",
+      "usage": "Source for “A question in answer to an accusation”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Commentary on Hūd 11:27–28 · PDF p. 162",
+      "usage": "Source for “The way he spoke”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:31",
+      "usage": "Source for “Claims Nūḥ declined to make”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 162–163 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

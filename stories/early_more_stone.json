@@ -1,0 +1,84 @@
+{
+  "id": "early_more_stone",
+  "title": "As the Walls Grew Taller",
+  "subtitle": "An object that mattered to builders and worshippers",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "early_more_stone",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 243, 245 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "While Ibrāhīm and Ismāʿīl were building the Kaʿbah, the wall rose beyond easy reach. The book connects a practical solution to a place that worshippers would come to know.",
+  "sections": [
+    {
+      "heading": "A little more height",
+      "certainty": "editorial",
+      "label": "Commentary · Explanation of Maqām Ibrāhīm and Qur’an 3:97 · PDF p. 245",
+      "paragraphs": [
+        "Ibn Kathīr describes the point at which Ibrāhīm could no longer reach the top of the growing wall. His son Ismāʿīl put a stone in place for him to stand on. The author identifies it with Maqām Ibrāhīm, the standing place of Ibrāhīm."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A place for prayer",
+      "certainty": "quran",
+      "label": "Qur’an 2:125 · PDF pp. 243, 245",
+      "paragraphs": [
+        "In the passage about the Sacred House, Allah directs worshippers to take the standing place of Ibrāhīm as a place of prayer. The verse also speaks of people circling the House, staying there for worship, bowing and prostrating."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Making room to move",
+      "certainty": "editorial",
+      "label": "Commentary · Ibn Kathīr’s account of ʿUmar and the stone · PDF p. 245",
+      "paragraphs": [
+        "According to Ibn Kathīr, the stone once stood beside the wall of the Kaʿbah. He relates that ʿUmar ibn al-Khaṭṭāb moved it a little farther from the House. This made room for worshippers performing ṭawāf, the act of circling the Kaʿbah."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The stone met a practical need as the wall rose.",
+    "The account of its later position considers the movement of people in worship."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Explanation of Maqām Ibrāhīm and Qur’an 3:97 · PDF p. 245",
+      "usage": "Source for “A little more height”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:125",
+      "usage": "Source for “A place for prayer”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Ibn Kathīr’s account of ʿUmar and the stone · PDF p. 245",
+      "usage": "Source for “Making room to move”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 243, 245 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

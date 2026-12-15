@@ -86,8 +86,8 @@ const collections = [
   },
   {
     id: "early-days", title: "Early Days by Ibn Kathīr", page: "early-days.html",
-    source: "Early Days - Ibn Katheer.pdf", first: "early_editors",
-    parts: 12, bookends: false, newPrefix: "early_"
+    source: "Early Days - Ibn Katheer.pdf", first: "early_more_edition",
+    parts: 12, bookends: false, newPrefix: "early_more_"
   },
   {
     id: "seerah", title: "The Life of the Prophet Muḥammad · Vol. II", page: "seerah.html",

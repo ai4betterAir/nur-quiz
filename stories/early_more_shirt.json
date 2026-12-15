@@ -1,0 +1,85 @@
+{
+  "id": "early_more_shirt",
+  "title": "What the Brothers Brought Home",
+  "subtitle": "A story, a piece of clothing and a father’s doubts",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_more_shirt",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 301–302 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Yūsuf’s brothers returned home crying. They had an explanation ready for their father and something to show him. Yaʿqūb had to decide what that object really told him.",
+  "sections": [
+    {
+      "heading": "Their account of the evening",
+      "certainty": "quran",
+      "label": "Qur’an 12:16–18 · PDF p. 301",
+      "paragraphs": [
+        "The brothers arrived in the evening. They said that they had gone racing and left Yūsuf with their belongings. They claimed that a wolf had taken him. Even as they spoke, they told their father that they expected him to doubt their words.",
+        "They showed him Yūsuf’s shirt with a false bloodstain. Yaʿqūb recognised that the story they presented had been devised by them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A detail about the cloth",
+      "certainty": "editorial",
+      "label": "Commentary · Commentary on Yūsuf 12:17–18 · PDF p. 302",
+      "paragraphs": [
+        "Ibn Kathīr explains that the brothers wanted the stain to make their story convincing. He then mentions a suggestion passed down about the cloth. They had forgotten to tear it. The book introduces this as something people have said. The verse itself mentions the false blood."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two lines in a notebook",
+      "certainty": "editorial",
+      "label": "Original learning example · Comparing verse and commentary · PDF pp. 301–302",
+      "paragraphs": [
+        "A student underlines “false blood” in a summary of the verse. In the margin she adds, “One explanation says the cloth was still intact.” She can now find both details again and see which source provided each one."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The brothers brought an object to support their account.",
+    "The commentary preserves a suggestion about an untorn shirt."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:16–18",
+      "usage": "Source for “Their account of the evening”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Commentary on Yūsuf 12:17–18 · PDF p. 302",
+      "usage": "Source for “A detail about the cloth”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Comparing verse and commentary · PDF pp. 301–302",
+      "usage": "Basis for the original example “Two lines in a notebook”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 301–302 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

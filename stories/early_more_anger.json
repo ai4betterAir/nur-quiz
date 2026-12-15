@@ -1,0 +1,85 @@
+{
+  "id": "early_more_anger",
+  "title": "When Voices Rose",
+  "subtitle": "A witness remembers a quarrel and a moment to pause",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "early_more_anger",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 112–113 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Two men were trading insults. Sulaymān ibn Ṣurad, who was sitting nearby, could see how angry one of them had become. The Prophet ﷺ offered a way to interrupt the exchange.",
+  "sections": [
+    {
+      "heading": "What helps a person see clearly?",
+      "certainty": "quran",
+      "label": "Qur’an 7:200–201 · PDF pp. 112–113",
+      "paragraphs": [
+        "Sūrah al-Aʿrāf tells a person troubled by an evil whisper to seek protection with Allah. The next verse pictures people who remember Allah when a troubling thought comes. That remembrance helps them see clearly again."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A face in the crowd",
+      "certainty": "tradition",
+      "label": "Reported account · Al-Bukhārī via Sulaymān ibn Ṣurad · PDF p. 113",
+      "paragraphs": [
+        "Sulaymān recalled two men insulting each other in the Prophet’s presence. One was so angry that his face had turned red. The Prophet ﷺ said that words seeking Allah’s protection from Satan could help him calm down.",
+        "Those sitting nearby tried to draw the man’s attention to what the Prophet ﷺ had said. He answered defensively, as though he thought they were questioning his state of mind."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The unfinished reply",
+      "certainty": "editorial",
+      "label": "Original learning example · Reflection on the quarrel · PDF p. 113",
+      "paragraphs": [
+        "A teammate blames Bilal for a lost point. Bilal has an insult ready. He pauses, remembers Allah and asks to talk about the play once they have both settled down. The disagreement is still there, but the next exchange can go differently."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Sulaymān described a visible sign of anger and the words offered in response.",
+    "A pause can give a person time to choose a different reply."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:200–201",
+      "usage": "Source for “What helps a person see clearly?”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al-Bukhārī via Sulaymān ibn Ṣurad · PDF p. 113",
+      "usage": "Source for “A face in the crowd”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Reflection on the quarrel · PDF p. 113",
+      "usage": "Basis for the original example “The unfinished reply”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 112–113 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

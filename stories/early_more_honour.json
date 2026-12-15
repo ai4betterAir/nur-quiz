@@ -1,0 +1,84 @@
+{
+  "id": "early_more_honour",
+  "title": "What Did the Questioner Mean?",
+  "subtitle": "One question about honour receives three answers",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "early_more_honour",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 256–257 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Someone asked the Prophet ﷺ who was most noble. The first answer drew a request for clarification. So did the next one. Each reply helps the reader hear a different meaning in the original question.",
+  "sections": [
+    {
+      "heading": "The first answer",
+      "certainty": "tradition",
+      "label": "Reported account · Abū Hurayrah on the question of nobility · PDF pp. 256–257",
+      "paragraphs": [
+        "The Prophet ﷺ began with a quality a person could cultivate, mindfulness of Allah. The person who had asked the question explained that they had something else in mind."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A person and a family",
+      "certainty": "tradition",
+      "label": "Reported account · Abū Hurayrah, second answer · PDF p. 257",
+      "paragraphs": [
+        "The Prophet ﷺ then named Yūsuf. He described a prophet whose father and grandfather were prophets and whose great-grandfather was Ibrāhīm, the close friend of Allah. This answer carried the listener through several generations of one family. Again the listeners said they meant something else."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The final clarification",
+      "certainty": "tradition",
+      "label": "Reported account · Abū Hurayrah, concluding exchange · PDF p. 257",
+      "paragraphs": [
+        "The Prophet ﷺ understood that the question concerned Arab ancestry. He explained that those who had stood out for good qualities before Islam could stand out in Islam too. His reply attached an important condition. They needed understanding of the religion."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The same question can ask about personal character, an individual or ancestry.",
+    "The last reply includes a condition about understanding."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Abū Hurayrah on the question of nobility · PDF pp. 256–257",
+      "usage": "Source for “The first answer”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Abū Hurayrah, second answer · PDF p. 257",
+      "usage": "Source for “A person and a family”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Abū Hurayrah, concluding exchange · PDF p. 257",
+      "usage": "Source for “The final clarification”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 256–257 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

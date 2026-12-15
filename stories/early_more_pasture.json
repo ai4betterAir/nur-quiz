@@ -1,0 +1,84 @@
+{
+  "id": "early_more_pasture",
+  "title": "What Follows the Rain?",
+  "subtitle": "Following the water through two passages",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "early_more_pasture",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 45–46 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Start with a spring of water and follow it in your imagination. Where might you see its effects after the water itself has gone from sight? Ibn Kathīr follows that question through the landscape.",
+  "sections": [
+    {
+      "heading": "A question about life",
+      "certainty": "quran",
+      "label": "Qur’an 21:30, 32 · PDF p. 45",
+      "paragraphs": [
+        "In Sūrah al-Anbiyāʾ, a verse connects every living thing with water and asks its listeners to reflect on belief. A nearby verse turns their gaze upwards. It describes the sky as a protected roof and asks them to notice the signs they pass over."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What comes from the ground",
+      "certainty": "quran",
+      "label": "Qur’an 79:30–33 · PDF pp. 45–46",
+      "paragraphs": [
+        "Sūrah al-Nāziʿāt draws attention to water and pasture brought forth from the earth, and to mountains set firmly in place. The passage names both people and their livestock as beneficiaries. Pasture is land where animals can graze."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "From a spring to a harvest",
+      "certainty": "editorial",
+      "label": "Commentary · Commentary on 21:30 and 79:30–33 · PDF pp. 45–46",
+      "paragraphs": [
+        "Ibn Kathīr describes wind, rain, running springs and flowing rivers. He invites the reader to picture crops growing and fruit appearing. Follow the water as far as a ripe fruit and you can see how the commentary helps explain the idea of provision."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "One passage connects water with life and another names the recipients of provision.",
+    "The commentary gives a series of images that help a reader follow the water."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "21:30, 32",
+      "usage": "Source for “A question about life”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "79:30–33",
+      "usage": "Source for “What comes from the ground”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Commentary on 21:30 and 79:30–33 · PDF pp. 45–46",
+      "usage": "Source for “From a spring to a harvest”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 45–46 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

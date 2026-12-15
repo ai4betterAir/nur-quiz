@@ -1,0 +1,84 @@
+{
+  "id": "early_more_orchard",
+  "title": "Beyond the Garden Walls",
+  "subtitle": "Ṣāliḥ asks how secure a good harvest can make a town",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_more_orchard",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 197 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "The people of Thamūd had green fields and water close at hand. Ṣāliḥ began with things his neighbours could see and ended by asking them to think about the people they followed.",
+  "sections": [
+    {
+      "heading": "Looking across the fields",
+      "certainty": "quran",
+      "label": "Qur’an 26:146–148 · PDF p. 197",
+      "paragraphs": [
+        "Ṣāliḥ asked whether his people expected to remain secure among all the things they enjoyed. The passage takes the listener past gardens and springs, fields of crops and date palms with tender clusters."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Whose directions should they follow?",
+      "certainty": "quran",
+      "label": "Qur’an 26:149–152 · PDF p. 197",
+      "paragraphs": [
+        "The people were skilled builders as well as growers. Ṣāliḥ called them to be mindful of Allah and to obey him as Allah’s messenger. He warned them against following the orders of people who spread harm in the land and did nothing to put things right."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A decision at the orchard",
+      "certainty": "editorial",
+      "label": "Original learning example · Reflection on 26:151–152 · PDF p. 197",
+      "paragraphs": [
+        "Two pupils look after the class orchard. One notices a broken watering pipe and asks for help repairing it. Another asks the group to cover the puddle with leaves until the teacher has gone. Which suggestion would leave the orchard better than they found it?"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The gardens made the question about security immediate for the listeners.",
+    "Ṣāliḥ asked his people to consider the effects of following a leader’s directions."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "26:146–148",
+      "usage": "Source for “Looking across the fields”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "26:149–152",
+      "usage": "Source for “Whose directions should they follow?”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Reflection on 26:151–152 · PDF p. 197",
+      "usage": "Basis for the original example “A decision at the orchard”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 197 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

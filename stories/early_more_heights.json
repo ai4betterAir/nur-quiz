@@ -1,0 +1,84 @@
+{
+  "id": "early_more_heights",
+  "title": "Buildings on the Heights",
+  "subtitle": "Hūd asks why a building is there",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_more_heights",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 184 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Imagine travelling past a row of impressive buildings high above the road. What would you ask about them? Hūd wanted his people to think about why they built and how long they expected to stay.",
+  "sections": [
+    {
+      "heading": "What will last?",
+      "certainty": "quran",
+      "label": "Qur’an 26:128–129 · PDF p. 184",
+      "paragraphs": [
+        "Hūd questioned the people of ʿĀd about what they built on high ground for little purpose. He asked whether they were building as though they could live there for ever. The questions invited them to think about what their work was for."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "More than one picture",
+      "certainty": "editorial",
+      "label": "Commentary · Commentary on al-Shuʿarāʾ 26:128–129 · PDF p. 184",
+      "paragraphs": [
+        "Ibn Kathīr describes grand structures their builders had little use for. He records several suggestions for the word maṣāniʿ, including palaces, pigeon towers and water sources. The examples give readers different pictures. The question about expecting to remain for ever still stands."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Remembering what they were given",
+      "certainty": "quran",
+      "label": "Qur’an 26:131–135 · PDF p. 184",
+      "paragraphs": [
+        "Hūd turned his listeners’ attention to the One who had provided for them. He reminded them of cattle, children, gardens and springs. He wanted them to be mindful of Allah and warned that he feared for them."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Hūd asked people to examine the purpose of their work.",
+    "The commentary gives more than one way of picturing the structures."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "26:128–129",
+      "usage": "Source for “What will last?”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Commentary on al-Shuʿarāʾ 26:128–129 · PDF p. 184",
+      "usage": "Source for “More than one picture”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "26:131–135",
+      "usage": "Source for “Remembering what they were given”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 184 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

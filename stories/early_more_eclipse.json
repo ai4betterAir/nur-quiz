@@ -1,0 +1,84 @@
+{
+  "id": "early_more_eclipse",
+  "title": "When the Light Changes",
+  "subtitle": "A sermon about what people see in the sky",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "early_more_eclipse",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 76 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Two striking sights can happen on the same day. Is that enough to say that one caused the other? In a sermon about an eclipse, the Prophet ﷺ addressed a connection people might imagine.",
+  "sections": [
+    {
+      "heading": "Four signs",
+      "certainty": "quran",
+      "label": "Qur’an 41:37 · PDF p. 76",
+      "paragraphs": [
+        "Sūrah Fuṣṣilat names the night and day, then the sun and moon. All four are signs that direct attention to Allah. The verse tells people to bow down in worship to the One who created the sun and moon."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A connection the sermon rules out",
+      "certainty": "tradition",
+      "label": "Reported account · Al-Bukhārī and Muslim on the eclipse prayer · PDF p. 76",
+      "paragraphs": [
+        "In the sermon about the eclipse, the Prophet ﷺ called the sun and moon signs of Allah. He explained that an eclipse does not occur because of any person’s death or life."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two entries in a diary",
+      "certainty": "editorial",
+      "label": "Original learning example · Reflection on the eclipse sermon · PDF p. 76",
+      "paragraphs": [
+        "Imagine a diary that records an eclipse and the death of a famous person under the same date. A student writes, “These happened on the same day.” Another writes, “The death caused the eclipse.” The second sentence adds a claim that the first never made."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The verse directs worship to the Creator of the signs.",
+    "A shared date alone cannot show that one event caused the other."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "41:37",
+      "usage": "Source for “Four signs”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al-Bukhārī and Muslim on the eclipse prayer · PDF p. 76",
+      "usage": "Source for “A connection the sermon rules out”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Reflection on the eclipse sermon · PDF p. 76",
+      "usage": "Basis for the original example “Two entries in a diary”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 76 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

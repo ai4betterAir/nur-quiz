@@ -1,0 +1,66 @@
+{
+  "id": "early_more_fruit",
+  "title": "The Errand of Ādam’s Sons",
+  "subtitle": "An old man speaking in Madinah and a search long ago",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_more_fruit",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 150 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A listener in Madinah wanted to know who the older man addressing the crowd was. The answer introduces a story about a family trying to bring comfort to their father.",
+  "sections": [
+    {
+      "heading": "A question in Madinah",
+      "certainty": "tradition",
+      "label": "Reported account · ʿUtayy’s recollection of Ubayy ibn Kaʿb · PDF p. 150",
+      "paragraphs": [
+        "ʿUtayy, the son of Ḍamrah, recalled seeing a man addressing people in Madinah. When he asked who the speaker was, he learned that it was Ubayy ibn Kaʿb. The book then relates the account that Ubayy told."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A request from their father",
+      "certainty": "tradition",
+      "label": "Reported account · Account related by Ubayy ibn Kaʿb · PDF p. 150",
+      "paragraphs": [
+        "As Ādam’s life drew to a close, he told his sons that he longed for fruit from Paradise. They set out to look for something for their father. On the way they met angels who asked what they were looking for.",
+        "The sons explained that their father was ill and told the angels what he longed for. The angels asked them to return home because the time of their father’s death had come. When they returned, Ḥawwāʾ recognised the angels."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "ʿUtayy tells us how he learned the speaker’s name.",
+    "The account Ubayy relates follows the sons from their father’s request to their return."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "ʿUtayy’s recollection of Ubayy ibn Kaʿb · PDF p. 150",
+      "usage": "Source for “A question in Madinah”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Account related by Ubayy ibn Kaʿb · PDF p. 150",
+      "usage": "Source for “A request from their father”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 150 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "early_more_thanks",
+  "title": "Three Ways to Say Thank You",
+  "subtitle": "Why a poet appears in the chapter about Nūḥ",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "early_more_thanks",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 173 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A verse describes Nūḥ’s character in a few words. Ibn Kathīr pauses over one quality and brings in a poet to show how much that quality can include.",
+  "sections": [
+    {
+      "heading": "A brief description",
+      "certainty": "quran",
+      "label": "Qur’an 17:3 · PDF p. 173",
+      "paragraphs": [
+        "Sūrah al-Isrāʾ describes Nūḥ as a servant full of gratitude. What would that quality look like in daily life?"
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The poet’s three images",
+      "certainty": "editorial",
+      "label": "Commentary · Commentary and verse of poetry on gratitude · PDF p. 173",
+      "paragraphs": [
+        "Ibn Kathīr explains that gratitude can involve inward devotion, words and actions. He brings in a line of poetry in which a speaker addresses generous people. The poet uses three images, a hand, a tongue and a heart. A hand can do a kindness. A tongue can speak appreciation. The heart can recognise what has been given."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A borrowed book",
+      "certainty": "editorial",
+      "label": "Original learning example · Reflection on the poet’s images · PDF p. 173",
+      "paragraphs": [
+        "A neighbour lends Amina a book. Amina thinks about the trouble her neighbour took to find it. She thanks her for bringing it over. Before returning it, Amina smooths out the paper cover and puts the loose bookmark back in place."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Qur’anic description introduces the theme of gratitude.",
+    "The poem gives a reader a way to recognise different expressions of gratitude."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "17:3",
+      "usage": "Source for “A brief description”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Commentary and verse of poetry on gratitude · PDF p. 173",
+      "usage": "Source for “The poet’s three images”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Reflection on the poet’s images · PDF p. 173",
+      "usage": "Basis for the original example “A borrowed book”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 173 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

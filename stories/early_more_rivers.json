@@ -1,0 +1,85 @@
+{
+  "id": "early_more_rivers",
+  "title": "Where Does the List End?",
+  "subtitle": "A writer stops describing maps and starts counting gifts",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "early_more_rivers",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 60 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A reader might expect the book to trace each river from its source to its mouth. Ibn Kathīr pauses to explain why he takes a different route.",
+  "sections": [
+    {
+      "heading": "Where a geographer might begin",
+      "certainty": "editorial",
+      "label": "Commentary · Section on seas and rivers · PDF p. 60",
+      "paragraphs": [
+        "Geographers, Ibn Kathīr explains, had written about the boundaries of seas, lakes that receive rivers, and the places where great rivers begin and end. He sets aside a long geographical survey here. He wants to focus on rivers mentioned in reports."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A list that keeps growing",
+      "certainty": "quran",
+      "label": "Qur’an 14:32–34 · PDF p. 60",
+      "paragraphs": [
+        "Before turning to those reports, he brings in verses from Sūrah Ibrāhīm. Rain brings forth fruit. Ships travel by sea and rivers serve people. The list reaches beyond the water to the sun and moon, then night and day.",
+        "The reader is asked to consider the scale of Allah’s blessings. Even a person who set out to count them could never complete the list."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "An apple in a lunch box",
+      "certainty": "editorial",
+      "label": "Original learning example · Reflection on 14:32–34 · PDF p. 60",
+      "paragraphs": [
+        "A class begins a list with one apple. A pupil adds the water that helped the tree grow. Another adds sunlight. What seemed to be one gift turns out to depend on others the class had almost overlooked."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The author explains which part of a broad subject he will pursue.",
+    "An everyday gift can lead us to notice many others."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Section on seas and rivers · PDF p. 60",
+      "usage": "Source for “Where a geographer might begin”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "14:32–34",
+      "usage": "Source for “A list that keeps growing”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Reflection on 14:32–34 · PDF p. 60",
+      "usage": "Basis for the original example “An apple in a lunch box”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 60 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "early_more_debate",
+  "title": "What Was Mūsā Asking Ādam?",
+  "subtitle": "A conversation followed by several explanations",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "early_more_debate",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 139–140 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Mūsā raised a question about how people came to leave Paradise. Ādam answered by recalling something special about Mūsā himself. After relating their exchange, Ibn Kathīr records several ways readers have understood it.",
+  "sections": [
+    {
+      "heading": "An answer that begins with an honour",
+      "certainty": "tradition",
+      "label": "Reported account · Al-Bukhārī via Abū Hurayrah · PDF p. 139",
+      "paragraphs": [
+        "In the report, Mūsā reproaches Ādam over the hardship that followed the departure from Paradise. Ādam begins his reply by recognising that Allah chose Mūsā to carry His message and spoke to him directly.",
+        "Ādam then asks why Mūsā blames him for something Allah had decreed before creating him. The Prophet ﷺ relates that Ādam prevailed in this exchange."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Who is speaking now?",
+      "certainty": "editorial",
+      "label": "Commentary · Discussion following the reports · PDF p. 140",
+      "paragraphs": [
+        "Ibn Kathīr tells us that people have understood the report in several ways. One explanation draws attention to repentance. On this reading, Ādam had already repented of the wrong for which he was being reproached.",
+        "That observation belongs to a discussion of the conversation. A reader quoting Ādam’s reply from the first report would need to keep the later explanation separate."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ādam starts by recalling how Allah honoured Mūsā.",
+    "The book records several interpretations of the exchange."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al-Bukhārī via Abū Hurayrah · PDF p. 139",
+      "usage": "Source for “An answer that begins with an honour”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Discussion following the reports · PDF p. 140",
+      "usage": "Source for “Who is speaking now?”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 139–140 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "early_more_visitors",
+  "title": "The Two Visitors",
+  "subtitle": "A question one friend asked another",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "early_more_visitors",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 337–338 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Two men kept coming to see Ayyūb when many others stayed away. They saw the same long illness. One thought he could explain it. His companion wanted to know what evidence he had.",
+  "sections": [
+    {
+      "heading": "A judgement challenged",
+      "certainty": "tradition",
+      "label": "Reported account · Report via Anas ibn Mālik in Ibn Abī Ḥātim and Ibn Jarīr · PDF p. 337",
+      "paragraphs": [
+        "The two men visited Ayyūb morning and evening. One claimed that Ayyūb must have done something terribly wrong. His companion asked why he would say that. All the man could point to was how long Ayyūb had been suffering.",
+        "When Ayyūb heard the accusation, he said he had no idea what the man meant. The length of an illness was something the visitor could observe. His judgement about its cause was his own."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Someone who knew his hand",
+      "certainty": "tradition",
+      "label": "Reported account · Continuation of the report via Anas · PDF pp. 337–338",
+      "paragraphs": [
+        "The account tells us that Ayyūb’s wife used to take his hand and help him back home. One day he took longer than she expected, so she turned to look for him. Allah had restored his health and he looked so different that she asked the man before her whether he had seen Ayyūb.",
+        "She thought he looked just as Ayyūb would if he were well. He told her that he was Ayyūb himself."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A missing classmate",
+      "certainty": "editorial",
+      "label": "Original learning example · Reflection on the visitors’ conversation · PDF p. 337",
+      "paragraphs": [
+        "A classmate has been absent for a week. One pupil knows which lessons the classmate missed. Another claims to know why, although nobody has heard from the family. What could the class do that would help without spreading a guess?"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An observation about someone’s hardship cannot establish a hidden fault.",
+    "The account of Ayyūb’s wife gives a concrete example of everyday care."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Report via Anas ibn Mālik in Ibn Abī Ḥātim and Ibn Jarīr · PDF p. 337",
+      "usage": "Source for “A judgement challenged”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Continuation of the report via Anas · PDF pp. 337–338",
+      "usage": "Source for “Someone who knew his hand”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Reflection on the visitors’ conversation · PDF p. 337",
+      "usage": "Basis for the original example “A missing classmate”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 337–338 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

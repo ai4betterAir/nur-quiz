@@ -1,0 +1,67 @@
+{
+  "id": "early_more_edition",
+  "title": "The Book Before the Book",
+  "subtitle": "Two prefaces tell the story of a shorter history",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "early_more_edition",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 9–10, 16 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Before Ibn Kathīr’s story of creation begins, two people explain how the English edition came together. One remembers a proposal. The other explains how the pages travelled from one team to the next.",
+  "sections": [
+    {
+      "heading": "A history with a much longer reach",
+      "certainty": "editorial",
+      "label": "Edition history · Preface to the revision · PDF pp. 9–10",
+      "paragraphs": [
+        "Ibn Kathīr’s larger history stretches from creation through the lives of the prophets and into the author’s own time. It even has a concluding portion about events still to come. This volume draws on the beginning of that larger work.",
+        "The revision preface describes a proposal to shorten the work. People with experience joined the project, drew up a plan with ten main points and went through repeated rounds of correction."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "From the Arabic pages to the English reader",
+      "certainty": "editorial",
+      "label": "Edition history · Publisher’s preface · PDF p. 16",
+      "paragraphs": [
+        "The publisher, ʿAbdul Malik Mujahid, recalls proposing an abridgement to Yoosuf Al-Hajj, who assembled a team. One way to shorten the text was to leave out lengthy poems. Darussalam’s research staff reviewed the team’s work and the Arabic text went through further editing.",
+        "Only then was the work passed to the translators. Someone still had to check the translation for accuracy before the final editing."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The preface describes a larger history than the one volume in the reader’s hands.",
+    "The team checked the work both before and after translation."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Preface to the revision · PDF pp. 9–10",
+      "usage": "Source for “A history with a much longer reach”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Publisher’s preface · PDF p. 16",
+      "usage": "Source for “From the Arabic pages to the English reader”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 9–10, 16 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

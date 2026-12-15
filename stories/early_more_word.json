@@ -1,0 +1,84 @@
+{
+  "id": "early_more_word",
+  "title": "How Long Is a Qarn?",
+  "subtitle": "The word that changes a calculation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "early_more_word",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 154–155 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Two readers find the same number in the discussion of Ādam and Nūḥ. One immediately writes a number of years. The other stops to ask what the word beside the number means.",
+  "sections": [
+    {
+      "heading": "When the unit is a century",
+      "certainty": "editorial",
+      "label": "Commentary · Discussion of the interval between Ādam and Nūḥ · PDF p. 154",
+      "paragraphs": [
+        "In the account Ibn Kathīr discusses, the interval is expressed using ten units called qarn in the singular. The English edition initially uses “centuries”. A century has a fixed length of one hundred years, so ten of them give a thousand years. The author asks what follows if that is the intended meaning."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "When the unit is a generation",
+      "certainty": "editorial",
+      "label": "Commentary · Alternative reading with Qur’an 17:17 and 23:42 · PDF p. 155",
+      "paragraphs": [
+        "Ibn Kathīr also considers a generation of people. He points to passages that speak of generations following one another, including a verse about generations after Nūḥ. A generation need not last exactly one hundred years. On this reading the interval could be much longer."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two labels for a timeline",
+      "certainty": "editorial",
+      "label": "Original learning example · Study example based on the two readings · PDF pp. 154–155",
+      "paragraphs": [
+        "On a class timeline, Huda writes “Ten centuries, if qarn means a hundred years.” Sami writes “Exactly a thousand years” in ink. Which label still makes sense to someone who has read the next page?"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A fixed unit makes the arithmetic simple.",
+    "The word chosen for the unit determines how precise a timeline can be."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Discussion of the interval between Ādam and Nūḥ · PDF p. 154",
+      "usage": "Source for “When the unit is a century”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Alternative reading with Qur’an 17:17 and 23:42 · PDF p. 155",
+      "usage": "Source for “When the unit is a generation”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Study example based on the two readings · PDF pp. 154–155",
+      "usage": "Basis for the original example “Two labels for a timeline”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 154–155 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

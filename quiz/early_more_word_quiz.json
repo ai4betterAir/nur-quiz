@@ -1,0 +1,100 @@
+[
+  {
+    "question": "How many years make up one century in the calculation in Early Days?",
+    "options": [
+      "One hundred",
+      "One thousand",
+      "Fifty",
+      "Ten"
+    ],
+    "answer": "One hundred",
+    "explanation": "The first interpretation gives each qarn the fixed length of a hundred years.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_more_word",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two prophets frame Ibn Kathīr’s discussion of the word qarn on page 154?",
+    "options": [
+      "Yaʿqūb and Yūsuf",
+      "Ibrāhīm and Ismāʿīl",
+      "Nūḥ and Hūd",
+      "Ādam and Nūḥ"
+    ],
+    "answer": "Ādam and Nūḥ",
+    "explanation": "The question concerns the interval from Ādam to Nūḥ.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_more_word",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Ibn Kathīr introduce passages about generations on the next page?",
+    "options": [
+      "To count the people on the Ark",
+      "To illustrate a second meaning of qarn",
+      "To identify when a calendar began",
+      "To list the names of Nūḥ’s relatives"
+    ],
+    "answer": "To illustrate a second meaning of qarn",
+    "explanation": "The passages illustrate a way to understand the unit as a generation of people.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_more_word",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What prevents the two interpretations of qarn from giving the same guaranteed total in years?",
+    "options": [
+      "The writer changes the number of units to twelve",
+      "The two readings count different prophets",
+      "Generations can vary in length",
+      "Centuries have a different length in each country"
+    ],
+    "answer": "Generations can vary in length",
+    "explanation": "A century is fixed at a hundred years. The discussion gives no fixed length for every generation.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_more_word",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which feature makes Huda’s timeline label more faithful to the discussion on pages 154–155?",
+    "options": [
+      "It removes the original unit from the calculation",
+      "It presents one total as the only possible date",
+      "It replaces the interval with a birth year",
+      "It states the assumption behind the calculation"
+    ],
+    "answer": "It states the assumption behind the calculation",
+    "explanation": "Huda preserves the condition under which the arithmetic works. A later reader can see why a different interpretation would change it.",
+    "learningGroup": "open",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_more_word",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  }
+]

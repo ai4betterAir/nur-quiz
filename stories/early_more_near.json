@@ -1,0 +1,84 @@
+{
+  "id": "early_more_near",
+  "title": "How Far Away Is a Warning?",
+  "subtitle": "Shuʿayb brings an earlier community close to his listeners",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_more_near",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 283–284 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Two events can be close together on a timeline. Two places can be close together on a map. Ibn Kathīr finds a third way to understand nearness when Shuʿayb speaks about an earlier people.",
+  "sections": [
+    {
+      "heading": "An appeal to his neighbours",
+      "certainty": "quran",
+      "label": "Qur’an 11:89 · PDF pp. 283–284",
+      "paragraphs": [
+        "Shuʿayb urged his people to keep their opposition to him from leading them into the mistakes of earlier communities. He recalled the peoples of Nūḥ, Hūd and Ṣāliḥ. He then drew special attention to the people of Lūṭ, describing them as near to his listeners."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Time, place and conduct",
+      "certainty": "editorial",
+      "label": "Commentary · Commentary on Hūd 11:89 · PDF p. 284",
+      "paragraphs": [
+        "Ibn Kathīr records several readings of that nearness. The earlier events could be recent in memory. The places could be near one another. And people could resemble one another in their conduct, such as taking other people’s money through deception. The author thinks these readings can fit together."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A way forward",
+      "certainty": "quran",
+      "label": "Qur’an 11:90 · PDF p. 284",
+      "paragraphs": [
+        "After warning his neighbours, Shuʿayb asked them to seek Allah’s forgiveness and turn back to Him. He reminded them that his Lord is merciful and loving. The community still had a choice about what to do next."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The same description can carry a sense of time, place and resemblance.",
+    "Shuʿayb followed his warning with a reason for hope."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:89",
+      "usage": "Source for “An appeal to his neighbours”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Commentary on Hūd 11:89 · PDF p. 284",
+      "usage": "Source for “Time, place and conduct”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "11:90",
+      "usage": "Source for “A way forward”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 283–284 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

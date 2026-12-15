@@ -1,0 +1,66 @@
+{
+  "id": "early_more_home",
+  "title": "At the Door and at the Table",
+  "subtitle": "Small moments of remembrance around the house",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "early_more_home",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 114–115 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Ibn al-Zubayr wanted to check a memory with Jābir. It concerned two familiar moments at home. Another report from Jābir takes us through the house at nightfall.",
+  "sections": [
+    {
+      "heading": "Two moments to remember",
+      "certainty": "tradition",
+      "label": "Reported account · Aḥmad via Ibn al-Zubayr and Jābir · PDF p. 114",
+      "paragraphs": [
+        "Ibn al-Zubayr asked Jābir whether he had heard the Prophet ﷺ describe someone mentioning Allah on entering the house and again when eating. Jābir confirmed that he had.",
+        "The report describes Satan finding neither lodging nor dinner when Allah is remembered at both moments. It also explains what each omission means in the account. Entry is linked to lodging and the meal to dinner."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "When evening comes",
+      "certainty": "tradition",
+      "label": "Reported account · Al-Bukhārī via Jābir ibn ʿAbdillāh · PDF p. 115",
+      "paragraphs": [
+        "Jābir also related the Prophet’s advice about closing the gates at night and mentioning Allah’s name. The same remembrance goes with covering household vessels. Even a person without a lid could place something across the vessel. A piece of wood is the example given in this edition."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Jābir confirmed what he had heard about entering and eating.",
+    "The second report brings remembrance into the work of closing up for the night."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Aḥmad via Ibn al-Zubayr and Jābir · PDF p. 114",
+      "usage": "Source for “Two moments to remember”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al-Bukhārī via Jābir ibn ʿAbdillāh · PDF p. 115",
+      "usage": "Source for “When evening comes”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 114–115 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "early_more_scent",
+  "title": "Before the Messenger Arrived",
+  "subtitle": "Yaʿqūb notices something before the news reaches him",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_more_scent",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 330–331 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "The caravan was only just setting out. Far away, Yaʿqūb spoke of Yūsuf. Those beside him doubted what he said, but the bearer of good news was already on the way.",
+  "sections": [
+    {
+      "heading": "The caravan moves",
+      "certainty": "quran",
+      "label": "Qur’an 12:94–95 · PDF pp. 330–331",
+      "paragraphs": [
+        "When the caravan departed, Yaʿqūb told the people around him that he could smell Yūsuf’s scent. He anticipated that they might question his judgement because of his age. They replied that he was falling back into an old mistake."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The messenger arrives",
+      "certainty": "quran",
+      "label": "Qur’an 12:96 · PDF p. 331",
+      "paragraphs": [
+        "The bearer of good news arrived with the shirt. After his sight returned, Yaʿqūb reminded the people around him of what he had told them earlier. He knew from Allah something that they did not know."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "How the scent travelled",
+      "certainty": "tradition",
+      "label": "Reported account · Explanation attributed to Ibn ʿAbbās via ʿAbd al-Razzāq · PDF p. 331",
+      "paragraphs": [
+        "Ibn Kathīr records an explanation from Ibn ʿAbbās. A wind carried the scent of Yūsuf’s shirt to Yaʿqūb when the caravan set out. The verse tells us what Yaʿqūb noticed. The explanation adds a way to picture how it reached him."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Yaʿqūb spoke of the scent before the messenger arrived.",
+    "The detail about the wind belongs to a reported explanation."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:94–95",
+      "usage": "Source for “The caravan moves”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "12:96",
+      "usage": "Source for “The messenger arrives”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Explanation attributed to Ibn ʿAbbās via ʿAbd al-Razzāq · PDF p. 331",
+      "usage": "Source for “How the scent travelled”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 330–331 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "early_more_design",
+  "title": "A Question About the Foundations",
+  "subtitle": "Why ʿĀʾishah wondered about rebuilding the Kaʿbah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "early_more_design",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF pp. 247–248 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "A conversation about the shape of the Kaʿbah led ʿĀʾishah to ask a practical question. If the earlier foundation was known, why leave the building as it stood?",
+  "sections": [
+    {
+      "heading": "The side facing north",
+      "certainty": "editorial",
+      "label": "Commentary · Account of the rebuilding by Quraysh · PDF p. 247",
+      "paragraphs": [
+        "Ibn Kathīr relates that when Quraysh rebuilt the Kaʿbah, they left out part of the area within Ibrāhīm’s original foundations. The author locates the difference on the northern side, facing the region of al-Shām."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question for the Prophet ﷺ",
+      "certainty": "tradition",
+      "label": "Reported account · Al-Bukhārī and Muslim via ʿĀʾishah · PDF pp. 247–248",
+      "paragraphs": [
+        "The Prophet ﷺ told ʿĀʾishah about the smaller area enclosed by the rebuilt House. She wondered why he did not restore it to the earlier foundations. He reminded her how recently her people had embraced Islam.",
+        "In speaking of what he would otherwise have done, he described bringing the door close to ground level and including al-Ḥijr, the area left outside. The explanation takes account of both the building and the people who knew it."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The author locates the change on one side of the building.",
+    "ʿĀʾishah’s question draws out why the timing of a change mattered."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Account of the rebuilding by Quraysh · PDF p. 247",
+      "usage": "Source for “The side facing north”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Al-Bukhārī and Muslim via ʿĀʾishah · PDF pp. 247–248",
+      "usage": "Source for “A question for the Prophet ﷺ”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF pp. 247–248 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}

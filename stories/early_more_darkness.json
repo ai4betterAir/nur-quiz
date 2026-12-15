@@ -1,0 +1,84 @@
+{
+  "id": "early_more_darkness",
+  "title": "From the Depths to the Shore",
+  "subtitle": "The settings on either side of Yūnus’s prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "early_more_darkness",
+  "status": "draft",
+  "editorialNote": "Ibn Kathīr, Early Days · PDF p. 355 (357-page edition). The reading and quiz paraphrase selected passages for study. Independent scholarly review is pending.",
+  "summary": "Ibn Kathīr slows down over two descriptions of place. One surrounds Yūnus as he calls out. The other describes the land where he finds himself afterwards.",
+  "sections": [
+    {
+      "heading": "Darkness within darkness",
+      "certainty": "editorial",
+      "label": "Commentary · Commentary on al-Anbiyāʾ 21:87 · PDF p. 355",
+      "paragraphs": [
+        "The verse describes Yūnus calling out in darkness. Ibn Kathīr brings together several early explanations, including ones attributed to Ibn Masʿūd and Ibn ʿAbbās. They picture three layers around him. He was inside the fish, the fish was in the sea and night had fallen over the sea."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An open place",
+      "certainty": "quran",
+      "label": "Qur’an 37:143–146 · PDF p. 355",
+      "paragraphs": [
+        "Sūrah al-Ṣāffāt recalls Yūnus glorifying Allah. The account then takes the reader from the belly of the fish to a bare stretch of land. Yūnus was ill when he reached it. Allah caused a plant to grow over him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A word for the shore",
+      "certainty": "editorial",
+      "label": "Commentary · Commentary on al-Ṣāffāt 37:145 · PDF p. 355",
+      "paragraphs": [
+        "Ibn Kathīr explains the word al-ʿarāʾ by describing an open place without trees. That detail helps a reader picture the change when the plant appears. First there is bare ground. Then there is something growing over Yūnus."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The three layers come from the explanations Ibn Kathīr gathers around the verse.",
+    "The description of bare ground gives the growing plant a setting."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Commentary on al-Anbiyāʾ 21:87 · PDF p. 355",
+      "usage": "Source for “Darkness within darkness”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "37:143–146",
+      "usage": "Source for “An open place”"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "Ibn Kathīr, Early Days",
+      "locator": "Commentary on al-Ṣāffāt 37:145 · PDF p. 355",
+      "usage": "Source for “A word for the shore”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Ibn Kathīr, Early Days",
+      "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
+      "locator": "PDF p. 355 (357-page edition)",
+      "usage": "Source passage for the lesson and quiz."
+    }
+  ]
+}
