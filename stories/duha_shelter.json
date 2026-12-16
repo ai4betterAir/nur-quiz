@@ -1,0 +1,85 @@
+{
+  "id": "duha_shelter",
+  "title": "A Place on the Team",
+  "subtitle": "What a class captain learns from verses 6 and 9",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "duha_shelter",
+  "status": "draft",
+  "editorialNote": "Surah Ad-Duha · Qur’an 93 · Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 4, 9, 11. Verse meanings are paraphrased for children. Independent scholarly review is pending.",
+  "summary": "Two children are left to choose jobs for a class garden. One wants to water the seedlings. The other wants to make the labels. Their captain has already decided who will do what, but she has forgotten to ask them.",
+  "sections": [
+    {
+      "heading": "Remembering shelter",
+      "certainty": "quran",
+      "label": "Qur’an 93:6, 9 · PDF pp. 4, 9, 11",
+      "paragraphs": [
+        "Earlier in Surah Ad-Duha, Allah reminds the Prophet ﷺ of the shelter He gave him as an orphan. Verse 9 returns to the orphan. This time it gives a responsibility. An orphan must never be mistreated or pushed around."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two name cards",
+      "certainty": "editorial",
+      "label": "Original example · Class garden story inspired by verse 9 · PDF p. 11",
+      "paragraphs": [
+        "The captain, Maryam, knows that Bilal’s father has died. She means to be kind, so she has written his name beside what she thinks is the easiest job. She is about to tell the whole group why.",
+        "Maryam stops. She asks both children which job they want. Bilal has been growing beans at home and would love to water the seedlings. His friend likes drawing and takes the labels. Maryam hands each child a blank card to fill in."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What changed?",
+      "certainty": "editorial",
+      "label": "Original example · Applying the lesson about fair treatment · PDF p. 11",
+      "paragraphs": [
+        "Bilal gets to use something he knows. His friend gets a real choice too. Maryam finds a way to include them without sharing anyone’s private family news."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Verse 9 turns the earlier reminder of care into a duty towards an orphan.",
+    "In the garden story, listening protects a child’s dignity."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "93:6, 9",
+      "usage": "Basis for the paraphrase in “Remembering shelter”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "commentary",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "locator": "Class garden story inspired by verse 9 · PDF p. 11",
+      "usage": "Inspiration for the original scene in “Two name cards”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "locator": "Applying the lesson about fair treatment · PDF p. 11",
+      "usage": "Inspiration for the original scene in “What changed?”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "file": "Islamic_books2/849266435-Surah-Duha-for-Kids.pdf",
+      "locator": "PDF pp. 4, 9, 11 · Review on PDF p. 12, prompt 9",
+      "usage": "Teaching booklet, 13 PDF pages counted from the cover. The examples and questions are written for NoorVerse."
+    }
+  ]
+}

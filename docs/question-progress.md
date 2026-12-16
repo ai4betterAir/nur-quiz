@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **3,452 questions** across 637 readings. These include 619 stories with 3,266 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. That makes 2,995 additions in 587 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,582 active questions across the site.
+Islamic Studies now has **3,482 questions** across 643 readings. These include 625 stories with 3,296 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. That makes 3,025 additions in 593 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,612 active questions across the site.
+
+[Read Surah Ad-Duha](https://ai4betterair.github.io/nur-quiz/duha.html) · [Review the second archive and book order](islamic-books2-plan.md)
 
 [Read The Stories of the Prophets](https://ai4betterair.github.io/nur-quiz/prophets.html) · [Read the 20 additions](https://ai4betterair.github.io/nur-quiz/prophets.html?view=new#contents) · [View the chapter plan and the nine review prompts](stories-of-the-prophets-plan.md)
 
@@ -28,7 +30,7 @@ Islamic Studies now has **3,452 questions** across 637 readings. These include 6
 
 ## Coverage by book
 
-The archive has 11 Islamic PDFs covering 10 works. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first release appears at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
@@ -42,23 +44,24 @@ The archive has 11 Islamic PDFs covering 10 works. They contain narrative accoun
 | The Sublime Beauty of the Prophet | 54 | 268 | The 34 earlier lessons are joined by 20 on daily life, conversation, worship and character. Selections cover 53 of 56 chapters, the introduction and both appendices. Chapters 14–16 remain excluded. [Source inventory](shamail-plan.md). |
 | Atlas of the Islamic Conquests | 61 | 304 | The original geography lesson (4 questions) and two selections (200 and 100 questions) cover all ten sections. Conflicting dates for Bursa and the appointment of Īshūʿyāb remain open for review. [Source inventory](atlas-plan.md). |
 | The Stories of the Prophets | 45 | 266 | The first 25 readings (146 questions) cover all 15 chapters and nine closing prompts. The new 20 readings (120 questions) explore further observations in every chapter. Other observations remain for further study. [Source inventory](stories-of-the-prophets-plan.md). |
-| **Total** | **587** | **2,995** | |
+| Surah Ad-Duha | 6 | 30 | All 11 verses and ten review prompts from the second archive’s first booklet. [Passage and question map](islamic-books2-plan.md). |
+| **Total** | **593** | **3,025** | |
 
-The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works now have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
+The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
 ## Coverage by topic
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 254 | 267 |
+| Qur’an | 13 | 269 | 282 |
 | Hadith | 5 | 517 | 522 |
 | Seerah | 28 | 658 | 686 |
 | Fiqh (Islamic Rulings) | 5 | 54 | 59 |
 | Islamic History | 21 | 413 | 434 |
 | Prophets in Islam | 375 | 417 | 792 |
 | Worship (Ibadah) | 5 | 164 | 169 |
-| Islamic Manners and Character | 5 | 518 | 523 |
-| **Islamic Studies** | **457** | **2,995** | **3,452** |
+| Islamic Manners and Character | 5 | 533 | 538 |
+| **Islamic Studies** | **457** | **3,025** | **3,482** |
 
 ## Review still needed
 
@@ -7179,3 +7182,75 @@ Ahmad Adil Kamal, Atlas of the Islamic Conquests · PDF p. 491
 3. How does the atlas distance table relate the barīd to a yawm?
 4. Which unit does the atlas list as a range of five to six farsakhs?
 5. One traveller records a marḥalah and another records eighteen Arabic miles. How do these accounts fit the atlas table?
+
+### 588. [Morning Light and a Quiet Night](https://ai4betterair.github.io/nur-quiz/story.html?id=duha_morning)
+
+Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 2–5 · Surah 93, verses 1–2
+
+[Answers and explanations](../quiz/duha_morning_quiz.json)
+
+1. Which scene gives Surah Ad-Duha its name?
+2. What does the second verse of Surah Ad-Duha draw attention to as night falls?
+3. Where and when does the booklet place the revelation of Surah Ad-Duha?
+4. What had paused in the account introducing Surah Ad-Duha?
+5. How does the booklet use the change from a busy day to a quiet night when teaching Surah Ad-Duha?
+
+### 589. [A Promise in a Difficult Moment](https://ai4betterair.github.io/nur-quiz/story.html?id=duha_promise)
+
+Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 4–8 · Surah 93, verses 3–5
+
+[Answers and explanations](../quiz/duha_promise_quiz.json)
+
+1. In the booklet’s account of Surah Ad-Duha, who claimed that the Prophet’s Lord had left him?
+2. What does Allah tell the Prophet ﷺ in verse 3 of Surah Ad-Duha?
+3. What does verse 4 of Surah Ad-Duha describe as better for the Prophet ﷺ than this present life?
+4. How does Surah Ad-Duha describe the Prophet’s response to what his Lord will give him in verse 5?
+5. A pupil says verse 5 of Surah Ad-Duha guarantees a new bicycle tomorrow. What has the pupil overlooked?
+
+### 590. [Three Things to Remember](https://ai4betterair.github.io/nur-quiz/story.html?id=duha_gifts)
+
+Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 4, 7–10 · Surah 93, verses 6–8
+
+[Answers and explanations](../quiz/duha_gifts_quiz.json)
+
+1. Which gift does verse 6 of Surah Ad-Duha recall for a child who was an orphan?
+2. In Surah Ad-Duha, verse 7, how does the second part of the verse help explain ḍāllan?
+3. Which reminder in Surah Ad-Duha answers the Prophet’s need for material support?
+4. In which order do the gifts appear in verses 6–8 of Surah Ad-Duha?
+5. What change in time would a reader notice between verse 5 and verses 6–8 of Surah Ad-Duha?
+
+### 591. [A Place on the Team](https://ai4betterair.github.io/nur-quiz/story.html?id=duha_shelter)
+
+Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 4, 9, 11 · Surah 93, verses 6, 9
+
+[Answers and explanations](../quiz/duha_shelter_quiz.json)
+
+1. Which earlier reminder in Surah Ad-Duha connects most directly with the instruction about orphans in verse 9?
+2. How should a child who is an orphan be treated according to Surah Ad-Duha?
+3. Maryam is choosing garden jobs. How can she find out which job Bilal would enjoy?
+4. Bilal grows beans at home. His captain has picked an easy job for him without asking. What might she miss?
+5. Bilal’s father has died. How can the garden captain include him without revealing his private news?
+
+### 592. [Two People at the Book Table](https://ai4betterair.github.io/nur-quiz/story.html?id=duha_asking)
+
+Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 4, 11 · Surah 93, verses 10
+
+[Answers and explanations](../quiz/duha_asking_quiz.json)
+
+1. What does “rebuke” mean in the lesson on Surah Ad-Duha, verse 10?
+2. What two kinds of request does the booklet use to explain verse 10 of Surah Ad-Duha?
+3. Huda has promised the last book to someone else. What can she kindly offer a new reader?
+4. A younger reader asks Huda about a word she does not know. How can they find its meaning together?
+5. A classmate asks for lunch money and you have none. Which response follows the booklet’s lesson on Surah Ad-Duha?
+
+### 593. [The First Page I Could Read](https://ai4betterair.github.io/nur-quiz/story.html?id=duha_thanks)
+
+Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 4, 10–12 · Surah 93, verses 9–11
+
+[Answers and explanations](../quiz/duha_thanks_quiz.json)
+
+1. What does the last verse of Surah Ad-Duha encourage the Prophet ﷺ to speak about?
+2. Safa sounds out every word on a page by herself for the first time. What can she thank Allah for?
+3. Which sentence shows gratitude for a new skill without boasting?
+4. Safa can now read a page and her brother asks about a word. What would put both verses 10 and 11 of Surah Ad-Duha into practice?
+5. Which sequence follows the final three instructions in Surah Ad-Duha?

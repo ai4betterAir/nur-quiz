@@ -146,3 +146,17 @@
 .guide-feature:focus-visible { outline: 3px solid #9f7419; outline-offset: 3px; }
 @media (max-width: 1500px) { .guide-feature { margin-inline: 25px; } }
 @media (max-width: 930px) { .guide-feature { margin: 12px; padding: 14px; } }
+
+/* The featured reading sits above the existing book grid. */
+.reading-shelf .book-feature[href="duha.html"] {
+  grid-column: 1 / -1;
+  background: linear-gradient(110deg, #513020, #854421);
+}
+@media (min-width: 761px) {
+  .reading-shelf .book-feature[href="duha.html"] {
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+  }
+  .reading-shelf .book-feature[href="duha.html"] svg { grid-row: auto; }
+  .reading-shelf .book-feature[href="duha.html"] strong { grid-column: 3; align-self: center; }
+}

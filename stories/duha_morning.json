@@ -1,0 +1,85 @@
+{
+  "id": "duha_morning",
+  "title": "Morning Light and a Quiet Night",
+  "subtitle": "What the first two verses invite us to notice",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "duha_morning",
+  "status": "draft",
+  "editorialNote": "Surah Ad-Duha · Qur’an 93 · Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 2–5. Verse meanings are paraphrased for children. Independent scholarly review is pending.",
+  "summary": "Imagine Amina drawing the same window twice. On one page, sunlight falls across her schoolbag. On the other, the street is quiet and the last light in the house has gone out. Why would her teacher put both drawings beside the start of one surah?",
+  "sections": [
+    {
+      "heading": "Two moments in a day",
+      "certainty": "quran",
+      "label": "Qur’an 93:1–2 · PDF pp. 4–5",
+      "paragraphs": [
+        "Surah Ad-Duha opens with two oaths. Allah draws attention first to the brightness of the morning and then to the night as it grows still. Ad-Duha refers to the morning light in the first picture."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A pause in Makkah",
+      "certainty": "commentary",
+      "label": "Booklet commentary · Background to the revelation · PDF pp. 2–3, 5",
+      "paragraphs": [
+        "The booklet takes us back to the early years of the Prophet Muḥammad’s ﷺ mission in Makkah. For a time, Jibrīl brought no new verses. Some people mocked the Prophet ﷺ during this pause.",
+        "To help children think about a pause, the writer compares the bustle of the day with the quiet of the night. The comparison belongs to the booklet’s explanation. The opening verses themselves give us the two scenes."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The second drawing",
+      "certainty": "editorial",
+      "label": "Original example · Classroom illustration of the comparison · PDF p. 5",
+      "paragraphs": [
+        "Amina almost leaves the second page blank. Then she draws the rooftops and the moonlit street. The night has its own place in the picture, even when nobody is rushing about."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The surah begins with the brightness of morning followed by the stillness of night.",
+    "The booklet uses the two scenes to explain a pause in revelation."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "93:1–2",
+      "usage": "Basis for the paraphrase in “Two moments in a day”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "commentary",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "locator": "Background to the revelation · PDF pp. 2–3, 5",
+      "usage": "Source for the explanation in “A pause in Makkah”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "locator": "Classroom illustration of the comparison · PDF p. 5",
+      "usage": "Inspiration for the original scene in “The second drawing”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "file": "Islamic_books2/849266435-Surah-Duha-for-Kids.pdf",
+      "locator": "PDF pp. 2–5 · Review on PDF p. 12, prompts 1, 2, 3",
+      "usage": "Teaching booklet, 13 PDF pages counted from the cover. The examples and questions are written for NoorVerse."
+    }
+  ]
+}

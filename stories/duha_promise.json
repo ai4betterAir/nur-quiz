@@ -1,0 +1,84 @@
+{
+  "id": "duha_promise",
+  "title": "A Promise in a Difficult Moment",
+  "subtitle": "What verses 3 to 5 say to the Prophet ﷺ",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "duha_promise",
+  "status": "draft",
+  "editorialNote": "Surah Ad-Duha · Qur’an 93 · Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 4–8. Verse meanings are paraphrased for children. Independent scholarly review is pending.",
+  "summary": "When revelation paused, some people in Makkah used the silence to taunt the Prophet ﷺ. Surah Ad-Duha answers their words, then turns his attention to what lies ahead.",
+  "sections": [
+    {
+      "heading": "What people said",
+      "certainty": "commentary",
+      "label": "Booklet commentary · The setting of the reassurance · PDF pp. 5–6",
+      "paragraphs": [
+        "The booklet describes people claiming that Allah had left the Prophet Muḥammad ﷺ. A listener needs to know who said this. The next verse answers that very claim."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An answer to the taunt",
+      "certainty": "quran",
+      "label": "Qur’an 93:3 · PDF pp. 4, 6",
+      "paragraphs": [
+        "Allah reassures the Prophet ﷺ that his Lord has neither abandoned him nor become displeased with him. The pause gave the people who mocked him no grounds to speak for Allah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Looking ahead",
+      "certainty": "quran",
+      "label": "Qur’an 93:4–5 · PDF pp. 4, 7–8",
+      "paragraphs": [
+        "The next verse tells the Prophet ﷺ that the Hereafter is better for him than this present life. Then comes a promise that his Lord will give to him until he is pleased. The verse names no amount and sets no date. The promise is addressed to the Prophet ﷺ."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The third verse answers a hurtful claim with reassurance.",
+    "Verses 4 and 5 turn the Prophet’s attention towards the future."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "locator": "The setting of the reassurance · PDF pp. 5–6",
+      "usage": "Source for the explanation in “What people said”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "93:3",
+      "usage": "Basis for the paraphrase in “An answer to the taunt”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "93:4–5",
+      "usage": "Basis for the paraphrase in “Looking ahead”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "file": "Islamic_books2/849266435-Surah-Duha-for-Kids.pdf",
+      "locator": "PDF pp. 4–8 · Review on PDF p. 12, prompts 4, 5",
+      "usage": "Teaching booklet, 13 PDF pages counted from the cover. The examples and questions are written for NoorVerse."
+    }
+  ]
+}

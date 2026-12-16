@@ -1,0 +1,85 @@
+{
+  "id": "duha_thanks",
+  "title": "The First Page I Could Read",
+  "subtitle": "How to talk about a gift without boasting",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "duha_thanks",
+  "status": "draft",
+  "editorialNote": "Surah Ad-Duha · Qur’an 93 · Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 4, 10–12. Verse meanings are paraphrased for children. Independent scholarly review is pending.",
+  "summary": "For weeks, Safa has been sounding out the words on the first page of a book. On Friday she reaches the last line without asking for help. At dinner her little brother asks why she is smiling.",
+  "sections": [
+    {
+      "heading": "A blessing worth mentioning",
+      "certainty": "quran",
+      "label": "Qur’an 93:11 · PDF pp. 4, 12",
+      "paragraphs": [
+        "The last verse of Surah Ad-Duha asks the Prophet ﷺ to speak of his Lord’s favour. Think of a gift you have received. How would you describe it to someone at home?"
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What Safa says",
+      "certainty": "editorial",
+      "label": "Original example · Family story about gratitude · PDF p. 12",
+      "paragraphs": [
+        "Safa nearly says she is the fastest reader in her group. Then she remembers how her teacher sat with her, one line at a time. “Alhamdulillah, Allah helped me learn to read this page,” she tells her brother. “Would you like to hear it?”",
+        "Halfway through, her brother points to a word. Safa slows down and reads it with him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Three ways to respond",
+      "certainty": "quran",
+      "label": "Qur’an 93:9–11 · PDF pp. 4, 10–12",
+      "paragraphs": [
+        "Read the last three verses together. Treat the orphan with care. Answer the person who asks without scolding. Speak of Allah’s favour. Safa has a chance to practise the last two at the same table."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We can name a blessing and thank Allah for it without comparing ourselves with someone else.",
+    "The closing verses guide how we treat people and how we speak about Allah’s gifts."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "93:11",
+      "usage": "Basis for the paraphrase in “A blessing worth mentioning”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "commentary",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "locator": "Family story about gratitude · PDF p. 12",
+      "usage": "Inspiration for the original scene in “What Safa says”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "93:9–11",
+      "usage": "Basis for the paraphrase in “Three ways to respond”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "file": "Islamic_books2/849266435-Surah-Duha-for-Kids.pdf",
+      "locator": "PDF pp. 4, 10–12 · Review on PDF p. 12, prompt 8",
+      "usage": "Teaching booklet, 13 PDF pages counted from the cover. The examples and questions are written for NoorVerse."
+    }
+  ]
+}

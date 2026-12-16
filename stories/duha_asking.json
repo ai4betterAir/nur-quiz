@@ -1,0 +1,85 @@
+{
+  "id": "duha_asking",
+  "title": "Two People at the Book Table",
+  "subtitle": "What to say when someone asks for help",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "duha_asking",
+  "status": "draft",
+  "editorialNote": "Surah Ad-Duha · Qur’an 93 · Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 4, 11. Verse meanings are paraphrased for children. Independent scholarly review is pending.",
+  "summary": "There is one book left on the table. It has already been promised to another child. A visitor asks if she can take it. Behind her, a younger reader is waiting with a question about a word.",
+  "sections": [
+    {
+      "heading": "The person who asks",
+      "certainty": "quran",
+      "label": "Qur’an 93:10 · PDF pp. 4, 11",
+      "paragraphs": [
+        "Verse 10 of Surah Ad-Duha tells the Prophet ﷺ not to rebuke a person who asks. To rebuke someone is to speak sharply to them. We can pay attention to our words even when we cannot give someone what they want."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two kinds of request",
+      "certainty": "commentary",
+      "label": "Booklet commentary · Applications of verse 10 · PDF p. 11",
+      "paragraphs": [
+        "The booklet gives two examples. A person might ask for something they need, such as money. A learner might also ask for knowledge. The writer encourages a courteous answer in both situations."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "One book and two answers",
+      "certainty": "editorial",
+      "label": "Original example · An imagined book table · PDF p. 11",
+      "paragraphs": [
+        "“I’ve promised this copy to someone else,” says Huda. “I can help you find one in the library.” The visitor thanks her.",
+        "The younger reader points to a word. Huda has seen it before but is unsure of its meaning. “Let’s look it up together,” she says, pulling up a second chair."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The verse warns against speaking harshly to a person who asks.",
+    "The booklet applies the lesson to requests for practical help and for knowledge."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "93:10",
+      "usage": "Basis for the paraphrase in “The person who asks”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "commentary",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "locator": "Applications of verse 10 · PDF p. 11",
+      "usage": "Source for the explanation in “Two kinds of request”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "locator": "An imagined book table · PDF p. 11",
+      "usage": "Inspiration for the original scene in “One book and two answers”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "file": "Islamic_books2/849266435-Surah-Duha-for-Kids.pdf",
+      "locator": "PDF pp. 4, 11 · Review on PDF p. 12, prompt 10",
+      "usage": "Teaching booklet, 13 PDF pages counted from the cover. The examples and questions are written for NoorVerse."
+    }
+  ]
+}

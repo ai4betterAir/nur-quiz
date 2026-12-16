@@ -1,0 +1,84 @@
+{
+  "id": "duha_gifts",
+  "title": "Three Things to Remember",
+  "subtitle": "Shelter, guidance and provision in three short verses",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "duha_gifts",
+  "status": "draft",
+  "editorialNote": "Surah Ad-Duha · Qur’an 93 · Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 4, 7–10. Verse meanings are paraphrased for children. Independent scholarly review is pending.",
+  "summary": "Imagine a teacher putting three cards on a table. Each names a time when someone needed help. The class has to find the matching gift in Surah Ad-Duha.",
+  "sections": [
+    {
+      "heading": "A place of safety",
+      "certainty": "quran",
+      "label": "Qur’an 93:5–6 · PDF pp. 4, 7–9",
+      "paragraphs": [
+        "The first card says “an orphan”. Verse 6 reminds the Prophet ﷺ how Allah gave him shelter. The surah has just spoken about what lies ahead. Now it invites him to remember care he had already received."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Learning the way",
+      "certainty": "commentary",
+      "label": "Booklet commentary · Explanation of Qur’an 93:7 · PDF pp. 4, 10",
+      "paragraphs": [
+        "The second card says “in need of guidance”. The booklet describes how Allah taught the Prophet ﷺ through revelation. That helps us understand ḍāllan here as being in need of guidance. The answer to the need is there in the same verse. Allah guided him."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Having enough",
+      "certainty": "quran",
+      "label": "Qur’an 93:8 · PDF pp. 4, 10",
+      "paragraphs": [
+        "The third card says “in need of means”. Verse 8 recalls how Allah provided for the Prophet ﷺ. Put the cards in order and the class can see three different kinds of help. A place of safety, guidance and provision each met a different need."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The three reminders look back at care the Prophet ﷺ had already received.",
+    "Read the description of each need together with the help that follows it."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "93:5–6",
+      "usage": "Basis for the paraphrase in “A place of safety”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "commentary",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "locator": "Explanation of Qur’an 93:7 · PDF pp. 4, 10",
+      "usage": "Source for the explanation in “Learning the way”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "93:8",
+      "usage": "Basis for the paraphrase in “Having enough”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Haram Fatima, Surah Duha · Tafseer and Lessons",
+      "file": "Islamic_books2/849266435-Surah-Duha-for-Kids.pdf",
+      "locator": "PDF pp. 4, 7–10 · Review on PDF p. 12, prompts 6, 7",
+      "usage": "Teaching booklet, 13 PDF pages counted from the cover. The examples and questions are written for NoorVerse."
+    }
+  ]
+}

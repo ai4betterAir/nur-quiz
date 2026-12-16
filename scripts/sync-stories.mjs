@@ -123,6 +123,11 @@ const collections = [
     first: "atlas_contents", parts: 10, bookends: false, newPrefix: "atlas_more_"
   },
   {
+    id: "duha", title: "Surah Ad-Duha", page: "duha.html",
+    source: "849266435-Surah-Duha-for-Kids.pdf",
+    first: "duha_morning", parts: 3, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }
