@@ -150,11 +150,7 @@
 .reading-shelf .book-feature[href="adhkaar.html"] { background: linear-gradient(110deg, #153650, #235779); }
 .reading-shelf .book-feature[href="duas.html"] { background: linear-gradient(110deg, #582842, #813c61); }
 .reading-shelf .book-feature[href="akhlaq.html"] { background: linear-gradient(110deg, #10453f, #176559); }
-@media (min-width: 761px) {
-  .reading-shelf .book-feature[href="akhlaq.html"] {
-    grid-column: 1 / -1;
-    display: flex;
-    align-items: center;
-  }
-  .reading-shelf .book-feature[href="akhlaq.html"] strong { margin-left: auto; align-self: center; }
+.reading-shelf .book-feature[href="akhlaq4.html"] { background: linear-gradient(110deg, #233f5e, #345f7a); }
+@media (min-width: 1040px) {
+  .reading-shelf .book-feature:is([href="akhlaq4.html"], [href="akhlaq.html"]) { grid-column: span 2; }
 }

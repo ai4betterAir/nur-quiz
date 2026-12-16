@@ -161,6 +161,11 @@ const collections = [
     first: "akhlaq_dawn", parts: 6, bookends: false
   },
   {
+    id: "akhlaq4", title: "Grade 4 Akhlaq", page: "akhlaq4.html",
+    source: "53415406-Grade-4-Akhlaq-Book.pdf",
+    first: "akhlaq4_badge", parts: 4, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

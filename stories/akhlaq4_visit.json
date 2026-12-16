@@ -1,0 +1,99 @@
+{
+  "id": "akhlaq4_visit",
+  "title": "The Empty Living Room",
+  "subtitle": "What could a host miss after offering a drink?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_visit",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 4 · PDF pp. 18–21. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Safa puts a glass of water beside her cousin Salma, who is visiting for the first time. Then everyone goes to the kitchen to finish preparing lunch. When Safa returns, the glass is still full and Salma is sitting on the edge of the sofa.",
+  "sections": [
+    {
+      "heading": "A welcome in stages",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 4 · PDF pp. 18–21",
+      "paragraphs": [
+        "Safa remembers reading how Ibrāhīm welcomed his guests in Sūrah Adh-Dhāriyāt. He returned their greeting, went to his family, brought food and placed it near them. He invited them to eat."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "A better invitation",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 4 · PDF pp. 18–21",
+      "paragraphs": [
+        "Safa asks, “Would you like to join us in the kitchen or shall I sit here with you?” Salma chooses the kitchen. She had thought she needed to wait for an invitation. Soon the cousins are folding napkins into small boats."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of two things a first-time visitor might be unsure about. Offer a choice that helps with one of them."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Hospitality includes noticing whether a guest feels able to join in."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:24",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/51/24"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:25",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/51/25"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:26",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/51/26"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:27",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/51/27"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 4 · PDF pp. 18–21",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

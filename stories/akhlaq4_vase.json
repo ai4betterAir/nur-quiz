@@ -1,0 +1,79 @@
+{
+  "id": "akhlaq4_vase",
+  "title": "Inside the Glass",
+  "subtitle": "Can a spotless vase hide cloudy water?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_vase",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 2 · PDF pp. 9–13. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the art table, Muna polishes a clear vase. It still looks grey. Her partner holds a white card behind it. The glass is clean, but the water inside is full of paint.",
+  "sections": [
+    {
+      "heading": "Looking inside",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 2 · PDF pp. 9–13",
+      "paragraphs": [
+        "The Grade 4 book compares the body to a vase and the soul to its water. Qur’an 91:9–10 connects success with purifying the soul. Muna remembers a less visible problem. She has been hoping her partner’s painting will lose the class vote."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A change of plan",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 2 · PDF pp. 9–13",
+      "paragraphs": [
+        "Feeling jealous surprises her. She pauses before acting on it. She notices how carefully her partner painted the ripples and gives that detail a fair mark. Then the pair change the water. Both paintings look brighter through the glass."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw a vase. Beside it, give one example of caring for your appearance and one of caring for your intentions."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can notice an unfair impulse and choose how to respond to it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "91:9",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/91/9"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "91:10",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/91/10"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 2 · PDF pp. 9–13",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq4_ink",
+  "title": "A Sea of Ink",
+  "subtitle": "What can a good learner say when the answer runs out?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_ink",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 13 · PDF pp. 51–55. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the calligraphy table, Salim’s pen runs dry halfway through a word. His teacher asks him to picture an ocean full of ink. “That would last forever,” Salim says. He looks at the tiny bottle again. “Wouldn’t it?”",
+  "sections": [
+    {
+      "heading": "More than a full bottle",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 13 · PDF pp. 51–55",
+      "paragraphs": [
+        "In Qur’an 18:109, even an ocean used as ink would run out before the words of the Lord were exhausted, even with another like it. The Grade 4 book tells of a wise adviser willing to admit that he lacks an answer."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A useful mistake",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 13 · PDF pp. 51–55",
+      "paragraphs": [
+        "A younger pupil asks why the ink spreads on one sheet. Salim says he is unsure. They test the same ink on two kinds of paper. He shows the younger pupil how to use a scrap from each new sheet before writing a whole page."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Describe something you learned by watching a mistake. How could you use it in a different task?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Learning includes admitting uncertainty, investigating and using what I understand."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:109",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/18/109"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 13 · PDF pp. 51–55",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

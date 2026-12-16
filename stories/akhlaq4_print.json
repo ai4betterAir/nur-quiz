@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq4_print",
+  "title": "The Name Below the Picture",
+  "subtitle": "What belongs to an artist after the picture is returned?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_print",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 7 · PDF pp. 28–30. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Yara lends her drawing of the old town to the newsletter team for one issue. When it comes back, the paper is spotless. Then she sees the printed page. Her drawing is there, but the caption gives someone else the credit.",
+  "sections": [
+    {
+      "heading": "More than paper",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 7 · PDF pp. 28–30",
+      "paragraphs": [
+        "The textbook calls the rights of people haqq-un-naas. A person can lose something important even when nothing physical is missing. Qur’an 4:58 links returning trusts to their rightful owners with judging fairly."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reaching the same readers",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 7 · PDF pp. 28–30",
+      "paragraphs": [
+        "The editor checks Yara’s original, apologises and corrects the online caption. Families who saw only the printed issue still have the wrong information. The next issue carries a correction. The editor also asks before using the drawing again."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Write a correction that gives a creator credit without embarrassing anyone else."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Returning an object may leave a second wrong to repair."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:58",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/4/58"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 7 · PDF pp. 28–30",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

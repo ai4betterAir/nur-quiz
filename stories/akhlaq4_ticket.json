@@ -1,0 +1,89 @@
+{
+  "id": "akhlaq4_ticket",
+  "title": "A Ticket with No Strings",
+  "subtitle": "When can a generous act become hurtful?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_ticket",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 12 · PDF pp. 48–50. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "The class has spare tickets for a museum visit. A family quietly donates them so more pupils can go. On the bus a volunteer starts listing who received a free ticket. One child looks down and tucks his ticket away.",
+  "sections": [
+    {
+      "heading": "After the gift",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 12 · PDF pp. 48–50",
+      "paragraphs": [
+        "Qur’an 2:262–264 warns against following charity with reminders of generosity or hurtful words. A gift can meet a need while the way people talk about it causes embarrassment. The teacher asks the volunteer to put the list away."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "The thank-you card",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 12 · PDF pp. 48–50",
+      "paragraphs": [
+        "The class writes one card thanking the family for helping everyone visit together. It names no recipients. The next time the school has tickets to distribute, the teacher asks pupils privately whether they would like one."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Write a thank-you note for a group donation without identifying who received help."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Generosity includes protecting a person’s dignity after a gift is given."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:262",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/262"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:263",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/263"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:264",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/264"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 12 · PDF pp. 48–50",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

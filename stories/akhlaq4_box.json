@@ -1,0 +1,79 @@
+{
+  "id": "akhlaq4_box",
+  "title": "The Tin of Spare Parts",
+  "subtitle": "What else needs to happen after asking forgiveness?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_box",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 17 · PDF pp. 65–66. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Jamal takes two wheels from the class construction tin to finish a cart at home. The wheels belong to a group building a crane. He had seen their label but thought nobody would miss such tiny pieces.",
+  "sections": [
+    {
+      "heading": "Two words",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 17 · PDF pp. 65–66",
+      "paragraphs": [
+        "Jamal regrets his choice. His teacher explains that istighfār means seeking Allah’s forgiveness. Tawbah means turning back to Allah. Qur’an 3:135 describes people who remember Allah, seek forgiveness and do not knowingly carry on with the wrong."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The owner’s part",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 17 · PDF pp. 65–66",
+      "paragraphs": [
+        "Jamal takes the wheels off his cart and returns them to the crane group. He apologises and asks to help with the delayed work. Qur’an 4:58 teaches returning trusts to their rightful owners. Next time he checks the label and asks first."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a repair that words alone cannot complete. Who needs to be included?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Sincere repentance involves changing course and taking responsibility for harm."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:135",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/3/135"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:58",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/4/58"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 17 · PDF pp. 65–66",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

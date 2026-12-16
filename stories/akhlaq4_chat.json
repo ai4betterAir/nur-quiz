@@ -1,0 +1,89 @@
+{
+  "id": "akhlaq4_chat",
+  "title": "The Missing Banner",
+  "subtitle": "How does a missing banner turn into a rumour?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_chat",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 9 · PDF pp. 34–40. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "The team banner is missing. Leena remembers seeing Faiz carry a long cardboard tube. In the group chat someone writes, “The Banner Bandit strikes again!” Three laughing faces appear. Nobody has asked Faiz what was in the tube.",
+  "sections": [
+    {
+      "heading": "Three different mistakes",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 9 · PDF pp. 34–40",
+      "paragraphs": [
+        "The class reads Qur’an 49:11–12. A hurtful nickname, an unsupported suspicion and looking through someone’s private things are different problems. Leena stops a suggestion to search Faiz’s bag. She asks the teacher where the banner was last used."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Repairing the conversation",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 9 · PDF pp. 34–40",
+      "paragraphs": [
+        "The banner is drying in the art room. Faiz was carrying a map. Leena corrects the story in the chat and checks on Faiz privately. Verse 10 calls believers to make peace. The group agrees to ask for facts before naming anyone next time."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Sort the details of an imaginary rumour into what someone saw, what they guessed and what they later checked."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A community needs both careful speech and people willing to put mistakes right."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:10",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/49/10"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:11",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/49/11"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:12",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/49/12"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 9 · PDF pp. 34–40",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

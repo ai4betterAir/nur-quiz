@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq4_gift",
+  "title": "The Keys to the Studio",
+  "subtitle": "Why might good news also be a test?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_gift",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 18 · PDF pp. 67–69. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Mariam earns a weekly hour in the school recording studio. She loves telling stories. On the first day she makes a list of all the chapters she wants to record. The list fills both sides of a page.",
+  "sections": [
+    {
+      "heading": "A question after a gift",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 18 · PDF pp. 67–69",
+      "paragraphs": [
+        "Her teacher shows her Qur’an 27:40. When Sulaymān saw the throne before him, he recognised his Lord’s favour and considered whether he would respond with gratitude. Mariam had only thought about what she could fit into an hour."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A voice for the library",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 18 · PDF pp. 67–69",
+      "paragraphs": [
+        "The Grade 4 book calls gratitude shukr. Mariam checks the studio rules and asks the librarian which stories younger pupils find hard to read. With permission, she uses part of her time to record an original story for them and saves the rest for her project."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Name one ability that can help someone else without taking away their chance to try."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A new opportunity can reveal how I use what I have been given."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "27:40",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/27/40"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 18 · PDF pp. 67–69",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

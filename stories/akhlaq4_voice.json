@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq4_voice",
+  "title": "A Prayer in Two Languages",
+  "subtitle": "Can a child ask Allah for help in words they understand?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_voice",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 16 · PDF pp. 62–64. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At home after school, Amina is worried about moving house. She knows a short Arabic prayer, but the words she wants to say about leaving her friends come to her in English. She closes her notebook and asks her older sister about it.",
+  "sections": [
+    {
+      "heading": "Speaking from the heart",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 16 · PDF pp. 62–64",
+      "paragraphs": [
+        "The Grade 4 text explains that personal duʿā can be made in one’s own language. Amina is talking about a personal request outside formal prayer. She asks Allah to help her stay in touch with her friends and welcome new ones."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Learning from others",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 16 · PDF pp. 62–64",
+      "paragraphs": [
+        "In Qur’an 2:186 Allah speaks of being near and responding to the caller. The school’s Shia tradition also offers examples of longer supplications. Its textbook names Duʿā Kumayl and a collection called Ṣaḥīfa-e-Kāmila. Amina marks the page to explore with her family."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Invent a kind request for a character starting at a new school. You can keep your own prayers private."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can learn from recorded supplications and also express a personal need."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:186",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/186"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 16 · PDF pp. 62–64",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

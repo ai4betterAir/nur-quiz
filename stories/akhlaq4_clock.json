@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq4_clock",
+  "title": "The Clock in the Photograph",
+  "subtitle": "Can a true sentence give a false impression?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_clock",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 10 · PDF pp. 42–45. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "The class has to photograph its reading display by four o’clock. Sami takes a photo of the empty shelves at 3:55. The books finally go up at 4:20. He puts the earlier picture underneath the words “Our display at 3:55.”",
+  "sections": [
+    {
+      "heading": "A question about time",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 10 · PDF pp. 42–45",
+      "paragraphs": [
+        "“Did we finish on time?” the teacher asks. “I took the photo before four,” Sami answers. Every word is true. His partner looks at him. “But she asked when we finished.” Qur’an 33:70 calls believers to speak rightly."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A more useful answer",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 10 · PDF pp. 42–45",
+      "paragraphs": [
+        "Sami explains that the shelves were ready at 3:55 and the display was complete at 4:20. The teacher asks what caused the delay. Now the group can plan to label the books earlier next time."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a question where answering only part of it might mislead the listener. Give a clearer reply."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Honest speech answers the question someone actually asked."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:70",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/33/70"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 10 · PDF pp. 42–45",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

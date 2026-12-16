@@ -1,0 +1,79 @@
+{
+  "id": "akhlaq4_drum",
+  "title": "The Last Rehearsal",
+  "subtitle": "What can a friendship cost when the group is watching?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_drum",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 5 · PDF pp. 22–24. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Idris and Tariq practise a drum rhythm every lunch break. Their friend Zayn is still learning. A visiting coach offers to listen to the group. Tariq tells Zayn that rehearsal has been cancelled so the others can perform without him.",
+  "sections": [
+    {
+      "heading": "An uncomfortable choice",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 5 · PDF pp. 22–24",
+      "paragraphs": [
+        "Idris knows why Tariq wants a smaller group. He wants the coach to be impressed too. But Zayn has practised every day. In Qur’an 25:28–29, a person regrets taking a close friend who led him away from the Reminder."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Keeping a friend",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 5 · PDF pp. 22–24",
+      "paragraphs": [
+        "Idris asks Tariq to correct the message with him. They invite Zayn back and let him choose a steady beat they can all follow. Tariq has a harder task than playing fast. He has to tell Zayn why the message was wrong."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Discuss how to disagree with a friend without making them an enemy."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A close friend can influence my decisions, and I remain responsible for my part."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "25:28",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/25/28"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "25:29",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/25/29"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 5 · PDF pp. 22–24",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

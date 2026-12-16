@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What does the photograph taken at 3:55 establish?",
+    "options": [
+      "The class had met every requirement",
+      "The books were already arranged",
+      "The shelves were in place by then",
+      "The whole display was finished"
+    ],
+    "answer": "The shelves were in place by then",
+    "explanation": "The image shows empty shelves. It cannot establish that the display was complete.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What makes Sami’s first answer misleading even though the photo time is correct?",
+    "options": [
+      "He gives the finishing time twice",
+      "He changes the numbers on the clock",
+      "It answers a different question from the one asked",
+      "He says that no photograph exists"
+    ],
+    "answer": "It answers a different question from the one asked",
+    "explanation": "The teacher asked about completion. Sami only supplied the time of the photo.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which caption gives the clearest account of the two times?",
+    "options": [
+      "“Photograph proves we met the deadline.”",
+      "“Shelves ready at 3:55. Display finished at 4:20.”",
+      "“Everything ready before four.”",
+      "“No work remained at 3:55.”"
+    ],
+    "answer": "“Shelves ready at 3:55. Display finished at 4:20.”",
+    "explanation": "The complete caption distinguishes a stage of the work from completion.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How does the corrected answer help the next class project?",
+    "options": [
+      "The group can identify which step took too long",
+      "The original deadline changes automatically",
+      "The class can skip planning next time",
+      "The unfinished display becomes complete earlier"
+    ],
+    "answer": "The group can identify which step took too long",
+    "explanation": "Accurate information lets the team change when it starts labelling books.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

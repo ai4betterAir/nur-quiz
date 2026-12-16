@@ -1,0 +1,79 @@
+{
+  "id": "akhlaq4_bridge",
+  "title": "A Way Back into the Club",
+  "subtitle": "How can someone start again after letting a group down?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_bridge",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 6 · PDF pp. 25–27. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "The model bridge falls apart before judging. Aisha knows why. She borrowed the strongest clips for her own model without asking. She puts them back but avoids her club for two days.",
+  "sections": [
+    {
+      "heading": "A door still open",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 6 · PDF pp. 25–27",
+      "paragraphs": [
+        "“I’ve made too much trouble to go back,” she tells her aunt. Her aunt reads two neighbouring verses. Qur’an 39:53 calls people who have wronged themselves to keep hope in Allah’s mercy. Verse 54 calls them to turn back to Him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A first step back",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 6 · PDF pp. 25–27",
+      "paragraphs": [
+        "Aisha tells the club what happened. She asks how she can help and spends lunch rebuilding the broken joints. Her teammates welcome her back and agree to sign out shared equipment. Trust can grow again through what she does next."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Explain the difference between hoping for forgiveness and assuming that nothing needs fixing."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Hope gives me a reason to return and repair harm."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "39:53",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/39/53"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "39:54",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/39/54"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 6 · PDF pp. 25–27",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

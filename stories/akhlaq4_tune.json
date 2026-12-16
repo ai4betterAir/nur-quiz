@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq4_tune",
+  "title": "The Song Nobody Had Heard",
+  "subtitle": "If a friend shares something with you, who else can hear it?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_tune",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 11 · PDF pp. 46–47. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Husna records a short tune for the class play. She sends it to Rida with a request. “Please listen and tell me if the ending feels too quick. I’m still working on it.” Rida promises to keep it between them.",
+  "sections": [
+    {
+      "heading": "One listener",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 11 · PDF pp. 46–47",
+      "paragraphs": [
+        "Rida’s brother is good at music. She nearly plays him the recording, then remembers her promise. The Grade 4 book uses amanat for something entrusted to a person. Qur’an 8:27 warns against knowingly betraying a trust."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different way to help",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 11 · PDF pp. 46–47",
+      "paragraphs": [
+        "Rida listens again and taps along to the beat. She gives her own feedback and asks if Husna would also like her brother’s advice. Husna says she would prefer to wait until the next recording. Rida keeps the draft private."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make up two different permissions someone could give for a piece of creative work."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Permission to receive something is different from permission to pass it on."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "8:27",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/8/27"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 11 · PDF pp. 46–47",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq4_knitting",
+  "title": "The Half-Finished Row",
+  "subtitle": "How can you be present for two people at once?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_knitting",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 3 · PDF pp. 14–17. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Nabil has invited Sam to help him finish a model train. Just as they fit the last wheel, Mum calls from the sofa. Her knitting has slipped off a needle and she needs help finding a dropped loop.",
+  "sections": [
+    {
+      "heading": "The unfinished visit",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 3 · PDF pp. 14–17",
+      "paragraphs": [
+        "Nabil starts to leave the room without a word. Then he notices Sam holding both ends of the track together. He fetches a clip to hold the ends and explains why he needs a few minutes."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Keeping both promises",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 3 · PDF pp. 14–17",
+      "paragraphs": [
+        "Qur’an 17:23 calls for honouring parents and speaking respectfully to them. Nabil asks Mum to show him where the row came loose. Once they find the loop, he returns as promised. Sam has drawn a route for the train to take around the sofa."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Plan a respectful sentence for each person when two people ask for your help at once."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can respond to a parent with care while explaining a delay to someone else."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:23",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/17/23"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 3 · PDF pp. 14–17",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

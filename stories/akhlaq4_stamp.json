@@ -1,0 +1,79 @@
+{
+  "id": "akhlaq4_stamp",
+  "title": "One More Stamp",
+  "subtitle": "What happens when “just once” becomes the usual excuse?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_stamp",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 15 · PDF pp. 59–61. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the reading club, Rami stamps his card for a book he has only started. He tells himself he will finish it tomorrow. A week later he has done the same thing three times. The librarian notices his total is too high.",
+  "sections": [
+    {
+      "heading": "A second wrong",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 15 · PDF pp. 59–61",
+      "paragraphs": [
+        "Rami nearly says the new helper stamped the wrong card. Qur’an 4:111 explains that wrongdoing brings loss upon the one who does it. The next verse describes the added wrong of blaming an innocent person."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Breaking the pattern",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 15 · PDF pp. 59–61",
+      "paragraphs": [
+        "The Grade 4 chapter warns against treating repeated wrongdoing as unimportant. Rami tells the librarian which entries need correcting. They put the stamp beside the return desk so he can ask for it after finishing each book."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Describe how an excuse can grow into a habit. What change would interrupt it?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I am responsible for my choices. Blaming another person adds to the harm."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:111",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/4/111"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:112",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/4/112"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 15 · PDF pp. 59–61",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}

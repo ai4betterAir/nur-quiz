@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which statement reports an observation without adding a guess?",
+    "options": [
+      "Faiz carried a long tube",
+      "Faiz wanted to upset the team",
+      "Faiz hid the banner on purpose",
+      "Faiz took the banner"
+    ],
+    "answer": "Faiz carried a long tube",
+    "explanation": "Leena saw the tube. Its contents and Faiz’s intentions were unknown.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_chat",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which part of the chat most directly illustrates the warning about offensive names in Qur’an 49:11?",
+    "options": [
+      "Asking when art class ended",
+      "Calling a pupil “The Banner Bandit”",
+      "Saying the banner is missing",
+      "Checking where the banner was used"
+    ],
+    "answer": "Calling a pupil “The Banner Bandit”",
+    "explanation": "The label mocks Faiz and makes an accusation sound like a joke.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_chat",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which proposed action would turn suspicion into an invasion of privacy?",
+    "options": [
+      "Looking at the timetable for art class",
+      "Asking when the banner was last displayed",
+      "Looking inside Faiz’s bag without permission",
+      "Checking the classroom drying rack with the teacher"
+    ],
+    "answer": "Looking inside Faiz’s bag without permission",
+    "explanation": "The group has no basis for searching a pupil’s belongings. Verse 12 warns against spying.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_chat",
+    "sourceIds": [
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Leena correct the group chat as well as speaking with Faiz privately?",
+    "options": [
+      "Only the teacher needs to hear the correction",
+      "The group needs the facts and Faiz deserves personal care",
+      "A public message proves who started the joke",
+      "The chat can replace every private apology"
+    ],
+    "answer": "The group needs the facts and Faiz deserves personal care",
+    "explanation": "A private conversation can help Faiz. The original audience also needs to hear that the accusation was wrong.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_chat",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

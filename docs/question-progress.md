@@ -1,8 +1,10 @@
-# Islamic Studies question progress · 16 December 2026
+# Islamic Studies question progress · 17 December 2026
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **3,862 questions** across 731 readings. These include 713 stories with 3,676 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. That makes 3,405 additions in 681 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,992 active questions across the site.
+Islamic Studies now has **3,938 questions** across 750 readings. These include 732 stories with 3,752 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. That makes 3,481 additions in 700 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 4,068 active questions across the site.
+
+[Read Grade 4 Akhlaq](https://ai4betterair.github.io/nur-quiz/akhlaq4.html) · [Review all 19 chapters](akhlaq4-plan.md)
 
 [Read the Akhlaq Activity Book](https://ai4betterair.github.io/nur-quiz/akhlaq.html) · [Review the 30 lessons](akhlaq-plan.md)
 
@@ -42,7 +44,7 @@ Islamic Studies now has **3,862 questions** across 731 readings. These include 7
 
 ## Coverage by book
 
-The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first seven releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first eight releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
@@ -63,7 +65,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | Children’s Adhkaar & Ad’iyyah | 15 | 75 | Five sections on the occasions and meanings of remembrance. [Page map and source decisions](adhkaar-plan.md). |
 | Duʿā Flash Cards for Kids | 4 | 20 | Four new prayers and 11 occasions for review. [Card comparison](duas-plan.md). |
 | Akhlaq Activity Book | 30 | 90 | One story and an activity for each lesson. [Page map and sources](akhlaq-plan.md). |
-| **Total** | **681** | **3,405** | |
+| Grade 4 Akhlaq | 19 | 76 | One scenario for each chapter. [Page map and sources](akhlaq4-plan.md). |
+| **Total** | **700** | **3,481** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -78,8 +81,8 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 | Islamic History | 21 | 413 | 434 |
 | Prophets in Islam | 375 | 417 | 792 |
 | Worship (Ibadah) | 5 | 279 | 284 |
-| Islamic Manners and Character | 5 | 678 | 683 |
-| **Islamic Studies** | **457** | **3,405** | **3,862** |
+| Islamic Manners and Character | 5 | 754 | 759 |
+| **Islamic Studies** | **457** | **3,481** | **3,938** |
 
 ## Review still needed
 
@@ -8268,3 +8271,212 @@ Akhlaq Activity Book · Lesson 30 · PDF pp. 101–103 · Bedtime reflection and
 1. Which action puts right the part of Ilyas’s mistake he can fix tonight?
 2. Which two moments are paired in the report from Ḥudhayfah in Bukhārī 6324?
 3. Which part of Ilyas’s evening is a personal reflection activity from the workbook?
+
+### 682. [The Welcome Badge](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_badge)
+
+Grade 4 Akhlaq · Chapter 1 · PDF pp. 7–8 · Character and the example we set
+
+[Answers and explanations](../quiz/akhlaq4_badge_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. Which quality of the Prophet ﷺ does Qur’an 68:4 praise?
+2. Why did the same sign work for Rayyan but fail the younger boy?
+3. Which two actions repair both the unkind reply and its practical cause?
+4. A volunteer says the neat hall proves everyone received a warm welcome. What evidence is missing?
+
+### 683. [Inside the Glass](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_vase)
+
+Grade 4 Akhlaq · Chapter 2 · PDF pp. 9–13 · Outward care and inner character
+
+[Answers and explanations](../quiz/akhlaq4_vase_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. In the Grade 4 book’s comparison, what does the water inside the vase represent?
+2. What lesson does the cloudiness teach after the outside is polished?
+3. Which action shows Muna working on her attitude towards a rival?
+4. What idea from Qur’an 91:9–10 does the vase activity illustrate?
+
+### 684. [The Half-Finished Row](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_knitting)
+
+Grade 4 Akhlaq · Chapter 3 · PDF pp. 14–17 · Respect when two people need our attention
+
+[Answers and explanations](../quiz/akhlaq4_knitting_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. What did Nabil notice just before he went to help Mum?
+2. How does the clip help Nabil meet two responsibilities?
+3. Which response combines respectful speech with a useful question?
+4. What can a reader fairly conclude from Nabil’s brief absence?
+
+### 685. [The Empty Living Room](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_visit)
+
+Grade 4 Akhlaq · Chapter 4 · PDF pp. 18–21 · Hospitality and noticing a guest’s needs
+
+[Answers and explanations](../quiz/akhlaq4_visit_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. Which action in Safa’s visit most closely matches Ibrāhīm’s invitation to his guests in Qur’an 51:27?
+2. What does the untouched water tell Safa for certain?
+3. Why does Safa offer to stay in the living room as well as invite Salma to the kitchen?
+4. Which detail belongs to the cousins’ story rather than the Qur’anic account of the meal?
+
+### 686. [The Last Rehearsal](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_drum)
+
+Grade 4 Akhlaq · Chapter 5 · PDF pp. 22–24 · Friendship under pressure
+
+[Answers and explanations](../quiz/akhlaq4_drum_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. Why did Tariq send the false cancellation?
+2. What influence does the speaker regret in Qur’an 25:28–29?
+3. Which decision lets Idris challenge Tariq without abandoning him?
+4. What evidence would best show that the friendship has changed after rehearsal?
+
+### 687. [A Way Back into the Club](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_bridge)
+
+Grade 4 Akhlaq · Chapter 6 · PDF pp. 25–27 · Hope, forgiveness and changed behaviour
+
+[Answers and explanations](../quiz/akhlaq4_bridge_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. Which thought is keeping Aisha away from the club?
+2. Who is addressed by the message of hope in Qur’an 39:53?
+3. What does verse 54 add to the message of mercy in verse 53?
+4. Why can the group welcome Aisha and still introduce a sign-out sheet?
+
+### 688. [The Name Below the Picture](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_print)
+
+Grade 4 Akhlaq · Chapter 7 · PDF pp. 28–30 · Haqq-un-naas and restoring a person’s rights
+
+[Answers and explanations](../quiz/akhlaq4_print_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. What does haqq-un-naas mean in the Grade 4 book?
+2. Which part of Yara’s concern remains after the paper comes back undamaged?
+3. Why publish a printed correction after changing the online caption?
+4. The editor wants the picture for a second issue. What should guide the decision?
+
+### 689. [Both Sides of the List](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_list)
+
+Grade 4 Akhlaq · Chapter 8 · PDF pp. 31–33 · Helping someone who has done wrong
+
+[Answers and explanations](../quiz/akhlaq4_list_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. What makes Bilal’s evidence useful to the teacher?
+2. If the change had put Bilal himself in first place, how would Qur’an 4:135 apply?
+3. How can Bilal help the cousin who acted unfairly?
+4. What would still be missing if the cousin apologised but kept Maryam’s place?
+
+### 690. [The Missing Banner](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_chat)
+
+Grade 4 Akhlaq · Chapter 9 · PDF pp. 34–40 · Community, suspicion and reconciliation
+
+[Answers and explanations](../quiz/akhlaq4_chat_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. Which statement reports an observation without adding a guess?
+2. Which part of the chat most directly illustrates the warning about offensive names in Qur’an 49:11?
+3. Which proposed action would turn suspicion into an invasion of privacy?
+4. Why does Leena correct the group chat as well as speaking with Faiz privately?
+
+### 691. [The Clock in the Photograph](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_clock)
+
+Grade 4 Akhlaq · Chapter 10 · PDF pp. 42–45 · Honesty when a statement is only partly true
+
+[Answers and explanations](../quiz/akhlaq4_clock_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. What does the photograph taken at 3:55 establish?
+2. What makes Sami’s first answer misleading even though the photo time is correct?
+3. Which caption gives the clearest account of the two times?
+4. How does the corrected answer help the next class project?
+
+### 692. [The Song Nobody Had Heard](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_tune)
+
+Grade 4 Akhlaq · Chapter 11 · PDF pp. 46–47 · Trust, permission and private information
+
+[Answers and explanations](../quiz/akhlaq4_tune_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. What responsibility did Rida accept when she received Husna’s sound file?
+2. Why would playing the draft to one helpful relative still break the agreement?
+3. Which question gives Husna a genuine choice about wider feedback?
+4. Husna allows the finished recording to be played at assembly. What can Rida conclude about the earlier draft?
+
+### 693. [A Ticket with No Strings](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_ticket)
+
+Grade 4 Akhlaq · Chapter 12 · PDF pp. 48–50 · Charity that protects dignity
+
+[Answers and explanations](../quiz/akhlaq4_ticket_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. When did the donated tickets become a source of discomfort?
+2. What two things do the verses warn against after giving charity?
+3. What does Qur’an 2:263 place above a donation followed by hurt?
+4. Which line could the class publish without exposing the ticket recipients?
+
+### 694. [A Sea of Ink](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_ink)
+
+Grade 4 Akhlaq · Chapter 13 · PDF pp. 51–55 · Curiosity, understanding and putting knowledge to use
+
+[Answers and explanations](../quiz/akhlaq4_ink_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. In the image in Qur’an 18:109, which would run out first?
+2. What do Salim and the textbook’s wise adviser have in common?
+3. Why do the pupils use the same ink on two papers?
+4. What best demonstrates that the younger pupil can apply the lesson independently?
+
+### 695. [The Pots on the Windowsill](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_pot)
+
+Grade 4 Akhlaq · Chapter 14 · PDF pp. 56–58 · Using time well and helping each other persevere
+
+[Answers and explanations](../quiz/akhlaq4_pot_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. Why did the diary look busy while the main work remained undone?
+2. What first step addresses the actual reason for the delay?
+3. Which two things does Sūrah Al-ʿAṣr ask people to encourage in one another?
+4. Which plan combines honesty about the missed days with steady effort?
+
+### 696. [One More Stamp](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_stamp)
+
+Grade 4 Akhlaq · Chapter 15 · PDF pp. 59–61 · Repeated wrongdoing and false blame
+
+[Answers and explanations](../quiz/akhlaq4_stamp_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. What turns Rami’s first false entry into a pattern?
+2. Whose loss does Qur’an 4:111 emphasise when a person commits a sin?
+3. What extra wrong would Rami commit by naming the new helper as responsible?
+4. Which new arrangement makes the number of stamps reflect completed books?
+
+### 697. [A Prayer in Two Languages](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_voice)
+
+Grade 4 Akhlaq · Chapter 16 · PDF pp. 62–64 · Personal duʿā and the school’s examples
+
+[Answers and explanations](../quiz/akhlaq4_voice_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. Which situation is the Grade 4 lesson about Amina addressing?
+2. How does the textbook answer Amina’s concern about finding words for a personal request?
+3. For a project on different occasions for prayer, why might Amina explore Ṣaḥīfa-e-Kāmila?
+4. Amina labels one note “Qur’an 2:186” and another “School reading, page 63”. Where should she put the title Duʿā Kumayl?
+
+### 698. [The Tin of Spare Parts](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_box)
+
+Grade 4 Akhlaq · Chapter 17 · PDF pp. 65–66 · Istighfār, tawbah and putting things right
+
+[Answers and explanations](../quiz/akhlaq4_box_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. Which term describes Jamal asking Allah for forgiveness?
+2. Which later choice gives the clearest evidence of a change in Jamal’s habit?
+3. Why do the wheels need to go to the crane group rather than any open tin?
+4. Which action recognises a consequence that remains after the parts are returned?
+
+### 699. [The Keys to the Studio](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_gift)
+
+Grade 4 Akhlaq · Chapter 18 · PDF pp. 67–69 · Shukr when an opportunity brings responsibility
+
+[Answers and explanations](../quiz/akhlaq4_gift_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. What did Sulaymān recognise when he saw the throne before him in Qur’an 27:40?
+2. What was being tested in the response Sulaymān described?
+3. Why does Mariam ask the librarian before choosing a recording?
+4. Which decision best combines shukr with respect for the school’s rules?
+
+### 700. [After the Vote](https://ai4betterair.github.io/nur-quiz/story.html?id=akhlaq4_captain)
+
+Grade 4 Akhlaq · Chapter 19 · PDF pp. 70–72 · Signs of faith in everyday decisions
+
+[Answers and explanations](../quiz/akhlaq4_captain_quiz.json) · [Source map](akhlaq4-plan.md#reading-plan)
+
+1. Which part of the conversation gives Yasir a chance to turn away from hurtful chatter?
+2. Which action most directly illustrates keeping a commitment in Qur’an 23:8?
+3. How can Yasir make good use of feeling uneasy after he laughed?
+4. Which conclusion can classmates support from seeing Yasir take his turn?

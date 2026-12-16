@@ -1,0 +1,89 @@
+{
+  "id": "akhlaq4_pot",
+  "title": "The Pots on the Windowsill",
+  "subtitle": "Is being busy always the same as doing the job?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq4_pot",
+  "status": "draft",
+  "editorialNote": "Grade 4 Akhlaq · Chapter 14 · PDF pp. 56–58. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Every afternoon Hiba writes a new heading for the class garden diary. She draws borders, arranges the pencils and chooses a sticker. The space for measurements has been empty since Monday.",
+  "sections": [
+    {
+      "heading": "The part she keeps avoiding",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 14 · PDF pp. 56–58",
+      "paragraphs": [
+        "Hiba is unsure where to place the ruler. She has been putting off asking. Her partner notices and shows her how to measure from the soil. They agree to take the reading first and decorate the page afterwards."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Time with a purpose",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter 14 · PDF pp. 56–58",
+      "paragraphs": [
+        "Sūrah Al-ʿAṣr opens with time. It names faith, good deeds and encouraging each other in truth and patience. Hiba writes “no reading taken” beside the missing days. Her partner offers to practise with her again tomorrow."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose a task you keep delaying. Name the smallest useful step and one question that would help you start."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can use time well by starting the important task and asking for help when I need it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "103:1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/103/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "103:2",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/103/2"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "103:3",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/103/3"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Grade 4 Akhlaq",
+      "file": "Islamic_books2/53415406-Grade-4-Akhlaq-Book.pdf",
+      "locator": "Chapter 14 · PDF pp. 56–58",
+      "usage": "Madrasat Ahlul’Bait Islamic School, Shia-Muslim Association of Bay Area, first edition, revision 2.0 (2006). Chapter theme and school context."
+    }
+  ]
+}
