@@ -1,0 +1,145 @@
+{
+  "id": "golden_tower",
+  "title": "The Tower That Tumbled",
+  "subtitle": "A prayer for help, anger, envy, resentment and modesty",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "golden_tower",
+  "status": "draft",
+  "editorialNote": "60 Golden Hadiths for Children · Entries 1–5 · PDF pp. 5–6. This is an original story. The teachings are paraphrased from the linked reports. Independent scholarly review is pending.",
+  "summary": "With one minute left in the building contest, Rami reaches up to add a blue block. The whole tower tips towards him. Across the mat, his friend Yusuf’s tower stands tall.",
+  "sections": [
+    {
+      "heading": "A quiet request",
+      "certainty": "editorial",
+      "label": "Entry 1 · p. 5 · Jāmiʿ al-Tirmidhī 2969",
+      "paragraphs": [
+        "“Please help me be patient, Allah,” Rami whispers as the last block rolls away.",
+        "Teaching · Asking Allah in duʿā is itself an act of worship."
+      ],
+      "sourceIds": [
+        "report-1",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Before the next word",
+      "certainty": "editorial",
+      "label": "Entry 2 · p. 5 · Ṣaḥīḥ al-Bukhārī 6116",
+      "paragraphs": [
+        "He wants to shout at the child beside him. He waits until he can ask, “Did anyone see what happened?”",
+        "Teaching · When a man kept asking the Prophet ﷺ for advice, the warning about anger stayed the same."
+      ],
+      "sourceIds": [
+        "report-2",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Two different wishes",
+      "certainty": "editorial",
+      "label": "Entry 3 · p. 5 · Ṣaḥīḥ Muslim 2564a",
+      "paragraphs": [
+        "Rami wishes he could build as well as Yusuf. For a moment he also wants Yusuf’s tower to fall. He notices the difference.",
+        "Teaching · The Prophet ﷺ warned against envy."
+      ],
+      "sourceIds": [
+        "report-3",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "After the contest",
+      "certainty": "editorial",
+      "label": "Entry 4 · p. 6 · Ṣaḥīḥ Muslim 2564a",
+      "paragraphs": [
+        "Yusuf wins. When he offers to build a bridge together, Rami nearly says, “I’ll never play with you again.” Instead, he makes room on the mat.",
+        "Teaching · The same report warns against letting hatred grow between people."
+      ],
+      "sourceIds": [
+        "report-4",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "The missing piece",
+      "certainty": "editorial",
+      "label": "Entry 5 · p. 6 · Ṣaḥīḥ Muslim 35b",
+      "paragraphs": [
+        "The blue block is in Rami’s pocket. He almost lets another child take the blame for losing it. He feels uneasy, takes it out and speaks up.",
+        "Teaching · Ḥayāʾ, a sense of modesty that can hold us back from wrongdoing, is a branch of faith."
+      ],
+      "sourceIds": [
+        "report-5",
+        "copy-a",
+        "copy-b"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can ask Allah for help with my feelings.",
+    "I can admire a friend’s success and still try again."
+  ],
+  "sources": [
+    {
+      "id": "report-1",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "2969 · Entry 1",
+      "usage": "Asking Allah in duʿā is itself an act of worship.",
+      "url": "https://sunnah.com/tirmidhi:2969"
+    },
+    {
+      "id": "report-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6116 · Entry 2",
+      "usage": "When a man kept asking the Prophet ﷺ for advice, the warning about anger stayed the same.",
+      "url": "https://sunnah.com/bukhari:6116"
+    },
+    {
+      "id": "report-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2564a · Entry 3",
+      "usage": "The Prophet ﷺ warned against envy.",
+      "url": "https://sunnah.com/muslim:2564a"
+    },
+    {
+      "id": "report-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2564a · Entry 4",
+      "usage": "The same report warns against letting hatred grow between people.",
+      "url": "https://sunnah.com/muslim:2564a"
+    },
+    {
+      "id": "report-5",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "35b · Entry 5",
+      "usage": "Ḥayāʾ, a sense of modesty that can hold us back from wrongdoing, is a branch of faith.",
+      "url": "https://sunnah.com/muslim:35b"
+    },
+    {
+      "id": "copy-a",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/462757153-60-golden-hadiths-for-children-en-pdf.pdf",
+      "locator": "Entries 1–5 · PDF pp. 5–6",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Source for the entry order and themes."
+    },
+    {
+      "id": "copy-b",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/708968782-60-golden-hadiths-for-children-en.pdf",
+      "locator": "Entries 1–5 · PDF pp. 5–6",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Second copy checked against the first. Identical entries are counted once."
+    }
+  ]
+}

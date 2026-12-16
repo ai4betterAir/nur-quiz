@@ -1,0 +1,145 @@
+{
+  "id": "golden_pens",
+  "title": "The Box with Two Labels",
+  "subtitle": "Doubt, insults, mothers, worship and generosity",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "golden_pens",
+  "status": "draft",
+  "editorialNote": "60 Golden Hadiths for Children · Entries 31–35 · PDF pp. 17–18. This is an original story. The teachings are paraphrased from the linked reports. Independent scholarly review is pending.",
+  "summary": "The cupboards are nearly empty after a stationery collection. On the desk is a box with two labels. One reads “Free to take”. The other reads “Reserved for Monday”.",
+  "sections": [
+    {
+      "heading": "Two boxes",
+      "certainty": "editorial",
+      "label": "Entry 31 · p. 17 · Jāmiʿ al-Tirmidhī 2518",
+      "paragraphs": [
+        "Farid needs a pen. Beside the box with the confusing labels is a tray clearly marked “For everyone”. He takes a pen from the tray and asks about the box.",
+        "Teaching · The Prophet ﷺ taught choosing what is clear over what leaves us in doubt."
+      ],
+      "sourceIds": [
+        "report-31",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "A sharp reply",
+      "certainty": "editorial",
+      "label": "Entry 32 · p. 17 · Ṣaḥīḥ al-Bukhārī 48",
+      "paragraphs": [
+        "“Can’t you read?” a boy calls. Farid wants to answer with an insult. He turns the box round so the boy can see both labels.",
+        "Teaching · The Prophet ﷺ warned strongly against insulting another Muslim and against fighting."
+      ],
+      "sourceIds": [
+        "report-32",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Mum at the door",
+      "certainty": "editorial",
+      "label": "Entry 33 · p. 18 · Ṣaḥīḥ al-Bukhārī 5975",
+      "paragraphs": [
+        "Mum arrives with the empty crates. She asks Farid to hold the door while she brings them in. He puts his pen down and helps.",
+        "Teaching · The Prophet ﷺ warned against mistreating or neglecting one’s mother."
+      ],
+      "sourceIds": [
+        "report-33",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "A question on a card",
+      "certainty": "editorial",
+      "label": "Entry 34 · p. 18 · Ṣaḥīḥ al-Bukhārī 7487",
+      "paragraphs": [
+        "Inside one crate is a lesson card with the word tawḥīd. Mum explains that the good news given to the Prophet ﷺ in a report from Abū Dharr concerns worshipping Allah alone.",
+        "Teaching · The report brings good news of Paradise for a person who dies without associating partners with Allah."
+      ],
+      "sourceIds": [
+        "report-34",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Monday’s delivery",
+      "certainty": "editorial",
+      "label": "Entry 35 · p. 18 · Ṣaḥīḥ al-Bukhārī 1428",
+      "paragraphs": [
+        "The teacher explains that Monday’s pens are for children who need them. Farid puts his own spare pens in the collection and helps pack plain envelopes.",
+        "Teaching · The image of the upper hand encourages giving. It gives us a reason to be generous and no reason to embarrass anyone who accepts help."
+      ],
+      "sourceIds": [
+        "report-35",
+        "copy-a",
+        "copy-b"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can leave a doubtful choice until I have checked it.",
+    "Giving should protect the dignity of the person receiving."
+  ],
+  "sources": [
+    {
+      "id": "report-31",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "2518 · Entry 31",
+      "usage": "The Prophet ﷺ taught choosing what is clear over what leaves us in doubt.",
+      "url": "https://sunnah.com/tirmidhi:2518"
+    },
+    {
+      "id": "report-32",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "48 · Entry 32",
+      "usage": "The Prophet ﷺ warned strongly against insulting another Muslim and against fighting.",
+      "url": "https://sunnah.com/bukhari:48"
+    },
+    {
+      "id": "report-33",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5975 · Entry 33",
+      "usage": "The Prophet ﷺ warned against mistreating or neglecting one’s mother.",
+      "url": "https://sunnah.com/bukhari:5975"
+    },
+    {
+      "id": "report-34",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "7487 · Entry 34",
+      "usage": "The report brings good news of Paradise for a person who dies without associating partners with Allah.",
+      "url": "https://sunnah.com/bukhari:7487"
+    },
+    {
+      "id": "report-35",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1428 · Entry 35",
+      "usage": "The image of the upper hand encourages giving. It gives us a reason to be generous and no reason to embarrass anyone who accepts help.",
+      "url": "https://sunnah.com/bukhari:1428"
+    },
+    {
+      "id": "copy-a",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/462757153-60-golden-hadiths-for-children-en-pdf.pdf",
+      "locator": "Entries 31–35 · PDF pp. 17–18",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Source for the entry order and themes."
+    },
+    {
+      "id": "copy-b",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/708968782-60-golden-hadiths-for-children-en.pdf",
+      "locator": "Entries 31–35 · PDF pp. 17–18",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Second copy checked against the first. Identical entries are counted once."
+    }
+  ]
+}

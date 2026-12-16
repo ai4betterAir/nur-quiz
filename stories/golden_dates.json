@@ -1,0 +1,145 @@
+{
+  "id": "golden_dates",
+  "title": "The Last Date in the Box",
+  "subtitle": "Eating, gentleness, small gifts, example and comfort in prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "golden_dates",
+  "status": "draft",
+  "editorialNote": "60 Golden Hadiths for Children · Entries 16–20 · PDF pp. 10–12. This is an original story. The teachings are paraphrased from the linked reports. Independent scholarly review is pending.",
+  "summary": "Safiya and her little cousin Ilyas set out cups, bread and dates for the family. Ilyas wants to do everything himself, even carrying the jug.",
+  "sections": [
+    {
+      "heading": "A cup of water",
+      "certainty": "editorial",
+      "label": "Entry 16 · p. 10 · Ṣaḥīḥ Muslim 2020a",
+      "paragraphs": [
+        "Ilyas holds his toy bus in his right hand. He parks the bus beside his plate so that he can pick up his cup with that hand.",
+        "Teaching · The Prophet ﷺ taught using the right hand for eating and drinking."
+      ],
+      "sourceIds": [
+        "report-16",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "A little spill",
+      "certainty": "editorial",
+      "label": "Entry 17 · p. 11 · Ṣaḥīḥ Muslim 2593",
+      "paragraphs": [
+        "Water runs across the table. Safiya brings a cloth and shows Ilyas how to pour a little at a time.",
+        "Teaching · Allah loves gentleness. A gentle approach can achieve things harshness cannot."
+      ],
+      "sourceIds": [
+        "report-17",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "One date left",
+      "certainty": "editorial",
+      "label": "Entry 18 · p. 11 · Ṣaḥīḥ al-Bukhārī 1417",
+      "paragraphs": [
+        "Only one date remains in the box. Safiya splits it and offers half to a visitor. Ilyas had thought it was too little to offer.",
+        "Teaching · The Prophet ﷺ encouraged giving even a portion of a date in charity."
+      ],
+      "sourceIds": [
+        "report-18",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Learning by watching",
+      "certainty": "editorial",
+      "label": "Entry 19 · p. 12 · Ṣaḥīḥ al-Bukhārī 631",
+      "paragraphs": [
+        "Before they pray, Grandpa explains how young visitors once learned by watching the Prophet ﷺ and then went home to teach their families.",
+        "Teaching · The Prophet ﷺ directed the young visitors to follow the way they had seen him pray."
+      ],
+      "sourceIds": [
+        "report-19",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "A favourite time",
+      "certainty": "editorial",
+      "label": "Entry 20 · p. 12 · Sunan al-Nasāʾī 3939",
+      "paragraphs": [
+        "Afterwards, Ilyas asks why Grandpa looks forward to prayer. “It is a time I find comforting,” Grandpa says.",
+        "Related teaching · Anas reports that the Prophet ﷺ found comfort in prayer."
+      ],
+      "sourceIds": [
+        "report-20",
+        "copy-a",
+        "copy-b"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can teach gently and give what I can.",
+    "Prayer is something to learn and look forward to."
+  ],
+  "sources": [
+    {
+      "id": "report-16",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2020a · Entry 16",
+      "usage": "The Prophet ﷺ taught using the right hand for eating and drinking.",
+      "url": "https://sunnah.com/muslim:2020a"
+    },
+    {
+      "id": "report-17",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2593 · Entry 17",
+      "usage": "Allah loves gentleness. A gentle approach can achieve things harshness cannot.",
+      "url": "https://sunnah.com/muslim:2593"
+    },
+    {
+      "id": "report-18",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1417 · Entry 18",
+      "usage": "The Prophet ﷺ encouraged giving even a portion of a date in charity.",
+      "url": "https://sunnah.com/bukhari:1417"
+    },
+    {
+      "id": "report-19",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "631 · Entry 19",
+      "usage": "The Prophet ﷺ directed the young visitors to follow the way they had seen him pray.",
+      "url": "https://sunnah.com/bukhari:631"
+    },
+    {
+      "id": "report-20",
+      "kind": "primary",
+      "title": "Sunan al-Nasāʾī",
+      "locator": "3939 · Entry 20",
+      "usage": "Related report used for this lesson. Anas reports that the Prophet ﷺ found comfort in prayer.",
+      "url": "https://sunnah.com/nasai:3939"
+    },
+    {
+      "id": "copy-a",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/462757153-60-golden-hadiths-for-children-en-pdf.pdf",
+      "locator": "Entries 16–20 · PDF pp. 10–12",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Source for the entry order and themes."
+    },
+    {
+      "id": "copy-b",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/708968782-60-golden-hadiths-for-children-en.pdf",
+      "locator": "Entries 16–20 · PDF pp. 10–12",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Second copy checked against the first. Identical entries are counted once."
+    }
+  ]
+}

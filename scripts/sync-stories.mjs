@@ -138,6 +138,14 @@ const collections = [
     first: "lessons_welcome", parts: 4, bookends: false
   },
   {
+    id: "golden", title: "60 Golden Hadiths for Children", page: "golden.html",
+    source: [
+      "462757153-60-golden-hadiths-for-children-en-pdf.pdf",
+      "708968782-60-golden-hadiths-for-children-en.pdf"
+    ],
+    first: "golden_tower", parts: 3, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

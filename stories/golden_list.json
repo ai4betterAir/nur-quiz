@@ -1,0 +1,145 @@
+{
+  "id": "golden_list",
+  "title": "A Place on the List",
+  "subtitle": "Love, speaking up, injustice, awareness of Allah and manners",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "golden_list",
+  "status": "draft",
+  "editorialNote": "60 Golden Hadiths for Children · Entries 11–15 · PDF pp. 8–10. This is an original story. The teachings are paraphrased from the linked reports. Independent scholarly review is pending.",
+  "summary": "When the sign-up sheet tears along a fold, the bottom name disappears. Everyone thinks the reading circle is full. Amal recognises the scrap under a chair.",
+  "sections": [
+    {
+      "heading": "Someone worth following",
+      "certainty": "editorial",
+      "label": "Entry 11 · p. 8 · Ṣaḥīḥ al-Bukhārī 6168",
+      "paragraphs": [
+        "The lost name is Hiba’s. Amal admires her older sister for noticing people who get left out. She hopes to be in the company of people like her.",
+        "Teaching · The Prophet ﷺ linked the company a person will have with the people they love."
+      ],
+      "sourceIds": [
+        "report-11",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "A word on Hiba’s behalf",
+      "certainty": "editorial",
+      "label": "Entry 12 · p. 9 · Ṣaḥīḥ Muslim 2627",
+      "paragraphs": [
+        "“Can you check this piece too?” Amal asks the teacher. “I think Hiba signed up in time.” She leaves the decision with the teacher.",
+        "Teaching · Speaking on behalf of someone in need can earn a reward even though the decision belongs to someone else."
+      ],
+      "sourceIds": [
+        "report-12",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Whose voice counts?",
+      "certainty": "editorial",
+      "label": "Entry 13 · p. 9 · Ṣaḥīḥ Muslim 19a",
+      "paragraphs": [
+        "One pupil shrugs. “Hiba won’t complain.” Amal remembers that being quiet does not make it right to ignore a person’s claim.",
+        "Teaching · The Prophet ﷺ warned Muʿādh about the supplication of someone who has suffered injustice. Nothing stands between that prayer and Allah."
+      ],
+      "sourceIds": [
+        "report-13",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Nobody at the desk",
+      "certainty": "editorial",
+      "label": "Entry 14 · p. 10 · Jāmiʿ al-Tirmidhī 1987",
+      "paragraphs": [
+        "The teacher steps out. Amal could move her own name up the list. She leaves the order alone.",
+        "Teaching · Taqwā means being mindful of Allah wherever we are."
+      ],
+      "sourceIds": [
+        "report-14",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "A place at the table",
+      "certainty": "editorial",
+      "label": "Entry 15 · p. 10 · Jāmiʿ al-Tirmidhī 1987",
+      "paragraphs": [
+        "The teacher finds an extra chair. The child who had shrugged moves his bag and says, “Hiba, you can share my book.”",
+        "Teaching · The same advice that calls for taqwā also calls for treating people well."
+      ],
+      "sourceIds": [
+        "report-15",
+        "copy-a",
+        "copy-b"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can speak up without promising an outcome.",
+    "Being fair matters when nobody is watching."
+  ],
+  "sources": [
+    {
+      "id": "report-11",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6168 · Entry 11",
+      "usage": "The Prophet ﷺ linked the company a person will have with the people they love.",
+      "url": "https://sunnah.com/bukhari:6168"
+    },
+    {
+      "id": "report-12",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2627 · Entry 12",
+      "usage": "Speaking on behalf of someone in need can earn a reward even though the decision belongs to someone else.",
+      "url": "https://sunnah.com/muslim:2627"
+    },
+    {
+      "id": "report-13",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "19a · Entry 13",
+      "usage": "The Prophet ﷺ warned Muʿādh about the supplication of someone who has suffered injustice. Nothing stands between that prayer and Allah.",
+      "url": "https://sunnah.com/muslim:19a"
+    },
+    {
+      "id": "report-14",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "1987 · Entry 14",
+      "usage": "Taqwā means being mindful of Allah wherever we are.",
+      "url": "https://sunnah.com/tirmidhi:1987"
+    },
+    {
+      "id": "report-15",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "1987 · Entry 15",
+      "usage": "The same advice that calls for taqwā also calls for treating people well.",
+      "url": "https://sunnah.com/tirmidhi:1987"
+    },
+    {
+      "id": "copy-a",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/462757153-60-golden-hadiths-for-children-en-pdf.pdf",
+      "locator": "Entries 11–15 · PDF pp. 8–10",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Source for the entry order and themes."
+    },
+    {
+      "id": "copy-b",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/708968782-60-golden-hadiths-for-children-en.pdf",
+      "locator": "Entries 11–15 · PDF pp. 8–10",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Second copy checked against the first. Identical entries are counted once."
+    }
+  ]
+}

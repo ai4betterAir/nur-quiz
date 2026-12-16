@@ -1,0 +1,145 @@
+{
+  "id": "golden_visit",
+  "title": "A Guest on a Rainy Day",
+  "subtitle": "Help, prayer, sneezing, religious claims and hospitality",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "golden_visit",
+  "status": "draft",
+  "editorialNote": "60 Golden Hadiths for Children · Entries 46–50 · PDF pp. 24–26. This is an original story. The teachings are paraphrased from the linked reports. Independent scholarly review is pending.",
+  "summary": "Rain drums on the roof. Uncle Musa arrives with a wet coat, a heavy bag and a basket of oranges. Everyone is busy getting ready for the evening prayer.",
+  "sections": [
+    {
+      "heading": "Two hands free",
+      "certainty": "editorial",
+      "label": "Entry 46 · p. 24 · Ṣaḥīḥ Muslim 2699a",
+      "paragraphs": [
+        "Reem opens the door and carries the basket to the kitchen. Uncle Musa can now take off his wet coat.",
+        "Teaching · A report in Muslim links Allah’s help with the help a person gives a fellow Muslim."
+      ],
+      "sourceIds": [
+        "report-46",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "A place to pray",
+      "certainty": "editorial",
+      "label": "Entry 47 · p. 25 · Jāmiʿ al-Tirmidhī 2620",
+      "paragraphs": [
+        "Uncle Musa asks where he can pray. Reem shows him a quiet space. She remembers how seriously the Prophet ﷺ spoke about giving up prayer.",
+        "Teaching · A strong warning about abandoning prayer calls us to take care of our own prayers. A brief glimpse of someone else’s day tells us very little."
+      ],
+      "sourceIds": [
+        "report-47",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "A sneeze in the hallway",
+      "certainty": "editorial",
+      "label": "Entry 48 · p. 25 · Ṣaḥīḥ Muslim 2992",
+      "paragraphs": [
+        "Uncle Musa sneezes and says “Alḥamdulillāh.” Reem replies, “Yarḥamukallāh.” She is asking Allah to have mercy on him.",
+        "Teaching · In this report the response follows a sneeze accompanied by praise of Allah."
+      ],
+      "sourceIds": [
+        "report-48",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "The orange basket",
+      "certainty": "editorial",
+      "label": "Entry 49 · p. 26 · Ṣaḥīḥ al-Bukhārī 2697",
+      "paragraphs": [
+        "“We always serve oranges after prayer,” Reem says. Her brother wonders if that makes oranges a required part of worship. Uncle Musa asks where that rule came from.",
+        "Teaching · The Prophet ﷺ warned against adding something to the religion without a basis in it. A family can enjoy a custom without presenting it as worship."
+      ],
+      "sourceIds": [
+        "report-49",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "One more place",
+      "certainty": "editorial",
+      "label": "Entry 50 · p. 26 · Ṣaḥīḥ al-Bukhārī 6138",
+      "paragraphs": [
+        "Uncle Musa’s bus is late. Reem brings another plate and asks him to join the family for supper.",
+        "Teaching · The Prophet ﷺ connected faith in Allah and the Last Day with honouring a guest."
+      ],
+      "sourceIds": [
+        "report-50",
+        "copy-a",
+        "copy-b"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Helping a visitor can begin with noticing what they need.",
+    "A household routine and a religious teaching have different sources."
+  ],
+  "sources": [
+    {
+      "id": "report-46",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2699a · Entry 46",
+      "usage": "A report in Muslim links Allah’s help with the help a person gives a fellow Muslim.",
+      "url": "https://sunnah.com/muslim:2699a"
+    },
+    {
+      "id": "report-47",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "2620 · Entry 47",
+      "usage": "A strong warning about abandoning prayer calls us to take care of our own prayers. A brief glimpse of someone else’s day tells us very little.",
+      "url": "https://sunnah.com/tirmidhi:2620"
+    },
+    {
+      "id": "report-48",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2992 · Entry 48",
+      "usage": "In this report the response follows a sneeze accompanied by praise of Allah.",
+      "url": "https://sunnah.com/muslim:2992"
+    },
+    {
+      "id": "report-49",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2697 · Entry 49",
+      "usage": "The Prophet ﷺ warned against adding something to the religion without a basis in it. A family can enjoy a custom without presenting it as worship.",
+      "url": "https://sunnah.com/bukhari:2697"
+    },
+    {
+      "id": "report-50",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6138 · Entry 50",
+      "usage": "The Prophet ﷺ connected faith in Allah and the Last Day with honouring a guest.",
+      "url": "https://sunnah.com/bukhari:6138"
+    },
+    {
+      "id": "copy-a",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/462757153-60-golden-hadiths-for-children-en-pdf.pdf",
+      "locator": "Entries 46–50 · PDF pp. 24–26",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Source for the entry order and themes."
+    },
+    {
+      "id": "copy-b",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/708968782-60-golden-hadiths-for-children-en.pdf",
+      "locator": "Entries 46–50 · PDF pp. 24–26",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Second copy checked against the first. Identical entries are counted once."
+    }
+  ]
+}

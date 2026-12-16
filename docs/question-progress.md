@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **3,617 questions** across 670 readings. These include 652 stories with 3,431 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. That makes 3,160 additions in 620 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,747 active questions across the site.
+Islamic Studies now has **3,677 questions** across 682 readings. These include 664 stories with 3,491 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. That makes 3,220 additions in 632 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,807 active questions across the site.
+
+[Read 60 Golden Hadiths for Children](https://ai4betterair.github.io/nur-quiz/golden.html) · [Review the 60 entries](golden-plan.md)
 
 [Read Islamic Lessons from the Qur’an, Part 1](https://ai4betterair.github.io/nur-quiz/lessons.html) · [Review the 12 lessons](lessons-plan.md)
 
@@ -34,7 +36,7 @@ Islamic Studies now has **3,617 questions** across 670 readings. These include 6
 
 ## Coverage by book
 
-The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first three releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first four releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
@@ -51,7 +53,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | Surah Ad-Duha | 6 | 30 | All 11 verses and ten review prompts from the second archive’s first booklet. [Passage and question map](islamic-books2-plan.md). |
 | I Know Allah by His Names · Volume 1 | 15 | 75 | One reading and five questions for each of 15 chapters. [Verse references and review notes](names-plan.md). |
 | Islamic Lessons from the Qur’an · Part 1 | 12 | 60 | All 12 exercises adapted as stories with a family activity. [Source pages and decisions](lessons-plan.md). |
-| **Total** | **620** | **3,160** | |
+| 60 Golden Hadiths for Children | 12 | 60 | One application for each numbered entry in the three groups. [Sources and parallel reports](golden-plan.md). |
+| **Total** | **632** | **3,220** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -60,14 +63,14 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
 | Qur’an | 13 | 329 | 342 |
-| Hadith | 5 | 517 | 522 |
+| Hadith | 5 | 577 | 582 |
 | Seerah | 28 | 658 | 686 |
 | Fiqh (Islamic Rulings) | 5 | 54 | 59 |
 | Islamic History | 21 | 413 | 434 |
 | Prophets in Islam | 375 | 417 | 792 |
 | Worship (Ibadah) | 5 | 184 | 189 |
 | Islamic Manners and Character | 5 | 588 | 593 |
-| **Islamic Studies** | **457** | **3,160** | **3,617** |
+| **Islamic Studies** | **457** | **3,220** | **3,677** |
 
 ## Review still needed
 
@@ -7584,3 +7587,147 @@ Islamic Lessons from the Qur’an · Part 1 · PDF p. 15 · Lesson 12 · Qur’a
 3. What possibility does Qur’an 49:11 ask a group laughing at others to consider?
 4. Which new puppet joke keeps the fun in the imaginary story?
 5. A pupil says, “Everyone laughed, so copying her voice was fine.” What is missing from that reasoning?
+
+### 621. [The Tower That Tumbled](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_tower)
+
+60 Golden Hadiths for Children · Entries 1–5 · PDF pp. 5–6 (both copies)
+
+[Answers and explanations](../quiz/golden_tower_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. A tower falls and Rami quietly asks Allah for patience. Which act of worship is he doing?
+2. A man asked the Prophet ﷺ for advice several times in the report of Abū Hurayrah. What happened each time?
+3. Which thought about a friend’s winning tower shows envy?
+4. After losing a contest, which choice helps a child avoid holding a grudge against the winner?
+5. Rami feels ashamed to let someone else take the blame. How can that feeling guide him well?
+
+### 622. [The Watercolour Stall](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_stall)
+
+60 Golden Hadiths for Children · Entries 6–10 · PDF pp. 6–8 (both copies)
+
+[Answers and explanations](../quiz/golden_stall_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. A young visitor knocks over some brushes. Which response shows good character?
+2. Which question helps a volunteer check whether praise is the main reason for helping?
+3. In the two-key comparison in al-Tirmidhī 4, what does the key labelled wuḍūʾ open?
+4. Noor has no money to donate at the sale. What can she still offer as charity?
+5. What makes displaying a paint box open like showing the damp part of goods for sale?
+
+### 623. [A Place on the List](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_list)
+
+60 Golden Hadiths for Children · Entries 11–15 · PDF pp. 8–10 (both copies)
+
+[Answers and explanations](../quiz/golden_list_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. A child wonders whose company to hope for. Which connection does the report in Bukhārī 6168 make?
+2. Which promise can Amal honestly make to a child missing from a class list?
+3. Why is “She probably won’t complain” a poor excuse for denying a pupil her rightful place?
+4. Amal is alone with the waiting list. Which choice shows awareness of Allah in private?
+5. A classmate doubted that Hiba belonged in the group. What can he do once her place is confirmed?
+
+### 624. [The Last Date in the Box](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_dates)
+
+60 Golden Hadiths for Children · Entries 16–20 · PDF pp. 10–12 (both copies)
+
+[Answers and explanations](../quiz/golden_dates_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. Ilyas can use either hand. Which hand does the teaching about meals encourage him to use for his drink?
+2. A child spills water while learning to pour. Which reply gives gentle guidance?
+3. A child thinks a small gift is pointless because other people can give much more. What does the date example suggest?
+4. What were the young visitors in Bukhārī 631 able to take home to their families?
+5. Which feeling about prayer does Anas describe in the report about what the Prophet ﷺ held dear?
+
+### 625. [A Call Across the Sea](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_call)
+
+60 Golden Hadiths for Children · Entries 21–25 · PDF pp. 14–15 (both copies)
+
+[Answers and explanations](../quiz/golden_call_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. Grandma is nervous on her first video call. Which small welcome fits the example given to Abū Dharr?
+2. The internet often cuts out during a family call. What plan helps a child maintain ties with a distant relative?
+3. While telling a story, Grandma mentions the Prophet Muḥammad ﷺ. Which response fits that moment?
+4. A pupil thinks following the Sunnah means never sleeping at night. Which detail from Bukhārī 5063 helps correct that idea?
+5. A family owes zakāh. Its child also sends a drawing to Grandma. Why should the family keep its zakāh reminder?
+
+### 626. [The Broken Blue Vase](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_vase)
+
+60 Golden Hadiths for Children · Entries 26–30 · PDF pp. 15–17 (both copies)
+
+[Answers and explanations](../quiz/golden_vase_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. When does the report about the first shock of a loss place special emphasis on patience?
+2. Which prediction about charity goes beyond the teaching in Muslim 2588?
+3. Which behaviour illustrates the pride described in the report about fine clothes and shoes?
+4. Which detail best shows good character at a crowded school fair?
+5. Salma has thanked Allah after a teacher helped her. What would complete the lesson about gratitude to people?
+
+### 627. [The Box with Two Labels](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_pens)
+
+60 Golden Hadiths for Children · Entries 31–35 · PDF pp. 17–18 (both copies)
+
+[Answers and explanations](../quiz/golden_pens_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. One box has conflicting labels. A second tray is clearly free for everyone. Which choice follows the advice about doubt?
+2. Another pupil insults Farid over a confusing label. Which answer explains the problem without returning the insult?
+3. Mum is carrying empty crates and asks for help with a door. Which action answers her request with care?
+4. What belief is central to the good news related by Abū Dharr in Bukhārī 7487?
+5. Which use of the “upper hand” example keeps the focus on generosity?
+
+### 628. [The Reading Partners](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_circle)
+
+60 Golden Hadiths for Children · Entries 36–40 · PDF pp. 19–20 (both copies)
+
+[Answers and explanations](../quiz/golden_circle_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. A young reader feels like giving up. Which offer shows mercy?
+2. Which pair of actions brings together both parts of the praise in Bukhārī 5027?
+3. In the teaching about a path towards knowledge, what gives Hamza’s trip to class its purpose?
+4. Mina cannot teach on Tuesday, but she connects a learner with an available teacher. What good has she done herself?
+5. A group urges a pupil to join a threatening confrontation after class. Which choice avoids helping the aggression?
+
+### 629. [The Garden Club Draw](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_garden)
+
+60 Golden Hadiths for Children · Entries 41–45 · PDF pp. 22–24 (both copies)
+
+[Answers and explanations](../quiz/golden_garden_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. A new helper worries she will get the draw wrong. Which instruction makes it easier to begin?
+2. A captain admits an error found by a younger child. What makes that an example of humility?
+3. A draw promises one chance per person. What makes leaving duplicate entries unfair?
+4. An absent member qualifies for a prize draw. Including him reduces Huda’s chance of winning. Why include him anyway?
+5. What information does Huda need to check eligibility without prying?
+
+### 630. [A Guest on a Rainy Day](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_visit)
+
+60 Golden Hadiths for Children · Entries 46–50 · PDF pp. 24–26 (both copies)
+
+[Answers and explanations](../quiz/golden_visit_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. A visitor has both hands full and needs to remove a wet coat. What could Reem offer first?
+2. A pupil reads a warning about abandoning prayer. Which conclusion stays within what the pupil knows?
+3. What did Reem hear after her uncle sneezed that prompted her to say “Yarḥamukallāh”?
+4. Which claim about a family snack would need evidence from religious teaching?
+5. A guest has to wait through supper for a bus. What is a thoughtful offer?
+
+### 631. [The Shortcut to the Hall](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_path)
+
+60 Golden Hadiths for Children · Entries 51–55 · PDF pp. 27–29 (both copies)
+
+[Answers and explanations](../quiz/golden_path_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. Which job at the hall is an example of charity through clearing a path?
+2. What does the comparison with losing family and wealth communicate about ʿAṣr?
+3. A speaker is struggling with a microphone. Which remark gives useful information without embarrassing her?
+4. Which task most clearly tests understanding of the advice about good speech?
+5. What pair of actions helps both a little child who cannot see and an elder who cannot hear?
+
+### 632. [The Borrowed Clock](https://ai4betterair.github.io/nur-quiz/story.html?id=golden_clock)
+
+60 Golden Hadiths for Children · Entries 56–60 · PDF pp. 29–31 (both copies)
+
+[Answers and explanations](../quiz/golden_clock_quiz.json) · [Entry references](golden-plan.md#entry-and-source-register)
+
+1. Which idea does “Subḥānallāhi wa biḥamdih” express?
+2. Which plan respects both a borrowed clock and the promise made to its owner?
+3. What is wrong with dismissing a volunteer as “just the cleaner”?
+4. Which detail is praised in Umm Farwah’s report about when to offer a prayer?
+5. Why is a photograph of matching badges poor evidence of the value of two volunteers’ work?

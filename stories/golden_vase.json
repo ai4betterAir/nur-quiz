@@ -1,0 +1,145 @@
+{
+  "id": "golden_vase",
+  "title": "The Broken Blue Vase",
+  "subtitle": "Patience, giving, pride, character and thanks",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "golden_vase",
+  "status": "draft",
+  "editorialNote": "60 Golden Hadiths for Children · Entries 26–30 · PDF pp. 15–17. This is an original story. The teachings are paraphrased from the linked reports. Independent scholarly review is pending.",
+  "summary": "The school fair opens in ten minutes. A gust catches a banner and a blue vase falls from the display. It was the first vase Salma had ever made on a potter’s wheel.",
+  "sections": [
+    {
+      "heading": "The first seconds",
+      "certainty": "editorial",
+      "label": "Entry 26 · p. 15 · Ṣaḥīḥ al-Bukhārī 1283",
+      "paragraphs": [
+        "Tears fill Salma’s eyes. She nearly blames her friend, then remembers the wind. She asks a teacher for help and keeps the other children away from the pieces.",
+        "Teaching · The Prophet ﷺ drew attention to patience at the first shock of a loss."
+      ],
+      "sourceIds": [
+        "report-26",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "The collection jar",
+      "certainty": "editorial",
+      "label": "Entry 27 · p. 16 · Ṣaḥīḥ Muslim 2588",
+      "paragraphs": [
+        "A friend offers some of her own money to the fair’s charity collection. She can see that fewer coins are left in her purse. What does it mean that charity does not diminish wealth?",
+        "Related teaching · The Prophet ﷺ taught that giving in charity does not diminish wealth. The teaching encourages generosity without specifying a cash repayment."
+      ],
+      "sourceIds": [
+        "report-27",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "A fine ribbon",
+      "certainty": "editorial",
+      "label": "Entry 28 · p. 16 · Ṣaḥīḥ Muslim 91a",
+      "paragraphs": [
+        "The class gives Salma a spare ribbon for her display. She loves how it looks. Her teacher asks, “Would it be fair to look down on the tables with no ribbons?”",
+        "Teaching · The Prophet ﷺ distinguished appreciating beauty from arrogance. Pride can show itself in rejecting the truth or treating people with contempt."
+      ],
+      "sourceIds": [
+        "report-28",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "The busiest table",
+      "certainty": "editorial",
+      "label": "Entry 29 · p. 16 · Ṣaḥīḥ al-Bukhārī 3559",
+      "paragraphs": [
+        "One stall sells out quickly but its helpers snap at visitors. At the next stall, the helpers speak kindly even when a customer changes her mind.",
+        "Teaching · The Prophet ﷺ praised people of excellent character. The narrator also remembers his care with speech."
+      ],
+      "sourceIds": [
+        "report-29",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "A message after the fair",
+      "certainty": "editorial",
+      "label": "Entry 30 · p. 17 · Sunan Abī Dāwūd 4811",
+      "paragraphs": [
+        "Salma thanks Allah for the help she received. On the way out she finds the teacher and says, “Thank you for staying with me when the vase broke.”",
+        "Teaching · The Prophet ﷺ connected gratitude to Allah with thanking the people who help us."
+      ],
+      "sourceIds": [
+        "report-30",
+        "copy-a",
+        "copy-b"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can feel upset and still choose my next words carefully.",
+    "I can thank the people who help me."
+  ],
+  "sources": [
+    {
+      "id": "report-26",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1283 · Entry 26",
+      "usage": "The Prophet ﷺ drew attention to patience at the first shock of a loss.",
+      "url": "https://sunnah.com/bukhari:1283"
+    },
+    {
+      "id": "report-27",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2588 · Entry 27",
+      "usage": "Related report used for this lesson. The Prophet ﷺ taught that giving in charity does not diminish wealth. The teaching encourages generosity without specifying a cash repayment.",
+      "url": "https://sunnah.com/muslim:2588"
+    },
+    {
+      "id": "report-28",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "91a · Entry 28",
+      "usage": "The Prophet ﷺ distinguished appreciating beauty from arrogance. Pride can show itself in rejecting the truth or treating people with contempt.",
+      "url": "https://sunnah.com/muslim:91a"
+    },
+    {
+      "id": "report-29",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3559 · Entry 29",
+      "usage": "The Prophet ﷺ praised people of excellent character. The narrator also remembers his care with speech.",
+      "url": "https://sunnah.com/bukhari:3559"
+    },
+    {
+      "id": "report-30",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "4811 · Entry 30",
+      "usage": "The Prophet ﷺ connected gratitude to Allah with thanking the people who help us.",
+      "url": "https://sunnah.com/abudawud:4811"
+    },
+    {
+      "id": "copy-a",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/462757153-60-golden-hadiths-for-children-en-pdf.pdf",
+      "locator": "Entries 26–30 · PDF pp. 15–17",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Source for the entry order and themes."
+    },
+    {
+      "id": "copy-b",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/708968782-60-golden-hadiths-for-children-en.pdf",
+      "locator": "Entries 26–30 · PDF pp. 15–17",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Second copy checked against the first. Identical entries are counted once."
+    }
+  ]
+}

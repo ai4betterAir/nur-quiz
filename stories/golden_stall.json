@@ -1,0 +1,145 @@
+{
+  "id": "golden_stall",
+  "title": "The Watercolour Stall",
+  "subtitle": "Character, intention, prayer, kindness and honest description",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "golden_stall",
+  "status": "draft",
+  "editorialNote": "60 Golden Hadiths for Children · Entries 6–10 · PDF pp. 6–8. This is an original story. The teachings are paraphrased from the linked reports. Independent scholarly review is pending.",
+  "summary": "Noor and Idris volunteer at a school sale. Their job is to sort donated art supplies and tell customers what is in each box.",
+  "sections": [
+    {
+      "heading": "A second look",
+      "certainty": "editorial",
+      "label": "Entry 6 · p. 6 · Ṣaḥīḥ Muslim 2553a",
+      "paragraphs": [
+        "A little boy knocks over the paintbrushes. Noor kneels beside him and says, “Let’s pick them up together.”",
+        "Teaching · The Prophet ﷺ described righteousness in terms of good character."
+      ],
+      "sourceIds": [
+        "report-6",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "After the camera leaves",
+      "certainty": "editorial",
+      "label": "Entry 7 · p. 7 · Ṣaḥīḥ al-Bukhārī 1",
+      "paragraphs": [
+        "Idris wants the school photographer to notice him. When the camera moves away, he asks himself whether he would still stay to help the class.",
+        "Teaching · The value of a deed is tied to its intention."
+      ],
+      "sourceIds": [
+        "report-7",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Two keys",
+      "certainty": "editorial",
+      "label": "Entry 8 · p. 7 · Jāmiʿ al-Tirmidhī 4",
+      "paragraphs": [
+        "At prayer time a parent takes over. By the wash area Idris sees a card showing two keys. One says “wuḍūʾ” and the other says “prayer”.",
+        "Teaching · The report compares prayer to a key to Paradise and wuḍūʾ to a key to prayer."
+      ],
+      "sourceIds": [
+        "report-8",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "No coins needed",
+      "certainty": "editorial",
+      "label": "Entry 9 · p. 8 · Ṣaḥīḥ al-Bukhārī 6021",
+      "paragraphs": [
+        "Back at the sale, Noor sees a customer struggling to carry three sketchbooks. She finds a spare bag and packs them.",
+        "Teaching · A good deed can count as charity."
+      ],
+      "sourceIds": [
+        "report-9",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Under the lid",
+      "certainty": "editorial",
+      "label": "Entry 10 · p. 8 · Ṣaḥīḥ Muslim 102",
+      "paragraphs": [
+        "An almost new paint box has three empty pans. Idris opens it on the table and changes the label to “Nine colours left”. A customer says nine is just right.",
+        "Related teaching · In a report about food for sale, the Prophet ﷺ challenged a seller who left the damp part out of view."
+      ],
+      "sourceIds": [
+        "report-10",
+        "copy-a",
+        "copy-b"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can check why I am helping.",
+    "I can show a buyer what I would want to see."
+  ],
+  "sources": [
+    {
+      "id": "report-6",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2553a · Entry 6",
+      "usage": "The Prophet ﷺ described righteousness in terms of good character.",
+      "url": "https://sunnah.com/muslim:2553a"
+    },
+    {
+      "id": "report-7",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1 · Entry 7",
+      "usage": "The value of a deed is tied to its intention.",
+      "url": "https://sunnah.com/bukhari:1"
+    },
+    {
+      "id": "report-8",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "4 · Entry 8",
+      "usage": "The report compares prayer to a key to Paradise and wuḍūʾ to a key to prayer.",
+      "url": "https://sunnah.com/tirmidhi:4"
+    },
+    {
+      "id": "report-9",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6021 · Entry 9",
+      "usage": "A good deed can count as charity.",
+      "url": "https://sunnah.com/bukhari:6021"
+    },
+    {
+      "id": "report-10",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "102 · Entry 10",
+      "usage": "Related report used for this lesson. In a report about food for sale, the Prophet ﷺ challenged a seller who left the damp part out of view.",
+      "url": "https://sunnah.com/muslim:102"
+    },
+    {
+      "id": "copy-a",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/462757153-60-golden-hadiths-for-children-en-pdf.pdf",
+      "locator": "Entries 6–10 · PDF pp. 6–8",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Source for the entry order and themes."
+    },
+    {
+      "id": "copy-b",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/708968782-60-golden-hadiths-for-children-en.pdf",
+      "locator": "Entries 6–10 · PDF pp. 6–8",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Second copy checked against the first. Identical entries are counted once."
+    }
+  ]
+}

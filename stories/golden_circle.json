@@ -1,0 +1,145 @@
+{
+  "id": "golden_circle",
+  "title": "The Reading Partners",
+  "subtitle": "Mercy, teaching, study, directing others to good and peace",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "golden_circle",
+  "status": "draft",
+  "editorialNote": "60 Golden Hadiths for Children · Entries 36–40 · PDF pp. 19–20. This is an original story. The teachings are paraphrased from the linked reports. Independent scholarly review is pending.",
+  "summary": "The reading partners have ten minutes left. Hamza is on the first line and the older pupils are already closing their books. He whispers, “Maybe I should stop coming.”",
+  "sections": [
+    {
+      "heading": "Another try",
+      "certainty": "editorial",
+      "label": "Entry 36 · p. 19 · Ṣaḥīḥ Muslim 2319a",
+      "paragraphs": [
+        "Mina pulls up a chair. “Would you like to try just these two words with me?” Hamza takes a breath and nods.",
+        "Teaching · The Prophet ﷺ warned about withholding mercy from people. A struggling learner can be met with compassion."
+      ],
+      "sourceIds": [
+        "report-36",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Two sides of a lesson",
+      "certainty": "editorial",
+      "label": "Entry 37 · p. 19 · Ṣaḥīḥ al-Bukhārī 5027",
+      "paragraphs": [
+        "Last week the teacher helped Mina with the same sound. She checks her pronunciation with the teacher again, then helps Hamza practise it.",
+        "Teaching · The Prophet ﷺ praised people who both learn the Qur’an and teach it."
+      ],
+      "sourceIds": [
+        "report-37",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "The longer walk",
+      "certainty": "editorial",
+      "label": "Entry 38 · p. 19 · Ṣaḥīḥ Muslim 2699a",
+      "paragraphs": [
+        "Hamza’s next lesson is in a room at the far end of the building. Mina tells him that seeking knowledge is itself a valuable journey.",
+        "Related teaching · A report in Muslim links taking a path in search of knowledge with Allah making a path to Paradise easier."
+      ],
+      "sourceIds": [
+        "report-38",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Someone who can help",
+      "certainty": "editorial",
+      "label": "Entry 39 · p. 20 · Ṣaḥīḥ Muslim 1893a",
+      "paragraphs": [
+        "Mina cannot come on Tuesdays. She introduces Hamza to a teacher who has room in her Tuesday group.",
+        "Teaching · The Prophet ﷺ described a reward like that of the doer for someone who directs another person to a good deed."
+      ],
+      "sourceIds": [
+        "report-39",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "Outside the room",
+      "certainty": "editorial",
+      "label": "Entry 40 · p. 20 · Ṣaḥīḥ al-Bukhārī 7070",
+      "paragraphs": [
+        "Two groups are threatening each other outside. Mina and Hamza stay away from the confrontation and tell the teacher immediately. She gets help.",
+        "Teaching · The Prophet ﷺ gave a serious warning against turning on the community in armed aggression. In this school example the children choose peace and get adult help."
+      ],
+      "sourceIds": [
+        "report-40",
+        "copy-a",
+        "copy-b"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can make learning easier for someone else.",
+    "When people are threatened, I can seek help without joining the trouble."
+  ],
+  "sources": [
+    {
+      "id": "report-36",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2319a · Entry 36",
+      "usage": "The Prophet ﷺ warned about withholding mercy from people. A struggling learner can be met with compassion.",
+      "url": "https://sunnah.com/muslim:2319a"
+    },
+    {
+      "id": "report-37",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5027 · Entry 37",
+      "usage": "The Prophet ﷺ praised people who both learn the Qur’an and teach it.",
+      "url": "https://sunnah.com/bukhari:5027"
+    },
+    {
+      "id": "report-38",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2699a · Entry 38",
+      "usage": "Related report used for this lesson. A report in Muslim links taking a path in search of knowledge with Allah making a path to Paradise easier.",
+      "url": "https://sunnah.com/muslim:2699a"
+    },
+    {
+      "id": "report-39",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "1893a · Entry 39",
+      "usage": "The Prophet ﷺ described a reward like that of the doer for someone who directs another person to a good deed.",
+      "url": "https://sunnah.com/muslim:1893a"
+    },
+    {
+      "id": "report-40",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "7070 · Entry 40",
+      "usage": "The Prophet ﷺ gave a serious warning against turning on the community in armed aggression. In this school example the children choose peace and get adult help.",
+      "url": "https://sunnah.com/bukhari:7070"
+    },
+    {
+      "id": "copy-a",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/462757153-60-golden-hadiths-for-children-en-pdf.pdf",
+      "locator": "Entries 36–40 · PDF pp. 19–20",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Source for the entry order and themes."
+    },
+    {
+      "id": "copy-b",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/708968782-60-golden-hadiths-for-children-en.pdf",
+      "locator": "Entries 36–40 · PDF pp. 19–20",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Second copy checked against the first. Identical entries are counted once."
+    }
+  ]
+}

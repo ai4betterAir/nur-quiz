@@ -1,0 +1,145 @@
+{
+  "id": "golden_garden",
+  "title": "The Garden Club Draw",
+  "subtitle": "Encouragement, humility, justice, fairness and privacy",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "golden_garden",
+  "status": "draft",
+  "editorialNote": "60 Golden Hadiths for Children · Entries 41–45 · PDF pp. 22–24. This is an original story. The teachings are paraphrased from the linked reports. Independent scholarly review is pending.",
+  "summary": "The garden club is giving away a tray of strawberry plants. Each member puts one name into a hat. As the youngest member tips the slips onto the table, she sees her name twice.",
+  "sections": [
+    {
+      "heading": "The youngest helper",
+      "certainty": "editorial",
+      "label": "Entry 41 · p. 22 · Ṣaḥīḥ al-Bukhārī 69",
+      "paragraphs": [
+        "It is Huda’s first time helping with a draw. The club captain shows her one step at a time and lets her practise with blank slips.",
+        "Teaching · The Prophet ﷺ encouraged making things easy for people and giving them hope."
+      ],
+      "sourceIds": [
+        "report-41",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "The captain’s mistake",
+      "certainty": "editorial",
+      "label": "Entry 42 · p. 22 · Ṣaḥīḥ Muslim 2588",
+      "paragraphs": [
+        "“I wrote the list twice at the bottom,” says the captain. “Thank you for catching that, Huda.” He could have blamed the youngest child. Instead he asks her to help him check it.",
+        "Teaching · The Prophet ﷺ taught that Allah raises the person who is humble for His sake."
+      ],
+      "sourceIds": [
+        "report-42",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "One slip each",
+      "certainty": "editorial",
+      "label": "Entry 43 · p. 23 · Ṣaḥīḥ Muslim 2578",
+      "paragraphs": [
+        "The club finds another duplicate. They compare the slips with the full list before putting them back in the hat.",
+        "Teaching · The Prophet ﷺ warned that injustice brings darkness on the Day of Resurrection."
+      ],
+      "sourceIds": [
+        "report-43",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "The missing name",
+      "certainty": "editorial",
+      "label": "Entry 44 · p. 23 · Ṣaḥīḥ al-Bukhārī 13",
+      "paragraphs": [
+        "Huda spots that a boy who missed today’s meeting has no slip. The rules include everyone who joined last week. “If I were home sick, I’d want you to remember me,” she says.",
+        "Teaching · The Prophet ﷺ taught believers to want for a brother the good they want for themselves."
+      ],
+      "sourceIds": [
+        "report-44",
+        "copy-a",
+        "copy-b"
+      ]
+    },
+    {
+      "heading": "A reason kept private",
+      "certainty": "editorial",
+      "label": "Entry 45 · p. 24 · Ṣaḥīḥ al-Bukhārī 6064",
+      "paragraphs": [
+        "The secretary has a private message explaining the boy’s absence. Huda needs to know only whether he joined in time. She leaves the message unread.",
+        "Related teaching · The Prophet ﷺ warned against spying and looking for other people’s faults."
+      ],
+      "sourceIds": [
+        "report-45",
+        "copy-a",
+        "copy-b"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can welcome a correction even when I am in charge.",
+    "I can protect someone’s privacy while making a decision fair."
+  ],
+  "sources": [
+    {
+      "id": "report-41",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "69 · Entry 41",
+      "usage": "The Prophet ﷺ encouraged making things easy for people and giving them hope.",
+      "url": "https://sunnah.com/bukhari:69"
+    },
+    {
+      "id": "report-42",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2588 · Entry 42",
+      "usage": "The Prophet ﷺ taught that Allah raises the person who is humble for His sake.",
+      "url": "https://sunnah.com/muslim:2588"
+    },
+    {
+      "id": "report-43",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2578 · Entry 43",
+      "usage": "The Prophet ﷺ warned that injustice brings darkness on the Day of Resurrection.",
+      "url": "https://sunnah.com/muslim:2578"
+    },
+    {
+      "id": "report-44",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "13 · Entry 44",
+      "usage": "The Prophet ﷺ taught believers to want for a brother the good they want for themselves.",
+      "url": "https://sunnah.com/bukhari:13"
+    },
+    {
+      "id": "report-45",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6064 · Entry 45",
+      "usage": "Related report used for this lesson. The Prophet ﷺ warned against spying and looking for other people’s faults.",
+      "url": "https://sunnah.com/bukhari:6064"
+    },
+    {
+      "id": "copy-a",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/462757153-60-golden-hadiths-for-children-en-pdf.pdf",
+      "locator": "Entries 41–45 · PDF pp. 22–24",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Source for the entry order and themes."
+    },
+    {
+      "id": "copy-b",
+      "kind": "local",
+      "title": "60 Golden Hadiths for Children",
+      "file": "Islamic_books2/708968782-60-golden-hadiths-for-children-en.pdf",
+      "locator": "Entries 41–45 · PDF pp. 22–24",
+      "usage": "Abdul Malik Mujahid, Darussalam, 2020. Second copy checked against the first. Identical entries are counted once."
+    }
+  ]
+}
