@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **3,482 questions** across 643 readings. These include 625 stories with 3,296 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. That makes 3,025 additions in 593 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,612 active questions across the site.
+Islamic Studies now has **3,557 questions** across 658 readings. These include 640 stories with 3,371 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. That makes 3,100 additions in 608 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,687 active questions across the site.
+
+[Read I Know Allah by His Names, Volume 1](https://ai4betterair.github.io/nur-quiz/names.html) · [Review the 15 chapters](names-plan.md)
 
 [Read Surah Ad-Duha](https://ai4betterair.github.io/nur-quiz/duha.html) · [Review the second archive and book order](islamic-books2-plan.md)
 
@@ -30,7 +32,7 @@ Islamic Studies now has **3,482 questions** across 643 readings. These include 6
 
 ## Coverage by book
 
-The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first release appears at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first two releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
@@ -45,7 +47,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | Atlas of the Islamic Conquests | 61 | 304 | The original geography lesson (4 questions) and two selections (200 and 100 questions) cover all ten sections. Conflicting dates for Bursa and the appointment of Īshūʿyāb remain open for review. [Source inventory](atlas-plan.md). |
 | The Stories of the Prophets | 45 | 266 | The first 25 readings (146 questions) cover all 15 chapters and nine closing prompts. The new 20 readings (120 questions) explore further observations in every chapter. Other observations remain for further study. [Source inventory](stories-of-the-prophets-plan.md). |
 | Surah Ad-Duha | 6 | 30 | All 11 verses and ten review prompts from the second archive’s first booklet. [Passage and question map](islamic-books2-plan.md). |
-| **Total** | **593** | **3,025** | |
+| I Know Allah by His Names · Volume 1 | 15 | 75 | One reading and five questions for each of 15 chapters. [Verse references and review notes](names-plan.md). |
+| **Total** | **608** | **3,100** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -53,15 +56,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 269 | 282 |
+| Qur’an | 13 | 309 | 322 |
 | Hadith | 5 | 517 | 522 |
 | Seerah | 28 | 658 | 686 |
 | Fiqh (Islamic Rulings) | 5 | 54 | 59 |
 | Islamic History | 21 | 413 | 434 |
 | Prophets in Islam | 375 | 417 | 792 |
-| Worship (Ibadah) | 5 | 164 | 169 |
-| Islamic Manners and Character | 5 | 533 | 538 |
-| **Islamic Studies** | **457** | **3,025** | **3,482** |
+| Worship (Ibadah) | 5 | 174 | 179 |
+| Islamic Manners and Character | 5 | 558 | 563 |
+| **Islamic Studies** | **457** | **3,100** | **3,557** |
 
 ## Review still needed
 
@@ -7254,3 +7257,183 @@ Haram Fatima, Surah Duha · Tafseer and Lessons · PDF pp. 4, 10–12 · Surah 9
 3. Which sentence shows gratitude for a new skill without boasting?
 4. Safa can now read a page and her brother asks about a word. What would put both verses 10 and 11 of Surah Ad-Duha into practice?
 5. Which sequence follows the final three instructions in Surah Ad-Duha?
+
+### 594. [Before the Dinosaurs](https://ai4betterair.github.io/nur-quiz/story.html?id=names_first)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 6–7, 9–13 · Chapter 1 · Qur’an 57:3, 7:180
+
+[Answers and explanations](../quiz/names_first_quiz.json)
+
+1. Which name of Allah means the First?
+2. A classmate says the oldest creature must be Al-Awwal. Which question helps correct the idea?
+3. Which name is paired with Al-Awwal at the start of Qur’an 57:3?
+4. Why would even the earliest mark on a timeline of creation be unsuitable for showing when Allah began?
+5. What does Qur’an 7:180 teach us to do with Allah’s beautiful names?
+
+### 595. [A Spoonful of Cookie Dough](https://ai4betterair.github.io/nur-quiz/story.html?id=names_hidden)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 15–21 · Chapter 2 · Qur’an 57:3
+
+[Answers and explanations](../quiz/names_hidden_quiz.json)
+
+1. Which name in Qur’an 57:3 is rendered as “the Hidden” in the baking lesson?
+2. A spoon slips and tips a bowl. The child then blames the cat. Which part was an accident?
+3. Auntie sees a broken bowl but misses the spill. Which teaching at the end of 57:3 helps explain why the truth still matters?
+4. Noor wrongly blamed a cat for a spill. Which words put the story right?
+5. Why would replacing a broken bowl leave a problem if the child still let someone else take the blame?
+
+### 596. [When a Nickname Hurts](https://ai4betterair.github.io/nur-quiz/story.html?id=names_return)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 23–25 · Chapter 3 · Qur’an 2:37, 49:11
+
+[Answers and explanations](../quiz/names_return_quiz.json)
+
+1. What does the name At-Tawwāb mean?
+2. Whose repentance is mentioned in Qur’an 2:37?
+3. A child is teased at recess. Which reply defends the child while following Qur’an 49:11?
+4. What would show that Rafi means to change after apologising for a hurtful nickname?
+5. Why does planning to repeat an insult after asking for forgiveness conflict with the lesson on tawbah?
+
+### 597. [A Question After Friday Prayer](https://ai4betterair.github.io/nur-quiz/story.html?id=names_inherit)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 27–30 · Chapter 4 · Qur’an 21:89, 19:40
+
+[Answers and explanations](../quiz/names_inherit_quiz.json)
+
+1. What is a khutbah at the Friday gathering?
+2. Which meaning does the book give for Al-Wārith?
+3. Which prophet addresses Allah as the best of inheritors in Qur’an 21:89?
+4. How wide is the inheritance described in Qur’an 19:40?
+5. A house passes through five generations of one family. What does that illustrate in the lesson on Al-Wārith?
+
+### 598. [The Doorbell Rings](https://ai4betterair.github.io/nur-quiz/story.html?id=names_gather)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 32–36 · Chapter 5 · Qur’an 3:9
+
+[Answers and explanations](../quiz/names_gather_quiz.json)
+
+1. Which name means the Gatherer in the lesson about a family remembering Grandad?
+2. Which gathering does the prayer in Qur’an 3:9 describe?
+3. What assurance closes the prayer about gathering people in Qur’an 3:9?
+4. A friend misses her grandfather and wants to talk about him. Which offer gives her a choice?
+5. How does the lesson distinguish the gathering in Qur’an 3:9 from Hana’s hope of seeing Grandad in Paradise?
+
+### 599. [The Class Leader](https://ai4betterair.github.io/nur-quiz/story.html?id=names_wise)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 38–41 · Chapter 6 · Qur’an 6:83
+
+[Answers and explanations](../quiz/names_wise_quiz.json)
+
+1. Which name of Allah means the Most Wise?
+2. Which quality appears alongside wisdom at the end of Qur’an 6:83?
+3. Lina wanted to welcome a new pupil as class leader. What can she do without the badge?
+4. Why would “You will certainly be chosen next time” go beyond the lesson on Al-Ḥakīm?
+5. Which response combines trust and effort after missing out on a class role?
+
+### 600. [Planets on a T-Shirt](https://ai4betterair.github.io/nur-quiz/story.html?id=names_create)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 43–47 · Chapter 7 · Qur’an 13:16
+
+[Answers and explanations](../quiz/names_create_quiz.json)
+
+1. Which name of Allah means the Creator?
+2. A model maker paints a globe. In the lesson on Al-Khāliq, who created the real Earth it shows?
+3. How far does the description of Allah as Creator extend in Qur’an 13:16?
+4. A designer prints planets on a shirt. Which statement keeps the designer’s work distinct from the meaning of Al-Khāliq?
+5. How could a pupil use a museum sketch to practise the lesson on Al-Khāliq?
+
+### 601. [A Question That Follows Him Home](https://ai4betterair.github.io/nur-quiz/story.html?id=names_account)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 49–53 · Chapter 8 · Qur’an 1:4
+
+[Answers and explanations](../quiz/names_account_quiz.json)
+
+1. Which day is named in verse 4 of Al-Fātiḥah?
+2. What does it mean to be accountable for our deeds in the lesson about Ad-Dayyān?
+3. A child picks up a classmate’s scattered pages. What made this a kind act even in an empty corridor?
+4. Which duʿā turns concern for struggling families into a prayer for them?
+5. How does the chapter’s explanation of Ad-Dayyān relate to Qur’an 1:4?
+
+### 602. [After the Bicycle Ride](https://ai4betterair.github.io/nur-quiz/story.html?id=names_honour)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 55–58 · Chapter 9 · Qur’an 55:26–27
+
+[Answers and explanations](../quiz/names_honour_quiz.json)
+
+1. Friends are unsure how to answer a question about Allah. What is an honest start?
+2. Which two qualities are expressed by Dhu al-Jalāli wa al-Ikrām?
+3. Who remains when those on earth pass away, according to Surah Ar-Raḥmān 55:26–27?
+4. Why would Mariam mark both verses 26 and 27 of Surah Ar-Raḥmān to answer her friends?
+5. A pupil finds the verse behind an answer. What helps friends check it for themselves?
+
+### 603. [A Kitten on the Move](https://ai4betterair.github.io/nur-quiz/story.html?id=names_mercy)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 60–63 · Chapter 10 · Qur’an 27:30
+
+[Answers and explanations](../quiz/names_mercy_quiz.json)
+
+1. Which name in the kitten lesson means the Most Merciful?
+2. A mother cat moves her kitten to a sheltered corner. What does the child watching her notice?
+3. What kind of message begins with Allah’s name and two names of mercy in Qur’an 27:30?
+4. Which name appears alongside Ar-Raḥmān in the opening of Sulaymān’s letter?
+5. A younger child forgets a line and asks for a small clue. Which response shows patience?
+
+### 604. [Tomorrow at Recess](https://ai4betterair.github.io/nur-quiz/story.html?id=names_might)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 65–68 · Chapter 11 · Qur’an 2:220
+
+[Answers and explanations](../quiz/names_might_quiz.json)
+
+1. Which name means the Almighty in the playground lesson?
+2. What quality is paired with might at the end of Qur’an 2:220?
+3. Older pupils keep blocking a child’s way at recess. What could a supportive sibling offer?
+4. Which details would help a teacher understand a repeated playground problem?
+5. Ali trusts Allah but still feels nervous telling his teacher about bullying. What does the story show?
+
+### 605. [The Missing Watch](https://ai4betterair.github.io/nur-quiz/story.html?id=names_hear)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 70–72 · Chapter 12 · Qur’an 49:1
+
+[Answers and explanations](../quiz/names_hear_quiz.json)
+
+1. Which name of Allah means the All-Hearing?
+2. Which two qualities appear together at the end of Qur’an 49:1?
+3. A pupil has lost a watch in the park. Which choice combines duʿā with a practical step?
+4. A park attendant returns a lost watch. How can the child show thanks to the helper?
+5. What does As-Samīʿ teach a child whose lost item has yet to turn up?
+
+### 606. [More Than a New Laptop](https://ai4betterair.github.io/nur-quiz/story.html?id=names_thanks)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 74–78 · Chapter 13 · Qur’an 35:34
+
+[Answers and explanations](../quiz/names_thanks_quiz.json)
+
+1. Which name does the book use for Allah as the One who appreciates good deeds?
+2. Which other quality is mentioned with appreciation in Qur’an 35:34?
+3. A pupil feels less proud of his marks after hearing about expensive rewards. Why ask whether his marks changed?
+4. Zayd is grateful he can read. How can he share that skill with his cousin?
+5. What is the problem with judging the worth of a good deed by the price of a present?
+
+### 607. [While the Family Waits](https://ai4betterair.github.io/nur-quiz/story.html?id=names_need)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 80–84 · Chapter 14 · Qur’an 112:1–2
+
+[Answers and explanations](../quiz/names_need_quiz.json)
+
+1. Which name comes in the second verse of Surah Al-Ikhlāṣ?
+2. What does the book teach through the name Aṣ-Ṣamad?
+3. A child thinks her mother never needs help because she cares for the whole family. What everyday clue challenges that idea?
+4. Mum has a heavy bag on her knees in a waiting room. What small kindness could help?
+5. A family makes duʿā while doctors care for a parent. How do these actions fit the lesson on Aṣ-Ṣamad?
+
+### 608. [What Makes Rain a Gift?](https://ai4betterair.github.io/nur-quiz/story.html?id=names_rain)
+
+I Know Allah by His Names · Volume 1 · PDF pp. 86–90 · Chapter 15 · Qur’an 6:17, 21:83
+
+[Answers and explanations](../quiz/names_rain_quiz.json)
+
+1. What does “beneficial” mean in a prayer for beneficial rain?
+2. Why might a gardener ask for beneficial rain instead of simply asking for the largest amount?
+3. Who has the power to remove harm in the teaching of Qur’an 6:17?
+4. What connects the family’s request for beneficial rain with Ayyūb’s prayer in hardship?
+5. In the family game, which clue would help someone recall the meaning of a name of Allah?

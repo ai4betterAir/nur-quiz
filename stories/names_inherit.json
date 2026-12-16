@@ -1,0 +1,86 @@
+{
+  "id": "names_inherit",
+  "title": "A Question After Friday Prayer",
+  "subtitle": "Al-Wārith and a conversation that continues over lunch",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "names_inherit",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 4 · PDF pp. 27–30. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "On Friday, Sami keeps thinking about the game his friends have planned for the afternoon. Then a line from the sermon makes him sit up. What happens to all the things people own?",
+  "sections": [
+    {
+      "heading": "A question worth keeping",
+      "certainty": "editorial",
+      "label": "Original example · A family listens to the khutbah · PDF pp. 28–30",
+      "paragraphs": [
+        "The khutbah is the Friday sermon. Sami listens until it ends. After the prayer he asks his father, “Our street has hundreds of homes. Who will own them when all the people are gone?”"
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A prophet’s prayer",
+      "certainty": "quran",
+      "label": "Qur’an 21:89 · PDF p. 27",
+      "paragraphs": [
+        "In a prayer, Zakariyyā asks his Lord not to leave him alone. He calls Allah the best of inheritors. The book uses the name Al-Wārith, the Inheritor, to help a child think about what lasts."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The whole earth",
+      "certainty": "quran",
+      "label": "Qur’an 19:40 · PDF pp. 29–30",
+      "paragraphs": [
+        "Another verse speaks of Allah inheriting the earth and everyone on it. All return to Him. At lunch Sami has something to add to the conversation. Even a house that stays in one family for many years has a succession of temporary owners."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Wārith points to Allah as the Inheritor.",
+    "A question from a sermon can become a conversation at home."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A family listens to the khutbah · PDF pp. 28–30",
+      "usage": "Inspiration for the original scene in “A question worth keeping”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "21:89",
+      "usage": "Basis for the paraphrase in “A prophet’s prayer”.",
+      "url": "https://quran.com/21/89"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "19:40",
+      "usage": "Basis for the paraphrase in “The whole earth”.",
+      "url": "https://quran.com/19/40"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 4 · PDF pp. 27–30",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

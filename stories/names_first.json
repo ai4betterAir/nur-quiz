@@ -1,0 +1,86 @@
+{
+  "id": "names_first",
+  "title": "Before the Dinosaurs",
+  "subtitle": "A timeline, a question and the meaning of Al-Awwal",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "names_first",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 1 · PDF pp. 6–7, 9–13. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "Sam has drawn a long line across three sheets of paper. He puts his birthday near one end and a picture of a dinosaur much further back. Then he asks for another sheet.",
+  "sections": [
+    {
+      "heading": "The edge of the paper",
+      "certainty": "editorial",
+      "label": "Original example · A timeline inspired by the science lesson · PDF pp. 10–12",
+      "paragraphs": [
+        "“I need room for the Earth before there were dinosaurs,” Sam explains. His sister hands him the paper. “And where would you put Allah?” Sam holds his pencil still. Every mark so far stands for something that had a beginning."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The First and the Last",
+      "certainty": "quran",
+      "label": "Qur’an 57:3 · PDF pp. 9, 12",
+      "paragraphs": [
+        "Al-Awwal means the First. Nothing came before Allah. The same verse calls Him Al-Ākhir, the Last. Even the oldest thing Sam could draw belongs to Allah’s creation."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Learning a name we can use",
+      "certainty": "quran",
+      "label": "Qur’an 7:180 · PDF pp. 6–7",
+      "paragraphs": [
+        "The Qur’an teaches us to call on Allah by His beautiful names. Sam puts down his pencil and tells his sister what Al-Awwal means. They decide to learn the meanings together so they can remember them when making duʿā, a prayer asking Allah for something."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Awwal means the First and Al-Ākhir means the Last.",
+    "A timeline of created things cannot show a beginning for Allah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A timeline inspired by the science lesson · PDF pp. 10–12",
+      "usage": "Inspiration for the original scene in “The edge of the paper”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "57:3",
+      "usage": "Basis for the paraphrase in “The First and the Last”.",
+      "url": "https://quran.com/57/3"
+    },
+    {
+      "id": "passage-3",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:180",
+      "usage": "Basis for the paraphrase in “Learning a name we can use”.",
+      "url": "https://quran.com/7/180"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 1 · PDF pp. 6–7, 9–13",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

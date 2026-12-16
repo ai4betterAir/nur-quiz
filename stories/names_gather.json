@@ -1,0 +1,85 @@
+{
+  "id": "names_gather",
+  "title": "The Doorbell Rings",
+  "subtitle": "Al-Jāmiʿ and a family remembering someone they love",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "names_gather",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 5 · PDF pp. 32–36. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "The first thing Hana remembers about Grandad is the way he told stories. He could make an old journey seem to be happening just across the road. Today she misses his voice.",
+  "sections": [
+    {
+      "heading": "Someone sits beside her",
+      "certainty": "editorial",
+      "label": "Original example · A child remembers her grandfather · PDF pp. 33–35",
+      "paragraphs": [
+        "Grandad has died. Hana’s father sits with her as she cries. She tells him about her favourite story, and he tells her about a prayer in the Qur’an."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A day of gathering",
+      "certainty": "quran",
+      "label": "Qur’an 3:9 · PDF pp. 32, 34–35",
+      "paragraphs": [
+        "The prayer speaks of Allah bringing people together on a day about which there is no doubt. This is the Day of Resurrection. The chapter uses Al-Jāmiʿ, the Gatherer. The verse ends by reminding us that Allah keeps His promise."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A prayer and a visit",
+      "certainty": "editorial",
+      "label": "Original example · A family asks for mercy and receives visitors · PDF pp. 35–36",
+      "paragraphs": [
+        "Hana and her father ask Allah to forgive Grandad and bring them together in Paradise. The doorbell rings. Friends have come to see the family. One of them asks Hana if she would like to tell them a story about Grandad."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Jāmiʿ means the Gatherer.",
+    "A family can grieve, pray for someone they love and welcome comfort from friends."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A child remembers her grandfather · PDF pp. 33–35",
+      "usage": "Inspiration for the original scene in “Someone sits beside her”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "3:9",
+      "usage": "Basis for the paraphrase in “A day of gathering”.",
+      "url": "https://quran.com/3/9"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A family asks for mercy and receives visitors · PDF pp. 35–36",
+      "usage": "Inspiration for the original scene in “A prayer and a visit”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 5 · PDF pp. 32–36",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

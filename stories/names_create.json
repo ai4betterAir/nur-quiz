@@ -1,0 +1,85 @@
+{
+  "id": "names_create",
+  "title": "Planets on a T-Shirt",
+  "subtitle": "Al-Khāliq and a visit to the museum",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "names_create",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 7 · PDF pp. 43–47. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "On the bus to the museum, Yusuf counts the planets printed on his cousin’s shirt. At the door, he sees the very same pattern hanging from the ceiling, big enough to walk underneath.",
+  "sections": [
+    {
+      "heading": "Three ways to see a planet",
+      "certainty": "editorial",
+      "label": "Original example · A museum scene inspired by the chapter · PDF pp. 44–45",
+      "paragraphs": [
+        "There is a blue circle on the shirt, a painted ball in the exhibition and a photograph of Earth on the wall. “Which one are we standing on?” Yusuf asks. His cousin laughs. “The real one!”"
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Looking beyond the model",
+      "certainty": "quran",
+      "label": "Qur’an 13:16 · PDF p. 43",
+      "paragraphs": [
+        "The Qur’an describes Allah as the Creator of all things. Al-Khāliq means the Creator. A designer can draw Earth on cloth and a model maker can paint a sphere. The planet itself, the materials and the people who use them are all part of Allah’s creation."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different kind of museum label",
+      "certainty": "editorial",
+      "label": "Original example · An observation activity · PDF pp. 44–45, 47",
+      "paragraphs": [
+        "At the next display Yusuf sketches a dinosaur skeleton. Under the drawing he makes two notes. One explains what the artist did with a pencil. The other gives thanks to Allah for the creature the drawing represents."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Khāliq means the Creator.",
+    "A picture, a model and the thing they represent are different."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A museum scene inspired by the chapter · PDF pp. 44–45",
+      "usage": "Inspiration for the original scene in “Three ways to see a planet”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "13:16",
+      "usage": "Basis for the paraphrase in “Looking beyond the model”.",
+      "url": "https://quran.com/13/16"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "An observation activity · PDF pp. 44–45, 47",
+      "usage": "Inspiration for the original scene in “A different kind of museum label”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 7 · PDF pp. 43–47",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

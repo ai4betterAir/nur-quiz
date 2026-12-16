@@ -1,0 +1,85 @@
+{
+  "id": "names_hidden",
+  "title": "A Spoonful of Cookie Dough",
+  "subtitle": "Al-Bāṭin and the truth about a broken bowl",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "names_hidden",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 2 · PDF pp. 15–21. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "The kitchen is quiet for a moment. Then there is a crash. When Auntie comes back, the bowl is on the floor and the cat is already halfway down the hall.",
+  "sections": [
+    {
+      "heading": "Two different choices",
+      "certainty": "editorial",
+      "label": "Original example · A kitchen scene based on the baking story · PDF pp. 16–20",
+      "paragraphs": [
+        "Noor had reached for a taste of the mixture. Her spoon caught the edge of the bowl. That was an accident. Pointing at the cat and saying it had knocked the bowl down was a choice."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What nobody else saw",
+      "certainty": "quran",
+      "label": "Qur’an 57:3 · PDF pp. 15, 19–20",
+      "paragraphs": [
+        "Al-Bāṭin is rendered here as the Hidden. The same verse also says that Allah knows everything. Auntie saw the mess when she came in. Allah knew what happened before she came in, too."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The second answer",
+      "certainty": "editorial",
+      "label": "Original example · A child corrects an earlier account · PDF pp. 20–21",
+      "paragraphs": [
+        "“Auntie, I need to tell you what happened. I tipped the bowl by mistake. I was afraid you wouldn’t let me bake again, so I blamed the cat. I’m sorry.” Auntie listens. Together they decide what Noor can do differently next time."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Something hidden from other people is still known to Allah.",
+    "Telling the truth includes correcting a false impression we have given."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A kitchen scene based on the baking story · PDF pp. 16–20",
+      "usage": "Inspiration for the original scene in “Two different choices”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "57:3",
+      "usage": "Basis for the paraphrase in “What nobody else saw”.",
+      "url": "https://quran.com/57/3"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A child corrects an earlier account · PDF pp. 20–21",
+      "usage": "Inspiration for the original scene in “The second answer”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 2 · PDF pp. 15–21",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

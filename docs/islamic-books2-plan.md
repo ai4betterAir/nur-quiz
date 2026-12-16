@@ -17,7 +17,7 @@ The starting point was [3,452 Islamic Studies questions across 637 readings](htt
 | Islamic Studies resources to assess book by book | 29 |
 | Language and reading resources held separately | 2 |
 
-No PDF matches the bytes of a file in the first archive. That check cannot detect the same story told in different books. The inventory uses the covers, contents and sample passages where available. Only the first booklet below has been reviewed page by page for this release. The queue describes work to do and makes no estimate of how many questions will survive source review.
+No PDF matches the bytes of a file in the first archive. That check cannot detect the same story told in different books. The inventory uses the covers, contents and sample passages where available. The first two releases cover Surah Ad-Duha and all 15 chapters of I Know Allah by His Names, Volume 1. The queue describes work to do and makes no estimate of how many questions will survive source review.
 
 ### Repeated and related material
 
@@ -60,7 +60,7 @@ The order starts with shorter, distinct subjects, then groups related books so t
 | Order | Source | File number | PDF pages | Plan |
 | ---: | --- | --- | ---: | --- |
 | 1 | Surah Duha · Tafseer and Lessons | 849266435 | 13 | Added six readings and 30 questions. [Open the collection](https://ai4betterair.github.io/nur-quiz/duha.html). |
-| 2 | I Know Allah by His Names · Volume 1 | 465977195 | 91 | Review the 15 chapters in order. Check the evidence for each name and distinguish a name from a description or an action. Use the book’s examples to teach meanings. |
+| 2 | I Know Allah by His Names · Volume 1 | 465977195 | 91 | Added 15 readings and 75 questions. [Open Volume 1](https://ai4betterair.github.io/nur-quiz/names.html) · [Review citations and source decisions](names-plan.md). |
 | 3 | Islamic Lessons from the Qur’an · Part 1 | 17180644 | 17 | Turn the illustrated verse exercises into short situations about greetings and conduct. Check every verse reference. Review separately any reports about rewards. |
 | 4 | 60 Golden Hadiths for Children | 462757153, 708968782 | 32 each | Use one set across both scans. Map all three groups, check each report against its cited collection and compare the lesson with existing hadith and manners banks. |
 | 5 | Children’s Adhkaar & Ad’iyyah | 870098617 | 26 | Start with the etiquette of duʿā and daily remembrance. Verify the texts, occasions and attributions before assessing any wording. |

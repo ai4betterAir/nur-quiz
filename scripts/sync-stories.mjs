@@ -128,6 +128,11 @@ const collections = [
     first: "duha_morning", parts: 3, bookends: false
   },
   {
+    id: "names", title: "I Know Allah by His Names · Volume 1", page: "names.html",
+    source: "465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+    first: "names_first", parts: 5, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

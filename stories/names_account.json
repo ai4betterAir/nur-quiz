@@ -1,0 +1,85 @@
+{
+  "id": "names_account",
+  "title": "A Question That Follows Him Home",
+  "subtitle": "A grandmother explains the Day of Judgement",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "names_account",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 8 · PDF pp. 49–53. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "On the walk to class, three friends talk about families who are going through a hard time far away. One question stays with Musa long after the school bell. What if nobody sees an unfair thing happen?",
+  "sections": [
+    {
+      "heading": "A question over lunch",
+      "certainty": "editorial",
+      "label": "Original example · A child asks about suffering · PDF pp. 50–52",
+      "paragraphs": [
+        "After school, Musa asks his grandmother. She lets him finish. “Have you ever done a good turn that nobody noticed?” she asks. He remembers picking up another pupil’s scattered pages when the corridor was almost empty."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A verse from Al-Fātiḥah",
+      "certainty": "quran",
+      "label": "Qur’an 1:4 · PDF p. 49",
+      "paragraphs": [
+        "In Al-Fātiḥah we recognise Allah as Master of the Day of Judgement. Musa thinks of the people in the corridor. Each saw only a little of what went on that day. Their view of an event is never the final judgement."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the chapter adds",
+      "certainty": "commentary",
+      "label": "Book commentary · Accountability and concern for others · PDF pp. 49, 52–53",
+      "paragraphs": [
+        "The book uses Ad-Dayyān for the One who calls people to account for their deeds. To be accountable means to answer for what we do. The chapter ends with a child making duʿā for people who are suffering. We can remember them in our own prayers, too."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Fātiḥah directs us to Allah as Master of the Day of Judgement.",
+    "A question about unfairness can lead us to pray for others and consider our own actions."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A child asks about suffering · PDF pp. 50–52",
+      "usage": "Inspiration for the original scene in “A question over lunch”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "1:4",
+      "usage": "Basis for the paraphrase in “A verse from Al-Fātiḥah”.",
+      "url": "https://quran.com/1/4"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "Accountability and concern for others · PDF pp. 49, 52–53",
+      "usage": "Source for the explanation in “What the chapter adds”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 8 · PDF pp. 49–53",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "names_might",
+  "title": "Tomorrow at Recess",
+  "subtitle": "Al-ʿAzīz and the courage to ask for help",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "names_might",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 11 · PDF pp. 65–68. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "Ali usually races to the swings. Lately he has been walking the long way round the playground. His sister notices that he no longer wants to go out at recess.",
+  "sections": [
+    {
+      "heading": "What Ali tells his sister",
+      "certainty": "editorial",
+      "label": "Original example · A playground worry · PDF pp. 66–68",
+      "paragraphs": [
+        "Some older pupils keep blocking the way to the swings and laughing at Ali’s friends. “They look so big,” he says. His sister listens. She is glad he has told her."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Might and wisdom",
+      "certainty": "quran",
+      "label": "Qur’an 2:220 · PDF p. 65",
+      "paragraphs": [
+        "Al-ʿAzīz means the Almighty. The end of this verse mentions Allah’s might together with His wisdom. The size of the children by the swings tells Ali nothing about what is right or who deserves respect."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Someone to go with him",
+      "certainty": "editorial",
+      "label": "Original example · A practical response to bullying · PDF p. 68",
+      "paragraphs": [
+        "“Will you come with me to tell my teacher?” Ali asks. They go together. Ali explains what has been happening, where it happens and that it has happened more than once. He feels nervous as he speaks, but he finishes his story."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-ʿAzīz tells us of Allah’s might.",
+    "A child can trust Allah and tell a trusted adult about bullying."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A playground worry · PDF pp. 66–68",
+      "usage": "Inspiration for the original scene in “What Ali tells his sister”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:220",
+      "usage": "Basis for the paraphrase in “Might and wisdom”.",
+      "url": "https://quran.com/2/220"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A practical response to bullying · PDF p. 68",
+      "usage": "Inspiration for the original scene in “Someone to go with him”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 11 · PDF pp. 65–68",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

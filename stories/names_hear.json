@@ -1,0 +1,85 @@
+{
+  "id": "names_hear",
+  "title": "The Missing Watch",
+  "subtitle": "As-Samīʿ and a prayer in the park",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "names_hear",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 12 · PDF pp. 70–72. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "Halfway home from the park, Hamid looks down to check the time. There is a pale strip on his wrist where his watch should be.",
+  "sections": [
+    {
+      "heading": "Back along the path",
+      "certainty": "editorial",
+      "label": "Original example · The search for a watch · PDF p. 71",
+      "paragraphs": [
+        "Hamid and his friend walk back to the field. They look beside the trees and ask the children who were playing nearby. No one has seen the watch. Hamid is ready to give up."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A name to remember",
+      "certainty": "quran",
+      "label": "Qur’an 49:1 · PDF pp. 70, 72",
+      "paragraphs": [
+        "As-Samīʿ means the All-Hearing. The end of the first verse of Surah Al-Ḥujurāt brings hearing and knowledge together. Remembering this, Hamid whispers a request to Allah for help."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A voice at the gate",
+      "certainty": "editorial",
+      "label": "Original example · A prayer and a helper · PDF p. 72",
+      "paragraphs": [
+        "A park attendant holds up a watch. Hamid recognises the worn strap. He thanks the attendant and gives thanks to Allah. The friends remember how worried they were a moment ago. Allah heard Hamid’s prayer even before he knew how the search would end."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "As-Samīʿ means the All-Hearing.",
+    "We can make duʿā, keep looking and thank those who help us."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "The search for a watch · PDF p. 71",
+      "usage": "Inspiration for the original scene in “Back along the path”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "49:1",
+      "usage": "Basis for the paraphrase in “A name to remember”.",
+      "url": "https://quran.com/49/1"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A prayer and a helper · PDF p. 72",
+      "usage": "Inspiration for the original scene in “A voice at the gate”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 12 · PDF pp. 70–72",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

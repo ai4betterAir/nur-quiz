@@ -1,0 +1,98 @@
+[
+  {
+    "question": "What is a khutbah at the Friday gathering?",
+    "options": [
+      "A meal",
+      "A journey",
+      "A sermon",
+      "A game"
+    ],
+    "answer": "A sermon",
+    "explanation": "The khutbah is the address that people listen to at the Friday gathering.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "names_inherit",
+    "sourceIds": [
+      "passage-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which meaning does the book give for Al-Wārith?",
+    "options": [
+      "The Most Wise",
+      "The Gatherer",
+      "The Creator",
+      "The Inheritor"
+    ],
+    "answer": "The Inheritor",
+    "explanation": "The chapter connects Al-Wārith with the words about inheritance in Zakariyyā’s prayer.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "names_inherit",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which prophet addresses Allah as the best of inheritors in Qur’an 21:89?",
+    "options": [
+      "Ismāʿīl",
+      "Sulaymān",
+      "Zakariyyā",
+      "Mūsā"
+    ],
+    "answer": "Zakariyyā",
+    "explanation": "Zakariyyā uses this description when asking his Lord not to leave him alone.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "names_inherit",
+    "sourceIds": [
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How wide is the inheritance described in Qur’an 19:40?",
+    "options": [
+      "The earth and everyone on it",
+      "A single prophet’s possessions",
+      "One family’s land",
+      "One city and its markets"
+    ],
+    "answer": "The earth and everyone on it",
+    "explanation": "The verse moves beyond any individual estate to the whole earth and its people.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "names_inherit",
+    "sourceIds": [
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "A house passes through five generations of one family. What does that illustrate in the lesson on Al-Wārith?",
+    "options": [
+      "The first owner keeps it forever",
+      "Each person’s ownership lasts a limited time",
+      "No one can use a house they inherit",
+      "A home must keep the same value"
+    ],
+    "answer": "Each person’s ownership lasts a limited time",
+    "explanation": "The house can outlast several owners. The lesson connects that observation to the return of all things to Allah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "names_inherit",
+    "sourceIds": [
+      "passage-1",
+      "passage-3",
+      "book"
+    ]
+  }
+]

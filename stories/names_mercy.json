@@ -1,0 +1,85 @@
+{
+  "id": "names_mercy",
+  "title": "A Kitten on the Move",
+  "subtitle": "Ar-Raḥmān and the care a child notices",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "names_mercy",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 10 · PDF pp. 60–63. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "A mother cat slips under a garden chair. A moment later she comes out carrying a tiny kitten. Adam leans towards the screen. Where is she taking it?",
+  "sections": [
+    {
+      "heading": "A quieter corner",
+      "certainty": "editorial",
+      "label": "Original example · A family watches a programme about cats · PDF pp. 61–62",
+      "paragraphs": [
+        "The mother carries her kitten to a sheltered spot. Adam remembers being half asleep that morning. His father had patiently helped him recall the words of a prayer. One act of care made him notice another."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A letter that begins with mercy",
+      "certainty": "quran",
+      "label": "Qur’an 27:30 · PDF p. 60",
+      "paragraphs": [
+        "In Surah An-Naml, a letter from Sulaymān begins in Allah’s name and mentions Ar-Raḥmān and Ar-Raḥīm. Both names speak of mercy. This chapter focuses on Ar-Raḥmān, the Most Merciful."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A turn to be patient",
+      "certainty": "editorial",
+      "label": "Original example · Practising kindness in speech · PDF pp. 62–63",
+      "paragraphs": [
+        "That evening Adam’s little sister forgets a line she is learning. He almost finishes it for her. Instead he asks, “Would you like a clue?” She nods. One word is enough for her to remember the rest."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ar-Raḥmān means the Most Merciful.",
+    "A small act of patience can help somebody learn with confidence."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A family watches a programme about cats · PDF pp. 61–62",
+      "usage": "Inspiration for the original scene in “A quieter corner”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "27:30",
+      "usage": "Basis for the paraphrase in “A letter that begins with mercy”.",
+      "url": "https://quran.com/27/30"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "Practising kindness in speech · PDF pp. 62–63",
+      "usage": "Inspiration for the original scene in “A turn to be patient”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 10 · PDF pp. 60–63",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

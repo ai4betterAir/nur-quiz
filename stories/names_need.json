@@ -1,0 +1,94 @@
+{
+  "id": "names_need",
+  "title": "While the Family Waits",
+  "subtitle": "Aṣ-Ṣamad and the people we turn to",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "names_need",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 14 · PDF pp. 80–84. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "Amal can think of a hundred things her mother does for her. At the hospital, while doctors look after Dad, a new thought occurs to her. Who helps the person who usually helps everyone else?",
+  "sections": [
+    {
+      "heading": "A question in the waiting room",
+      "certainty": "editorial",
+      "label": "Original example · A child notices her mother’s care · PDF pp. 81–83",
+      "paragraphs": [
+        "“You find my books, fix my lunch and help with my homework,” Amal tells Mum. “Do you ever need help?” Mum smiles. “Of course. I need rest, food and people I can ask. And I need Allah every day.”"
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two short verses",
+      "certainty": "quran",
+      "label": "Qur’an 112:1–2 · PDF p. 80",
+      "paragraphs": [
+        "Surah Al-Ikhlāṣ begins by declaring that Allah is One. The next verse gives the name Aṣ-Ṣamad. Everyone depends on Allah, and He needs no one."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "next-verse",
+        "book"
+      ]
+    },
+    {
+      "heading": "Something Amal can do",
+      "certainty": "editorial",
+      "label": "Original example · The family makes duʿā · PDF pp. 82–84",
+      "paragraphs": [
+        "Amal asks Allah to help her father. The doctors continue caring for him. She sees Mum’s bag balanced on her knees and makes room for it on the chair beside her. Even the person who looks after everyone can use a little help."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Aṣ-Ṣamad teaches us that all depend on Allah, who needs no one.",
+    "Asking Allah for help and accepting help from people can go together."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A child notices her mother’s care · PDF pp. 81–83",
+      "usage": "Inspiration for the original scene in “A question in the waiting room”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "112:1",
+      "usage": "Basis for the paraphrase in “Two short verses”.",
+      "url": "https://quran.com/112/1"
+    },
+    {
+      "id": "next-verse",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "112:2",
+      "url": "https://quran.com/112/2",
+      "usage": "Second verse in the same reading."
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "The family makes duʿā · PDF pp. 82–84",
+      "usage": "Inspiration for the original scene in “Something Amal can do”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 14 · PDF pp. 80–84",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

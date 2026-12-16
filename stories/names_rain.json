@@ -1,0 +1,104 @@
+{
+  "id": "names_rain",
+  "title": "What Makes Rain a Gift?",
+  "subtitle": "A prayer for benefit and a family game",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "names_rain",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 15 · PDF pp. 86–90. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "The first drops tap against the window. A brother and sister put down their breakfast spoons to listen. When their mother asks Allah for beneficial rain, one word catches their attention.",
+  "sections": [
+    {
+      "heading": "What does beneficial mean?",
+      "certainty": "editorial",
+      "label": "Original example · A question on a rainy Friday · PDF pp. 87–88",
+      "paragraphs": [
+        "“Why ask for beneficial rain? Why not just ask for lots?” asks Idris. His sister thinks of the vegetable patch. Enough water helps the seedlings grow. Too much at once can wash the soil away. Beneficial means bringing good."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "In difficulty and in ease",
+      "certainty": "quran",
+      "label": "Qur’an 6:17 · PDF p. 86",
+      "paragraphs": [
+        "The verse teaches that relief from harm is in Allah’s power and that good comes from Him. The family asks for the good that rain can bring. A number on a rain gauge alone cannot tell them what the garden needs."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two prayers and a game",
+      "certainty": "commentary",
+      "label": "Book commentary · Ayyūb’s prayer in Qur’an 21:83 and the afterword · PDF pp. 88, 90",
+      "paragraphs": [
+        "The children remember how Ayyūb turned to Allah in hardship. One prayer asks for something helpful, while the other comes from someone who is hurting. Both turn to Allah.",
+        "Try the book’s closing idea with someone at home. Give a clue from a story and let the other person recall a name and its meaning. For example, recall the boy who whispered a prayer as he looked for his watch. Which name reminds us that Allah hears him? Then swap places."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "verse-21-83",
+        "verse-49-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Beneficial rain is rain that brings good.",
+    "We can call on Allah when we hope for a blessing and when we need relief."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A question on a rainy Friday · PDF pp. 87–88",
+      "usage": "Inspiration for the original scene in “What does beneficial mean?”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "6:17",
+      "usage": "Basis for the paraphrase in “In difficulty and in ease”.",
+      "url": "https://quran.com/6/17"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "Ayyūb’s prayer in Qur’an 21:83 and the afterword · PDF pp. 88, 90",
+      "usage": "Source for the explanation in “Two prayers and a game”."
+    },
+    {
+      "id": "verse-21-83",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "21:83",
+      "url": "https://quran.com/21/83",
+      "usage": "Ayyūb’s prayer."
+    },
+    {
+      "id": "verse-49-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "49:1",
+      "url": "https://quran.com/49/1",
+      "usage": "Family review of chapter 12."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 15 · PDF pp. 86–90",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

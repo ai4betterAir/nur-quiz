@@ -1,0 +1,86 @@
+{
+  "id": "names_return",
+  "title": "When a Nickname Hurts",
+  "subtitle": "At-Tawwāb and the chance to change what happens next",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "names_return",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 3 · PDF pp. 23–25. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "A game of tag stops when one child uses a name that makes another child wince. A friend rushes to help and calls back an equally hurtful name. Now two children are upset.",
+  "sections": [
+    {
+      "heading": "Whom can we turn to?",
+      "certainty": "quran",
+      "label": "Qur’an 2:37 · PDF pp. 23–24",
+      "paragraphs": [
+        "When Adam received words from his Lord, Allah accepted his repentance. At-Tawwāb means the One who accepts repentance. Tawbah is turning back to Allah after doing wrong."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Taking a friend’s side",
+      "certainty": "quran",
+      "label": "Qur’an 49:11 · PDF pp. 24–25",
+      "paragraphs": [
+        "The Qur’an warns against making fun of people and calling them insulting names. A friend can stand beside someone who is hurting without copying the insult."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The next round",
+      "certainty": "editorial",
+      "label": "Original example · A playground example of repentance · PDF pp. 24–25",
+      "paragraphs": [
+        "Rafi admits that he joined in. He feels sorry, asks Allah to forgive him and decides to stop. He apologises to the child he insulted. When the game begins again, he uses the child’s own name. This time, when someone starts teasing, Rafi says, “Please stop. We’re here to play.”"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "At-Tawwāb reminds us that we can turn back to Allah.",
+    "A sincere apology can be followed by a different choice the next time."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "2:37",
+      "usage": "Basis for the paraphrase in “Whom can we turn to?”",
+      "url": "https://quran.com/2/37"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "49:11",
+      "usage": "Basis for the paraphrase in “Taking a friend’s side”.",
+      "url": "https://quran.com/49/11"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A playground example of repentance · PDF pp. 24–25",
+      "usage": "Inspiration for the original scene in “The next round”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 3 · PDF pp. 23–25",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

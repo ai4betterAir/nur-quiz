@@ -1,0 +1,85 @@
+{
+  "id": "names_thanks",
+  "title": "More Than a New Laptop",
+  "subtitle": "Ash-Shakūr and the gifts we forget to count",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "names_thanks",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 13 · PDF pp. 74–78. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "On the walk home, everyone is talking about rewards for good marks. One friend might get a new laptop. Zayd folds his excellent report into a little square and slips it into his pocket.",
+  "sections": [
+    {
+      "heading": "An awkward walk home",
+      "certainty": "editorial",
+      "label": "Original example · A child compares exam gifts · PDF pp. 75–76",
+      "paragraphs": [
+        "Money is tight at home, and Zayd knows that a laptop is out of reach. He tells his sister that his work suddenly feels smaller. “Did your marks change on the walk home?” she asks. Zayd unfolds his report."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Work that matters",
+      "certainty": "quran",
+      "label": "Qur’an 35:34 · PDF pp. 74, 77",
+      "paragraphs": [
+        "The verse pairs forgiveness with appreciation. The book explains Ash-Shakūr as the One who appreciates and rewards good deeds. A present from another person cannot tell Zayd how much Allah values a good action."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different use for the report",
+      "certainty": "editorial",
+      "label": "Original example · Using a blessing well · PDF p. 78",
+      "paragraphs": [
+        "Zayd looks again at the section on reading. He has practised for months. That evening he helps his cousin sound out a difficult word. The laptop still sounds wonderful, but he has found a use for a gift he already has."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ash-Shakūr reminds us that Allah appreciates good deeds.",
+    "Gratitude can include using a skill to help someone else."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A child compares exam gifts · PDF pp. 75–76",
+      "usage": "Inspiration for the original scene in “An awkward walk home”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "35:34",
+      "usage": "Basis for the paraphrase in “Work that matters”.",
+      "url": "https://quran.com/35/34"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "Using a blessing well · PDF p. 78",
+      "usage": "Inspiration for the original scene in “A different use for the report”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 13 · PDF pp. 74–78",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

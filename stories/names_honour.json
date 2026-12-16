@@ -1,0 +1,94 @@
+{
+  "id": "names_honour",
+  "title": "After the Bicycle Ride",
+  "subtitle": "A question about majesty and honour",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "names_honour",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 9 · PDF pp. 55–58. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "The bicycles are parked in a row under a tree. While the children catch their breath, one of them remembers a conversation at home about everyone returning to Allah.",
+  "sections": [
+    {
+      "heading": "A question nobody can answer yet",
+      "certainty": "editorial",
+      "label": "Original example · A conversation between friends · PDF pp. 56–57",
+      "paragraphs": [
+        "“If we all return to Allah, what happens to Allah?” asks Mariam. Her friends are quiet. “I don’t know,” one replies. “Let’s find out.” On the way home Mariam asks her older brother."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two verses together",
+      "certainty": "quran",
+      "label": "Qur’an 55:26–27 · PDF pp. 55, 57",
+      "paragraphs": [
+        "Her brother remembers two verses of Surah Ar-Raḥmān. The first tells us that those on earth will pass away. The next speaks of the One who remains. Allah is the Possessor of Majesty and Honour, Dhu al-Jalāli wa al-Ikrām."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "next-verse",
+        "book"
+      ]
+    },
+    {
+      "heading": "The next ride",
+      "certainty": "editorial",
+      "label": "Original example · Passing on a lesson · PDF pp. 57–58",
+      "paragraphs": [
+        "On their next ride Mariam brakes beside the same tree. “I found the two verses,” she says. This time she has brought a bookmark so that all three friends can look at the passage together."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Reading verses 26 and 27 together helps us understand what changes and who remains.",
+    "Admitting we need to check an answer can lead to shared learning."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "A conversation between friends · PDF pp. 56–57",
+      "usage": "Inspiration for the original scene in “A question nobody can answer yet”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "55:26",
+      "usage": "Basis for the paraphrase in “Two verses together”.",
+      "url": "https://quran.com/55/26"
+    },
+    {
+      "id": "next-verse",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "55:27",
+      "url": "https://quran.com/55/27",
+      "usage": "Second verse in the same reading."
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "Passing on a lesson · PDF pp. 57–58",
+      "usage": "Inspiration for the original scene in “The next ride”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 9 · PDF pp. 55–58",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}

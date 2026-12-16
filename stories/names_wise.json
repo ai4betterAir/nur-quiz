@@ -1,0 +1,85 @@
+{
+  "id": "names_wise",
+  "title": "The Class Leader",
+  "subtitle": "Al-Ḥakīm and the day someone else was chosen",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "names_wise",
+  "status": "draft",
+  "editorialNote": "I Know Allah by His Names · Volume 1 · Chapter 6 · PDF pp. 38–41. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "The teacher opens the envelope. Lina has already imagined herself collecting the class register and welcoming visitors. She has even made duʿā about it. Then the teacher reads another name.",
+  "sections": [
+    {
+      "heading": "A seat in the garden",
+      "certainty": "editorial",
+      "label": "Original example · The conversation after school · PDF pp. 39–41",
+      "paragraphs": [
+        "“I asked Allah to let me be class leader,” Lina tells Grandma. “How come I wasn’t picked?” Grandma puts down her watering can. She knows it hurts to miss out."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Wisdom and knowledge",
+      "certainty": "quran",
+      "label": "Qur’an 6:83 · PDF p. 38",
+      "paragraphs": [
+        "At the end of a verse about Ibrāhīm, the Qur’an brings wisdom and knowledge together. Al-Ḥakīm means the Most Wise. There is much that Lina cannot see from where she sits."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Practising today",
+      "certainty": "editorial",
+      "label": "Original example · Applying the advice about effort and duʿā · PDF pp. 40–41",
+      "paragraphs": [
+        "Grandma asks, “What would you have done with the badge?” Lina wanted to help a new pupil settle in. Tomorrow she can invite him to sit with her group. She can keep asking Allah for what is good and start practising the kindness she admires in a leader."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Al-Ḥakīm reminds us of Allah’s wisdom.",
+    "We can keep making duʿā and working towards something good even when the answer surprises us."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "The conversation after school · PDF pp. 39–41",
+      "usage": "Inspiration for the original scene in “A seat in the garden”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "6:83",
+      "usage": "Basis for the paraphrase in “Wisdom and knowledge”.",
+      "url": "https://quran.com/6/83"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "I Know Allah by His Names · Volume 1",
+      "locator": "Applying the advice about effort and duʿā · PDF pp. 40–41",
+      "usage": "Inspiration for the original scene in “Practising today”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Know Allah by His Names · Volume 1",
+      "file": "Islamic_books2/465977195-I-Know-Allah-By-His-Names-Ebook-pdf.pdf",
+      "locator": "Chapter 6 · PDF pp. 38–41",
+      "usage": "Compiled by Sharmila Jamaldeen and Amreen Quraishi. Page numbers count from the cover of the 91-page PDF."
+    }
+  ]
+}
