@@ -1,0 +1,88 @@
+{
+  "id": "adhkaar_page",
+  "title": "Two Lines on a Page",
+  "subtitle": "A gift and a mistake can both be named",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_page",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF pp. 15–16. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "After Fajr, Nida draws a line down the middle of a page. On one side she writes “a gift”. On the other she writes “a mistake”. Then she writes “my voice” on both sides.",
+  "sections": [
+    {
+      "heading": "One voice, two uses",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 15–16",
+      "paragraphs": [
+        "Nida used her voice to read to her brother. Later she used it to embarrass him. In Sayyid al-Istighfār, a prayer for forgiveness, the speaker acknowledges Allah’s favour and admits personal wrongdoing. Nida asks Allah to forgive her and goes to apologise."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "As much as I can",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 15–16",
+      "paragraphs": [
+        "The prayer begins by recognising Allah as Lord and Creator. The speaker is His servant and tries to keep the covenant and promise to the best of their ability. Nida chooses one change for today. She will let her brother finish a sentence before correcting him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Morning sounds",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 15–16",
+      "paragraphs": [
+        "A bird calls outside. In a remembrance beginning with Allah’s name, Nida hears two names together, the All-Hearing and the All-Knowing. Another prayer reminds her that morning and evening come by Allah’s will and that we will be raised to Him."
+      ],
+      "sourceIds": [
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "When asking for forgiveness, I can remember Allah’s gifts and admit my mistakes.",
+    "A morning remembrance can help me think about the whole day."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6306",
+      "usage": "Basis for the teaching in “One voice, two uses” and “As much as I can”.",
+      "url": "https://sunnah.com/bukhari:6306"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "5088",
+      "usage": "Basis for the teaching in “Morning sounds”.",
+      "url": "https://sunnah.com/abudawud:5088"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "5068",
+      "usage": "Basis for the teaching in “Morning sounds”.",
+      "url": "https://sunnah.com/abudawud:5068"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF pp. 15–16",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

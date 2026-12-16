@@ -1,0 +1,79 @@
+{
+  "id": "adhkaar_coat",
+  "title": "A Pocket for the Rain",
+  "subtitle": "What is a coat for?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_coat",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF p. 19. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "Amal’s new raincoat has a bright yellow hood and a pocket big enough for a sandwich. She puts it on indoors. Her little brother wants to know why she is talking about rain when the sun is shining.",
+  "sections": [
+    {
+      "heading": "An ordinary morning",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 19",
+      "paragraphs": [
+        "First Amal points to her everyday jumper. The prayer for getting dressed praises Allah for clothing and provision. Even when she buttons it herself, she remembers that her own strength did not provide everything she needed."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Naming the new garment",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 19",
+      "paragraphs": [
+        "Abū Saʿīd described the Prophet ﷺ naming a new garment when he put it on. The supplication includes praise, a request for the good of the garment and its purpose, and a request for protection from harm."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A coat on a sunny day",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 19",
+      "paragraphs": [
+        "“What good could come from that hood?” her brother asks. “It could keep the rain off my face,” says Amal. She folds the coat into her bag. At home she also sees Bismillāh under the booklet’s heading for taking clothes off. The family practises its meaning, “in the name of Allah”."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can be grateful for familiar clothes as well as new ones.",
+    "I can think about the purpose of something I receive."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "4023",
+      "usage": "Basis for the teaching in “An ordinary morning”.",
+      "url": "https://sunnah.com/abudawud:4023"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "4020",
+      "usage": "Basis for the teaching in “Naming the new garment” and “A coat on a sunny day”.",
+      "url": "https://sunnah.com/abudawud:4020"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF p. 19",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

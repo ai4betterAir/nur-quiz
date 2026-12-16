@@ -1,0 +1,87 @@
+{
+  "id": "adhkaar_pillow",
+  "title": "The Other Side of the Pillow",
+  "subtitle": "From the first fold of the blanket to the morning light",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_pillow",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF pp. 14–15. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "Zara went downstairs for a glass of water. When she comes back, her toy camel is under the blanket. “I’m sure that wasn’t there before,” she says.",
+  "sections": [
+    {
+      "heading": "Something under the blanket",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 14–15",
+      "paragraphs": [
+        "In a report from Abū Hurayrah, a person is advised to dust off the bed with the inside of a garment because something may have come onto it. The accompanying prayer asks for mercy if Allah takes the soul and protection if He returns it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Getting settled",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 14–15",
+      "paragraphs": [
+        "Zara puts the camel on a shelf. She recalls the advice to al-Barāʾ to make wuḍūʾ as for prayer and lie on the right side. Wuḍūʾ is the washing done in preparation for prayer."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two ends of the night",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 14–15",
+      "paragraphs": [
+        "Ḥudhayfah reports a short bedtime prayer that places life and death in Allah’s name. In the morning the Prophet ﷺ praised Allah for bringing us back to life after sleep. The final words look further ahead, to being raised and returning to Him."
+      ],
+      "sourceIds": [
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can prepare my bed and remember Allah as I settle down.",
+    "The morning prayer of thanks also looks ahead to resurrection."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6320",
+      "usage": "Basis for the teaching in “Something under the blanket”.",
+      "url": "https://sunnah.com/bukhari:6320"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6311",
+      "usage": "Basis for the teaching in “Getting settled”.",
+      "url": "https://sunnah.com/bukhari:6311"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6324",
+      "usage": "Basis for the teaching in “Two ends of the night”.",
+      "url": "https://sunnah.com/bukhari:6324"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF pp. 14–15",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

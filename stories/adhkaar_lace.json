@@ -1,0 +1,96 @@
+{
+  "id": "adhkaar_lace",
+  "title": "The Broken Shoelace",
+  "subtitle": "Is anything too small to ask for?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_lace",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF pp. 3–7. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "On sports day, one end of Adam’s shoelace comes away in his hand. The other children are already lining up. He has a question for his older sister. “Can I ask Allah about a shoelace?”",
+  "sections": [
+    {
+      "heading": "A strap that broke",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 3–7",
+      "paragraphs": [
+        "In a report from Anas, even a broken sandal strap is an example of a need a person can bring to Allah. Adam’s lace reminds his sister of that small strap."
+      ],
+      "sourceIds": [
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "An invitation to call",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 3–7",
+      "paragraphs": [
+        "The Qur’an describes Allah as near and responsive to the person who calls. It also asks us to believe and respond to Him. Adam quietly asks for help and goes to the teacher for a spare lace."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Someone else learns",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 3–7",
+      "paragraphs": [
+        "On the way home Adam tells his little brother what he learned. The Prophet ﷺ taught that someone who guides others to good can share in the reward without reducing theirs. Soon his brother has a question about a missing library card."
+      ],
+      "sourceIds": [
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can turn to Allah with ordinary needs.",
+    "I can help someone learn a good habit."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:186",
+      "usage": "Basis for the teaching in “An invitation to call”.",
+      "url": "https://quran.com/2/186"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "40:60",
+      "usage": "Basis for the teaching in “An invitation to call”.",
+      "url": "https://quran.com/40/60"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "3604i",
+      "usage": "Basis for the teaching in “A strap that broke”.",
+      "url": "https://sunnah.com/tirmidhi:3604i"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2674",
+      "usage": "Basis for the teaching in “Someone else learns”.",
+      "url": "https://sunnah.com/muslim:2674"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF pp. 3–7",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

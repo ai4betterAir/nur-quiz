@@ -1,0 +1,87 @@
+{
+  "id": "adhkaar_tent",
+  "title": "The Tent in the Corner",
+  "subtitle": "Finding a quiet place to ask for guidance",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_tent",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF pp. 7–8. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "Maha and Ayan drape a sheet over two chairs. In their little tent, they talk about tomorrow’s class vote. Each wants to lead the same project.",
+  "sections": [
+    {
+      "heading": "Inside the tent",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 7–8",
+      "paragraphs": [
+        "Maha wonders if she needs to speak louder than her brother. Qur’an 7:55 teaches a humble, private way of calling on Allah. The sheet makes a quiet corner, but it has no special role in duʿā."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What should I ask for?",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 7–8",
+      "paragraphs": [
+        "Ayan nearly asks for his rival to be humiliated. He changes his request. “Please help me do a good job and be fair.” The Prophet ﷺ warned against asking for wrongdoing or a break in family ties, and against giving up impatiently."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A prayer from a cave",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 7–8",
+      "paragraphs": [
+        "The young believers in Surah Al-Kahf asked their Lord for mercy and a right course through a difficult situation. Maha asks for help choosing wisely even if somebody else wins. Then she and Ayan practise listening to each other’s plans."
+      ],
+      "sourceIds": [
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can ask with humility, even in a quiet voice.",
+    "I can seek guidance when I am unsure what to do."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:55",
+      "usage": "Basis for the teaching in “Inside the tent”.",
+      "url": "https://quran.com/7/55"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2735c",
+      "usage": "Basis for the teaching in “What should I ask for?”.",
+      "url": "https://sunnah.com/muslim:2735c"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:10",
+      "usage": "Basis for the teaching in “A prayer from a cave”.",
+      "url": "https://quran.com/18/10"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF pp. 7–8",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

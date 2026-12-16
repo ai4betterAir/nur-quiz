@@ -1,0 +1,87 @@
+{
+  "id": "adhkaar_frame",
+  "title": "The Empty Frame",
+  "subtitle": "A sad moment, a happy moment and a lasting reminder",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_frame",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF p. 23. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "The picture frame slips from a shelf. The glass is safe, but the old photograph inside is badly torn. It shows Samir and his grandfather on their last trip together before Grandpa died.",
+  "sections": [
+    {
+      "heading": "Words in distress",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 23",
+      "paragraphs": [
+        "Mum sits with Samir. She reads the words Allāhu Allāhu rabbī, lā ushriku bihi shay’ā. In this prayer for distress the speaker affirms that Allah is their Lord and that they associate nothing with Him. Samir still misses Grandpa. Mum stays beside him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A small piece of good news",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 23",
+      "paragraphs": [
+        "An aunt has another copy of the photo. Samir is delighted. “Allāhu akbar!” he says. These words declare Allah’s greatness. They are an example of remembrance the booklet suggests in a happy moment."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the frame cannot hold",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 23",
+      "paragraphs": [
+        "The new print brings back a memory of the day Grandpa died. The family said Innā lillāhi wa innā ilayhi rājiʿūn. These words from the Qur’an express that we belong to Allah and will return to Him. Samir and Mum tell each other their favourite stories about Grandpa as they put the photograph back."
+      ],
+      "sourceIds": [
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can remember Allah in happy and difficult moments.",
+    "I can listen to someone who is grieving."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "1525",
+      "usage": "Basis for the teaching in “Words in distress”.",
+      "url": "https://sunnah.com/abudawud:1525"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2137a",
+      "usage": "Basis for the teaching in “A small piece of good news”.",
+      "url": "https://sunnah.com/muslim:2137a"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:156",
+      "usage": "Basis for the teaching in “What the frame cannot hold”.",
+      "url": "https://quran.com/2/156"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF p. 23",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "adhkaar_call",
+  "title": "The Call Across the Courtyard",
+  "subtitle": "Listening carefully from the first words to the mosque door",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_call",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF p. 18. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "As the adhān begins, Iman hears her father say the same words as the caller. Then, for two invitations, his words change. She saves her question until the call ends.",
+  "sections": [
+    {
+      "heading": "An answer that changes",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 18",
+      "paragraphs": [
+        "The general teaching is to respond to the caller. When the caller declares Allah’s greatness, the listener says Allāhu akbar too. At the invitations to prayer and success, the response in ʿUmar’s account is Lā ḥawla wa lā quwwata illā billāh. It acknowledges that strength comes from Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "After the call",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 18",
+      "paragraphs": [
+        "The listener sends blessings upon the Prophet ﷺ and asks Allah to grant him al-Wasīlah, a special rank in Paradise. The prayer reported by Jābir also asks Allah to raise the Prophet ﷺ to the praiseworthy station promised to him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "One door, two prayers",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 18",
+      "paragraphs": [
+        "At the mosque entrance, Iman remembers the request for Allah to open the doors of His mercy. Later, as she comes out through the same door, she asks Allah for His favour. She pictures the door swinging in, then out."
+      ],
+      "sourceIds": [
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can listen for the two invitations in the adhān.",
+    "I can distinguish the requests made when entering and leaving the mosque."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "384",
+      "usage": "Basis for the teaching in “An answer that changes” and “After the call”.",
+      "url": "https://sunnah.com/muslim:384"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "385",
+      "usage": "Basis for the teaching in “An answer that changes”.",
+      "url": "https://sunnah.com/muslim:385"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "614",
+      "usage": "Basis for the teaching in “After the call”.",
+      "url": "https://sunnah.com/bukhari:614"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "713a",
+      "usage": "Basis for the teaching in “One door, two prayers”.",
+      "url": "https://sunnah.com/muslim:713a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF p. 18",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

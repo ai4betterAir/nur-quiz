@@ -1,0 +1,96 @@
+{
+  "id": "adhkaar_doors",
+  "title": "Four Moments at Home",
+  "subtitle": "Remembering what comes before and after",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_doors",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF p. 10. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "Hana is making a fold-out booklet for her little brother. Two pictures show a meal. The other two show the outside of a bathroom door. He has put the word “after” on every flap.",
+  "sections": [
+    {
+      "heading": "At the table",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 10",
+      "paragraphs": [
+        "They draw a full bowl first. Before eating, Hana remembers Allah’s name with Bismillāh. Beside the empty bowl she writes Alḥamdulillāh. The prayer reported after a meal begins with praise and describes that praise as abundant, good and blessed."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Before going in",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 10",
+      "paragraphs": [
+        "The next picture shows a child approaching the bathroom. Before entering, the Prophet ﷺ would ask Allah for refuge from evil. Hana’s brother draws an arrow pointing towards the door."
+      ],
+      "sourceIds": [
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "After coming out",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 10",
+      "paragraphs": [
+        "On the final flap he draws the arrow pointing away. Ghufrānak is a short request for Allah’s forgiveness, reported from ʿĀʾishah for this moment. The children close the booklet and try to recall the four moments in order."
+      ],
+      "sourceIds": [
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can match the words to the occasion.",
+    "A short request for forgiveness can be part of an ordinary day."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5376",
+      "usage": "Basis for the teaching in “At the table”.",
+      "url": "https://sunnah.com/bukhari:5376"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5458",
+      "usage": "Basis for the teaching in “At the table”.",
+      "url": "https://sunnah.com/bukhari:5458"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "142",
+      "usage": "Basis for the teaching in “Before going in”.",
+      "url": "https://sunnah.com/bukhari:142"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "30",
+      "usage": "Basis for the teaching in “After coming out”.",
+      "url": "https://sunnah.com/abudawud:30"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF p. 10",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

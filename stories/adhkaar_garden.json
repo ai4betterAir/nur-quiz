@@ -1,0 +1,105 @@
+{
+  "id": "adhkaar_garden",
+  "title": "The Garden Tomorrow",
+  "subtitle": "What we see today and what we plan for tomorrow",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_garden",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF p. 23. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "At the community garden, Rania finds a bright red strawberry. “Tomorrow I’ll bring Grandma to see it,” she says. Her friend holds up two cards. One reads Mā shā’ Allāh and the other reads In shā’ Allāh.",
+  "sections": [
+    {
+      "heading": "Looking at the garden",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 23",
+      "paragraphs": [
+        "In Surah Al-Kahf, a man is reminded what he could have said on entering his garden. Mā shā’ Allāh recognises what Allah has willed. The words that follow acknowledge that power belongs to Allah. Rania admires the berry without taking all the credit for it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Making a plan",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 23",
+      "paragraphs": [
+        "For a future intention, the Qur’an teaches us to remember Allah’s will. “I’ll bring Grandma tomorrow, in shā’ Allāh,” Rania says. Then she checks which bus they can catch."
+      ],
+      "sourceIds": [
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A visitor at the gate",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 23",
+      "paragraphs": [
+        "Grandma arrives the next morning. Rania offers the longer greeting, wishing her peace, Allah’s mercy and His blessings. They find two more ripe berries. “Alḥamdulillāh,” says Grandma, praising Allah for the gift."
+      ],
+      "sourceIds": [
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can recognise a blessing that is already here.",
+    "I can make plans while remembering Allah’s will."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:39",
+      "usage": "Basis for the teaching in “Looking at the garden”.",
+      "url": "https://quran.com/18/39"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:23",
+      "usage": "Basis for the teaching in “Making a plan”.",
+      "url": "https://quran.com/18/23"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:24",
+      "usage": "Basis for the teaching in “Making a plan”.",
+      "url": "https://quran.com/18/24"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "5195",
+      "usage": "Basis for the teaching in “A visitor at the gate”.",
+      "url": "https://sunnah.com/abudawud:5195"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "1:2",
+      "usage": "Basis for the teaching in “A visitor at the gate”.",
+      "url": "https://quran.com/1/2"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF p. 23",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

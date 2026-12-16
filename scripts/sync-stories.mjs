@@ -146,6 +146,11 @@ const collections = [
     first: "golden_tower", parts: 3, bookends: false
   },
   {
+    id: "adhkaar", title: "Children’s Adhkaar & Ad’iyyah", page: "adhkaar.html",
+    source: "870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+    first: "adhkaar_lace", parts: 5, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

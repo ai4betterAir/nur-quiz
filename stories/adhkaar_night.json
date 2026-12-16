@@ -1,0 +1,106 @@
+{
+  "id": "adhkaar_night",
+  "title": "The Night Watch",
+  "subtitle": "One verse and four surahs at bedtime",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_night",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF pp. 11–13. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "Sami has five reading slips. He wants to label all five “surahs”. His grandmother opens the Qur’an at the middle of Surah Al-Baqarah and asks him to look again.",
+  "sections": [
+    {
+      "heading": "The visitor and the verse",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 11–13",
+      "paragraphs": [
+        "Abū Hurayrah was guarding food collected for charity. On the third night a visitor told him about reciting Āyat al-Kursī at bedtime. The Prophet ﷺ confirmed that this particular statement was true even though the visitor was a liar. The verse is Al-Baqarah 2:255. It describes Allah as untouched by drowsiness or sleep.",
+        "Sami puts the verse beside his bed. Another report reminds him how easily sleep can overtake someone before they remember Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A separate slip",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 11–13",
+      "paragraphs": [
+        "Al-Kāfirūn is a complete surah. A report addressed to Nawfal connects reciting it as one settles to sleep with rejecting the worship of partners alongside Allah. Sami gives it a place of its own."
+      ],
+      "sourceIds": [
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Three together",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 11–13",
+      "paragraphs": [
+        "In ʿĀʾishah’s account, the Prophet ﷺ brought his palms together, recited Al-Ikhlāṣ, Al-Falaq and An-Nās, blew into his hands and wiped over his body. He did this three times. Sami clips these three slips together so he can recognise the group."
+      ],
+      "sourceIds": [
+        "text-5",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can tell a single verse from a whole surah.",
+    "I can check who confirmed a report before relying on it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "5065",
+      "usage": "Basis for the teaching in “The visitor and the verse”.",
+      "url": "https://sunnah.com/abudawud:5065"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2311",
+      "usage": "Basis for the teaching in “The visitor and the verse”.",
+      "url": "https://sunnah.com/bukhari:2311"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:255",
+      "usage": "Basis for the teaching in “The visitor and the verse”.",
+      "url": "https://quran.com/2/255"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "5055",
+      "usage": "Basis for the teaching in “A separate slip”.",
+      "url": "https://sunnah.com/abudawud:5055"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5017",
+      "usage": "Basis for the teaching in “Three together”.",
+      "url": "https://sunnah.com/bukhari:5017"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF pp. 11–13",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

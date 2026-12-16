@@ -1,0 +1,87 @@
+{
+  "id": "adhkaar_window",
+  "title": "The View from the Window",
+  "subtitle": "How wide can a prayer for well-being reach?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_window",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF pp. 16–17. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "From the window, Bilal can see his school bag, his sister on the path and a row of houses. His mother asks him which of those things might come to mind in a prayer for well-being.",
+  "sections": [
+    {
+      "heading": "More than one kind of care",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 16–17",
+      "paragraphs": [
+        "The morning and evening supplication reported by Ibn ʿUmar asks for pardon and well-being in this world and the next. It includes faith, everyday affairs, family and possessions. It asks for protection in front, behind, on both sides, above and below."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A sound and a sight",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 16–17",
+      "paragraphs": [
+        "Bilal hears the gate click and sees his sister wave. A prayer reported by Abū Bakrah asks Allah for well-being in the body, hearing and sight. He also related a plea for Allah’s mercy and help in putting one’s affairs right, even for the briefest moment."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The words on the last card",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF pp. 16–17",
+      "paragraphs": [
+        "Bilal reads Lā ilāha illā Allāhu waḥdahu lā sharīka lah. The phrase affirms that Allah alone deserves worship and has no partner. The remembrance continues with His rule, praise and power over all things."
+      ],
+      "sourceIds": [
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can ask for well-being for my family and myself.",
+    "I can remember my dependence on Allah even when a task seems easy."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "5074",
+      "usage": "Basis for the teaching in “More than one kind of care”.",
+      "url": "https://sunnah.com/abudawud:5074"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "5090",
+      "usage": "Basis for the teaching in “A sound and a sight”.",
+      "url": "https://sunnah.com/abudawud:5090"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2693",
+      "usage": "Basis for the teaching in “The words on the last card”.",
+      "url": "https://sunnah.com/muslim:2693"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF pp. 16–17",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

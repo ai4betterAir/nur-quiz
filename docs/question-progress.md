@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **3,677 questions** across 682 readings. These include 664 stories with 3,491 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. That makes 3,220 additions in 632 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,807 active questions across the site.
+Islamic Studies now has **3,752 questions** across 697 readings. These include 679 stories with 3,566 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. That makes 3,295 additions in 647 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,882 active questions across the site.
+
+[Read Children’s Adhkaar & Ad’iyyah](https://ai4betterair.github.io/nur-quiz/adhkaar.html) · [Review the 15 lessons](adhkaar-plan.md)
 
 [Read 60 Golden Hadiths for Children](https://ai4betterair.github.io/nur-quiz/golden.html) · [Review the 60 entries](golden-plan.md)
 
@@ -36,7 +38,7 @@ Islamic Studies now has **3,677 questions** across 682 readings. These include 6
 
 ## Coverage by book
 
-The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first four releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first five releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
@@ -54,7 +56,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | I Know Allah by His Names · Volume 1 | 15 | 75 | One reading and five questions for each of 15 chapters. [Verse references and review notes](names-plan.md). |
 | Islamic Lessons from the Qur’an · Part 1 | 12 | 60 | All 12 exercises adapted as stories with a family activity. [Source pages and decisions](lessons-plan.md). |
 | 60 Golden Hadiths for Children | 12 | 60 | One application for each numbered entry in the three groups. [Sources and parallel reports](golden-plan.md). |
-| **Total** | **632** | **3,220** | |
+| Children’s Adhkaar & Ad’iyyah | 15 | 75 | Five sections on the occasions and meanings of remembrance. [Page map and source decisions](adhkaar-plan.md). |
+| **Total** | **647** | **3,295** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -68,9 +71,9 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 | Fiqh (Islamic Rulings) | 5 | 54 | 59 |
 | Islamic History | 21 | 413 | 434 |
 | Prophets in Islam | 375 | 417 | 792 |
-| Worship (Ibadah) | 5 | 184 | 189 |
+| Worship (Ibadah) | 5 | 259 | 264 |
 | Islamic Manners and Character | 5 | 588 | 593 |
-| **Islamic Studies** | **457** | **3,220** | **3,677** |
+| **Islamic Studies** | **457** | **3,295** | **3,752** |
 
 ## Review still needed
 
@@ -7731,3 +7734,183 @@ Islamic Lessons from the Qur’an · Part 1 · PDF p. 15 · Lesson 12 · Qur’a
 3. What is wrong with dismissing a volunteer as “just the cleaner”?
 4. Which detail is praised in Umm Farwah’s report about when to offer a prayer?
 5. Why is a photograph of matching badges poor evidence of the value of two volunteers’ work?
+
+### 633. [The Broken Shoelace](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_lace)
+
+Children’s Adhkaar & Ad’iyyah · PDF pp. 3–7 · Asking Allah for small needs and teaching someone else
+
+[Answers and explanations](../quiz/adhkaar_lace_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. Which everyday problem appears in the report about asking Allah for small needs?
+2. A child thinks duʿā must wait for a major problem. What does the sandal example teach?
+3. What reassurance does Qur’an 2:186 give a child who feels alone when asking Allah for help?
+4. Qur’an 2:186 describes Allah responding to those who call. What does it ask of them in return?
+5. A brother teaches his sister a good practice and she adopts it. What happens to her reward when he is also rewarded for guiding her?
+
+### 634. [The Tent in the Corner](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_tent)
+
+Children’s Adhkaar & Ad’iyyah · PDF pp. 7–8 · Humility, suitable requests and guidance in a difficult choice
+
+[Answers and explanations](../quiz/adhkaar_tent_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. Maha wants to make a private duʿā. Which choice fits the advice in Qur’an 7:55?
+2. Two children want the same class role. Which request avoids wishing harm on the other child?
+3. Which reaction illustrates the impatience described in the report about duʿā in Muslim 2735c?
+4. Which request applies the cave prayer to choosing between two class projects?
+5. What do the quiet tent and the cave account help a learner distinguish?
+
+### 635. [The Mixed-Up Cards](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_beads)
+
+Children’s Adhkaar & Ad’iyyah · PDF p. 9 · Six reminders and the meanings of four phrases
+
+[Answers and explanations](../quiz/adhkaar_beads_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. What is paired with asking Allah for forgiveness in the remembrance reported by Abū Hurayrah in Bukhārī 6307?
+2. Which card calls on Allah by a title without naming a particular need?
+3. A child wants to remember that strength comes from Allah. Which phrase expresses that meaning most directly?
+4. A child left the window open and the cards blew away. Which response follows the honesty shown in the prayer of Yūnus?
+5. In Muslim 2137a, what can a learner do if the four remembrance cards lose their order?
+
+### 636. [Four Moments at Home](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_doors)
+
+Children’s Adhkaar & Ad’iyyah · PDF p. 10 · Before and after eating and using the bathroom
+
+[Answers and explanations](../quiz/adhkaar_doors_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. Which pair fits the start and finish of a meal, in that order?
+2. How is the praise described in Abū Umāmah’s report about finishing a meal?
+3. Which reminder goes beside an arrow pointing into the bathroom?
+4. A child says Ghufrānak on leaving the bathroom. What is the child asking Allah for?
+5. Two bathroom reminder cards say “seek refuge” and “ask forgiveness”. How should the arrows be placed?
+
+### 637. [The Night Watch](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_night)
+
+Children’s Adhkaar & Ad’iyyah · PDF pp. 11–13 · A verse, four surahs and the account of Abū Hurayrah
+
+[Answers and explanations](../quiz/adhkaar_night_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. Which bedtime reading is one verse inside a longer surah?
+2. Why could Abū Hurayrah accept the bedtime advice despite the visitor’s dishonesty?
+3. What contrast can a sleepy child notice when reading Āyat al-Kursī?
+4. Which surah is singled out in the bedtime advice to Nawfal about rejecting worship of partners with Allah?
+5. Which set belongs together in ʿĀʾishah’s report about cupping the hands at bedtime?
+
+### 638. [The Other Side of the Pillow](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_pillow)
+
+Children’s Adhkaar & Ad’iyyah · PDF pp. 14–15 · Preparing the bed, lying down and waking up
+
+[Answers and explanations](../quiz/adhkaar_pillow_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. Why does the bedtime report advise checking the bed after being away from it?
+2. In the prayer about lying down, what is asked for if Allah returns the soul?
+3. Which preparation comes before lying on the right side in the advice to al-Barāʾ?
+4. Which two ideas are paired in the short bedtime words Bismika Allāhumma amūtu wa aḥyā?
+5. What does the closing word an-nushūr in the waking prayer point towards?
+
+### 639. [Two Lines on a Page](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_page)
+
+Children’s Adhkaar & Ad’iyyah · PDF pp. 15–16 · Recognising gifts, asking forgiveness and welcoming the morning
+
+[Answers and explanations](../quiz/adhkaar_page_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. Why might a child write “my voice” under both a blessing and a mistake when reflecting on Sayyid al-Istighfār?
+2. How does the person praying Sayyid al-Istighfār describe their relationship to the Creator?
+3. What does “as much as I can” describe in the prayer for forgiveness reported by Shaddād ibn Aws?
+4. Which two names close the remembrance about Allah’s name and what is on earth and in heaven?
+5. What does the morning remembrance beginning Allāhumma bika aṣbaḥnā acknowledge about morning and evening?
+
+### 640. [The View from the Window](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_window)
+
+Children’s Adhkaar & Ad’iyyah · PDF pp. 16–17 · Well-being, dependence on Allah and His oneness
+
+[Answers and explanations](../quiz/adhkaar_window_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. Which two everyday concerns appear together in Ibn ʿUmar’s prayer for well-being?
+2. A pupil draws arrows in front, behind, left, right and above. Which direction completes the protection reminder?
+3. A child hears a gate and sees a wave. Which two gifts does this illustrate in Abū Bakrah’s prayer?
+4. What does the brief time of an eye blink illustrate in the booklet’s plea for help?
+5. What does lā sharīka lah add to the remembrance about worshipping Allah alone?
+
+### 641. [The Call Across the Courtyard](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_call)
+
+Children’s Adhkaar & Ad’iyyah · PDF p. 18 · Responding to the adhān and entering and leaving the mosque
+
+[Answers and explanations](../quiz/adhkaar_call_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. The caller begins with Allāhu akbar. Which words does the listener repeat at that point?
+2. In ʿUmar’s account, which two invitations receive the reply Lā ḥawla wa lā quwwata illā billāh?
+3. What is al-Wasīlah in the teaching about the end of the adhān?
+4. Which action follows responding to the caller and comes before requesting al-Wasīlah in Muslim 384?
+5. Which pair matches the mosque doorway prayers in order from entering to leaving?
+
+### 642. [A Pocket for the Rain](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_coat)
+
+Children’s Adhkaar & Ad’iyyah · PDF p. 19 · Gratitude for clothes and asking for their good use
+
+[Answers and explanations](../quiz/adhkaar_coat_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. Which everyday gift is the focus of the prayer when a child pulls on a jumper?
+2. Why can Amal thank Allah for her jumper even though she put it on by herself?
+3. Amal finds Bismillāh under the booklet’s heading about taking clothes off. Which English label matches those words?
+4. Which example explains asking for the good of what a raincoat was made for?
+5. Which part could Amal put in the middle of a diagram comparing the everyday and new garment prayers?
+
+### 643. [The Return Ticket](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_bus)
+
+Children’s Adhkaar & Ad’iyyah · PDF p. 20 · Leaving home, travelling and returning
+
+[Answers and explanations](../quiz/adhkaar_bus_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. Which thought is part of the remembrance as a family leaves home?
+2. Once settled on a ride, what two ideas do Qur’an 43:13–14 bring together?
+3. Which request in the travel prayer concerns how the travellers behave?
+4. Who is remembered in the journey prayer besides those making the trip?
+5. Which words explain a spiritual return as well as a journey home?
+
+### 644. [Three Pages of Weather](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_cloud)
+
+Children’s Adhkaar & Ad’iyyah · PDF p. 21 · Asking for rain, welcoming rain and seeking relief
+
+[Answers and explanations](../quiz/adhkaar_cloud_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. A man asked for rain while describing animals in trouble. Which other problem did he report?
+2. How did the Prophet ﷺ make the first request for rain in the account from Anas?
+3. Which diary picture best matches the occasion for saying Allāhumma ṣayyiban nāfiʿā in ʿĀʾishah’s report?
+4. How long does Anas say the people went without seeing the sun in the rain account?
+5. What is the advantage of putting the names Anas and ʿĀʾishah beside the weather diary entries?
+
+### 645. [A Card for Grandpa](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_note)
+
+Children’s Adhkaar & Ad’iyyah · PDF p. 22 · Prayers about pain, illness and protection
+
+[Answers and explanations](../quiz/adhkaar_note_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. In Muslim 2202, which words come before the longer request for refuge when a person feels pain?
+2. Which counts belong to the two parts of the remembrance about pain in Muslim 2202?
+3. How does the prayer for a sick family member address Allah in the report from ʿĀʾishah?
+4. What kind of healing is requested in the prayer for an ill person in Bukhārī 5743?
+5. Which pair matches the openings of Al-Falaq and An-Nās, in that order?
+
+### 646. [The Garden Tomorrow](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_garden)
+
+Children’s Adhkaar & Ad’iyyah · PDF p. 23 · Admiration, plans, greetings and praise
+
+[Answers and explanations](../quiz/adhkaar_garden_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. In the garden passage of Qur’an 18:39, which thought follows recognising what Allah has willed?
+2. Which pair fits admiring a ripe berry today and then planning a visit tomorrow?
+3. Rania says she will visit tomorrow, in shā’ Allāh. Which action fits that intention?
+4. What does wa barakātuh add to a greeting that already mentions peace and Allah’s mercy?
+5. Which response praises Allah when Grandma notices the ripe fruit?
+
+### 647. [The Empty Frame](https://ai4betterair.github.io/nur-quiz/story.html?id=adhkaar_frame)
+
+Children’s Adhkaar & Ad’iyyah · PDF p. 23 · Distress, happiness and loss
+
+[Answers and explanations](../quiz/adhkaar_frame_quiz.json) · [Source map](adhkaar-plan.md#reading-plan)
+
+1. In the distress prayer Allāhu Allāhu rabbī, what does rabbī mean?
+2. What does the second part of the prayer taught to Asmāʾ bint ʿUmays affirm?
+3. Samir says Allāhu akbar on hearing good news. What do these words declare?
+4. Which idea comes before the words about returning to Allah in Qur’an 2:156?
+5. A child still feels sad after saying the words for a loss. Which response respects the meaning of those words?

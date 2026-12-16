@@ -1,0 +1,105 @@
+{
+  "id": "adhkaar_note",
+  "title": "A Card for Grandpa",
+  "subtitle": "Words to share when someone is ill",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_note",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF p. 22. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "Grandpa is unwell. Laila draws him a card and asks Dad, “Is a prayer I can say for him the same as the words someone can say about their own pain?” Dad opens the booklet with her.",
+  "sections": [
+    {
+      "heading": "Speaking about my own pain",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 22",
+      "paragraphs": [
+        "A man told the Prophet ﷺ about pain he felt. In the report he is told to place his hand where he feels it, say Bismillāh three times and then seek refuge in Allah and His power seven times from what he feels and fears. Laila knows she can tell a trusted adult when something hurts."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Praying for another person",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 22",
+      "paragraphs": [
+        "In a prayer reported by ʿĀʾishah, the Prophet ﷺ addressed Allah as Lord of people and asked Him to remove the trouble and grant complete healing. Laila writes, “Grandpa, I’m asking Allah to make you well.” Dad explains that she can say this while Grandpa is receiving care."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two familiar openings",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 22",
+      "paragraphs": [
+        "Al-Falaq begins by seeking refuge with the Lord of daybreak. An-Nās begins by seeking refuge with the Lord of humankind. ʿĀʾishah also describes the Prophet ﷺ reciting protective surahs during illness. The family makes no guesses about why Grandpa is ill."
+      ],
+      "sourceIds": [
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can ask Allah for healing for myself or someone else.",
+    "I can tell an adult when I am hurting."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2202",
+      "usage": "Basis for the teaching in “Speaking about my own pain”.",
+      "url": "https://sunnah.com/muslim:2202"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5743",
+      "usage": "Basis for the teaching in “Praying for another person”.",
+      "url": "https://sunnah.com/bukhari:5743"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5016",
+      "usage": "Basis for the teaching in “Two familiar openings”.",
+      "url": "https://sunnah.com/bukhari:5016"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "113:1",
+      "usage": "Basis for the teaching in “Two familiar openings”.",
+      "url": "https://quran.com/113/1"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "114:1",
+      "usage": "Basis for the teaching in “Two familiar openings”.",
+      "url": "https://quran.com/114/1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF p. 22",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

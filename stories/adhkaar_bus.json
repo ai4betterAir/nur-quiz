@@ -1,0 +1,97 @@
+{
+  "id": "adhkaar_bus",
+  "title": "The Return Ticket",
+  "subtitle": "Three moments on one trip",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_bus",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF p. 20. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "Zayd has a return ticket for the first time. He draws three small pictures on the back of the envelope. There is a front door, a bus seat and a street he knows by heart.",
+  "sections": [
+    {
+      "heading": "At the front door",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 20",
+      "paragraphs": [
+        "When the family leaves the house, Dad begins in Allah’s name, places his trust in Allah and acknowledges that all strength comes from Him. Zayd checks his pocket for the ticket and locks the door."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Settled in the seat",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 20",
+      "paragraphs": [
+        "The Qur’an reminds travellers to remember the blessing of having a ride and their eventual return to their Lord. In Ibn ʿUmar’s report the Prophet ﷺ also asked for goodness, piety and deeds pleasing to Allah, for ease over the distance and for care for the family left behind."
+      ],
+      "sourceIds": [
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Back on their own street",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 20",
+      "paragraphs": [
+        "The travel prayer has an addition for coming home. The travellers describe themselves as returning, turning to Allah in repentance, worshipping Him and praising Him. “Two kinds of return,” says Zayd, putting the ticket away."
+      ],
+      "sourceIds": [
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Leaving the house and setting out on a journey each have a remembrance.",
+    "The return journey gives me a chance to turn back to Allah too."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "5095",
+      "usage": "Basis for the teaching in “At the front door”.",
+      "url": "https://sunnah.com/abudawud:5095"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "43:13",
+      "usage": "Basis for the teaching in “Settled in the seat”.",
+      "url": "https://quran.com/43/13"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "43:14",
+      "usage": "Basis for the teaching in “Settled in the seat”.",
+      "url": "https://quran.com/43/14"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "1342",
+      "usage": "Basis for the teaching in “Settled in the seat” and “Back on their own street”.",
+      "url": "https://sunnah.com/muslim:1342"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF p. 20",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

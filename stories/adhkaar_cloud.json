@@ -1,0 +1,79 @@
+{
+  "id": "adhkaar_cloud",
+  "title": "Three Pages of Weather",
+  "subtitle": "What changed between the first and last drawings?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_cloud",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF p. 21. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "Maryam’s weather diary has three drawings. First there is a dry paddock. Then there are drops on the roof. On the last page the road has disappeared under water. She needs a different caption for each drawing.",
+  "sections": [
+    {
+      "heading": "A dry beginning",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 21",
+      "paragraphs": [
+        "In the account related by Anas, a man brought news of hardship. Animals were dying and travel was disrupted. The Prophet ﷺ raised his hands and asked Allah for rain three times. Maryam draws a little trough beside the paddock."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The first drops",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 21",
+      "paragraphs": [
+        "In another report, ʿĀʾishah recalls the Prophet’s words on seeing rain. Allāhumma ṣayyiban nāfiʿā is a request to Allah for beneficial rain. Maryam writes it beside the drops, leaving the dry page for the earlier request."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A road under water",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 21",
+      "paragraphs": [
+        "In the account from Anas, the sun was hidden for a week. People again described suffering. This time the Prophet ﷺ asked Allah to direct the rain around them and away from them. The report explains why two requests that sound different can both show care for people and animals."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can think about what people need as conditions change.",
+    "I can tell the account of two Fridays from the words said on seeing rain."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1014",
+      "usage": "Basis for the teaching in “A dry beginning” and “A road under water”.",
+      "url": "https://sunnah.com/bukhari:1014"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1032",
+      "usage": "Basis for the teaching in “The first drops”.",
+      "url": "https://sunnah.com/bukhari:1032"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF p. 21",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "adhkaar_beads",
+  "title": "The Mixed-Up Cards",
+  "subtitle": "Recognising the meaning behind familiar words",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "adhkaar_beads",
+  "status": "draft",
+  "editorialNote": "Children’s Adhkaar & Ad’iyyah · PDF p. 9. The family story is an original example. Meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "A breeze scatters Yusuf’s remembrance cards across the floor. His sister picks up a card that says “praise”. There are no numbers on the backs. How will they put the set together?",
+  "sections": [
+    {
+      "heading": "Three kinds of address",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 9",
+      "paragraphs": [
+        "One card reminds the children to ask Allah to bless the Prophet ﷺ and grant him peace. Another pairs asking Allah for forgiveness with turning back to Him. A third calls on Allah as the Possessor of Majesty and Honour."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Strength and honesty",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 9",
+      "paragraphs": [
+        "Lā ḥawla wa lā quwwata illā billāh expresses dependence on Allah for strength. The prayer of Yūnus in the darkness also helps Yusuf think about honesty. When he remembers who left the window open, he admits it and helps gather the cards."
+      ],
+      "sourceIds": [
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "A set of four",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 9",
+      "paragraphs": [
+        "Subḥānallāh glorifies Allah. Alḥamdulillāh praises Him. Lā ilāha illā Allāh affirms that Allah alone deserves worship. Allāhu akbar declares His greatness. In the report about these four phrases, any of them can come first."
+      ],
+      "sourceIds": [
+        "text-6",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can choose words by thinking about their meaning.",
+    "I can seek forgiveness and take responsibility for a mistake."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:56",
+      "usage": "Basis for the teaching in “Three kinds of address”.",
+      "url": "https://quran.com/33/56"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6307",
+      "usage": "Basis for the teaching in “Three kinds of address”.",
+      "url": "https://sunnah.com/bukhari:6307"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "55:78",
+      "usage": "Basis for the teaching in “Three kinds of address”.",
+      "url": "https://quran.com/55/78"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6384",
+      "usage": "Basis for the teaching in “Strength and honesty”.",
+      "url": "https://sunnah.com/bukhari:6384"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "21:87",
+      "usage": "Basis for the teaching in “Strength and honesty”.",
+      "url": "https://quran.com/21/87"
+    },
+    {
+      "id": "text-6",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2137a",
+      "usage": "Basis for the teaching in “A set of four”.",
+      "url": "https://sunnah.com/muslim:2137a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Children’s Adhkaar & Ad’iyyah",
+      "file": "Islamic_books2/870098617-Children-s-Adhkaar-Ad-Iyyah.pdf",
+      "locator": "PDF p. 9",
+      "usage": "Compiled by Shaakirah Yunus Ansaaree Yacoob. The booklet supplies the occasions for this reading."
+    }
+  ]
+}
