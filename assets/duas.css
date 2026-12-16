@@ -1,0 +1,53 @@
+.dua-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+.dua-grid details, .dua-review {
+  background: #fff;
+  border: 1px solid #d0e1d9;
+  border-radius: 14px;
+  color: #173b35;
+  line-height: 1.55;
+  padding: 0 18px;
+}
+.dua-grid summary, .dua-review summary {
+  cursor: pointer;
+  padding: 18px;
+  margin: 0 -18px;
+  font-weight: 700;
+  color: #094e40;
+  background: #eaf5ef;
+  border-radius: 13px;
+}
+.dua-grid summary span {
+  color: #805614;
+  font-size: .9rem;
+  margin: 0 8px 0 4px;
+}
+.dua-grid summary::marker, .dua-review summary::marker { color: #875719; }
+.dua-grid summary:hover, .dua-review summary:hover { background: #fff4d9; }
+.dua-grid :focus-visible, .dua-review :focus-visible { outline: 3px solid #8c6724; outline-offset: 2px; }
+.dua-grid p[lang="ar"] {
+  font-family: Amiri, "Noto Naskh Arabic", "Traditional Arabic", serif;
+  text-align: center;
+  font-size: 1.9rem;
+  line-height: 1.9;
+  color: #064633;
+  margin: 16px 0;
+}
+.dua-grid b { display: block; margin-bottom: 4px; }
+.dua-grid a, .dua-review a {
+  display: block;
+  padding: 12px 0;
+  color: #075441;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.dua-grid a + a, .dua-review a + a { border-top: 1px solid #dceae4; }
+.dua-grid a + a { font-weight: bold; }
+.dua-review { margin-top: 20px; }
+@media (max-width: 760px) {
+  .dua-grid { grid-template-columns: 1fr; }
+}

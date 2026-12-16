@@ -1,0 +1,80 @@
+{
+  "id": "duas_button",
+  "title": "The Crooked Button",
+  "subtitle": "What does a tiny shirt bring back to mind?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "duas_button",
+  "status": "draft",
+  "editorialNote": "Duʿā Flash Cards for Kids · PDF p. 5. The story is an original example. English meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "Mum opens a box of old clothes. A shirt no bigger than a tea towel slides out. One yellow button sits sideways. “Your first sewing job,” Dad says. “I held the cloth and you pulled the thread.”",
+  "sections": [
+    {
+      "heading": "Two people in one prayer",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 5",
+      "paragraphs": [
+        "Mum remembers fastening the little shirt each morning. Dad remembers mending it after a tug on the washing line. Lina knows a prayer that includes them both. Rabbirḥamhumā kamā rabbayānī ṣaghīrā."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the shirt brings back",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 5",
+      "paragraphs": [
+        "In Sūrah Al-Isrāʾ, the person praying asks Allah to show both parents mercy and remembers being raised as a small child. The verse also calls for humility towards them out of mercy. Lina tries to imagine how many buttons her parents fastened for her."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second try",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 5",
+      "paragraphs": [
+        "Dad wants to send a photo of the shirt to Grandma. “Which button do I press again?” he asks. Lina almost says, “I just showed you!” Then she remembers the gentle way he held the cloth.",
+        "The verse before the prayer teaches children to speak respectfully to parents. “Here, Dad. Try the little arrow. I’ll wait while you do it.” This time he sends the photo himself."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can ask Allah to show mercy to both my parents.",
+    "I can remember the care I received when I was small."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:24",
+      "usage": "Basis for the teaching in “Two people in one prayer” and “What the shirt brings back”.",
+      "url": "https://quran.com/17/24"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:23",
+      "usage": "Basis for the teaching in “A second try”.",
+      "url": "https://quran.com/17/23"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Duʿā Flash Cards for Kids",
+      "file": "Islamic_books2/707030379-Dua-Flash-card-for-kids.pdf",
+      "locator": "PDF p. 5",
+      "usage": "MuslimKids.TV, Milo Productions Inc. (2023). The card supplies the topic for this reading."
+    }
+  ]
+}

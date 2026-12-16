@@ -151,6 +151,11 @@ const collections = [
     first: "adhkaar_lace", parts: 5, bookends: false
   },
   {
+    id: "duas", title: "Duʿā Flash Cards for Kids", page: "duas.html",
+    source: "707030379-Dua-Flash-card-for-kids.pdf",
+    first: "duas_kite", parts: 2, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

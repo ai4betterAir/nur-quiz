@@ -1,0 +1,72 @@
+{
+  "id": "duas_shadow",
+  "title": "The Shadow at Noon",
+  "subtitle": "What can you ask for when a question puzzles you?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "duas_shadow",
+  "status": "draft",
+  "editorialNote": "Duʿā Flash Cards for Kids · PDF p. 4. The story is an original example. English meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "At morning break, Zayd traces the shadow of a post in chalk. At noon the shadow misses his line. “Someone moved the post!” he says. His friend Ina points to the bolts in the concrete.",
+  "sections": [
+    {
+      "heading": "A new question",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 4",
+      "paragraphs": [
+        "Zayd rubs out the words “moving post” in his notebook. He writes, “What makes the shadow move?” Beneath the question he copies a short prayer from Sūrah Ṭā Hā, Rabbi zidnī ʿilmā."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Three words",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 4",
+      "paragraphs": [
+        "He taps each part with his pencil. Rabbi means “my Lord”. Zidnī asks for an increase. The last word, ʿilmā, tells him what he is asking for. He wants to grow in knowledge."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The whole explanation",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 4",
+      "paragraphs": [
+        "Zayd’s teacher shows him the rest of verse 114. Before the prayer, Allah tells the Prophet ﷺ to wait until the revelation has been conveyed to him before hurrying to recite it.",
+        "At the class lamp, Ina starts to show how a shadow changes. Zayd nearly interrupts. Instead, he lets her finish, then tries moving the lamp himself. The post can stay exactly where it is."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Rabbi zidnī ʿilmā asks Allah to increase my knowledge.",
+    "I can listen carefully before jumping to an answer."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:114",
+      "usage": "Basis for the teaching in “A new question” and “Three words” and “The whole explanation”.",
+      "url": "https://quran.com/20/114"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Duʿā Flash Cards for Kids",
+      "file": "Islamic_books2/707030379-Dua-Flash-card-for-kids.pdf",
+      "locator": "PDF p. 4",
+      "usage": "MuslimKids.TV, Milo Productions Inc. (2023). The card supplies the topic for this reading."
+    }
+  ]
+}

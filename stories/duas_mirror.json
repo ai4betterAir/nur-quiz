@@ -1,0 +1,80 @@
+{
+  "id": "duas_mirror",
+  "title": "The Mirror Backstage",
+  "subtitle": "What can a mirror tell you about your character?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "duas_mirror",
+  "status": "draft",
+  "editorialNote": "Duʿā Flash Cards for Kids · PDF p. 5. The story is an original example. English meanings are paraphrased. See the linked texts for full wording. Independent scholarly review is pending.",
+  "summary": "Behind the school stage, a long mirror shows Idris a paper crown tilted over one ear. He straightens it. Then he sees his friend Musa in the glass, still looking for the missing page of his script.",
+  "sections": [
+    {
+      "heading": "Two words that sound alike",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 5",
+      "paragraphs": [
+        "Idris remembers a prayer his uncle taught him. Allāhumma kamā aḥsanta khalqī faḥassin khuluqī. The first of the pair was khalqī, meaning “my form”. The second was khuluqī, meaning “my character”."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What is he asking for?",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 5",
+      "paragraphs": [
+        "In this prayer, the speaker recognises the good way Allah has made them and asks Allah to make their character good too. The mirror reminded Idris of the words. He can make this request away from the mirror as well."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two names on the last page",
+      "certainty": "editorial",
+      "label": "Story and teaching · PDF p. 5",
+      "paragraphs": [
+        "Another prayer, reported by ʿAlī, asks Allah for guidance towards the best conduct. Idris looks at the last page in his hand. His name is written at the top, but the lines underneath belong to Musa.",
+        "“I copied your part onto my page yesterday,” Idris tells him. “Let’s share.” They stand shoulder to shoulder in the wings. When Musa loses his place, Idris points quietly to the next line."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Khalqī refers to my form and khuluqī to my character.",
+    "I can ask Allah for help with the way I treat people."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Bulūgh al-Marām",
+      "locator": "Book 16, Hadith 101",
+      "usage": "Basis for the teaching in “Two words that sound alike” and “What is he asking for?”.",
+      "url": "https://sunnah.com/bulugh/16/101"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "771a",
+      "usage": "Basis for the teaching in “Two names on the last page”.",
+      "url": "https://sunnah.com/muslim:771a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Duʿā Flash Cards for Kids",
+      "file": "Islamic_books2/707030379-Dua-Flash-card-for-kids.pdf",
+      "locator": "PDF p. 5",
+      "usage": "MuslimKids.TV, Milo Productions Inc. (2023). The card supplies the topic for this reading."
+    }
+  ]
+}

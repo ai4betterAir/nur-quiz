@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **3,752 questions** across 697 readings. These include 679 stories with 3,566 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. That makes 3,295 additions in 647 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,882 active questions across the site.
+Islamic Studies now has **3,772 questions** across 701 readings. These include 683 stories with 3,586 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. That makes 3,315 additions in 651 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,902 active questions across the site.
+
+[Open Duʿā Flash Cards for Kids](https://ai4betterair.github.io/nur-quiz/duas.html) · [Review all 15 cards](duas-plan.md)
 
 [Read Children’s Adhkaar & Ad’iyyah](https://ai4betterair.github.io/nur-quiz/adhkaar.html) · [Review the 15 lessons](adhkaar-plan.md)
 
@@ -38,7 +40,7 @@ Islamic Studies now has **3,752 questions** across 697 readings. These include 6
 
 ## Coverage by book
 
-The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first five releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first six releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
@@ -57,7 +59,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | Islamic Lessons from the Qur’an · Part 1 | 12 | 60 | All 12 exercises adapted as stories with a family activity. [Source pages and decisions](lessons-plan.md). |
 | 60 Golden Hadiths for Children | 12 | 60 | One application for each numbered entry in the three groups. [Sources and parallel reports](golden-plan.md). |
 | Children’s Adhkaar & Ad’iyyah | 15 | 75 | Five sections on the occasions and meanings of remembrance. [Page map and source decisions](adhkaar-plan.md). |
-| **Total** | **647** | **3,295** | |
+| Duʿā Flash Cards for Kids | 4 | 20 | Four new prayers and 11 occasions for review. [Card comparison](duas-plan.md). |
+| **Total** | **651** | **3,315** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -71,9 +74,9 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 | Fiqh (Islamic Rulings) | 5 | 54 | 59 |
 | Islamic History | 21 | 413 | 434 |
 | Prophets in Islam | 375 | 417 | 792 |
-| Worship (Ibadah) | 5 | 259 | 264 |
+| Worship (Ibadah) | 5 | 279 | 284 |
 | Islamic Manners and Character | 5 | 588 | 593 |
-| **Islamic Studies** | **457** | **3,295** | **3,752** |
+| **Islamic Studies** | **457** | **3,315** | **3,772** |
 
 ## Review still needed
 
@@ -7914,3 +7917,51 @@ Children’s Adhkaar & Ad’iyyah · PDF p. 23 · Distress, happiness and loss
 3. Samir says Allāhu akbar on hearing good news. What do these words declare?
 4. Which idea comes before the words about returning to Allah in Qur’an 2:156?
 5. A child still feels sad after saying the words for a loss. Which response respects the meaning of those words?
+
+### 648. [A Spool of Blue Thread](https://ai4betterair.github.io/nur-quiz/story.html?id=duas_kite)
+
+Duʿā Flash Cards for Kids · PDF p. 3 · Thanking a helper and asking Allah to reward him
+
+[Answers and explanations](../quiz/duas_kite_quiz.json) · [Source map](duas-plan.md#reading-plan)
+
+1. Sami has just fixed Nura’s kite. Which words ask Allah to reward him for his help?
+2. Nura asks Allah to reward Sami with khayran. What does khayran mean here?
+3. How did the Prophet ﷺ describe saying Jazākallāhu khayran to someone who helped you?
+4. A visitor has helped you, and you have no way to return the favour. What does the report in Abū Dāwūd suggest you can do now?
+5. How does Nura’s offer to hold the picnic rug fit with her earlier words to Sami?
+
+### 649. [The Shadow at Noon](https://ai4betterair.github.io/nur-quiz/story.html?id=duas_shadow)
+
+Duʿā Flash Cards for Kids · PDF p. 4 · Asking for more knowledge and listening patiently
+
+[Answers and explanations](../quiz/duas_shadow_quiz.json) · [Source map](duas-plan.md#reading-plan)
+
+1. Which prayer matches a child who wants to understand something new?
+2. Which word asks for an increase in the prayer Zayd learns?
+3. Which wish is closest to the meaning of ʿilmā in the prayer Zayd learns?
+4. What is the Prophet ﷺ told to wait for in the part of Ṭā Hā 20:114 before the prayer?
+5. Which part of the shadow experiment illustrates the idea of avoiding haste when learning?
+
+### 650. [The Crooked Button](https://ai4betterair.github.io/nur-quiz/story.html?id=duas_button)
+
+Duʿā Flash Cards for Kids · PDF p. 5 · Asking for mercy for both parents and speaking with care
+
+[Answers and explanations](../quiz/duas_button_quiz.json) · [Source map](duas-plan.md#reading-plan)
+
+1. What does Lina ask Allah to grant in the words Rabbirḥamhumā?
+2. Who does the word irḥamhumā refer to in Al-Isrāʾ 17:24?
+3. Which memory fits the ending of the prayer for parents?
+4. What quality does the beginning of verse 17:24 connect with mercy towards parents?
+5. Dad asks for the same instructions twice. Which answer puts the advice in the verse before the parents’ prayer into practice?
+
+### 651. [The Mirror Backstage](https://ai4betterair.github.io/nur-quiz/story.html?id=duas_mirror)
+
+Duʿā Flash Cards for Kids · PDF p. 5 · Distinguishing physical form from character and asking for good conduct
+
+[Answers and explanations](../quiz/duas_mirror_quiz.json) · [Source map](duas-plan.md#reading-plan)
+
+1. Which reminder belongs beside khalqī in the prayer Idris remembers?
+2. What is Idris asking Allah to improve when he says faḥassin khuluqī?
+3. Which order matches the two parts of the prayer reported by Ibn Masʿūd?
+4. Idris remembers the same prayer on the bus. What can he tell from the wording reported by Ibn Masʿūd?
+5. Which line from another prayer has the closest meaning to the request about khuluqī?

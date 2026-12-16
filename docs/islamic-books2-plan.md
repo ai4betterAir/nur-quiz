@@ -17,7 +17,7 @@ The starting point was [3,452 Islamic Studies questions across 637 readings](htt
 | Islamic Studies resources to assess book by book | 29 |
 | Language and reading resources held separately | 2 |
 
-No PDF matches the bytes of a file in the first archive. That check cannot detect the same story told in different books. The inventory uses the covers, contents and sample passages where available. The first five releases cover Surah Ad-Duha, I Know Allah by His Names (Volume 1), Islamic Lessons from the Qur’an (Part 1), 60 Golden Hadiths for Children and Children’s Adhkaar & Ad’iyyah. The queue describes work to do and makes no estimate of how many questions will survive source review.
+No PDF matches the bytes of a file in the first archive. That check cannot detect the same story told in different books. The inventory uses the covers, contents and sample passages where available. The first six releases cover Surah Ad-Duha, I Know Allah by His Names (Volume 1), Islamic Lessons from the Qur’an (Part 1), 60 Golden Hadiths for Children, Children’s Adhkaar & Ad’iyyah and Duʿā Flash Cards for Kids. The queue describes work to do and makes no estimate of how many questions will survive source review.
 
 ### Repeated and related material
 
@@ -64,7 +64,7 @@ The order starts with shorter, distinct subjects, then groups related books so t
 | 3 | Islamic Lessons from the Qur’an · Part 1 | 17180644 | 17 | Added 12 readings and 60 questions. [Open Part 1](https://ai4betterair.github.io/nur-quiz/lessons.html) · [Review the exercises and references](lessons-plan.md). |
 | 4 | 60 Golden Hadiths for Children | 462757153, 708968782 | 32 each | Added 12 readings and 60 questions, counted once across both copies. [Read the stories](https://ai4betterair.github.io/nur-quiz/golden.html) · [Check the sources and exceptions](golden-plan.md). |
 | 5 | Children’s Adhkaar & Ad’iyyah | 870098617 | 26 | Added 15 readings and 75 questions. [Read the stories](https://ai4betterair.github.io/nur-quiz/adhkaar.html) · [Check the sources and wording](adhkaar-plan.md). |
-| 6 | Duʿā flash cards | 707030379 | 5 | Cross-check each daily occasion against the longer collection above. Use matching exercises only for situations it leaves out. |
+| 6 | Duʿā flash cards | 707030379 | 5 | Added four readings and 20 questions. The other 11 cards link to earlier lessons. [Open the cards](https://ai4betterair.github.io/nur-quiz/duas.html) · [Review all 15 occasions](duas-plan.md). |
 | 7 | Akhlaq Activity Book | 712998725 | 106 | Use school and home situations for waking, gratitude, cleanliness and visiting the masjid. Separate activity instructions from evidence for a Sunnah. |
 | 8 | Grade 4 Akhlaq | 53415406 | 73 | Compare character lessons with the activity book. Retain the source’s school context for any specific teachings. |
 | 9 | My First Islamic Studies Book · Junior Level | 568958581 | 141 | Map introductory beliefs, worship and daily practice. Use beginner vocabulary and check the context of doctrinal definitions. |
