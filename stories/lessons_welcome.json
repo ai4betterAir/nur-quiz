@@ -1,0 +1,87 @@
+{
+  "id": "lessons_welcome",
+  "title": "The Welcome Table",
+  "subtitle": "A greeting on each side of the table",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "lessons_welcome",
+  "status": "draft",
+  "editorialNote": "Islamic Lessons from the Qur’an · Part 1 · Lesson 1 · PDF p. 4. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "Hana has a stack of name cards and a very important job. She is welcoming families to Qur’an class. A new girl arrives with her father. Neither has a card yet.",
+  "sections": [
+    {
+      "heading": "Who goes first?",
+      "certainty": "quran",
+      "label": "Qur’an 6:54 · PDF p. 4",
+      "paragraphs": [
+        "In this verse Allah tells the Prophet ﷺ to greet those who believe in His revelations with peace when they come to him. The verse goes on to speak of Allah’s mercy."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The other side of a greeting",
+      "certainty": "quran",
+      "label": "Qur’an 4:86",
+      "paragraphs": [
+        "Another verse teaches us to return a greeting with one as good or better."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Swap places",
+      "certainty": "editorial",
+      "label": "Original example · Greeting activity · PDF p. 4",
+      "paragraphs": [
+        "Hana looks up from the cards. “As-salāmu ʿalaykum,” she says to both visitors. There is time to find a pen afterwards. “Wa ʿalaykum as-salām,” the girl replies. She has wished peace back to Hana.",
+        "Fold a piece of paper into a name card. Take turns being the visitor and the helper. On the second round, let the visitor speak first. Who has a chance to return the greeting now?"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can welcome a visitor before I ask their name.",
+    "When someone greets me, I can wish them peace in return."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "6:54",
+      "usage": "Basis for the paraphrase in “Who goes first?”",
+      "url": "https://quran.com/6/54"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "4:86",
+      "usage": "Basis for the paraphrase in “The other side of a greeting”.",
+      "url": "https://quran.com/4/86"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Greeting activity · PDF p. 4",
+      "usage": "Basis for the original story or activity in “Swap places”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "file": "Islamic_books2/17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+      "locator": "Lesson 1 · PDF p. 4",
+      "usage": "Madressa I.J.S. (AS), Sharjah. Pages count from the cover of the 17-page PDF."
+    }
+  ]
+}

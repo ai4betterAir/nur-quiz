@@ -1,0 +1,87 @@
+{
+  "id": "lessons_kite",
+  "title": "Two Turns with One Kite",
+  "subtitle": "Finding an agreement both children can accept",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "lessons_kite",
+  "status": "draft",
+  "editorialNote": "Islamic Lessons from the Qur’an · Part 1 · Lesson 8 · PDF p. 11. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "A gust lifts the kite as soon as Sara takes the reel. “My turn!” calls Idris. He held the reel for ten minutes earlier, but the kite lay on the grass the whole time.",
+  "sections": [
+    {
+      "heading": "Where the words come from",
+      "certainty": "quran",
+      "label": "Qur’an 4:128 · PDF p. 11",
+      "paragraphs": [
+        "The booklet picks out a lesson about reaching an agreement. The verse itself discusses a wife and husband facing a difficulty in their marriage. It encourages a fair settlement between them."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A reason to help",
+      "certainty": "quran",
+      "label": "Qur’an 49:10 · PDF p. 12",
+      "paragraphs": [
+        "The next lesson in the booklet points to the bond between believers. This verse also asks believers to make peace between people who have fallen out. A friend can help both children explain what happened."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Minutes in the air",
+      "certainty": "editorial",
+      "label": "Original example · A playground agreement · PDF p. 11",
+      "paragraphs": [
+        "Sara wants a turn too. Their friend asks what each of them means by a turn. They decide to count time while the kite is flying. When it drops, they pause the timer. Both children agree to try it.",
+        "Take turns telling each child’s side. Can you suggest a second plan both might accept?"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can listen to both people before I suggest a solution.",
+    "I can check whether both people agree to the plan."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "4:128",
+      "usage": "Basis for the paraphrase in “Where the words come from”.",
+      "url": "https://quran.com/4/128"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "49:10",
+      "usage": "Basis for the paraphrase in “A reason to help”.",
+      "url": "https://quran.com/49/10"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "A playground agreement · PDF p. 11",
+      "usage": "Basis for the original story or activity in “Minutes in the air”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "file": "Islamic_books2/17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+      "locator": "Lesson 8 · PDF p. 11",
+      "usage": "Madressa I.J.S. (AS), Sharjah. Pages count from the cover of the 17-page PDF."
+    }
+  ]
+}

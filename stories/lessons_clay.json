@@ -1,0 +1,85 @@
+{
+  "id": "lessons_clay",
+  "title": "Clay Under the Nails",
+  "subtitle": "What a clean towel revealed",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "lessons_clay",
+  "status": "draft",
+  "editorialNote": "Islamic Lessons from the Qur’an · Part 1 · Lesson 3 · PDF p. 6. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "At the pottery table, Sami makes a tiny turtle. He rinses his hands and reaches for a white towel. Five little brown crescents appear on it.",
+  "sections": [
+    {
+      "heading": "Where did the clay hide?",
+      "certainty": "editorial",
+      "label": "Original example · Washing after play · PDF p. 6",
+      "paragraphs": [
+        "Sami looks at his palms. Clean. He turns his hands over. There is still clay tucked under his nails. He washes carefully with soap and water and puts the marked towel in the wash."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A habit worth loving",
+      "certainty": "quran",
+      "label": "Qur’an 9:108 · PDF p. 6",
+      "paragraphs": [
+        "The verse describes a mosque founded on devotion to Allah. It praises people there who love to purify themselves and tells us that Allah loves those who purify themselves. The booklet invites children to practise everyday cleanliness."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Draw a hand",
+      "certainty": "editorial",
+      "label": "Original example · Family drawing activity · PDF p. 6",
+      "paragraphs": [
+        "Trace your hand on a sheet of paper. Add a dot anywhere a quick wash might miss, perhaps around a thumb or between two fingers. Use the drawing as a reminder after your next messy project."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can enjoy messy play and clean up afterwards.",
+    "I can check the places that are easy to miss."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Washing after play · PDF p. 6",
+      "usage": "Basis for the original story or activity in “Where did the clay hide?”"
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "9:108",
+      "usage": "Basis for the paraphrase in “A habit worth loving”.",
+      "url": "https://quran.com/9/108"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Family drawing activity · PDF p. 6",
+      "usage": "Basis for the original story or activity in “Draw a hand”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "file": "Islamic_books2/17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+      "locator": "Lesson 3 · PDF p. 6",
+      "usage": "Madressa I.J.S. (AS), Sharjah. Pages count from the cover of the 17-page PDF."
+    }
+  ]
+}

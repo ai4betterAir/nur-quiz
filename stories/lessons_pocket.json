@@ -1,0 +1,85 @@
+{
+  "id": "lessons_pocket",
+  "title": "The Note in the Side Pocket",
+  "subtitle": "When a friend is out of the room",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "lessons_pocket",
+  "status": "draft",
+  "editorialNote": "Islamic Lessons from the Qur’an · Part 1 · Lesson 10 · PDF p. 13. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "After spelling practice, Zain goes to fetch his water bottle. A folded note sticks out of his bag. “I bet it’s another list of mistakes,” whispers a classmate. “Shall we look?”",
+  "sections": [
+    {
+      "heading": "Three moments to stop",
+      "certainty": "quran",
+      "label": "Qur’an 49:12 · PDF p. 13",
+      "paragraphs": [
+        "The verse warns against many suspicions and forbids spying and backbiting. The children can stop at three points. They can question their guess, leave the note alone and avoid speaking badly about Zain while he is away."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Even if it happened",
+      "certainty": "editorial",
+      "label": "Original example · A conversation at school · PDF p. 13",
+      "paragraphs": [
+        "“I heard him miss an easy word yesterday,” another child says. Layla remembers how upset Zain was. “He wouldn’t want us telling that story for a laugh. Let’s practise our own words.” When Zain returns, his note is still folded."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Asking for help",
+      "certainty": "editorial",
+      "label": "Original example · A family discussion · PDF p. 13",
+      "paragraphs": [
+        "Suppose someone keeps hiding Zain’s bag. Tell a trusted adult privately what you saw so they can help. Practise starting that conversation with “I saw something today that worries me.” Who could you go to?"
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can leave a private note folded.",
+    "If someone is being hurt, I can go to a trusted adult for help."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "49:12",
+      "usage": "Basis for the paraphrase in “Three moments to stop”.",
+      "url": "https://quran.com/49/12"
+    },
+    {
+      "id": "passage-2",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "A conversation at school · PDF p. 13",
+      "usage": "Basis for the original story or activity in “Even if it happened”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "A family discussion · PDF p. 13",
+      "usage": "Basis for the original story or activity in “Asking for help”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "file": "Islamic_books2/17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+      "locator": "Lesson 10 · PDF p. 13",
+      "usage": "Madressa I.J.S. (AS), Sharjah. Pages count from the cover of the 17-page PDF."
+    }
+  ]
+}

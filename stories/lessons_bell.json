@@ -1,0 +1,85 @@
+{
+  "id": "lessons_bell",
+  "title": "The Train Can Wait",
+  "subtitle": "A pause in the middle of a project",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "lessons_bell",
+  "status": "draft",
+  "editorialNote": "Islamic Lessons from the Qur’an · Part 1 · Lesson 6 · PDF p. 9. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "Nabil is building a railway right across the rug. One piece is missing. When the prayer reminder sounds, he says, “Just one more minute.” He said that three pieces ago.",
+  "sections": [
+    {
+      "heading": "A little paper flag",
+      "certainty": "editorial",
+      "label": "Original example · Making time for prayer · PDF p. 9",
+      "paragraphs": [
+        "Dad folds a ticket into a flag. Nabil plants it beside the gap in the track. Now he can find his place again. He leaves the pieces on the rug and gets ready to pray with Dad."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the reminder is for",
+      "certainty": "quran",
+      "label": "Qur’an 20:14 · PDF p. 9",
+      "paragraphs": [
+        "Allah tells Mūsā that He alone is worthy of worship and calls him to establish prayer in remembrance of Him. A sound can remind us to stop a game. In prayer we turn our attention to Allah."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Find a stopping point",
+      "certainty": "editorial",
+      "label": "Original example · Family routine · PDF p. 9",
+      "paragraphs": [
+        "Try marking a place in a book or saving a drawing halfway through. Tell someone where you will begin again. When Nabil comes back, the flag is still there. The missing piece is under a cushion."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can pause something I enjoy when it is time to pray.",
+    "The reminder gets my attention. Prayer is a time to remember Allah."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Making time for prayer · PDF p. 9",
+      "usage": "Basis for the original story or activity in “A little paper flag”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "20:14",
+      "usage": "Basis for the paraphrase in “What the reminder is for”.",
+      "url": "https://quran.com/20/14"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Family routine · PDF p. 9",
+      "usage": "Basis for the original story or activity in “Find a stopping point”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "file": "Islamic_books2/17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+      "locator": "Lesson 6 · PDF p. 9",
+      "usage": "Madressa I.J.S. (AS), Sharjah. Pages count from the cover of the 17-page PDF."
+    }
+  ]
+}

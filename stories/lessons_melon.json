@@ -1,0 +1,85 @@
+{
+  "id": "lessons_melon",
+  "title": "One Slice to Start",
+  "subtitle": "A small first serving at the picnic",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "lessons_melon",
+  "status": "draft",
+  "editorialNote": "Islamic Lessons from the Qur’an · Part 1 · Lesson 11 · PDF p. 14. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "At the class picnic, Bilal loves the look of the watermelon. He starts to pile three big slices on his plate. Then he remembers the sandwich he has just eaten.",
+  "sections": [
+    {
+      "heading": "Another part of a familiar verse",
+      "certainty": "quran",
+      "label": "Qur’an 7:31 · PDF p. 14",
+      "paragraphs": [
+        "Earlier we read about dressing for worship. The same verse also tells us to eat and drink while avoiding excess. The booklet uses the word isrāf for going too far or being wasteful."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Room for seconds",
+      "certainty": "editorial",
+      "label": "Original example · Choosing a portion · PDF p. 14",
+      "paragraphs": [
+        "Bilal takes one slice. When he finishes it, he is full. The other slices are still on the serving plate for anyone who wants them. His sister is still hungry and goes back for another."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Listen for the tap",
+      "certainty": "editorial",
+      "label": "Original example · Water and food activity · PDF p. 14",
+      "paragraphs": [
+        "As the family packs up, Bilal hears water splashing into an empty sink. He turns off the unused tap. At your next meal, choose one way to avoid wasting food or water. Talk about how it went afterwards."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can start with what I think I will eat and take more if I am hungry.",
+    "I can turn off a tap when nobody needs the water."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:31",
+      "usage": "Basis for the paraphrase in “Another part of a familiar verse”.",
+      "url": "https://quran.com/7/31"
+    },
+    {
+      "id": "passage-2",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Choosing a portion · PDF p. 14",
+      "usage": "Basis for the original story or activity in “Room for seconds”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Water and food activity · PDF p. 14",
+      "usage": "Basis for the original story or activity in “Listen for the tap”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "file": "Islamic_books2/17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+      "locator": "Lesson 11 · PDF p. 14",
+      "usage": "Madressa I.J.S. (AS), Sharjah. Pages count from the cover of the 17-page PDF."
+    }
+  ]
+}

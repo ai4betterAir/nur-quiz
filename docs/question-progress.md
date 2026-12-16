@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **3,557 questions** across 658 readings. These include 640 stories with 3,371 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. That makes 3,100 additions in 608 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,687 active questions across the site.
+Islamic Studies now has **3,617 questions** across 670 readings. These include 652 stories with 3,431 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. That makes 3,160 additions in 620 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 3,747 active questions across the site.
+
+[Read Islamic Lessons from the Qur’an, Part 1](https://ai4betterair.github.io/nur-quiz/lessons.html) · [Review the 12 lessons](lessons-plan.md)
 
 [Read I Know Allah by His Names, Volume 1](https://ai4betterair.github.io/nur-quiz/names.html) · [Review the 15 chapters](names-plan.md)
 
@@ -32,7 +34,7 @@ Islamic Studies now has **3,557 questions** across 658 readings. These include 6
 
 ## Coverage by book
 
-The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first two releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first three releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
@@ -48,7 +50,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | The Stories of the Prophets | 45 | 266 | The first 25 readings (146 questions) cover all 15 chapters and nine closing prompts. The new 20 readings (120 questions) explore further observations in every chapter. Other observations remain for further study. [Source inventory](stories-of-the-prophets-plan.md). |
 | Surah Ad-Duha | 6 | 30 | All 11 verses and ten review prompts from the second archive’s first booklet. [Passage and question map](islamic-books2-plan.md). |
 | I Know Allah by His Names · Volume 1 | 15 | 75 | One reading and five questions for each of 15 chapters. [Verse references and review notes](names-plan.md). |
-| **Total** | **608** | **3,100** | |
+| Islamic Lessons from the Qur’an · Part 1 | 12 | 60 | All 12 exercises adapted as stories with a family activity. [Source pages and decisions](lessons-plan.md). |
+| **Total** | **620** | **3,160** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -56,15 +59,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 309 | 322 |
+| Qur’an | 13 | 329 | 342 |
 | Hadith | 5 | 517 | 522 |
 | Seerah | 28 | 658 | 686 |
 | Fiqh (Islamic Rulings) | 5 | 54 | 59 |
 | Islamic History | 21 | 413 | 434 |
 | Prophets in Islam | 375 | 417 | 792 |
-| Worship (Ibadah) | 5 | 174 | 179 |
-| Islamic Manners and Character | 5 | 558 | 563 |
-| **Islamic Studies** | **457** | **3,100** | **3,557** |
+| Worship (Ibadah) | 5 | 184 | 189 |
+| Islamic Manners and Character | 5 | 588 | 593 |
+| **Islamic Studies** | **457** | **3,160** | **3,617** |
 
 ## Review still needed
 
@@ -7437,3 +7440,147 @@ I Know Allah by His Names · Volume 1 · PDF pp. 86–90 · Chapter 15 · Qur’
 3. Who has the power to remove harm in the teaching of Qur’an 6:17?
 4. What connects the family’s request for beneficial rain with Ayyūb’s prayer in hardship?
 5. In the family game, which clue would help someone recall the meaning of a name of Allah?
+
+### 609. [The Welcome Table](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_welcome)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 4 · Lesson 1 · Qur’an 6:54, 4:86
+
+[Answers and explanations](../quiz/lessons_welcome_quiz.json)
+
+1. A family arrives while Hana is writing name cards. How can she offer salām straight away?
+2. Hana says “As-salāmu ʿalaykum.” Which words return her wish of peace?
+3. A visitor says salām before the welcome helper can speak. Whose turn is it to reply?
+4. What does Qur’an 6:54 speak about just after the greeting of peace?
+5. Which pair of actions links Qur’an 6:54 with 4:86 at a welcome table?
+
+### 610. [The Map on the Fridge](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_map)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 5 · Lesson 2 · Qur’an 17:23
+
+[Answers and explanations](../quiz/lessons_map_quiz.json)
+
+1. Dad missed the bus number when the kettle whistled. What could Mariam say?
+2. Dad has to lean close to read a tiny bus number. What change would help him see it?
+3. Two children both say “It’s right here” to a parent. What could make one answer sound impatient?
+4. Which stage of a parent’s life receives special attention in Qur’an 17:23?
+5. Mariam gives the right bus number but snaps at Dad. What part of the guidance in 17:23 has she missed?
+
+### 611. [Clay Under the Nails](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_clay)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 6 · Lesson 3 · Qur’an 9:108
+
+[Answers and explanations](../quiz/lessons_clay_quiz.json)
+
+1. A boy sees curved clay marks on a towel but his palms look clean. Where should he check next?
+2. Sami’s towel has clay on it. Where can he put it so it gets cleaned?
+3. On a drawing of a hand, where could a dot remind you to wash a hard-to-reach spot?
+4. What place is described in Qur’an 9:108 when it praises people who love to purify themselves?
+5. Which part of the hand activity is an idea for practising the lesson at home?
+
+### 612. [A Stripe of Soup](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_sleeve)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 7 · Lesson 4 · Qur’an 74:4
+
+[Answers and explanations](../quiz/lessons_sleeve_quiz.json)
+
+1. Which of these is a garment, like those mentioned in Qur’an 74:4?
+2. Yusuf turns up his cuff to hide a soup mark. What has rolling it up done?
+3. A freshly washed shirt is still damp. Why did Yusuf lay out an older clean one?
+4. Which evening check could catch a hidden food mark before school?
+5. Which detail comes from Qur’an 74:4 itself in the clean clothes lesson?
+
+### 613. [The Star on the Pocket](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_patch)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 8 · Lesson 5 · Qur’an 7:31
+
+[Answers and explanations](../quiz/lessons_patch_quiz.json)
+
+1. Amal’s pocket tore and Grandma sewed on a patch. How can Amal check the repair?
+2. Which outfit is ready for Amal to wear to the mosque?
+3. A family often rushes to find clean clothes before leaving for prayer. What could help the night before?
+4. Who is addressed at the start of Qur’an 7:31 in the lesson on dress?
+5. A pupil says the verse on dressing for worship means buying a new outfit every week. Which detail challenges that idea?
+
+### 614. [The Train Can Wait](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_bell)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 9 · Lesson 6 · Qur’an 20:14
+
+[Answers and explanations](../quiz/lessons_bell_quiz.json)
+
+1. Nabil wants to pause his railway project for prayer. What will help him find the gap later?
+2. Which tool could do the same job for a reader as a paper flag does for a train builder?
+3. Nabil hears the prayer reminder but keeps adding track. Which step turns the reminder into action?
+4. Which teaching comes just before the instruction about prayer in Qur’an 20:14?
+5. The reminder sound changes and Nabil uses a bookmark instead of a flag. What stays the same in the lesson?
+
+### 615. [Before the First Bite](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_bread)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 10 · Lesson 7 · Qur’an 14:7
+
+[Answers and explanations](../quiz/lessons_bread_quiz.json)
+
+1. Lina traces her bread back to flour and grain. Which gift helped the grain grow in the field?
+2. In a family game each person names a different blessing behind an apple. Someone has named the tree. What adds a new idea?
+3. How can one slice of bread lead to a list of several blessings?
+4. Which response is linked to an increase in Qur’an 14:7?
+5. A child says, “I thanked Allah, so I must get a new bike tomorrow.” What has the child added to the promise in 14:7?
+
+### 616. [Two Turns with One Kite](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_kite)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 11 · Lesson 8 · Qur’an 4:128, 49:10
+
+[Answers and explanations](../quiz/lessons_kite_quiz.json)
+
+1. Idris held the kite reel for ten minutes with the kite on the grass. Why might he still want a turn?
+2. Two children agree to count only flying time. What happens to the timer when their kite lands?
+3. Two friends disagree about whose turn counts. What can a helper ask before offering a plan?
+4. Whose agreement is discussed in the original setting of Qur’an 4:128?
+5. How do the two passages in the kite lesson fit together?
+
+### 617. [The Last Piece of the Bridge](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_bridge)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 12 · Lesson 9 · Qur’an 49:10
+
+[Answers and explanations](../quiz/lessons_bridge_quiz.json)
+
+1. One girl made a river and another made roads. Which addition lets them keep both ideas and cross the water?
+2. Why ask one pupil for the river’s width and the other for the road’s width?
+3. One child has had no turn in a group drawing. What could you ask?
+4. In Qur’an 49:10, what goes with restoring peace and the hope of receiving mercy?
+5. Two upset friends take a break at separate tables. What further step would better reflect 49:10 when they are ready?
+
+### 618. [The Note in the Side Pocket](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_pocket)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 13 · Lesson 10 · Qur’an 49:12
+
+[Answers and explanations](../quiz/lessons_pocket_quiz.json)
+
+1. A friend’s folded note is sticking out of his bag. How can you respect his privacy?
+2. “I bet that note is another list of mistakes.” What has the speaker done before seeing the note?
+3. A child really did misspell a word. Why avoid retelling it for laughs while he is away?
+4. Someone keeps hiding a pupil’s bag. Who could help stop it privately?
+5. What distinguishes a private report of repeated bullying from gossip about a classmate?
+
+### 619. [One Slice to Start](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_melon)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 14 · Lesson 11 · Qur’an 7:31
+
+[Answers and explanations](../quiz/lessons_melon_quiz.json)
+
+1. Bilal is unsure how hungry he is after a sandwich. What lets him enjoy melon without taking too much?
+2. Bilal is full after one slice. His sister is still hungry after hers. What fits the picnic lesson?
+3. Water is running into an empty sink after the picnic. Nobody needs it. What should Bilal do?
+4. Which choice is an example of isrāf at a picnic?
+5. Which two scenes illustrate different parts of Qur’an 7:31?
+
+### 620. [A Laugh in the Front Row](https://ai4betterair.github.io/nur-quiz/story.html?id=lessons_show)
+
+Islamic Lessons from the Qur’an · Part 1 · PDF p. 15 · Lesson 12 · Qur’an 49:11
+
+[Answers and explanations](../quiz/lessons_show_quiz.json)
+
+1. At a puppet show, the first laugh is about a penguin slipping. What changes when pupils copy the speaker’s voice for laughs?
+2. Nura lowers her puppet after pupils imitate her. What can a listener do to help her continue?
+3. What possibility does Qur’an 49:11 ask a group laughing at others to consider?
+4. Which new puppet joke keeps the fun in the imaginary story?
+5. A pupil says, “Everyone laughed, so copying her voice was fine.” What is missing from that reasoning?

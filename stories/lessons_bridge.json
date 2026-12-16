@@ -1,0 +1,85 @@
+{
+  "id": "lessons_bridge",
+  "title": "The Last Piece of the Bridge",
+  "subtitle": "Making room for a friend’s idea",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "lessons_bridge",
+  "status": "draft",
+  "editorialNote": "Islamic Lessons from the Qur’an · Part 1 · Lesson 9 · PDF p. 12. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "At Qur’an school the children are building a model town. Maryam has made a river. Huda has made two roads. After a row about where the roads should go, the girls sit at opposite ends of the table.",
+  "sections": [
+    {
+      "heading": "A bond between believers",
+      "certainty": "quran",
+      "label": "Qur’an 49:10 · PDF p. 12",
+      "paragraphs": [
+        "The verse describes believers as one brotherhood. That bond calls for action when people fall out. The verse asks believers to bring them together in peace and to be mindful of Allah."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A gap in the town",
+      "certainty": "editorial",
+      "label": "Original example · Including both classmates · PDF p. 12",
+      "paragraphs": [
+        "Sumayya sees that the roads stop at the water. She asks Maryam how wide the river is and Huda how wide a road should be. “Could we build a bridge?” Both girls bring their rulers. Between them, they make a bridge that fits."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Who is still outside?",
+      "certainty": "editorial",
+      "label": "Original example · A group challenge · PDF p. 12",
+      "paragraphs": [
+        "Draw a town together. Give each person a chance to add something. Now check whether everyone’s part connects to another part. Ask the quietest person what they would like to change."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can make room for someone’s idea as well as their chair.",
+    "A shared task can help friends start talking again."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "49:10",
+      "usage": "Basis for the paraphrase in “A bond between believers”.",
+      "url": "https://quran.com/49/10"
+    },
+    {
+      "id": "passage-2",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Including both classmates · PDF p. 12",
+      "usage": "Basis for the original story or activity in “A gap in the town”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "A group challenge · PDF p. 12",
+      "usage": "Basis for the original story or activity in “Who is still outside?”"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "file": "Islamic_books2/17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+      "locator": "Lesson 9 · PDF p. 12",
+      "usage": "Madressa I.J.S. (AS), Sharjah. Pages count from the cover of the 17-page PDF."
+    }
+  ]
+}

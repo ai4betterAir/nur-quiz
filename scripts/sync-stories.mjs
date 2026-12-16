@@ -133,6 +133,11 @@ const collections = [
     first: "names_first", parts: 5, bookends: false
   },
   {
+    id: "lessons", title: "Islamic Lessons from the Qur’an · Part 1", page: "lessons.html",
+    source: "17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+    first: "lessons_welcome", parts: 4, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

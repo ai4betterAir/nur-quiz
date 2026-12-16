@@ -1,0 +1,85 @@
+{
+  "id": "lessons_patch",
+  "title": "The Star on the Pocket",
+  "subtitle": "Choosing what to wear to the mosque",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "lessons_patch",
+  "status": "draft",
+  "editorialNote": "Islamic Lessons from the Qur’an · Part 1 · Lesson 5 · PDF p. 8. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "A little gold star covers the spot where Amal’s pocket once tore. Grandma stitched it there. Before leaving for the mosque, Amal notices that her cousin has a brand-new outfit. She hesitates at the door.",
+  "sections": [
+    {
+      "heading": "Getting ready for worship",
+      "certainty": "quran",
+      "label": "Qur’an 7:31 · PDF p. 8",
+      "paragraphs": [
+        "The first part of this verse asks the children of Adam to dress properly for worship. The booklet encourages children to arrive neat and tidy for prayer and Qur’an class."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What Grandma checked",
+      "certainty": "editorial",
+      "label": "Original example · Getting dressed · PDF p. 8",
+      "paragraphs": [
+        "“Is your pocket mended?” asks Grandma. Amal slips her hand inside. No hole. Her outfit is clean, suitable for prayer and easy to move in. She smooths the pocket and walks out with her cousin."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The night before",
+      "certainty": "editorial",
+      "label": "Original example · Preparing together · PDF p. 8",
+      "paragraphs": [
+        "Imagine that you have five minutes to leave for the mosque. Which part of getting ready takes longest? Choose one thing you can lay out ahead of time. A family member might help you check your choice."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can prepare suitable clothes for worship.",
+    "An outfit can be old, mended and well cared for."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "7:31",
+      "usage": "Basis for the paraphrase in “Getting ready for worship”.",
+      "url": "https://quran.com/7/31"
+    },
+    {
+      "id": "passage-2",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Getting dressed · PDF p. 8",
+      "usage": "Basis for the original story or activity in “What Grandma checked”."
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Preparing together · PDF p. 8",
+      "usage": "Basis for the original story or activity in “The night before”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "file": "Islamic_books2/17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+      "locator": "Lesson 5 · PDF p. 8",
+      "usage": "Madressa I.J.S. (AS), Sharjah. Pages count from the cover of the 17-page PDF."
+    }
+  ]
+}

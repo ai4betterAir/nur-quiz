@@ -1,0 +1,85 @@
+{
+  "id": "lessons_show",
+  "title": "A Laugh in the Front Row",
+  "subtitle": "Who is the joke about?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "lessons_show",
+  "status": "draft",
+  "editorialNote": "Islamic Lessons from the Qur’an · Part 1 · Lesson 12 · PDF p. 15. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "At the class puppet show, a paper penguin slips on a pretend banana skin. Everyone laughs, including Nura, who made the penguin. Then someone in the front row starts copying the way Nura says a word. A few children laugh again.",
+  "sections": [
+    {
+      "heading": "Two different laughs",
+      "certainty": "editorial",
+      "label": "Original example · A class performance · PDF p. 15",
+      "paragraphs": [
+        "Nura lowers the puppet and stops speaking. Sami had laughed at the penguin. Now he turns to the front row. “Let’s hear the rest of her story.” He waits quietly until Nura lifts the penguin again."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What we cannot tell from a mistake",
+      "certainty": "quran",
+      "label": "Qur’an 49:11 · PDF p. 15",
+      "paragraphs": [
+        "The verse warns groups against making fun of others. Those being laughed at may be better than the people laughing. Hearing someone stumble over a word tells us very little about the person."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Change the joke",
+      "certainty": "editorial",
+      "label": "Original example · A family performance · PDF p. 15",
+      "paragraphs": [
+        "Make up a funny ending for the penguin. Perhaps it tries to peel a yellow sock for lunch. Ask who the joke is about. If you copied a classmate’s voice to make people laugh, stop and apologise without asking them to perform it again."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can laugh with a storyteller without turning the storyteller into the joke.",
+    "I can give a speaker time to finish."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "A class performance · PDF p. 15",
+      "usage": "Basis for the original story or activity in “Two different laughs”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "49:11",
+      "usage": "Basis for the paraphrase in “What we cannot tell from a mistake”.",
+      "url": "https://quran.com/49/11"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "A family performance · PDF p. 15",
+      "usage": "Basis for the original story or activity in “Change the joke”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "file": "Islamic_books2/17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+      "locator": "Lesson 12 · PDF p. 15",
+      "usage": "Madressa I.J.S. (AS), Sharjah. Pages count from the cover of the 17-page PDF."
+    }
+  ]
+}

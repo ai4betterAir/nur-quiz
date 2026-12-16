@@ -144,14 +144,15 @@
 @media (max-width: 1500px) { .guide-feature { margin-inline: 25px; } }
 @media (max-width: 930px) { .guide-feature { margin: 12px; padding: 14px; } }
 
-/* Keep the two newest books together above the earlier collections. */
+/* Keep the three newest books together above the earlier collections. */
 .reading-shelf .book-feature[href="duha.html"] { background: linear-gradient(110deg, #513020, #854421); }
 .reading-shelf .book-feature[href="names.html"] { background: linear-gradient(110deg, #283051, #505286); }
-@media (min-width: 1040px) and (max-width: 1319px) {
-  .reading-shelf .book-feature:nth-child(-n+2) { grid-column: span 6; }
+.reading-shelf .book-feature[href="lessons.html"] { background: linear-gradient(110deg, #06433f, #136957); }
+@media (min-width: 761px) and (max-width: 1039px) {
+  .reading-shelf .book-feature:first-child { grid-column: 1 / -1; }
 }
 @media (min-width: 1320px) {
-  .reading-shelf { grid-template-columns: repeat(10, minmax(0, 1fr)); }
-  .reading-shelf .book-feature { grid-column: span 2; }
-  .reading-shelf .book-feature:nth-child(-n+2) { grid-column: span 5; }
+  .reading-shelf { grid-template-columns: repeat(15, minmax(0, 1fr)); }
+  .reading-shelf .book-feature { grid-column: span 3; }
+  .reading-shelf .book-feature:nth-child(-n+3) { grid-column: span 5; }
 }

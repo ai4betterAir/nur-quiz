@@ -1,0 +1,85 @@
+{
+  "id": "lessons_bread",
+  "title": "Before the First Bite",
+  "subtitle": "Finding blessings behind a slice of bread",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "lessons_bread",
+  "status": "draft",
+  "editorialNote": "Islamic Lessons from the Qur’an · Part 1 · Lesson 7 · PDF p. 10. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "At breakfast, Lina picks up a slice of warm bread. “How many gifts from Allah can you find on this plate?” asks Mum. Lina looks puzzled. There is only one slice.",
+  "sections": [
+    {
+      "heading": "Follow the flour",
+      "certainty": "editorial",
+      "label": "Original example · Counting blessings · PDF p. 10",
+      "paragraphs": [
+        "Lina thinks about the baker who made the loaf. The flour came from grain. The grain grew with water and sunlight. She holds up three fingers, then remembers the hands that carried the bread home and holds up a fourth."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Thanks and increase",
+      "certainty": "quran",
+      "label": "Qur’an 14:7 · PDF p. 10",
+      "paragraphs": [
+        "Allah promises an increase to those who are grateful. The verse leaves the particular gift and its timing open. Lina can thank Allah for her breakfast without choosing what she must receive next."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Pass the plate",
+      "certainty": "editorial",
+      "label": "Original example · A family gratitude game · PDF p. 10",
+      "paragraphs": [
+        "Choose one food. Each person names a different blessing that helped bring it to the table. If someone says “an apple”, the next person might think of the blossom on the tree or the person who picked it. Finish by thanking Allah together."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "One ordinary meal can remind me of many blessings.",
+    "I can give thanks without making a bargain."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Counting blessings · PDF p. 10",
+      "usage": "Basis for the original story or activity in “Follow the flour”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "14:7",
+      "usage": "Basis for the paraphrase in “Thanks and increase”.",
+      "url": "https://quran.com/14/7"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "A family gratitude game · PDF p. 10",
+      "usage": "Basis for the original story or activity in “Pass the plate”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "file": "Islamic_books2/17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+      "locator": "Lesson 7 · PDF p. 10",
+      "usage": "Madressa I.J.S. (AS), Sharjah. Pages count from the cover of the 17-page PDF."
+    }
+  ]
+}

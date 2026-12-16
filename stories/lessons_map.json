@@ -1,0 +1,85 @@
+{
+  "id": "lessons_map",
+  "title": "The Map on the Fridge",
+  "subtitle": "How a second answer can sound",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "lessons_map",
+  "status": "draft",
+  "editorialNote": "Islamic Lessons from the Qur’an · Part 1 · Lesson 2 · PDF p. 5. The story is an original example. Verse meanings are paraphrased. Independent scholarly review is pending.",
+  "summary": "“Which bus do I take?” Dad asks. Mariam points to the blue line on the map. The kettle whistles just as she says the number. A moment later Dad asks the same question.",
+  "sections": [
+    {
+      "heading": "The second answer",
+      "certainty": "editorial",
+      "label": "Original example · Helping a parent · PDF p. 5",
+      "paragraphs": [
+        "“I already told…” Mariam stops. Dad is leaning closer to the tiny print. “Bus six, Dad. Would you like me to write it bigger?” He nods. She writes a big blue 6 and sticks it on the fridge."
+      ],
+      "sourceIds": [
+        "passage-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A sound as small as a sigh",
+      "certainty": "quran",
+      "label": "Qur’an 17:23 · PDF p. 5",
+      "paragraphs": [
+        "After the command to worship Allah alone, this verse teaches care for parents. It gives special attention to parents in old age. Even a small sound of annoyance can hurt. We are told to speak to them with respect."
+      ],
+      "sourceIds": [
+        "passage-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try two voices",
+      "certainty": "editorial",
+      "label": "Original example · Speaking practice · PDF p. 5",
+      "paragraphs": [
+        "Say “It’s right here” twice. First imagine that you are in a hurry. Then imagine that someone is having trouble seeing the map. Ask a listener what changed, even though the words stayed the same."
+      ],
+      "sourceIds": [
+        "passage-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can give the same answer again in a gentle voice.",
+    "I can ask what would make a task easier."
+  ],
+  "sources": [
+    {
+      "id": "passage-1",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Helping a parent · PDF p. 5",
+      "usage": "Basis for the original story or activity in “The second answer”."
+    },
+    {
+      "id": "passage-2",
+      "kind": "primary",
+      "title": "The Qur’an",
+      "locator": "17:23",
+      "usage": "Basis for the paraphrase in “A sound as small as a sigh”.",
+      "url": "https://quran.com/17/23"
+    },
+    {
+      "id": "passage-3",
+      "kind": "commentary",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "locator": "Speaking practice · PDF p. 5",
+      "usage": "Basis for the original story or activity in “Try two voices”."
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Islamic Lessons from the Qur’an · Part 1",
+      "file": "Islamic_books2/17180644-Islamic-Lessons-From-the-Qur-an-Part-1.pdf",
+      "locator": "Lesson 2 · PDF p. 5",
+      "usage": "Madressa I.J.S. (AS), Sharjah. Pages count from the cover of the 17-page PDF."
+    }
+  ]
+}
