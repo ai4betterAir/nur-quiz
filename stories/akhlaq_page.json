@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_page",
+  "title": "The Folded Page",
+  "subtitle": "What should you do when a page is unfinished?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_page",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 26 · PDF pp. 88–90. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Omar folds the bottom of his worksheet under the top half. Now all the boxes anyone can see have an answer. His partner leans over. “Did you finish the last one?” Omar looks at the fold.",
+  "sections": [
+    {
+      "heading": "A hidden layer",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 26 · PDF pp. 88–90",
+      "paragraphs": [
+        "Their teacher had told them about a seller whose heap of food was wet inside. The Prophet ﷺ asked why the wet part had not been placed on top where people could see it. The report warns against deception."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A better question",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 26 · PDF pp. 88–90",
+      "paragraphs": [
+        "Omar unfolds the page. “I did the first part but I’m stuck here. Could you show me how to start?” His partner explains using a different example. Omar finishes his own work."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Practise asking for a hint that leaves the thinking to you."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Showing where I am stuck lets others help me honestly."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "102",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:102"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 26 · PDF pp. 88–90",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_hands",
+  "title": "What the Comb Missed",
+  "subtitle": "Can one tool do every job?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_hands",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 3 · PDF pp. 17–19. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Samir is ready for class. His hair lies perfectly flat. Then he notices blue chalk on his fingers and a splash of paint on his sleeve. “My comb missed a few spots,” he jokes.",
+  "sections": [
+    {
+      "heading": "Three different jobs",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 3 · PDF pp. 17–19",
+      "paragraphs": [
+        "Samir washes his hands and takes the stained shirt to the laundry. His sister holds up a nail clipper. “And what is this for?” Samir looks at his long nails and laughs."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A bigger purpose",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 3 · PDF pp. 17–19",
+      "paragraphs": [
+        "Their teacher reads from Sūrah At-Tawbah. In a passage about a mosque founded on righteousness, Allah praises those who purify themselves. The class makes a chart of the different ways they care for themselves."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Draw a comb, a nail clipper and a bar of soap. Match each one to a job."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Personal care involves more than one task."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "9:108",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/9/108"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 3 · PDF pp. 17–19",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

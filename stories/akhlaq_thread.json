@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_thread",
+  "title": "A Bead on the String",
+  "subtitle": "What can a bead help you remember?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_thread",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 10 · PDF pp. 38–40. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "While waiting for the bus, Sara sees Gran moving a bead along a string. “Are you making a necklace?” Gran opens her hand. “This helps me keep count while I remember Allah.”",
+  "sections": [
+    {
+      "heading": "Words on the pavement",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 10 · PDF pp. 38–40",
+      "paragraphs": [
+        "Gran calls remembering Allah dhikr. She says Subḥānallāh to glorify Allah and Alḥamdulillāh to praise Him. Sara says the words quietly beside her. There is only one string between them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A promise to remember",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 10 · PDF pp. 38–40",
+      "paragraphs": [
+        "Gran explains that in Qur’an 2:152 Allah tells people to remember Him and says He will remember them. The same verse calls for gratitude. The bus arrives and Sara thanks Allah for the time she has had with Gran."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Choose a quiet moment in your day that could remind you to make dhikr."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A counting aid can be useful. The act of dhikr is remembering Allah."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:152",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/152"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 10 · PDF pp. 38–40",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

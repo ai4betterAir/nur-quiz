@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_letter",
+  "title": "A Letter with a Smudge",
+  "subtitle": "What belongs in a real apology?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_letter",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 17 · PDF pp. 60–62. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Nadia laughs at a smudge across Iman’s painting. Then she realises her own wet sleeve made the mark. Iman squeezes her brush. She is angry and wants some time alone.",
+  "sections": [
+    {
+      "heading": "Two different choices",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 17 · PDF pp. 60–62",
+      "paragraphs": [
+        "Their teacher reads from Qur’an 3:134 about people who control anger and pardon others. Iman puts the brush down before she says something hurtful. She can decide when she feels ready to talk."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An honest note",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 17 · PDF pp. 60–62",
+      "paragraphs": [
+        "Nadia crosses out “Sorry you got upset.” She writes, “My sleeve smudged your sky. I laughed and that hurt you. I’m sorry. Can I help you mix the blue again?” Iman asks her to bring the paint after lunch."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Write an imaginary apology that names the action and offers a way to repair it."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can control my response, own a mistake and give someone time to forgive."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:134",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/3/134"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 17 · PDF pp. 60–62",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

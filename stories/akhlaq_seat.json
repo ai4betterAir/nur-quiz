@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_seat",
+  "title": "A Place at the Puzzle",
+  "subtitle": "How can you offer a place without taking over?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_seat",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 15 · PDF pp. 54–56. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Farah has almost finished a puzzle. A boy beside the shelf keeps looking at the empty space in the middle. Farah smiles and slides a chair out a little.",
+  "sections": [
+    {
+      "heading": "A choice of pieces",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 15 · PDF pp. 54–56",
+      "paragraphs": [
+        "“Would you like to help with the bridge or watch for a bit?” she asks. He chooses to watch. Farah keeps working. After a minute a hand appears beside her with a small blue piece."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The smallest welcome",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 15 · PDF pp. 54–56",
+      "paragraphs": [
+        "The Prophet ﷺ told Abū Dharr to value even a good deed as small as meeting someone with a cheerful face. Farah thought the puzzle was what brought the boy over. He tells her it was the smile."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Practise an invitation that makes it easy for someone to say yes or no."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A small welcome can matter even before anyone joins in."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2626",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:2626"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 15 · PDF pp. 54–56",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "question": "Which job does Maryam actually ask Adam to do?",
+    "options": [
+      "Redesign the bus",
+      "Hold the bus still",
+      "Make the road longer",
+      "Attach the wheel himself"
+    ],
+    "answer": "Hold the bus still",
+    "explanation": "Maryam wants to do the repair and needs help keeping the bus steady.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_wheel",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "In Bukhārī 2442, what is linked to taking care of a fellow Muslim’s need?",
+    "options": [
+      "The other person owing a gift",
+      "Everyone learning the helper’s name",
+      "A promise of a public prize",
+      "Allah taking care of the helper’s need"
+    ],
+    "answer": "Allah taking care of the helper’s need",
+    "explanation": "The teaching links helping another person with Allah’s help for the one who serves.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_wheel",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which message thanks Zara for her particular contribution?",
+    "options": [
+      "“Thank you for finding the missing wheel.”",
+      "“Thank you for choosing the glue.”",
+      "“Thank you for holding the bus still.”",
+      "“Thank you for painting the road.”"
+    ],
+    "answer": "“Thank you for finding the missing wheel.”",
+    "explanation": "Adam held the model. Zara found the missing part. Naming each contribution helps both feel seen.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_wheel",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

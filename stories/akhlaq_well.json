@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_well",
+  "title": "A Well and a Water Jug",
+  "subtitle": "What happens when everyone thinks someone else will do it?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_well",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 29 · PDF pp. 97–100. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the end of football practice, the team gathers around an empty water jug. Each player thought someone else had agreed to fill it. Amal opens the team notebook. The space beside “Water” is blank.",
+  "sections": [
+    {
+      "heading": "An example from Madinah",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 29 · PDF pp. 97–100",
+      "paragraphs": [
+        "Their coach recalls the well of Rūmah. In a report in Ṣaḥīḥ al-Bukhārī, ʿUthmān reminds the Companions of his role in providing the well. They confirm what he says. The class has been learning about taking responsibility for a shared need."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A name beside the job",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 29 · PDF pp. 97–100",
+      "paragraphs": [
+        "Amal offers to check the jug before the next practice. The team sets up a rota and names a backup for each day. On Friday she is away, but the backup sees the note and fills the jug in time."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Choose a shared job. Decide who will do it, when it needs doing and how to arrange a backup."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Responsibility includes making sure an agreed task is carried out."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2778",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:2778"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 29 · PDF pp. 97–100",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

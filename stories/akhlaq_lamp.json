@@ -1,0 +1,77 @@
+{
+  "id": "akhlaq_lamp",
+  "title": "The Lamp and the Lunchbox",
+  "subtitle": "Why does a lamp appear in a lesson on sharing?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_lamp",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 20 · PDF pp. 69–71. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "In the library, Yusuf finds a drawing of a lamp beside a story about a hungry guest. He expected a plate. He reads on to find out where the light went.",
+  "sections": [
+    {
+      "heading": "An evening guest",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 20 · PDF pp. 69–71",
+      "paragraphs": [
+        "The Prophet ﷺ asked who could host a man in need. A man from the Ansar took him home. The family had very little. The lamp was put out, and the hosts acted as though they too were eating while the guest ate."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A choice at lunch",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 20 · PDF pp. 69–71",
+      "paragraphs": [
+        "Qur’an 59:9 praises giving others preference even when one has needs of one’s own. Yusuf has two pieces of his favourite flatbread. He offers one to his friend and keeps the other for himself. His friend chooses the piece with extra sesame."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Think of something you can share fairly, such as a favourite toy or a turn in a game."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Generosity can mean choosing to give someone else a share of something I value."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3798",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:3798"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "59:9",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/59/9"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 20 · PDF pp. 69–71",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

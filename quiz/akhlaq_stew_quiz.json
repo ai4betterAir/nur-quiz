@@ -1,0 +1,59 @@
+[
+  {
+    "question": "Which note on the family menu records a preference without judging the cook?",
+    "options": [
+      "“Nobody could enjoy this stew.”",
+      "“Karim would enjoy lentils with bread.”",
+      "“The cook needs a new recipe.”",
+      "“Auntie never gets the herbs right.”"
+    ],
+    "answer": "“Karim would enjoy lentils with bread.”",
+    "explanation": "Karim can name a dish he enjoys without turning a personal preference into a criticism.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_stew",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which reply lets a host know you are declining a second serving politely?",
+    "options": [
+      "“Nobody wants any more of that.”",
+      "“You should have made something else.”",
+      "“Last week’s was better.”",
+      "“No thank you, I’ve had enough.”"
+    ],
+    "answer": "“No thank you, I’ve had enough.”",
+    "explanation": "The first reply gives the host an answer without criticising the dish.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_stew",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Karim write down his cousin’s choice as well as his own?",
+    "options": [
+      "Auntie has promised to cook two meals",
+      "The menu must have exactly two lines",
+      "Both people can have different favourites",
+      "Both people ordered the same dish"
+    ],
+    "answer": "Both people can have different favourites",
+    "explanation": "Karim’s dislike of the herbs tells him nothing about what his cousin enjoys.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_stew",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

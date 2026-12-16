@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_shade",
+  "title": "Three Leaves at Supper",
+  "subtitle": "How many ways can you say thank you?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_shade",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 2 · PDF pp. 12–16. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At supper, Hana puts three paper leaves on the table. Each one carries the same drawing of the tree outside. “I thought we were naming three different gifts,” says her brother.",
+  "sections": [
+    {
+      "heading": "One tree, three leaves",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 2 · PDF pp. 12–16",
+      "paragraphs": [
+        "“One gift, three ways to be thankful,” Hana replies. On the first leaf she writes that the shade comes from Allah. On the next she writes Alḥamdulillāh. On the last she draws herself making space in the shade for a younger child."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Room for more",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 2 · PDF pp. 12–16",
+      "paragraphs": [
+        "Dad reads Sūrah Ibrāhīm. In verse 7, Allah promises an increase to those who are grateful. Hana wonders what else she has walked past every day without noticing."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Choose one gift and name a thought, some words and an action that show gratitude."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Gratitude can shape what I believe, say and do."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "14:7",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/14/7"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 2 · PDF pp. 12–16",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

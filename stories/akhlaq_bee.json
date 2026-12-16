@@ -1,0 +1,77 @@
+{
+  "id": "akhlaq_bee",
+  "title": "The Little Door in the Tree",
+  "subtitle": "What makes a hollow tree a home?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_bee",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 11 · PDF pp. 41–43. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "On a garden walk, Amira sketches a dark opening in a tree. A bee slips through it. A minute later another follows. From the path she watches the tiny arrivals and departures.",
+  "sections": [
+    {
+      "heading": "Three places to look",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 11 · PDF pp. 41–43",
+      "paragraphs": [
+        "In Sūrah An-Naḥl, Allah describes guiding bees to make homes in mountains, in trees and in structures people make. Amira finds a picture of a wooden hive. Her sketch and the photograph belong on the same page."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two colours of honey",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 11 · PDF pp. 41–43",
+      "paragraphs": [
+        "At breakfast, Dad brings out two jars of honey. One is pale gold and the other is almost brown. The next verse mentions liquid of different colours from bees and invites people to reflect. Amira adds two patches of colour to her notebook."
+      ],
+      "sourceIds": [
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Draw something in nature that makes you wonder and write one question about it."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Observing small details can help me reflect on Allah’s creation."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:68",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/16/68"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:69",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/16/69"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 11 · PDF pp. 41–43",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

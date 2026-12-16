@@ -1,0 +1,59 @@
+[
+  {
+    "question": "Which part of Noor’s plan is best left unsaid at assembly?",
+    "options": [
+      "A joke about the spelling mistake",
+      "A welcome for the audience",
+      "The title of the reading",
+      "The reader’s chosen name"
+    ],
+    "answer": "A joke about the spelling mistake",
+    "explanation": "The joke risks embarrassing the reader without helping the audience.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_voice",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Noor speak privately before the introduction?",
+    "options": [
+      "To learn how to pronounce the reader’s name",
+      "To find a funnier mistake",
+      "To ask the reader to leave",
+      "To change the order without asking"
+    ],
+    "answer": "To learn how to pronounce the reader’s name",
+    "explanation": "A quiet question gives the reader a say in how she is introduced.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_voice",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair best illustrates the teaching about speech in Bukhārī 6018?",
+    "options": [
+      "Repeat the joke and apologise later",
+      "Announce the mistake before checking it",
+      "Leave out the joke and give a helpful introduction",
+      "Say nothing even when the reader needs help"
+    ],
+    "answer": "Leave out the joke and give a helpful introduction",
+    "explanation": "The teaching offers a choice between good speech and silence. Noor uses each at the right moment.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_voice",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

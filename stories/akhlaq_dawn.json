@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_dawn",
+  "title": "A Twig by the Basin",
+  "subtitle": "What belongs beside a toothbrush?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_dawn",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 1 · PDF pp. 9–11. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Yusuf is staying with Grandpa. Before dawn he finds a little stick standing in a cup by the basin. The end looks like a tiny brush. “Did you forget to put that in the garden?” he asks.",
+  "sections": [
+    {
+      "heading": "A brush from a tree",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 1 · PDF pp. 9–11",
+      "paragraphs": [
+        "Grandpa smiles. It is a siwāk, a stick used to clean the teeth. Ḥudhayfah described the Prophet ﷺ cleaning his mouth with a siwāk when he got up at night."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Ready for Fajr",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 1 · PDF pp. 9–11",
+      "paragraphs": [
+        "Yusuf cleans his teeth, makes wuḍūʾ and gets ready for the dawn prayer. Later he draws the twig beside a toothbrush on his morning chart. He leaves a separate space for folding his blanket."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Sketch two tools that do the same job in your morning routine."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A siwāk is used for cleaning the mouth."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "245",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:245"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 1 · PDF pp. 9–11",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

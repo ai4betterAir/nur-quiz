@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_map",
+  "title": "A Gold Star on the Map",
+  "subtitle": "Why does one building have a gold star?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_map",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 9 · PDF pp. 35–37. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Bilal draws a map of his neighbourhood. The library gets a book. The bakery gets a loaf. Beside the masjid he draws a gold star. His sister asks whether that means it is the tallest building.",
+  "sections": [
+    {
+      "heading": "The place he loves",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 9 · PDF pp. 35–37",
+      "paragraphs": [
+        "Bilal explains that the Prophet ﷺ described mosques as the places on earth dearest to Allah. The star marks why this place matters to him. The flats on the corner are much taller."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What happens inside",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 9 · PDF pp. 35–37",
+      "paragraphs": [
+        "Bilal adds a little row of prayer mats and an open Qur’an to the map. He remembers sitting with Grandpa after prayer, listening to a teacher explain a verse. His sister adds a bench for the lesson."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Draw two symbols that show what people gather to do in a masjid."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A masjid is a place for worship and learning."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "671",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:671"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 9 · PDF pp. 35–37",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

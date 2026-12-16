@@ -156,6 +156,11 @@ const collections = [
     first: "duas_kite", parts: 2, bookends: false
   },
   {
+    id: "akhlaq", title: "Akhlaq Activity Book", page: "akhlaq.html",
+    source: "712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+    first: "akhlaq_dawn", parts: 6, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

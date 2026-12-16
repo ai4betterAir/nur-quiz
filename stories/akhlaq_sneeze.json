@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_sneeze",
+  "title": "The Third Speech Bubble",
+  "subtitle": "Who speaks twice in a three-part exchange?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_sneeze",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 21 · PDF pp. 72–75. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Two friends are making a comic strip. Zaki draws himself sneezing into a tissue and saying Alḥamdulillāh. Amal writes Yarḥamukallāh in the next bubble. They have one empty bubble left.",
+  "sections": [
+    {
+      "heading": "Back to the first speaker",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 21 · PDF pp. 72–75",
+      "paragraphs": [
+        "Amal’s reply asks Allah to show Zaki mercy. In the teaching reported by Abū Hurayrah, the person who sneezed now responds to the kind wish. Zaki draws the tail of the last bubble pointing back to himself."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two wishes in one reply",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 21 · PDF pp. 72–75",
+      "paragraphs": [
+        "He writes Yahdīkumullāhu wa yuṣliḥu bālakum. He is asking Allah to guide those who replied and to put their affairs in good order. Amal underlines each wish in a different colour."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Draw three speech bubbles and point each one towards the person whose turn it is."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The person who sneezes makes the final reply after hearing the prayer for mercy."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6224",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6224"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 21 · PDF pp. 72–75",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

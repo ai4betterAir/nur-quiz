@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_circle",
+  "title": "The Growing Circle",
+  "subtitle": "Can a greeting change a game?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_circle",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 13 · PDF pp. 47–49. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At lunchtime, three children practise skipping. A new pupil stands near the fence with a rope in her hand. Lina thinks she has seen her before but cannot remember her name.",
+  "sections": [
+    {
+      "heading": "Start with peace",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 13 · PDF pp. 47–49",
+      "paragraphs": [
+        "Lina walks over and offers salām. The girl returns the greeting. “I’m Huda,” she adds. The two girls swap ideas for turning the rope without tangling it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A new voice",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 13 · PDF pp. 47–49",
+      "paragraphs": [
+        "The Prophet ﷺ taught that spreading greetings of peace helps people grow in love for one another. Next day Lina hears Huda greet a younger pupil first. Soon the younger child is turning the rope."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Practise greeting someone new in a group you already know."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Offering salām can help people feel connected."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "54a",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:54a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 13 · PDF pp. 47–49",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}

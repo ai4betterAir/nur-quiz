@@ -1,0 +1,69 @@
+{
+  "id": "akhlaq_row",
+  "title": "The Long Way Round",
+  "subtitle": "Can the shortest route be the wrong one?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "akhlaq_row",
+  "status": "draft",
+  "editorialNote": "Akhlaq Activity Book · Lesson 8 · PDF pp. 32–34. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the masjid, Noor spots her bag beside a pillar. A man praying alone stands between her and the bag. The quickest path would take her straight across the space where he will bow and prostrate.",
+  "sections": [
+    {
+      "heading": "A different route",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 8 · PDF pp. 32–34",
+      "paragraphs": [
+        "Noor pauses. She spots an open aisle behind him and walks quietly around. Her younger cousin follows, taking care that his noisy zip does not rattle."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A space for prayer",
+      "certainty": "editorial",
+      "label": "Story and teaching · Lesson 8 · PDF pp. 32–34",
+      "paragraphs": [
+        "Their aunt tells them about the Prophet’s warning against passing directly in front of someone at prayer. If the aisle had been blocked, they could have waited. Noor leaves her bag on a shelf near the exit next time."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try it yourself",
+      "certainty": "editorial",
+      "label": "Optional activity",
+      "paragraphs": [
+        "Draw a route from a doorway to a shelf that leaves a worshipper’s prayer space clear."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can wait or choose a path that respects someone’s prayer."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "510",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:510"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Akhlaq Activity Book",
+      "file": "Islamic_books2/712998725-Akhlaq-Activity-Book-by-Quranic-Tarbiyah.pdf",
+      "locator": "Lesson 8 · PDF pp. 32–34",
+      "usage": "Quranic Tarbiyah, first edition. Basis for the everyday situation and practice activity."
+    }
+  ]
+}
