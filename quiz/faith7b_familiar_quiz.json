@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which words in Kareem’s notes needed correction?",
+    "options": [
+      "A gathered audience",
+      "A painful loss",
+      "A new revelation",
+      "A familiar verse"
+    ],
+    "answer": "A new revelation",
+    "explanation": "The report describes the impact of recitation, not a new revelation.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_familiar",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who recited 3:144 to the gathering in this account?",
+    "options": [
+      "Zayd ibn Thābit",
+      "Khālid ibn al-Walīd",
+      "Abū Bakr",
+      "Kareem"
+    ],
+    "answer": "Abū Bakr",
+    "explanation": "Abū Bakr used the verse to address the gathering.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_familiar",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What reminder from 3:144 was especially relevant?",
+    "options": [
+      "Earlier messengers had passed away",
+      "The believers should set out on a journey",
+      "A new place of worship was ready",
+      "A harvest should be divided"
+    ],
+    "answer": "Earlier messengers had passed away",
+    "explanation": "The verse places the Prophet’s mortality in the context of earlier messengers.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_familiar",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What is the effect of the phrase “as though” in the account?",
+    "options": [
+      "It compares their reaction to hearing something for the first time",
+      "It dates the revelation precisely",
+      "It proves the listeners had never heard any Qur’an",
+      "It names the first person to memorise the verse"
+    ],
+    "answer": "It compares their reaction to hearing something for the first time",
+    "explanation": "A comparison about experience cannot establish a date of revelation.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_familiar",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

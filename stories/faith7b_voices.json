@@ -1,0 +1,89 @@
+{
+  "id": "faith7b_voices",
+  "title": "Who Is Speaking in the Courtyard?",
+  "subtitle": "Ṣāliḥ and the voices of Thamūd",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith7b_voices",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · A4 · lesson 2 · Ṣāliḥ and the voices of Thamūd · PDF pp. 72–115. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "In a staged reading, the entire class speaks the same lines for the people of Thamūd. Amina stops the rehearsal. If everyone says exactly the same thing, why does one group ask another what it believes?",
+  "sections": [
+    {
+      "heading": "Separate the speakers",
+      "certainty": "editorial",
+      "label": "A4 · lesson 2 · Ṣāliḥ and the voices of Thamūd · PDF pp. 72–115",
+      "paragraphs": [
+        "In 7:75, proud leaders question believers among those treated as weak. The believers affirm the message brought by Ṣāliḥ. The leaders then reject what the believers have accepted."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the chorus concealed",
+      "certainty": "editorial",
+      "label": "A4 · lesson 2 · Ṣāliḥ and the voices of Thamūd · PDF pp. 72–115",
+      "paragraphs": [
+        "Amina gives the exchange to two groups and asks a narrator to read the next event. The listeners can now hear the contrast before the account turns to the attack on the she-camel. A single chorus had hidden the believers within the community."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which words in a dialogue help you identify a change of speaker?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A community can contain sharply different responses to the same message."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:75",
+      "usage": "Related teaching or report for Ṣāliḥ and the voices of Thamūd. The classroom setting is fictional.",
+      "url": "https://quran.com/7/75"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:76",
+      "usage": "Related teaching or report for Ṣāliḥ and the voices of Thamūd. The classroom setting is fictional.",
+      "url": "https://quran.com/7/76"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:77",
+      "usage": "Related teaching or report for Ṣāliḥ and the voices of Thamūd. The classroom setting is fictional.",
+      "url": "https://quran.com/7/77"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "A4 · lesson 2 · Ṣāliḥ and the voices of Thamūd · PDF pp. 72–115",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

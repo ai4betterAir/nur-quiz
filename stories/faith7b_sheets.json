@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_sheets",
+  "title": "The Sheets That Came Back",
+  "subtitle": "Ḥafṣah and the written collection",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith7b_sheets",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · C2 · lesson 1 · Ḥafṣah and the written collection · PDF pp. 228–255. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "At a manuscript exhibition, Nabil’s role is to follow one set of sheets. He walks as far as the copying table, then realises his route needs another arrow.",
+  "sections": [
+    {
+      "heading": "On loan",
+      "certainty": "editorial",
+      "label": "C2 · lesson 1 · Ḥafṣah and the written collection · PDF pp. 228–255",
+      "paragraphs": [
+        "Ḥafṣah held sheets containing the Qur’an. ʿUthmān asked her to send them so that a team could prepare copies. He promised to return the sheets."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two journeys",
+      "certainty": "editorial",
+      "label": "C2 · lesson 1 · Ḥafṣah and the written collection · PDF pp. 228–255",
+      "paragraphs": [
+        "The sheets went back to Ḥafṣah. Copies went to different regions. Nabil uses a solid arrow for the borrowed sheets and dotted arrows for the copies. One arrow can now go home while the others travel on."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why might a library keep a record of a loan even after making a copy?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Following the original sheets separately from the copies clarifies Ḥafṣah’s role."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4987",
+      "usage": "Related teaching or report for Ḥafṣah and the written collection. The classroom setting is fictional.",
+      "url": "https://sunnah.com/bukhari:4987"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "C2 · lesson 1 · Ḥafṣah and the written collection · PDF pp. 228–255",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

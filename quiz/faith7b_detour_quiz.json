@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What interrupted the parcel delivery?",
+    "options": [
+      "The parcels were empty",
+      "The recipients cancelled",
+      "The team lost the addresses",
+      "The van would not start"
+    ],
+    "answer": "The van would not start",
+    "explanation": "The team had supplies but needed another way to travel.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_detour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How did the team use consultation?",
+    "options": [
+      "They waited for the deadline to pass",
+      "They ignored the drivers",
+      "They checked available help and agreed to split the route",
+      "They let one rumour decide the plan"
+    ],
+    "answer": "They checked available help and agreed to split the route",
+    "explanation": "The people involved supplied information before the decision.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_detour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the group do for the people waiting?",
+    "options": [
+      "Called ahead about the delay",
+      "Changed the addresses",
+      "Asked them to collect everything",
+      "Kept the revised plan secret"
+    ],
+    "answer": "Called ahead about the delay",
+    "explanation": "Calling ahead helped the recipients plan around the delay.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_detour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which statement stays within what Aisha knows?",
+    "options": [
+      "Two drivers helped us finish the route.",
+      "I know the exact hidden purpose of the delay.",
+      "Every future breakdown will end this way.",
+      "The original road must have been blocked."
+    ],
+    "answer": "Two drivers helped us finish the route.",
+    "explanation": "She witnessed the help but cannot claim knowledge of the unseen.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_detour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

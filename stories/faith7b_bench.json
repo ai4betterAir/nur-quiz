@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_bench",
+  "title": "Three Notes About a Small Bench",
+  "subtitle": "Knowledge",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7b_bench",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · F14 · lesson 14 · Knowledge · PDF pp. 501–505. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A visiting teacher notices a younger child hovering at the library door. She moves a pile of books off a low bench, sits nearby and asks what he likes to read. Soon they are comparing books about trains.",
+  "sections": [
+    {
+      "heading": "Three observers",
+      "certainty": "editorial",
+      "label": "F14 · lesson 14 · Knowledge · PDF pp. 501–505",
+      "paragraphs": [
+        "One pupil notices that the teacher made a seat available. Another notices that she asked about his interests. A third points out that she waited for his answer."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An experiment at lunch",
+      "certainty": "editorial",
+      "label": "F14 · lesson 14 · Knowledge · PDF pp. 501–505",
+      "paragraphs": [
+        "The pupils try the same approach with the next visitor. This child wants to read quietly alone. They offer a seat and leave a book within reach. Their little study has taught them to listen twice."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How can two observers notice different useful details in the same minute?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A small event can teach several lessons when learners observe closely and keep asking questions."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:114",
+      "usage": "Related principle for this original fictional story about knowledge.",
+      "url": "https://quran.com/20/114"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "F14 · lesson 14 · Knowledge · PDF pp. 501–505",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

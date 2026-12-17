@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_practice",
+  "title": "One Line at a Time",
+  "subtitle": "Worship and gentle teaching",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith7b_practice",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · F5 · lesson 5 · Worship and gentle teaching · PDF pp. 475–477. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A new pupil is practising a short supplication after class. Every time he hesitates, three helpers call out different corrections. By the fourth attempt his book is closed.",
+  "sections": [
+    {
+      "heading": "Less noise",
+      "certainty": "editorial",
+      "label": "F5 · lesson 5 · Worship and gentle teaching · PDF pp. 475–477",
+      "paragraphs": [
+        "Amal asks if he would like to try one line together. She checks the words with their teacher, reads slowly and waits. This time he reaches the end of the line."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another try",
+      "certainty": "editorial",
+      "label": "F5 · lesson 5 · Worship and gentle teaching · PDF pp. 475–477",
+      "paragraphs": [
+        "He asks for a second turn. Amal saves the remaining lines for tomorrow. She has kept the wording accurate and made it easier for him to carry on."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could you say to a learner who is embarrassed to start again?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Gentleness and accurate teaching can go together."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "69",
+      "usage": "Related principle for this original fictional story about worship and gentle teaching.",
+      "url": "https://sunnah.com/bukhari:69"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "F5 · lesson 5 · Worship and gentle teaching · PDF pp. 475–477",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "question": "How many original notes did Yusuf trace the messages to?",
+    "options": [
+      "Five",
+      "One",
+      "Four",
+      "Two"
+    ],
+    "answer": "One",
+    "explanation": "All the forwarding paths led to the same note.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_routes",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the number of chats give a misleading impression?",
+    "options": [
+      "Each chat had a separate witness",
+      "Each chat repeated the same source",
+      "The notes described different days",
+      "The teacher signed every copy"
+    ],
+    "answer": "Each chat repeated the same source",
+    "explanation": "Five places displaying a claim can still depend on one account.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_routes",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which new information offers a separate check on the room change?",
+    "options": [
+      "A friend enlarges the screenshot",
+      "Someone reads the note aloud",
+      "The teacher confirms the room directly",
+      "A sixth chat forwards the note"
+    ],
+    "answer": "The teacher confirms the room directly",
+    "explanation": "The teacher can confirm the arrangement independently of the original message.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_routes",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why can the class diagram alone establish no hadith grade?",
+    "options": [
+      "The people and wording also need expert examination",
+      "A large number of copies settles reliability",
+      "Every shared route is automatically false",
+      "A diagram must be in Arabic"
+    ],
+    "answer": "The people and wording also need expert examination",
+    "explanation": "The diagram illustrates one question in a much wider scholarly process.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_routes",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

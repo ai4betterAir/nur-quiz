@@ -1,0 +1,89 @@
+{
+  "id": "faith7b_except",
+  "title": "The Poster That Ended Too Soon",
+  "subtitle": "General wording and exceptions",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith7b_except",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · D3 · lesson 3 · General wording and exceptions · PDF pp. 334–353. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "The printer cuts off the bottom of Sūrat al-ʿAṣr. Hana can still see the line about humanity being in loss. Her partner reaches for the tape.",
+  "sections": [
+    {
+      "heading": "An unfinished thought",
+      "certainty": "editorial",
+      "label": "D3 · lesson 3 · General wording and exceptions · PDF pp. 334–353",
+      "paragraphs": [
+        "Hana opens the complete passage. The next verse introduces an exception. A poster ending at verse two would leave a visitor with a very different understanding."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Four details",
+      "certainty": "editorial",
+      "label": "D3 · lesson 3 · General wording and exceptions · PDF pp. 334–353",
+      "paragraphs": [
+        "The exception describes people who believe, do good deeds and encourage one another in truth and patience. Hana puts the full passage at eye level and moves the decorative border down."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would the message change if the poster mentioned deeds but left out mutual advice?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A general statement must be read with its stated exception."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "103:1",
+      "usage": "Related teaching or report for General wording and exceptions. The classroom setting is fictional.",
+      "url": "https://quran.com/103/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "103:2",
+      "usage": "Related teaching or report for General wording and exceptions. The classroom setting is fictional.",
+      "url": "https://quran.com/103/2"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "103:3",
+      "usage": "Related teaching or report for General wording and exceptions. The classroom setting is fictional.",
+      "url": "https://quran.com/103/3"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "D3 · lesson 3 · General wording and exceptions · PDF pp. 334–353",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

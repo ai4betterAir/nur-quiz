@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What did Yara know well at the start?",
+    "options": [
+      "The depth of the pond",
+      "The names of the yacht’s parts",
+      "The result of the trial",
+      "Every knot in practice"
+    ],
+    "answer": "The names of the yacht’s parts",
+    "explanation": "She had studied the manual and knew the names.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_knot",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What exposed a gap in her practical skill?",
+    "options": [
+      "Dan misplaced the model",
+      "The diagram tore",
+      "The pond dried up",
+      "The line slipped"
+    ],
+    "answer": "The line slipped",
+    "explanation": "The loose sail revealed a problem with the knot.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_knot",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which words best show a change in Yara’s attitude?",
+    "options": [
+      "I know the names already.",
+      "Please slow down so I can try it.",
+      "I have read the whole manual.",
+      "That knot is too simple to practise."
+    ],
+    "answer": "Please slow down so I can try it.",
+    "explanation": "She became willing to learn from someone she had dismissed.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_knot",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How did the pair eventually learn from each other?",
+    "options": [
+      "Yara taught both skills",
+      "Dan did all the work alone",
+      "They abandoned the model for a book",
+      "Dan taught the knot and Yara explained the diagram"
+    ],
+    "answer": "Dan taught the knot and Yara explained the diagram",
+    "explanation": "Each contributed a different skill to the next trial.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_knot",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

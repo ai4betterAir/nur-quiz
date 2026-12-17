@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Which event is Bilal’s caption about?",
+    "options": [
+      "Tabūk",
+      "The Farewell Pilgrimage",
+      "Khaybar",
+      "Muʾtah"
+    ],
+    "answer": "Muʾtah",
+    "explanation": "The report concerns the bearers of the banner at Muʾtah.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_banner",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who carried the banner immediately before Khālid in this account?",
+    "options": [
+      "Jaʿfar",
+      "Anas",
+      "Zayd",
+      "Ibn Rawāḥah"
+    ],
+    "answer": "Ibn Rawāḥah",
+    "explanation": "The sequence runs from Zayd to Jaʿfar to Ibn Rawāḥah and then Khālid.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_banner",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What detail gives listeners a sense of grief?",
+    "options": [
+      "The number of cards",
+      "A sword on a wall",
+      "The shape of the banner",
+      "Tears in the Prophet’s eyes"
+    ],
+    "answer": "Tears in the Prophet’s eyes",
+    "explanation": "Anas remembered the tears while the losses were being described.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_banner",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which claim would require evidence beyond this report?",
+    "options": [
+      "A ranking of all commanders in history",
+      "The image of a sword",
+      "The loss of three banner bearers",
+      "The sequence of the four names"
+    ],
+    "answer": "A ranking of all commanders in history",
+    "explanation": "A ranking across history involves comparisons outside this account.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_banner",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "id": "faith7b_collect",
+  "title": "Two Jobs for Zayd",
+  "subtitle": "Preservation of the Qur’an",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith7b_collect",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · D1 · lesson 1 · Preservation of the Qur’an · PDF pp. 291–301. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Amina thinks she has two copies of one history card. Both name Zayd ibn Thābit. Then she spots a different leader’s name on each.",
+  "sections": [
+    {
+      "heading": "Gathering the material",
+      "certainty": "editorial",
+      "label": "D1 · lesson 1 · Preservation of the Qur’an · PDF pp. 291–301",
+      "paragraphs": [
+        "After losses among Qur’an reciters at Yamāmah, ʿUmar urged Abū Bakr to have the Qur’an collected. Zayd describes his search through written materials and what people had memorised."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Copying from the sheets",
+      "certainty": "editorial",
+      "label": "D1 · lesson 1 · Preservation of the Qur’an · PDF pp. 291–301",
+      "paragraphs": [
+        "Later, under ʿUthmān, Zayd worked with others to prepare copies from the sheets held by Ḥafṣah. Amina keeps both cards and writes a different verb at the top of each."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which details would help you tell the two projects apart without dates?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Zayd contributed to an earlier collection and a later copying project."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4986",
+      "usage": "Related teaching or report for Preservation of the Qur’an. The classroom setting is fictional.",
+      "url": "https://sunnah.com/bukhari:4986"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4987",
+      "usage": "Related teaching or report for Preservation of the Qur’an. The classroom setting is fictional.",
+      "url": "https://sunnah.com/bukhari:4987"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "D1 · lesson 1 · Preservation of the Qur’an · PDF pp. 291–301",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_badges",
+  "title": "The Two Sides of a Badge",
+  "subtitle": "Fortitude and gratitude",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7b_badges",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · F10 · lesson 10 · Fortitude and gratitude · PDF pp. 488–490. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Mariam’s debate team loses its first round by a single point. On the bus she turns her name badge over and writes one thing to practise before next week.",
+  "sections": [
+    {
+      "heading": "After the loss",
+      "certainty": "editorial",
+      "label": "F10 · lesson 10 · Fortitude and gratitude · PDF pp. 488–490",
+      "paragraphs": [
+        "It hurts to lose. Mariam gives herself a few minutes, then asks a teammate to rehearse the closing argument with her. She keeps the badge in her pocket."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "After the win",
+      "certainty": "editorial",
+      "label": "F10 · lesson 10 · Fortitude and gratitude · PDF pp. 488–490",
+      "paragraphs": [
+        "A week later the team wins. Mariam thanks Allah and the teammate who stayed to practise. Under her old note she writes a reminder to help next year’s beginners."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How can a win test character as much as a loss?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Patience in difficulty and gratitude in ease each call for a response."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2999",
+      "usage": "Related principle for this original fictional story about fortitude and gratitude.",
+      "url": "https://sunnah.com/muslim:2999"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "F10 · lesson 10 · Fortitude and gratitude · PDF pp. 488–490",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

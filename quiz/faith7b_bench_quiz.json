@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What was taking up the space on the bench?",
+    "options": [
+      "A lunch bag",
+      "A sleeping cat",
+      "A model train",
+      "A pile of books"
+    ],
+    "answer": "A pile of books",
+    "explanation": "The teacher moved the books to make room.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_bench",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the third observer notice?",
+    "options": [
+      "The visitor knew the timetable",
+      "The teacher waited for a reply",
+      "The library was nearly full",
+      "The teacher chose every book"
+    ],
+    "answer": "The teacher waited for a reply",
+    "explanation": "Waiting gave the child a chance to say what interested him.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_bench",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the pupils leave the next visitor in peace?",
+    "options": [
+      "They had run out of books",
+      "The library had closed",
+      "The child preferred quiet reading",
+      "They forgot the teacher’s example"
+    ],
+    "answer": "The child preferred quiet reading",
+    "explanation": "Listening revealed a different preference.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_bench",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which conclusion uses evidence from both visits?",
+    "options": [
+      "Always offer books about trains",
+      "Every visitor needs company",
+      "Children prefer to be left alone",
+      "Find out what each visitor would welcome"
+    ],
+    "answer": "Find out what each visitor would welcome",
+    "explanation": "The two visitors wanted different things, so asking mattered.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_bench",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

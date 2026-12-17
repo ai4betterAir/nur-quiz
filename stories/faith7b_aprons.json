@@ -1,0 +1,79 @@
+{
+  "id": "faith7b_aprons",
+  "title": "The Aprons After the Ceremony",
+  "subtitle": "Devotion",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7b_aprons",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · F16 · lesson 16 · Devotion · PDF pp. 509–511. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "At the community kitchen, the volunteers receive certificates before the last meal is packed. As the photographer leaves, Nura notices six empty lunch bags beside the bread.",
+  "sections": [
+    {
+      "heading": "A quiet decision",
+      "certainty": "editorial",
+      "label": "F16 · lesson 16 · Devotion · PDF pp. 509–511",
+      "paragraphs": [
+        "Her friends are waiting outside. She asks the coordinator whether the bags are spares. Six meals still need packing. Nura hangs her certificate on a hook and puts her apron back on."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "No audience needed",
+      "certainty": "editorial",
+      "label": "F16 · lesson 16 · Devotion · PDF pp. 509–511",
+      "paragraphs": [
+        "Two friends come back to help. While they work, Nura thinks of the Qur’anic passage about feeding people for Allah’s sake without expecting thanks. The last bag goes out with the driver."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What can you ask yourself when a visible reward has already arrived?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Devotion can guide what we choose to do after recognition has ended."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "76:8",
+      "usage": "Related principle for this original fictional story about devotion.",
+      "url": "https://quran.com/76/8"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "76:9",
+      "usage": "Related principle for this original fictional story about devotion.",
+      "url": "https://quran.com/76/9"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "F16 · lesson 16 · Devotion · PDF pp. 509–511",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

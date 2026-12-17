@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What fault did the captain point out?",
+    "options": [
+      "The hall clock ran fast",
+      "The clock had stopped",
+      "The timetable was missing",
+      "The teams had swapped rooms"
+    ],
+    "answer": "The hall clock ran fast",
+    "explanation": "He argued that the hall clock showed a later time.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did yesterday’s decision matter?",
+    "options": [
+      "The debate was cancelled",
+      "The same clock had been used against the other team",
+      "Sara had arrived early",
+      "Yesterday’s team had no captain"
+    ],
+    "answer": "The same clock had been used against the other team",
+    "explanation": "The earlier ruling tested whether the captain would apply the correction consistently.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which question tests the captain’s reasoning fairly?",
+    "options": [
+      "Should yesterday’s time receive the same correction?",
+      "Which team has more friends?",
+      "Who is the worst captain here?",
+      "Can we ignore both records forever?"
+    ],
+    "answer": "Should yesterday’s time receive the same correction?",
+    "explanation": "The question applies the proposed reason to a comparable case.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What made the final correction fair to both teams?",
+    "options": [
+      "Using a different rule each day",
+      "Removing only today’s late mark",
+      "Letting the captain choose his own time",
+      "Using the verified error for both records"
+    ],
+    "answer": "Using the verified error for both records",
+    "explanation": "The same evidence was applied to both arrivals.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

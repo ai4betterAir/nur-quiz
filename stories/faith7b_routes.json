@@ -1,0 +1,79 @@
+{
+  "id": "faith7b_routes",
+  "title": "Five Copies of One Message",
+  "subtitle": "Checking routes of transmission",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith7b_routes",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · E3 · lesson 2 · Checking routes of transmission · PDF pp. 404–441. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Five class chats announce that tomorrow’s lesson has moved. Yusuf draws a line from each message to the person who forwarded it. All five lines end at the same unsigned note.",
+  "sections": [
+    {
+      "heading": "Counting carefully",
+      "certainty": "editorial",
+      "label": "E3 · lesson 2 · Checking routes of transmission · PDF pp. 404–441",
+      "paragraphs": [
+        "The five copies give Yusuf one starting point to investigate. He checks with the teacher. The class uses his diagram to discuss why scholars examine where the routes of a report meet."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A limit to the comparison",
+      "certainty": "editorial",
+      "label": "E3 · lesson 2 · Checking routes of transmission · PDF pp. 404–441",
+      "paragraphs": [
+        "A warning about falsely attributing words to the Prophet ﷺ makes the class cautious. Assessing a hadith also requires studying the transmitters and the wording. A classroom diagram alone cannot give it a grade."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What would make a second account genuinely independent of the note?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Multiple copies can share a single source."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:36",
+      "usage": "Related teaching or report for Checking routes of transmission. The classroom setting is fictional.",
+      "url": "https://quran.com/17/36"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "109",
+      "usage": "Related teaching or report for Checking routes of transmission. The classroom setting is fictional.",
+      "url": "https://sunnah.com/bukhari:109"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "E3 · lesson 2 · Checking routes of transmission · PDF pp. 404–441",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

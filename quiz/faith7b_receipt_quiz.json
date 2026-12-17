@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What did Jamal remember doing?",
+    "options": [
+      "Issuing a refund",
+      "Finding the missing book earlier",
+      "Handing over a bag",
+      "Counting two books aloud"
+    ],
+    "answer": "Handing over a bag",
+    "explanation": "Remembering the bag did not establish its contents.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_receipt",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the receipt establish?",
+    "options": [
+      "The customer’s motive",
+      "Who packed every bag",
+      "Payment for two notebooks",
+      "Delivery of both notebooks"
+    ],
+    "answer": "Payment for two notebooks",
+    "explanation": "The receipt records the purchase but cannot show what reached the customer.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_receipt",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which discovery helped explain the difference?",
+    "options": [
+      "A labelled notebook under the till",
+      "A second customer in line",
+      "An empty money box",
+      "A new price list"
+    ],
+    "answer": "A labelled notebook under the till",
+    "explanation": "The item left behind accounted for the short delivery.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_receipt",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which future routine combines courtesy and a useful check?",
+    "options": [
+      "Ask customers to leave immediately",
+      "Refuse to consider complaints",
+      "Keep receipts hidden until closing",
+      "Count the books together before closing the bag"
+    ],
+    "answer": "Count the books together before closing the bag",
+    "explanation": "Both sides can confirm the contents before the customer leaves.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_receipt",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

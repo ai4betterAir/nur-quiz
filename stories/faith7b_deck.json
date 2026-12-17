@@ -1,0 +1,109 @@
+{
+  "id": "faith7b_deck",
+  "title": "Between the Deck and the Shore",
+  "subtitle": "Yūnus at sea",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith7b_deck",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · A2 · lesson 1 · Yūnus at sea · PDF pp. 44–71. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Omar has mixed up the cards for a reading about Yūnus. The ship is in the middle of the table, a plant is on the left and a card showing lots being drawn is under a chair. His partner wants to start with the plant.",
+  "sections": [
+    {
+      "heading": "The order at sea",
+      "certainty": "editorial",
+      "label": "A2 · lesson 1 · Yūnus at sea · PDF pp. 44–71",
+      "paragraphs": [
+        "They read from 37:140. Yūnus went aboard a laden ship. When lots were drawn he was among those who lost, and the fish swallowed him. Omar puts the recovered card between the ship and the fish."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "The other side of the story",
+      "certainty": "editorial",
+      "label": "A2 · lesson 1 · Yūnus at sea · PDF pp. 44–71",
+      "paragraphs": [
+        "The reading moves to the shore, where Yūnus was weak. Allah caused a gourd plant to grow over him. Omar had drawn the plant on the deck. He moves it to the shore and leaves the species of fish unlabelled."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What can a picture accidentally add to an account?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A sequence of verses can establish where an event belongs even when it leaves other details open."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:140",
+      "usage": "Related teaching or report for Yūnus at sea. The classroom setting is fictional.",
+      "url": "https://quran.com/37/140"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:141",
+      "usage": "Related teaching or report for Yūnus at sea. The classroom setting is fictional.",
+      "url": "https://quran.com/37/141"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:142",
+      "usage": "Related teaching or report for Yūnus at sea. The classroom setting is fictional.",
+      "url": "https://quran.com/37/142"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:145",
+      "usage": "Related teaching or report for Yūnus at sea. The classroom setting is fictional.",
+      "url": "https://quran.com/37/145"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:146",
+      "usage": "Related teaching or report for Yūnus at sea. The classroom setting is fictional.",
+      "url": "https://quran.com/37/146"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "A2 · lesson 1 · Yūnus at sea · PDF pp. 44–71",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

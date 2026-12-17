@@ -1,0 +1,86 @@
+[
+  {
+    "question": "Which part of the poster was missing?",
+    "options": [
+      "The general statement about loss",
+      "The opening oath",
+      "The title alone",
+      "The exception in verse three"
+    ],
+    "answer": "The exception in verse three",
+    "explanation": "The surviving part ended before the exception.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_except",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word would signal a change in scope in an English rendering?",
+    "options": [
+      "Except",
+      "Again",
+      "Yesterday",
+      "Before"
+    ],
+    "answer": "Except",
+    "explanation": "An exception identifies who falls outside a general statement.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_except",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What two things do people encourage one another to uphold here?",
+    "options": [
+      "Quiet and solitude",
+      "Speed and accuracy",
+      "Truth and patience",
+      "Wealth and comfort"
+    ],
+    "answer": "Truth and patience",
+    "explanation": "The closing phrases pair mutual encouragement in truth with patience.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_except",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which summary keeps all four features of the exception?",
+    "options": [
+      "Faith, good deeds and mutual advice in truth and patience",
+      "Good deeds and public recognition",
+      "Patience and a talent for speaking",
+      "Faith and private study alone"
+    ],
+    "answer": "Faith, good deeds and mutual advice in truth and patience",
+    "explanation": "The verse includes belief, action and both forms of mutual encouragement.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_except",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

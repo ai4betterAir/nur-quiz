@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_chain",
+  "title": "The Words and Their Journey",
+  "subtitle": "Isnād and matn",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith7b_chain",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · E2 · lesson 2 · Isnād and matn · PDF pp. 404–441. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "At the start of a report about intentions, Ibrahim finds a line of names. He nearly skips them to get to the teaching. Then his teacher gives him two colours.",
+  "sections": [
+    {
+      "heading": "Tracing the route",
+      "certainty": "editorial",
+      "label": "E2 · lesson 2 · Isnād and matn · PDF pp. 404–441",
+      "paragraphs": [
+        "He uses green to follow the people who transmitted the report. This chain is called the isnād. A name such as ʿUmar’s helps him trace who heard and passed on the words."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reading the message",
+      "certainty": "editorial",
+      "label": "E2 · lesson 2 · Isnād and matn · PDF pp. 404–441",
+      "paragraphs": [
+        "In blue he marks the matn, the text being reported. Here it connects actions with intentions. Ibrahim now has a way to ask both how the teaching reached him and what it means."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What information would disappear if only the blue part were copied?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The isnād traces transmission and the matn contains the reported text."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1",
+      "usage": "Related teaching or report for Isnād and matn. The classroom setting is fictional.",
+      "url": "https://sunnah.com/bukhari:1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "E2 · lesson 2 · Isnād and matn · PDF pp. 404–441",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

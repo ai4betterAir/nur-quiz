@@ -1,0 +1,78 @@
+[
+  {
+    "question": "How many peaches did Hiba have at the bus stop?",
+    "options": [
+      "Three",
+      "Four",
+      "One",
+      "Two"
+    ],
+    "answer": "Two",
+    "explanation": "She had bought two and had yet to offer one.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_peaches",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the choice cost Hiba something she valued?",
+    "options": [
+      "The fruit belonged to the driver",
+      "She had picked the sweetest fruit for home",
+      "The fruit had spoiled",
+      "She disliked peaches"
+    ],
+    "answer": "She had picked the sweetest fruit for home",
+    "explanation": "She had a plan for fruit she knew her family would enjoy.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_peaches",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How did the brothers extend the generosity?",
+    "options": [
+      "They asked for another bag",
+      "They charged her for a share",
+      "They kept both slices for themselves",
+      "They included Hiba when dividing the peach"
+    ],
+    "answer": "They included Hiba when dividing the peach",
+    "explanation": "They made space for their sister in what remained.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_peaches",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What changes if a neighbour only asked Hiba to carry the bag?",
+    "options": [
+      "She owns it until she gets home",
+      "She may donate half automatically",
+      "The sweetest piece belongs to the carrier",
+      "She needs the owner’s permission to give fruit away"
+    ],
+    "answer": "She needs the owner’s permission to give fruit away",
+    "explanation": "Carrying another person’s property does not transfer ownership.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_peaches",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

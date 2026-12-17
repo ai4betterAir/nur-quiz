@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What did Yasir first put on the map?",
+    "options": [
+      "Half a basket per tree",
+      "A different share for each worker",
+      "Fifty baskets every year",
+      "A single harvest of eighty baskets"
+    ],
+    "answer": "Fifty baskets every year",
+    "explanation": "His first label turned a proportion into a fixed payment.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_orchard",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did the cultivators receive in the report about Khaybar?",
+    "options": [
+      "All the equipment",
+      "A fixed amount of silver",
+      "Half the produce",
+      "A quarter of the land"
+    ],
+    "answer": "Half the produce",
+    "explanation": "Bukhārī 2329 describes a share of the produce.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_orchard",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How many baskets represent the cultivators’ share in the imaginary harvest of 120?",
+    "options": [
+      "60",
+      "40",
+      "80",
+      "50"
+    ],
+    "answer": "60",
+    "explanation": "One half of 120 is 60.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_orchard",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which statement belongs in the example box only?",
+    "options": [
+      "The account concerns cultivation",
+      "The share was a proportion of produce",
+      "The arrangement concerned Khaybar",
+      "One harvest produced eighty baskets"
+    ],
+    "answer": "One harvest produced eighty baskets",
+    "explanation": "The number eighty was invented for the exercise.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_orchard",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

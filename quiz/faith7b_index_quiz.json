@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What activity does the teaching in this search praise?",
+    "options": [
+      "Travelling to a library",
+      "Collecting rare bindings",
+      "Learning and teaching the Qur’an",
+      "Printing an index"
+    ],
+    "answer": "Learning and teaching the Qur’an",
+    "explanation": "The report praises those who learn the Qur’an and teach it.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_index",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What guides a reader using the class musnad index?",
+    "options": [
+      "The final word",
+      "The Companion narrator",
+      "The length of the report",
+      "The date of printing"
+    ],
+    "answer": "The Companion narrator",
+    "explanation": "This index groups reports by the Companion who narrated them.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_index",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which clue helps most in the subject index?",
+    "options": [
+      "The colour of the cover",
+      "The virtues of the Qur’an",
+      "The spelling of ʿUthmān",
+      "The number of names"
+    ],
+    "answer": "The virtues of the Qur’an",
+    "explanation": "The subject heading matches the teaching the student remembers.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_index",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What follows from finding one report in both indexes?",
+    "options": [
+      "The words have changed",
+      "The same material can be organised in two ways",
+      "There must be two independent witnesses",
+      "Both indexes must use the same headings"
+    ],
+    "answer": "The same material can be organised in two ways",
+    "explanation": "An index changes the route to the material without creating a separate account.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_index",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

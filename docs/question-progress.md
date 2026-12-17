@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **4,930 questions** across 998 readings. These include 980 stories with 4,744 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. That makes 4,473 additions in 948 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,060 active questions across the site.
+Islamic Studies now has **5,106 questions** across 1,042 readings. These include 1,024 stories with 4,920 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. That makes 4,649 additions in 992 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,236 active questions across the site.
+
+[Read My Faith Islaam · Book 7b](https://ai4betterair.github.io/nur-quiz/faith7b.html) · [Review all 44 readings](faith7b-plan.md)
 
 [Read My Faith Islaam · Book 7a](https://ai4betterair.github.io/nur-quiz/faith7a.html) · [Review all 27 readings](faith7a-plan.md)
 
@@ -93,7 +95,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | My Faith Islam · Grade 4 | 31 | 124 | Seasons and directions each have a reading. [Page map and sources](faith4-plan.md). |
 | My Faith Islam · Grade 5 | 29 | 116 | Four available sections. [Page map and sources](faith5-plan.md). |
 | My Faith Islaam · Book 7a | 27 | 108 | All 17 numbered lessons plus revision and the supplement. [Page map and sources](faith7a-plan.md). |
-| **Total** | **948** | **4,473** | |
+| My Faith Islaam · Book 7b | 44 | 176 | All six sections, including 20 moral themes. [Page map and sources](faith7b-plan.md). |
+| **Total** | **992** | **4,649** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -101,15 +104,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 469 | 482 |
-| Hadith | 5 | 645 | 650 |
-| Seerah | 28 | 778 | 806 |
-| Fiqh (Islamic Rulings) | 5 | 206 | 211 |
-| Islamic History | 21 | 473 | 494 |
-| Prophets in Islam | 375 | 501 | 876 |
-| Worship (Ibadah) | 5 | 459 | 464 |
-| Islamic Manners and Character | 5 | 942 | 947 |
-| **Islamic Studies** | **457** | **4,473** | **4,930** |
+| Qur’an | 13 | 485 | 498 |
+| Hadith | 5 | 661 | 666 |
+| Seerah | 28 | 798 | 826 |
+| Fiqh (Islamic Rulings) | 5 | 210 | 215 |
+| Islamic History | 21 | 497 | 518 |
+| Prophets in Islam | 375 | 517 | 892 |
+| Worship (Ibadah) | 5 | 475 | 480 |
+| Islamic Manners and Character | 5 | 1006 | 1011 |
+| **Islamic Studies** | **457** | **4,649** | **5,106** |
 
 ## Review still needed
 
@@ -11235,3 +11238,487 @@ My Faith Islaam · Book 7a · D6 · supplement · Inheritance arithmetic and a b
 2. Why was Sami’s first calculation of 104 divided by eight premature?
 3. Why does the team divide 84 by three when there are two children?
 4. Which calculation checks every counter including the ones set aside?
+
+### 949. [The City That Changed Its Ending](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_city)
+
+My Faith Islaam · Book 7b · A1 · lesson 1 · Yūnus and the people of Nineveh · PDF pp. 18–43 · The people’s response and the relief Allah granted are two distinct parts of the account.
+
+[Answers and explanations](../quiz/faith7b_city_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Where did Fariha find the name Nineveh for her map?
+2. What belongs under the heading about the people’s decision?
+3. What change does 10:98 describe after the people believed?
+4. Why keep the time limit from 37:148 in the display?
+
+### 950. [Between the Deck and the Shore](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_deck)
+
+My Faith Islaam · Book 7b · A2 · lesson 1 · Yūnus at sea · PDF pp. 44–71 · A sequence of verses can establish where an event belongs even when it leaves other details open.
+
+[Answers and explanations](../quiz/faith7b_deck_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Which card did Omar recover from under the chair?
+2. What happens immediately after the drawing of lots in 37:141–142?
+3. Why did the gourd belong in the shore scene?
+4. Which proposed label adds information absent from these verses?
+
+### 951. [A Turn at the Water](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_turn)
+
+My Faith Islaam · Book 7b · A3 · lesson 2 · Ṣāliḥ and the she-camel · PDF pp. 72–115 · Respecting the appointed turn was part of the community’s test.
+
+[Answers and explanations](../quiz/faith7b_turn_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did the second pupil place beside the pool?
+2. Which instruction accompanies the drinking arrangement in 26:156?
+3. What makes a line dividing the pool potentially misleading?
+4. How does 54:27 deepen the meaning of the water arrangement?
+
+### 952. [Who Is Speaking in the Courtyard?](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_voices)
+
+My Faith Islaam · Book 7b · A4 · lesson 2 · Ṣāliḥ and the voices of Thamūd · PDF pp. 72–115 · A community can contain sharply different responses to the same message.
+
+[Answers and explanations](../quiz/faith7b_voices_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What made Amina pause the rehearsal?
+2. Who answers the leaders in 7:75?
+3. What contrast becomes clear in 7:76?
+4. Which summary best preserves the distinction in the reading?
+
+### 953. [What a Label on a Rock Can Tell Us](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_stone)
+
+My Faith Islaam · Book 7b · A5 · supplement · The Thamudic script supplement · PDF pp. 116–121 · A script label, the identity of a writer and a description of architecture are different kinds of evidence.
+
+[Answers and explanations](../quiz/faith7b_stone_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did Nabil see in the photographed object?
+2. What does 26:149 describe people carving?
+3. Why did Nabil remove the tribal identification?
+4. Which discovery would most directly help identify this particular writer?
+
+### 954. [The Orchard Agreement](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_orchard)
+
+My Faith Islaam · Book 7b · B1 · lesson 1 · Khaybar and cultivation · PDF pp. 124–149 · A fixed proportion can yield different amounts when the harvest changes.
+
+[Answers and explanations](../quiz/faith7b_orchard_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did Yasir first put on the map?
+2. What did the cultivators receive in the report about Khaybar?
+3. How many baskets represent the cultivators’ share in the imaginary harvest of 120?
+4. Which statement belongs in the example box only?
+
+### 955. [An Echo in Makkah](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_echo)
+
+My Faith Islaam · Book 7b · B2 · lesson 2 · The entry into Makkah · PDF pp. 150–177 · The report identifies an occasion when the verse was recited. The verse expresses the message.
+
+[Answers and explanations](../quiz/faith7b_echo_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What was Huda preparing for listeners?
+2. Where does the report place the action during the conquest?
+3. Which pair of ideas connects the report with 17:81?
+4. Which detail requires the historical report rather than 17:81 alone?
+
+### 956. [A Column Full of Tomorrows](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_tomorrow)
+
+My Faith Islaam · Book 7b · B3 · lesson 3 · Kaʿb’s account of Tabūk · PDF pp. 178–203 · An intention, a completed action and an honest account afterwards belong at different points on a timeline.
+
+[Answers and explanations](../quiz/faith7b_tomorrow_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What was supposed to go in Imran’s second column?
+2. Why was Kaʿb still unprepared when the travellers left?
+3. Which event belongs after the missed departure?
+4. Which source supplies the personal detail of repeatedly returning unprepared?
+
+### 957. [A Message for the Empty Seat](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_absent)
+
+My Faith Islaam · Book 7b · B4 · lesson 3 · The Farewell Pilgrimage · PDF pp. 178–203 · Being present first does not guarantee understanding best.
+
+[Answers and explanations](../quiz/faith7b_absent_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did Zoya first plan to send?
+2. Who was asked to carry the message in the report?
+3. What possibility does the report allow about a later listener?
+4. Which action best fulfils the responsibility Zoya learnt about?
+
+### 958. [A Verse They Already Knew](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_familiar)
+
+My Faith Islaam · Book 7b · B5 · lesson 4 · The death of the Prophet ﷺ · PDF pp. 204–225 · A description of the impact of hearing a verse does not date its revelation.
+
+[Answers and explanations](../quiz/faith7b_familiar_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Which words in Kareem’s notes needed correction?
+2. Who recited 3:144 to the gathering in this account?
+3. What reminder from 3:144 was especially relevant?
+4. What is the effect of the phrase “as though” in the account?
+
+### 959. [A Memory Without a Meeting](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_memory)
+
+My Faith Islaam · Book 7b · C1 · lesson 1 · Khadījah in ʿĀʾishah’s account · PDF pp. 228–255 · A person can witness how someone is remembered without having met them.
+
+[Answers and explanations](../quiz/faith7b_memory_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Whose voice did ʿĀʾishah often hear speaking about Khadījah?
+2. Which scene would overstate what ʿĀʾishah reports?
+3. What do the gifts to Khadījah’s friends illustrate?
+4. Which title best describes the evidence in the recording?
+
+### 960. [The Sheets That Came Back](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_sheets)
+
+My Faith Islaam · Book 7b · C2 · lesson 1 · Ḥafṣah and the written collection · PDF pp. 228–255 · Following the original sheets separately from the copies clarifies Ḥafṣah’s role.
+
+[Answers and explanations](../quiz/faith7b_sheets_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Who held the sheets before the copying project?
+2. What did ʿUthmān promise to do with the borrowed sheets?
+3. Where should the solid arrow end in Nabil’s display?
+4. Why does the report allow several destinations and one return?
+
+### 961. [The Ruler Left on the Table](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_hands)
+
+My Faith Islaam · Book 7b · C3 · lesson 2 · Zaynab bint Jaḥsh and charity · PDF pp. 256–285 · The account connects the image of a long hand with generous action.
+
+[Answers and explanations](../quiz/faith7b_hands_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Which object did Maryam bring to illustrate a literal reading?
+2. Whose work and charity help explain the expression?
+3. What changes when the class considers the end of the report?
+4. Which example best illustrates Zaynab’s combination of actions?
+
+### 962. [A Name at the Mosque Door](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_visit)
+
+My Faith Islaam · Book 7b · C4 · lesson 2 · Ṣafiyyah’s visit in Ramadan · PDF pp. 256–285 · Preventing a misunderstanding is different from answering an accusation.
+
+[Answers and explanations](../quiz/faith7b_visit_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Who came to visit during the period of worship?
+2. When did the encounter with the two men take place?
+3. What information helped prevent a misunderstanding?
+4. Why remove the accusation from the radio script?
+
+### 963. [Four Names Beside One Banner](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_banner)
+
+My Faith Islaam · Book 7b · C5 · supplement · Khālid ibn al-Walīd at Muʾtah · PDF pp. 286–287 · An account can honour Khālid while preserving the contributions of those before him.
+
+[Answers and explanations](../quiz/faith7b_banner_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Which event is Bilal’s caption about?
+2. Who carried the banner immediately before Khālid in this account?
+3. What detail gives listeners a sense of grief?
+4. Which claim would require evidence beyond this report?
+
+### 964. [Two Jobs for Zayd](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_collect)
+
+My Faith Islaam · Book 7b · D1 · lesson 1 · Preservation of the Qur’an · PDF pp. 291–301 · Zayd contributed to an earlier collection and a later copying project.
+
+[Answers and explanations](../quiz/faith7b_collect_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Whose name appears on both of Amina’s cards as a worker?
+2. What prompted ʿUmar’s concern after Yamāmah?
+3. What did Zayd consult during the earlier search?
+4. Which pair of labels fits the cards in time order?
+
+### 965. [Why the Bookmarks Come in Pairs](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_link)
+
+My Faith Islaam · Book 7b · D2 · lesson 2 · Explaining a verse with another passage · PDF pp. 302–333 · A related passage can clarify a particular use of a word.
+
+[Answers and explanations](../quiz/faith7b_link_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Whose advice is marked by the second bookmark?
+2. What made the listeners concerned about wrongdoing in 6:82?
+3. What does Luqmān identify as a great wrong in 31:13?
+4. How should Saif use the link in his word study?
+
+### 966. [The Poster That Ended Too Soon](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_except)
+
+My Faith Islaam · Book 7b · D3 · lesson 3 · General wording and exceptions · PDF pp. 334–353 · A general statement must be read with its stated exception.
+
+[Answers and explanations](../quiz/faith7b_except_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Which part of the poster was missing?
+2. Which word would signal a change in scope in an English rendering?
+3. What two things do people encourage one another to uphold here?
+4. Which summary keeps all four features of the exception?
+
+### 967. [Two Desks in the Reference Room](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_desk)
+
+My Faith Islaam · Book 7b · D4 · lesson 4 · Different strengths of tafsīr works · PDF pp. 354–375 · A commentary’s special strengths can guide where a reader begins.
+
+[Answers and explanations](../quiz/faith7b_desk_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What does tafsīr mean in the library activity?
+2. Who is highlighted for detailed language analysis?
+3. Which project best matches the strengths described for al-Qurṭubī?
+4. What can the two recommendations establish?
+
+### 968. [Whose Words Are in the Margin?](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_margin)
+
+My Faith Islaam · Book 7b · D5 · supplement · Al-Jaṣṣāṣ and legal interpretation · PDF pp. 376–383 · A verse, a jurist’s explanation and a learner’s example have different authorship.
+
+[Answers and explanations](../quiz/faith7b_margin_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What topic connects the worksheet to 4:43?
+2. Which scholar’s reasoning does this supplement explore?
+3. Why might two translations use different expressions here?
+4. Which label belongs on Nadia’s own illustration of the debate?
+
+### 969. [A Notebook for Alternate Days](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_neighbours)
+
+My Faith Islaam · Book 7b · E1 · lesson 1 · Learning and passing on reports · PDF pp. 386–403 · Naming the person who attended makes the route of a report clearer.
+
+[Answers and explanations](../quiz/faith7b_neighbours_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Who shared the arrangement described by ʿUmar?
+2. What happened after a visit in ʿUmar’s account?
+3. Which column would help identify a direct listener?
+4. What have the friends added as their own study tool?
+
+### 970. [The Words and Their Journey](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_chain)
+
+My Faith Islaam · Book 7b · E2 · lesson 2 · Isnād and matn · PDF pp. 404–441 · The isnād traces transmission and the matn contains the reported text.
+
+[Answers and explanations](../quiz/faith7b_chain_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Which colour marks the route in Ibrahim’s exercise?
+2. What is the name for the reported text itself?
+3. Which question concerns the matn of this particular report?
+4. Two students agree on the wording but list different routes. What should they compare first?
+
+### 971. [Five Copies of One Message](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_routes)
+
+My Faith Islaam · Book 7b · E3 · lesson 2 · Checking routes of transmission · PDF pp. 404–441 · Multiple copies can share a single source.
+
+[Answers and explanations](../quiz/faith7b_routes_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. How many original notes did Yusuf trace the messages to?
+2. Why does the number of chats give a misleading impression?
+3. Which new information offers a separate check on the room change?
+4. Why can the class diagram alone establish no hadith grade?
+
+### 972. [Finding the Same Teaching Twice](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_index)
+
+My Faith Islaam · Book 7b · E4 · lesson 3 · How hadith collections are organised · PDF pp. 442–463 · The way a collection is organised affects how you look up a report.
+
+[Answers and explanations](../quiz/faith7b_index_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What activity does the teaching in this search praise?
+2. What guides a reader using the class musnad index?
+3. Which clue helps most in the subject index?
+4. What follows from finding one report in both indexes?
+
+### 973. [The Last Roll of Blue Tape](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_roll)
+
+My Faith Islaam · Book 7b · F1 · lesson 1 · Integrity · PDF pp. 466–468 · Repairing a mistake begins with telling the owner and finding an acceptable remedy.
+
+[Answers and explanations](../quiz/faith7b_roll_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What showed Rafi who owned the tape?
+2. Why would peeling the tape off be a poor remedy?
+3. Who agreed to the replacement on the club’s behalf?
+4. What could Rafi do if he had no replacement?
+
+### 974. [Behind the Lunchroom Screen](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_screen)
+
+My Faith Islaam · Book 7b · F2 · lesson 2 · Piety and suspicion · PDF pp. 469–470 · Piety includes guarding our own speech when another person’s circumstances are unknown.
+
+[Answers and explanations](../quiz/faith7b_screen_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did Lina actually witness?
+2. Which detail was missing from the group’s account?
+3. What concern from 49:12 fits the proposed message?
+4. Which reply protects privacy without inventing an excuse?
+
+### 975. [The Lamp at the Back Table](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_light)
+
+My Faith Islaam · Book 7b · F3 · lesson 3 · Life and doing good · PDF pp. 471–472 · A better response can interrupt unkindness even when the outcome is uncertain.
+
+[Answers and explanations](../quiz/faith7b_light_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What was Salma tempted to repeat?
+2. What made the spare lamp useful?
+3. Which choice illustrates the teaching in 41:34?
+4. What can Salma control in a similar situation?
+
+### 976. [When the Star Chart Came Down](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_stars)
+
+My Faith Islaam · Book 7b · F4 · lesson 4 · Love of Allah · PDF pp. 473–474 · Love of Allah can sustain worship when a visible reward disappears.
+
+[Answers and explanations](../quiz/faith7b_stars_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What ended on Friday?
+2. What did Sami’s sister ask him to revisit?
+3. What new job did the last star have?
+4. Which detail most clearly shows a reason that can outlast the chart?
+
+### 977. [One Line at a Time](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_practice)
+
+My Faith Islaam · Book 7b · F5 · lesson 5 · Worship and gentle teaching · PDF pp. 475–477 · Gentleness and accurate teaching can go together.
+
+[Answers and explanations](../quiz/faith7b_practice_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What made practice confusing at first?
+2. How did Amal check the words before helping?
+3. Which action made the task more manageable?
+4. What shows the pupil wanted to keep learning?
+
+### 978. [The Captain Puts Down the Pencil](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_pause)
+
+My Faith Islaam · Book 7b · F6 · lesson 6 · Sincerity · PDF pp. 478–479 · A pause can reveal a change of intention before it affects someone else.
+
+[Answers and explanations](../quiz/faith7b_pause_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What decision was Hamid making?
+2. Which new motive troubled him?
+3. Why did the coach check the figures with him?
+4. Which decision keeps the two issues separate?
+
+### 979. [The Knot Beneath the Sail](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_knot)
+
+My Faith Islaam · Book 7b · F7 · lesson 7 · Pride · PDF pp. 480–481 · Humility makes room for someone else’s knowledge alongside your own.
+
+[Answers and explanations](../quiz/faith7b_knot_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did Yara know well at the start?
+2. What exposed a gap in her practical skill?
+3. Which words best show a change in Yara’s attitude?
+4. How did the pair eventually learn from each other?
+
+### 980. [Two Peaches in a Paper Bag](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_peaches)
+
+My Faith Islaam · Book 7b · F8 · lesson 8 · Generosity · PDF pp. 482–483 · Giving something you value can be an act of generosity when it is yours to give.
+
+[Answers and explanations](../quiz/faith7b_peaches_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. How many peaches did Hiba have at the bus stop?
+2. Why did the choice cost Hiba something she valued?
+3. How did the brothers extend the generosity?
+4. What changes if a neighbour only asked Hiba to carry the bag?
+
+### 981. [Tomorrow in Pencil](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_forecast)
+
+My Faith Islaam · Book 7b · F9 · lesson 9 · Destiny and the unseen · PDF pp. 484–487 · A prediction based on evidence is still different from knowledge of the unseen.
+
+[Answers and explanations](../quiz/faith7b_forecast_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did Rayan write before the stall opened?
+2. What evidence gave him a reason for optimism?
+3. Why leave the actual sales line blank?
+4. Which plan combines effort with awareness of uncertainty?
+
+### 982. [The Two Sides of a Badge](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_badges)
+
+My Faith Islaam · Book 7b · F10 · lesson 10 · Fortitude and gratitude · PDF pp. 488–490 · Patience in difficulty and gratitude in ease each call for a response.
+
+[Answers and explanations](../quiz/faith7b_badges_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did Mariam write after the first round?
+2. What showed patience while she still felt disappointed?
+3. Which response to success reflects the report in Muslim 2999?
+4. What do both notes on the badge have in common?
+
+### 983. [The Cup Beside the Microphone](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_cups)
+
+My Faith Islaam · Book 7b · F11 · lesson 11 · Reform · PDF pp. 491–493 · A call for change carries more weight when the speaker practises it.
+
+[Answers and explanations](../quiz/faith7b_cups_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What embarrassed Adeel after his announcement?
+2. How did he respond to the caretaker?
+3. What helped the speakers change their routine?
+4. Which detail best addresses the concern in 61:2–3?
+
+### 984. [A Receipt Under the Till](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_receipt)
+
+My Faith Islaam · Book 7b · F12 · lesson 12 · Truth and fair dealing · PDF pp. 494–497 · Gentleness during a disagreement leaves room to discover and correct an error.
+
+[Answers and explanations](../quiz/faith7b_receipt_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did Jamal remember doing?
+2. What did the receipt establish?
+3. Which discovery helped explain the difference?
+4. Which future routine combines courtesy and a useful check?
+
+### 985. [The Window Before Dawn](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_window)
+
+My Faith Islaam · Book 7b · F13 · lesson 13 · Faith, hope and fear · PDF pp. 498–500 · Concern can prompt accountability while hope makes a return possible.
+
+[Answers and explanations](../quiz/faith7b_window_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What was keeping Hamza awake?
+2. Which feelings are paired in 32:16?
+3. How does Hamza act on his concern for his friend?
+4. Which thought keeps hope and responsibility together?
+
+### 986. [Three Notes About a Small Bench](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_bench)
+
+My Faith Islaam · Book 7b · F14 · lesson 14 · Knowledge · PDF pp. 501–505 · A small event can teach several lessons when learners observe closely and keep asking questions.
+
+[Answers and explanations](../quiz/faith7b_bench_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What was taking up the space on the bench?
+2. What did the third observer notice?
+3. Why did the pupils leave the next visitor in peace?
+4. Which conclusion uses evidence from both visits?
+
+### 987. [The Van That Would Not Start](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_detour)
+
+My Faith Islaam · Book 7b · F15 · lesson 15 · Trust in Allah · PDF pp. 506–508 · Consultation, a decision and reliance on Allah belong together.
+
+[Answers and explanations](../quiz/faith7b_detour_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What interrupted the parcel delivery?
+2. How did the team use consultation?
+3. What did the group do for the people waiting?
+4. Which statement stays within what Aisha knows?
+
+### 988. [The Aprons After the Ceremony](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_aprons)
+
+My Faith Islaam · Book 7b · F16 · lesson 16 · Devotion · PDF pp. 509–511 · Devotion can guide what we choose to do after recognition has ended.
+
+[Answers and explanations](../quiz/faith7b_aprons_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did Nura notice after the ceremony?
+2. How did she find out whether more help was needed?
+3. Which expectation does the passage in 76:8–9 set aside?
+4. Which conclusion about the volunteers is fairest?
+
+### 989. [The Cup With a Chipped Handle](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_cup)
+
+My Faith Islaam · Book 7b · F17 · lesson 17 · Happiness and contentment · PDF pp. 512–514 · Contentment lets us appreciate what we have while working towards a goal.
+
+[Answers and explanations](../quiz/faith7b_cup_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did Omar want to buy at the exhibition?
+2. What immediate need did the familiar cup help meet?
+3. What kind of richness does the hadith emphasise?
+4. How does Omar combine contentment with a future goal?
+
+### 990. [The Clock That Ran Fast](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_clock)
+
+My Faith Islaam · Book 7b · F18 · lesson 18 · Wit and wise discussion · PDF pp. 515–516 · A well-chosen question can expose unfair reasoning and leave room for repair.
+
+[Answers and explanations](../quiz/faith7b_clock_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What fault did the captain point out?
+2. Why did yesterday’s decision matter?
+3. Which question tests the captain’s reasoning fairly?
+4. What made the final correction fair to both teams?
+
+### 991. [The List Inside the Suitcase](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_packing)
+
+My Faith Islaam · Book 7b · F19 · lesson 19 · Foolishness and preparation · PDF pp. 517–519 · Planning for a journey can remind us to prepare through our conduct as well.
+
+[Answers and explanations](../quiz/faith7b_packing_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. What did Faisal’s father ask him to pack?
+2. Why did the question sound odd at first?
+3. In the pilgrimage passage, what is called the best provision?
+4. Which plan takes both kinds of preparation seriously?
+
+### 992. [A Seat for the Next Class](https://ai4betterair.github.io/nur-quiz/story.html?id=faith7b_shade)
+
+My Faith Islaam · Book 7b · F20 · lesson 20 · Wisdom and lasting benefit · PDF pp. 520–523 · A worthwhile act can benefit people and creatures beyond the planter’s own time.
+
+[Answers and explanations](../quiz/faith7b_shade_quiz.json) · [Source map](faith7b-plan.md#reading-plan)
+
+1. Why did Farah hesitate about planting the tree?
+2. What helped the class see the value of earlier planting?
+3. Which example directly matches the report about eating from a planting?
+4. Why leave a watering schedule with the next class?

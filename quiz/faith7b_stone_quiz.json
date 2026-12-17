@@ -1,0 +1,86 @@
+[
+  {
+    "question": "What did Nabil see in the photographed object?",
+    "options": [
+      "A wooden model",
+      "Writing on stone",
+      "A painted manuscript",
+      "A clay bowl"
+    ],
+    "answer": "Writing on stone",
+    "explanation": "It was a photograph of an inscription.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_stone",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "corpus",
+      "book"
+    ]
+  },
+  {
+    "question": "What does 26:149 describe people carving?",
+    "options": [
+      "Homes in mountains",
+      "A ship’s name",
+      "Their full family trees",
+      "The dates of their journeys"
+    ],
+    "answer": "Homes in mountains",
+    "explanation": "The verse describes the carving of dwellings.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_stone",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "corpus",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Nabil remove the tribal identification?",
+    "options": [
+      "The Qur’an names the individual carver",
+      "The photograph showed no writing",
+      "The research label alone cannot establish the writer’s tribe",
+      "Every ancient writer used a personal signature"
+    ],
+    "answer": "The research label alone cannot establish the writer’s tribe",
+    "explanation": "The term has been applied to groups of inscriptions without establishing each writer’s ancestry.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_stone",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "corpus",
+      "book"
+    ]
+  },
+  {
+    "question": "Which discovery would most directly help identify this particular writer?",
+    "options": [
+      "A second photograph of an unrelated house",
+      "A securely read signature linked to the inscription",
+      "A list of mountains in the region",
+      "A larger version of the museum label"
+    ],
+    "answer": "A securely read signature linked to the inscription",
+    "explanation": "Evidence tied to the individual inscription bears directly on the writer’s identity.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_stone",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "corpus",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What did Rayan write before the stall opened?",
+    "options": [
+      "A count of Saturday’s customers",
+      "A report of the final sales",
+      "A prediction of selling out",
+      "A receipt for the flowers"
+    ],
+    "answer": "A prediction of selling out",
+    "explanation": "The stall was still two days away.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_forecast",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What evidence gave him a reason for optimism?",
+    "options": [
+      "Last year’s quick sales",
+      "A completed sales sheet",
+      "A guarantee from every visitor",
+      "A promise of dry weather"
+    ],
+    "answer": "Last year’s quick sales",
+    "explanation": "Earlier sales provided a basis for hope.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_forecast",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why leave the actual sales line blank?",
+    "options": [
+      "The club had cancelled the stall",
+      "No plants were ready",
+      "The target had been reached",
+      "The result was still unknown"
+    ],
+    "answer": "The result was still unknown",
+    "explanation": "Past results could not establish what would happen on Saturday.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_forecast",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which plan combines effort with awareness of uncertainty?",
+    "options": [
+      "Stop planning because the future is hidden",
+      "Prepare for rain and record what actually happens",
+      "Guarantee the same result as last year",
+      "Enter the target as completed sales"
+    ],
+    "answer": "Prepare for rain and record what actually happens",
+    "explanation": "Preparation is possible even when the outcome is unknown.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_forecast",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

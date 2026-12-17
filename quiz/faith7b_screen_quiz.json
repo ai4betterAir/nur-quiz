@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What did Lina actually witness?",
+    "options": [
+      "Someone drinking water",
+      "A teacher giving permission",
+      "Someone mocking a fast",
+      "A student refusing advice"
+    ],
+    "answer": "Someone drinking water",
+    "explanation": "The action was visible but the reason was private.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_screen",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail was missing from the group’s account?",
+    "options": [
+      "The time of year",
+      "The presence of water",
+      "The location of the screen",
+      "The student’s circumstances"
+    ],
+    "answer": "The student’s circumstances",
+    "explanation": "They had no reliable information about the person’s situation.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_screen",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What concern from 49:12 fits the proposed message?",
+    "options": [
+      "Careless spending",
+      "Missing a deadline",
+      "Unequal trade",
+      "Suspicion and backbiting"
+    ],
+    "answer": "Suspicion and backbiting",
+    "explanation": "Sharing a judgement based on a glimpse could spread suspicion and gossip.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_screen",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which reply protects privacy without inventing an excuse?",
+    "options": [
+      "Ask everyone who knows the student.",
+      "We do not know the reason. Leave it there.",
+      "I am sure a doctor ordered it.",
+      "I heard the whole family is travelling."
+    ],
+    "answer": "We do not know the reason. Leave it there.",
+    "explanation": "The reply recognises the limit of their knowledge and ends the speculation.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_screen",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

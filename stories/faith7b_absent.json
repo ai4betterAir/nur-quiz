@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_absent",
+  "title": "A Message for the Empty Seat",
+  "subtitle": "The Farewell Pilgrimage",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith7b_absent",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · B4 · lesson 3 · The Farewell Pilgrimage · PDF pp. 178–203. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "At the end of a talk, Zoya notices that a friend’s seat is empty. She starts to send a picture of the crowded hall. Her notes from the Farewell Pilgrimage lesson make her reconsider what the friend actually missed.",
+  "sections": [
+    {
+      "heading": "Who else should hear?",
+      "certainty": "editorial",
+      "label": "B4 · lesson 3 · The Farewell Pilgrimage · PDF pp. 178–203",
+      "paragraphs": [
+        "In the report, the Prophet ﷺ asks those present to convey the message to those absent. He raises an unexpected possibility. Someone who hears it later may understand it better than someone who was there."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A listener becomes a teacher",
+      "certainty": "editorial",
+      "label": "B4 · lesson 3 · The Farewell Pilgrimage · PDF pp. 178–203",
+      "paragraphs": [
+        "Zoya sends the main point with its reference. Her friend asks a question about the difference between remembering words and understanding them. Zoya adds that question to the next discussion."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What can a later listener contribute to a conversation?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Being present first does not guarantee understanding best."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4406",
+      "usage": "Related teaching or report for The Farewell Pilgrimage. The classroom setting is fictional.",
+      "url": "https://sunnah.com/bukhari:4406"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "B4 · lesson 3 · The Farewell Pilgrimage · PDF pp. 178–203",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+[
+  {
+    "question": "Which card did Omar recover from under the chair?",
+    "options": [
+      "The plant",
+      "The shore",
+      "Drawing lots",
+      "The ship"
+    ],
+    "answer": "Drawing lots",
+    "explanation": "The missing card connected boarding the ship with what followed.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_deck",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "text-5",
+      "book"
+    ]
+  },
+  {
+    "question": "What happens immediately after the drawing of lots in 37:141–142?",
+    "options": [
+      "The ship reaches a harbour",
+      "The people build a shelter",
+      "The fish swallows Yūnus",
+      "A plant grows over Yūnus"
+    ],
+    "answer": "The fish swallows Yūnus",
+    "explanation": "The fish appears in the verse following the drawing of lots.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_deck",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "text-5",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the gourd belong in the shore scene?",
+    "options": [
+      "The sailors planted it before leaving",
+      "It was used to draw the lots",
+      "Its growth follows the account of being cast ashore",
+      "It was cargo carried aboard the ship"
+    ],
+    "answer": "Its growth follows the account of being cast ashore",
+    "explanation": "Verses 145 and 146 establish the sequence.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_deck",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "text-5",
+      "book"
+    ]
+  },
+  {
+    "question": "Which proposed label adds information absent from these verses?",
+    "options": [
+      "A drawing of lots",
+      "The exact species of the fish",
+      "A laden ship",
+      "A gourd plant"
+    ],
+    "answer": "The exact species of the fish",
+    "explanation": "The passage identifies a fish without giving a species.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_deck",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "text-5",
+      "book"
+    ]
+  }
+]

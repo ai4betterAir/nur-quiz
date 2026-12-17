@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_margin",
+  "title": "Whose Words Are in the Margin?",
+  "subtitle": "Al-Jaṣṣāṣ and legal interpretation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith7b_margin",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · D5 · supplement · Al-Jaṣṣāṣ and legal interpretation · PDF pp. 376–383. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A worksheet prints a verse, a summary of a scholar’s explanation and a student’s example in the same type. Nadia draws a box around each before anyone quotes the page.",
+  "sections": [
+    {
+      "heading": "One expression",
+      "certainty": "editorial",
+      "label": "D5 · supplement · Al-Jaṣṣāṣ and legal interpretation · PDF pp. 376–383",
+      "paragraphs": [
+        "The supplement discusses an expression in the purification passage at 4:43. Scholars have considered whether the expression about touching is literal or refers indirectly to intimate relations. A translation can already reflect an interpretation."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Three labels",
+      "certainty": "editorial",
+      "label": "D5 · supplement · Al-Jaṣṣāṣ and legal interpretation · PDF pp. 376–383",
+      "paragraphs": [
+        "The textbook describes how al-Jaṣṣāṣ argues for a Hanafi interpretation in Aḥkām al-Qurʾān. Nadia labels the boxes verse, scholarly reasoning and classroom example. She takes a practical question to her teacher."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What should a reader check before quoting a note beside a verse?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A verse, a jurist’s explanation and a learner’s example have different authorship."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:43",
+      "usage": "Related teaching or report for Al-Jaṣṣāṣ and legal interpretation. The classroom setting is fictional.",
+      "url": "https://quran.com/4/43"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "D5 · supplement · Al-Jaṣṣāṣ and legal interpretation · PDF pp. 376–383",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

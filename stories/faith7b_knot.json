@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_knot",
+  "title": "The Knot Beneath the Sail",
+  "subtitle": "Pride",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7b_knot",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · F7 · lesson 7 · Pride · PDF pp. 480–481. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Yara can name every part of the model yacht. When Dan offers to show her a knot, she tells him she has already read the whole manual.",
+  "sections": [
+    {
+      "heading": "Halfway across",
+      "certainty": "editorial",
+      "label": "F7 · lesson 7 · Pride · PDF pp. 480–481",
+      "paragraphs": [
+        "At the first trial the line slips and the sail hangs loose. Dan retrieves the model at the edge of the pond. This time Yara asks him to slow down so she can copy the knot."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Changing teachers",
+      "certainty": "editorial",
+      "label": "F7 · lesson 7 · Pride · PDF pp. 480–481",
+      "paragraphs": [
+        "Dan ties the knot twice. Yara shows him how to use the diagram to adjust the sail. On the next run, both stay at the bank to watch the line hold."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "When have you needed someone else’s practical skill to use something you read?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Humility makes room for someone else’s knowledge alongside your own."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "31:18",
+      "usage": "Related principle for this original fictional story about pride.",
+      "url": "https://quran.com/31/18"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "F7 · lesson 7 · Pride · PDF pp. 480–481",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

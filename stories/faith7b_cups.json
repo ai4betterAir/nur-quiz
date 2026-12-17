@@ -1,0 +1,79 @@
+{
+  "id": "faith7b_cups",
+  "title": "The Cup Beside the Microphone",
+  "subtitle": "Reform",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7b_cups",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · F11 · lesson 11 · Reform · PDF pp. 491–493. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "On Monday, Adeel asks the whole school to stop leaving cups around the hall. When he steps away from the microphone, the caretaker hands him a cup with his own name on it.",
+  "sections": [
+    {
+      "heading": "First the stage",
+      "certainty": "editorial",
+      "label": "F11 · lesson 11 · Reform · PDF pp. 491–493",
+      "paragraphs": [
+        "Adeel nearly explains how busy he has been. Instead he thanks the caretaker and washes the cup. He finds two more behind the curtain from Friday’s rehearsal."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A habit for the speakers",
+      "certainty": "editorial",
+      "label": "F11 · lesson 11 · Reform · PDF pp. 491–493",
+      "paragraphs": [
+        "On Tuesday he adds a minute at the end of each rehearsal for everyone to check the stage. He stays for that minute too. By Friday nobody needs the caretaker to remind them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What small action would make a request you often make of others more believable?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A call for change carries more weight when the speaker practises it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "61:2",
+      "usage": "Related principle for this original fictional story about reform.",
+      "url": "https://quran.com/61/2"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "61:3",
+      "usage": "Related principle for this original fictional story about reform.",
+      "url": "https://quran.com/61/3"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "F11 · lesson 11 · Reform · PDF pp. 491–493",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

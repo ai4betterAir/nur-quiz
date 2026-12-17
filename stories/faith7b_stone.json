@@ -1,0 +1,89 @@
+{
+  "id": "faith7b_stone",
+  "title": "What a Label on a Rock Can Tell Us",
+  "subtitle": "The Thamudic script supplement",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith7b_stone",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · A5 · supplement · The Thamudic script supplement · PDF pp. 116–121. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "At a museum workshop, Nabil sees the label “Thamudic” beside a photograph of writing on stone. He starts a caption saying he knows exactly which tribe the writer belonged to. His partner asks what evidence supports that extra sentence.",
+  "sections": [
+    {
+      "heading": "A name used by researchers",
+      "certainty": "editorial",
+      "label": "A5 · supplement · The Thamudic script supplement · PDF pp. 116–121",
+      "paragraphs": [
+        "The Online Corpus of the Inscriptions of Ancient North Arabia explains that Thamudic has been used for several groups of inscriptions. The label alone cannot establish that a writer belonged to the people of Thamūd."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "corpus",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two different questions",
+      "certainty": "editorial",
+      "label": "A5 · supplement · The Thamudic script supplement · PDF pp. 116–121",
+      "paragraphs": [
+        "Qur’an 26:149 describes homes carved in mountains. That tells Nabil about a skill mentioned in the passage. Establishing who carved a particular inscription needs its own evidence. He records what the label says and leaves the writer unidentified."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "corpus",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What would you ask a curator before identifying an ancient writer?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A script label, the identity of a writer and a description of architecture are different kinds of evidence."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "26:149",
+      "usage": "Related teaching or report for The Thamudic script supplement. The classroom setting is fictional.",
+      "url": "https://quran.com/26/149"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:36",
+      "usage": "Related teaching or report for The Thamudic script supplement. The classroom setting is fictional.",
+      "url": "https://quran.com/17/36"
+    },
+    {
+      "id": "corpus",
+      "kind": "reference",
+      "title": "Online Corpus of the Inscriptions of Ancient North Arabia",
+      "locator": "Thamudic",
+      "usage": "The script label alone cannot identify a writer’s tribe.",
+      "url": "https://ociana.osu.edu/scripts_thamudic"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "A5 · supplement · The Thamudic script supplement · PDF pp. 116–121",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

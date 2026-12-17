@@ -1,0 +1,89 @@
+{
+  "id": "faith7b_link",
+  "title": "Why the Bookmarks Come in Pairs",
+  "subtitle": "Explaining a verse with another passage",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith7b_link",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · D2 · lesson 2 · Explaining a verse with another passage · PDF pp. 302–333. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Saif finds a bookmark at a verse about belief and wrongdoing. A thread ties it to another bookmark in Luqmān’s advice to his son.",
+  "sections": [
+    {
+      "heading": "A question about a word",
+      "certainty": "editorial",
+      "label": "D2 · lesson 2 · Explaining a verse with another passage · PDF pp. 302–333",
+      "paragraphs": [
+        "The Companions were concerned when they heard the verse now numbered 6:82. If wrongdoing here meant every wrong a person had ever done, who could be safe?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "The verse on the other end",
+      "certainty": "editorial",
+      "label": "D2 · lesson 2 · Explaining a verse with another passage · PDF pp. 302–333",
+      "paragraphs": [
+        "The report connects their concern with 31:13. Luqmān calls associating partners with Allah a great wrong. Saif writes shirk beside this use of the word. He leaves room for other meanings in other passages."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why would replacing the word in every verse go beyond this explanation?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A related passage can clarify a particular use of a word."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:82",
+      "usage": "Related teaching or report for Explaining a verse with another passage. The classroom setting is fictional.",
+      "url": "https://quran.com/6/82"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "31:13",
+      "usage": "Related teaching or report for Explaining a verse with another passage. The classroom setting is fictional.",
+      "url": "https://quran.com/31/13"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "32",
+      "usage": "Related teaching or report for Explaining a verse with another passage. The classroom setting is fictional.",
+      "url": "https://sunnah.com/bukhari:32"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "D2 · lesson 2 · Explaining a verse with another passage · PDF pp. 302–333",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

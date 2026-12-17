@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_receipt",
+  "title": "A Receipt Under the Till",
+  "subtitle": "Truth and fair dealing",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7b_receipt",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · F12 · lesson 12 · Truth and fair dealing · PDF pp. 494–497. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A customer returns to the school fair and says she paid for two notebooks but received one. Jamal remembers handing her a bag. He nearly tells her she must be mistaken.",
+  "sections": [
+    {
+      "heading": "Checking before answering",
+      "certainty": "editorial",
+      "label": "F12 · lesson 12 · Truth and fair dealing · PDF pp. 494–497",
+      "paragraphs": [
+        "He invites her to the side of the counter and checks the receipt. It shows payment for two. Under the till sits a labelled notebook that slipped out during packing."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A fair ending",
+      "certainty": "editorial",
+      "label": "F12 · lesson 12 · Truth and fair dealing · PDF pp. 494–497",
+      "paragraphs": [
+        "Jamal apologises and hands it over. The customer thanks him for checking. He now counts the books aloud with each customer before closing the bag."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you be courteous about a claim while still checking whether it is true?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Gentleness during a disagreement leaves room to discover and correct an error."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2076",
+      "usage": "Related principle for this original fictional story about truth and fair dealing.",
+      "url": "https://sunnah.com/bukhari:2076"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "F12 · lesson 12 · Truth and fair dealing · PDF pp. 494–497",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

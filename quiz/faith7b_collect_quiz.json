@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Whose name appears on both of Amina’s cards as a worker?",
+    "options": [
+      "Zayd ibn Thābit",
+      "ʿUmar",
+      "Abū Bakr",
+      "Ḥafṣah"
+    ],
+    "answer": "Zayd ibn Thābit",
+    "explanation": "Zayd had a part in both projects.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_collect",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What prompted ʿUmar’s concern after Yamāmah?",
+    "options": [
+      "A request from a museum",
+      "The return of some sheets",
+      "The loss of reciters",
+      "A shortage of ink"
+    ],
+    "answer": "The loss of reciters",
+    "explanation": "Deaths among those who knew the Qur’an prompted concern for its preservation.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_collect",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What did Zayd consult during the earlier search?",
+    "options": [
+      "Written material and memorised recitation",
+      "Only a set of regional copies",
+      "Only material from one household",
+      "A single list of chapter names"
+    ],
+    "answer": "Written material and memorised recitation",
+    "explanation": "The account describes both written and remembered material.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_collect",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair of labels fits the cards in time order?",
+    "options": [
+      "Collect twice under ʿUthmān",
+      "Collect under Abū Bakr, copy under ʿUthmān",
+      "Copy twice under Abū Bakr",
+      "Copy under ʿUthmān, collect under Abū Bakr"
+    ],
+    "answer": "Collect under Abū Bakr, copy under ʿUthmān",
+    "explanation": "The later project used the sheets preserved from the earlier one.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_collect",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

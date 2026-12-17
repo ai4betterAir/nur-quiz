@@ -1,0 +1,79 @@
+{
+  "id": "faith7b_tomorrow",
+  "title": "A Column Full of Tomorrows",
+  "subtitle": "Kaʿb’s account of Tabūk",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith7b_tomorrow",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · B3 · lesson 3 · Kaʿb’s account of Tabūk · PDF pp. 178–203. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "On a page about the expedition to Tabūk, Imran draws two columns. One is for what Kaʿb ibn Mālik intended to do. The other is for what he had actually prepared when the travellers left.",
+  "sections": [
+    {
+      "heading": "The growing gap",
+      "certainty": "editorial",
+      "label": "B3 · lesson 3 · Kaʿb’s account of Tabūk · PDF pp. 178–203",
+      "paragraphs": [
+        "Kaʿb describes setting out to prepare and returning without accomplishing the task. He kept thinking he could catch up. Imran fills one column with plans while the other remains empty."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What came later",
+      "certainty": "editorial",
+      "label": "B3 · lesson 3 · Kaʿb’s account of Tabūk · PDF pp. 178–203",
+      "paragraphs": [
+        "The report goes on to describe Kaʿb’s honesty on the Prophet’s return. Qur’an 9:118 speaks of the distress of three people and Allah turning to them in mercy. Imran separates the delay, the later admission and the eventual relief on his timeline."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What evidence would you accept that a planned task has actually begun?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An intention, a completed action and an honest account afterwards belong at different points on a timeline."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4418",
+      "usage": "Related teaching or report for Kaʿb’s account of Tabūk. The classroom setting is fictional.",
+      "url": "https://sunnah.com/bukhari:4418"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "9:118",
+      "usage": "Related teaching or report for Kaʿb’s account of Tabūk. The classroom setting is fictional.",
+      "url": "https://quran.com/9/118"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "B3 · lesson 3 · Kaʿb’s account of Tabūk · PDF pp. 178–203",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

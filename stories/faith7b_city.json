@@ -1,0 +1,89 @@
+{
+  "id": "faith7b_city",
+  "title": "The City That Changed Its Ending",
+  "subtitle": "Yūnus and the people of Nineveh",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith7b_city",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · A1 · lesson 1 · Yūnus and the people of Nineveh · PDF pp. 18–43. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A library display has two empty spaces beneath a map of Nineveh. One asks what the people did. The other asks what happened to them. Fariha has written “They were warned” across both spaces.",
+  "sections": [
+    {
+      "heading": "A decision by a community",
+      "certainty": "editorial",
+      "label": "A1 · lesson 1 · Yūnus and the people of Nineveh · PDF pp. 18–43",
+      "paragraphs": [
+        "The textbook identifies Nineveh as the city of Yūnus. In Qur’an 10:98, Fariha finds a more important detail about his people. They believed, and Allah lifted the punishment that threatened them in this life."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A small phrase at the end",
+      "certainty": "editorial",
+      "label": "A1 · lesson 1 · Yūnus and the people of Nineveh · PDF pp. 18–43",
+      "paragraphs": [
+        "The class compares 37:148. The people enjoyed life for a time. Fariha adds those last three words to her caption. The relief was real, but the passage gives no promise of endless life on earth."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which source would you use to check the place name and which to check the outcome?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The people’s response and the relief Allah granted are two distinct parts of the account."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "10:98",
+      "usage": "Related teaching or report for Yūnus and the people of Nineveh. The classroom setting is fictional.",
+      "url": "https://quran.com/10/98"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:147",
+      "usage": "Related teaching or report for Yūnus and the people of Nineveh. The classroom setting is fictional.",
+      "url": "https://quran.com/37/147"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:148",
+      "usage": "Related teaching or report for Yūnus and the people of Nineveh. The classroom setting is fictional.",
+      "url": "https://quran.com/37/148"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "A1 · lesson 1 · Yūnus and the people of Nineveh · PDF pp. 18–43",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

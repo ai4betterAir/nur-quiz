@@ -1,0 +1,79 @@
+{
+  "id": "faith7b_familiar",
+  "title": "A Verse They Already Knew",
+  "subtitle": "The death of the Prophet ﷺ",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith7b_familiar",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · B5 · lesson 4 · The death of the Prophet ﷺ · PDF pp. 204–225. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Kareem reads that a familiar verse seemed almost new to people gathered after the Prophet’s death. He writes “a new revelation” in his summary. His partner asks him to look again at the comparison.",
+  "sections": [
+    {
+      "heading": "A reminder in grief",
+      "certainty": "editorial",
+      "label": "B5 · lesson 4 · The death of the Prophet ﷺ · PDF pp. 204–225",
+      "paragraphs": [
+        "Abū Bakr recited Qur’an 3:144 to the people. It describes Muḥammad ﷺ as a messenger and recalls that messengers before him had passed away. The gathering was confronting a painful loss."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The force of a comparison",
+      "certainty": "editorial",
+      "label": "B5 · lesson 4 · The death of the Prophet ﷺ · PDF pp. 204–225",
+      "paragraphs": [
+        "The report describes the effect as though people had not known the verse until that moment. Kareem changes his note. The words were already revealed. Their relevance was suddenly clear to the listeners."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "When might familiar words acquire a new meaning for a listener?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A description of the impact of hearing a verse does not date its revelation."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4454",
+      "usage": "Related teaching or report for The death of the Prophet ﷺ. The classroom setting is fictional.",
+      "url": "https://sunnah.com/bukhari:4454"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:144",
+      "usage": "Related teaching or report for The death of the Prophet ﷺ. The classroom setting is fictional.",
+      "url": "https://quran.com/3/144"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "B5 · lesson 4 · The death of the Prophet ﷺ · PDF pp. 204–225",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

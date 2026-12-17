@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_roll",
+  "title": "The Last Roll of Blue Tape",
+  "subtitle": "Integrity",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7b_roll",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · F1 · lesson 1 · Integrity · PDF pp. 466–468. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Rafi has just finished his model bridge when he sees the drama club’s initials inside the empty tape roll. He had taken it from the shared cupboard without looking.",
+  "sections": [
+    {
+      "heading": "An awkward discovery",
+      "certainty": "editorial",
+      "label": "F1 · lesson 1 · Integrity · PDF pp. 466–468",
+      "paragraphs": [
+        "The bridge is due in ten minutes. Pulling the tape off will ruin it and leave the club with a sticky bundle. Rafi takes the roll to the drama teacher and explains."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An agreed repair",
+      "certainty": "editorial",
+      "label": "F1 · lesson 1 · Integrity · PDF pp. 466–468",
+      "paragraphs": [
+        "The club needs tape for rehearsal. With the teacher’s agreement, Rafi swaps in an unused roll from his own kit. He labels the cupboard shelves before going home."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What if Rafi had no spare roll to offer?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Repairing a mistake begins with telling the owner and finding an acceptable remedy."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:58",
+      "usage": "Related principle for this original fictional story about integrity.",
+      "url": "https://quran.com/4/58"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "F1 · lesson 1 · Integrity · PDF pp. 466–468",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Which colour marks the route in Ibrahim’s exercise?",
+    "options": [
+      "Gold",
+      "Red",
+      "Green",
+      "Blue"
+    ],
+    "answer": "Green",
+    "explanation": "His green marks follow the transmitters.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_chain",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What is the name for the reported text itself?",
+    "options": [
+      "Tafsīr",
+      "Matn",
+      "Isnād",
+      "Fiqh"
+    ],
+    "answer": "Matn",
+    "explanation": "Matn refers to the wording being transmitted.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_chain",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which question concerns the matn of this particular report?",
+    "options": [
+      "How many transmitters appear before ʿUmar?",
+      "What role does intention play in an action?",
+      "Which person passed the report along?",
+      "Who heard the words from ʿUmar?"
+    ],
+    "answer": "What role does intention play in an action?",
+    "explanation": "The teaching about intentions belongs to the reported message.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_chain",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Two students agree on the wording but list different routes. What should they compare first?",
+    "options": [
+      "The colour of the paper",
+      "Their chains of transmitters",
+      "The font used for the wording",
+      "Their translation of intention"
+    ],
+    "answer": "Their chains of transmitters",
+    "explanation": "The difference they spotted concerns the isnād.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_chain",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

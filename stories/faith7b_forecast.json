@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_forecast",
+  "title": "Tomorrow in Pencil",
+  "subtitle": "Destiny and the unseen",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7b_forecast",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · F9 · lesson 9 · Destiny and the unseen · PDF pp. 484–487. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "The school garden club plans to open its first flower stall on Saturday. Rayan writes “Sold out by noon” across the board on Thursday. His friend asks where the sales figures came from.",
+  "sections": [
+    {
+      "heading": "A hopeful estimate",
+      "certainty": "editorial",
+      "label": "F9 · lesson 9 · Destiny and the unseen · PDF pp. 484–487",
+      "paragraphs": [
+        "Last year the flowers sold quickly. This year the club has more plants, a different location and a forecast of rain. Rayan can make an estimate, but he cannot see what tomorrow will bring."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two chalk lines",
+      "certainty": "editorial",
+      "label": "F9 · lesson 9 · Destiny and the unseen · PDF pp. 484–487",
+      "paragraphs": [
+        "He puts the target on one line and leaves a space for actual sales below it. The group prepares a shelter and asks Allah for a good day."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What can you plan carefully even when the result is hidden from you?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A prediction based on evidence is still different from knowledge of the unseen."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "31:34",
+      "usage": "Related principle for this original fictional story about destiny and the unseen.",
+      "url": "https://quran.com/31/34"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "F9 · lesson 9 · Destiny and the unseen · PDF pp. 484–487",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

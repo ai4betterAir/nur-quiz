@@ -1,0 +1,99 @@
+{
+  "id": "faith7b_turn",
+  "title": "A Turn at the Water",
+  "subtitle": "Ṣāliḥ and the she-camel",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith7b_turn",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · A3 · lesson 2 · Ṣāliḥ and the she-camel · PDF pp. 72–115. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Two pupils draw the same pool for a lesson about Ṣāliḥ and Thamūd. One splits the pool into equal halves. The other draws a calendar beside it. They take the drawings to their teacher.",
+  "sections": [
+    {
+      "heading": "How the water was shared",
+      "certainty": "editorial",
+      "label": "A3 · lesson 2 · Ṣāliḥ and the she-camel · PDF pp. 72–115",
+      "paragraphs": [
+        "In 26:155, the she-camel has a turn to drink and the people have an appointed day. The next verse warns them against harming her. The teacher asks what a line through the pool might suggest."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "A test of conduct",
+      "certainty": "editorial",
+      "label": "A3 · lesson 2 · Ṣāliḥ and the she-camel · PDF pp. 72–115",
+      "paragraphs": [
+        "The class reads 54:27–28, where the she-camel is described as a test and the turns at the water are emphasised. They keep the calendar. They leave the number of litres blank because the account gives no measured volume."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would you illustrate a turn without inventing an amount?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Respecting the appointed turn was part of the community’s test."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "26:155",
+      "usage": "Related teaching or report for Ṣāliḥ and the she-camel. The classroom setting is fictional.",
+      "url": "https://quran.com/26/155"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "26:156",
+      "usage": "Related teaching or report for Ṣāliḥ and the she-camel. The classroom setting is fictional.",
+      "url": "https://quran.com/26/156"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "54:27",
+      "usage": "Related teaching or report for Ṣāliḥ and the she-camel. The classroom setting is fictional.",
+      "url": "https://quran.com/54/27"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "54:28",
+      "usage": "Related teaching or report for Ṣāliḥ and the she-camel. The classroom setting is fictional.",
+      "url": "https://quran.com/54/28"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "A3 · lesson 2 · Ṣāliḥ and the she-camel · PDF pp. 72–115",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

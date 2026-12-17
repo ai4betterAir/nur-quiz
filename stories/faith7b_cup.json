@@ -1,0 +1,69 @@
+{
+  "id": "faith7b_cup",
+  "title": "The Cup With a Chipped Handle",
+  "subtitle": "Happiness and contentment",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7b_cup",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · F17 · lesson 17 · Happiness and contentment · PDF pp. 512–514. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "At a pottery exhibition, Omar wants the tallest glazed jug. He counts his coins twice. On the walk home, all he can think about is the money he lacks.",
+  "sections": [
+    {
+      "heading": "At the kitchen sink",
+      "certainty": "editorial",
+      "label": "F17 · lesson 17 · Happiness and contentment · PDF pp. 512–514",
+      "paragraphs": [
+        "After the hot walk his grandmother offers cool water in a familiar cup with a chipped handle. Omar drinks slowly. For the first time that afternoon he notices how thirsty he was."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different list",
+      "certainty": "editorial",
+      "label": "F17 · lesson 17 · Happiness and contentment · PDF pp. 512–514",
+      "paragraphs": [
+        "Grandmother recalls a teaching about richness of the heart. Omar keeps his savings plan for the jug. Beside it he lists what has already made his day good, beginning with water and company."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Can a person save for something beautiful and still feel content today?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Contentment lets us appreciate what we have while working towards a goal."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6446",
+      "usage": "Related principle for this original fictional story about happiness and contentment.",
+      "url": "https://sunnah.com/bukhari:6446"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "F17 · lesson 17 · Happiness and contentment · PDF pp. 512–514",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}

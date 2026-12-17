@@ -1,0 +1,79 @@
+{
+  "id": "faith7b_echo",
+  "title": "An Echo in Makkah",
+  "subtitle": "The entry into Makkah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith7b_echo",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7b · B2 · lesson 2 · The entry into Makkah · PDF pp. 150–177. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Huda is preparing an audio guide about the entry into Makkah. One source describes a place and an action. A second contains words about truth and falsehood. She wants listeners to understand why she needs both.",
+  "sections": [
+    {
+      "heading": "The setting",
+      "certainty": "editorial",
+      "label": "B2 · lesson 2 · The entry into Makkah · PDF pp. 150–177",
+      "paragraphs": [
+        "Ibn Masʿūd’s report describes the Prophet ﷺ at the Kaʿbah during the conquest. It records his action against the idols around it and connects that moment with words about truth arriving and falsehood passing away."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The words and the event",
+      "certainty": "editorial",
+      "label": "B2 · lesson 2 · The entry into Makkah · PDF pp. 150–177",
+      "paragraphs": [
+        "Huda reads Qur’an 17:81 and recognises the phrase. She introduces the event through the report and the meaning through the verse. The verse itself does not give the number of idols or the date of entry."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you credit both sources in a short audio guide?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The report identifies an occasion when the verse was recited. The verse expresses the message."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4287",
+      "usage": "Related teaching or report for The entry into Makkah. The classroom setting is fictional.",
+      "url": "https://sunnah.com/bukhari:4287"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:81",
+      "usage": "Related teaching or report for The entry into Makkah. The classroom setting is fictional.",
+      "url": "https://quran.com/17/81"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7b",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7b.pdf",
+      "locator": "B2 · lesson 2 · The entry into Makkah · PDF pp. 150–177",
+      "usage": "Feizel Chothia, Book 7b. Lesson theme and background for this original example."
+    }
+  ]
+}
