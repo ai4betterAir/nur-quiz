@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Where does Amal take the pouch for safekeeping?",
+    "options": [
+      "Home in her schoolbag",
+      "To the playground shop",
+      "To a friend’s desk",
+      "To the librarian"
+    ],
+    "answer": "To the librarian",
+    "explanation": "The librarian can look after the pouch and help find its owner.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_pouch",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What was hidden inside the flap?",
+    "options": [
+      "A stitched moon",
+      "A paper boat",
+      "A green feather",
+      "A brass bell"
+    ],
+    "answer": "A stitched moon",
+    "explanation": "The moon was a small detail that the owner could recognise.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_pouch",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which two features in al-Bukhārī 2427 help explain the librarian’s idea?",
+    "options": [
+      "The weather and the time",
+      "The weight of the desk and chair",
+      "The container and its tie",
+      "The finder’s age and shoes"
+    ],
+    "answer": "The container and its tie",
+    "explanation": "Remembering the way a lost item was held and tied can help identify it. The red cord plays that role here.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_pouch",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why might a notice showing every detail make the return harder?",
+    "options": [
+      "Someone could repeat the details without knowing the pouch",
+      "The owner would forget where the library is",
+      "It would make the pouch too heavy",
+      "Nobody could read a notice with a picture"
+    ],
+    "answer": "Someone could repeat the details without knowing the pouch",
+    "explanation": "Keeping one identifying feature back gives the librarian a way to check a claim independently.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_pouch",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

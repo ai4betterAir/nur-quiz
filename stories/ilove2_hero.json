@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_hero",
+  "title": "A Hero in the Kitchen",
+  "subtitle": "What did the hero do before leaving home?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "ilove2_hero",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter E1 · PDF pp. 168–177. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "For a class talk about heroes, Ismail draws a large gold cup. His teacher asks him to show one thing he could actually copy from a person he admires. Ismail takes the paper home.",
+  "sections": [
+    {
+      "heading": "An answer from the household",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E1 · PDF pp. 168–177",
+      "paragraphs": [
+        "He learns that someone once asked ʿĀʾishah what the Prophet ﷺ did at home. She described him serving his family. When the time for prayer came, he went to pray. Ismail thinks about Qur’an 33:21, which points to the Messenger as an excellent example."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different picture",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E1 · PDF pp. 168–177",
+      "paragraphs": [
+        "On the other side of the paper he draws a stack of washed bowls. Under it he writes about his older sister drying the dishes while Dad packs lunches. The next morning Ismail picks up a tea towel. Now he has something to tell the class about trying the example himself."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose someone you admire. Describe one ordinary action you could copy this week."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Following an example begins with something I can do in my own home."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:21",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/33/21"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "676",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:676"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter E1 · PDF pp. 168–177",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

@@ -159,3 +159,7 @@
 @media (min-width: 1040px) {
   .reading-shelf .book-feature:is([href="tarbiyah3.html"], [href="junior.html"]) { grid-column: span 2; }
 }
+.reading-shelf .book-feature[href="ilove2.html"] { background: linear-gradient(110deg, #374b18, #526d24); }
+@media (min-width: 761px) {
+  .reading-shelf .book-feature[href="ilove2.html"] { grid-column: 1 / -1; }
+}

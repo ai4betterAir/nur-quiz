@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **4,158 questions** across 805 readings. These include 787 stories with 3,972 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. That makes 3,701 additions in 755 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 4,288 active questions across the site.
+Islamic Studies now has **4,258 questions** across 830 readings. These include 812 stories with 4,072 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. That makes 3,801 additions in 780 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 4,388 active questions across the site.
+
+[Read I Love Islam · Level 2](https://ai4betterair.github.io/nur-quiz/ilove2.html) · [Review all 25 chapters](ilove2-plan.md)
 
 [Read Islamic Studies & Tarbiyah Grade 3](https://ai4betterair.github.io/nur-quiz/tarbiyah3.html) · [Review the five units](tarbiyah3-plan.md)
 
@@ -48,7 +50,7 @@ Islamic Studies now has **4,158 questions** across 805 readings. These include 7
 
 ## Coverage by book
 
-The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first ten releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first eleven releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
@@ -72,7 +74,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | Grade 4 Akhlaq | 19 | 76 | One scenario for each chapter. [Page map and sources](akhlaq4-plan.md). |
 | My First Islamic Studies Book · Junior Level | 30 | 120 | Selected readings across all 14 sections. [Coverage of the 100 review prompts](junior-plan.md). |
 | Islamic Studies & Tarbiyah · Grade 3 | 25 | 100 | Five readings in each unit. [Edition and lesson map](tarbiyah3-plan.md). |
-| **Total** | **755** | **3,701** | |
+| I Love Islam · International Edition 2 | 25 | 100 | One reading per chapter across five units. [Page map and sources](ilove2-plan.md). |
+| **Total** | **780** | **3,801** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -80,15 +83,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 373 | 386 |
-| Hadith | 5 | 597 | 602 |
-| Seerah | 28 | 686 | 714 |
-| Fiqh (Islamic Rulings) | 5 | 86 | 91 |
-| Islamic History | 21 | 429 | 450 |
-| Prophets in Islam | 375 | 433 | 808 |
-| Worship (Ibadah) | 5 | 323 | 328 |
-| Islamic Manners and Character | 5 | 774 | 779 |
-| **Islamic Studies** | **457** | **3,701** | **4,158** |
+| Qur’an | 13 | 377 | 390 |
+| Hadith | 5 | 601 | 606 |
+| Seerah | 28 | 702 | 730 |
+| Fiqh (Islamic Rulings) | 5 | 98 | 103 |
+| Islamic History | 21 | 437 | 458 |
+| Prophets in Islam | 375 | 449 | 824 |
+| Worship (Ibadah) | 5 | 339 | 344 |
+| Islamic Manners and Character | 5 | 798 | 803 |
+| **Islamic Studies** | **457** | **3,801** | **4,258** |
 
 ## Review still needed
 
@@ -9091,3 +9094,278 @@ Islamic Studies & Tarbiyah · Grade 3 · Unit 5 · Printed pp. 86, 89–90 · Ap
 2. Which choice protects Noor’s privacy?
 3. How does ḥayāʾ help Hana at the art display?
 4. What could Hana ask that supports learning without spying?
+
+### 756. [The Unsigned Picture](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_brush)
+
+I Love Islam · International Edition 2 · Chapter A1 · PDF pp. 12–17 · Put intention and prayer before recognition.
+
+[Answers and explanations](../quiz/ilove2_brush_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. What helped the little girl find the donation box?
+2. What did Hiba put off so she could pray on time?
+3. Which thought describes Hiba’s niyyah for making the sign?
+4. A second pupil paints an identical arrow. What can we learn from looking at both signs?
+
+### 757. [The Garden Gate](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_garden)
+
+I Love Islam · International Edition 2 · Chapter A2 · PDF pp. 18–27 · Trace permission, a boundary and the acceptance of repentance.
+
+[Answers and explanations](../quiz/ilove2_garden_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Who shared the garden with Ādam in this lesson?
+2. How many trees did the instruction tell them to stay away from?
+3. Why does Naim remove most of the fences from his drawing?
+4. Which event from Qur’an 2:37 belongs after the mistake in Naim’s account?
+
+### 758. [The Crow in the Soil](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_crow)
+
+I Love Islam · International Edition 2 · Chapter A3 · PDF pp. 28–33 · Read the answers to envy in the account of Ādam’s sons.
+
+[Answers and explanations](../quiz/ilove2_crow_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. How did the brother feel after watching the bird in the account?
+2. Which happened first in Maryam’s account?
+3. What reason did the threatened brother give for choosing restraint?
+4. A friend wins a place on the team that you wanted. What could you do before anger turns into hurtful words?
+
+### 759. [Two Mountains in Two Lines](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_peak)
+
+I Love Islam · International Edition 2 · Chapter A4 · PDF pp. 34–43 · Distinguish a comparison from the refuge Nūḥ’s son imagined.
+
+[Answers and explanations](../quiz/ilove2_peak_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Who called out to his son from the Ark?
+2. Where did the son expect to find shelter from the flood?
+3. How does the use of “mountain” change between Qur’an 11:42 and 11:43?
+4. What came between Nūḥ and his son after the warning about Allah’s mercy?
+
+### 760. [Who Filled the Picnic Basket?](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_table)
+
+I Love Islam · International Edition 2 · Chapter A5 · PDF pp. 44–51 · Follow Ibrāhīm’s account of creation, guidance and provision.
+
+[Answers and explanations](../quiz/ilove2_table_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Which picture matches Ibrāhīm’s words about food and drink?
+2. What does the signpost in the picnic drawing stand for?
+3. Which pair appears together in Ibrāhīm’s description in Qur’an 26:78?
+4. Why can Adam thank Mum and also praise Allah for lunch?
+
+### 761. [A Spare Turn](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_ticket)
+
+I Love Islam · International Edition 2 · Chapter A6 · PDF pp. 52–60 · Practise taqwā when a choice is private.
+
+[Answers and explanations](../quiz/ilove2_ticket_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. How many turns had Noor paid for at the stall?
+2. Who could see Noor’s choice even while the volunteer looked away?
+3. Why was asking about a bonus a fair first step?
+4. What would show the same taqwā if Noor found extra change in her pocket at home?
+
+### 762. [The Winter Road and the Summer Road](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_seasons)
+
+I Love Islam · International Edition 2 · Chapter B1 · PDF pp. 62–71 · Read al-Fīl alongside the neighbouring surah about Quraysh.
+
+[Answers and explanations](../quiz/ilove2_seasons_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Which surah comes straight after al-Fīl in Zayd’s copy of the Qur’an?
+2. Which two seasons does Zayd use for the trade journeys?
+3. What two gifts do the loaf and shelter represent in Zayd’s drawing?
+4. What response to those blessings does verse 3 of Quraysh call for?
+
+### 763. [Two Names for One Messenger](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_names)
+
+I Love Islam · International Edition 2 · Chapter B2 · PDF pp. 72–79 · Connect Muḥammad and Aḥmad using two verses and a hadith.
+
+[Answers and explanations](../quiz/ilove2_names_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Which name does Salma find in Qur’an 3:144?
+2. What place does the tent in Salma’s album help her remember?
+3. Who gives news of the messenger named Aḥmad in Qur’an 61:6?
+4. How does the hadith about the Prophet’s names settle the album question?
+
+### 764. [A Place Beside Grandfather](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_mat)
+
+I Love Islam · International Edition 2 · Chapter B3 · PDF pp. 80–89 · Follow the care offered by the Prophet’s grandfather and uncle.
+
+[Answers and explanations](../quiz/ilove2_mat_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Who made room for the young Muḥammad ﷺ on a special mat?
+2. Which two fingers did the Prophet ﷺ hold up when he spoke of caring for an orphan?
+3. What did the Prophet show with the closeness of two fingers in al-Bukhārī 5304?
+4. Which action at school best reflects the welcome shown by the grandfather?
+
+### 765. [Both Sides of the Stall](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_stall)
+
+I Love Islam · International Edition 2 · Chapter B4 · PDF pp. 90–97 · Explore how both a buyer and a seller can act honestly.
+
+[Answers and explanations](../quiz/ilove2_stall_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Which fault did Asma show the buyer before he chose the train?
+2. Which title means “the trustworthy” in Harun’s lesson?
+3. Who is asked to be truthful in the teaching about the sale in al-Bukhārī 2079?
+4. The two children finish the sale at the agreed price. What else matters for the blessing mentioned in the hadith?
+
+### 766. [The Parcel from Syria](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_partners)
+
+I Love Islam · International Edition 2 · Chapter B5 · PDF pp. 98–103 · Trace trust in trade and mercy in marriage.
+
+[Answers and explanations](../quiz/ilove2_partners_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Who entrusted goods to Muḥammad ﷺ for the trading trip in this chapter?
+2. Where did the business journey in the textbook take him?
+3. Which pair of qualities in Qur’an 30:21 helps explain the lesson about marriage?
+4. What connects Khadījah’s response after the first revelation with the marriage lesson?
+
+### 767. [A Little Rider](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_wait)
+
+I Love Islam · International Edition 2 · Chapter B6 · PDF pp. 104–110 · Distinguish what worshippers observed from what the Prophet later explained.
+
+[Answers and explanations](../quiz/ilove2_wait_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Which part of the prayer lasted longer than the people expected?
+2. Where did a worshipper see the little child during the long pause?
+3. Which idea was a possibility the worshippers considered before they asked?
+4. Which detail belongs under “What we learnt afterwards” in Ilyas’s notebook?
+
+### 768. [The Jug Beside the Tap](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_tap)
+
+I Love Islam · International Edition 2 · Chapter C1 · PDF pp. 112–119 · Conserve water while completing wudu carefully.
+
+[Answers and explanations](../quiz/ilove2_tap_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. What was happening to the water as Yusuf fixed his sleeve?
+2. What did a mudd measure in the report about wudu?
+3. Which change saves water without missing a step of wudu?
+4. Why use a jug during the demonstration?
+
+### 769. [The Zigzag Pattern](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_pattern)
+
+I Love Islam · International Edition 2 · Chapter C2 · PDF pp. 120–129 · Recognise distractions and develop humility in prayer.
+
+[Answers and explanations](../quiz/ilove2_pattern_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. What kept catching Hana’s attention during prayer?
+2. What drew the Prophet’s attention in the report in al-Bukhārī 373?
+3. Which word describes the humble attention Hana is learning about in prayer?
+4. Which lesson can Hana reasonably draw from the change of garment?
+
+### 770. [A Question After Three Tries](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_coach)
+
+I Love Islam · International Edition 2 · Chapter C3 · PDF pp. 130–137 · Explore how a learner asked for help and learnt to slow down.
+
+[Answers and explanations](../quiz/ilove2_coach_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. What did the man do after praying when he came to the Prophet ﷺ?
+2. What did the man ask for when he had tried again?
+3. What made the Prophet’s instructions useful for someone rushing through prayer?
+4. Which request follows the learner’s example most closely?
+
+### 771. [The Forgotten Sip](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_sip)
+
+I Love Islam · International Edition 2 · Chapter C4 · PDF pp. 138–148 · Distinguish forgetting during a fast from deliberate eating and drinking.
+
+[Answers and explanations](../quiz/ilove2_sip_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. What did Farah forget when she took the sip?
+2. What did Farah do when she remembered her fast?
+3. Why does Sara underline “forgot” in her notes?
+4. Which note belongs with Qur’an 2:185 instead of the report about Farah’s sip?
+
+### 772. [Arrows Across the World](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_arrows)
+
+I Love Islam · International Edition 2 · Chapter D1 · PDF pp. 150–157 · Connect different local prayer directions to one destination in Makkah.
+
+[Answers and explanations](../quiz/ilove2_arrows_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Which city gets the destination dot on Rida’s globe?
+2. What stands inside al-Masjid al-Ḥarām in Rida’s lesson?
+3. Why is comparing the two windows insufficient to check the prayer arrows?
+4. Which part of Rida’s model stays fixed when she moves the thread between cities?
+
+### 773. [Two Names on the Map](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_home)
+
+I Love Islam · International Edition 2 · Chapter D2 · PDF pp. 158–161 · Identify Yathrib and explore the prayer for love of Madinah.
+
+[Answers and explanations](../quiz/ilove2_home_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Which sticker belongs beside Yathrib on Rami’s map?
+2. Which mosque does Rami add at the destination of the Hijrah?
+3. Which place is named in the prayer to take the fever away from Madinah?
+4. A new classmate misses her old school. What could Rami say that fits the prayer for Madinah?
+
+### 774. [The Night Journey Map](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_route)
+
+I Love Islam · International Edition 2 · Chapter D3 · PDF pp. 162–166 · Locate al-Aqṣā and distinguish two stops from a list of three mosques.
+
+[Answers and explanations](../quiz/ilove2_route_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Which other name for Jerusalem does Safa read in her book?
+2. Where does the second pin go on the night journey map?
+3. Which detail about al-Aqṣā’s surroundings does Qur’an 17:1 mention?
+4. Why does Safa keep the Madinah label off her two-pin route?
+
+### 775. [A Hero in the Kitchen](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_hero)
+
+I Love Islam · International Edition 2 · Chapter E1 · PDF pp. 168–177 · Find a quality worth copying in the Prophet’s life at home.
+
+[Answers and explanations](../quiz/ilove2_hero_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Who described what the Prophet ﷺ used to do at home in this report?
+2. What did the Prophet do when prayer time came in the report?
+3. Which detail comes from Ismail’s own household rather than the report from ʿĀʾishah?
+4. Why does the second picture better answer the teacher’s question?
+
+### 776. [The Secret Inside the Pouch](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_pouch)
+
+I Love Islam · International Edition 2 · Chapter E2 · PDF pp. 178–187 · Use identifying details to return lost property honestly.
+
+[Answers and explanations](../quiz/ilove2_pouch_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Where does Amal take the pouch for safekeeping?
+2. What was hidden inside the flap?
+3. Which two features in al-Bukhārī 2427 help explain the librarian’s idea?
+4. Why might a notice showing every detail make the return harder?
+
+### 777. [The Unanswered Postcard](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_post)
+
+I Love Islam · International Edition 2 · Chapter E3 · PDF pp. 188–197 · Keep family ties without keeping score.
+
+[Answers and explanations](../quiz/ilove2_post_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. What news does Lina want to share with her cousin?
+2. What stops Lina from writing at first?
+3. Why is Gran careful about guessing the cousin’s reason for staying quiet?
+4. Which action best illustrates the extra effort described in al-Bukhārī 5991?
+
+### 778. [One Name Missing](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_group)
+
+I Love Islam · International Edition 2 · Chapter E4 · PDF pp. 198–207 · Understand why asking permission matters in a group.
+
+[Answers and explanations](../quiz/ilove2_group_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Where did Rafi want to go?
+2. Who was responsible for checking the whole class on this trip?
+3. Why is “I’ll tell the teacher later” different from getting permission?
+4. Which statement correctly connects the verse with the museum example?
+
+### 779. [The Last Boat Ride](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_turn)
+
+I Love Islam · International Edition 2 · Chapter E5 · PDF pp. 208–217 · Learn generosity through a difficult choice during play.
+
+[Answers and explanations](../quiz/ilove2_turn_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Which job did the team need to finish before visiting the pond?
+2. How did the girls use the time in the queue?
+3. Why did it matter that Yasmin had steered a boat the previous week?
+4. Which detail shows cooperation as well as giving up a turn?
+
+### 780. [The Clear Strip of Carpet](https://ai4betterair.github.io/nur-quiz/story.html?id=ilove2_room)
+
+I Love Islam · International Edition 2 · Chapter E6 · PDF pp. 218–227 · Combine practical help with kind speech while tidying.
+
+[Answers and explanations](../quiz/ilove2_room_quiz.json) · [Source map](ilove2-plan.md#reading-plan)
+
+1. Which object made the path to the shelf unsafe?
+2. Where did the brothers put the castle so they could keep playing?
+3. Which two forms of charity from Muslim 1009 appear in the brothers’ solution?
+4. How can the brothers check tomorrow whether their plan still works?

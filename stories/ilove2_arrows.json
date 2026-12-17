@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_arrows",
+  "title": "Arrows Across the World",
+  "subtitle": "How can two arrows point different ways and both be right?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "ilove2_arrows",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter D1 · PDF pp. 150–157. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Rida’s cousins send photos of the prayer arrows in their local mosques. In one picture the arrow points towards a window. In the other it points away from a window. Rida wonders whether someone made a mistake.",
+  "sections": [
+    {
+      "heading": "A dot on a globe",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter D1 · PDF pp. 150–157",
+      "paragraphs": [
+        "Mum puts a removable dot on Makkah. Inside its Sacred Mosque, al-Masjid al-Ḥarām, is the Kaʿbah. Muslims around the world turn towards it in prayer. Rida holds one end of a thread at the dot and stretches the other end along the globe to each cousin’s city."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The room matters too",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter D1 · PDF pp. 150–157",
+      "paragraphs": [
+        "The thread approaches the dot from different places. Even two rooms in the same town might have windows on different walls. Rida realises that a window tells her about the room. To check an arrow she needs to know where Makkah lies from that place."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Use a globe or ball and three removable dots. Trace a path from each of two dots to the third."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Muslims share one qiblah even when the local direction differs."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:144",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/144"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:150",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/150"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter D1 · PDF pp. 150–157",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

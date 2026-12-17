@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What did Farah forget when she took the sip?",
+    "options": [
+      "She was fasting",
+      "She had a garden",
+      "She was holding a glass",
+      "She had visitors"
+    ],
+    "answer": "She was fasting",
+    "explanation": "She drank out of habit and remembered her fast a moment later.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_sip",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What did Farah do when she remembered her fast?",
+    "options": [
+      "Decided the day was over",
+      "Finished the glass on purpose",
+      "Put the glass down and continued fasting",
+      "Waited for the next Ramadan"
+    ],
+    "answer": "Put the glass down and continued fasting",
+    "explanation": "The report in al-Bukhārī 1933 directs the person who forgot to complete the fast.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_sip",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Sara underline “forgot” in her notes?",
+    "options": [
+      "A person must forget the time of sunset",
+      "The size of the glass decides the answer",
+      "The teaching depends on the drink being unintentional",
+      "The teaching only concerns water from a garden"
+    ],
+    "answer": "The teaching depends on the drink being unintentional",
+    "explanation": "The key detail is that Farah had forgotten she was fasting. The report does not describe deliberate drinking.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_sip",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which note belongs with Qur’an 2:185 instead of the report about Farah’s sip?",
+    "options": [
+      "Only travellers can forget a drink",
+      "Days missed through illness or travel can be made up later",
+      "Every forgotten sip ends the fast",
+      "Everyone must use the same cup at sunset"
+    ],
+    "answer": "Days missed through illness or travel can be made up later",
+    "explanation": "The verse discusses making up a number of days. The separate hadith explains how to continue after forgetfulness.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_sip",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

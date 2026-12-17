@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_ticket",
+  "title": "A Spare Turn",
+  "subtitle": "Would you take the extra turn?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "ilove2_ticket",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter A6 · PDF pp. 52–60. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the school fair, Noor buys one turn at the ring toss. Two tickets come out stuck together. The volunteer turns away to help a younger child. Nobody else has seen the extra ticket.",
+  "sections": [
+    {
+      "heading": "A small decision",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A6 · PDF pp. 52–60",
+      "paragraphs": [
+        "Noor wants another try. She remembers the question in Qur’an 96:14 about Allah seeing what people do. Her teacher calls this awareness taqwā. It matters even when friends and teachers are looking elsewhere."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "An honest question",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A6 · PDF pp. 52–60",
+      "paragraphs": [
+        "Noor peels the tickets apart and asks whether the second one is a bonus. The volunteer checks the sign. One turn comes with each payment. Noor hands back the spare ticket and steps up to take her turn."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could you say if a machine gives you two items when you paid for one?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Remembering that Allah sees me can guide a quiet decision."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "96:14",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/96/14"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "57:4",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/57/4"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter A6 · PDF pp. 52–60",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

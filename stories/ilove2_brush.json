@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_brush",
+  "title": "The Unsigned Picture",
+  "subtitle": "Would you still help if nobody knew?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "ilove2_brush",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter A1 · PDF pp. 12–17. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the art table, Hiba paints a sign for the school food drive. The letters are bright red. There is just enough room at the bottom to write her name.",
+  "sections": [
+    {
+      "heading": "Under the frame",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A1 · PDF pp. 12–17",
+      "paragraphs": [
+        "A wooden frame covers the bottom edge. Hiba feels disappointed. Then she sees a little girl follow the arrow to the donation box. Hiba remembers why she picked up the brush. She wanted to please Allah by helping families find the right place."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Time for prayer",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A1 · PDF pp. 12–17",
+      "paragraphs": [
+        "The call to prayer sounds. The sign works, but Hiba could spend another hour decorating the border. She washes her brush and joins her family for prayer. She remembers the Prophet’s teaching about the value of praying at the proper time. The border can wait."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a job someone does at school that rarely gets noticed. Why is it worth doing?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Niyyah is the purpose I have in my heart when I do something."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "527",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:527"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter A1 · PDF pp. 12–17",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "ilove2_coach",
+  "title": "A Question After Three Tries",
+  "subtitle": "What changed when the learner asked for help?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "ilove2_coach",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter C3 · PDF pp. 130–137. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Musa’s model bridge keeps falling. He tries the same join three times before he asks his older brother to watch. His brother remembers a time a man asked the Prophet ﷺ for help with something far more important.",
+  "sections": [
+    {
+      "heading": "A repeated effort",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter C3 · PDF pp. 130–137",
+      "paragraphs": [
+        "A man prayed in the mosque, came to the Prophet and greeted him. The Prophet returned the greeting and asked him to go back and pray again. After several attempts, the man explained that this was the best he knew and asked to be taught."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An answer he could use",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter C3 · PDF pp. 130–137",
+      "paragraphs": [
+        "The Prophet described the prayer step by step. He explained how to settle in the bow, stand upright again and take time in prostration and sitting. Musa notices that the man was willing to say what he did not know. That gave him a chance to learn."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Practise asking for help with one particular part of a skill. How could a teacher show you the next step?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "When repeating the same attempt does not help, I can explain the difficulty and ask to be taught."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "757",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:757"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter C3 · PDF pp. 130–137",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

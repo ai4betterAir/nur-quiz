@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which city gets the destination dot on Rida’s globe?",
+    "options": [
+      "Madinah",
+      "Makkah",
+      "Jerusalem",
+      "Cairo"
+    ],
+    "answer": "Makkah",
+    "explanation": "Rida marks Makkah because the Kaʿbah is there.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_arrows",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What stands inside al-Masjid al-Ḥarām in Rida’s lesson?",
+    "options": [
+      "The hill of Uḥud",
+      "The cave of Ḥirāʾ",
+      "The Kaʿbah",
+      "The mosque of Qubāʾ"
+    ],
+    "answer": "The Kaʿbah",
+    "explanation": "The Sacred Mosque in Makkah surrounds the Kaʿbah.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_arrows",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why is comparing the two windows insufficient to check the prayer arrows?",
+    "options": [
+      "Prayer arrows must always point away from windows",
+      "Every window marks the direction of sunrise",
+      "All mosques have windows facing one direction",
+      "Windows can be on different sides of buildings"
+    ],
+    "answer": "Windows can be on different sides of buildings",
+    "explanation": "A window is a feature of a room. Its position alone does not show the direction of Makkah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_arrows",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which part of Rida’s model stays fixed when she moves the thread between cities?",
+    "options": [
+      "The distance along the globe",
+      "The end at the cousin’s city",
+      "The direction in each room",
+      "The end at the dot for Makkah"
+    ],
+    "answer": "The end at the dot for Makkah",
+    "explanation": "The destination stays the same while the starting place changes. This illustrates the shared direction of worship.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_arrows",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

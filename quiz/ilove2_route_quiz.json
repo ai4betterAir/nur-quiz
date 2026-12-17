@@ -1,0 +1,79 @@
+[
+  {
+    "question": "Which other name for Jerusalem does Safa read in her book?",
+    "options": [
+      "Al-Quds",
+      "Yathrib",
+      "Qubāʾ",
+      "Bakkah"
+    ],
+    "answer": "Al-Quds",
+    "explanation": "Al-Quds is the Arabic name used for Jerusalem in this chapter.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_route",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Where does the second pin go on the night journey map?",
+    "options": [
+      "The Prophet’s Mosque",
+      "The mosque of Qubāʾ",
+      "The cave of Ḥirāʾ",
+      "Al-Masjid al-Aqṣā"
+    ],
+    "answer": "Al-Masjid al-Aqṣā",
+    "explanation": "The journey in the opening verse goes from the Sacred Mosque to al-Aqṣā.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_route",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail about al-Aqṣā’s surroundings does Qur’an 17:1 mention?",
+    "options": [
+      "Allah blessed the area around it",
+      "The journey took place at midday",
+      "The city was empty that night",
+      "Three rivers flow through the mosque"
+    ],
+    "answer": "Allah blessed the area around it",
+    "explanation": "The verse describes the surroundings as blessed and tells of a journey at night.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_route",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Safa keep the Madinah label off her two-pin route?",
+    "options": [
+      "The hadith lists it among three mosques, but it is neither endpoint in verse 17:1",
+      "Madinah and Jerusalem are the same place",
+      "The Prophet’s Mosque is another name for al-Aqṣā",
+      "The verse lists three stops in order"
+    ],
+    "answer": "The hadith lists it among three mosques, but it is neither endpoint in verse 17:1",
+    "explanation": "The hadith and the verse answer different questions. The route in the verse has two named endpoints.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_route",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

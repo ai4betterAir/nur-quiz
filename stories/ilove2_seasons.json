@@ -1,0 +1,99 @@
+{
+  "id": "ilove2_seasons",
+  "title": "The Winter Road and the Summer Road",
+  "subtitle": "Why are there camels on the next page?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "ilove2_seasons",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter B1 · PDF pp. 62–71. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "With a finger between two short surahs, Zayd turns from al-Fīl to Quraysh. His class has been learning how Allah protected the Sacred House in Makkah. He expected another story about the army. His teacher draws a caravan instead.",
+  "sections": [
+    {
+      "heading": "Two journeys",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B1 · PDF pp. 62–71",
+      "paragraphs": [
+        "The next surah reminds Quraysh of journeys they made in winter and summer. Zayd draws two roads leading out of Makkah. Traders could leave their homes, travel for goods and return."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two gifts",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B1 · PDF pp. 62–71",
+      "paragraphs": [
+        "The surah calls on them to worship the Lord of the House. It reminds them of food in place of hunger and safety in place of fear. Zayd draws a loaf and a shelter beside his roads. Now he can explain why the teacher drew a caravan after a lesson about the House."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make two picture clues for the blessings named at the end of Sūrat Quraysh."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Reading the next surah helped me connect the Sacred House with gratitude for food and safety."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "105:1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/105/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "106:2",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/106/2"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "106:3",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/106/3"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "106:4",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/106/4"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter B1 · PDF pp. 62–71",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

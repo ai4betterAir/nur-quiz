@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_partners",
+  "title": "The Parcel from Syria",
+  "subtitle": "What mattered more than a profitable trip?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "ilove2_partners",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter B5 · PDF pp. 98–103. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Omar wraps a pretend parcel for the class trading game. The teacher asks who should take it to the next classroom. Omar looks for the fastest runner. His partner wants someone they can trust.",
+  "sections": [
+    {
+      "heading": "A journey for work",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B5 · PDF pp. 98–103",
+      "paragraphs": [
+        "The Grade 2 chapter describes Khadījah as a successful trader. She entrusted goods to Muḥammad ﷺ for a journey to Syria. She valued his honesty and gentle conduct. Later they married. Omar adds the word “trust” to his list."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A home with kindness",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B5 · PDF pp. 98–103",
+      "paragraphs": [
+        "Qur’an 30:21 describes affection and mercy between spouses. Years later, when the Prophet came home frightened after the first revelation, Khadījah listened and reminded him of the good he did for others. Omar adds one more idea. A trustworthy person can be gentle when someone is worried."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Describe one way to show respect when another person is telling you something difficult."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Trust in work and kindness at home both show in how we treat people."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "30:21",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/30/21"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:3"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter B5 · PDF pp. 98–103",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

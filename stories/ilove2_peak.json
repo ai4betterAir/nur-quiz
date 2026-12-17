@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_peak",
+  "title": "Two Mountains in Two Lines",
+  "subtitle": "Why does a mountain appear twice?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "ilove2_peak",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter A4 · PDF pp. 34–43. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Sami sees the word mountain twice as he follows the story of Nūḥ in Sūrat Hūd. He starts to draw two peaks beside the Ark. His teacher asks him to read both lines again.",
+  "sections": [
+    {
+      "heading": "The size of the waves",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A4 · PDF pp. 34–43",
+      "paragraphs": [
+        "In verse 42 the Ark moves through waves compared to mountains. Nūḥ sees his son standing apart and calls him to come aboard. Sami makes the first shape blue. It shows the size of the water."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The place his son chose",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A4 · PDF pp. 34–43",
+      "paragraphs": [
+        "In verse 43 the son says he will take shelter on a mountain. Nūḥ warns him that safety that day depends on Allah’s mercy. A wave comes between them. Sami colours the second shape brown. One word has helped him picture two different things."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Describe something big using a comparison. Ask a partner which part is real and which word gives a sense of size."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Reading the words around a comparison helps me understand the story."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:42",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/11/42"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:43",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/11/43"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter A4 · PDF pp. 34–43",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

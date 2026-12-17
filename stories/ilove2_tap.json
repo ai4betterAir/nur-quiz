@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_tap",
+  "title": "The Jug Beside the Tap",
+  "subtitle": "Where did all that water go?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "ilove2_tap",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter C1 · PDF pp. 112–119. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "During a lesson on wudu, Yusuf watches the tap run while he rolls up a sleeve. Water pours straight down the drain. His teacher puts a jug under the stream for a few moments. It fills surprisingly fast.",
+  "sections": [
+    {
+      "heading": "An old measure",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter C1 · PDF pp. 112–119",
+      "paragraphs": [
+        "Anas reported that the Prophet ﷺ used a mudd of water for wudu. A mudd was a measure of volume. The teacher shows Yusuf how to turn the tap down and turn it off when he needs both hands to fix a cuff."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A careful check",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter C1 · PDF pp. 112–119",
+      "paragraphs": [
+        "Yusuf wants to use less water. He also wants to wash properly. He checks that water has reached the areas he needs to wash and wipes his head as he learnt from Qur’an 5:6. This time much less water has run straight into the drain."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "With an adult, notice when a tap runs without being used. What simple change could save water?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can use water carefully while still completing each part of wudu."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "201",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:201"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/6"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter C1 · PDF pp. 112–119",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

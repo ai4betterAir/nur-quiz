@@ -1,0 +1,89 @@
+{
+  "id": "ilove2_garden",
+  "title": "The Garden Gate",
+  "subtitle": "How much of the garden was open to them?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "ilove2_garden",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter A2 · PDF pp. 18–27. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Naim draws a garden for a lesson about Ādam and his wife. He puts a fence round every tree. His sister reads Qur’an 7:19 again and asks him to look closely at the permission Allah gave.",
+  "sections": [
+    {
+      "heading": "One boundary",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A2 · PDF pp. 18–27",
+      "paragraphs": [
+        "Ādam and his wife could enjoy food throughout the garden. Allah told them to keep away from one tree. Naim rubs out most of the fences. Now his drawing shows the wide choice they were given as well as the boundary."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "After a mistake",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A2 · PDF pp. 18–27",
+      "paragraphs": [
+        "Satan deceived them and they tasted from the tree. The account continues in another passage. Allah taught Ādam words and accepted his repentance. Naim turns over his paper. On the back he writes what he can do after a mistake of his own."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Imagine you have used something without permission. What could you do now to put it right?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A mistake can be followed by sincere repentance and a return to Allah."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:19",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/7/19"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:22",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/7/22"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:37",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/37"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter A2 · PDF pp. 18–27",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

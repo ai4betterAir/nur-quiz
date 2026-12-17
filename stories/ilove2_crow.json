@@ -1,0 +1,99 @@
+{
+  "id": "ilove2_crow",
+  "title": "The Crow in the Soil",
+  "subtitle": "What could a bird teach a person?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "ilove2_crow",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter A3 · PDF pp. 28–33. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "In the school garden, a crow scratches through dry leaves. Maryam remembers a crow in Sūrat al-Māʾidah. Her class has been reading about two sons of Ādam.",
+  "sections": [
+    {
+      "heading": "Two offerings",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A3 · PDF pp. 28–33",
+      "paragraphs": [
+        "Each brother made an offering. Allah accepted one of them. The other brother became angry and threatened him. The brother who was threatened explained that Allah accepts from those mindful of Him. He refused to answer violence with violence because he feared Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "A lesson in the soil",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A3 · PDF pp. 28–33",
+      "paragraphs": [
+        "The angry brother killed his brother. Afterwards Allah sent a crow that dug in the ground. Watching it showed him how to bury his brother. He felt regret. Maryam thinks about the moment before the harm, when he could still have made a different choice."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "If you feel jealous of someone’s success, name an adult you could talk to before you react."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Another person’s success gives me no reason to hurt them."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:27",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/27"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:28",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/28"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:30",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/30"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:31",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/31"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter A3 · PDF pp. 28–33",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

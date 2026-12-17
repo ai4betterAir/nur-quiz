@@ -1,0 +1,89 @@
+{
+  "id": "ilove2_table",
+  "title": "Who Filled the Picnic Basket?",
+  "subtitle": "Who filled the picnic basket?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "ilove2_table",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter A5 · PDF pp. 44–51. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "As the family spreads out lunch, Adam asks who packed the bread. Mum did. Who baked it? The baker near school. Who grew the wheat? A farmer. Adam looks at the crumbs in his palm and thinks of another question.",
+  "sections": [
+    {
+      "heading": "A longer chain",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A5 · PDF pp. 44–51",
+      "paragraphs": [
+        "In Sūrat ash-Shuʿarāʾ, Ibrāhīm describes his Lord as the One who created and guides him. He speaks about Allah providing food and drink and granting healing when he is ill. Adam can follow the loaf back through many helping hands."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two thank-yous",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter A5 · PDF pp. 44–51",
+      "paragraphs": [
+        "Before they leave, Adam thanks Mum for making the sandwiches. He praises Allah for the food and water. The next morning he draws a wheat stalk beside the words about provision. His sister adds a signpost for guidance."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose one food and trace the work that brought it to your table. What can you thank Allah for?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can recognise the Creator’s gifts and appreciate the people who help me."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "26:78",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/26/78"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "26:79",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/26/79"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "26:80",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/26/80"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter A5 · PDF pp. 44–51",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

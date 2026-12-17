@@ -176,6 +176,11 @@ const collections = [
     first: "tarbiyah3_lantern", parts: 5, bookends: false
   },
   {
+    id: "ilove2", title: "I Love Islam · International Edition 2", page: "ilove2.html",
+    source: "544449935-arabic-2-1.pdf",
+    first: "ilove2_brush", parts: 5, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

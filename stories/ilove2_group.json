@@ -1,0 +1,69 @@
+{
+  "id": "ilove2_group",
+  "title": "One Name Missing",
+  "subtitle": "Can a friend give permission for the whole group?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "ilove2_group",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter E4 · PDF pp. 198–207. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the museum, Rafi spots the planet room just as his class gathers by the lift. A friend says, “Go ahead. I’ll tell the teacher later.” Rafi looks at the class list in his teacher’s hand.",
+  "sections": [
+    {
+      "heading": "The name she needs",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E4 · PDF pp. 198–207",
+      "paragraphs": [
+        "Yesterday, the class read Qur’an 24:62. It describes believers asking the Prophet ﷺ before leaving a shared matter. Their teacher asked them how that idea might help on a school trip. Rafi imagines her counting the group and coming up one name short."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A plan for everyone",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E4 · PDF pp. 198–207",
+      "paragraphs": [
+        "He asks the teacher before leaving. She explains that the lift goes straight to the planet room. Rafi waits for his group and asks whether he can help check the floor number. His friend puts the map away with a grin."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Practise asking a teacher for permission to leave a group. Include where you want to go and wait for the answer."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Asking before leaving helps the person responsible for a group look after everyone."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "24:62",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/24/62"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter E4 · PDF pp. 198–207",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

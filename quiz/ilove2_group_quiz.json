@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Where did Rafi want to go?",
+    "options": [
+      "The planet room",
+      "The library",
+      "The café",
+      "The garden"
+    ],
+    "answer": "The planet room",
+    "explanation": "He spotted the planet room while the class gathered by the lift.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_group",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Who was responsible for checking the whole class on this trip?",
+    "options": [
+      "The teacher with the list",
+      "The friend with the map",
+      "A pupil from another school",
+      "A visitor in the café"
+    ],
+    "answer": "The teacher with the list",
+    "explanation": "The teacher had the class list and needed to account for everyone.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_group",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why is “I’ll tell the teacher later” different from getting permission?",
+    "options": [
+      "The teacher would learn about the move only after it happened",
+      "The class would be able to skip the lift",
+      "The friend had already asked the teacher",
+      "The teacher had already agreed to the plan"
+    ],
+    "answer": "The teacher would learn about the move only after it happened",
+    "explanation": "Permission gives the responsible adult a chance to answer before someone leaves.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_group",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which statement correctly connects the verse with the museum example?",
+    "options": [
+      "The verse describes people with the Prophet, and the class applies the idea of asking first",
+      "The verse names the school that Rafi attends",
+      "The verse says the pupil with the map can dismiss the class",
+      "The verse gives rules about museum lifts"
+    ],
+    "answer": "The verse describes people with the Prophet, and the class applies the idea of asking first",
+    "explanation": "The original setting is a shared matter with the Messenger. The school visit is a modern application.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_group",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

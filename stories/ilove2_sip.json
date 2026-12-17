@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_sip",
+  "title": "The Forgotten Sip",
+  "subtitle": "What if you remember a moment too late?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "ilove2_sip",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter C4 · PDF pp. 138–148. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "On a warm Ramadan afternoon, Auntie Farah comes in from the garden. Out of habit she takes a sip of water. Suddenly she remembers she is fasting and sets the glass down.",
+  "sections": [
+    {
+      "heading": "One important detail",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter C4 · PDF pp. 138–148",
+      "paragraphs": [
+        "Her niece Sara wonders whether the fast is over. Farah tells her about a teaching of the Prophet ﷺ. Someone who eats or drinks while genuinely forgetting the fast should complete it. Farah continues her fast. Sara underlines one word in her notes, “forgot”."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different question",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter C4 · PDF pp. 138–148",
+      "paragraphs": [
+        "They also read Qur’an 2:185 about Ramadan, the Qur’an and guidance. The verse mentions making up days missed because of illness or travel. Sara puts that in a separate part of her notes. It answers a different question from her aunt’s forgotten sip."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Explain why it helps to hear the whole account before answering a question. You do not need to share your own fasting habits."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A forgotten sip and a missed day are two different situations."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:185",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/185"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1933",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:1933"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter C4 · PDF pp. 138–148",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

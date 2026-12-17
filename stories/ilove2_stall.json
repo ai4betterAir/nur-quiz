@@ -1,0 +1,69 @@
+{
+  "id": "ilove2_stall",
+  "title": "Both Sides of the Stall",
+  "subtitle": "Can a buyer help make a sale honest?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "ilove2_stall",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter B4 · PDF pp. 90–97. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the school stall, Asma sells a toy train. The engine works but one carriage has a loose wheel. She shows the buyer, Harun, how it wobbles. He decides he can fix it.",
+  "sections": [
+    {
+      "heading": "One coin too many",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B4 · PDF pp. 90–97",
+      "paragraphs": [
+        "Harun counts his change. There is an extra coin. He is about to put it away when he remembers the names aṣ-Ṣādiq, the truthful, and al-Amīn, the trustworthy, by which people knew the Prophet ﷺ. He gives the coin back."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Both sides of the table",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B4 · PDF pp. 90–97",
+      "paragraphs": [
+        "Their teacher shares a hadith about a buyer and a seller. Truthfulness and clear information bring blessing to a sale. Hiding faults or telling lies takes blessing away. Asma had spoken honestly about the toy. Harun had spoken honestly about the money."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Act out buying a second-hand toy. Give the buyer and the seller each a chance to speak honestly."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Both people in a sale can help make the exchange fair."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2079",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:2079"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter B4 · PDF pp. 90–97",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

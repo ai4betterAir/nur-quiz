@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Which object made the path to the shelf unsafe?",
+    "options": [
+      "A closed book on the shelf",
+      "A cushion on the bed",
+      "A folded blanket",
+      "A loose toy wheel"
+    ],
+    "answer": "A loose toy wheel",
+    "explanation": "The wheel rolled under a shoe where someone needed to walk.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_room",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Where did the brothers put the castle so they could keep playing?",
+    "options": [
+      "On the stairs",
+      "On a low table",
+      "Across the path",
+      "Behind the door"
+    ],
+    "answer": "On a low table",
+    "explanation": "Moving the castle to the table freed the floor without taking it apart.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_room",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two forms of charity from Muslim 1009 appear in the brothers’ solution?",
+    "options": [
+      "Folding a blanket and drawing a floor plan",
+      "Buying new toys and painting a wall",
+      "Clearing an obstacle and speaking kindly",
+      "Making a castle and counting the books"
+    ],
+    "answer": "Clearing an obstacle and speaking kindly",
+    "explanation": "The report includes removing something harmful from a path and saying a good word. The brothers do both.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_room",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How can the brothers check tomorrow whether their plan still works?",
+    "options": [
+      "Measure how tall the stack of books is",
+      "Count how many towers the castle has",
+      "See whether someone can walk from the door to the shelf without stepping over toys",
+      "Check whether every toy is hidden from view"
+    ],
+    "answer": "See whether someone can walk from the door to the shelf without stepping over toys",
+    "explanation": "Their goal is a clear route through a room they still use for play. Walking the route tests that goal.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_room",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

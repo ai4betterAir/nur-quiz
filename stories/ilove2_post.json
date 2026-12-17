@@ -1,0 +1,69 @@
+{
+  "id": "ilove2_post",
+  "title": "The Unanswered Postcard",
+  "subtitle": "Whose turn is it to write?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "ilove2_post",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter E3 · PDF pp. 188–197. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Lina’s cousin moved away last term. Lina sent a postcard with a drawing of their favourite climbing tree. Weeks passed without an answer. When the tree finally grew its first pear, Lina wanted to tell him. Then she shut the postcard box.",
+  "sections": [
+    {
+      "heading": "Counting turns",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E3 · PDF pp. 188–197",
+      "paragraphs": [
+        "“I sent the last one,” she tells Gran. Gran shares a teaching about family ties. A person who keeps those ties does more than return a kindness. They keep reaching out even when relatives have stopped doing so. Gran adds that a missing reply alone tells them very little."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A pear in the post",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E3 · PDF pp. 188–197",
+      "paragraphs": [
+        "Lina draws the pear and asks how the new garden is growing. She leaves room for Gran to add a message. There is no demand for a reply. Gran helps her put the address on the envelope."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a simple way a family can include someone who lives far away."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can show care for my family without making each kindness depend on a return favour."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5991",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:5991"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter E3 · PDF pp. 188–197",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

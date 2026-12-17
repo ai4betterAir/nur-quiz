@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_route",
+  "title": "The Night Journey Map",
+  "subtitle": "Why does one map need only two pins?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "ilove2_route",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter D3 · PDF pp. 162–166. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the library, Safa finds a list of three special mosques. Her task is to mark the beginning and end of the night journey mentioned in the opening verse of Sūrat al-Isrāʾ. She has three labels and only two pins.",
+  "sections": [
+    {
+      "heading": "From one mosque to another",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter D3 · PDF pp. 162–166",
+      "paragraphs": [
+        "She puts the first pin at the Sacred Mosque in Makkah. The second goes at al-Masjid al-Aqṣā in al-Quds, also called Jerusalem. The verse describes the journey by night and the blessing of the area around al-Aqṣā."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The third label",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter D3 · PDF pp. 162–166",
+      "paragraphs": [
+        "The Prophet’s Mosque in Madinah belongs on the list of three mosques named together in a hadith. Safa sticks that label beside the list. She checks her map once more. The verse gives a route. The hadith names three special places."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make two headings, “Places on the route” and “Mosques in the report”. Which names belong under both?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The journey in Qur’an 17:1 connects Makkah and Jerusalem. The list of three mosques serves a different purpose."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/17/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1189",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:1189"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter D3 · PDF pp. 162–166",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

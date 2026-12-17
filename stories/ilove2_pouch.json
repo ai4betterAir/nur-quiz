@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_pouch",
+  "title": "The Secret Inside the Pouch",
+  "subtitle": "Why leave a tiny detail off the notice?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "ilove2_pouch",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter E2 · PDF pp. 178–187. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "On the library floor, Amal finds a blue pouch with a red cord. A little moon is stitched inside the flap. She hands it to the librarian, who puts it somewhere safe.",
+  "sections": [
+    {
+      "heading": "An unusual notice",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E2 · PDF pp. 178–187",
+      "paragraphs": [
+        "The librarian writes, “Pouch found near the reading corner. Please describe it at the desk.” Amal wants to add a drawing of the moon. The librarian suggests keeping that detail for the person who comes to claim it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A good description",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E2 · PDF pp. 178–187",
+      "paragraphs": [
+        "They read how the Prophet ﷺ taught a finder to remember a lost item’s container and tie. The school has its own lost property desk. When a pupil describes the red cord and the moon without seeing the pouch, the librarian has useful clues for returning it to its owner."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make a notice for an imaginary lost pencil case. Which detail could an adult keep for checking?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Returning a trust includes taking care that it reaches the right person."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:58",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/4/58"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2427",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:2427"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter E2 · PDF pp. 178–187",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

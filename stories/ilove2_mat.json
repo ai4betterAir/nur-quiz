@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_mat",
+  "title": "A Place Beside Grandfather",
+  "subtitle": "Why did Grandfather make room on the mat?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "ilove2_mat",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter B3 · PDF pp. 80–89. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Sana’s class draws a family tree. Under the name of the young Muḥammad ﷺ she puts two empty boxes. Her teacher says they will fill the boxes with the names of two people who cared for him after his mother died.",
+  "sections": [
+    {
+      "heading": "Beside his grandfather",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B3 · PDF pp. 80–89",
+      "paragraphs": [
+        "The book tells how his grandfather ʿAbd al-Muṭṭalib welcomed the boy to sit right beside him on his special mat. Later, after his grandfather died, his uncle Abū Ṭālib cared for him. Sana draws a small mat beside the first name."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A sign with two fingers",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B3 · PDF pp. 80–89",
+      "paragraphs": [
+        "Sana’s teacher shares a hadith. The Prophet held his index and middle fingers close to show how near a person caring for an orphan would be to him in Paradise. Sana looks at the small space between her fingers and remembers the space made on the mat."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a way to welcome a child to a group without making them explain their family situation."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Making someone feel they belong is one way to show care."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/93/6"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5304",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:5304"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter B3 · PDF pp. 80–89",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

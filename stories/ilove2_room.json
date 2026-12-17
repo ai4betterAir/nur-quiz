@@ -1,0 +1,69 @@
+{
+  "id": "ilove2_room",
+  "title": "The Clear Strip of Carpet",
+  "subtitle": "Where did the floor go?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "ilove2_room",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter E6 · PDF pp. 218–227. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "A cardboard castle fills the space between the bedroom door and Sami’s bed. When his brother brings in a stack of books, a toy wheel rolls under his shoe. He catches the door frame just in time.",
+  "sections": [
+    {
+      "heading": "Start with the path",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E6 · PDF pp. 218–227",
+      "paragraphs": [
+        "Sami wants to save his castle. His brother wants to reach the shelf. They remember a report in which the Prophet ﷺ counted removing a harmful object from a path as charity. They put the wheels in a tub and move the castle onto a low table."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One more kind act",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E6 · PDF pp. 218–227",
+      "paragraphs": [
+        "The same report includes a good word as charity. Instead of complaining about the mess, his brother says, “I like your drawbridge. Can I help move the towers?” Together they mark a strip of carpet to keep clear. The castle survives and the books reach their shelf."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Look at a room with an adult. Which route needs to stay clear, and what could you move together?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can help with my hands and with the way I speak."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "1009",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:1009"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter E6 · PDF pp. 218–227",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

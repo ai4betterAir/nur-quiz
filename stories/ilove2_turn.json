@@ -1,0 +1,79 @@
+{
+  "id": "ilove2_turn",
+  "title": "The Last Boat Ride",
+  "subtitle": "What can you learn on the way to a ride?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "ilove2_turn",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter E5 · PDF pp. 208–217. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "The science centre has a pond with little model boats. Yasmin can hardly wait to steer one. First her team needs to find out why a heavy ball of clay sinks while a boat made from the same clay can float.",
+  "sections": [
+    {
+      "heading": "First the experiment",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E5 · PDF pp. 208–217",
+      "paragraphs": [
+        "The queue at the experiment table is long. Yasmin nearly leaves. Then she and Amal use their waiting time to draw what they think will happen. At the table they try both shapes and record the result. Their teacher says they can now visit the pond."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "One last turn",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter E5 · PDF pp. 208–217",
+      "paragraphs": [
+        "Only one turn remains. Yasmin already steered a boat last week. Amal has never tried. Yasmin offers her the controls and helps her follow the course. Later the class reads about people in Madinah who put others before themselves. Yasmin thinks about how much she enjoyed watching her teammate steer."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Plan a fair way to share a favourite activity when there are fewer turns than players."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can give learning my attention and notice when someone else has missed a chance."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "59:9",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/59/9"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:2",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/2"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter E5 · PDF pp. 208–217",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "ilove2_wait",
+  "title": "A Little Rider",
+  "subtitle": "Why was this prostration taking so long?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "ilove2_wait",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter B6 · PDF pp. 104–110. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Ilyas hears a report about a prayer led by the Prophet ﷺ. A little grandson was with him. The Prophet put the child down and began the prayer. When he went into prostration, he stayed there for a long time.",
+  "sections": [
+    {
+      "heading": "What someone saw",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B6 · PDF pp. 104–110",
+      "paragraphs": [
+        "One worshipper lifted his head and saw the child on the Prophet’s back. He returned to his own prostration. Others wondered whether something had happened or whether revelation was coming."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the Prophet explained",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B6 · PDF pp. 104–110",
+      "paragraphs": [
+        "When the prayer ended, the people asked about the delay. The Prophet explained that the child was enjoying his ride and he had wanted to let him finish. Ilyas writes two headings in his notebook, “What someone saw” and “What we learnt afterwards”."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "List one thing the worshipper could see and one thing he needed the Prophet to explain."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Waiting for an explanation helps me avoid mistaking a guess for a fact."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Sunan al-Nasāʾī",
+      "locator": "1141",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/nasai:1141"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter B6 · PDF pp. 104–110",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

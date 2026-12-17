@@ -1,0 +1,89 @@
+{
+  "id": "ilove2_names",
+  "title": "Two Names for One Messenger",
+  "subtitle": "Do we need another page in the album?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "ilove2_names",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter B2 · PDF pp. 72–79. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Salma is making an album about the Prophet ﷺ. On the first page she writes Muḥammad. Her brother brings another slip of paper with Aḥmad written on it. Should they start a new page?",
+  "sections": [
+    {
+      "heading": "Two places to look",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B2 · PDF pp. 72–79",
+      "paragraphs": [
+        "In Qur’an 3:144, Salma finds the name Muḥammad and reads that he is a messenger. In Qur’an 61:6, ʿĪsā gives news of a messenger to come after him. The name in that verse is Aḥmad."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A slip that fits",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter B2 · PDF pp. 72–79",
+      "paragraphs": [
+        "Dad reads a hadith in which the Prophet gives several of his names. Both slips belong on the same page. Underneath, Salma writes the name of his mother, Āminah, and the city where he was born, Makkah. She draws a tent to remember the desert where Ḥalīmah cared for him as a baby. Her brother adds the two verse numbers so they can find them again."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make two name slips and pair each one with its verse number."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Muḥammad and Aḥmad are two names of the same Messenger ﷺ."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:144",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/3/144"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "61:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/61/6"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3532",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:3532"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter B2 · PDF pp. 72–79",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}

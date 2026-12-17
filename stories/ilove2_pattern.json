@@ -1,0 +1,89 @@
+{
+  "id": "ilove2_pattern",
+  "title": "The Zigzag Pattern",
+  "subtitle": "Why did a zigzag keep coming to mind?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "ilove2_pattern",
+  "status": "draft",
+  "editorialNote": "I Love Islam · International Edition 2 · Chapter C2 · PDF pp. 120–129. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Before praying, Hana sets her unfinished puzzle on a low shelf. Every time she looks in that direction, she thinks about where one yellow zigzag belongs. Later she asks her father whether a small pattern can really be so distracting.",
+  "sections": [
+    {
+      "heading": "A garment with marks",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter C2 · PDF pp. 120–129",
+      "paragraphs": [
+        "Dad tells her of a time the Prophet ﷺ prayed in a garment with markings. They drew his attention. Afterwards he asked for a plain garment in its place. Hana had expected a lesson about trying harder. She had never thought of moving the puzzle."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A quieter corner",
+      "certainty": "editorial",
+      "label": "Story and teaching · Chapter C2 · PDF pp. 120–129",
+      "paragraphs": [
+        "At the next prayer time Hana puts the pieces in a box. Her class is learning the word khushūʿ. It includes being humble and attentive before Allah in prayer. The box helps her set aside one distraction so she can attend to the words she is saying."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of one thing that draws your attention away. What could you change before prayer?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can prepare for prayer by moving something that repeatedly distracts me."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "23:1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/23/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "23:2",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/23/2"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "373",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:373"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "I Love Islam · International Edition 2",
+      "file": "Islamic_books2/544449935-arabic-2-1.pdf",
+      "locator": "Chapter C2 · PDF pp. 120–129",
+      "usage": "Islamic Services Foundation (2012), Level Two. Chapter theme and background."
+    }
+  ]
+}
