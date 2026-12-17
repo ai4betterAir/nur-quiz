@@ -1,0 +1,80 @@
+{
+  "id": "tarbiyah3_tiles",
+  "title": "The Seventeen Tiles",
+  "subtitle": "Where has the seventeenth tile gone?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "tarbiyah3_tiles",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 5 · Printed p. 83. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "A teacher gives Zaki seventeen tiles. Each represents one obligatory rakʿah, or unit, in the five daily prayers on the class chart. After making five rows he has a tile left over.",
+  "sections": [
+    {
+      "heading": "Checking the table",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 5 · Printed p. 83",
+      "paragraphs": [
+        "Zaki reads down the chart. Fajr has two, Ẓuhr four, ʿAṣr four, Maghrib three and ʿIshāʾ four. He made both the first row and the fourth row two tiles long. He slides the spare tile into the fourth row."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the tiles leave out",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 5 · Printed p. 83",
+      "paragraphs": [
+        "Qur’an 4:103 reminds the class that prayers have appointed times. The Prophet ﷺ taught people to learn by observing his prayer. A tile can help Zaki remember a number. It cannot demonstrate how to pray. The chart counts only obligatory units in an ordinary day at home."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Build the five rows with counters. Ask a partner to move one and see if you can find it."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The five obligatory prayers have distinct times and their usual units total seventeen."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "631",
+      "url": "https://sunnah.com/bukhari:631",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:103",
+      "url": "https://quran.com/4/103",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 5 · Printed p. 83",
+      "usage": "ABM Print Time, public Grade 3 edition. Read the table of obligatory prayer units and identify omissions.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

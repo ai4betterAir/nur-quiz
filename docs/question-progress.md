@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **4,058 questions** across 780 readings. These include 762 stories with 3,872 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. That makes 3,601 additions in 730 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 4,188 active questions across the site.
+Islamic Studies now has **4,158 questions** across 805 readings. These include 787 stories with 3,972 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. That makes 3,701 additions in 755 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 4,288 active questions across the site.
+
+[Read Islamic Studies & Tarbiyah Grade 3](https://ai4betterair.github.io/nur-quiz/tarbiyah3.html) · [Review the five units](tarbiyah3-plan.md)
 
 [Read My First Islamic Studies Book](https://ai4betterair.github.io/nur-quiz/junior.html) · [Review the 14 sections](junior-plan.md)
 
@@ -46,7 +48,7 @@ Islamic Studies now has **4,058 questions** across 780 readings. These include 7
 
 ## Coverage by book
 
-The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first nine releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first ten releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
@@ -69,7 +71,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | Akhlaq Activity Book | 30 | 90 | One story and an activity for each lesson. [Page map and sources](akhlaq-plan.md). |
 | Grade 4 Akhlaq | 19 | 76 | One scenario for each chapter. [Page map and sources](akhlaq4-plan.md). |
 | My First Islamic Studies Book · Junior Level | 30 | 120 | Selected readings across all 14 sections. [Coverage of the 100 review prompts](junior-plan.md). |
-| **Total** | **730** | **3,601** | |
+| Islamic Studies & Tarbiyah · Grade 3 | 25 | 100 | Five readings in each unit. [Edition and lesson map](tarbiyah3-plan.md). |
+| **Total** | **755** | **3,701** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -77,15 +80,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 353 | 366 |
-| Hadith | 5 | 589 | 594 |
-| Seerah | 28 | 670 | 698 |
-| Fiqh (Islamic Rulings) | 5 | 74 | 79 |
-| Islamic History | 21 | 421 | 442 |
-| Prophets in Islam | 375 | 429 | 804 |
-| Worship (Ibadah) | 5 | 299 | 304 |
-| Islamic Manners and Character | 5 | 766 | 771 |
-| **Islamic Studies** | **457** | **3,601** | **4,058** |
+| Qur’an | 13 | 373 | 386 |
+| Hadith | 5 | 597 | 602 |
+| Seerah | 28 | 686 | 714 |
+| Fiqh (Islamic Rulings) | 5 | 86 | 91 |
+| Islamic History | 21 | 429 | 450 |
+| Prophets in Islam | 375 | 433 | 808 |
+| Worship (Ibadah) | 5 | 323 | 328 |
+| Islamic Manners and Character | 5 | 774 | 779 |
+| **Islamic Studies** | **457** | **3,701** | **4,158** |
 
 ## Review still needed
 
@@ -8813,3 +8816,278 @@ My First Islamic Studies Book · Junior Level · Reading 30 · PDF pp. 132–141
 2. Which item should Layla place beside the label qalam?
 3. Layla replaces one book with a pile of books. Which label changes from singular to plural?
 4. Which sentence uses both glossary words correctly?
+
+### 731. [A Lamp by the Bed](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_lantern)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 1 · Printed pp. 4–5, 7, 16–17 · Read the prayers of Ayyūb and Yūnus alongside bedtime remembrance and the speech about one God.
+
+[Answers and explanations](../quiz/tarbiyah3_lantern_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which quality of Allah does Ayyūb mention alongside his hardship?
+2. Which two actions does Amina’s bedtime prayer connect with Allah’s name?
+3. Which detail belongs to the prayer of Yūnus in 21:87 rather than Ayyūb’s words in 21:83?
+4. What could Amina use as the main idea of her talk?
+
+### 732. [The Empty Seat at Lunch](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_lunch)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 1 · Printed pp. 6, 12 · Distinguish pride from genuine difficulty and practise a calm response.
+
+[Answers and explanations](../quiz/tarbiyah3_lunch_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. What reason does the narrator give for the man’s refusal in Muslim 2021?
+2. What information is Yusuf missing when Mariam sits down?
+3. Which part of the lunch scene calls for Yusuf to use the advice in al-Bukhārī 6116 himself?
+4. How does Yusuf apply both lessons at once?
+
+### 733. [Footsteps at the Door](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_steps)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 1 · Printed pp. 8–9 · Compare arriving during prayer with arriving before it.
+
+[Answers and explanations](../quiz/tarbiyah3_steps_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. What pace does the Prophet’s guidance recommend when the iqāmah is heard?
+2. What should Idris do with the part of the prayer he missed?
+3. In the early visit, what comes before sitting in the mosque?
+4. Why does Idris join the row straight away on the first visit?
+
+### 734. [What the Pencil Remembered](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_pen)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 1 · Printed pp. 10–11 · Follow the opening command and the image of the pen in al-ʿAlaq.
+
+[Answers and explanations](../quiz/tarbiyah3_pen_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. What does the opening of al-ʿAlaq tell the listener to do in the name of the Creator?
+2. Which tool does verse 4 of al-ʿAlaq mention?
+3. Which change best illustrates the meaning of Qur’an 96:5 in the basket lesson?
+4. Which part of Hiba’s account is her own illustration of the verses?
+
+### 735. [Two Ways to Be Heard](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_voices)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 1 · Printed pp. 13–15 · Extend the Ark account by looking at how Nūḥ spoke to his people.
+
+[Answers and explanations](../quiz/tarbiyah3_voices_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which part of Nūḥ’s account does the clock represent?
+2. What contrast in Qur’an 71:9 does Kareem notice?
+3. Which pair shows a change of audience setting while keeping the same message?
+4. Why does Kareem leave time after the meeting?
+
+### 736. [Before the Curtains Open](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_dawn)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 2 · Printed pp. 23–24, 26 · Match seeking refuge and giving thanks on waking to their meanings.
+
+[Answers and explanations](../quiz/tarbiyah3_dawn_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which label points to the opening of Sūrat al-Falaq?
+2. Which danger does Salim find in verse 4 of an-Nās?
+3. What do the opening requests in al-Falaq and an-Nās have in common?
+4. Which sentence explains why Salim puts “praise” beside his bed?
+
+### 737. [Seven Spaces in an Album](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_album)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 2 · Printed p. 25 · Organise the children’s names in the family list.
+
+[Answers and explanations](../quiz/tarbiyah3_album_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which son appears in Anas’s account of the Prophet’s tenderness towards a little child?
+2. Which pair belongs together in the daughters’ row?
+3. Where does Nadia put the two starred names in this textbook’s account?
+4. How can seven spaces hold all nine slips without leaving anyone out?
+
+### 738. [Two Signals in the Hall](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_signal)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 2 · Printed pp. 27–29 · Distinguish the adhān, dawn call and iqāmah.
+
+[Answers and explanations](../quiz/tarbiyah3_signal_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which call tells Faris that the congregation is about to begin?
+2. Which prayer is linked to the call that mentions sleep?
+3. What meaning helps Faris recognise qad qāmatiṣ-ṣalāh?
+4. Why does Faris draw one row under both speech bubbles?
+
+### 739. [A Fig on the Noticeboard](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_fig)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 2 · Printed pp. 30–32 · Read at-Tīn with a hadith on good character.
+
+[Answers and explanations](../quiz/tarbiyah3_fig_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which two fruits open the surah that inspired Maha’s poster?
+2. What comes into focus in verse 4 of at-Tīn?
+3. Which two things are joined in the description of continuing reward in 95:6?
+4. Which action best illustrates the hadith about righteousness in Maha’s story?
+
+### 740. [A Note Worth Checking](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_notes)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 2 · Printed pp. 33–36 · Link al-Shāfiʿī’s study habits to preparing a talk on the Qur’an.
+
+[Answers and explanations](../quiz/tarbiyah3_notes_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which scholar does Rayan read about before his talk?
+2. What increase does the prayer in Qur’an 20:114 ask for?
+3. What correction does Rayan make after reading Qur’an 2:23?
+4. Why should Rayan leave out his claim about classmates who forget?
+
+### 741. [The Rainy Morning Plan](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_rope)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 3 · Printed pp. 42–43, 46 · Connect seeking help, reliance and seeking refuge when afraid.
+
+[Answers and explanations](../quiz/tarbiyah3_rope_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which term means relying on Allah after making a decision?
+2. Which part of Safiya’s day illustrates seeking protection from troubling whispers?
+3. How does Safiya explain istiʿānah using al-Fātiḥah?
+4. Which plan follows the order Safiya learns from Qur’an 3:159?
+
+### 742. [Four Corners of a Cloth](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_cloth)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 3 · Printed pp. 44–45 · Explore cooperation in the Black Stone account and fairness in decisions.
+
+[Answers and explanations](../quiz/tarbiyah3_cloth_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. What was the particular honour the clans wanted in the Grade 3 account?
+2. How did the groups agree to choose someone to settle the dispute?
+3. What did the cloth make possible in the account?
+4. Which description keeps the shared task and the final task in the right order?
+
+### 743. [A Call Across the Field](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_field)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 3 · Printed pp. 47–49 · Separate the caller’s instruction from the listener’s role.
+
+[Answers and explanations](../quiz/tarbiyah3_field_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. What setting prompted Abū Saʿīd’s advice about calling out for prayer?
+2. What did Abū Saʿīd advise the caller to do in that setting?
+3. Why is counting the nearby houses a poor way to tell who might bear witness?
+4. What correction does Hamid need if both speech bubbles repeat every phrase identically?
+
+### 744. [The Tangled Thread](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_knot)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 3 · Printed pp. 50–51 · Bring together ease, effort and following a mistake with good.
+
+[Answers and explanations](../quiz/tarbiyah3_knot_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. What idea is repeated in verses 5 and 6 of ash-Sharḥ?
+2. Which detail gives Zara an example of ease before the knot is undone?
+3. What does Zara learn from the closing verses of ash-Sharḥ?
+4. Which response puts the hadith about good conduct into practice after Zara snaps?
+
+### 745. [A Well for Tomorrow](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_bucket)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 3 · Printed pp. 52–55 · Relate the well of Rūmah to lasting benefit and the Hereafter.
+
+[Answers and explanations](../quiz/tarbiyah3_bucket_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which Companion recalled his part in providing the well of Rūmah?
+2. What did the Companions do when ʿUthmān reminded them about the well?
+3. Why is the repaired tap a useful example of ongoing charity?
+4. Which example illustrates a different continuing benefit named in Muslim 1631?
+
+### 746. [A Promise at the Finish Line](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_promise)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 4 · Printed pp. 61–62 · Compare a vow, an oath and an ordinary plan.
+
+[Answers and explanations](../quiz/tarbiyah3_promise_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. What was Hanan thinking of making if she won the race?
+2. What is an oath used for in this lesson?
+3. Why does Hanan’s aunt discourage treating the pledge as a way to win?
+4. Which choice lets Hanan help regardless of the result?
+
+### 747. [Provisions for Ḥirāʾ](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_satchel)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 4 · Printed pp. 63–64 · Trace the visits to Ḥirāʾ and the first verses.
+
+[Answers and explanations](../quiz/tarbiyah3_satchel_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. What did the Prophet ﷺ take for his stays at Ḥirāʾ in ʿĀʾishah’s account?
+2. Who brought the command to read during the encounter in the cave?
+3. What belongs on Yahya’s loop before the star?
+4. Which caption connects Qur’an 96:1 and 96:3 to the star?
+
+### 748. [A Prayer for Two Grandsons](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_shelter)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 4 · Printed pp. 65, 70–71 · Connect a prayer for protection with recognising misleading advice.
+
+[Answers and explanations](../quiz/tarbiyah3_shelter_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which two grandsons are named in the prayer reported by Ibn ʿAbbās?
+2. Which earlier prophet is linked with the second pair of leaves?
+3. What does the prayer for the grandsons appeal to for protection?
+4. What warning can the twins take from the offer about the tree in Qur’an 7:20–22?
+
+### 749. [A Longer Walk Together](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_walk)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 4 · Printed pp. 66, 72–73 · Combine the walk to prayer with kind speech to parents.
+
+[Answers and explanations](../quiz/tarbiyah3_walk_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Where did Hamid and Mum prepare for the walk by making wudu?
+2. Which two benefits does Muslim 666 connect with the steps?
+3. Why does Hamid’s question about his first walk fit the prayer in Qur’an 17:24?
+4. Which response best applies the verses when Mum asks Hamid to slow down?
+
+### 750. [At the Welcome Desk](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_counter)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 4 · Printed pp. 67–69 · Use aḍ-Ḍuḥā to explore a safe response to unkindness.
+
+[Answers and explanations](../quiz/tarbiyah3_counter_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which request brought the visitor to Iman’s desk?
+2. Which teaching in Qur’an 93:10 applies most directly at the desk?
+3. How does Iman respond within her role when she cannot open the room?
+4. Which change could help the next visitor without revealing this visitor’s private situation?
+
+### 751. [A Ticket in a Pocket](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_ticket)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 5 · Printed pp. 79, 82 · Distinguish a reminder from an object of worship and discuss unintentional mistakes.
+
+[Answers and explanations](../quiz/tarbiyah3_ticket_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. What useful job does Laila’s ticket have?
+2. Which term describes giving someone else a share of the worship due to Allah?
+3. What two requests does the Grade 3 prayer lesson bring together?
+4. Which explanation fits Laila’s choice to keep the ticket?
+
+### 752. [The Visit to Waraqah](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_cousin)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 5 · Printed pp. 80–81 · Follow the conversation after Khadījah’s reassurance.
+
+[Answers and explanations](../quiz/tarbiyah3_cousin_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. How was Waraqah related to Khadījah?
+2. What did Waraqah ask the Prophet ﷺ to describe?
+3. Which earlier prophet did Waraqah mention when identifying the angel?
+4. Why did Waraqah expect opposition despite the importance of the message?
+
+### 753. [The Seventeen Tiles](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_tiles)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 5 · Printed p. 83 · Read the table of obligatory prayer units and identify omissions.
+
+[Answers and explanations](../quiz/tarbiyah3_tiles_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Which row needs the spare tile if Zaki gave Maghrib only two?
+2. Which group of prayers has four obligatory units each on the chart?
+3. How many obligatory units remain on the chart after Fajr and Ẓuhr are complete?
+4. What could Zaki learn by watching a teacher that the tile count cannot show?
+
+### 754. [A Runner at the Edge of Town](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_runner)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 5 · Printed pp. 84–85, 87–88 · Read al-Layl alongside the supporter in Yā-Sīn.
+
+[Answers and explanations](../quiz/tarbiyah3_runner_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. Where did the supporter in Qur’an 36:20 come running from?
+2. Which two reasons did the man give for following the messengers?
+3. Which note belongs under al-Layl 92:5–6 on Samir’s drawing?
+4. Why does Samir leave the street unnamed when using only 36:20–21?
+
+### 755. [The Prize Envelope](https://ai4betterair.github.io/nur-quiz/story.html?id=tarbiyah3_prize)
+
+Islamic Studies & Tarbiyah · Grade 3 · Unit 5 · Printed pp. 86, 89–90 · Apply modesty and avoid envy and spying.
+
+[Answers and explanations](../quiz/tarbiyah3_prize_quiz.json) · [Source map](tarbiyah3-plan.md#edition-and-scope)
+
+1. How could Hana change an envious wish into a goal for herself?
+2. Which choice protects Noor’s privacy?
+3. How does ḥayāʾ help Hana at the art display?
+4. What could Hana ask that supports learning without spying?

@@ -1,0 +1,100 @@
+{
+  "id": "tarbiyah3_runner",
+  "title": "A Runner at the Edge of Town",
+  "subtitle": "Why did a man hurry across town?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "tarbiyah3_runner",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 5 · Printed pp. 84–85, 87–88. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "For the class reading of Sūrat Yā-Sīn, Samir draws a road from the edge of a town to its centre. His partner wants to put a name on the road. They open the verses to check.",
+  "sections": [
+    {
+      "heading": "A voice for the messengers",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 5 · Printed pp. 84–85, 87–88",
+      "paragraphs": [
+        "A man came running from the farthest part of the city. He urged his people to follow the messengers. He pointed out that they asked for no payment and were rightly guided. The two verses give the man’s words without naming his street."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second reading",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 5 · Printed pp. 84–85, 87–88",
+      "paragraphs": [
+        "In Sūrat al-Layl the pupils read about giving, being mindful of Allah and believing in the finest reward. Samir sees a link with helping without demanding a fee. He writes the two references separately so his partner can find the right passage for each idea."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose a detail from each passage and explain the connection in your own words."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can compare two passages while keeping track of what each one actually says."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "92:5",
+      "url": "https://quran.com/92/5",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "92:6",
+      "url": "https://quran.com/92/6",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "36:20",
+      "url": "https://quran.com/36/20",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "36:21",
+      "url": "https://quran.com/36/21",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 5 · Printed pp. 84–85, 87–88",
+      "usage": "ABM Print Time, public Grade 3 edition. Read al-Layl alongside the supporter in Yā-Sīn.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

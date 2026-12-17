@@ -1,0 +1,90 @@
+{
+  "id": "tarbiyah3_voices",
+  "title": "Two Ways to Be Heard",
+  "subtitle": "Would you ask a question in a crowded room?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "tarbiyah3_voices",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 1 · Printed pp. 13–15. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "At story club everyone knows about Nūḥ and the Ark. Today Kareem’s teacher asks them to look at what Nūḥ did long before the water rose.",
+  "sections": [
+    {
+      "heading": "More than one way",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 1 · Printed pp. 13–15",
+      "paragraphs": [
+        "In Sūrat Nūḥ he tells his Lord that he called his people night and day. He appealed to them openly. He also spoke to them privately. Kareem draws a clock beside one line and two people talking beside another."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "After the meeting",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 1 · Printed pp. 13–15",
+      "paragraphs": [
+        "Kareem invites the club to ask questions. Nobody speaks. As he stacks the chairs, a new pupil quietly asks where to find the surah. Kareem opens the book beside him. He decides to leave time after the next meeting for individual questions."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Plan a way for a quiet classmate to ask a question after a group activity."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Nūḥ kept calling his people and varied how he spoke to them."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "71:5",
+      "url": "https://quran.com/71/5",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "71:8",
+      "url": "https://quran.com/71/8",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "71:9",
+      "url": "https://quran.com/71/9",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 1 · Printed pp. 13–15",
+      "usage": "ABM Print Time, public Grade 3 edition. Extend the Ark account by looking at how Nūḥ spoke to his people.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which row needs the spare tile if Zaki gave Maghrib only two?",
+    "options": [
+      "The fifth row",
+      "The first row",
+      "The fourth row",
+      "The second row"
+    ],
+    "answer": "The fourth row",
+    "explanation": "Maghrib is fourth on the chart and has three obligatory units. The first row for Fajr already has its two.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_tiles",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which group of prayers has four obligatory units each on the chart?",
+    "options": [
+      "Fajr, Maghrib and Ẓuhr",
+      "Fajr, Ẓuhr and ʿAṣr",
+      "Maghrib, ʿAṣr and ʿIshāʾ",
+      "Ẓuhr, ʿAṣr and ʿIshāʾ"
+    ],
+    "answer": "Ẓuhr, ʿAṣr and ʿIshāʾ",
+    "explanation": "The three four-unit rows are the second, third and fifth.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_tiles",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How many obligatory units remain on the chart after Fajr and Ẓuhr are complete?",
+    "options": [
+      "Thirteen",
+      "Seven",
+      "Nine",
+      "Eleven"
+    ],
+    "answer": "Eleven",
+    "explanation": "The remaining prayers are ʿAṣr, Maghrib and ʿIshāʾ. Their units add up to four plus three plus four.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_tiles",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What could Zaki learn by watching a teacher that the tile count cannot show?",
+    "options": [
+      "Which row has three tiles",
+      "How many rows contain four tiles",
+      "How the movements of a prayer fit together",
+      "How many tiles make the five rows"
+    ],
+    "answer": "How the movements of a prayer fit together",
+    "explanation": "The chart records quantities. A demonstration can show how to perform the movements in sequence.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_tiles",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

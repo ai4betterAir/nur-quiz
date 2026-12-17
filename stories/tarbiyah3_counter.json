@@ -1,0 +1,100 @@
+{
+  "id": "tarbiyah3_counter",
+  "title": "At the Welcome Desk",
+  "subtitle": "What can a child do when a visitor is brushed aside?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "tarbiyah3_counter",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 4 · Printed pp. 67–69. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "At the community centre a visitor asks where to collect a food parcel. An older pupil waves him away. Iman is helping at the welcome desk. She has a map but no access to the collection room.",
+  "sections": [
+    {
+      "heading": "A verse she can use",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 4 · Printed pp. 67–69",
+      "paragraphs": [
+        "Iman remembers the closing verses of Sūrat aḍ-Ḍuḥā. They call for care towards an orphan, kindness to someone asking for help and speaking of Allah’s blessings. She offers to show the visitor where the staffed desk is."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Knowing her part",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 4 · Printed pp. 67–69",
+      "paragraphs": [
+        "Her teacher has explained a hadith about responding to wrong according to what one can do. Iman quietly tells the supervisor what happened. The supervisor checks the directions and speaks privately to the older pupil. Iman adds a clearer arrow to the map with permission."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a safe way to get help when a situation needs an adult."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can speak kindly, act within my role and ask a trusted adult to help."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:9",
+      "url": "https://quran.com/93/9",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:10",
+      "url": "https://quran.com/93/10",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:11",
+      "url": "https://quran.com/93/11",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "49a",
+      "url": "https://sunnah.com/muslim:49a",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 4 · Printed pp. 67–69",
+      "usage": "ABM Print Time, public Grade 3 edition. Use aḍ-Ḍuḥā to explore a safe response to unkindness.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

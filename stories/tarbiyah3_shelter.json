@@ -1,0 +1,90 @@
+{
+  "id": "tarbiyah3_shelter",
+  "title": "A Prayer for Two Grandsons",
+  "subtitle": "Which two families are connected by a prayer?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "tarbiyah3_shelter",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 4 · Printed pp. 65, 70–71. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "When twins visit their grandparents, Grandad tells them about a prayer the Prophet ﷺ used for two of his grandsons. He draws two pairs of leaves in the twins’ scrapbook.",
+  "sections": [
+    {
+      "heading": "Two pairs of names",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 4 · Printed pp. 65, 70–71",
+      "paragraphs": [
+        "The first pair is al-Ḥasan and al-Ḥusayn. The Prophet sought protection for them through Allah’s perfect words, including protection from the evil eye. He recalled that Ibrāhīm had sought protection for Ismāʿīl and Isḥāq."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "An offer to question",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 4 · Printed pp. 65, 70–71",
+      "paragraphs": [
+        "In another lesson the twins read how Satan tempted Ādam and his wife with a misleading promise about the tree. They practise asking who is making a promise and whether it leads away from what Allah has taught. Grandad reminds them that they can ask a trusted adult whenever something worries them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw two pairs of leaves and tell a partner whose names belong together."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can ask Allah for protection and look carefully at advice that sounds tempting."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3371",
+      "url": "https://sunnah.com/bukhari:3371",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:20",
+      "url": "https://quran.com/7/20",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:22",
+      "url": "https://quran.com/7/22",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 4 · Printed pp. 65, 70–71",
+      "usage": "ABM Print Time, public Grade 3 edition. Connect a prayer for protection with recognising misleading advice.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "tarbiyah3_field",
+  "title": "A Call Across the Field",
+  "subtitle": "Who hears a call when the field looks empty?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "tarbiyah3_field",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 3 · Printed pp. 47–49. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "A sheep’s bell rings beyond the fence. On a farm visit, Hamid wonders why a shepherd would call out for prayer when the nearest house is far away.",
+  "sections": [
+    {
+      "heading": "Beyond the fence",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 3 · Printed pp. 47–49",
+      "paragraphs": [
+        "His teacher reads the advice Abū Saʿīd passed on to someone who liked sheep and open country. When giving the adhān there, he should raise his voice. Those who hear the call, including other creatures, will bear witness for the caller on the Day of Resurrection."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A listener’s part",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 3 · Printed pp. 47–49",
+      "paragraphs": [
+        "Hamid learns to respond when he hears the adhān. For many phrases the listener repeats the words. At the invitations to prayer and success the listener acknowledges that strength and power come from Allah. Hamid draws a separate speech bubble for each role."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Explain the farm story twice, first from the caller’s place and then from a listener’s."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The caller and listener each have a part, even far from a town."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "609",
+      "url": "https://sunnah.com/bukhari:609",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "611",
+      "url": "https://sunnah.com/bukhari:611",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "385",
+      "url": "https://sunnah.com/muslim:385",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 3 · Printed pp. 47–49",
+      "usage": "ABM Print Time, public Grade 3 edition. Separate the caller’s instruction from the listener’s role.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

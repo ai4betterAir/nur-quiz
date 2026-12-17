@@ -1,0 +1,80 @@
+{
+  "id": "tarbiyah3_album",
+  "title": "Seven Spaces in an Album",
+  "subtitle": "Why are there more name slips than spaces?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "tarbiyah3_album",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 2 · Printed p. 25. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "Nadia has seven spaces for the children of Prophet Muḥammad ﷺ. A friend hands her nine slips. Two of them, Ṭayyib and Ṭāhir, have tiny stars in the corner.",
+  "sections": [
+    {
+      "heading": "Reading the small print",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 2 · Printed p. 25",
+      "paragraphs": [
+        "Their Grade 3 book lists three sons, al-Qāsim, ʿAbdullāh and Ibrāhīm. In this account the two starred names also refer to ʿAbdullāh. Nadia tucks them beside his name. She reads a report from Anas about the Prophet’s tenderness towards little Ibrāhīm."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second row",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 2 · Printed p. 25",
+      "paragraphs": [
+        "The daughters in the list are Zaynab, Ruqayyah, Umm Kulthūm and Fāṭimah. Nadia makes one space for each. She adds a note explaining the stars so the next reader can see how she counted."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make an imaginary class list with a nickname. How can you show that two names belong to one pupil?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "When counting people I check whether a list gives more than one name for someone."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1303",
+      "url": "https://sunnah.com/bukhari:1303",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:59",
+      "url": "https://quran.com/33/59",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 2 · Printed p. 25",
+      "usage": "ABM Print Time, public Grade 3 edition. Organise the children’s names in the family list.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

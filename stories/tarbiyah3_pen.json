@@ -1,0 +1,90 @@
+{
+  "id": "tarbiyah3_pen",
+  "title": "What the Pencil Remembered",
+  "subtitle": "What can a pencil help us do tomorrow?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "tarbiyah3_pen",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 1 · Printed pp. 10–11. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "Hiba explains a clever way to fold a paper basket. By the next day nobody can remember the last fold. A pencil drawing in her exercise book saves the class another hour of guessing.",
+  "sections": [
+    {
+      "heading": "Read and notice",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 1 · Printed pp. 10–11",
+      "paragraphs": [
+        "The class reads the opening of Sūrat al-ʿAlaq. The command to read begins with the name of the Lord who created. A few verses later the class finds a familiar object, a pen."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A lesson travels",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 1 · Printed pp. 10–11",
+      "paragraphs": [
+        "The verses speak of Allah teaching by the pen and teaching people what they did not know. Hiba adds a dotted line to her sketch. A friend who was away yesterday follows it and finishes a basket without seeing the original demonstration."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw one step of a skill and see whether a partner can follow it."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Writing can pass knowledge from one learner to another."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "96:1",
+      "url": "https://quran.com/96/1",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "96:4",
+      "url": "https://quran.com/96/4",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "96:5",
+      "url": "https://quran.com/96/5",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 1 · Printed pp. 10–11",
+      "usage": "ABM Print Time, public Grade 3 edition. Follow the opening command and the image of the pen in al-ʿAlaq.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

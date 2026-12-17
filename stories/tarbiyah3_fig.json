@@ -1,0 +1,100 @@
+{
+  "id": "tarbiyah3_fig",
+  "title": "A Fig on the Noticeboard",
+  "subtitle": "Can a picture remind us how to behave?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "tarbiyah3_fig",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 2 · Printed pp. 30–32. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "Maha pins a drawing of a fig and an olive above the class book exchange. She has just read Sūrat at-Tīn. Her friend asks what fruit has to do with borrowing a book.",
+  "sections": [
+    {
+      "heading": "Following the verses",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 2 · Printed pp. 30–32",
+      "paragraphs": [
+        "The fig and olive open the surah. It then describes the fine form in which Allah created people. Verse six connects belief and good deeds with a reward that continues. Maha also remembers a hadith describing righteousness through good character."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "A bent cover",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 2 · Printed pp. 30–32",
+      "paragraphs": [
+        "Maha sees a crease she made in a borrowed book. She could put it back under the pile. Instead she shows the owner and offers to mend it. Her friend draws a small book next to the fruit to record their own example."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Name a good deed someone could do at a book exchange without being asked."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can connect belief with the way I look after someone else’s things."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "95:1",
+      "url": "https://quran.com/95/1",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "95:4",
+      "url": "https://quran.com/95/4",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "95:6",
+      "url": "https://quran.com/95/6",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2553a",
+      "url": "https://sunnah.com/muslim:2553a",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 2 · Printed pp. 30–32",
+      "usage": "ABM Print Time, public Grade 3 edition. Read at-Tīn with a hadith on good character.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

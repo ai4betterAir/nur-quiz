@@ -1,0 +1,90 @@
+{
+  "id": "tarbiyah3_lantern",
+  "title": "A Lamp by the Bed",
+  "subtitle": "Must a prayer start with a list of things we need?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "tarbiyah3_lantern",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 1 · Printed pp. 4–5, 7, 16–17. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "Amina turns down the lamp. She has been trying to write a long duʿā for her class talk about worshipping Allah alone. She cannot think of a first line.",
+  "sections": [
+    {
+      "heading": "Two voices in difficulty",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 1 · Printed pp. 4–5, 7, 16–17",
+      "paragraphs": [
+        "Dad opens Sūrat al-Anbiyāʾ. Ayyūb told Allah of his hardship and spoke of His mercy. Yūnus, in darkness, declared that Allah alone deserves worship, glorified Him and admitted his own wrong. Neither needed a long list."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "The lamp goes out",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 1 · Printed pp. 4–5, 7, 16–17",
+      "paragraphs": [
+        "At bedtime Amina remembers the prayer about lying down and rising in Allah’s name. She closes her notebook. Tomorrow she will explain how a person can turn to Allah in trouble and also at the quiet end of an ordinary day."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Describe one moment of need and one moment of calm when you could turn to Allah."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can tell Allah about my need and remember Him in everyday routines."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "21:83",
+      "url": "https://quran.com/21/83",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "21:87",
+      "url": "https://quran.com/21/87",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6320",
+      "url": "https://sunnah.com/bukhari:6320",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 1 · Printed pp. 4–5, 7, 16–17",
+      "usage": "ABM Print Time, public Grade 3 edition. Read the prayers of Ayyūb and Yūnus alongside bedtime remembrance and the speech about one God.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

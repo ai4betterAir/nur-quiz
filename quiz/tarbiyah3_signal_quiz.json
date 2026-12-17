@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which call tells Faris that the congregation is about to begin?",
+    "options": [
+      "The Friday sermon",
+      "Iqāmah",
+      "The closing taslīm",
+      "A bedtime reminder"
+    ],
+    "answer": "Iqāmah",
+    "explanation": "The iqāmah is the signal for the start of the congregational prayer.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_signal",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which prayer is linked to the call that mentions sleep?",
+    "options": [
+      "ʿAṣr",
+      "Fajr",
+      "Maghrib",
+      "Ẓuhr"
+    ],
+    "answer": "Fajr",
+    "explanation": "Abū Dāwūd 500 records the extra words in the morning call.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_signal",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What meaning helps Faris recognise qad qāmatiṣ-ṣalāh?",
+    "options": [
+      "The prayer is beginning",
+      "The prayer has ended",
+      "The lesson is tomorrow",
+      "The sun has set"
+    ],
+    "answer": "The prayer is beginning",
+    "explanation": "This phrase is a clue that he is hearing the iqāmah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_signal",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Faris draw one row under both speech bubbles?",
+    "options": [
+      "The first call cancels the second",
+      "The row is only for people who missed Fajr",
+      "Two announcements serve different moments of the same prayer",
+      "Each call completes a unit of prayer"
+    ],
+    "answer": "Two announcements serve different moments of the same prayer",
+    "explanation": "The first announcement marks the time. The second signals that the congregation is ready.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_signal",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

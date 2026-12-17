@@ -1,0 +1,80 @@
+{
+  "id": "tarbiyah3_bucket",
+  "title": "A Well for Tomorrow",
+  "subtitle": "Can the same gift help again tomorrow?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "tarbiyah3_bucket",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 3 · Printed pp. 52–55. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "A class raises enough money to replace a broken tap at the community garden. Bilal thinks they should buy one big box of water instead. Their teacher asks how the gardeners will water the plants next week.",
+  "sections": [
+    {
+      "heading": "A well in Madinah",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 3 · Printed pp. 52–55",
+      "paragraphs": [
+        "They read about ʿUthmān and the well of Rūmah. In a report in al-Bukhārī, ʿUthmān reminded the Companions of the Prophet’s promise of Paradise connected with the well. They confirmed his account."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A gift that continues",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 3 · Printed pp. 52–55",
+      "paragraphs": [
+        "A hadith in Muslim describes ongoing charity, useful knowledge and a righteous child who prays for a parent as ways benefit can continue after death. The class arranges for the tap to be repaired. Bilal makes a small sign explaining how to close it gently."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Compare a useful gift for today with a gift that could be used repeatedly."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ongoing charity can keep helping people long after the first gift."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2778",
+      "url": "https://sunnah.com/bukhari:2778",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "1631",
+      "url": "https://sunnah.com/muslim:1631",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 3 · Printed pp. 52–55",
+      "usage": "ABM Print Time, public Grade 3 edition. Relate the well of Rūmah to lasting benefit and the Hereafter.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

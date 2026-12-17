@@ -1,0 +1,90 @@
+{
+  "id": "tarbiyah3_steps",
+  "title": "Footsteps at the Door",
+  "subtitle": "Should we run if the prayer has started?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "tarbiyah3_steps",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 1 · Printed pp. 8–9. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "Idris and his uncle hear the iqāmah as they approach the mosque. Idris starts to run. His uncle keeps walking at a steady pace.",
+  "sections": [
+    {
+      "heading": "Arriving late",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 1 · Printed pp. 8–9",
+      "paragraphs": [
+        "The Prophet ﷺ taught worshippers to approach calmly, join the part they catch of the prayer and complete what they miss. When the obligatory prayer is under way, Idris joins the congregation."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another afternoon",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 1 · Printed pp. 8–9",
+      "paragraphs": [
+        "Next time the hall is quiet. There is plenty of time before the congregation starts. Uncle explains the two units offered on entering the mosque before sitting, called taḥiyyat al-masjid. Idris realises why the two visits began differently."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Give a partner two arrival times. Ask which detail changes what the visitor does."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can arrive calmly and notice whether the congregation has already started."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "636",
+      "url": "https://sunnah.com/bukhari:636",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "444",
+      "url": "https://sunnah.com/bukhari:444",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "710a",
+      "url": "https://sunnah.com/muslim:710a",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 1 · Printed pp. 8–9",
+      "usage": "ABM Print Time, public Grade 3 edition. Compare arriving during prayer with arriving before it.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

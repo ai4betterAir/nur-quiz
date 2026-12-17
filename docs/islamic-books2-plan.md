@@ -17,7 +17,7 @@ The starting point was [3,452 Islamic Studies questions across 637 readings](htt
 | Islamic Studies resources to assess book by book | 29 |
 | Language and reading resources held separately | 2 |
 
-No PDF matches the bytes of a file in the first archive. That check cannot detect the same story told in different books. The inventory uses the covers, contents and sample passages where available. The first nine releases cover Surah Ad-Duha, I Know Allah by His Names (Volume 1), Islamic Lessons from the Qur’an (Part 1), 60 Golden Hadiths for Children, Children’s Adhkaar & Ad’iyyah, Duʿā Flash Cards for Kids, the Akhlaq Activity Book, Grade 4 Akhlaq and My First Islamic Studies Book · Junior Level. The queue describes work to do and makes no estimate of how many questions will survive source review.
+No PDF matches the bytes of a file in the first archive. That check cannot detect the same story told in different books. The inventory uses the covers, contents and sample passages where available. The first ten releases cover Surah Ad-Duha, I Know Allah by His Names (Volume 1), Islamic Lessons from the Qur’an (Part 1), 60 Golden Hadiths for Children, Children’s Adhkaar & Ad’iyyah, Duʿā Flash Cards for Kids, the Akhlaq Activity Book, Grade 4 Akhlaq, My First Islamic Studies Book · Junior Level and Islamic Studies & Tarbiyah · Grade 3. The queue describes work to do and makes no estimate of how many questions will survive source review.
 
 ### Repeated and related material
 
@@ -68,7 +68,7 @@ The order starts with shorter, distinct subjects, then groups related books so t
 | 7 | Akhlaq Activity Book | 712998725 | 106 | Added 30 readings, 30 optional activities and 90 questions. [Read all six sections](https://ai4betterair.github.io/nur-quiz/akhlaq.html) · [Check the lesson map](akhlaq-plan.md). |
 | 8 | Grade 4 Akhlaq | 53415406 | 73 | Added 19 readings and 76 questions. [Open Grade 4 Akhlaq](https://ai4betterair.github.io/nur-quiz/akhlaq4.html) · [Review chapter coverage and school context](akhlaq4-plan.md). |
 | 9 | My First Islamic Studies Book · Junior Level | 568958581 | 141 | Added 30 readings and 120 questions. [Open the junior book](https://ai4betterair.github.io/nur-quiz/junior.html) · [Review page coverage and the 100 prompts](junior-plan.md). |
-| 10 | Islamic Studies & Tarbiyah · Grade 3 | 502059259 | 106 | Compare the exercises with the junior book and My Faith Grade 3. Reserve topics already tested for fresh applications. |
+| 10 | Islamic Studies & Tarbiyah · Grade 3 | 502059259 | 106 | Added 25 readings and 100 questions using the public ABM edition. [Read Grade 3](https://ai4betterair.github.io/nur-quiz/tarbiyah3.html) · [Edition and coverage](tarbiyah3-plan.md). |
 | 11 | I Love Islam · International Edition 2 | 544449935 | 232 | Read the scanned contents visually and match its units to Grade 2. The filename incorrectly suggests a generic Arabic language book. |
 | 12 | My Faith Islam · Grade 1 | 59043810 | 310 | Begin the graded set with short questions about everyday habits. Compare against the beginner lessons above. |
 | 13 | My Faith Islam · Grade 2 | 71670094 | 396 | Track which new ideas build on Grade 1 and which are already in I Love Islam. Add comprehension questions for the new material. |

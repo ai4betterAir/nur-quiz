@@ -171,6 +171,11 @@ const collections = [
     first: "junior_kite", parts: 6, bookends: false
   },
   {
+    id: "tarbiyah3", title: "Islamic Studies & Tarbiyah · Grade 3", page: "tarbiyah3.html",
+    source: "ISLAMIC-STUDIES-GRADE-3.pdf",
+    first: "tarbiyah3_lantern", parts: 5, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

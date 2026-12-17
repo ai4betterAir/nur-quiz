@@ -1,0 +1,100 @@
+{
+  "id": "tarbiyah3_satchel",
+  "title": "Provisions for Ḥirāʾ",
+  "subtitle": "Which happened more than once at Ḥirāʾ?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "tarbiyah3_satchel",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 4 · Printed pp. 63–64. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "Yahya makes a timeline of the first revelation. He draws one long arrow to the cave of Ḥirāʾ. His sister reads the account narrated by ʿĀʾishah and suggests he needs a few more arrows.",
+  "sections": [
+    {
+      "heading": "Going back for supplies",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 4 · Printed pp. 63–64",
+      "paragraphs": [
+        "Before the first verses came, Muḥammad ﷺ spent periods in worship at the cave. He took provisions, returned to Khadījah and gathered food for another stay. Yahya uses a loop to show the repeated journeys."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "A new mark",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 4 · Printed pp. 63–64",
+      "paragraphs": [
+        "Then the angel Jibrīl came to him in the cave with the command to read. The opening of al-ʿAlaq speaks of the Lord who created and of the generosity of the Lord. Yahya uses a star for the start of Qur’anic revelation. The loop and the star tell different parts of the account."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Explain why a timeline might need a repeated arrow and a single marker."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can separate repeated visits for worship from the beginning of revelation."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3",
+      "url": "https://sunnah.com/bukhari:3",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "96:1",
+      "url": "https://quran.com/96/1",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "96:2",
+      "url": "https://quran.com/96/2",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "96:3",
+      "url": "https://quran.com/96/3",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 4 · Printed pp. 63–64",
+      "usage": "ABM Print Time, public Grade 3 edition. Trace the visits to Ḥirāʾ and the first verses.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

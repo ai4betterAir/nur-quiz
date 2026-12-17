@@ -1,0 +1,80 @@
+{
+  "id": "tarbiyah3_ticket",
+  "title": "A Ticket in a Pocket",
+  "subtitle": "What can a paper ticket actually do?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "tarbiyah3_ticket",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 5 · Printed pp. 79, 82. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "Laila saves the ticket from her first school speech. On the back she writes “Pause and breathe”. Before the next speech her friend says the ticket must be what makes her do well.",
+  "sections": [
+    {
+      "heading": "An important difference",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 5 · Printed pp. 79, 82",
+      "paragraphs": [
+        "Laila knows the paper helps her remember a useful tip. It has no power of its own to decide the result. Her class has learnt about tawḥīd, worshipping Allah alone, and shirk, giving a share of worship to another."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A private prayer",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 5 · Printed pp. 79, 82",
+      "paragraphs": [
+        "The Grade 3 prayer lesson asks Allah for protection from knowingly associating partners with Him and for forgiveness for what is done unknowingly. Laila asks Allah for help, practises her opening and keeps the ticket as a reminder."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Name an object that helps you remember something. What can it actually do?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can use a reminder while directing my worship and trust to Allah."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:110",
+      "url": "https://quran.com/18/110",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:286",
+      "url": "https://quran.com/2/286",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 5 · Printed pp. 79, 82",
+      "usage": "ABM Print Time, public Grade 3 edition. Distinguish a reminder from an object of worship and discuss unintentional mistakes.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

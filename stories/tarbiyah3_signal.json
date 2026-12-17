@@ -1,0 +1,80 @@
+{
+  "id": "tarbiyah3_signal",
+  "title": "Two Signals in the Hall",
+  "subtitle": "Why do we hear two calls for one prayer?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "tarbiyah3_signal",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 2 · Printed pp. 27–29. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "At Fajr, Faris hears the words about prayer being better than sleep. He and Dad head to the mosque. A second call comes as the rows form. “Did I miss a whole prayer?” he asks.",
+  "sections": [
+    {
+      "heading": "The first announcement",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 2 · Printed pp. 27–29",
+      "paragraphs": [
+        "Dad explains that the adhān announces the time for prayer. In the dawn call Faris heard aṣ-ṣalātu khayrun min an-nawm. That was the phrase about sleep."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The rows are ready",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 2 · Printed pp. 27–29",
+      "paragraphs": [
+        "The iqāmah signals that the congregation is about to begin. Faris hears qad qāmatiṣ-ṣalāh, announcing the start of prayer. He draws two speech bubbles over a single row of worshippers. Both calls were connected to the same prayer."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Give each speech bubble a short caption showing what listeners should understand."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The adhān announces prayer time and the iqāmah signals the congregation is starting."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "605",
+      "url": "https://sunnah.com/bukhari:605",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "500",
+      "url": "https://sunnah.com/abudawud:500",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 2 · Printed pp. 27–29",
+      "usage": "ABM Print Time, public Grade 3 edition. Distinguish the adhān, dawn call and iqāmah.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

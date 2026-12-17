@@ -1,0 +1,80 @@
+{
+  "id": "tarbiyah3_lunch",
+  "title": "The Empty Seat at Lunch",
+  "subtitle": "What can we really tell from a seat away?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "tarbiyah3_lunch",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 1 · Printed pp. 6, 12. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "Mariam joins the lunch table. Her right wrist is bandaged. A boy notices which hand she is using and starts to scold her. Yusuf pulls out the empty seat beside him.",
+  "sections": [
+    {
+      "heading": "A detail in the report",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 1 · Printed pp. 6, 12",
+      "paragraphs": [
+        "Yusuf remembers a report in Ṣaḥīḥ Muslim. The Prophet ﷺ advised a man to eat with his right hand. The narrator explains that pride lay behind that man’s refusal. Yusuf knows nothing about how much Mariam can move her wrist."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different question",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 1 · Printed pp. 6, 12",
+      "paragraphs": [
+        "Yusuf feels angry at the boy. He recalls how the Prophet repeatedly advised a man to hold his anger in check. He takes a breath and asks Mariam whether she would like help opening her lunchbox. She smiles and passes him the lid."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Try offering help without asking someone to explain a private difficulty."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A report about one person’s motive gives me no licence to guess someone else’s."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2021",
+      "url": "https://sunnah.com/muslim:2021",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6116",
+      "url": "https://sunnah.com/bukhari:6116",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 1 · Printed pp. 6, 12",
+      "usage": "ABM Print Time, public Grade 3 edition. Distinguish pride from genuine difficulty and practise a calm response.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

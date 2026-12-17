@@ -1,0 +1,90 @@
+{
+  "id": "tarbiyah3_walk",
+  "title": "A Longer Walk Together",
+  "subtitle": "What if someone walks more slowly than I do?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "tarbiyah3_walk",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 4 · Printed pp. 66, 72–73. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "Hamid usually races ahead on the way to the mosque. Today Mum asks him to slow down so they can walk together. He almost sighs out loud. Then he remembers what they read about the smallest words of impatience.",
+  "sections": [
+    {
+      "heading": "A walk with a purpose",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 4 · Printed pp. 66, 72–73",
+      "paragraphs": [
+        "At home they had made wudu before setting out for an obligatory prayer. Mum reminds him of a hadith in Ṣaḥīḥ Muslim. One step wipes away a sin and another raises a person’s rank. Hamid looks at their shoes side by side."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Time for a question",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 4 · Printed pp. 66, 72–73",
+      "paragraphs": [
+        "Qur’an 17:23–24 teaches gentle speech to parents and a prayer asking Allah to show them mercy as they cared for us when we were small. Hamid asks Mum about the first time she took him on this walk. She laughs as she remembers how often he stopped to look at ants."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose a kind way to respond when someone asks you to change your pace."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The journey to prayer gives me time to practise kind speech too."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "666",
+      "url": "https://sunnah.com/muslim:666",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:23",
+      "url": "https://quran.com/17/23",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:24",
+      "url": "https://quran.com/17/24",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 4 · Printed pp. 66, 72–73",
+      "usage": "ABM Print Time, public Grade 3 edition. Combine the walk to prayer with kind speech to parents.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

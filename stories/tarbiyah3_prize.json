@@ -1,0 +1,80 @@
+{
+  "id": "tarbiyah3_prize",
+  "title": "The Prize Envelope",
+  "subtitle": "What should I do with a prize that belongs to someone else?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "tarbiyah3_prize",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 5 · Printed pp. 86, 89–90. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "A teacher leaves a sealed envelope beside the art display. It has Noor’s name on it. Hana had hoped to win. Her friend whispers that they could open it and see what the judges wrote.",
+  "sections": [
+    {
+      "heading": "The unopened flap",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 5 · Printed pp. 86, 89–90",
+      "paragraphs": [
+        "Hana wants to know how to improve. She also notices a different thought. For a moment she wishes Noor would lose the prize. She remembers the warning against envy and spying. The teacher can explain the judging without showing her Noor’s private comments."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A better question",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 5 · Printed pp. 86, 89–90",
+      "paragraphs": [
+        "Hana leaves the envelope sealed, congratulates Noor and asks for feedback on her own painting. The class has learnt that ḥayāʾ, a sense of modesty that holds a person back from doing wrong, brings good. It helps Hana respect a boundary and still speak up to learn."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Practise congratulating a friend and asking for advice about your own work."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can want to improve while being glad that someone else has succeeded."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6117",
+      "url": "https://sunnah.com/bukhari:6117",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2563a",
+      "url": "https://sunnah.com/muslim:2563a",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 5 · Printed pp. 86, 89–90",
+      "usage": "ABM Print Time, public Grade 3 edition. Apply modesty and avoid envy and spying.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

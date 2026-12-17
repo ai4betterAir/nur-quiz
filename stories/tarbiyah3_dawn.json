@@ -1,0 +1,100 @@
+{
+  "id": "tarbiyah3_dawn",
+  "title": "Before the Curtains Open",
+  "subtitle": "Which reminder belongs near the window?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "tarbiyah3_dawn",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 2 · Printed pp. 23–24, 26. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "At dawn, Salim finds three paper suns that have fallen from his wall. One says “praise”, one says “daybreak” and one says “whispers”. He asks his sister to help put them back.",
+  "sections": [
+    {
+      "heading": "Giving thanks",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 2 · Printed pp. 23–24, 26",
+      "paragraphs": [
+        "The first belongs beside his bed. The waking prayer praises Allah for giving life again after sleep and reminds Salim that everyone will return to Him. Salim draws a sunrise beside the word."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Seeking shelter",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 2 · Printed pp. 23–24, 26",
+      "paragraphs": [
+        "The other two belong in his Qur’an notebook. Al-Falaq opens by seeking refuge with the Lord of daybreak. An-Nās seeks refuge with the Lord of humankind and mentions the whisperer. Seeking Allah’s protection is called istiʿādhah. Salim can now explain why the three suns have different labels."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Give a partner a clue for one of these reminders without naming the surah."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can distinguish words of thanks from words asking Allah for protection."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "113:1",
+      "url": "https://quran.com/113/1",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "114:1",
+      "url": "https://quran.com/114/1",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "114:4",
+      "url": "https://quran.com/114/4",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6312",
+      "url": "https://sunnah.com/bukhari:6312",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 2 · Printed pp. 23–24, 26",
+      "usage": "ABM Print Time, public Grade 3 edition. Match seeking refuge and giving thanks on waking to their meanings.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "tarbiyah3_notes",
+  "title": "A Note Worth Checking",
+  "subtitle": "Can I say this in tomorrow’s talk?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "tarbiyah3_notes",
+  "status": "draft",
+  "editorialNote": "Islamic Studies & Tarbiyah · Grade 3 · Unit 2 · Printed pp. 33–36. The classroom and family scenes are original illustrations. Independent scholarly review is pending.",
+  "summary": "Rayan is preparing a short talk about the Qur’an. His notes include a story from the Grade 3 reader about Imam al-Shāfiʿī, a scholar who worked hard at learning and sought advice from a teacher.",
+  "sections": [
+    {
+      "heading": "A line too far",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 2 · Printed pp. 33–36",
+      "paragraphs": [
+        "Rayan has written that anyone who forgets a lesson must have done something wrong. He crosses it out. A story about a scholar examining his own conduct cannot tell Rayan why a classmate has forgotten something. He replaces the line with a prayer from Qur’an 20:114 asking Allah for more knowledge."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Checking a claim",
+      "certainty": "editorial",
+      "label": "Story and teaching · Unit 2 · Printed pp. 33–36",
+      "paragraphs": [
+        "Next he checks the challenge in Qur’an 2:23. The verse challenges doubters to produce a surah like what has been revealed. His note says “a whole book”. He corrects it before stepping up to the microphone."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Pick one statement in a talk and explain how you could check its wording."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A careful speaker checks the source and avoids guessing why someone finds learning difficult."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:114",
+      "url": "https://quran.com/20/114",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:23",
+      "url": "https://quran.com/2/23",
+      "usage": "Text for the teaching explored in this reading."
+    },
+    {
+      "id": "book",
+      "kind": "textbook",
+      "title": "Islamic Studies & Tarbiyah · Grade 3",
+      "file": "ISLAMIC-STUDIES-GRADE-3.pdf",
+      "locator": "Unit 2 · Printed pp. 33–36",
+      "usage": "ABM Print Time, public Grade 3 edition. Link al-Shāfiʿī’s study habits to preparing a talk on the Qur’an.",
+      "url": "https://abmqurannotes.com/wp-content/uploads/2025/09/ISLAMIC-STUDIES-GRADE-3.pdf"
+    }
+  ]
+}
