@@ -1,0 +1,87 @@
+{
+  "id": "nightwork_rivers",
+  "title": "Four Branches on a Diagram",
+  "subtitle": "The rivers in the journey report",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "nightwork_rivers",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 15 · The rivers in the journey report · PDF pp. 28–29. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Sana reads about the Lote Tree and draws four thin lines from one point. A friend asks whether the picture is meant to be a map of the world.",
+  "sections": [
+    {
+      "heading": "Two groups",
+      "certainty": "editorial",
+      "label": "Activity 15 · The rivers in the journey report · PDF pp. 28–29",
+      "paragraphs": [
+        "The account in Bukhārī describes four rivers at the root of the tree. Two were hidden and two were visible. Jibrīl identified the hidden pair as rivers in Paradise and named the visible pair as the Nile and the Euphrates."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A diagram with limits",
+      "certainty": "editorial",
+      "label": "Activity 15 · The rivers in the journey report · PDF pp. 28–29",
+      "paragraphs": [
+        "Sana draws a bracket around each pair. She writes “described in the report” above the page. The lines help her remember how the account groups the rivers. They give no directions for walking to the tree."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which question could the diagram answer and which would require a geographical map?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A diagram can organise details of a report without mapping the unseen."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3207",
+      "usage": "Related passage for the rivers in the journey report.",
+      "url": "https://sunnah.com/bukhari:3207"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 15 · The rivers in the journey report · PDF pp. 28–29",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Four lines",
+        "All the rivers mentioned"
+      ],
+      [
+        "Visible pair",
+        "Nile and Euphrates"
+      ],
+      [
+        "Hidden pair",
+        "Rivers in Paradise"
+      ]
+    ],
+    "related": "isra_tree"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which heading goes between Ẓuhr and Maghrib on Salim’s chart?",
+    "options": [
+      "ʿIshāʾ",
+      "Friday",
+      "ʿAṣr",
+      "Fajr"
+    ],
+    "answer": "ʿAṣr",
+    "explanation": "ʿAṣr follows Ẓuhr and comes before Maghrib in the daily sequence.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_chart",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How many blank prayer spaces belong in a seven-day chart with five per day?",
+    "options": [
+      "12",
+      "30",
+      "35",
+      "25"
+    ],
+    "answer": "35",
+    "explanation": "Seven rows of five give thirty-five spaces. The headings are separate.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_chart",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which part of the chart would show Fajr for the whole week?",
+    "options": [
+      "The Maghrib column",
+      "Monday’s row",
+      "The Fajr column",
+      "The final row alone"
+    ],
+    "answer": "The Fajr column",
+    "explanation": "A column follows one prayer through all seven days.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_chart",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which plan helps Salim prepare for a school day?",
+    "options": [
+      "Check local times and ask about a suitable place",
+      "Copy a timetable from another country",
+      "Ask classmates to publish their charts",
+      "Use the same clock time for every prayer"
+    ],
+    "answer": "Check local times and ask about a suitable place",
+    "explanation": "Local times and a suitable space help him plan without collecting anyone’s private information.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_chart",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

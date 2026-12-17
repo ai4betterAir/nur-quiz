@@ -1,0 +1,86 @@
+[
+  {
+    "question": "Why does Kareem open a second strip of paper at the king’s dream?",
+    "options": [
+      "To measure a single grain",
+      "To list everyone in the palace",
+      "To show a plan spanning many years",
+      "To draw the route to Jerusalem"
+    ],
+    "answer": "To show a plan spanning many years",
+    "explanation": "The plan covers different periods, so a separate timeline helps.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_seasons",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "If the planting period starts in year one, which period includes year eight?",
+    "options": [
+      "The difficult years",
+      "The year of renewed rain",
+      "The final year of plenty",
+      "The first planting year"
+    ],
+    "answer": "The difficult years",
+    "explanation": "The first seven years finish before year eight begins.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_seasons",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What could go wrong if people used the entire harvest straight away?",
+    "options": [
+      "The hard years would disappear",
+      "There would be no need for a plan",
+      "The years of rain would arrive sooner",
+      "Too little would remain for the shortage"
+    ],
+    "answer": "Too little would remain for the shortage",
+    "explanation": "The difficult years would draw on what people had saved.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_seasons",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "How many year boxes does Kareem need to include the first year of relief?",
+    "options": [
+      "Twenty-one",
+      "Fourteen",
+      "Seven",
+      "Fifteen"
+    ],
+    "answer": "Fifteen",
+    "explanation": "Seven years of planting plus seven difficult years make fourteen. One more box shows the year of relief.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_seasons",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

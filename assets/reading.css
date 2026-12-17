@@ -184,6 +184,14 @@
 .reading-shelf .book-feature[href="faith7b.html"] { background: linear-gradient(110deg, #482848, #753a5a); }
 
 .reading-shelf .book-feature[href="isra.html"] {
-  grid-column: 1 / -1;
+  grid-column: span 2;
   background: linear-gradient(110deg, #19274d, #2a4862 56%, #195e63);
+}
+
+.reading-shelf .book-feature[href="nightwork.html"] {
+  grid-column: span 2;
+  background: linear-gradient(110deg, #143b3a, #146657);
+}
+@media (max-width: 760px) {
+  .reading-shelf .book-feature:is([href="nightwork.html"], [href="isra.html"]) { grid-column: 1 / -1; }
 }

@@ -1,0 +1,87 @@
+{
+  "id": "nightwork_permission",
+  "title": "A Missing Phrase on the Fact Card",
+  "subtitle": "ʿĪsā and the signs Allah granted him",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "nightwork_permission",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 10 · ʿĪsā and the signs Allah granted him · PDF p. 23. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "A class is sorting statements about ʿĪsā. One card says he healed people. Sara thinks the card needs a few more words to explain where that power came from.",
+  "sections": [
+    {
+      "heading": "Read to the end",
+      "certainty": "editorial",
+      "label": "Activity 10 · ʿĪsā and the signs Allah granted him · PDF p. 23",
+      "paragraphs": [
+        "Qur’an 3:49 describes ʿĪsā as a messenger to the Children of Israel. Among his signs were healing the blind and those with leprosy by Allah’s permission. Sara adds those last words to the card."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second example",
+      "certainty": "editorial",
+      "label": "Activity 10 · ʿĪsā and the signs Allah granted him · PDF p. 23",
+      "paragraphs": [
+        "The verse describes ʿĪsā shaping something like a bird from clay. It became a bird by Allah’s permission. Sara underlines the same phrase on both cards. A paper bird she folds in class is only a reminder of the account."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why can a short phrase change the meaning of a whole statement?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The signs given to ʿĪsā occurred by Allah’s permission."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:49",
+      "usage": "Related passage for ʿīsā and the signs allah granted him.",
+      "url": "https://quran.com/3/49"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 10 · ʿĪsā and the signs Allah granted him · PDF p. 23",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Messenger",
+        "ʿĪsā"
+      ],
+      [
+        "People addressed",
+        "Children of Israel"
+      ],
+      [
+        "Source of the signs",
+        "Allah’s permission"
+      ]
+    ],
+    "related": "isra_cousins"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What would be the clearest label on the prayer-room arrow?",
+    "options": [
+      "Face this way for prayer",
+      "Walk this way to the market",
+      "Return books here",
+      "Exit through this wall"
+    ],
+    "answer": "Face this way for prayer",
+    "explanation": "The arrow marks a direction for worship inside the room.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_compass",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which city was the Prophet ﷺ living in during the change described here?",
+    "options": [
+      "Madinah",
+      "Jerusalem",
+      "Ṭāʾif",
+      "Cairo"
+    ],
+    "answer": "Madinah",
+    "explanation": "The report places the change after his arrival in Madinah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_compass",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Huda keep the earlier direction on a history card?",
+    "options": [
+      "It describes an earlier practice",
+      "The arrow points to both cities at once",
+      "The card replaces the need for a direction",
+      "The exit used to be in Jerusalem"
+    ],
+    "answer": "It describes an earlier practice",
+    "explanation": "The card explains the past without confusing people using the room today.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_compass",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why might two prayer rooms far apart have arrows pointing different compass ways?",
+    "options": [
+      "The same destination can lie in different directions from different places",
+      "Every town chooses a different destination",
+      "All arrows must point north",
+      "The arrow must point towards the nearest door"
+    ],
+    "answer": "The same destination can lie in different directions from different places",
+    "explanation": "A person east of a place and a person west of it face different ways to look towards it.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_compass",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

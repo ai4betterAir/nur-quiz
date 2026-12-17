@@ -1,0 +1,109 @@
+{
+  "id": "nightwork_pens",
+  "title": "The Sound of Pens",
+  "subtitle": "Hearing, reading and imagining",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "nightwork_pens",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 4 · Hearing, reading and imagining · PDF pp. 8, 17, 22. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "At a listening station, Amira hears a pencil scratching across a page. Her teacher asks which part of the journey might come to mind.",
+  "sections": [
+    {
+      "heading": "Listening to a report",
+      "certainty": "editorial",
+      "label": "Activity 4 · Hearing, reading and imagining · PDF pp. 8, 17, 22",
+      "paragraphs": [
+        "In Bukhārī 349, the Prophet ﷺ describes going higher with Jibrīl and hearing the sound of pens. Amira writes “heard” in her notebook. The classroom pencil helped her think about the report. She cannot say it sounded exactly the same."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two other clues",
+      "certainty": "editorial",
+      "label": "Activity 4 · Hearing, reading and imagining · PDF pp. 8, 17, 22",
+      "paragraphs": [
+        "Qur’an 96:4 mentions teaching by the pen. Verse 2:97 describes Jibrīl bringing revelation to the Prophet’s heart by Allah’s permission. Amira gives each clue its own heading so she can find it again."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would you introduce a sound effect without claiming it was an exact recording?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A teaching aid, a hadith and a Qur’anic verse each have a different role."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "349",
+      "usage": "Related passage for hearing, reading and imagining.",
+      "url": "https://sunnah.com/bukhari:349"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:97",
+      "usage": "Related passage for hearing, reading and imagining.",
+      "url": "https://quran.com/2/97"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "96:4",
+      "usage": "Related passage for hearing, reading and imagining.",
+      "url": "https://quran.com/96/4"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 4 · Hearing, reading and imagining · PDF pp. 8, 17, 22",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "A sound on the ascent",
+        "Bukhārī 349"
+      ],
+      [
+        "Teaching by the pen",
+        "Qur’an 96:4"
+      ],
+      [
+        "Jibrīl bringing revelation",
+        "Qur’an 2:97"
+      ]
+    ],
+    "related": "isra_welcome"
+  }
+}

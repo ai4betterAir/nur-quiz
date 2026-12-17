@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What does the point where Sana’s four lines begin represent?",
+    "options": [
+      "The city of Madinah",
+      "The root of the tree in the report",
+      "A harbour in Egypt",
+      "The school entrance"
+    ],
+    "answer": "The root of the tree in the report",
+    "explanation": "The account mentions four rivers at the root of the Lote Tree.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_rivers",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which names belong together under one bracket?",
+    "options": [
+      "Euphrates and the Red Sea",
+      "Nile and Euphrates",
+      "Zamzam and the Red Sea",
+      "Nile and Zamzam"
+    ],
+    "answer": "Nile and Euphrates",
+    "explanation": "Jibrīl names the Nile and Euphrates as the visible pair.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_rivers",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How many lines remain for the hidden rivers once the visible pair is labelled?",
+    "options": [
+      "Three",
+      "Four",
+      "Two",
+      "One"
+    ],
+    "answer": "Two",
+    "explanation": "The account divides four rivers into two pairs.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_rivers",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What could a reader find from Sana’s diagram alone?",
+    "options": [
+      "The length of each river",
+      "A walking route to the tree",
+      "How the four rivers are grouped in the report",
+      "The width of a river mouth"
+    ],
+    "answer": "How the four rivers are grouped in the report",
+    "explanation": "The lines organise the account without showing scale or geographical routes.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_rivers",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

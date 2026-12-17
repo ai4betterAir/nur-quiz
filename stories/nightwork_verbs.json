@@ -1,0 +1,109 @@
+{
+  "id": "nightwork_verbs",
+  "title": "Three Arrows on a Folded Map",
+  "subtitle": "The journey, ascent and return",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "nightwork_verbs",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 3 · The journey, ascent and return · PDF pp. 3, 6–10. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Idris uses one arrow for every journey in his notebook. Now he has three labels and only one road. He needs a better key.",
+  "sections": [
+    {
+      "heading": "Across and upwards",
+      "certainty": "editorial",
+      "label": "Activity 3 · The journey, ascent and return · PDF pp. 3, 6–10",
+      "paragraphs": [
+        "He labels the night journey from the Sacred Mosque to the Farthest Mosque al-Isrāʾ. A second arrow points upwards for al-Miʿrāj, the ascent into the heavens. He marks it as a symbol because a street map cannot show the heavens."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Back among the people",
+      "certainty": "editorial",
+      "label": "Activity 3 · The journey, ascent and return · PDF pp. 3, 6–10",
+      "paragraphs": [
+        "The account of questions from Quraysh belongs after the return to Makkah. Idris puts a speech bubble beside his starting point. A reader can now tell the outward journey, the ascent and the later conversation apart."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you tell this story using three gestures?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The meaning of each symbol depends on the part of the journey it represents."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:1",
+      "usage": "Related passage for the journey, ascent and return.",
+      "url": "https://quran.com/17/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162a",
+      "usage": "Related passage for the journey, ascent and return.",
+      "url": "https://sunnah.com/muslim:162a"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3886",
+      "usage": "Related passage for the journey, ascent and return.",
+      "url": "https://sunnah.com/bukhari:3886"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 3 · The journey, ascent and return · PDF pp. 3, 6–10",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Al-Isrāʾ",
+        "Across to Jerusalem"
+      ],
+      [
+        "Al-Miʿrāj",
+        "Up to the heavens"
+      ],
+      [
+        "Questions from Quraysh",
+        "Back in Makkah"
+      ]
+    ],
+    "related": "isra_stride"
+  }
+}

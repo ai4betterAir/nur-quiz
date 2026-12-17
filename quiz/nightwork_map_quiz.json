@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which city label belongs on the postcard of Masjid al-Nabawī?",
+    "options": [
+      "Madinah",
+      "Makkah",
+      "Jerusalem",
+      "Ṭāʾif"
+    ],
+    "answer": "Madinah",
+    "explanation": "Al-Nabawī is the Prophet’s Mosque in Madinah.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_map",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What clue identifies the postcard of Masjid al-Ḥarām?",
+    "options": [
+      "The Kaʿbah stands within it",
+      "It is the Prophet’s Mosque in Madinah",
+      "It stands in Jerusalem",
+      "It is a local mosque in Layla’s town"
+    ],
+    "answer": "The Kaʿbah stands within it",
+    "explanation": "The Sacred Mosque in Makkah surrounds the Kaʿbah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_map",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pairing follows the order in Abū Dharr’s question about the earliest mosques?",
+    "options": [
+      "Al-Aqṣā followed by al-Ḥarām",
+      "Al-Aqṣā followed by al-Nabawī",
+      "Al-Ḥarām followed by al-Aqṣā",
+      "Al-Nabawī followed by al-Aqṣā"
+    ],
+    "answer": "Al-Ḥarām followed by al-Aqṣā",
+    "explanation": "The answer in Bukhārī 3366 places al-Ḥarām first and al-Aqṣā next.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_map",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why should Layla avoid using a list of three travel destinations as a timeline?",
+    "options": [
+      "The travel report names only one mosque",
+      "A history display can never use place names",
+      "Every mosque was built in the same year",
+      "That list names places without giving their building order"
+    ],
+    "answer": "That list names places without giving their building order",
+    "explanation": "The travel report and the question about the earliest mosques have different purposes.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_map",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

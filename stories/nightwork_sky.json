@@ -1,0 +1,120 @@
+{
+  "id": "nightwork_sky",
+  "title": "Three Cards for the Evening Sky",
+  "subtitle": "Ibrāhīm’s argument about worship",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "nightwork_sky",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 14 · Ibrāhīm’s argument about worship · PDF p. 27. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "After reading about Ibrāhīm’s welcome in the seventh heaven, Sameer finds another account in the Qur’an. His teacher gives him cards showing a star, the moon and the sun.",
+  "sections": [
+    {
+      "heading": "Watch the order",
+      "certainty": "editorial",
+      "label": "Activity 14 · Ibrāhīm’s argument about worship · PDF p. 27",
+      "paragraphs": [
+        "In the passage, the star is mentioned first. The moon comes next, followed by the sun. When the moon disappears, Ibrāhīm speaks of his need for guidance. When the sun sets, he addresses his people."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "A place for the conclusion",
+      "certainty": "editorial",
+      "label": "Activity 14 · Ibrāhīm’s argument about worship · PDF p. 27",
+      "paragraphs": [
+        "Sameer adds a fourth card with words alone. Ibrāhīm declares his devotion to the One who made the heavens and the earth. The fourth card explains the point of the other three."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why would a picture of one more bright object be a poor ending to the display?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The passage leads from objects in the sky to devotion to their Creator."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:76",
+      "usage": "Related passage for ibrāhīm’s argument about worship.",
+      "url": "https://quran.com/6/76"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:77",
+      "usage": "Related passage for ibrāhīm’s argument about worship.",
+      "url": "https://quran.com/6/77"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:78",
+      "usage": "Related passage for ibrāhīm’s argument about worship.",
+      "url": "https://quran.com/6/78"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:79",
+      "usage": "Related passage for ibrāhīm’s argument about worship.",
+      "url": "https://quran.com/6/79"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 14 · Ibrāhīm’s argument about worship · PDF p. 27",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "After the star",
+        "The moon"
+      ],
+      [
+        "After the moon",
+        "The sun"
+      ],
+      [
+        "After the three signs",
+        "Devotion to the Creator"
+      ]
+    ],
+    "related": "isra_house"
+  }
+}

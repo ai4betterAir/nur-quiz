@@ -221,6 +221,11 @@ const collections = [
     first: "isra_signs", parts: 4, bookends: false
   },
   {
+    id: "nightwork", title: "The Night Journey Workbook", page: "nightwork.html",
+    source: "655185476-Night-Journey-Children-Workbook.pdf",
+    first: "nightwork_learn", parts: 5, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

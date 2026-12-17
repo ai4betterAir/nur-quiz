@@ -1,0 +1,109 @@
+{
+  "id": "nightwork_gifts",
+  "title": "Three Envelopes for One Report",
+  "subtitle": "Prayer, revelation and forgiveness",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "nightwork_gifts",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 17 · Prayer, revelation and forgiveness · PDF p. 31. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Iman opens a page headed “Gifts” and finds three envelopes. One has a prayer mat on it, another has a book, and the third has the word “mercy”.",
+  "sections": [
+    {
+      "heading": "Read the three clues",
+      "certainty": "editorial",
+      "label": "Activity 17 · Prayer, revelation and forgiveness · PDF p. 31",
+      "paragraphs": [
+        "Muslim 173 mentions the five prayers, the closing verses of Sūrat al-Baqarah and forgiveness of serious sins for members of the Prophet’s community who associate no partners with Allah. The children use the envelopes to remember these gifts."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Look inside the book",
+      "certainty": "editorial",
+      "label": "Activity 17 · Prayer, revelation and forgiveness · PDF p. 31",
+      "paragraphs": [
+        "Iman reads the closing verses, 285 and 286. She finds words of belief and a prayer for pardon, forgiveness and mercy. She draws a small line between the book and the mercy envelope. A request for forgiveness belongs in her own prayers too."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What word or symbol would you choose to remember each gift?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A report about the gifts of the journey leads readers to the closing verses of al-Baqarah."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "173",
+      "usage": "Related passage for prayer, revelation and forgiveness.",
+      "url": "https://sunnah.com/muslim:173"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:285",
+      "usage": "Related passage for prayer, revelation and forgiveness.",
+      "url": "https://quran.com/2/285"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:286",
+      "usage": "Related passage for prayer, revelation and forgiveness.",
+      "url": "https://quran.com/2/286"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 17 · Prayer, revelation and forgiveness · PDF p. 31",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Prayer mat",
+        "Five daily prayers"
+      ],
+      [
+        "Book",
+        "End of al-Baqarah"
+      ],
+      [
+        "Mercy",
+        "Forgiveness"
+      ]
+    ],
+    "related": "isra_prayers"
+  }
+}

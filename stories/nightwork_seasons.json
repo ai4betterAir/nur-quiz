@@ -1,0 +1,109 @@
+{
+  "id": "nightwork_seasons",
+  "title": "A Calendar for the Storehouse",
+  "subtitle": "Yūsuf’s plan for hard years",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "nightwork_seasons",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 11 · Yūsuf’s plan for hard years · PDF p. 24. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "A timeline of Yūsuf’s life includes a king’s dream. At that point Kareem unfolds a second strip of paper. This one shows what people could do about the years ahead.",
+  "sections": [
+    {
+      "heading": "Save during plenty",
+      "certainty": "editorial",
+      "label": "Activity 11 · Yūsuf’s plan for hard years · PDF p. 24",
+      "paragraphs": [
+        "Yūsuf advised seven years of planting. People could eat a little of what they harvested and keep most of the crop in its ears. An ear of grain is the part of a stalk that holds the seeds."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Count beyond the shortage",
+      "certainty": "editorial",
+      "label": "Activity 11 · Yūsuf’s plan for hard years · PDF p. 24",
+      "paragraphs": [
+        "Seven difficult years would follow, using up much of what they had saved. Then came news of a year of rain when people would press produce. Kareem colours that year blue. Without it, his timeline would end in hardship."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How can a plan made during a good season help in a difficult one?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Yūsuf’s advice looks ahead from planting to shortage and then to relief."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:47",
+      "usage": "Related passage for yūsuf’s plan for hard years.",
+      "url": "https://quran.com/12/47"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:48",
+      "usage": "Related passage for yūsuf’s plan for hard years.",
+      "url": "https://quran.com/12/48"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:49",
+      "usage": "Related passage for yūsuf’s plan for hard years.",
+      "url": "https://quran.com/12/49"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 11 · Yūsuf’s plan for hard years · PDF p. 24",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First seven years",
+        "Plant and save"
+      ],
+      [
+        "Next seven years",
+        "Use the stores"
+      ],
+      [
+        "Following year",
+        "Rain and relief"
+      ]
+    ],
+    "related": "isra_welcome"
+  }
+}

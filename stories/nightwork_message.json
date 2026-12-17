@@ -1,0 +1,98 @@
+{
+  "id": "nightwork_message",
+  "title": "A Message for Every Reader",
+  "subtitle": "The Prophet’s mission",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "nightwork_message",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 20 · The Prophet’s mission · PDF p. 37. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "The last page of the workbook asks children to think about the Prophet’s mission. Two pupils from different countries want to put a closing message on their display. They have room for two sentences.",
+  "sections": [
+    {
+      "heading": "Who was sent?",
+      "certainty": "editorial",
+      "label": "Activity 20 · The Prophet’s mission · PDF p. 37",
+      "paragraphs": [
+        "Qur’an 33:40 describes Muḥammad ﷺ as Allah’s Messenger and the seal of the prophets. The children use the word “final” to help younger readers understand what the seal of the prophets means."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Who was the message for?",
+      "certainty": "editorial",
+      "label": "Activity 20 · The Prophet’s mission · PDF p. 37",
+      "paragraphs": [
+        "In 34:28 they read of good news and warning for all humanity. Their second sentence includes readers from every country. They take the display back to the first page, where they had asked Allah to increase them in knowledge."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would you explain the difference between who brought a message and whom it was for?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The two verses describe the finality of prophethood and the reach of the message."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:40",
+      "usage": "Related passage for the prophet’s mission.",
+      "url": "https://quran.com/33/40"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "34:28",
+      "usage": "Related passage for the prophet’s mission.",
+      "url": "https://quran.com/34/28"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 20 · The Prophet’s mission · PDF p. 37",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Seal of the prophets",
+        "Final prophet"
+      ],
+      [
+        "Audience in 34:28",
+        "All humanity"
+      ],
+      [
+        "Two parts of the message",
+        "Good news and warning"
+      ]
+    ],
+    "related": "isra_closing"
+  }
+}

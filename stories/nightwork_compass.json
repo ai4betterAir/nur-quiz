@@ -1,0 +1,98 @@
+{
+  "id": "nightwork_compass",
+  "title": "The Arrow That Stays in the Room",
+  "subtitle": "Qiblah and the direction of prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "nightwork_compass",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 7 · Qiblah and the direction of prayer · PDF pp. 15–18. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "A visitor sees an arrow in the prayer room and follows it to a wall. He thought it pointed to the exit. Huda decides the arrow needs a label.",
+  "sections": [
+    {
+      "heading": "A direction for prayer",
+      "certainty": "editorial",
+      "label": "Activity 7 · Qiblah and the direction of prayer · PDF pp. 15–18",
+      "paragraphs": [
+        "Qiblah means the direction faced in prayer. Muslims face towards the Kaʿbah in Makkah. The arrow helps people line up in the room even though they cannot see the Kaʿbah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A page of history",
+      "certainty": "editorial",
+      "label": "Activity 7 · Qiblah and the direction of prayer · PDF pp. 15–18",
+      "paragraphs": [
+        "A report describes the Prophet ﷺ praying towards Jerusalem in Madinah before the change towards the Kaʿbah. Huda makes a separate card for that history. The arrow for today needs a simple label explaining what to face."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could two pupils standing in different countries both face the Kaʿbah?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A qiblah marker shows which way to face from a particular place."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:144",
+      "usage": "Related passage for qiblah and the direction of prayer.",
+      "url": "https://quran.com/2/144"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "40",
+      "usage": "Related passage for qiblah and the direction of prayer.",
+      "url": "https://sunnah.com/bukhari:40"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 7 · Qiblah and the direction of prayer · PDF pp. 15–18",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Qiblah",
+        "Prayer direction"
+      ],
+      [
+        "Earlier direction in Madinah",
+        "Towards Jerusalem"
+      ],
+      [
+        "Direction today",
+        "Towards the Kaʿbah"
+      ]
+    ],
+    "related": "isra_gathering"
+  }
+}

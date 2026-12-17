@@ -1,0 +1,98 @@
+{
+  "id": "nightwork_comfort",
+  "title": "The Visitor and the Empty Chair",
+  "subtitle": "Support in difficult times",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "nightwork_comfort",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 2 · Support in difficult times · PDF pp. 4–5. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "The workbook recalls the support Khadījah gave the Prophet ﷺ before the Night Journey. Hana wants to know what a helpful friend might actually say on a hard day.",
+  "sections": [
+    {
+      "heading": "Remembering real kindness",
+      "certainty": "editorial",
+      "label": "Activity 2 · Support in difficult times · PDF pp. 4–5",
+      "paragraphs": [
+        "When the Prophet ﷺ came home troubled after the first revelation, Khadījah reminded him of how he cared for relatives, welcomed guests and helped people in difficulty. She could point to things he had done."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Looking ahead with hope",
+      "certainty": "editorial",
+      "label": "Activity 2 · Support in difficult times · PDF pp. 4–5",
+      "paragraphs": [
+        "In another account, after painful rejection, the Prophet ﷺ hoped that later generations would worship Allah alone. Hana remembers a new pupil who saved her a seat. When the pupil has a difficult day, Hana tells her how much that empty chair meant."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a time someone made room for another person. How would you thank them?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Specific memories can comfort someone, and hope can reach beyond a hard day."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3",
+      "usage": "Related passage for support in difficult times.",
+      "url": "https://sunnah.com/bukhari:3"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3231",
+      "usage": "Related passage for support in difficult times.",
+      "url": "https://sunnah.com/bukhari:3231"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 2 · Support in difficult times · PDF pp. 4–5",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Khadījah",
+        "Recalled acts of kindness"
+      ],
+      [
+        "The Prophet ﷺ after rejection",
+        "Hope for descendants"
+      ],
+      [
+        "Hana",
+        "Remembered a saved seat"
+      ]
+    ],
+    "related": "isra_signs"
+  }
+}

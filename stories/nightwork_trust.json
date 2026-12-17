@@ -1,0 +1,98 @@
+{
+  "id": "nightwork_trust",
+  "title": "Two Reports on the Noticeboard",
+  "subtitle": "The return and Abū Bakr’s support",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "nightwork_trust",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 19 · The return and Abū Bakr’s support · PDF pp. 9–10, 34–36. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "The workbook describes different reactions to the journey. Safa wants to make a noticeboard about doubt and trust. She finds two reports, but only one of them describes the questioning after the Night Journey.",
+  "sections": [
+    {
+      "heading": "One particular occasion",
+      "certainty": "editorial",
+      "label": "Activity 19 · The return and Abū Bakr’s support · PDF pp. 9–10, 34–36",
+      "paragraphs": [
+        "Bukhārī 3886 describes the doubts of Quraysh and how the Prophet ﷺ described Jerusalem to them. Safa pins it beneath “Questions after the journey”."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A wider friendship",
+      "certainty": "editorial",
+      "label": "Activity 19 · The return and Abū Bakr’s support · PDF pp. 9–10, 34–36",
+      "paragraphs": [
+        "In Bukhārī 3661 the Prophet ﷺ recalls that Abū Bakr affirmed his truthfulness and supported him personally and with his wealth. This report helps Safa explain their friendship. She keeps it separate from the exact conversation the workbook retells about that night."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What should you check before saying that two accounts describe the very same conversation?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A report about someone’s character can provide context without recording a particular conversation."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3886",
+      "usage": "Related passage for the return and abū bakr’s support.",
+      "url": "https://sunnah.com/bukhari:3886"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3661",
+      "usage": "Related passage for the return and abū bakr’s support.",
+      "url": "https://sunnah.com/bukhari:3661"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 19 · The return and Abū Bakr’s support · PDF pp. 9–10, 34–36",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Bukhārī 3886",
+        "Questions on Jerusalem"
+      ],
+      [
+        "Bukhārī 3661",
+        "Abū Bakr’s support"
+      ],
+      [
+        "Safa’s noticeboard",
+        "A classroom comparison"
+      ]
+    ],
+    "related": "isra_questions"
+  }
+}

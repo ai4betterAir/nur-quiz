@@ -1,0 +1,98 @@
+{
+  "id": "nightwork_chart",
+  "title": "A Week of Prayer Reminders",
+  "subtitle": "Planning a prayer routine",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "nightwork_chart",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 18 · Planning a prayer routine · PDF pp. 32–33. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Salim is designing a practice chart for a made-up school week. He wants a reminder he can use at home and a way to plan when school is busy.",
+  "sections": [
+    {
+      "heading": "Read across a row",
+      "certainty": "editorial",
+      "label": "Activity 18 · Planning a prayer routine · PDF pp. 32–33",
+      "paragraphs": [
+        "He makes one row for each day and five headings for the daily prayers. Reading across, he sees Fajr, Ẓuhr, ʿAṣr, Maghrib and ʿIshāʾ. Reading down a column lets him follow the same prayer across the week."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Make space at school",
+      "certainty": "editorial",
+      "label": "Activity 18 · Planning a prayer routine · PDF pp. 32–33",
+      "paragraphs": [
+        "The Qur’an describes prayers at appointed times. Salim checks a local timetable with a parent and asks a teacher about a suitable space. He keeps his chart private. The class uses blank examples so nobody has to share personal worship habits."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would you design a reminder for a busy day without comparing yourself with others?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A timetable helps with timing, a chart helps with reminders and a teacher can help with space."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:103",
+      "usage": "Related passage for planning a prayer routine.",
+      "url": "https://quran.com/4/103"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "612a",
+      "usage": "Related passage for planning a prayer routine.",
+      "url": "https://sunnah.com/muslim:612a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 18 · Planning a prayer routine · PDF pp. 32–33",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "One row",
+        "One day"
+      ],
+      [
+        "One column",
+        "One prayer all week"
+      ],
+      [
+        "Local timetable",
+        "Prayer times for the area"
+      ]
+    ],
+    "related": "isra_prayers"
+  }
+}

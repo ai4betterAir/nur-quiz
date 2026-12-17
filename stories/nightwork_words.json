@@ -1,0 +1,98 @@
+{
+  "id": "nightwork_words",
+  "title": "Before the Story Travels Further",
+  "subtitle": "Sorting actions and repairing harm",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "nightwork_words",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 16 · Sorting actions and repairing harm · PDF p. 30. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Two classmates bring Amina a story about a pupil who is away. They want a funny nickname for him. Amina sorts possible replies into actions that could hurt and actions that could help.",
+  "sections": [
+    {
+      "heading": "Stop the harm",
+      "certainty": "editorial",
+      "label": "Activity 16 · Sorting actions and repairing harm · PDF p. 30",
+      "paragraphs": [
+        "Qur’an 49:11 warns against ridicule and hurtful nicknames. The next verse warns against spying and backbiting. Amina decides against repeating the story or searching the pupil’s bag for clues."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Choose a repair",
+      "certainty": "editorial",
+      "label": "Activity 16 · Sorting actions and repairing harm · PDF p. 30",
+      "paragraphs": [
+        "She asks the group to use the pupil’s real name. One child has already passed the nickname on. He asks the others to stop using it and plans a private apology. If someone needs help, a trusted teacher can listen privately."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you help a friend stop a rumour without repeating it?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A good choice can both stop harm and help repair what has already happened."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:11",
+      "usage": "Related passage for sorting actions and repairing harm.",
+      "url": "https://quran.com/49/11"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:12",
+      "usage": "Related passage for sorting actions and repairing harm.",
+      "url": "https://quran.com/49/12"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 16 · Sorting actions and repairing harm · PDF p. 30",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Hurtful nickname",
+        "Ridicule"
+      ],
+      [
+        "Searching a private bag for gossip",
+        "Spying"
+      ],
+      [
+        "Taking responsibility",
+        "A private apology"
+      ]
+    ],
+    "related": "isra_intention"
+  }
+}

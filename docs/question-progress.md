@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **5,170 questions** across 1,058 readings. These include 1,040 stories with 4,984 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. That makes 4,713 additions in 1,008 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,300 active questions across the site.
+Islamic Studies now has **5,250 questions** across 1,078 readings. These include 1,060 stories with 5,064 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. That makes 4,793 additions in 1,028 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,380 active questions across the site.
+
+[Open The Night Journey Workbook](https://ai4betterair.github.io/nur-quiz/nightwork.html) · [Review all 20 activities](nightwork-plan.md)
 
 [Read Al Isra Wal Miʿraj · Story Book for Kids](https://ai4betterair.github.io/nur-quiz/isra.html) · [Review all 16 readings](isra-plan.md)
 
@@ -99,7 +101,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | My Faith Islaam · Book 7a | 27 | 108 | All 17 numbered lessons plus revision and the supplement. [Page map and sources](faith7a-plan.md). |
 | My Faith Islaam · Book 7b | 44 | 176 | All six sections, including 20 moral themes. [Page map and sources](faith7b-plan.md). |
 | Al Isra Wal Miʿraj · Story Book for Kids | 16 | 64 | Introduction and all four chapters. [Page map and sources](isra-plan.md). |
-| **Total** | **1,008** | **4,713** | |
+| The Night Journey Workbook | 20 | 80 | Five sections and 60 extra unscored matches. [Page map and sources](nightwork-plan.md). |
+| **Total** | **1,028** | **4,793** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -107,15 +110,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 497 | 510 |
-| Hadith | 5 | 673 | 678 |
-| Seerah | 28 | 810 | 838 |
+| Qur’an | 13 | 513 | 526 |
+| Hadith | 5 | 689 | 694 |
+| Seerah | 28 | 826 | 854 |
 | Fiqh (Islamic Rulings) | 5 | 210 | 215 |
 | Islamic History | 21 | 497 | 518 |
-| Prophets in Islam | 375 | 537 | 912 |
-| Worship (Ibadah) | 5 | 479 | 484 |
-| Islamic Manners and Character | 5 | 1010 | 1015 |
-| **Islamic Studies** | **457** | **4,713** | **5,170** |
+| Prophets in Islam | 375 | 549 | 924 |
+| Worship (Ibadah) | 5 | 487 | 492 |
+| Islamic Manners and Character | 5 | 1022 | 1027 |
+| **Islamic Studies** | **457** | **4,793** | **5,250** |
 
 ## Review still needed
 
@@ -11901,3 +11904,223 @@ Al Isra Wal Miʿraj · Story Book for Kids · Chapter 4 · Remembering the signs
 2. What does 53:17 tell us about the Prophet’s gaze?
 3. What does 53:18 say the Prophet ﷺ saw?
 4. How do the two passages fit together across the fold?
+
+### 1009. [A Question on the First Page](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_learn)
+
+The Night Journey Workbook · Activity 1 · Asking for knowledge · PDF pp. 2–3 · A learner can ask Allah for knowledge and take practical steps to learn.
+
+[Answers and explanations](../quiz/nightwork_learn_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. What does Hana leave space to record after reading?
+2. Which request belongs beside the reference 20:114?
+3. What do verses 96:4–5 connect with the pen?
+4. Which entry would help Hana check her progress tomorrow?
+
+### 1010. [The Visitor and the Empty Chair](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_comfort)
+
+The Night Journey Workbook · Activity 2 · Support in difficult times · PDF pp. 4–5 · Specific memories can comfort someone, and hope can reach beyond a hard day.
+
+[Answers and explanations](../quiz/nightwork_comfort_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Which event led to the conversation with Khadījah in this reading?
+2. What made Khadījah’s words especially specific?
+3. Whom did the Prophet ﷺ include in his hope after rejection?
+4. Which sentence follows Khadījah’s example most closely?
+
+### 1011. [Three Arrows on a Folded Map](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_verbs)
+
+The Night Journey Workbook · Activity 3 · The journey, ascent and return · PDF pp. 3, 6–10 · The meaning of each symbol depends on the part of the journey it represents.
+
+[Answers and explanations](../quiz/nightwork_verbs_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Which word should Idris put on the arrow showing the ascent?
+2. Why does the upward arrow need a special note?
+3. Which event belongs beside the speech bubble?
+4. Which set of instructions would let a friend retell the events in order?
+
+### 1012. [The Sound of Pens](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_pens)
+
+The Night Journey Workbook · Activity 4 · Hearing, reading and imagining · PDF pp. 8, 17, 22 · A teaching aid, a hadith and a Qur’anic verse each have a different role.
+
+[Answers and explanations](../quiz/nightwork_pens_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Which sound did the classroom pencil help Amira think about?
+2. Why did Amira choose the verb “heard” for the journey report?
+3. Which clue belongs with Jibrīl in 2:97?
+4. What would be an accurate label for the classroom recording?
+
+### 1013. [Three Postcards and a Map Key](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_map)
+
+The Night Journey Workbook · Activity 5 · Mosques and their cities · PDF pp. 11–12, 15–16 · Location and historical order answer different questions about the mosques.
+
+[Answers and explanations](../quiz/nightwork_map_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Which city label belongs on the postcard of Masjid al-Nabawī?
+2. What clue identifies the postcard of Masjid al-Ḥarām?
+3. Which pairing follows the order in Abū Dharr’s question about the earliest mosques?
+4. Why should Layla avoid using a list of three travel destinations as a timeline?
+
+### 1014. [Words Beside the Foundations](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_stones)
+
+The Night Journey Workbook · Activity 6 · Building the Kaʿbah and calling people to Hajj · PDF pp. 13–14 · The builders asked for acceptance and pilgrims were called to come from afar.
+
+[Answers and explanations](../quiz/nightwork_stones_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. What were Ibrāhīm and Ismāʿīl doing as they made the prayer in 2:127?
+2. What did the builders want Allah to do with their work?
+3. Which detail in 22:27 gives Yusuf a reason to choose a footprint?
+4. Which sentence connects the model’s two sides most accurately?
+
+### 1015. [The Arrow That Stays in the Room](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_compass)
+
+The Night Journey Workbook · Activity 7 · Qiblah and the direction of prayer · PDF pp. 15–18 · A qiblah marker shows which way to face from a particular place.
+
+[Answers and explanations](../quiz/nightwork_compass_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. What would be the clearest label on the prayer-room arrow?
+2. Which city was the Prophet ﷺ living in during the change described here?
+3. Why does Huda keep the earlier direction on a history card?
+4. Why might two prayer rooms far apart have arrows pointing different compass ways?
+
+### 1016. [Who Said What About the Cups?](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_cups)
+
+The Night Journey Workbook · Activity 8 · A narrator, a response and a lesson · PDF p. 19 · A narrator, a speaker in the account and a learner applying it play different roles.
+
+[Answers and explanations](../quiz/nightwork_cups_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Who passed on the account of the cups in Bukhārī 5576?
+2. Whose response connects the choice with guidance?
+3. What does fiṭrah describe in this reading?
+4. Which sentence belongs under Maryam’s own example?
+
+### 1017. [Seven Doors and Eight Name Cards](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_doors)
+
+The Night Journey Workbook · Activity 9 · Checking a sequence · PDF pp. 20–22 · The number of meetings and the number of people can differ.
+
+[Answers and explanations](../quiz/nightwork_doors_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. How many names has Bilal placed by the end of pocket four?
+2. Which card belongs between the shared pocket and Idrīs?
+3. If Bilal starts at Ibrāhīm and moves back one pocket, whom does he find?
+4. Bilal has eight cards but only seven names on display. Which mistake could explain this?
+
+### 1018. [A Missing Phrase on the Fact Card](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_permission)
+
+The Night Journey Workbook · Activity 10 · ʿĪsā and the signs Allah granted him · PDF p. 23 · The signs given to ʿĪsā occurred by Allah’s permission.
+
+[Answers and explanations](../quiz/nightwork_permission_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Who were the people addressed by ʿĪsā in 3:49?
+2. Which material belongs in the account of the bird in 3:49?
+3. What belongs on both fact cards about healing and the bird?
+4. Which statement should Sara move to the classroom column?
+
+### 1019. [A Calendar for the Storehouse](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_seasons)
+
+The Night Journey Workbook · Activity 11 · Yūsuf’s plan for hard years · PDF p. 24 · Yūsuf’s advice looks ahead from planting to shortage and then to relief.
+
+[Answers and explanations](../quiz/nightwork_seasons_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Why does Kareem open a second strip of paper at the king’s dream?
+2. If the planting period starts in year one, which period includes year eight?
+3. What could go wrong if people used the entire harvest straight away?
+4. How many year boxes does Kareem need to include the first year of relief?
+
+### 1020. [A Greeting at the Classroom Door](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_reply)
+
+The Night Journey Workbook · Activity 12 · Respect in speech and writing · PDF p. 25 · Returning a greeting and expressing respect for a prophet have different uses.
+
+[Answers and explanations](../quiz/nightwork_reply_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Which phrase would Zahra use to return her classmate’s greeting?
+2. What does the word “him” point to on Zahra’s second display?
+3. Which reply meets the standard in 4:86?
+4. Where should Zahra place a reference to 19:56?
+
+### 1021. [A Firm Message in a Gentle Voice](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_gentle)
+
+The Night Journey Workbook · Activity 13 · Mūsā and Hārūn before Pharaoh · PDF p. 26 · Speaking gently can go together with naming a serious problem clearly.
+
+[Answers and explanations](../quiz/nightwork_gentle_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. What instruction in 20:43 was given to both brothers?
+2. What response was hoped for when they spoke gently?
+3. What makes Anisa’s sentence a clear request?
+4. Which sentence best applies the same lesson to a noisy reading room?
+
+### 1022. [Three Cards for the Evening Sky](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_sky)
+
+The Night Journey Workbook · Activity 14 · Ibrāhīm’s argument about worship · PDF p. 27 · The passage leads from objects in the sky to devotion to their Creator.
+
+[Answers and explanations](../quiz/nightwork_sky_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Which list follows the order in 6:76–78?
+2. When does the passage mention the need for guidance?
+3. Who is addressed when the sun sets in 6:78?
+4. Why does Sameer use words on the fourth card?
+
+### 1023. [Four Branches on a Diagram](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_rivers)
+
+The Night Journey Workbook · Activity 15 · The rivers in the journey report · PDF pp. 28–29 · A diagram can organise details of a report without mapping the unseen.
+
+[Answers and explanations](../quiz/nightwork_rivers_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. What does the point where Sana’s four lines begin represent?
+2. Which names belong together under one bracket?
+3. How many lines remain for the hidden rivers once the visible pair is labelled?
+4. What could a reader find from Sana’s diagram alone?
+
+### 1024. [Before the Story Travels Further](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_words)
+
+The Night Journey Workbook · Activity 16 · Sorting actions and repairing harm · PDF p. 30 · A good choice can both stop harm and help repair what has already happened.
+
+[Answers and explanations](../quiz/nightwork_words_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Which suggestion would turn the conversation into ridicule?
+2. Which action would add a problem warned against in 49:12?
+3. Why ask the group to stop using the name after it has already spread?
+4. Which plan combines stopping the harm with making amends?
+
+### 1025. [Three Envelopes for One Report](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_gifts)
+
+The Night Journey Workbook · Activity 17 · Prayer, revelation and forgiveness · PDF p. 31 · A report about the gifts of the journey leads readers to the closing verses of al-Baqarah.
+
+[Answers and explanations](../quiz/nightwork_gifts_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Which surah should Iman open for the gift marked with a book?
+2. What condition does the report mention with forgiveness of serious sins?
+3. Which request appears near the end of 2:286?
+4. Why does Iman connect the book and mercy envelopes?
+
+### 1026. [A Week of Prayer Reminders](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_chart)
+
+The Night Journey Workbook · Activity 18 · Planning a prayer routine · PDF pp. 32–33 · A timetable helps with timing, a chart helps with reminders and a teacher can help with space.
+
+[Answers and explanations](../quiz/nightwork_chart_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Which heading goes between Ẓuhr and Maghrib on Salim’s chart?
+2. How many blank prayer spaces belong in a seven-day chart with five per day?
+3. Which part of the chart would show Fajr for the whole week?
+4. Which plan helps Salim prepare for a school day?
+
+### 1027. [Two Reports on the Noticeboard](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_trust)
+
+The Night Journey Workbook · Activity 19 · The return and Abū Bakr’s support · PDF pp. 9–10, 34–36 · A report about someone’s character can provide context without recording a particular conversation.
+
+[Answers and explanations](../quiz/nightwork_trust_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Which heading fits the particular event described in Bukhārī 3886?
+2. What did Abū Bakr affirm in the wider account of friendship?
+3. What practical support does Bukhārī 3661 mention alongside personal support?
+4. Why does Safa avoid using 3661 as a transcript of the night’s events?
+
+### 1028. [A Message for Every Reader](https://ai4betterair.github.io/nur-quiz/story.html?id=nightwork_message)
+
+The Night Journey Workbook · Activity 20 · The Prophet’s mission · PDF p. 37 · The two verses describe the finality of prophethood and the reach of the message.
+
+[Answers and explanations](../quiz/nightwork_message_quiz.json) · [Source map](nightwork-plan.md#reading-plan)
+
+1. Which expression in 33:40 do the children explain with the word “final”?
+2. Which two kinds of message are paired in 34:28?
+3. Which caption preserves the audience described in 34:28?
+4. Which plan gives both verses a clear job on the display?

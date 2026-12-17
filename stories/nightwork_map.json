@@ -1,0 +1,98 @@
+{
+  "id": "nightwork_map",
+  "title": "Three Postcards and a Map Key",
+  "subtitle": "Mosques and their cities",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "nightwork_map",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 5 · Mosques and their cities · PDF pp. 11–12, 15–16. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Three postcard labels have slipped off a display. Layla must match each mosque to a city before her class can use the map.",
+  "sections": [
+    {
+      "heading": "Read the names",
+      "certainty": "editorial",
+      "label": "Activity 5 · Mosques and their cities · PDF pp. 11–12, 15–16",
+      "paragraphs": [
+        "Masjid al-Ḥarām surrounds the Kaʿbah in Makkah. The Prophet’s Mosque, Masjid al-Nabawī, is in Madinah. Masjid al-Aqṣā is in Jerusalem. All three appear together in a hadith about travel to mosques."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different question",
+      "certainty": "editorial",
+      "label": "Activity 5 · Mosques and their cities · PDF pp. 11–12, 15–16",
+      "paragraphs": [
+        "In another report, Abū Dharr asked which mosque was established first on earth and which came next. The answer named al-Ḥarām first and al-Aqṣā next. Layla adds numbers only to the history display. Her map key still uses city names."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which information belongs on a map and which belongs on a timeline?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Location and historical order answer different questions about the mosques."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1189",
+      "usage": "Related passage for mosques and their cities.",
+      "url": "https://sunnah.com/bukhari:1189"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3366",
+      "usage": "Related passage for mosques and their cities.",
+      "url": "https://sunnah.com/bukhari:3366"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 5 · Mosques and their cities · PDF pp. 11–12, 15–16",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Masjid al-Nabawī",
+        "Madinah"
+      ],
+      [
+        "Masjid al-Aqṣā",
+        "Jerusalem"
+      ],
+      [
+        "Masjid al-Ḥarām",
+        "Makkah"
+      ]
+    ],
+    "related": "isra_gathering"
+  }
+}

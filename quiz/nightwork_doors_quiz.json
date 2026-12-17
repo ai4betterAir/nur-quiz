@@ -1,0 +1,78 @@
+[
+  {
+    "question": "How many names has Bilal placed by the end of pocket four?",
+    "options": [
+      "Six",
+      "Five",
+      "Three",
+      "Four"
+    ],
+    "answer": "Five",
+    "explanation": "The first four pockets hold one, two, one and one names.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_doors",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which card belongs between the shared pocket and Idrīs?",
+    "options": [
+      "Mūsā",
+      "Yūsuf",
+      "Ādam",
+      "Ibrāhīm"
+    ],
+    "answer": "Yūsuf",
+    "explanation": "Yūsuf comes after the two cousins and before Idrīs.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_doors",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "If Bilal starts at Ibrāhīm and moves back one pocket, whom does he find?",
+    "options": [
+      "Mūsā",
+      "Yūsuf",
+      "Yaḥyā",
+      "Hārūn"
+    ],
+    "answer": "Mūsā",
+    "explanation": "Moving backwards from the seventh pocket takes him to the sixth.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_doors",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Bilal has eight cards but only seven names on display. Which mistake could explain this?",
+    "options": [
+      "He left out one of the two cousins",
+      "He moved the full display higher",
+      "He used two colours of ink",
+      "He read the list backwards once"
+    ],
+    "answer": "He left out one of the two cousins",
+    "explanation": "Leaving just one card in the shared pocket would reduce the total by one.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_doors",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which suggestion would turn the conversation into ridicule?",
+    "options": [
+      "Asking a teacher privately for help",
+      "Changing the subject",
+      "Using the pupil’s own name",
+      "Inventing a hurtful nickname"
+    ],
+    "answer": "Inventing a hurtful nickname",
+    "explanation": "The nickname invites the group to laugh at an absent pupil.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_words",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which action would add a problem warned against in 49:12?",
+    "options": [
+      "Returning to a game",
+      "Finishing a class task",
+      "Looking in the pupil’s bag for gossip",
+      "Refusing to share the nickname"
+    ],
+    "answer": "Looking in the pupil’s bag for gossip",
+    "explanation": "Searching through private things to collect gossip is spying.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_words",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why ask the group to stop using the name after it has already spread?",
+    "options": [
+      "It proves the rumour was true",
+      "It can reduce further harm",
+      "It makes an apology impossible",
+      "It identifies every listener"
+    ],
+    "answer": "It can reduce further harm",
+    "explanation": "A person who helped spread a nickname can ask others to stop repeating it.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_words",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which plan combines stopping the harm with making amends?",
+    "options": [
+      "Tell another class the whole story",
+      "Stop using the name and offer a private apology",
+      "Repeat the name while asking who invented it",
+      "Publish a list of pupils who laughed"
+    ],
+    "answer": "Stop using the name and offer a private apology",
+    "explanation": "Stopping prevents further use and an apology takes responsibility for the hurt.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_words",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

@@ -61,10 +61,80 @@ function addGuideActions(quiz, actions, story) {
   actions.insertBefore(test, quiz.nextSibling);
 }
 
+function workbookActivity(activity) {
+  const panel = node("section", "workbook-match");
+  const heading = node("h2", "", "Match the clues");
+  heading.id = "match-heading";
+  panel.setAttribute("aria-labelledby", heading.id);
+  panel.append(heading, node("p", "", "Choose a match for each clue. Use each answer once."));
+  const options = activity.pairs.map(pair => pair[1]);
+  for (let i = options.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [options[i], options[j]] = [options[j], options[i]];
+  }
+  const rows = activity.pairs.map(([clue, answer], i) => {
+    const row = node("div", "match-row");
+    const label = node("label", "", clue);
+    const select = node("select");
+    select.id = "match-" + i;
+    label.htmlFor = select.id;
+    select.add(new Option("Choose an answer", ""));
+    options.forEach(option => select.add(new Option(option, option)));
+    const note = node("span", "match-note");
+    note.id = select.id + "-note";
+    select.setAttribute("aria-describedby", note.id);
+    row.append(label, select, note);
+    panel.append(row);
+    return { select, note, answer };
+  });
+  const controls = node("div", "match-controls");
+  const check = node("button", "story-button", "Check matches");
+  const reset = node("button", "match-reset", "Start again");
+  check.type = reset.type = "button";
+  const result = node("p", "match-result");
+  result.setAttribute("role", "status");
+  function clear(row) {
+    row.note.textContent = "";
+    row.select.removeAttribute("aria-invalid");
+    result.textContent = "";
+  }
+  rows.forEach(row => row.select.addEventListener("change", () => clear(row)));
+  check.addEventListener("click", () => {
+    let score = 0;
+    for (const { select, note, answer } of rows) {
+      const correct = select.value === answer;
+      if (correct) score++;
+      note.textContent = correct ? "✓ Correct" : select.value ? "Try again" : "Choose a match";
+      select.setAttribute("aria-invalid", String(!correct));
+    }
+    result.textContent = score === rows.length
+      ? "All three match! You’re ready for the quiz."
+      : score + " of " + rows.length + " correct. Keep the correct answers and try the other clues again.";
+  });
+  reset.addEventListener("click", () => {
+    rows.forEach(row => {
+      row.select.value = "";
+      clear(row);
+    });
+    rows[0].select.focus();
+  });
+  controls.append(check, reset);
+  panel.append(controls, result);
+  const related = STORIES.find(item => item.id === activity.related);
+  if (related) {
+    const link = node("a", "match-related", "Read the storybook companion · " + related.title + " →");
+    link.href = "story.html?id=" + encodeURIComponent(related.id);
+    panel.append(link);
+  }
+  return panel;
+}
+
 async function load(){if(!/^[a-z0-9_]+$/.test(storyId))throw Error("Choose a valid story.");const response=await fetch("stories/"+storyId+".json");if(!response.ok)throw Error("This story is not available.");const story=await response.json();
 const entry=STORIES.find(item=>item.id===story.id);
 if(!entry)throw Error("The quiz for this story is unavailable.");
-const shell=node("div","story-shell"),crumb=node("p","story-crumb"),home=node("a","","Home"),islamic=node("a","","Islamic Studies");home.href="index.html";islamic.href="islamic-history.html";crumb.append(home," / ",islamic," / ",story.title);const hero=node("section","story-hero"),kicker=node("span","story-kicker","Explore · Read · Check sources"),h1=node("h1","",story.title),subtitle=node("p","",story.subtitle),actions=node("div","story-actions"),quiz=node("a","story-button","Take the "+entry.questionCount+"-question quiz"),back=node("a","story-button secondary","Back to Islamic Studies");quiz.href="quiz.html?subject="+encodeURIComponent(story.subjectId)+"&topic="+encodeURIComponent(story.topicId)+"&story="+encodeURIComponent(story.id)+"&mode=practice&group=all&difficulty=all";back.href="islamic-history.html";actions.append(quiz,back);if(story.topicGuide)addGuideActions(quiz,actions,story);hero.dataset.story=story.id;hero.append(kicker,h1,subtitle,actions);const disclosure=node("aside","story-disclosure",story.editorialNote),summary=node("section","story-summary");summary.append(node("h2","",story.topicGuide?"In this guide":"Story overview"),node("p","",story.summary));shell.append(crumb,hero,disclosure,summary);for(const [i,section] of story.sections.entries()){const card=node("section","story-section");card.dataset.certainty=section.certainty;card.append(node("span","story-label",section.label),node("h2","",section.heading));section.paragraphs.forEach(text=>card.append(node("p","",text)));if (story.topicGuide) addGuidePart(card,story,section,i+1,quiz);shell.append(card)}const points=node("section","story-points"),list=node("ul");story.keyPoints.forEach(text=>list.append(node("li","",text)));points.append(node("h2","","Key points to remember"),list);shell.append(points);
+const shell=node("div","story-shell"),crumb=node("p","story-crumb"),home=node("a","","Home"),islamic=node("a","","Islamic Studies");home.href="index.html";islamic.href="islamic-history.html";crumb.append(home," / ",islamic," / ",story.title);const hero=node("section","story-hero"),kicker=node("span","story-kicker","Explore · Read · Check sources"),h1=node("h1","",story.title),subtitle=node("p","",story.subtitle),actions=node("div","story-actions"),quiz=node("a","story-button","Take the "+entry.questionCount+"-question quiz"),back=node("a","story-button secondary","Back to Islamic Studies");quiz.href="quiz.html?subject="+encodeURIComponent(story.subjectId)+"&topic="+encodeURIComponent(story.topicId)+"&story="+encodeURIComponent(story.id)+"&mode=practice&group=all&difficulty=all";back.href="islamic-history.html";actions.append(quiz,back);if(story.topicGuide)addGuideActions(quiz,actions,story);hero.dataset.story=story.id;hero.append(kicker,h1,subtitle,actions);const disclosure=node("aside","story-disclosure",story.editorialNote),summary=node("section","story-summary");summary.append(node("h2","",story.topicGuide?"In this guide":"Story overview"),node("p","",story.summary));shell.append(crumb,hero,disclosure,summary);for(const [i,section] of story.sections.entries()){const card=node("section","story-section");card.dataset.certainty=section.certainty;card.append(node("span","story-label",section.label),node("h2","",section.heading));section.paragraphs.forEach(text=>card.append(node("p","",text)));if (story.topicGuide) addGuidePart(card,story,section,i+1,quiz);shell.append(card)}
+if (story.workbookActivity) shell.append(workbookActivity(story.workbookActivity));
+const points=node("section","story-points"),list=node("ul");story.keyPoints.forEach(text=>list.append(node("li","",text)));points.append(node("h2","","Key points to remember"),list);shell.append(points);
 const reading = readingNav(story, quiz, back, kicker);
 if (reading) shell.append(reading);
 if (!story.topicGuide) {

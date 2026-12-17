@@ -1,0 +1,109 @@
+{
+  "id": "nightwork_learn",
+  "title": "A Question on the First Page",
+  "subtitle": "Asking for knowledge",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "nightwork_learn",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 1 · Asking for knowledge · PDF pp. 2–3. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Before opening her workbook, Hana draws three small boxes on a loose sheet. One is for a question, one for a prayer and one for something she has learnt.",
+  "sections": [
+    {
+      "heading": "Start with a question",
+      "certainty": "editorial",
+      "label": "Activity 1 · Asking for knowledge · PDF pp. 2–3",
+      "paragraphs": [
+        "Hana wonders why the Night Journey matters. In Sūrat Ṭā Hā she finds a short prayer asking Allah for an increase in knowledge. She puts that request in the middle box."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Leave room for an answer",
+      "certainty": "editorial",
+      "label": "Activity 1 · Asking for knowledge · PDF pp. 2–3",
+      "paragraphs": [
+        "Sūrat al-ʿAlaq reminds her that Allah taught by the pen and taught people things they did not know. She leaves the last box empty until she has read the story."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose a question you could return to at the end of this workbook."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A learner can ask Allah for knowledge and take practical steps to learn."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:114",
+      "usage": "Related passage for asking for knowledge.",
+      "url": "https://quran.com/20/114"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "96:4",
+      "usage": "Related passage for asking for knowledge.",
+      "url": "https://quran.com/96/4"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "96:5",
+      "usage": "Related passage for asking for knowledge.",
+      "url": "https://quran.com/96/5"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 1 · Asking for knowledge · PDF pp. 2–3",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "A question",
+        "What will I learn?"
+      ],
+      [
+        "A request",
+        "Grant me knowledge"
+      ],
+      [
+        "A study tool",
+        "A pen"
+      ]
+    ],
+    "related": "isra_signs"
+  }
+}

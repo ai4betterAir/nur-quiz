@@ -1,0 +1,86 @@
+[
+  {
+    "question": "Which word should Idris put on the arrow showing the ascent?",
+    "options": [
+      "Qiblah",
+      "Al-Miʿrāj",
+      "Al-Isrāʾ",
+      "Hijrah"
+    ],
+    "answer": "Al-Miʿrāj",
+    "explanation": "Al-Miʿrāj refers to the ascent into the heavens.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_verbs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the upward arrow need a special note?",
+    "options": [
+      "It points north along a street",
+      "It is a symbol for an event beyond a street map",
+      "It shows the shortest road",
+      "It measures the height of a mosque"
+    ],
+    "answer": "It is a symbol for an event beyond a street map",
+    "explanation": "A map symbol helps readers follow the account without claiming to measure the heavens.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_verbs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which event belongs beside the speech bubble?",
+    "options": [
+      "The welcome from Yūsuf",
+      "Quraysh asking about the journey",
+      "The first step of al-Burāq",
+      "The sight of the Lote Tree"
+    ],
+    "answer": "Quraysh asking about the journey",
+    "explanation": "The bubble represents a conversation after the return.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_verbs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which set of instructions would let a friend retell the events in order?",
+    "options": [
+      "Follow the road, lift a finger, then point back to Makkah",
+      "Follow the road, point home, then lift a finger",
+      "Lift a finger, point home, then follow the road",
+      "Point home, follow the road, then stop"
+    ],
+    "answer": "Follow the road, lift a finger, then point back to Makkah",
+    "explanation": "The journey to Jerusalem precedes the ascent and the return.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_verbs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

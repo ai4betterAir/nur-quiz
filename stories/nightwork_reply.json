@@ -1,0 +1,98 @@
+{
+  "id": "nightwork_reply",
+  "title": "A Greeting at the Classroom Door",
+  "subtitle": "Respect in speech and writing",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "nightwork_reply",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 12 · Respect in speech and writing · PDF p. 25. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Zahra is making two displays. One shows how to reply when someone greets you. The other is a short note about the prophet Idrīs. She has mixed up the labels.",
+  "sections": [
+    {
+      "heading": "Answering a greeting",
+      "certainty": "editorial",
+      "label": "Activity 12 · Respect in speech and writing · PDF p. 25",
+      "paragraphs": [
+        "A pupil says “As-salāmu ʿalaykum”, wishing peace upon the listener. Zahra answers “Wa ʿalaykum as-salām”, returning the wish. Qur’an 4:86 teaches us to return a greeting with one as good or better."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Speaking about a prophet",
+      "certainty": "editorial",
+      "label": "Activity 12 · Respect in speech and writing · PDF p. 25",
+      "paragraphs": [
+        "Beside Idrīs’s name she writes “ʿalayhi al-salām”, meaning “peace be upon him”. Qur’an 19:56 describes Idrīs as truthful and a prophet. Zahra puts the verse reference by the description and the respectful phrase beside his name."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How do the words change when you speak to someone and when you speak about someone?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Returning a greeting and expressing respect for a prophet have different uses."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:86",
+      "usage": "Related passage for respect in speech and writing.",
+      "url": "https://quran.com/4/86"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "19:56",
+      "usage": "Related passage for respect in speech and writing.",
+      "url": "https://quran.com/19/56"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 12 · Respect in speech and writing · PDF p. 25",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "As-salāmu ʿalaykum",
+        "Opening greeting"
+      ],
+      [
+        "Wa ʿalaykum as-salām",
+        "Reply to a greeting"
+      ],
+      [
+        "ʿAlayhi al-salām",
+        "Peace be upon him"
+      ]
+    ],
+    "related": "isra_welcome"
+  }
+}

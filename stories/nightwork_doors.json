@@ -1,0 +1,87 @@
+{
+  "id": "nightwork_doors",
+  "title": "Seven Doors and Eight Name Cards",
+  "subtitle": "Checking a sequence",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "nightwork_doors",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 9 · Checking a sequence · PDF pp. 20–22. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Bilal has seven numbered pockets and eight name cards for the prophets met during the ascent. He is about to put a card aside when he spots a clue in the report.",
+  "sections": [
+    {
+      "heading": "Fill the first four",
+      "certainty": "editorial",
+      "label": "Activity 9 · Checking a sequence · PDF pp. 20–22",
+      "paragraphs": [
+        "Ādam goes in the first pocket. ʿĪsā and Yaḥyā share the second. Yūsuf comes next, followed by Idrīs. Bilal counts five names already, even though he has used only four pockets."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Check from both ends",
+      "certainty": "editorial",
+      "label": "Activity 9 · Checking a sequence · PDF pp. 20–22",
+      "paragraphs": [
+        "He places Hārūn, Mūsā and Ibrāhīm in the remaining pockets in that order. He checks backwards from Ibrāhīm. All eight cards now fit, with one pair sharing a pocket."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you discover a missing card without starting the whole task again?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The number of meetings and the number of people can differ."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162a",
+      "usage": "Related passage for checking a sequence.",
+      "url": "https://sunnah.com/muslim:162a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 9 · Checking a sequence · PDF pp. 20–22",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First two pockets",
+        "Three names in total"
+      ],
+      [
+        "Middle pocket, number four",
+        "Idrīs"
+      ],
+      [
+        "Last three pockets",
+        "Hārūn, Mūsā, Ibrāhīm"
+      ]
+    ],
+    "related": "isra_cousins"
+  }
+}

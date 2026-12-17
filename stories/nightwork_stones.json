@@ -1,0 +1,98 @@
+{
+  "id": "nightwork_stones",
+  "title": "Words Beside the Foundations",
+  "subtitle": "Building the Kaʿbah and calling people to Hajj",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "nightwork_stones",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 6 · Building the Kaʿbah and calling people to Hajj · PDF pp. 13–14. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "A model of the Kaʿbah sits in the middle of a classroom. On one side Yusuf puts a small building block. On the other he places a paper footprint. His friend asks why.",
+  "sections": [
+    {
+      "heading": "The builders’ prayer",
+      "certainty": "editorial",
+      "label": "Activity 6 · Building the Kaʿbah and calling people to Hajj · PDF pp. 13–14",
+      "paragraphs": [
+        "While Ibrāhīm and Ismāʿīl raised the foundations of the House, they asked Allah to accept their work. Yusuf places the prayer beside the block. The building work and the duʿā belong together."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A call to travellers",
+      "certainty": "editorial",
+      "label": "Activity 6 · Building the Kaʿbah and calling people to Hajj · PDF pp. 13–14",
+      "paragraphs": [
+        "The Qur’an also describes a call to Hajj. People would come on foot and on camels along distant paths. The footprint reminds Yusuf of those who answer the call, some travelling a long way."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could you ask Allah after finishing a helpful piece of work?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The builders asked for acceptance and pilgrims were called to come from afar."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:127",
+      "usage": "Related passage for building the kaʿbah and calling people to hajj.",
+      "url": "https://quran.com/2/127"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "22:27",
+      "usage": "Related passage for building the kaʿbah and calling people to hajj.",
+      "url": "https://quran.com/22/27"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 6 · Building the Kaʿbah and calling people to Hajj · PDF pp. 13–14",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Building block",
+        "Raising foundations"
+      ],
+      [
+        "Prayer beside the block",
+        "Asking for acceptance"
+      ],
+      [
+        "Footprint",
+        "A pilgrim arriving"
+      ]
+    ],
+    "related": "isra_signs"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "nightwork_gentle",
+  "title": "A Firm Message in a Gentle Voice",
+  "subtitle": "Mūsā and Hārūn before Pharaoh",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "nightwork_gentle",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 13 · Mūsā and Hārūn before Pharaoh · PDF p. 26. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "The workbook links two brothers from the ascent with a task they shared long before. Anisa reads what Allah told Mūsā and Hārūn to do when they went to Pharaoh.",
+  "sections": [
+    {
+      "heading": "The person and the manner",
+      "certainty": "editorial",
+      "label": "Activity 13 · Mūsā and Hārūn before Pharaoh · PDF p. 26",
+      "paragraphs": [
+        "Pharaoh had gone beyond the limits. Both brothers were told to go to him and speak gently so that he might take heed or feel fear of Allah. The wrong was serious, and the instruction about their words still mattered."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A small rehearsal",
+      "certainty": "editorial",
+      "label": "Activity 13 · Mūsā and Hārūn before Pharaoh · PDF p. 26",
+      "paragraphs": [
+        "A pupil keeps leaving blocks across a doorway. Anisa tries two ways of asking for a clear path. She chooses “Please put the blocks back so everyone can get through.” It names the problem and offers a solution without an insult."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you remind someone of a rule while protecting their dignity?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Speaking gently can go together with naming a serious problem clearly."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:43",
+      "usage": "Related passage for mūsā and hārūn before pharaoh.",
+      "url": "https://quran.com/20/43"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:44",
+      "usage": "Related passage for mūsā and hārūn before pharaoh.",
+      "url": "https://quran.com/20/44"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 13 · Mūsā and Hārūn before Pharaoh · PDF p. 26",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "The messengers",
+        "Mūsā and Hārūn"
+      ],
+      [
+        "The person addressed",
+        "Pharaoh"
+      ],
+      [
+        "The way to speak",
+        "Gently"
+      ]
+    ],
+    "related": "isra_brothers"
+  }
+}

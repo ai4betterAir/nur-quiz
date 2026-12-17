@@ -1,0 +1,87 @@
+{
+  "id": "nightwork_cups",
+  "title": "Who Said What About the Cups?",
+  "subtitle": "A narrator, a response and a lesson",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "nightwork_cups",
+  "status": "draft",
+  "editorialNote": "The Night Journey Workbook · Activity 8 · A narrator, a response and a lesson · PDF p. 19. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Maryam has three labels for her listening exercise. One names the person who passed on a report. One names a speaker inside it. The last is for her own idea.",
+  "sections": [
+    {
+      "heading": "Two roles",
+      "certainty": "editorial",
+      "label": "Activity 8 · A narrator, a response and a lesson · PDF p. 19",
+      "paragraphs": [
+        "Abū Hurayrah narrated an account of the two cups in Jerusalem. After the Prophet ﷺ chose milk, Jibrīl praised Allah for guiding him to the fiṭrah, the natural disposition towards what is right."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One new example",
+      "certainty": "editorial",
+      "label": "Activity 8 · A narrator, a response and a lesson · PDF p. 19",
+      "paragraphs": [
+        "Maryam remembers finding a lost pencil case. She handed it to the teacher even though she liked the pencils. That is her example of choosing well. She writes it beneath the account in a different colour."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you share your own example without making it sound like part of a hadith?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A narrator, a speaker in the account and a learner applying it play different roles."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5576",
+      "usage": "Related passage for a narrator, a response and a lesson.",
+      "url": "https://sunnah.com/bukhari:5576"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Night Journey Workbook",
+      "file": "Islamic_books2/655185476-Night-Journey-Children-Workbook.pdf",
+      "locator": "Activity 8 · A narrator, a response and a lesson · PDF p. 19",
+      "usage": "Friends of Al-Aqsa. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Abū Hurayrah",
+        "Narrated the report"
+      ],
+      [
+        "Jibrīl",
+        "Praised Allah"
+      ],
+      [
+        "Maryam",
+        "Added an example"
+      ]
+    ],
+    "related": "isra_gathering"
+  }
+}
