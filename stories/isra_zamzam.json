@@ -1,0 +1,81 @@
+{
+  "id": "isra_zamzam",
+  "title": "Water and a Golden Tray",
+  "subtitle": "Preparing for the journey",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "isra_zamzam",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 1 · Preparing for the journey · PDF pp. 8–10. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Before drawing the next panel, Sami turns back to the start. What happened in Makkah before the Prophet ﷺ set out?",
+  "sections": [
+    {
+      "heading": "Water from Zamzam",
+      "certainty": "editorial",
+      "label": "Chapter 1 · Preparing for the journey · PDF pp. 8–10",
+      "paragraphs": [
+        "The Prophet ﷺ described an extraordinary preparation. Jibrīl washed his chest with water from Zamzam. The children recognise the name of the well in Makkah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What filled the heart",
+      "certainty": "editorial",
+      "label": "Chapter 1 · Preparing for the journey · PDF pp. 8–10",
+      "paragraphs": [
+        "The account also mentions a golden tray and two gifts, wisdom and faith. The Prophet’s heart was filled with them. Sami can draw water and a tray. He writes the names of the two gifts inside the fold so the reader will pause to find them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you help a younger child remember the two gifts?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The account connects the washing with Zamzam and the filling of the Prophet’s heart with wisdom and faith."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "349",
+      "usage": "Preparing for the journey.",
+      "url": "https://sunnah.com/bukhari:349"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3207",
+      "usage": "Preparing for the journey.",
+      "url": "https://sunnah.com/bukhari:3207"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 1 · Preparing for the journey · PDF pp. 8–10",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

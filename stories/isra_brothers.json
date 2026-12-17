@@ -1,0 +1,103 @@
+{
+  "id": "isra_brothers",
+  "title": "Two Brothers on Different Pages",
+  "subtitle": "Hārūn and Mūsā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "isra_brothers",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 2 · Hārūn and Mūsā · PDF pp. 28–34. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "The fifth and sixth doors sit side by side. Sami remembers hearing the names Hārūn and Mūsā together before. Were they together at one gate like the cousins?",
+  "sections": [
+    {
+      "heading": "One after the other",
+      "certainty": "editorial",
+      "label": "Chapter 2 · Hārūn and Mūsā · PDF pp. 28–34",
+      "paragraphs": [
+        "In the account in Muslim, Hārūn welcomed the Prophet ﷺ in the fifth heaven. Then came the sixth, where Mūsā welcomed him. Each prayed for his well-being."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another place to look",
+      "certainty": "editorial",
+      "label": "Chapter 2 · Hārūn and Mūsā · PDF pp. 28–34",
+      "paragraphs": [
+        "Mariam finds a passage in Sūrat Ṭā Hā. Mūsā names Hārūn as his brother and asks Allah to strengthen him through Hārūn and let him share the task. The children join the names with a strip of paper. The two doors still open separately."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could a person help you with a difficult task without doing it all for you?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Qur’an describes the brothers’ bond and the hadith tells us the order of the meetings."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162a",
+      "usage": "The order of the two meetings.",
+      "url": "https://sunnah.com/muslim:162a"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:30",
+      "usage": "Mūsā names Hārūn as his brother.",
+      "url": "https://quran.com/20/30"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:31",
+      "usage": "A request for strength.",
+      "url": "https://quran.com/20/31"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:32",
+      "usage": "A request to share the task.",
+      "url": "https://quran.com/20/32"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 2 · Hārūn and Mūsā · PDF pp. 28–34",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

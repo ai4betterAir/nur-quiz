@@ -1,0 +1,103 @@
+{
+  "id": "isra_closing",
+  "title": "When the First and Last Pages Meet",
+  "subtitle": "Remembering the signs",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "isra_closing",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 4 · Remembering the signs · PDF pp. 51–52. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "The story is over. Mariam folds up the long strip and finds that the question she wrote at the beginning now sits beside the final panel. What did the Prophet ﷺ see?",
+  "sections": [
+    {
+      "heading": "The careful gaze",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Remembering the signs · PDF pp. 51–52",
+      "paragraphs": [
+        "Near the close of the book, the children hear verses from Sūrat al-Najm. The passage mentions the Lote Tree. It describes the Prophet’s gaze staying steady, without turning aside or going beyond its limit."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "An answer across the fold",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Remembering the signs · PDF pp. 51–52",
+      "paragraphs": [
+        "Verse 53:18 tells of the great signs of his Lord that he saw. Sami remembers how the journey began in 17:1, with the purpose of showing him signs. He puts the folded book on the shelf with a small note inviting the next reader to find the word that connects the two passages."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which moment in the journey would you tell first to a friend, and which source would you show them?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The opening of Sūrat al-Isrāʾ and the passage in Sūrat al-Najm both draw attention to Allah’s signs."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:1",
+      "usage": "The purpose of showing signs.",
+      "url": "https://quran.com/17/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "53:14",
+      "usage": "The Lote Tree.",
+      "url": "https://quran.com/53/14"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "53:17",
+      "usage": "The steady gaze.",
+      "url": "https://quran.com/53/17"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "53:18",
+      "usage": "The great signs seen.",
+      "url": "https://quran.com/53/18"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 4 · Remembering the signs · PDF pp. 51–52",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

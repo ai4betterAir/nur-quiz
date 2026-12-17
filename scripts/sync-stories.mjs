@@ -216,6 +216,11 @@ const collections = [
     first: "faith7b_city", parts: 6, bookends: false
   },
   {
+    id: "isra", title: "Al Isra Wal Miʿraj · Story Book for Kids", page: "isra.html",
+    source: "498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+    first: "isra_signs", parts: 4, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

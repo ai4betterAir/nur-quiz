@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Who visits al-Bayt al-Maʿmūr in the daily gathering described here?",
+    "options": [
+      "Visitors from Quraysh",
+      "Angels",
+      "Caravan leaders",
+      "The children in the story circle"
+    ],
+    "answer": "Angels",
+    "explanation": "Jibrīl described a gathering of angels.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_visitors",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How many angels are mentioned for one day at the House?",
+    "options": [
+      "700,000",
+      "70,000",
+      "7,000",
+      "700"
+    ],
+    "answer": "70,000",
+    "explanation": "The number for each day is seventy thousand.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_visitors",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Sami change the colour for Tuesday?",
+    "options": [
+      "To mark a change of building",
+      "To show fewer visitors come",
+      "To show that a different group comes",
+      "To show that the House closes"
+    ],
+    "answer": "To show that a different group comes",
+    "explanation": "The angels who leave do not return to the House.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_visitors",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How many different angels would the two daily groups together include?",
+    "options": [
+      "77,000",
+      "140,000",
+      "70,000",
+      "700,000"
+    ],
+    "answer": "140,000",
+    "explanation": "Each group has 70,000 different angels. Adding the two groups gives 140,000.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_visitors",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

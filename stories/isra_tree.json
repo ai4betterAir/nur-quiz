@@ -1,0 +1,92 @@
+{
+  "id": "isra_tree",
+  "title": "A Leaf Too Big for the Page",
+  "subtitle": "Sidrat al-Muntahā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "isra_tree",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 3 · Sidrat al-Muntahā · PDF pp. 39–40. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Sami has run out of space. He has drawn a tree beside the last door, but even his biggest leaves look too small for the description he has just heard.",
+  "sections": [
+    {
+      "heading": "A tree at the boundary",
+      "certainty": "editorial",
+      "label": "Chapter 3 · Sidrat al-Muntahā · PDF pp. 39–40",
+      "paragraphs": [
+        "The Qur’an names Sidrat al-Muntahā, the Lote Tree of the utmost boundary. It mentions the Garden of Refuge nearby. The journey account in Muslim helps the children think about the tree’s leaves and fruit."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two comparisons",
+      "certainty": "editorial",
+      "label": "Chapter 3 · Sidrat al-Muntahā · PDF pp. 39–40",
+      "paragraphs": [
+        "The leaves are compared to elephants’ ears and the fruit to large clay jars. Then the tree changed in a way so beautiful that words could not do it justice. Mariam suggests writing “like” beside each sketch. Their drawings can remind them of the account without showing exactly what the Prophet ﷺ saw."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What is the difference between saying a fruit is like a jar and saying it is a jar?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The comparisons give us a sense of wonder while leaving the tree’s full beauty beyond our drawings."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "53:14",
+      "usage": "The Lote Tree.",
+      "url": "https://quran.com/53/14"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "53:15",
+      "usage": "The Garden nearby.",
+      "url": "https://quran.com/53/15"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162a",
+      "usage": "The comparisons for leaves and fruit.",
+      "url": "https://sunnah.com/muslim:162a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 3 · Sidrat al-Muntahā · PDF pp. 39–40",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

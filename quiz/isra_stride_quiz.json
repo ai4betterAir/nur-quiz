@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which colour do the reports give for al-Burāq?",
+    "options": [
+      "White",
+      "Black",
+      "Grey",
+      "Chestnut"
+    ],
+    "answer": "White",
+    "explanation": "Both reports describe a white mount.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_stride",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which list puts the animals in order from smallest to largest in this comparison?",
+    "options": [
+      "Donkey, mule, al-Burāq",
+      "Donkey, al-Burāq, mule",
+      "Mule, al-Burāq, donkey",
+      "Al-Burāq, donkey, mule"
+    ],
+    "answer": "Donkey, al-Burāq, mule",
+    "explanation": "Al-Burāq fits between the donkey and the mule in size.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_stride",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the distance a person can see help describe?",
+    "options": [
+      "The width of the road",
+      "The reach of one stride",
+      "The height of the mount",
+      "The length of the night"
+    ],
+    "answer": "The reach of one stride",
+    "explanation": "The description concerns where the hoof reached with a step.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_stride",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Sami leave a number of metres off his arrow?",
+    "options": [
+      "The account gives a comparison with sight",
+      "The arrow measures the whole trip",
+      "He knows each tile is a metre long",
+      "The hill is named in the account"
+    ],
+    "answer": "The account gives a comparison with sight",
+    "explanation": "The comparison helps a listener imagine the stride without giving an exact measurement.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_stride",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

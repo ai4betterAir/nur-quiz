@@ -1,0 +1,81 @@
+{
+  "id": "isra_visitors",
+  "title": "A New Gathering Every Day",
+  "subtitle": "Angels at al-Bayt al-Maʿmūr",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "isra_visitors",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 2 · Angels at al-Bayt al-Maʿmūr · PDF pp. 36–37. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Mariam turns the last panel over. There is room for one more question about the House. Why is it called much visited?",
+  "sections": [
+    {
+      "heading": "A number to remember",
+      "certainty": "editorial",
+      "label": "Chapter 2 · Angels at al-Bayt al-Maʿmūr · PDF pp. 36–37",
+      "paragraphs": [
+        "Jibrīl explained that seventy thousand angels pray there each day. When they leave, they do not come back to that House. Another group comes the next day."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two days on paper",
+      "certainty": "editorial",
+      "label": "Chapter 2 · Angels at al-Bayt al-Maʿmūr · PDF pp. 36–37",
+      "paragraphs": [
+        "Sami writes 70,000 under Monday and starts to draw an arrow to Tuesday. Then he stops. That would look like the very same angels coming back. He writes 70,000 again in a different colour. The day names are just his example."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could you draw to show that the number stays the same while the visitors change?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The daily number is the same and the groups of angels are different."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3207",
+      "usage": "Angels at al-Bayt al-Maʿmūr.",
+      "url": "https://sunnah.com/bukhari:3207"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162a",
+      "usage": "Angels at al-Bayt al-Maʿmūr.",
+      "url": "https://sunnah.com/muslim:162a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 2 · Angels at al-Bayt al-Maʿmūr · PDF pp. 36–37",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

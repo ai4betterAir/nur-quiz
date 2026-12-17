@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What do the five circles in Mariam’s picture stand for?",
+    "options": [
+      "The days of a trip",
+      "Five visitors",
+      "Five gates",
+      "The daily prayers due"
+    ],
+    "answer": "The daily prayers due",
+    "explanation": "Each circle represents one of the five daily prayers.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_prayers",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What do the ten dots within one circle help explain?",
+    "options": [
+      "The number of people needed",
+      "The reward credited for a prayer",
+      "The number of units in that prayer",
+      "The number of minutes it takes"
+    ],
+    "answer": "The reward credited for a prayer",
+    "explanation": "The account explains that each of the five is credited as ten.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_prayers",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why are both five and fifty still important at the end?",
+    "options": [
+      "Five is for children and fifty for adults",
+      "Five describes a week and fifty a month",
+      "Five describes the duty and fifty the reward",
+      "Five is for night and fifty for day"
+    ],
+    "answer": "Five describes the duty and fifty the reward",
+    "explanation": "The duty was made lighter while the full reward remained.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_prayers",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A child says the dots mean extra prayers are due. What should Mariam explain?",
+    "options": [
+      "Count only the biggest circle",
+      "Add the circles and dots for the duty",
+      "Count each dot as a new duty",
+      "Count the circles for the duty and the dots for the reward"
+    ],
+    "answer": "Count the circles for the duty and the dots for the reward",
+    "explanation": "The dots show reward and add no extra prayers to the five due.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isra_prayers",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

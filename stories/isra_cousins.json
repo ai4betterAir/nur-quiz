@@ -1,0 +1,81 @@
+{
+  "id": "isra_cousins",
+  "title": "Two Names Behind One Gate",
+  "subtitle": "ʿĪsā and Yaḥyā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "isra_cousins",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 2 · ʿĪsā and Yaḥyā · PDF pp. 20–22. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Sami has cut seven paper doors. He plans to put one name behind each one. At the second door he already needs more room.",
+  "sections": [
+    {
+      "heading": "A familiar question",
+      "certainty": "editorial",
+      "label": "Chapter 2 · ʿĪsā and Yaḥyā · PDF pp. 20–22",
+      "paragraphs": [
+        "Before the gate opened, Jibrīl was asked who was with him and whether the Prophet ﷺ had been sent for. The answer was yes. Inside were two prophets, ʿĪsā, son of Maryam, and Yaḥyā, son of Zakariyyā."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A double welcome",
+      "certainty": "editorial",
+      "label": "Chapter 2 · ʿĪsā and Yaḥyā · PDF pp. 20–22",
+      "paragraphs": [
+        "The two were cousins through their mothers. Both welcomed the Prophet ﷺ and prayed for him. Sami makes the second door wide enough for two names and writes a wish for his own cousin’s well-being on a scrap of paper."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could you ask Allah to grant someone you are pleased to see?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Two prophets welcomed the visitor and made duʿā for him at the second heaven."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162a",
+      "usage": "ʿĪsā and Yaḥyā.",
+      "url": "https://sunnah.com/muslim:162a"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3207",
+      "usage": "ʿĪsā and Yaḥyā.",
+      "url": "https://sunnah.com/bukhari:3207"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 2 · ʿĪsā and Yaḥyā · PDF pp. 20–22",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

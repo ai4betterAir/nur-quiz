@@ -1,0 +1,81 @@
+{
+  "id": "isra_questions",
+  "title": "Jerusalem in View",
+  "subtitle": "Questions from Quraysh",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "isra_questions",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 4 · Questions from Quraysh · PDF pp. 48–50. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "The paper path bends back to Makkah. When the Prophet ﷺ told people about the journey, some of Quraysh doubted him. They asked about the place he had visited.",
+  "sections": [
+    {
+      "heading": "Details that were hard to recall",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Questions from Quraysh · PDF pp. 48–50",
+      "paragraphs": [
+        "The Prophet ﷺ was in al-Ḥijr in Makkah. In the account in Muslim, he describes how distressed he felt when asked for details about Jerusalem that he had not kept in mind."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Help with an answer",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Questions from Quraysh · PDF pp. 48–50",
+      "paragraphs": [
+        "Allah brought Jerusalem into view for him. Looking at it, the Prophet ﷺ could describe what the questioners asked about. Sami makes a small window in the paper. Through it the reader sees the word “Jerusalem” even when the page is folded back to Makkah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How does the paper window help you keep the two places clear?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Prophet ﷺ was in Makkah when Allah enabled him to describe Jerusalem to his questioners."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3886",
+      "usage": "The Prophet’s location and the description of Jerusalem.",
+      "url": "https://sunnah.com/bukhari:3886"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "172",
+      "usage": "The questions about details and the help Allah gave.",
+      "url": "https://sunnah.com/muslim:172"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 4 · Questions from Quraysh · PDF pp. 48–50",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

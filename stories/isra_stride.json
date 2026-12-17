@@ -1,0 +1,81 @@
+{
+  "id": "isra_stride",
+  "title": "As Far as the Eye Could See",
+  "subtitle": "The description of al-Burāq",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "isra_stride",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 1 · The description of al-Burāq · PDF pp. 10–12. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "How long a step can you take? Sami stretches one foot across two floor tiles. Then he hears how the Prophet ﷺ described the mount brought to him that night.",
+  "sections": [
+    {
+      "heading": "A size the listener can picture",
+      "certainty": "editorial",
+      "label": "Chapter 1 · The description of al-Burāq · PDF pp. 10–12",
+      "paragraphs": [
+        "Al-Burāq was white, larger than a donkey and smaller than a mule. The Prophet ﷺ rode al-Burāq to Jerusalem. Jibrīl accompanied him on the journey."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "One remarkable stride",
+      "certainty": "editorial",
+      "label": "Chapter 1 · The description of al-Burāq · PDF pp. 10–12",
+      "paragraphs": [
+        "The account describes a hoof reaching as far as the eye could see. Sami looks from the window to a hill in the distance. He puts his ruler away and draws an arrow towards the hill. It is a way to think about a long stride, not a map of the journey."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What does the farthest point you can see help you imagine?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The report uses familiar animals to describe size and the reach of sight to describe a stride."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162a",
+      "usage": "The description of al-Burāq.",
+      "url": "https://sunnah.com/muslim:162a"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3207",
+      "usage": "The description of al-Burāq.",
+      "url": "https://sunnah.com/bukhari:3207"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 1 · The description of al-Burāq · PDF pp. 10–12",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "isra_gathering",
+  "title": "Who Stood at the Front?",
+  "subtitle": "Prayer among the prophets",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "isra_gathering",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 1 · Prayer among the prophets · PDF pp. 12–13. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Mariam makes a panel that opens like a pair of doors. Behind it she wants readers to discover whom the Prophet ﷺ met in prayer.",
+  "sections": [
+    {
+      "heading": "A gathering",
+      "certainty": "editorial",
+      "label": "Chapter 1 · Prayer among the prophets · PDF pp. 12–13",
+      "paragraphs": [
+        "In one account the Prophet ﷺ describes seeing Mūsā, ʿĪsā and Ibrāhīm praying. When it was time for prayer together, Prophet Muḥammad ﷺ led the prophets."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two details to keep",
+      "certainty": "editorial",
+      "label": "Chapter 1 · Prayer among the prophets · PDF pp. 12–13",
+      "paragraphs": [
+        "Another report tells of two units of prayer inside the mosque in Jerusalem. The children keep the two details on separate flaps. One tells about the prayer in the mosque. The other tells who led the gathering. The story also recalls the Prophet’s choice of milk before the ascent."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What can you learn about a prayer by asking who took part?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Two reports help us learn about prayer on the journey and the Prophet’s role among the prophets."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "172",
+      "usage": "Leading the prophets in prayer.",
+      "url": "https://sunnah.com/muslim:172"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162a",
+      "usage": "Prayer in the mosque, the choice of milk and the ascent.",
+      "url": "https://sunnah.com/muslim:162a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 1 · Prayer among the prophets · PDF pp. 12–13",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

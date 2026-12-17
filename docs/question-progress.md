@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **5,106 questions** across 1,042 readings. These include 1,024 stories with 4,920 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. That makes 4,649 additions in 992 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,236 active questions across the site.
+Islamic Studies now has **5,170 questions** across 1,058 readings. These include 1,040 stories with 4,984 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. That makes 4,713 additions in 1,008 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,300 active questions across the site.
+
+[Read Al Isra Wal Miʿraj · Story Book for Kids](https://ai4betterair.github.io/nur-quiz/isra.html) · [Review all 16 readings](isra-plan.md)
 
 [Read My Faith Islaam · Book 7b](https://ai4betterair.github.io/nur-quiz/faith7b.html) · [Review all 44 readings](faith7b-plan.md)
 
@@ -96,7 +98,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | My Faith Islam · Grade 5 | 29 | 116 | Four available sections. [Page map and sources](faith5-plan.md). |
 | My Faith Islaam · Book 7a | 27 | 108 | All 17 numbered lessons plus revision and the supplement. [Page map and sources](faith7a-plan.md). |
 | My Faith Islaam · Book 7b | 44 | 176 | All six sections, including 20 moral themes. [Page map and sources](faith7b-plan.md). |
-| **Total** | **992** | **4,649** | |
+| Al Isra Wal Miʿraj · Story Book for Kids | 16 | 64 | Introduction and all four chapters. [Page map and sources](isra-plan.md). |
+| **Total** | **1,008** | **4,713** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -104,15 +107,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 485 | 498 |
-| Hadith | 5 | 661 | 666 |
-| Seerah | 28 | 798 | 826 |
+| Qur’an | 13 | 497 | 510 |
+| Hadith | 5 | 673 | 678 |
+| Seerah | 28 | 810 | 838 |
 | Fiqh (Islamic Rulings) | 5 | 210 | 215 |
 | Islamic History | 21 | 497 | 518 |
-| Prophets in Islam | 375 | 517 | 892 |
-| Worship (Ibadah) | 5 | 475 | 480 |
-| Islamic Manners and Character | 5 | 1006 | 1011 |
-| **Islamic Studies** | **457** | **4,649** | **5,106** |
+| Prophets in Islam | 375 | 537 | 912 |
+| Worship (Ibadah) | 5 | 479 | 484 |
+| Islamic Manners and Character | 5 | 1010 | 1015 |
+| **Islamic Studies** | **457** | **4,713** | **5,170** |
 
 ## Review still needed
 
@@ -11722,3 +11725,179 @@ My Faith Islaam · Book 7b · F20 · lesson 20 · Wisdom and lasting benefit · 
 2. What helped the class see the value of earlier planting?
 3. Which example directly matches the report about eating from a planting?
 4. Why leave a watering schedule with the next class?
+
+### 993. [A Night of Signs](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_signs)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Introduction · What the journey was for · PDF pp. 4–6 · Qur’an 17:1 tells us a purpose of the journey as well as where it began and ended.
+
+[Answers and explanations](../quiz/isra_signs_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Whom does the opening verse describe as Allah’s servant on this journey?
+2. What does the verse say about when the journey took place?
+3. What purpose does Mariam hear in the verse?
+4. Which pair of names describes Allah at the end of 17:1?
+
+### 994. [Water and a Golden Tray](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_zamzam)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 1 · Preparing for the journey · PDF pp. 8–10 · The account connects the washing with Zamzam and the filling of the Prophet’s heart with wisdom and faith.
+
+[Answers and explanations](../quiz/isra_zamzam_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Where was the Prophet ﷺ when this preparation took place in Bukhārī 349?
+2. Which water is named in the preparation for the journey?
+3. Which pair belongs inside the fold about the Prophet’s heart?
+4. A younger child remembers only the gold. What important detail could Sami add?
+
+### 995. [As Far as the Eye Could See](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_stride)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 1 · The description of al-Burāq · PDF pp. 10–12 · The report uses familiar animals to describe size and the reach of sight to describe a stride.
+
+[Answers and explanations](../quiz/isra_stride_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Which colour do the reports give for al-Burāq?
+2. Which list puts the animals in order from smallest to largest in this comparison?
+3. What does the distance a person can see help describe?
+4. Why does Sami leave a number of metres off his arrow?
+
+### 996. [Who Stood at the Front?](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_gathering)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 1 · Prayer among the prophets · PDF pp. 12–13 · Two reports help us learn about prayer on the journey and the Prophet’s role among the prophets.
+
+[Answers and explanations](../quiz/isra_gathering_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Which three prophets are named praying in the account in Muslim 172?
+2. What role did Prophet Muḥammad ﷺ have when the prophets prayed together?
+3. Which question does the detail about two units answer?
+4. Which caption keeps the two reports clear?
+
+### 997. [A Smile and Tears](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_adam)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 2 · Ādam and his descendants · PDF pp. 15–19 · Jibrīl’s explanation connects Ādam’s joy and sorrow with his descendants.
+
+[Answers and explanations](../quiz/isra_adam_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Whose feelings changed as he looked from side to side?
+2. What did Ādam do when he looked to his left?
+3. What did the groups on both sides have in common?
+4. Why did Mariam put the word “family” across both sides?
+
+### 998. [Two Names Behind One Gate](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_cousins)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 2 · ʿĪsā and Yaḥyā · PDF pp. 20–22 · Two prophets welcomed the visitor and made duʿā for him at the second heaven.
+
+[Answers and explanations](../quiz/isra_cousins_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Why did Sami need a wider second door?
+2. Which family link does the account give for ʿĪsā and Yaḥyā?
+3. What did the two prophets do as well as welcome their visitor?
+4. Which note puts a question and a welcome in the right order?
+
+### 999. [The Words That Kept Coming Back](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_welcome)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 2 · The welcomes of Yūsuf and Idrīs · PDF pp. 23–27 · Different prophets offered the same kindness to their visitor.
+
+[Answers and explanations](../quiz/isra_welcome_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Which gift stands out in the account of Yūsuf at the third heaven?
+2. Which meeting follows the welcome from Yūsuf in this account?
+3. Which action links the welcomes of Yūsuf and Idrīs?
+4. Which note belongs under Yūsuf alone in these two panels?
+
+### 1000. [Two Brothers on Different Pages](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_brothers)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 2 · Hārūn and Mūsā · PDF pp. 28–34 · The Qur’an describes the brothers’ bond and the hadith tells us the order of the meetings.
+
+[Answers and explanations](../quiz/isra_brothers_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Whose name goes behind the fifth door in Muslim 162a?
+2. How do the brothers’ meetings differ from those of the two cousins?
+3. What did Mūsā ask Allah to let Hārūn do in Sūrat Ṭā Hā?
+4. Which source should Sami open to check the order of the two welcomes?
+
+### 1001. [The House Beside Ibrāhīm](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_house)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 2 · The seventh heaven · PDF pp. 35–37 · Ādam’s and Ibrāhīm’s greetings echo one another in the account in Bukhārī.
+
+[Answers and explanations](../quiz/isra_house_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Which prophet is named with al-Bayt al-Maʿmūr during the ascent?
+2. How is Ibrāhīm described in relation to the House in Muslim 162a?
+3. Whose welcome used the same family word as Ibrāhīm’s in Bukhārī 3207?
+4. What did the greetings from Ādam, Yūsuf and Ibrāhīm all recognise?
+
+### 1002. [A New Gathering Every Day](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_visitors)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 2 · Angels at al-Bayt al-Maʿmūr · PDF pp. 36–37 · The daily number is the same and the groups of angels are different.
+
+[Answers and explanations](../quiz/isra_visitors_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Who visits al-Bayt al-Maʿmūr in the daily gathering described here?
+2. How many angels are mentioned for one day at the House?
+3. Why did Sami change the colour for Tuesday?
+4. How many different angels would the two daily groups together include?
+
+### 1003. [A Leaf Too Big for the Page](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_tree)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 3 · Sidrat al-Muntahā · PDF pp. 39–40 · The comparisons give us a sense of wonder while leaving the tree’s full beauty beyond our drawings.
+
+[Answers and explanations](../quiz/isra_tree_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. What is Sidrat al-Muntahā in this passage?
+2. What is mentioned near the tree in 53:15?
+3. Which pair of comparisons belongs together?
+4. Why put “like” beside the sketches?
+
+### 1004. [Five Circles and Fifty Dots](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_prayers)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 3 · The gift of daily prayer · PDF pp. 41–45 · Five daily prayers carry the reward of fifty in the account of the ascent.
+
+[Answers and explanations](../quiz/isra_prayers_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. What do the five circles in Mariam’s picture stand for?
+2. What do the ten dots within one circle help explain?
+3. Why are both five and fifty still important at the end?
+4. A child says the dots mean extra prayers are due. What should Mariam explain?
+
+### 1005. [The Parcel Still by the Door](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_intention)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 3 · Intending to do good · PDF pp. 41–45 · The same report that describes the gift of prayer also teaches the value of a good intention.
+
+[Answers and explanations](../quiz/isra_intention_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. What stopped Sami from delivering the books at first?
+2. What does the report say about a good deed sincerely intended but left undone?
+3. What does this report say is recorded when the intended good deed is done?
+4. Which part did the children add to illustrate the teaching?
+
+### 1006. [The Page for the Senses](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_pearls)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 4 · A glimpse of Paradise · PDF p. 47 · A description can help us think about more than what we see.
+
+[Answers and explanations](../quiz/isra_pearls_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. What place are the children learning about on the page for the senses?
+2. What material is mentioned in the description of structures there?
+3. What word in the report makes Sami think about fragrance?
+4. What can a familiar scent help the children do?
+
+### 1007. [Jerusalem in View](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_questions)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 4 · Questions from Quraysh · PDF pp. 48–50 · The Prophet ﷺ was in Makkah when Allah enabled him to describe Jerusalem to his questioners.
+
+[Answers and explanations](../quiz/isra_questions_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Who asked for details after hearing about the journey?
+2. Where was the Prophet ﷺ standing in the account in Bukhārī 3886?
+3. Why were some questions difficult at first in Muslim 172?
+4. What does the little window in Sami’s page represent?
+
+### 1008. [When the First and Last Pages Meet](https://ai4betterair.github.io/nur-quiz/story.html?id=isra_closing)
+
+Al Isra Wal Miʿraj · Story Book for Kids · Chapter 4 · Remembering the signs · PDF pp. 51–52 · The opening of Sūrat al-Isrāʾ and the passage in Sūrat al-Najm both draw attention to Allah’s signs.
+
+[Answers and explanations](../quiz/isra_closing_quiz.json) · [Source map](isra-plan.md#reading-plan)
+
+1. Which surah do the children read on the final panel?
+2. What does 53:17 tell us about the Prophet’s gaze?
+3. What does 53:18 say the Prophet ﷺ saw?
+4. How do the two passages fit together across the fold?

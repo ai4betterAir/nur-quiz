@@ -1,0 +1,81 @@
+{
+  "id": "isra_house",
+  "title": "The House Beside Ibrāhīm",
+  "subtitle": "The seventh heaven",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "isra_house",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 2 · The seventh heaven · PDF pp. 35–37. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Only one paper door remains. Sami thinks back to the welcome at the very beginning of the ascent. He is about to hear one of those words again.",
+  "sections": [
+    {
+      "heading": "The seventh welcome",
+      "certainty": "editorial",
+      "label": "Chapter 2 · The seventh heaven · PDF pp. 35–37",
+      "paragraphs": [
+        "The Prophet ﷺ met Ibrāhīm in the seventh heaven. Muslim’s account describes Ibrāhīm leaning against al-Bayt al-Maʿmūr, the much-visited House. Mariam puts its name beside his."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A word from the first door",
+      "certainty": "editorial",
+      "label": "Chapter 2 · The seventh heaven · PDF pp. 35–37",
+      "paragraphs": [
+        "In the account in Bukhārī 3207, Ādam and Ibrāhīm each welcomed Muḥammad ﷺ as a son and a prophet. Yūsuf had welcomed him as a brother and a prophet. Sami folds the strip so the first and last doors touch."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which word in these greetings stayed the same even when the family word changed?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ādam’s and Ibrāhīm’s greetings echo one another in the account in Bukhārī."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162a",
+      "usage": "Ibrāhīm beside the House.",
+      "url": "https://sunnah.com/muslim:162a"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3207",
+      "usage": "The forms of address used in the welcomes.",
+      "url": "https://sunnah.com/bukhari:3207"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 2 · The seventh heaven · PDF pp. 35–37",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

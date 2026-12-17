@@ -1,0 +1,70 @@
+{
+  "id": "isra_signs",
+  "title": "A Night of Signs",
+  "subtitle": "What the journey was for",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "isra_signs",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Introduction · What the journey was for · PDF pp. 4–6. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "The lights are low at story circle. Mariam and her little brother Sami have one long strip of paper. As they listen to the story of the Night Journey, they will unfold it one panel at a time.",
+  "sections": [
+    {
+      "heading": "The first fold",
+      "certainty": "editorial",
+      "label": "Introduction · What the journey was for · PDF pp. 4–6",
+      "paragraphs": [
+        "Allah took His servant, Prophet Muḥammad ﷺ, by night from the Sacred Mosque in Makkah to the Farthest Mosque in Jerusalem. This part of the journey is called al-Isrāʾ. The ascent into the heavens is called al-Miʿrāj."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question beside the path",
+      "certainty": "editorial",
+      "label": "Introduction · What the journey was for · PDF pp. 4–6",
+      "paragraphs": [
+        "Sami is busy drawing a long line between the mosques. Mariam listens for the reason for the journey. There it is in the opening verse of Sūrat al-Isrāʾ. Allah would show His servant some of His signs. She writes “What did he see?” beside the line. The verse ends by calling Allah the All-Hearing and the All-Seeing."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which question about the journey would you most like the next panel to answer?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Qur’an 17:1 tells us a purpose of the journey as well as where it began and ended."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:1",
+      "usage": "What the journey was for.",
+      "url": "https://quran.com/17/1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Introduction · What the journey was for · PDF pp. 4–6",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

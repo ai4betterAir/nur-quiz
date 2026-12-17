@@ -1,0 +1,70 @@
+{
+  "id": "isra_intention",
+  "title": "The Parcel Still by the Door",
+  "subtitle": "Intending to do good",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "isra_intention",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 3 · Intending to do good · PDF pp. 41–45. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Story circle is nearly over when Sami notices a parcel of books. He had meant to carry it to the younger class, but their room was locked. Does the good he wanted to do count?",
+  "sections": [
+    {
+      "heading": "A little further in the report",
+      "certainty": "editorial",
+      "label": "Chapter 3 · Intending to do good · PDF pp. 41–45",
+      "paragraphs": [
+        "Their teacher reads on in the account of the ascent. After the part about prayer, the report mentions someone who intends a good deed but does not carry it out. A good deed is recorded for that intention. When the person does the good deed, this account speaks of ten."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An open door",
+      "certainty": "editorial",
+      "label": "Chapter 3 · Intending to do good · PDF pp. 41–45",
+      "paragraphs": [
+        "The teacher has the key now. Sami asks her to open the room and takes the parcel in. Mariam adds a tiny envelope to the panel to remind them of this part of the report. The parcel belongs to their classroom story."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What good thing could you prepare to do if an opportunity comes tomorrow?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The same report that describes the gift of prayer also teaches the value of a good intention."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162a",
+      "usage": "The teaching about intention after the account of prayer.",
+      "url": "https://sunnah.com/muslim:162a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 3 · Intending to do good · PDF pp. 41–45",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "isra_pearls",
+  "title": "The Page for the Senses",
+  "subtitle": "A glimpse of Paradise",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "isra_pearls",
+  "status": "draft",
+  "editorialNote": "Al Isra Wal Miʿraj · Story Book for Kids · Chapter 4 · A glimpse of Paradise · PDF p. 47. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Mariam wants to make a page about Paradise before the story returns to Makkah. She chooses a pearly pencil. Sami wonders how a pencil could ever draw a scent.",
+  "sections": [
+    {
+      "heading": "Pearls and musk",
+      "certainty": "editorial",
+      "label": "Chapter 4 · A glimpse of Paradise · PDF p. 47",
+      "paragraphs": [
+        "In the account recorded by al-Bukhārī, the Prophet ﷺ describes seeing structures of pearl in Paradise. He also describes its ground as musk. Musk is known for its fragrance."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A blank space",
+      "certainty": "editorial",
+      "label": "Chapter 4 · A glimpse of Paradise · PDF p. 47",
+      "paragraphs": [
+        "Mariam draws a little pearl on the left. On the right, Sami writes the word “musk” and leaves some space. He asks the listeners to think of a beautiful scent they know. No one claims the scent they remember is exactly what Paradise is like."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which details of a story are hard to capture in a drawing?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A description can help us think about more than what we see."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "349",
+      "usage": "A glimpse of Paradise.",
+      "url": "https://sunnah.com/bukhari:349"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Al Isra Wal Miʿraj · Story Book for Kids",
+      "file": "Islamic_books2/498237183-Al-Isra-Wal-Miraj-eBook.pdf",
+      "locator": "Chapter 4 · A glimpse of Paradise · PDF p. 47",
+      "usage": "Zakeeya Ali. The episode provides the starting point for this original reading."
+    }
+  ]
+}

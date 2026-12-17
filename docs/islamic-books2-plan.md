@@ -17,7 +17,7 @@ The starting point was [3,452 Islamic Studies questions across 637 readings](htt
 | Islamic Studies resources to assess book by book | 29 |
 | Language and reading resources held separately | 2 |
 
-No PDF matches the bytes of a file in the first archive. That check cannot detect the same story told in different books. The inventory uses the covers, contents and sample passages where available. The first eighteen releases cover Surah Ad-Duha, I Know Allah by His Names (Volume 1), Islamic Lessons from the Qur’an (Part 1), 60 Golden Hadiths for Children, Children’s Adhkaar & Ad’iyyah, Duʿā Flash Cards for Kids, the Akhlaq Activity Book, Grade 4 Akhlaq, My First Islamic Studies Book · Junior Level, Islamic Studies & Tarbiyah · Grade 3, I Love Islam · International Edition 2, My Faith Islam · Grades 1–5 and My Faith Islaam · Books 7a and 7b. The queue describes work to do and makes no estimate of how many questions will survive source review.
+No PDF matches the bytes of a file in the first archive. That check cannot detect the same story told in different books. The inventory uses the covers, contents and sample passages where available. The first nineteen releases cover Surah Ad-Duha, I Know Allah by His Names (Volume 1), Islamic Lessons from the Qur’an (Part 1), 60 Golden Hadiths for Children, Children’s Adhkaar & Ad’iyyah, Duʿā Flash Cards for Kids, the Akhlaq Activity Book, Grade 4 Akhlaq, My First Islamic Studies Book · Junior Level, Islamic Studies & Tarbiyah · Grade 3, I Love Islam · International Edition 2, My Faith Islam · Grades 1–5, My Faith Islaam · Books 7a and 7b, and Al Isra Wal Miʿraj · Story Book for Kids. The queue describes work to do and makes no estimate of how many questions will survive source review.
 
 ### Repeated and related material
 
@@ -77,7 +77,7 @@ The order starts with shorter, distinct subjects, then groups related books so t
 | 16 | My Faith Islam · Grade 5 | 77570885 | 225 | Added 29 readings and 116 questions. Tafsīr and hadith chapters are absent from this edition. [Open Grade 5](https://ai4betterair.github.io/nur-quiz/faith5.html) · [Review all four sections](faith5-plan.md). |
 | 17 | My Faith Islaam · Book 7a | 7a | 556 | Added 27 readings and 108 questions. [Open Book 7a](https://ai4betterair.github.io/nur-quiz/faith7a.html) · [Review the edition and sources](faith7a-plan.md). |
 | 18 | My Faith Islaam · Book 7b | 7b | 544 | Added 44 readings and 176 questions. [Open Book 7b](https://ai4betterair.github.io/nur-quiz/faith7b.html) · [Review the edition and sources](faith7b-plan.md). |
-| 19 | Al Isra Wal Miʿraj · Story Book for Kids | 498237183 | 55 | Map the narrative in sequence and check reports. Avoid repeating the prayer reduction, choice of drink and meeting with Idrīs. |
+| 19 | Al Isra Wal Miʿraj · Story Book for Kids | 498237183 | 55 | Added 16 readings and 64 questions. [Read the story](https://ai4betterair.github.io/nur-quiz/isra.html) · [Review the sources](isra-plan.md). |
 | 20 | The Night Journey Workbook | 655185476 | 37 | Pair activities with the story book by episode. Retain only distinct comprehension tasks and separately supported details. |
 | 21 | When the Moon Split · Chapter 1 notebook | 513633887 | 57 | Turn family tree activities into relationship questions. Cover this notebook chapter only. |
 | 22 | Muhammad ﷺ · An Exemplar of Love, Humility and Compassion | 850632627 | 114 | Compare childhood, Quraysh and Zamzam passages with the first archive. Select examples of character with clear source support. |
