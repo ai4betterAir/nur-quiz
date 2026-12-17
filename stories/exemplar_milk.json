@@ -1,0 +1,86 @@
+{
+  "id": "exemplar_milk",
+  "title": "Who Was Still Waiting?",
+  "subtitle": "The guests of the Ṣuffah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "exemplar_milk",
+  "status": "draft",
+  "editorialNote": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 4 · Lesson 4 · The guests of the Ṣuffah · PDF p. 65. Classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Abū Hurayrah was hungry. When he saw a bowl of milk in the Prophet’s home, he wondered how much would be left for him once the people of the Ṣuffah had been invited.",
+  "sections": [
+    {
+      "heading": "One bowl goes round",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Lesson 4 · The guests of the Ṣuffah · PDF p. 65",
+      "paragraphs": [
+        "These companions were guests of the Muslim community. The Prophet ﷺ asked Abū Hurayrah to call them. He then carried the bowl from one guest to the next. Each drank until satisfied and handed it back."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The server is remembered",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Lesson 4 · The guests of the Ṣuffah · PDF p. 65",
+      "paragraphs": [
+        "When everyone had finished, the Prophet ﷺ smiled at Abū Hurayrah and invited him to sit and drink. He made sure Abū Hurayrah had enough. Then the Prophet ﷺ praised Allah, mentioned His name and drank what remained."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you make sure the person serving at a class event also gets a break and a meal?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A thoughtful host remembers the helper as well as the guests."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6452",
+      "usage": "Report used for the guests of the ṣuffah.",
+      "url": "https://sunnah.com/bukhari:6452"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion",
+      "file": "Islamic_books2/850632627-Seerah-Book.pdf",
+      "locator": "Chapter 4 · Lesson 4 · The guests of the Ṣuffah · PDF p. 65",
+      "usage": "Mohammed Yunus, third edition (November 2024). Chapter theme and setting."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Called the guests",
+        "Abū Hurayrah"
+      ],
+      [
+        "Guests invited",
+        "People of the Ṣuffah"
+      ],
+      [
+        "Drank last",
+        "The Prophet ﷺ"
+      ]
+    ]
+  }
+}

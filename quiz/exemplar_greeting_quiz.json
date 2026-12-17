@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Which ordinary action forms the setting for this greeting?",
+    "options": [
+      "A messenger was preparing a ship.",
+      "Khadījah was bringing a dish.",
+      "Khadījah was weighing cloth.",
+      "A trader was closing a stall."
+    ],
+    "answer": "Khadījah was bringing a dish.",
+    "explanation": "The report begins with news that Khadījah is approaching with a dish.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_greeting",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who was asked to pass the greeting to Khadījah?",
+    "options": [
+      "Waraqah",
+      "The Prophet Muḥammad ﷺ",
+      "Abū Mūsā",
+      "ʿUmar"
+    ],
+    "answer": "The Prophet Muḥammad ﷺ",
+    "explanation": "Jibrīl asked the Prophet ﷺ to convey the greeting when she arrived.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_greeting",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two burdens would be absent from the promised home?",
+    "options": [
+      "Visitors and meals",
+      "Noise and tiredness",
+      "Travel and trade",
+      "Reading and writing"
+    ],
+    "answer": "Noise and tiredness",
+    "explanation": "The report describes a peaceful home free of noise and fatigue.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_greeting",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why is it sensible to draw the dish without naming a recipe?",
+    "options": [
+      "The account names a drink but forbids drawing it.",
+      "The report leaves its exact contents open.",
+      "The dish was certainly empty.",
+      "A recipe is the main point of the report."
+    ],
+    "answer": "The report leaves its exact contents open.",
+    "explanation": "The account allows more than one possibility. A precise recipe would add information.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_greeting",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

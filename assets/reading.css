@@ -250,3 +250,35 @@
   }
   .moon-child { margin-left: 6px; padding-left: 10px; }
 }
+
+.reading-shelf .book-feature[href="exemplar.html"] {
+  grid-column: 1 / -1;
+  background: linear-gradient(110deg, #522339, #78374b);
+}
+.exemplar-topics { margin-top: 24px; color: #203e35; }
+.exemplar-topics h2 { margin: 0 0 12px; font-size: 1.25rem; }
+.exemplar-topics .topic-choices { display: grid; gap: 12px; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+.exemplar-topics details { border-radius: 14px; background: #fff; border: 1px solid #d2ded9; }
+.exemplar-topics summary {
+  color: #732a47;
+  background: #fff0f3;
+  border-radius: 13px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.55;
+  cursor: pointer;
+  padding: 13px 15px;
+}
+.exemplar-topics details:nth-child(2) summary { color: #18435b; background: #ebf5fa; }
+.exemplar-topics details:nth-child(3) summary { color: #125543; background: #e7f5ef; }
+.exemplar-topics summary small { font-size: .82rem; font-weight: 500; padding-left: 4px; white-space: nowrap; }
+.exemplar-topics a { display: block; padding: 12px 14px; line-height: 1.5; color: #174d40; font-size: .96rem; }
+.exemplar-topics a + a { border-top: 1px solid #e0ebe6; }
+.exemplar-topics :is(a, summary):hover { text-decoration: underline; }
+.exemplar-topics :is(a, summary):focus-visible { outline: 3px solid #925c07; outline-offset: 2px; }
+@media (max-width: 760px) {
+  .exemplar-topics .topic-choices { grid-template-columns: 1fr; gap: 8px; }
+}
+@media (max-width: 390px) {
+  .story-hero h1.exemplar-title { font-size: clamp(1.55rem, 8vw, 1.95rem); line-height: 1.3; }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "exemplar_shirt",
+  "title": "The Search for a Shirt That Fit",
+  "subtitle": "Dignity after Badr",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "exemplar_shirt",
+  "status": "draft",
+  "editorialNote": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 5 · Lesson 1 · Dignity after Badr · PDF pp. 69–70. Classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Among those taken prisoner at Badr was al-ʿAbbās. He needed clothing. The Prophet ﷺ looked for a shirt for him. The small detail that stands out in Jābir’s account is the search for something that would fit.",
+  "sections": [
+    {
+      "heading": "The right size",
+      "certainty": "editorial",
+      "label": "Chapter 5 · Lesson 1 · Dignity after Badr · PDF pp. 69–70",
+      "paragraphs": [
+        "A shirt belonging to ʿAbdullāh ibn Ubayy was suitable. The Prophet ﷺ had al-ʿAbbās clothed in it. Help had to meet the need of the particular person in front of him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another basic need",
+      "certainty": "editorial",
+      "label": "Chapter 5 · Lesson 1 · Dignity after Badr · PDF pp. 69–70",
+      "paragraphs": [
+        "Qur’an 76:8–9 describes giving food to people in need, including a captive, without asking them for a reward or thanks. The verses describe food. Jābir’s account describes clothing. Both invite the reader to consider the dignity of the person receiving help."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could a clothing collection help someone choose the right size in private?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Useful help takes the actual needs of the recipient seriously."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3008",
+      "usage": "Report used for dignity after badr.",
+      "url": "https://sunnah.com/bukhari:3008"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "76:8",
+      "usage": "Qur’anic teaching on dignity after badr.",
+      "url": "https://quran.com/76/8"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "76:9",
+      "usage": "Qur’anic teaching on dignity after badr.",
+      "url": "https://quran.com/76/9"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion",
+      "file": "Islamic_books2/850632627-Seerah-Book.pdf",
+      "locator": "Chapter 5 · Lesson 1 · Dignity after Badr · PDF pp. 69–70",
+      "usage": "Mohammed Yunus, third edition (November 2024). Chapter theme and setting."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Needed a shirt",
+        "Al-ʿAbbās"
+      ],
+      [
+        "Owned the shirt",
+        "ʿAbdullāh ibn Ubayy"
+      ],
+      [
+        "Recounted the search",
+        "Jābir"
+      ]
+    ]
+  }
+}

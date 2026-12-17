@@ -1,0 +1,86 @@
+{
+  "id": "exemplar_review",
+  "title": "Two Numbers in the Margin",
+  "subtitle": "The last Ramadan",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "exemplar_review",
+  "status": "draft",
+  "editorialNote": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 7 · Lesson 1 · The last Ramadan · PDF p. 104. Classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Layla finds two numbers in the margin of her notes about the Prophet’s last Ramadan. One says two and the other says twenty. Without labels she cannot remember what either number measures.",
+  "sections": [
+    {
+      "heading": "Count the reviews",
+      "certainty": "editorial",
+      "label": "Chapter 7 · Lesson 1 · The last Ramadan · PDF p. 104",
+      "paragraphs": [
+        "Abū Hurayrah relates that Jibrīl reviewed the Qur’an with the Prophet ﷺ once each year. In the year of his death the review happened twice. Layla writes “reviews” next to two."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Count the days",
+      "certainty": "editorial",
+      "label": "Chapter 7 · Lesson 1 · The last Ramadan · PDF p. 104",
+      "paragraphs": [
+        "Iʿtikāf means spending dedicated time in the mosque for worship. The Prophet ﷺ usually spent ten days in iʿtikāf in Ramadan. In that final year he spent twenty. Layla draws a calendar beside twenty and notices a pattern in both changes."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why might someone misunderstand this report if you said only that something doubled?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A number is much clearer when we say what was counted. Both practices increased in the final year."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4998",
+      "usage": "Report used for the last ramadan.",
+      "url": "https://sunnah.com/bukhari:4998"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion",
+      "file": "Islamic_books2/850632627-Seerah-Book.pdf",
+      "locator": "Chapter 7 · Lesson 1 · The last Ramadan · PDF p. 104",
+      "usage": "Mohammed Yunus, third edition (November 2024). Chapter theme and setting."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Usual annual review",
+        "Once"
+      ],
+      [
+        "Final year’s review",
+        "Twice"
+      ],
+      [
+        "Final iʿtikāf",
+        "Twenty days"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "exemplar_caravan",
+  "title": "White Clothes on the Horizon",
+  "subtitle": "A gift on the way to Madinah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "exemplar_caravan",
+  "status": "draft",
+  "editorialNote": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 4 · Lesson 1 · A gift on the way to Madinah · PDF pp. 59–60. Classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "One caravan was heading home from al-Shām. Two travellers were making their way from Makkah towards Madinah. For a little while their journeys crossed.",
+  "sections": [
+    {
+      "heading": "What the merchants could share",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Lesson 1 · A gift on the way to Madinah · PDF pp. 59–60",
+      "paragraphs": [
+        "Al-Zubayr was travelling among Muslim merchants. When he met the Prophet ﷺ and Abū Bakr, he provided white clothes for the two of them to wear. His part in the journey was brief, but the gift appears again in the account."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A view from a roof",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Lesson 1 · A gift on the way to Madinah · PDF pp. 59–60",
+      "paragraphs": [
+        "Near Madinah a man on a rooftop spotted travellers in white emerging through the shimmering air. He called out to the people who had been waiting. The man could see the colour of the clothes. A reader who remembers the earlier meeting also knows where they came from."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could a person on the roof see, and what could only someone who knew the earlier story explain?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A gift given on the road connects two moments in the story of the migration."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3906",
+      "usage": "Report used for a gift on the way to madinah.",
+      "url": "https://sunnah.com/bukhari:3906"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion",
+      "file": "Islamic_books2/850632627-Seerah-Book.pdf",
+      "locator": "Chapter 4 · Lesson 1 · A gift on the way to Madinah · PDF pp. 59–60",
+      "usage": "Mohammed Yunus, third edition (November 2024). Chapter theme and setting."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Travelling with merchants",
+        "Al-Zubayr"
+      ],
+      [
+        "Caravan returning from",
+        "Al-Shām"
+      ],
+      [
+        "Gift for the journey",
+        "White clothes"
+      ]
+    ]
+  }
+}

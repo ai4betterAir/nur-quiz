@@ -1,0 +1,86 @@
+{
+  "id": "exemplar_wings",
+  "title": "A Bird Above the Valley",
+  "subtitle": "Checking a clue at Zamzam",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "exemplar_wings",
+  "status": "draft",
+  "editorialNote": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 1 · Lesson 2 · Checking a clue at Zamzam · PDF pp. 15–16. Classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Travellers from Jurhum knew the valley as a place without water. Then they saw a bird circling over it. The bird was behaving as it usually did near water.",
+  "sections": [
+    {
+      "heading": "Send someone to look",
+      "certainty": "editorial",
+      "label": "Chapter 1 · Lesson 2 · Checking a clue at Zamzam · PDF pp. 15–16",
+      "paragraphs": [
+        "The travellers had a reason to wonder, but a thirsty group needed more than a guess. They sent people ahead to investigate. The scouts found water and returned with the news."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Ask before settling",
+      "certainty": "editorial",
+      "label": "Chapter 1 · Lesson 2 · Checking a clue at Zamzam · PDF pp. 15–16",
+      "paragraphs": [
+        "The group came to the water and found Hājar, the mother of Ismāʿīl. They asked to live nearby. She agreed while keeping the rights to the water. Discovering a water source and having permission to settle beside it were two separate matters."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would the story change if the travellers treated their first guess as permission to settle?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A clue invites us to check. Finding something does not make it ours."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3364",
+      "usage": "Report used for checking a clue at zamzam.",
+      "url": "https://sunnah.com/bukhari:3364"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion",
+      "file": "Islamic_books2/850632627-Seerah-Book.pdf",
+      "locator": "Chapter 1 · Lesson 2 · Checking a clue at Zamzam · PDF pp. 15–16",
+      "usage": "Mohammed Yunus, third edition (November 2024). Chapter theme and setting."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First clue",
+        "Circling bird"
+      ],
+      [
+        "Confirmed by scouts",
+        "Water nearby"
+      ],
+      [
+        "Asked of Hājar",
+        "Permission to stay"
+      ]
+    ]
+  }
+}

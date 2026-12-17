@@ -1,0 +1,97 @@
+{
+  "id": "exemplar_turn",
+  "title": "The Rows at Dawn",
+  "subtitle": "A change of qiblah at Qubāʾ",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "exemplar_turn",
+  "status": "draft",
+  "editorialNote": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 4 · Lesson 3 · A change of qiblah at Qubāʾ · PDF p. 64. Classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "It was time for Fajr at Qubāʾ. The worshippers had already begun praying towards Jerusalem when someone arrived with news that would change the direction of the rows.",
+  "sections": [
+    {
+      "heading": "News reaches the congregation",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Lesson 3 · A change of qiblah at Qubāʾ · PDF p. 64",
+      "paragraphs": [
+        "The messenger reported that the Prophet ﷺ had been directed to face the Kaʿbah. The people turned towards it during the prayer. The word qiblah means the direction faced in prayer."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two views of one change",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Lesson 3 · A change of qiblah at Qubāʾ · PDF p. 64",
+      "paragraphs": [
+        "Qur’an 2:144 gives the instruction to turn towards the Sacred Mosque. Ibn ʿUmar’s report in Bukhārī 403 lets us see how news of that instruction reached one congregation. A command and a story about acting on it answer different questions."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would you explain the difference between the time of a prayer and the direction of a prayer?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Qur’an gives the direction and the report describes a community responding to it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:144",
+      "usage": "Qur’anic teaching on a change of qiblah at qubāʾ.",
+      "url": "https://quran.com/2/144"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "403",
+      "usage": "Report used for a change of qiblah at qubāʾ.",
+      "url": "https://sunnah.com/bukhari:403"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion",
+      "file": "Islamic_books2/850632627-Seerah-Book.pdf",
+      "locator": "Chapter 4 · Lesson 3 · A change of qiblah at Qubāʾ · PDF p. 64",
+      "usage": "Mohammed Yunus, third edition (November 2024). Chapter theme and setting."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Prayer under way",
+        "Fajr"
+      ],
+      [
+        "Place of prayer",
+        "Qubāʾ"
+      ],
+      [
+        "New direction",
+        "The Kaʿbah"
+      ]
+    ]
+  }
+}

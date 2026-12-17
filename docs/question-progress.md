@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **5,314 questions** across 1,094 readings. These include 1,076 stories with 5,128 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. That makes 4,857 additions in 1,044 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,444 active questions across the site.
+Islamic Studies now has **5,426 questions** across 1,122 readings. These include 1,104 stories with 5,240 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. That makes 4,969 additions in 1,072 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,556 active questions across the site.
+
+[Open Muhammad ﷺ · An Exemplar of Love, Humility and Compassion](https://ai4betterair.github.io/nur-quiz/exemplar.html) · [Review all 28 lessons](exemplar-plan.md)
 
 [Open When the Moon Split · Chapter 1 Notebook](https://ai4betterair.github.io/nur-quiz/moon.html) · [Review all 16 activities](moon-plan.md)
 
@@ -105,7 +107,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | Al Isra Wal Miʿraj · Story Book for Kids | 16 | 64 | Introduction and all four chapters. [Page map and sources](isra-plan.md). |
 | The Night Journey Workbook | 20 | 80 | Five sections and 60 extra unscored matches. [Page map and sources](nightwork-plan.md). |
 | When the Moon Split · Chapter 1 Notebook | 16 | 64 | Four sections, a family tree and 48 unscored matches. [Page map and sources](moon-plan.md). |
-| **Total** | **1,044** | **4,857** | |
+| Muhammad ﷺ · An Exemplar of Love, Humility and Compassion | 28 | 112 | Seven chapters and 84 unscored matches. [Page map and sources](exemplar-plan.md). |
+| **Total** | **1,072** | **4,969** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -113,15 +116,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 525 | 538 |
-| Hadith | 5 | 701 | 706 |
-| Seerah | 28 | 854 | 882 |
+| Qur’an | 13 | 533 | 546 |
+| Hadith | 5 | 721 | 726 |
+| Seerah | 28 | 898 | 926 |
 | Fiqh (Islamic Rulings) | 5 | 210 | 215 |
-| Islamic History | 21 | 509 | 530 |
+| Islamic History | 21 | 533 | 554 |
 | Prophets in Islam | 375 | 549 | 924 |
-| Worship (Ibadah) | 5 | 487 | 492 |
-| Islamic Manners and Character | 5 | 1022 | 1027 |
-| **Islamic Studies** | **457** | **4,857** | **5,314** |
+| Worship (Ibadah) | 5 | 499 | 504 |
+| Islamic Manners and Character | 5 | 1026 | 1031 |
+| **Islamic Studies** | **457** | **4,969** | **5,426** |
 
 ## Review still needed
 
@@ -12303,3 +12306,311 @@ When the Moon Split · Chapter 1 Notebook · Activity 16 · Checking a historica
 2. Which role does the story give Baḥīrā?
 3. Why does Karim leave the boy’s exact age off his picture?
 4. Which caption best follows the advice Karim took from Qur’an 17:36?
+
+### 1045. [A Prayer for a City](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_valley)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 1 · Lesson 1 · Ibrāhīm’s hopes for Makkah · PDF pp. 14–16 · Ibrāhīm’s prayer brings together safety, food, worship and gratitude.
+
+[Answers and explanations](../quiz/exemplar_valley_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Which feature made finding food in the valley a concern?
+2. What purpose does Ibrāhīm give for settling family near the Sacred House?
+3. Which two requests could a shield and a basket of fruit represent?
+4. Which note belongs beside 14:40 on the town plan?
+
+### 1046. [A Bird Above the Valley](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_wings)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 1 · Lesson 2 · Checking a clue at Zamzam · PDF pp. 15–16 · A clue invites us to check. Finding something does not make it ours.
+
+[Answers and explanations](../quiz/exemplar_wings_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. What made the bird’s flight surprising to the travellers?
+2. Which event turned the travellers’ guess into a confirmed discovery?
+3. What question remained after the scouts returned?
+4. A class finds a garden tap that works. Which next step follows the travellers’ example?
+
+### 1047. [The Last Three Lines](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_kindness)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 1 · Lesson 3 · Remembering care and giving it · PDF pp. 20–23 · We can answer gently even when we cannot meet a request.
+
+[Answers and explanations](../quiz/exemplar_kindness_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. What does Hiba notice as she reaches the end of the surah?
+2. Which instruction guides Hiba when the pupil asks again?
+3. What is the difference between the roof drawing and the walk to lunch?
+4. Which sentence expresses gratitude without embarrassing someone who needed help?
+
+### 1048. [Looking After Someone Else’s Sheep](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_flock)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 1 · Lesson 4 · Humility in everyday work · PDF p. 24 · Humility includes speaking respectfully about simple work and doing it with care.
+
+[Answers and explanations](../quiz/exemplar_flock_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Why did the companions ask a follow-up question about tending sheep?
+2. What do the qīrāṭs tell us about this work?
+3. Which number comes from the practice problem alone?
+4. Why would simply reporting twelve at the gate be wrong in the exercise?
+
+### 1049. [A Name That Tells the Truth](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_zayd)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 2 · Lesson 1 · Care and family identity · PDF pp. 29–30 · A family can offer love and care while respecting a child’s identity.
+
+[Answers and explanations](../quiz/exemplar_zayd_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. What does the word ibn show in Zayd ibn Ḥārithah?
+2. Why do two forms of Zayd’s name appear in the account?
+3. Which distinction does verse 33:5 make about errors?
+4. What should an editor do when a family detail is unknown?
+
+### 1050. [What Comes After “Read”?](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_read)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 2 · Lesson 2 · The opening of Sūrat al-ʿAlaq · PDF p. 32 · The opening verses connect reading with Allah’s creation, generosity and teaching.
+
+[Answers and explanations](../quiz/exemplar_read_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Where does the account place the Prophet ﷺ when the angel came with the first revelation?
+2. Which word does Yasmin put beside the first command?
+3. Which marker leads directly into the verse about the pen?
+4. Which pair of ideas connects verses 4 and 5 most closely?
+
+### 1051. [What Khadījah Remembered](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_comfort)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 2 · Lesson 3 · Reassurance after Ḥirāʾ · PDF pp. 32–33 · Comfort can begin with a practical need and continue with listening and companionship.
+
+[Answers and explanations](../quiz/exemplar_comfort_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. What was attended to before the Prophet ﷺ described his experience at home?
+2. Why did Khadījah mention hospitality and help for relatives together?
+3. Which action shows that Khadījah continued helping after the conversation at home?
+4. Which sentence uses a specific memory to encourage a worried pupil?
+
+### 1052. [Two People Honoured in One Sentence](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_bilal)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 2 · Lesson 4 · Bilāl and Abū Bakr · PDF pp. 36–38 · Tell a story of help in a way that also honours the person who received it.
+
+[Answers and explanations](../quiz/exemplar_bilal_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Which two men receive the same respectful title in ʿUmar’s remark?
+2. Which action explains Abū Bakr’s part in the story?
+3. What does the second report add to the display?
+4. Why is repeating a title of respect important here?
+
+### 1053. [Good News for the People of the Boat](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_boat)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 3 · Lesson 1 · Migration to Abyssinia · PDF pp. 41–42 · People who travelled a longer path to join a community also deserve recognition.
+
+[Answers and explanations](../quiz/exemplar_boat_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. What experience did Asmāʾ want ʿUmar to understand?
+2. What promise did Asmāʾ make about retelling the conversation?
+3. Why did groups return to hear Asmāʾ tell the news?
+4. Which detail challenges the idea that arrival order alone measures effort?
+
+### 1054. [A Greeting on the Way In](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_greeting)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 3 · Lesson 2 · Remembering Khadījah · PDF p. 47 · Remember the greeting and the promise without guessing details the report leaves open.
+
+[Answers and explanations](../quiz/exemplar_greeting_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Which ordinary action forms the setting for this greeting?
+2. Who was asked to pass the greeting to Khadījah?
+3. Which two burdens would be absent from the promised home?
+4. Why is it sensible to draw the dish without naming a recipe?
+
+### 1055. [A Choice After Rejection](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_hope)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 3 · Lesson 3 · Hope after Ṭāʾif · PDF pp. 48–49 · A painful experience need not decide what we hope for the next generation.
+
+[Answers and explanations](../quiz/exemplar_hope_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. What prompted the Prophet ﷺ to recall the painful day?
+2. Which part of the story comes just before the Angel of the Mountains speaks?
+3. Whose future did the Prophet ﷺ consider when answering the offer?
+4. What makes the choice an example of mercy?
+
+### 1056. [A Knot for the Journey](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_belt)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 3 · Lesson 4 · Asmāʾ prepares provisions · PDF pp. 55–56 · Resourcefulness can turn an ordinary object into exactly what a group needs.
+
+[Answers and explanations](../quiz/exemplar_belt_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Which problem remained after the food had been prepared?
+2. Who was Asmāʾ preparing food for on this occasion?
+3. What would a lengthwise cut do to a long paper model of the belt?
+4. What does the title Dhāt al-Niṭāqayn help a reader remember?
+
+### 1057. [White Clothes on the Horizon](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_caravan)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 4 · Lesson 1 · A gift on the way to Madinah · PDF pp. 59–60 · A gift given on the road connects two moments in the story of the migration.
+
+[Answers and explanations](../quiz/exemplar_caravan_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Which travellers were returning from al-Shām when the two journeys crossed?
+2. How did al-Zubayr help the two travellers he met?
+3. What connects the gift scene to the sighting near Madinah?
+4. Which detail could the man on the roof have learnt only by hearing about the earlier meeting?
+
+### 1058. [An Offer and a Different Request](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_market)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 4 · Lesson 2 · Brotherhood in Madinah · PDF pp. 62–63 · Generosity includes listening when someone asks for a different kind of help.
+
+[Answers and explanations](../quiz/exemplar_market_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Which man was already a member of the Anṣār in Madinah?
+2. What was the size of Saʿd’s offer?
+3. Which detail shows ʿAbd al-Raḥmān acted promptly on the directions?
+4. Which response follows Saʿd’s example when a newcomer declines a gift and asks for directions?
+
+### 1059. [The Rows at Dawn](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_turn)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 4 · Lesson 3 · A change of qiblah at Qubāʾ · PDF p. 64 · The Qur’an gives the direction and the report describes a community responding to it.
+
+[Answers and explanations](../quiz/exemplar_turn_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Which detail tells us the time of the incident at Qubāʾ?
+2. What changed for the worshippers who had already begun praying?
+3. Which source describes a person arriving while the congregation was praying?
+4. A pupil labels a clock “qiblah”. What would make a better symbol?
+
+### 1060. [Who Was Still Waiting?](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_milk)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 4 · Lesson 4 · The guests of the Ṣuffah · PDF p. 65 · A thoughtful host remembers the helper as well as the guests.
+
+[Answers and explanations](../quiz/exemplar_milk_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Why was Abū Hurayrah concerned when he was asked to invite others?
+2. What happened between one guest drinking and the next taking a turn?
+3. Who still had to drink when all the guests had finished?
+4. Which detail best shows that the helper’s own hunger mattered?
+
+### 1061. [The Search for a Shirt That Fit](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_shirt)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 5 · Lesson 1 · Dignity after Badr · PDF pp. 69–70 · Useful help takes the actual needs of the recipient seriously.
+
+[Answers and explanations](../quiz/exemplar_shirt_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. What practical difficulty had to be solved for al-ʿAbbās?
+2. Whose shirt proved suitable for the prisoner in this report?
+3. What does the reading draw from verses 76:8–9?
+4. Which collection plan applies the lesson most closely?
+
+### 1062. [When the Plan Goes Wrong](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_post)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 5 · Lesson 2 · Responsibility after Uḥud · PDF pp. 71–73 · Accountability and a chance to contribute again can go together.
+
+[Answers and explanations](../quiz/exemplar_post_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Which situation did the archers’ original instruction cover?
+2. What did Ibn Jubayr appeal to when some wanted to leave?
+3. Which leadership practice in 3:159 gives people a voice in future decisions?
+4. Which team leader combines a clear correction with consultation?
+
+### 1063. [Up Again When He Stood](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_umamah)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 5 · Lesson 3 · Umāmah and her grandfather · PDF pp. 74–75 · Gentleness towards a child can be seen in ordinary movements.
+
+[Answers and explanations](../quiz/exemplar_umamah_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Which family line connects Umāmah to the Prophet ﷺ in this story?
+2. What happened as the Prophet ﷺ went into prostration?
+3. Which moment completes the pair of movements in the report?
+4. What can a reader learn directly from the witness’s description?
+
+### 1064. [The Advice of Umm Salamah](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_counsel)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 5 · Lesson 4 · Leading by example at Ḥudaybiyah · PDF pp. 80–82 · A leader can ask for advice and then make the first move.
+
+[Answers and explanations](../quiz/exemplar_counsel_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Why was it a difficult moment for the pilgrims?
+2. What did Umm Salamah recommend changing?
+3. What did the companions see just before they rose to act?
+4. A class stays still after hearing how to fold a model. Which next step echoes this advice?
+
+### 1065. [Leaving When the Time Was Up](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_days)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 6 · Lesson 1 · Keeping the agreement for ʿUmrah · PDF pp. 89–90 · Keeping an agreement includes respecting its ending as well as its beginning.
+
+[Answers and explanations](../quiz/exemplar_days_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Which period measures the wait between the agreement and the return visit?
+2. What happened when the agreed time in Makkah ended?
+3. Which detail in the reading club story corresponds to the three-day limit?
+4. If the club hopes to stay longer next week, what would respect the original arrangement?
+
+### 1066. [Why ʿAmr Drew His Hand Back](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_hand)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 6 · Lesson 2 · A question about forgiveness · PDF p. 91 · A patient question can reveal the worry behind an unexpected pause.
+
+[Answers and explanations](../quiz/exemplar_hand_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Why did ʿAmr first ask for the Prophet’s right hand?
+2. What did the Prophet ﷺ do when ʿAmr hesitated?
+3. Which concern explains the change in ʿAmr’s gesture?
+4. What would a silent recording of the hands alone fail to show?
+
+### 1067. [Would He Stay in Makkah?](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_home)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 6 · Lesson 3 · Reassurance for the Anṣār · PDF pp. 94–95 · A clear promise can reassure people who fear being left behind.
+
+[Answers and explanations](../quiz/exemplar_home_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Which group wondered what the return to Makkah might mean for them?
+2. What prompted the whispered concern?
+3. Which earlier event did the Prophet ﷺ recall when reassuring the Anṣār?
+4. What did the Anṣār explain about their own reaction?
+
+### 1068. [A Father’s Tears](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_tears)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 6 · Lesson 4 · Mercy and the loss of Ibrāhīm · PDF p. 101 · A person can feel sorrow, shed tears and remain faithful to Allah.
+
+[Answers and explanations](../quiz/exemplar_tears_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. What gesture does Anas remember from the earlier visit to Ibrāhīm?
+2. What surprised ʿAbd al-Raḥmān ibn ʿAwf beside the child?
+3. Which two things occur together in the Prophet’s response?
+4. Which response gives a grieving friend room to choose?
+
+### 1069. [Two Numbers in the Margin](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_review)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 7 · Lesson 1 · The last Ramadan · PDF p. 104 · A number is much clearer when we say what was counted. Both practices increased in the final year.
+
+[Answers and explanations](../quiz/exemplar_review_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Whose account helps Layla label the two numbers?
+2. Which activity does the smaller number describe?
+3. What does the calendar beside twenty help Layla remember?
+4. How did both practices change compared with the usual pattern?
+
+### 1070. [A Noise Behind the Pilgrims](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_pace)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 7 · Lesson 2 · Calm on the day of ʿArafah · PDF pp. 105–106 · Moving calmly can be part of showing consideration during worship and in daily life.
+
+[Answers and explanations](../quiz/exemplar_pace_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Where was the noise coming from in Ibn ʿAbbās’s account?
+2. Which behaviour accompanied the shouting?
+3. Which idea did the Prophet ﷺ correct on this journey?
+4. Which decision at the school gate applies that teaching?
+
+### 1071. [For Someone Who Was Away](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_message)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 7 · Lesson 3 · Passing on a teaching accurately · PDF pp. 105–106 · A careful messenger preserves the lesson for someone who could not be there.
+
+[Answers and explanations](../quiz/exemplar_message_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. Why did the listeners pause after the first question?
+2. Which three familiar things formed the comparison in this report?
+3. What reason did the Prophet ﷺ give for telling someone who was absent?
+4. Which note best preserves the point for Adam’s friend?
+
+### 1072. [A Verse the Community Knew](https://ai4betterair.github.io/nur-quiz/story.html?id=exemplar_steady)
+
+Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 7 · Lesson 4 · Abū Bakr steadies the community · PDF pp. 107–110 · Grief and continued devotion to Allah can exist together. An example can still guide us after a loss.
+
+[Answers and explanations](../quiz/exemplar_steady_quiz.json) · [Source map](exemplar-plan.md#reading-plan)
+
+1. What shows that Abū Bakr himself felt the loss before speaking publicly?
+2. What did Abū Bakr remind the listeners about Allah?
+3. Why was the mention of earlier messengers in 3:144 important at that moment?
+4. Which response best puts the closing lesson into practice?

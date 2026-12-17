@@ -231,6 +231,11 @@ const collections = [
     first: "moon_branches", parts: 4, bookends: false
   },
   {
+    id: "exemplar", title: "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion", page: "exemplar.html",
+    source: "850632627-Seerah-Book.pdf",
+    first: "exemplar_valley", parts: 7, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

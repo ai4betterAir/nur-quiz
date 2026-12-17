@@ -1,0 +1,86 @@
+{
+  "id": "exemplar_market",
+  "title": "An Offer and a Different Request",
+  "subtitle": "Brotherhood in Madinah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "exemplar_market",
+  "status": "draft",
+  "editorialNote": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 4 · Lesson 2 · Brotherhood in Madinah · PDF pp. 62–63. Classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "What might a newcomer need on the first day in a city? When the Prophet ﷺ joined Saʿd ibn al-Rabīʿ and ʿAbd al-Raḥmān ibn ʿAwf in brotherhood, the two men had different ideas about how to help.",
+  "sections": [
+    {
+      "heading": "A generous offer",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Lesson 2 · Brotherhood in Madinah · PDF pp. 62–63",
+      "paragraphs": [
+        "Saʿd belonged to the Anṣār, the helpers of Madinah. He offered to share half his wealth. ʿAbd al-Raḥmān, who had migrated, asked instead where people went to trade. Saʿd told him about the market of Qaynuqāʿ."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The next morning",
+      "certainty": "editorial",
+      "label": "Chapter 4 · Lesson 2 · Brotherhood in Madinah · PDF pp. 62–63",
+      "paragraphs": [
+        "ʿAbd al-Raḥmān went there the next day. He came back with butter and dried yoghurt and continued going regularly. Saʿd had listened closely enough to give exactly the information his new brother wanted."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What might you ask before choosing how to help a new pupil?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Generosity includes listening when someone asks for a different kind of help."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2048",
+      "usage": "Report used for brotherhood in madinah.",
+      "url": "https://sunnah.com/bukhari:2048"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion",
+      "file": "Islamic_books2/850632627-Seerah-Book.pdf",
+      "locator": "Chapter 4 · Lesson 2 · Brotherhood in Madinah · PDF pp. 62–63",
+      "usage": "Mohammed Yunus, third edition (November 2024). Chapter theme and setting."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Offered to share",
+        "Saʿd"
+      ],
+      [
+        "Asked about trade",
+        "ʿAbd al-Raḥmān"
+      ],
+      [
+        "Market named",
+        "Qaynuqāʿ"
+      ]
+    ]
+  }
+}

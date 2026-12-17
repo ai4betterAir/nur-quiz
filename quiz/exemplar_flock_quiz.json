@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Why did the companions ask a follow-up question about tending sheep?",
+    "options": [
+      "They wanted to buy his animals.",
+      "They needed directions to a market.",
+      "They wanted to know if the Prophet ﷺ had done it too.",
+      "They were counting a new flock."
+    ],
+    "answer": "They wanted to know if the Prophet ﷺ had done it too.",
+    "explanation": "He had spoken about the work of prophets and they asked about his own experience.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_flock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What do the qīrāṭs tell us about this work?",
+    "options": [
+      "He owned the whole flock.",
+      "He travelled for twelve days.",
+      "He received payment.",
+      "The sheep came in pairs."
+    ],
+    "answer": "He received payment.",
+    "explanation": "The qīrāṭs refer to what he received for his work.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_flock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which number comes from the practice problem alone?",
+    "options": [
+      "Twelve sheep at the start",
+      "Three trips to the gate",
+      "Four shepherds in Makkah",
+      "Two animals missing"
+    ],
+    "answer": "Twelve sheep at the start",
+    "explanation": "Twelve is the starting count in the imagined exercise. The hadith gives no flock size.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_flock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why would simply reporting twelve at the gate be wrong in the exercise?",
+    "options": [
+      "The count of eleven needs checking before claiming all are back.",
+      "The payment tells us the flock size.",
+      "A shepherd should count only in the morning.",
+      "The largest number is always wrong."
+    ],
+    "answer": "The count of eleven needs checking before claiming all are back.",
+    "explanation": "Someone else has trusted the shepherd with the animals. A mismatch needs attention.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_flock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

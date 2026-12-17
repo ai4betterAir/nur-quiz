@@ -1,0 +1,97 @@
+{
+  "id": "exemplar_flock",
+  "title": "Looking After Someone Else’s Sheep",
+  "subtitle": "Humility in everyday work",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "exemplar_flock",
+  "status": "draft",
+  "editorialNote": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 1 · Lesson 4 · Humility in everyday work · PDF p. 24. Classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "When the Prophet ﷺ spoke about prophets tending sheep, his companions wanted to know whether he too had done this work. He answered with a memory of Makkah.",
+  "sections": [
+    {
+      "heading": "A job worth remembering",
+      "certainty": "editorial",
+      "label": "Chapter 1 · Lesson 4 · Humility in everyday work · PDF p. 24",
+      "paragraphs": [
+        "He had tended sheep for the people of Makkah for payment. The report even mentions the small units of payment, called qīrāṭs. He spoke plainly about an ordinary job he had once done."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Try the shepherd’s problem",
+      "certainty": "editorial",
+      "label": "Chapter 1 · Lesson 4 · Humility in everyday work · PDF p. 24",
+      "paragraphs": [
+        "Imagine taking twelve sheep out and counting eleven at the gate on the way home. A careful shepherd would secure the flock, check the count and seek help to find the missing animal. The twelve sheep are an example to think through. The report gives no flock size."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What everyday job at school depends on someone being careful even when nobody is watching?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Humility includes speaking respectfully about simple work and doing it with care."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2262",
+      "usage": "Report used for humility in everyday work.",
+      "url": "https://sunnah.com/bukhari:2262"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:21",
+      "usage": "Qur’anic teaching on humility in everyday work.",
+      "url": "https://quran.com/33/21"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion",
+      "file": "Islamic_books2/850632627-Seerah-Book.pdf",
+      "locator": "Chapter 1 · Lesson 4 · Humility in everyday work · PDF p. 24",
+      "usage": "Mohammed Yunus, third edition (November 2024). Chapter theme and setting."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Animals in the report",
+        "Sheep"
+      ],
+      [
+        "People who hired him",
+        "People of Makkah"
+      ],
+      [
+        "Payment described",
+        "Qīrāṭs"
+      ]
+    ]
+  }
+}

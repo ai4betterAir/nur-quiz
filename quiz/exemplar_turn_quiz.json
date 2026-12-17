@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which detail tells us the time of the incident at Qubāʾ?",
+    "options": [
+      "They faced Jerusalem.",
+      "A messenger arrived.",
+      "They turned towards the Kaʿbah.",
+      "The congregation was praying Fajr."
+    ],
+    "answer": "The congregation was praying Fajr.",
+    "explanation": "Fajr is the dawn prayer. The other details concern the direction or the news.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_turn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What changed for the worshippers who had already begun praying?",
+    "options": [
+      "The town they were in",
+      "The name of the prayer",
+      "The hour of sunrise",
+      "The direction they faced"
+    ],
+    "answer": "The direction they faced",
+    "explanation": "They turned from their earlier direction towards the Kaʿbah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_turn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which source describes a person arriving while the congregation was praying?",
+    "options": [
+      "Bukhārī 403",
+      "The wording of Qur’an 2:144 alone",
+      "A list of prayer times",
+      "A diagram of the Kaʿbah"
+    ],
+    "answer": "Bukhārī 403",
+    "explanation": "Ibn ʿUmar’s report supplies the scene at Qubāʾ and the arrival of the news.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_turn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A pupil labels a clock “qiblah”. What would make a better symbol?",
+    "options": [
+      "A count of the people praying",
+      "An arrow pointing towards the Kaʿbah",
+      "A clock showing dawn",
+      "A calendar showing Friday"
+    ],
+    "answer": "An arrow pointing towards the Kaʿbah",
+    "explanation": "Qiblah answers which way to face. A clock answers when.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_turn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

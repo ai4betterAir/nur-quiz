@@ -1,0 +1,86 @@
+{
+  "id": "exemplar_message",
+  "title": "For Someone Who Was Away",
+  "subtitle": "Passing on a teaching accurately",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "exemplar_message",
+  "status": "draft",
+  "editorialNote": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 7 · Lesson 3 · Passing on a teaching accurately · PDF pp. 105–106. Classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "The Prophet ﷺ asked his listeners what day it was. They paused. They wondered whether he might give the day a different name. When he asked about the month, they waited again.",
+  "sections": [
+    {
+      "heading": "Begin with the familiar",
+      "certainty": "editorial",
+      "label": "Chapter 7 · Lesson 3 · Passing on a teaching accurately · PDF pp. 105–106",
+      "paragraphs": [
+        "The day was the Day of Sacrifice and the month was Dhul-Ḥijjah. The Prophet ﷺ drew on the sacredness of that day, month and city to explain how seriously people should protect one another’s lives, property and honour."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Think about the next listener",
+      "certainty": "editorial",
+      "label": "Chapter 7 · Lesson 3 · Passing on a teaching accurately · PDF pp. 105–106",
+      "paragraphs": [
+        "He asked those present to pass the message to those absent. Someone hearing it later might understand it even better. Adam prepares a note for an absent friend. He includes the comparison and the duty it teaches, then checks the wording before sending it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could Adam check that his own example is clearly separate from the teaching he is passing on?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A careful messenger preserves the lesson for someone who could not be there."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "67",
+      "usage": "Report used for passing on a teaching accurately.",
+      "url": "https://sunnah.com/bukhari:67"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion",
+      "file": "Islamic_books2/850632627-Seerah-Book.pdf",
+      "locator": "Chapter 7 · Lesson 3 · Passing on a teaching accurately · PDF pp. 105–106",
+      "usage": "Mohammed Yunus, third edition (November 2024). Chapter theme and setting."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Day named",
+        "Day of Sacrifice"
+      ],
+      [
+        "Month named",
+        "Dhul-Ḥijjah"
+      ],
+      [
+        "Next audience",
+        "Those absent"
+      ]
+    ]
+  }
+}

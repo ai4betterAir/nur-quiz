@@ -1,0 +1,86 @@
+{
+  "id": "exemplar_greeting",
+  "title": "A Greeting on the Way In",
+  "subtitle": "Remembering Khadījah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "exemplar_greeting",
+  "status": "draft",
+  "editorialNote": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 3 · Lesson 2 · Remembering Khadījah · PDF p. 47. Classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "The book pauses to remember Khadījah’s companionship. An earlier moment in her life helps us understand why she is remembered with such love. She was coming towards the Prophet ﷺ carrying a dish.",
+  "sections": [
+    {
+      "heading": "Two messages",
+      "certainty": "editorial",
+      "label": "Chapter 3 · Lesson 2 · Remembering Khadījah · PDF p. 47",
+      "paragraphs": [
+        "Jibrīl told the Prophet ﷺ that Khadījah was approaching. He asked him to convey a greeting of peace to her from Allah and from Jibrīl himself. There was also good news of a home in Paradise."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Listen for what is missing",
+      "certainty": "editorial",
+      "label": "Chapter 3 · Lesson 2 · Remembering Khadījah · PDF p. 47",
+      "paragraphs": [
+        "The report describes that home by mentioning two things she would be free from, noise and tiredness. A reader drawing the scene leaves the dish unlabelled. The account gives more than one possibility for what it held."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why might quiet and rest be especially welcome to someone who has cared for others for years?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Remember the greeting and the promise without guessing details the report leaves open."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3820",
+      "usage": "Report used for remembering khadījah.",
+      "url": "https://sunnah.com/bukhari:3820"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion",
+      "file": "Islamic_books2/850632627-Seerah-Book.pdf",
+      "locator": "Chapter 3 · Lesson 2 · Remembering Khadījah · PDF p. 47",
+      "usage": "Mohammed Yunus, third edition (November 2024). Chapter theme and setting."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Coming with a dish",
+        "Khadījah"
+      ],
+      [
+        "Brought the news",
+        "Jibrīl"
+      ],
+      [
+        "Promised home",
+        "Paradise"
+      ]
+    ]
+  }
+}

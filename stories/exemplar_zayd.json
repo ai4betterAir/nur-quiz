@@ -1,0 +1,97 @@
+{
+  "id": "exemplar_zayd",
+  "title": "A Name That Tells the Truth",
+  "subtitle": "Care and family identity",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "exemplar_zayd",
+  "status": "draft",
+  "editorialNote": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 2 · Lesson 1 · Care and family identity · PDF pp. 29–30. Classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "A reader finds two different names for Zayd in accounts of the Prophet’s household. To understand why, it helps to ask which name people used first and what guidance came later.",
+  "sections": [
+    {
+      "heading": "Listen to Ibn ʿUmar",
+      "certainty": "editorial",
+      "label": "Chapter 2 · Lesson 1 · Care and family identity · PDF pp. 29–30",
+      "paragraphs": [
+        "Ibn ʿUmar remembered that people used to call Zayd the son of Muḥammad. Zayd was deeply loved in the Prophet’s household. His birth father was Ḥārithah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Keep the family link",
+      "certainty": "editorial",
+      "label": "Chapter 2 · Lesson 1 · Care and family identity · PDF pp. 29–30",
+      "paragraphs": [
+        "Qur’an 33:5 directs people to use the names of known fathers. This explains the name Zayd ibn Ḥārithah. The verse also makes room for people whose fathers are unknown and distinguishes a mistake from something done on purpose. No one needs to invent a name to belong."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How can you correct a name kindly and keep someone’s family history private?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A family can offer love and care while respecting a child’s identity."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:5",
+      "usage": "Qur’anic teaching on care and family identity.",
+      "url": "https://quran.com/33/5"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4782",
+      "usage": "Report used for care and family identity.",
+      "url": "https://sunnah.com/bukhari:4782"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Muhammad ﷺ · An Exemplar of Love, Humility and Compassion",
+      "file": "Islamic_books2/850632627-Seerah-Book.pdf",
+      "locator": "Chapter 2 · Lesson 1 · Care and family identity · PDF pp. 29–30",
+      "usage": "Mohammed Yunus, third edition (November 2024). Chapter theme and setting."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Person being named",
+        "Zayd"
+      ],
+      [
+        "Birth father",
+        "Ḥārithah"
+      ],
+      [
+        "Recalled earlier use",
+        "Ibn ʿUmar"
+      ]
+    ]
+  }
+}
