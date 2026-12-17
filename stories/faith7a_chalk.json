@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_chalk",
+  "title": "The Correction in Blue Chalk",
+  "subtitle": "Gentleness and clear feedback",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7a_chalk",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · B3 · lesson 3 · Gentleness and clear feedback · PDF pp. 270–291. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "At a public rehearsal Nawal reads an old date from a poster. A teammate laughs and calls across the hall that everyone else knows the right date. Nawal walks away. The poster still says Friday.",
+  "sections": [
+    {
+      "heading": "A quieter approach",
+      "certainty": "editorial",
+      "label": "B3 · lesson 3 · Gentleness and clear feedback · PDF pp. 270–291",
+      "paragraphs": [
+        "Dina finds the booking confirmation. She shows Nawal that the hall is reserved for Saturday and asks her to help fix both copies. Nawal picks up the blue chalk. She remembers a third copy at the side entrance."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What gentleness changed",
+      "certainty": "editorial",
+      "label": "B3 · lesson 3 · Gentleness and clear feedback · PDF pp. 270–291",
+      "paragraphs": [
+        "The class reads a hadith about the beauty gentleness brings to a matter. They also consider how harshness can drive people away. The new date is just as definite when spoken kindly, and someone who felt welcome enough to speak has spotted another error."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Rewrite a sharp correction so that it stays precise and preserves the listener’s dignity."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Gentleness can make an accurate correction easier to hear and act on."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2594a",
+      "usage": "Related passage for the lesson on Gentleness and clear feedback.",
+      "url": "https://sunnah.com/muslim:2594a"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:159",
+      "usage": "Related passage for the lesson on Gentleness and clear feedback.",
+      "url": "https://quran.com/3/159"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "B3 · lesson 3 · Gentleness and clear feedback · PDF pp. 270–291",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

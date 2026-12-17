@@ -1,0 +1,80 @@
+[
+  {
+    "question": "What evidence settled the rehearsal date?",
+    "options": [
+      "The oldest poster",
+      "A vote in the hall",
+      "The hall booking confirmation",
+      "A teammate’s laugh"
+    ],
+    "answer": "The hall booking confirmation",
+    "explanation": "The booking confirmed Saturday.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_chalk",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which copy might the group have missed without Nawal?",
+    "options": [
+      "The copy in Dina’s hand",
+      "The poster by the side entrance",
+      "The booking confirmation",
+      "The first poster in the hall"
+    ],
+    "answer": "The poster by the side entrance",
+    "explanation": "Nawal remembered a third poster after she rejoined the task.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_chalk",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What remained unchanged when Dina used a gentler approach?",
+    "options": [
+      "The correct date was still Saturday",
+      "No one checked the evidence",
+      "Nawal still refused to help",
+      "The room was still booked for Friday"
+    ],
+    "answer": "The correct date was still Saturday",
+    "explanation": "Gentleness changed the conversation while the underlying fact remained the same.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_chalk",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which correction best follows Dina’s example?",
+    "options": [
+      "Leave Friday there so nobody feels awkward",
+      "Everyone knows you always get dates wrong",
+      "Let us announce a date without checking",
+      "The booking says Saturday. Can we check the other copies together?"
+    ],
+    "answer": "The booking says Saturday. Can we check the other copies together?",
+    "explanation": "This response combines evidence, a clear correction and an invitation to help.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_chalk",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

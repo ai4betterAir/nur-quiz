@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_steady",
+  "title": "The Prayer After Finding the Way",
+  "subtitle": "Revision of supplications",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith7a_steady",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · D1 · revision · Revision of supplications · PDF pp. 460–478. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Lina makes audio revision cards for a friend. On one card she records, “What would someone ask for after receiving guidance?” Her first answer is “Nothing more.” Then she checks the model prayers in Book 7a.",
+  "sections": [
+    {
+      "heading": "A second request",
+      "certainty": "editorial",
+      "label": "D1 · revision · Revision of supplications · PDF pp. 460–478",
+      "paragraphs": [
+        "In Qur’an 3:8 the speakers ask Allah to keep their hearts from turning away after guidance and to grant mercy. Lina imagines finding a path in the hills. Knowing which path to take and staying on it are different challenges."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A wider horizon",
+      "certainty": "editorial",
+      "label": "D1 · revision · Revision of supplications · PDF pp. 460–478",
+      "paragraphs": [
+        "A second prayer in 2:201 asks for good in this world and the Hereafter and protection from the Fire. Lina records a new question asking listeners to identify each prayer by its meaning. Both are short, but they ask for different things."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make a clue that would help someone distinguish the two prayers without giving the verse number."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Reading a supplication for meaning can reveal what someone still needs after receiving a blessing."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:8",
+      "usage": "Related passage for the lesson on Revision of supplications.",
+      "url": "https://quran.com/3/8"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:201",
+      "usage": "Related passage for the lesson on Revision of supplications.",
+      "url": "https://quran.com/2/201"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "D1 · revision · Revision of supplications · PDF pp. 460–478",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

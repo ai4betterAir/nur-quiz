@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_mirror",
+  "title": "A Mirror Behind the Trophy",
+  "subtitle": "Taṣawwuf and self-purification",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith7a_mirror",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · A9 · lesson 4 · Taṣawwuf and self-purification · PDF pp. 166–215. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Maryam wins the school recitation prize. At the next rehearsal she corrects a beginner three times before he reaches the end of a line. He closes his book. That evening she notices her reflection behind the trophy.",
+  "sections": [
+    {
+      "heading": "A different practice goal",
+      "certainty": "editorial",
+      "label": "A9 · lesson 4 · Taṣawwuf and self-purification · PDF pp. 166–215",
+      "paragraphs": [
+        "Her textbook describes tazkiyah, purification of the soul, as central to its account of taṣawwuf. Maryam reads how the Qur’an connects success with purifying the soul. She wonders whether winning has made her impatient with people who are learning."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Listening to the last word",
+      "certainty": "editorial",
+      "label": "A9 · lesson 4 · Taṣawwuf and self-purification · PDF pp. 166–215",
+      "paragraphs": [
+        "At the next rehearsal she asks whether her partner wants feedback after each line or at the end. He chooses the end. Maryam still catches a difficult sound, but this time her partner asks to practise again."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could a skilled person notice whether their skill is making them impatient?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The book connects spiritual development with the character a person brings to everyday actions."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "91:9",
+      "usage": "Purifying the soul. Book 7a supplies the discussion of taṣawwuf.",
+      "url": "https://quran.com/91/9"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "91:10",
+      "usage": "Purifying the soul. Book 7a supplies the discussion of taṣawwuf.",
+      "url": "https://quran.com/91/10"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "A9 · lesson 4 · Taṣawwuf and self-purification · PDF pp. 166–215",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

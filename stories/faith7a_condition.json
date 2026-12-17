@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_condition",
+  "title": "The Heading Above the Fraction",
+  "subtitle": "Inheritance and conditions",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith7a_condition",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · D5 · supplement · Inheritance and conditions · PDF pp. 510–529. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A photocopy of the inheritance supplement has lost its column headings. One row has two fractions beside the same family relationship. Lina circles one quarter. Her partner circles one eighth. Both insist they read the table correctly.",
+  "sections": [
+    {
+      "heading": "The part that was cut off",
+      "certainty": "editorial",
+      "label": "D5 · supplement · Inheritance and conditions · PDF pp. 510–529",
+      "paragraphs": [
+        "They look at the full example. It concerns a wife inheriting from her deceased husband. In the simplified cases shown, the presence of children changes the stated share from a quarter to an eighth. The two fractions answer different questions."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Restoring the labels",
+      "certainty": "editorial",
+      "label": "D5 · supplement · Inheritance and conditions · PDF pp. 510–529",
+      "paragraphs": [
+        "Lina writes the condition above each column. The class also reads 4:7, which recognises inheritance shares for both men and women. They keep their work to the examples on the page. An actual inheritance case requires a complete account of the circumstances and qualified advice."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What information should remain visible when someone copies a table of conditional rules?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A fraction from a table has meaning only together with the relationship and conditions that define it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:7",
+      "usage": "Scriptural context for the table. The two examples use conditions from the textbook.",
+      "url": "https://quran.com/4/7"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:12",
+      "usage": "Scriptural context for the table. The two examples use conditions from the textbook.",
+      "url": "https://quran.com/4/12"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "D5 · supplement · Inheritance and conditions · PDF pp. 510–529",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

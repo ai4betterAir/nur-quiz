@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_calendar",
+  "title": "A Calendar Without a Countdown",
+  "subtitle": "Understanding ʿiddah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith7a_calendar",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · C5 · lesson 5 · Understanding ʿiddah · PDF pp. 434–441. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A glossary project asks pupils to illustrate ʿiddah, a waiting period discussed in Islamic family law. Rima draws one calendar with a fixed number of squares. Then she spots two different headings in her reading.",
+  "sections": [
+    {
+      "heading": "Read the headings first",
+      "certainty": "editorial",
+      "label": "C5 · lesson 5 · Understanding ʿiddah · PDF pp. 434–441",
+      "paragraphs": [
+        "One passage concerns counting a waiting period in the context of divorce. Another addresses women whose husbands have died. The shared term does not mean a single countdown applies to every circumstance."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A more careful caption",
+      "certainty": "editorial",
+      "label": "C5 · lesson 5 · Understanding ʿiddah · PDF pp. 434–441",
+      "paragraphs": [
+        "Rima keeps the calendar symbol and removes the number. Underneath she writes, “First identify the situation described by the source.” For questions about a real case, the class would need qualified guidance and more information than a glossary provides."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How can a useful definition become misleading when a condition is left out?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A waiting period must be understood in the circumstances described by the relevant text."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "65:1",
+      "usage": "Related passage for the lesson on Understanding ʿiddah.",
+      "url": "https://quran.com/65/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:234",
+      "usage": "Related passage for the lesson on Understanding ʿiddah.",
+      "url": "https://quran.com/2/234"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "C5 · lesson 5 · Understanding ʿiddah · PDF pp. 434–441",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

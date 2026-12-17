@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_search",
+  "title": "The Search Party Goes Back",
+  "subtitle": "Hope and practical effort",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith7a_search",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · B2 · lesson 2 · Hope and practical effort · PDF pp. 242–269. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A week after losing a notebook on the bus, Zaki has given up. He has already checked under the seats. During a reading of Sūrah Yūsuf, one instruction catches his attention. Yaʿqūb tells his sons to go and look for Yūsuf and his brother.",
+  "sections": [
+    {
+      "heading": "Two lines side by side",
+      "certainty": "editorial",
+      "label": "B2 · lesson 2 · Hope and practical effort · PDF pp. 242–269",
+      "paragraphs": [
+        "In the preceding verse Yaʿqūb brings his sorrow to Allah. In the next he sends his sons out to search and tells them not to despair of Allah’s relief. Zaki had imagined that feeling sad meant hope had already gone."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "One place left to try",
+      "certainty": "editorial",
+      "label": "B2 · lesson 2 · Hope and practical effort · PDF pp. 242–269",
+      "paragraphs": [
+        "Zaki asks the depot about lost property. There is no notebook yet, so he leaves a description and starts rebuilding his notes with a friend. The story has changed what he does next without promising him the result he wants."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What is the difference between hope and a guarantee?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Yaʿqūb’s example brings together honest sorrow, hope in Allah and purposeful action."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:86",
+      "usage": "Related passage for the lesson on Hope and practical effort.",
+      "url": "https://quran.com/12/86"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:87",
+      "usage": "Related passage for the lesson on Hope and practical effort.",
+      "url": "https://quran.com/12/87"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "B2 · lesson 2 · Hope and practical effort · PDF pp. 242–269",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

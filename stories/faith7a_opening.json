@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_opening",
+  "title": "Ten Verses and a Footnote",
+  "subtitle": "The trial of the Dajjāl",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith7a_opening",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · A3 · lesson 1A · The trial of the Dajjāl · PDF pp. 22–49. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A book club prepares a reading card on the Dajjāl, a deceiver whose trial is described in hadith. Maya finds a note that says “learn ten” but gives no chapter or starting point. Another pupil suggests adding a dramatic drawing from an online poster.",
+  "sections": [
+    {
+      "heading": "Checking one report",
+      "certainty": "editorial",
+      "label": "A3 · lesson 1A · The trial of the Dajjāl · PDF pp. 22–49",
+      "paragraphs": [
+        "Maya looks up Ṣaḥīḥ Muslim 809a. This particular report links protection from the Dajjāl with memorising the first ten verses of Sūrat al-Kahf. She writes the chapter, verse range and report number on the card."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Where to begin",
+      "certainty": "editorial",
+      "label": "A3 · lesson 1A · The trial of the Dajjāl · PDF pp. 22–49",
+      "paragraphs": [
+        "The group opens the chapter and reads how it begins with praise of Allah for sending down the Book. They leave out the poster. No one can trace its picture to the report they studied."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What would a reader need to find the same ten verses and the report for themselves?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Identify exactly which report supports a statement and keep illustrations separate from its words."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "809a",
+      "usage": "Related passage for the lesson on The trial of the Dajjāl.",
+      "url": "https://sunnah.com/muslim:809a"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:1",
+      "usage": "Related passage for the lesson on The trial of the Dajjāl.",
+      "url": "https://quran.com/18/1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "A3 · lesson 1A · The trial of the Dajjāl · PDF pp. 22–49",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

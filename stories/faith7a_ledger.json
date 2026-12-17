@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_ledger",
+  "title": "The Eight Missing Counters",
+  "subtitle": "Inheritance arithmetic and a balance check",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith7a_ledger",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · D6 · supplement · Inheritance arithmetic and a balance check · PDF pp. 530–533. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "The teacher gives each team 104 counters for a fictional estate. The exercise specifies four counters for funeral expenses and four for a debt, with no bequest. The only heirs in the example are a wife, one son and one daughter. Sami starts by dividing 104 by eight.",
+  "sections": [
+    {
+      "heading": "Which total belongs in the calculation?",
+      "certainty": "editorial",
+      "label": "D6 · supplement · Inheritance arithmetic and a balance check · PDF pp. 530–533",
+      "paragraphs": [
+        "His partner moves the eight counters for the stated costs and debt into a separate tray. That leaves 96. Following the book’s worked pattern, the wife’s eighth is 12. Subtracting 12 leaves 84 for the children in this example."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Three equal parts",
+      "certainty": "editorial",
+      "label": "D6 · supplement · Inheritance arithmetic and a balance check · PDF pp. 530–533",
+      "paragraphs": [
+        "The exercise divides 84 in the ratio 2 to 1. Each part is 28. The son receives 56 and the daughter 28. The team checks that 12 plus 56 plus 28 makes 96. Adding back the eight set aside accounts for all 104. The exercise uses invented figures. A real case needs qualified guidance."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What error would a final balance check catch if someone used 104 for every calculation?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Choose the right starting amount, apply each fraction to its proper base and reconcile the full total."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:11",
+      "usage": "Inheritance shares in the particular family example. The classroom amounts are invented.",
+      "url": "https://quran.com/4/11"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:12",
+      "usage": "Inheritance shares in the particular family example. The classroom amounts are invented.",
+      "url": "https://quran.com/4/12"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "D6 · supplement · Inheritance arithmetic and a balance check · PDF pp. 530–533",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

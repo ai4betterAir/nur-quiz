@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_questions",
+  "title": "Two Questions About One Sky",
+  "subtitle": "Kalām and theological reasoning",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith7a_questions",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · A8 · lesson 3 · Kalām and theological reasoning · PDF pp. 128–165. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "The science club studies why the length of daylight changes. Across the corridor, the Islamic Studies class discusses what the alternation of night and day invites people to reflect on. Sami thinks the two teachers have set the same essay.",
+  "sections": [
+    {
+      "heading": "A question of meaning",
+      "certainty": "editorial",
+      "label": "A8 · lesson 3 · Kalām and theological reasoning · PDF pp. 128–165",
+      "paragraphs": [
+        "The first essay asks about a physical process. The second asks how observing the heavens and the earth can lead to reflection on their Creator. In 3:190–191, remembrance and reflection belong together. Sami keeps his diagram and changes the second essay’s opening question."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A name for the discussion",
+      "certainty": "editorial",
+      "label": "A8 · lesson 3 · Kalām and theological reasoning · PDF pp. 128–165",
+      "paragraphs": [
+        "The textbook introduces kalām, reasoned discussion of beliefs. It focuses on the Ashʿarī and Māturīdī traditions. They are two traditions discussed by the author. The verses invite reflection without naming those later schools."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Write a question about a natural process and a different question about its meaning."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The subject of a question helps distinguish theological reflection from a scientific description."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:190",
+      "usage": "Reflection on creation. The names of the theological traditions are from Book 7a.",
+      "url": "https://quran.com/3/190"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:191",
+      "usage": "Reflection on creation. The names of the theological traditions are from Book 7a.",
+      "url": "https://quran.com/3/191"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "A8 · lesson 3 · Kalām and theological reasoning · PDF pp. 128–165",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_knock",
+  "title": "The Door With a Loose Latch",
+  "subtitle": "Bulūgh, responsibility and privacy",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith7a_knock",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · C1 · lesson 1 · Bulūgh, responsibility and privacy · PDF pp. 343–355. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A drama group is making a short scene about privacy at home. The bedroom door on stage swings open whenever someone crosses the floor. Sami writes a line for his character. “If the door is open, I can go in.”",
+  "sections": [
+    {
+      "heading": "A different cue",
+      "certainty": "editorial",
+      "label": "C1 · lesson 1 · Bulūgh, responsibility and privacy · PDF pp. 343–355",
+      "paragraphs": [
+        "The group reads two verses from Sūrat al-Nūr. The first identifies particular times of privacy for younger children in the household. The next tells those who have reached puberty to ask permission as older people do. Their book uses bulūgh for reaching puberty, a stage associated with religious responsibility."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Waiting for an answer",
+      "certainty": "editorial",
+      "label": "C1 · lesson 1 · Bulūgh, responsibility and privacy · PDF pp. 343–355",
+      "paragraphs": [
+        "Sami changes the stage direction. His character knocks, asks to come in and waits. The group performs the scene with fictional characters. No one needs to tell the class anything about their own development."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What stage direction would make it clear that knocking and receiving permission are separate actions?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The verses link growing responsibility with respecting privacy and seeking permission."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "24:58",
+      "usage": "Household privacy and seeking permission. The scenario is fictional.",
+      "url": "https://quran.com/24/58"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "24:59",
+      "usage": "Household privacy and seeking permission. The scenario is fictional.",
+      "url": "https://quran.com/24/59"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "C1 · lesson 1 · Bulūgh, responsibility and privacy · PDF pp. 343–355",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

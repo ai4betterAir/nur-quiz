@@ -1,0 +1,80 @@
+[
+  {
+    "question": "Which expense did Amira place beside the basket?",
+    "options": [
+      "A trophy",
+      "A camera",
+      "The rent",
+      "A concert ticket"
+    ],
+    "answer": "The rent",
+    "explanation": "The receipt represented the need for accommodation.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_basket",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What is the meaning of nafaqah in this lesson?",
+    "options": [
+      "A waiting period",
+      "A family name",
+      "A wedding invitation",
+      "Maintenance and material support"
+    ],
+    "answer": "Maintenance and material support",
+    "explanation": "The chapter includes food, clothing and accommodation under maintenance.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_basket",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why might identical shopping lists produce an incomplete comparison?",
+    "options": [
+      "Housing, travel and resources can differ",
+      "Every family pays the same rent",
+      "A shopping basket includes every possible need",
+      "The paper size changes the household’s income"
+    ],
+    "answer": "Housing, travel and resources can differ",
+    "explanation": "The two fictional budgets contain differences outside groceries.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_basket",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which classroom conclusion best fits the principle in 65:7?",
+    "options": [
+      "Consider available means when discussing spending",
+      "Use the largest total as the only fair amount",
+      "Set a universal payment from one example",
+      "Assume a costly gift covers everyday needs"
+    ],
+    "answer": "Consider available means when discussing spending",
+    "explanation": "The verse relates spending to what a person has available.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_basket",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

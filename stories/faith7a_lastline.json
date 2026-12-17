@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_lastline",
+  "title": "The Final Line of the Letter",
+  "subtitle": "Ṭalāq and honourable conduct",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith7a_lastline",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · C4 · lesson 4 · Ṭalāq and honourable conduct · PDF pp. 406–433. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A literature class is editing a fictional letter between adults ending a marriage. Most of the letter arranges the return of books and clothes. Its last line threatens to keep a treasured album until the other person agrees to an unrelated demand.",
+  "sections": [
+    {
+      "heading": "A test for each sentence",
+      "certainty": "editorial",
+      "label": "C4 · lesson 4 · Ṭalāq and honourable conduct · PDF pp. 406–433",
+      "paragraphs": [
+        "The teacher introduces ṭalāq, a term used in the chapter on divorce. The class reads the Qur’anic call to part honourably and its warning against using a relationship to cause harm. Zayn marks the point where organising a return becomes an attempt to exert pressure."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different last line",
+      "certainty": "editorial",
+      "label": "C4 · lesson 4 · Ṭalāq and honourable conduct · PDF pp. 406–433",
+      "paragraphs": [
+        "His new sentence offers two convenient times for collecting the box. The exercise is about dignity during a difficult change. Nobody in the class is being asked to decide the status of anyone’s marriage."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Compare a practical request with a threat. What difference would the reader feel?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The duty to avoid harm and act honourably matters even when a relationship ends."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:231",
+      "usage": "Related passage for the lesson on Ṭalāq and honourable conduct.",
+      "url": "https://quran.com/2/231"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:229",
+      "usage": "Related passage for the lesson on Ṭalāq and honourable conduct.",
+      "url": "https://quran.com/2/229"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "C4 · lesson 4 · Ṭalāq and honourable conduct · PDF pp. 406–433",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

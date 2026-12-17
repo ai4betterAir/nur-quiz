@@ -1,0 +1,80 @@
+[
+  {
+    "question": "What had disappeared from the photocopy?",
+    "options": [
+      "The lesson title",
+      "Every family relationship",
+      "The column headings",
+      "All the fractions"
+    ],
+    "answer": "The column headings",
+    "explanation": "The missing headings contained the conditions needed to read the row.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_condition",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Whose share was the class comparing in the two examples?",
+    "options": [
+      "A wife’s share in her late husband’s estate",
+      "A father’s share in his son’s estate",
+      "A brother’s share in his sister’s estate",
+      "A daughter’s share in her mother’s estate"
+    ],
+    "answer": "A wife’s share in her late husband’s estate",
+    "explanation": "The simplified row describes a surviving wife in two situations.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_condition",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which fact changes the fraction in the pair studied from 4:12?",
+    "options": [
+      "Whether the deceased husband left children",
+      "Whether the amount is written in coins",
+      "Whether the copied table uses colour",
+      "Whether the class agrees on a fraction"
+    ],
+    "answer": "Whether the deceased husband left children",
+    "explanation": "The two examples differ in the presence of children.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_condition",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why could both pupils point to a printed fraction yet still lack an answer?",
+    "options": [
+      "The first reader always gets to choose",
+      "Only the larger fraction could be printed correctly",
+      "The condition deciding which fraction applied was missing",
+      "A fraction is always a fixed number of coins"
+    ],
+    "answer": "The condition deciding which fraction applied was missing",
+    "explanation": "A conditional rule cannot be applied from an isolated number.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_condition",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

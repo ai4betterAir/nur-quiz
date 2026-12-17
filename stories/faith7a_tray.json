@@ -1,0 +1,89 @@
+{
+  "id": "faith7a_tray",
+  "title": "The Tray That Came Back Full",
+  "subtitle": "Hospitality and the guest’s choice",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith7a_tray",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · B4 · lesson 4 · Hospitality and the guest’s choice · PDF pp. 292–319. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A guest at the community centre returns a full tray. Yusuf worries that the meal looks too simple. He starts to bring a larger portion. His aunt suggests asking a question first.",
+  "sections": [
+    {
+      "heading": "An offer at the table",
+      "certainty": "editorial",
+      "label": "B4 · lesson 4 · Hospitality and the guest’s choice · PDF pp. 292–319",
+      "paragraphs": [
+        "The visitor explains that he cannot eat one ingredient. With the visitor’s agreement, Yusuf asks the kitchen for an alternative. This time he brings the dish close and gives the guest space to choose."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Reading the invitation",
+      "certainty": "editorial",
+      "label": "B4 · lesson 4 · Hospitality and the guest’s choice · PDF pp. 292–319",
+      "paragraphs": [
+        "The group reads about Ibrāhīm’s honoured guests. He brought food near and invited them to eat. Yusuf notices the order of the actions. He can make food easy to reach and extend a warm invitation without deciding for the guest."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could a host offer a choice without requiring a guest to explain private details?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Hospitality includes making an offer thoughtfully and respecting the guest’s response."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:24",
+      "usage": "Related passage for the lesson on Hospitality and the guest’s choice.",
+      "url": "https://quran.com/51/24"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:26",
+      "usage": "Related passage for the lesson on Hospitality and the guest’s choice.",
+      "url": "https://quran.com/51/26"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:27",
+      "usage": "Related passage for the lesson on Hospitality and the guest’s choice.",
+      "url": "https://quran.com/51/27"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "B4 · lesson 4 · Hospitality and the guest’s choice · PDF pp. 292–319",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

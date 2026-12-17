@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_photo",
+  "title": "Just Outside the Photograph",
+  "subtitle": "Sincerity in a public deed",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7a_photo",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · B1 · lesson 1 · Sincerity in a public deed · PDF pp. 220–241. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A school appeal collects coats for winter. The organiser asks for a photograph of the volunteers to encourage another class to help. Iman agrees to appear. Her friend Hana steps outside the frame. Someone says Hana must be the more sincere volunteer.",
+  "sections": [
+    {
+      "heading": "What a camera records",
+      "certainty": "editorial",
+      "label": "B1 · lesson 1 · Sincerity in a public deed · PDF pp. 220–241",
+      "paragraphs": [
+        "Hana explains that she dislikes photographs. Iman hopes more coats will arrive, but she also likes being thanked. She takes a moment to renew her intention to please Allah. The girls remember the teaching that deeds are judged by intentions."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A better question",
+      "certainty": "editorial",
+      "label": "B1 · lesson 1 · Sincerity in a public deed · PDF pp. 220–241",
+      "paragraphs": [
+        "Qur’an 2:271 recognises good in open giving and commends giving privately to those in need. The girls choose a photograph of the growing row of coats and get permission before including volunteers. The families receiving the coats remain private."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could an organiser show that an appeal is working while protecting people’s dignity?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A photograph can show a deed. It cannot settle the question of sincerity."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1",
+      "usage": "Related passage for the lesson on Sincerity in a public deed.",
+      "url": "https://sunnah.com/bukhari:1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:271",
+      "usage": "Related passage for the lesson on Sincerity in a public deed.",
+      "url": "https://quran.com/2/271"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "B1 · lesson 1 · Sincerity in a public deed · PDF pp. 220–241",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

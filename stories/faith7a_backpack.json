@@ -1,0 +1,69 @@
+{
+  "id": "faith7a_backpack",
+  "title": "What Fits in a Care Plan?",
+  "subtitle": "Ḥaḍānah and everyday care",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith7a_backpack",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · C6 · lesson 6 · Ḥaḍānah and everyday care · PDF pp. 442–447. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "In a case study, a child called Noor has two homes. The adults have written a careful schedule of school pickups. A teacher asks what the schedule says about Noor’s reading glasses, her Friday club or the quiet time she needs when she feels unsettled.",
+  "sections": [
+    {
+      "heading": "More than transport",
+      "certainty": "editorial",
+      "label": "C6 · lesson 6 · Ḥaḍānah and everyday care · PDF pp. 442–447",
+      "paragraphs": [
+        "The class learns that ḥaḍānah refers to day-to-day care. The textbook distinguishes it from wilāyah, guardianship. A timetable can help with daily care, but it does not tell us who has authority to make every decision."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Adults do the organising",
+      "certainty": "editorial",
+      "label": "C6 · lesson 6 · Ḥaḍānah and everyday care · PDF pp. 442–447",
+      "paragraphs": [
+        "The class adds a glasses case, a shared school note and a check-in with a trusted adult. In a passage about infant care, Qur’an 2:233 mentions consultation and avoiding harm through a child. The group applies that principle by having adults coordinate directly."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could adults add to the plan so Noor has less to remember on a busy morning?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Daily care includes practical and emotional needs. Adults can coordinate without making a child responsible for their disagreements."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:233",
+      "usage": "Consultation and concern for the child in a passage about infant care. The distinction between care and guardianship comes from Book 7a.",
+      "url": "https://quran.com/2/233"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "C6 · lesson 6 · Ḥaḍānah and everyday care · PDF pp. 442–447",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

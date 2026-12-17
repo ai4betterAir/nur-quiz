@@ -1,0 +1,80 @@
+[
+  {
+    "question": "What did Rima remove from her calendar illustration?",
+    "options": [
+      "Every reference to time",
+      "The project title",
+      "A fixed number of squares",
+      "The term she was defining"
+    ],
+    "answer": "A fixed number of squares",
+    "explanation": "A fixed count implied that all cases were identical.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_calendar",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which two contexts did Rima compare?",
+    "options": [
+      "Study and work",
+      "Birth and naming",
+      "Travel and fasting",
+      "Divorce and widowhood"
+    ],
+    "answer": "Divorce and widowhood",
+    "explanation": "The two readings concern different circumstances in family life.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_calendar",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does 65:1 emphasise about the period it discusses?",
+    "options": [
+      "Keeping count of it",
+      "Choosing a number by vote",
+      "Applying the same number to all situations",
+      "Leaving it out of the discussion"
+    ],
+    "answer": "Keeping count of it",
+    "explanation": "The passage calls attention to counting the waiting period in its context.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_calendar",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why is Rima’s second caption more accurate?",
+    "options": [
+      "It reminds readers to check which situation the text addresses",
+      "It replaces both readings with a guess",
+      "It gives a personal ruling without details",
+      "It assumes every reader is in the same situation"
+    ],
+    "answer": "It reminds readers to check which situation the text addresses",
+    "explanation": "The key improvement is preserving the conditions that give a rule its meaning.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_calendar",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

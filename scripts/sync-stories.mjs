@@ -206,6 +206,11 @@ const collections = [
     first: "faith5_arrows", parts: 4, bookends: false
   },
   {
+    id: "faith7a", title: "My Faith Islaam · Book 7a", page: "faith7a.html",
+    source: "My-Faith-Islam-BOOK-7a.pdf",
+    first: "faith7a_hour", parts: 4, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

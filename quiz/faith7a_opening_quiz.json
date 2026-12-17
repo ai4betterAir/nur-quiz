@@ -1,0 +1,80 @@
+[
+  {
+    "question": "What was missing from the original note about ten verses?",
+    "options": [
+      "A date for the trial",
+      "The chapter and starting point",
+      "The name of the book club",
+      "The colour of the poster"
+    ],
+    "answer": "The chapter and starting point",
+    "explanation": "A number by itself did not identify which passage to learn.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_opening",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which passage does Muslim 809a specify in this reading?",
+    "options": [
+      "The first ten chapters of the Qur’an",
+      "The opening ten verses of al-Kahf",
+      "Ten verses chosen at random",
+      "The opening ten verses of Yūsuf"
+    ],
+    "answer": "The opening ten verses of al-Kahf",
+    "explanation": "This particular narration identifies the opening ten of al-Kahf.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_opening",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What can Maya check by opening al-Kahf at verse one?",
+    "options": [
+      "Who designed the poster",
+      "When the Dajjāl will appear",
+      "How the chapter begins with praise of Allah",
+      "The number assigned to the hadith"
+    ],
+    "answer": "How the chapter begins with praise of Allah",
+    "explanation": "The opening verse praises Allah for revealing the Book.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_opening",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Maya name the specific narration on her card?",
+    "options": [
+      "The number proves the drawing is accurate",
+      "Readers can verify the wording she used",
+      "It supplies a date for the event",
+      "It makes every poster equally reliable"
+    ],
+    "answer": "Readers can verify the wording she used",
+    "explanation": "A precise reference lets readers see what this report says and where its evidence ends.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_opening",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

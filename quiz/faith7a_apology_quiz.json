@@ -1,0 +1,80 @@
+[
+  {
+    "question": "What had Rayan postponed for a week?",
+    "options": [
+      "Attending a lesson",
+      "Joining a team",
+      "Sending an apology",
+      "Reading a timetable"
+    ],
+    "answer": "Sending an apology",
+    "explanation": "His apology was still an unsent draft.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_apology",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which sign is mentioned in the report Rayan reads?",
+    "options": [
+      "The sun rising from the west",
+      "The beginning of a new month",
+      "A single cloudy sunrise",
+      "An unusually early sunset"
+    ],
+    "answer": "The sun rising from the west",
+    "explanation": "Muslim 2703 specifically mentions the sun rising from the west.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_apology",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How does 39:53 help someone who thinks a mistake is too serious to face?",
+    "options": [
+      "It guarantees a friend’s immediate forgiveness",
+      "It predicts how the friend will react",
+      "It says the mistake never happened",
+      "It offers hope in Allah’s mercy"
+    ],
+    "answer": "It offers hope in Allah’s mercy",
+    "explanation": "Hope makes it possible to turn back instead of giving in to despair.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_apology",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Rayan correct the group as well as apologise privately?",
+    "options": [
+      "Everyone needed to see his private message",
+      "The group had to vote on forgiveness",
+      "The misleading impression had spread beyond his teammate",
+      "A private apology would remove the public joke automatically"
+    ],
+    "answer": "The misleading impression had spread beyond his teammate",
+    "explanation": "Different people had seen the joke, so part of the harm was public.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_apology",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

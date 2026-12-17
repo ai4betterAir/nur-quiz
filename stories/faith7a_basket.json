@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_basket",
+  "title": "The Basket and the Receipt",
+  "subtitle": "Nafaqah and everyday support",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith7a_basket",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · C3 · lesson 3 · Nafaqah and everyday support · PDF pp. 398–405. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "In a classroom budgeting exercise, two fictional households receive identical shopping lists. One has rent to pay. The other has a longer trip to school and a smaller income. Their totals look different even before the groceries go in.",
+  "sections": [
+    {
+      "heading": "Naming the essentials",
+      "certainty": "editorial",
+      "label": "C3 · lesson 3 · Nafaqah and everyday support · PDF pp. 398–405",
+      "paragraphs": [
+        "The textbook uses nafaqah for maintenance, including ordinary needs such as food, clothing and accommodation. Amira places the rent receipt next to the basket. A full basket alone cannot show whether someone has a place to live."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question about means",
+      "certainty": "editorial",
+      "label": "C3 · lesson 3 · Nafaqah and everyday support · PDF pp. 398–405",
+      "paragraphs": [
+        "Qur’an 65:7 connects spending with the means available. Amira asks each team to describe the needs and resources in its example before comparing totals. The exercise explains a principle. It cannot set a payment for a real household."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What information is missing if all you see is a total at the foot of a receipt?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Support involves actual needs and available means, which a single shopping total can hide."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "65:7",
+      "usage": "Related passage for the lesson on Nafaqah and everyday support.",
+      "url": "https://quran.com/65/7"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:233",
+      "usage": "Related passage for the lesson on Nafaqah and everyday support.",
+      "url": "https://quran.com/2/233"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "C3 · lesson 3 · Nafaqah and everyday support · PDF pp. 398–405",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

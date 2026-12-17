@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_whistle",
+  "title": "After the Final Whistle",
+  "subtitle": "Courage and self-control",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith7a_whistle",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · B5 · lesson 5 · Courage and self-control · PDF pp. 320–339. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "At the end of a match, a spectator mocks the new goalkeeper. Idris feels his face grow hot. One friend wants to shout back. Another tells him to pretend he heard nothing. The goalkeeper is standing alone.",
+  "sections": [
+    {
+      "heading": "Choosing a third response",
+      "certainty": "editorial",
+      "label": "B5 · lesson 5 · Courage and self-control · PDF pp. 320–339",
+      "paragraphs": [
+        "Idris takes a breath, walks over to the goalkeeper and asks him to come to the bench. He tells the coach the exact words he heard. He leaves out a rumour about what the spectator did last week."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The harder kind of strength",
+      "certainty": "editorial",
+      "label": "B5 · lesson 5 · Courage and self-control · PDF pp. 320–339",
+      "paragraphs": [
+        "In a hadith the Prophet ﷺ describes strength in terms of self-control during anger. The class links this with the Qur’anic instruction to remain just even when we dislike someone. Idris can defend a teammate and still be fair about the evidence."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What makes it difficult to give an accurate account when you are angry?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Courage can mean helping someone while keeping control of anger and reporting fairly."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6114",
+      "usage": "Related passage for the lesson on Courage and self-control.",
+      "url": "https://sunnah.com/bukhari:6114"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:8",
+      "usage": "Related passage for the lesson on Courage and self-control.",
+      "url": "https://quran.com/5/8"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "B5 · lesson 5 · Courage and self-control · PDF pp. 320–339",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "faith7a_iron",
+  "title": "Two Arrows on the Barrier",
+  "subtitle": "Dhul-Qarnayn and Yaʾjūj and Maʾjūj",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith7a_iron",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · A4 · lesson 1B · Dhul-Qarnayn and Yaʾjūj and Maʾjūj · PDF pp. 50–61. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "The model of Dhul-Qarnayn’s barrier for the school exhibition is thirty centimetres tall. Beside it, a sign announces that the original barrier was exactly thirty metres high. Salma asks where the builders found the scale. Nobody remembers.",
+  "sections": [
+    {
+      "heading": "Labels they can defend",
+      "certainty": "editorial",
+      "label": "A4 · lesson 1B · Dhul-Qarnayn and Yaʾjūj and Maʾjūj · PDF pp. 50–61",
+      "paragraphs": [
+        "The team returns to the account in al-Kahf. Dhul-Qarnayn asked for practical help. The passage describes pieces of iron and molten copper. The textbook explains that the exact dimensions are unknown. Salma writes “Model for illustration” on the sign and removes the supposed real height."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Over or through?",
+      "certainty": "editorial",
+      "label": "A4 · lesson 1B · Dhul-Qarnayn and Yaʾjūj and Maʾjūj · PDF pp. 50–61",
+      "paragraphs": [
+        "Verse 97 describes two difficulties for Yaʾjūj and Maʾjūj. They could neither climb over the barrier nor pierce it. Salma draws one arrow curling up towards the top and a second pointing at the face of the wall. She stops both arrows short. The model now explains two ideas without pretending to be a measured reconstruction."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which details in an illustration can be checked against the text, and which were chosen by the artist?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A model can explain how a barrier worked without claiming an exact height that the source does not give."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:95",
+      "usage": "Related passage for the lesson on Dhul-Qarnayn and Yaʾjūj and Maʾjūj.",
+      "url": "https://quran.com/18/95"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:96",
+      "usage": "Related passage for the lesson on Dhul-Qarnayn and Yaʾjūj and Maʾjūj.",
+      "url": "https://quran.com/18/96"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:97",
+      "usage": "Related passage for the lesson on Dhul-Qarnayn and Yaʾjūj and Maʾjūj.",
+      "url": "https://quran.com/18/97"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "A4 · lesson 1B · Dhul-Qarnayn and Yaʾjūj and Maʾjūj · PDF pp. 50–61",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

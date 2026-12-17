@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_path",
+  "title": "The Path Between the Graves",
+  "subtitle": "Burial, remembrance and visits",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith7a_path",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · D4 · lesson 1 · Burial, remembrance and visits · PDF pp. 499–509. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Before a cemetery visit, a youth group prepares a small guide. A shortcut on the map cuts across a grave. Yasir redraws the route along the path. Beside it he leaves room for two short readings.",
+  "sections": [
+    {
+      "heading": "Earth and return",
+      "certainty": "editorial",
+      "label": "D4 · lesson 1 · Burial, remembrance and visits · PDF pp. 499–509",
+      "paragraphs": [
+        "The burial section recalls Qur’an 20:55. The verse speaks of creation from the earth, return to it and being brought out again. Yasir places the three ideas in order and titles the note “A reminder of resurrection”."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A greeting and a request",
+      "certainty": "editorial",
+      "label": "D4 · lesson 1 · Burial, remembrance and visits · PDF pp. 499–509",
+      "paragraphs": [
+        "A report about visiting the graveyard includes a greeting of peace to its inhabitants and a request to Allah for well-being for the visitors and those buried there. Yasir separates the greeting from the request with a line break. The group walks quietly and follows the marked path."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would you explain the change of addressee between the greeting and the request?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The visitor greets the inhabitants with peace and turns to Allah in supplication."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "975",
+      "usage": "Related passage for the lesson on Burial, remembrance and visits.",
+      "url": "https://sunnah.com/muslim:975"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:55",
+      "usage": "Related passage for the lesson on Burial, remembrance and visits.",
+      "url": "https://quran.com/20/55"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "D4 · lesson 1 · Burial, remembrance and visits · PDF pp. 499–509",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

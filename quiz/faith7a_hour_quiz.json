@@ -1,0 +1,80 @@
+[
+  {
+    "question": "What made the short recording misleading?",
+    "options": [
+      "It ended before the speaker replied",
+      "It included a translation of the answer",
+      "It came from a public talk",
+      "It showed the entire exchange"
+    ],
+    "answer": "It ended before the speaker replied",
+    "explanation": "The clip made an audience question sound like the speaker’s own claim.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_hour",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which distinction did the speaker make about the Hour?",
+    "options": [
+      "Hearing a talk and writing notes",
+      "Private questions and public questions",
+      "Recognising signs and knowing the time",
+      "Counting days and counting months"
+    ],
+    "answer": "Recognising signs and knowing the time",
+    "explanation": "Her answer separated the signs from knowledge of when the Hour will come.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_hour",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who knows the time of the Hour according to 7:187?",
+    "options": [
+      "Anyone who has the full recording",
+      "The audience member",
+      "Anyone who counts enough signs",
+      "Allah alone"
+    ],
+    "answer": "Allah alone",
+    "explanation": "The verse reserves knowledge of the time for Allah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_hour",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Hamid share the full context without reposting the countdown?",
+    "options": [
+      "To correct the claim without circulating the prediction",
+      "To suggest a different date privately",
+      "To imply the calculation needed one more sign",
+      "To make the speaker responsible for the question"
+    ],
+    "answer": "To correct the claim without circulating the prediction",
+    "explanation": "People can check the answer without receiving another copy of the misleading image.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_hour",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

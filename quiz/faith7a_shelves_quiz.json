@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What kind of works did Anisa find on all four shelves?",
+    "options": [
+      "Four different Qur’ans",
+      "Works on prayer",
+      "Only dictionaries",
+      "Four city maps"
+    ],
+    "answer": "Works on prayer",
+    "explanation": "The same subject appeared in the books of all four schools.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_shelves",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which scholar is associated with the Ḥanbalī school?",
+    "options": [
+      "Al-Shāfiʿī",
+      "Abū Ḥanīfah",
+      "Aḥmad ibn Ḥanbal",
+      "Mālik"
+    ],
+    "answer": "Aḥmad ibn Ḥanbal",
+    "explanation": "The school’s name comes from Aḥmad ibn Ḥanbal.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_shelves",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does taqlīd describe in Anisa’s reading?",
+    "options": [
+      "Naming a library after a city",
+      "Relying on qualified scholarship",
+      "Writing a new revelation",
+      "Counting how many books agree"
+    ],
+    "answer": "Relying on qualified scholarship",
+    "explanation": "The textbook discusses following expertise when one cannot assess a ruling independently.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_shelves",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the librarian distinguish the verse from the textbook?",
+    "options": [
+      "The librarian has no source for the names",
+      "The verse addresses earlier messengers and the book supplies the school names",
+      "The verse lists every legal school by name",
+      "The book describes four different scriptures"
+    ],
+    "answer": "The verse addresses earlier messengers and the book supplies the school names",
+    "explanation": "A general lesson about asking knowledgeable people should be distinguished from later historical details.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_shelves",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

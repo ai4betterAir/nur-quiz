@@ -1,0 +1,80 @@
+[
+  {
+    "question": "Which place had Zaki already checked?",
+    "options": [
+      "The sports shed",
+      "The library returns box",
+      "Under the bus seats",
+      "The school kitchen"
+    ],
+    "answer": "Under the bus seats",
+    "explanation": "He had searched the seats before considering the depot.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_search",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Whom did Yaʿqūb tell his sons to seek in 12:87?",
+    "options": [
+      "A king and his adviser",
+      "Two caravan drivers",
+      "Yūsuf and his brother",
+      "The owners of a lost notebook"
+    ],
+    "answer": "Yūsuf and his brother",
+    "explanation": "The instruction concerns the two brothers.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_search",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What becomes clearer when 12:86 and 12:87 are read together?",
+    "options": [
+      "The search had already ended",
+      "Sorrow and hope can exist together",
+      "Searching requires certainty of success",
+      "Feeling sadness rules out trust"
+    ],
+    "answer": "Sorrow and hope can exist together",
+    "explanation": "The expression of sorrow is followed by encouragement to search and hope.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_search",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which action best shows Zaki understood the limits of his comparison?",
+    "options": [
+      "He announces that every lost item is returned",
+      "He promises the book will appear tomorrow",
+      "He asks the depot and begins rebuilding the notes",
+      "He refuses to do any work while waiting"
+    ],
+    "answer": "He asks the depot and begins rebuilding the notes",
+    "explanation": "He can make a hopeful effort and still prepare for an uncertain outcome.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_search",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

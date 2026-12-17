@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_roster",
+  "title": "Who Should Hold the Keys?",
+  "subtitle": "Minor signs and lost trust",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith7a_roster",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · A2 · lesson 1A · Minor signs and lost trust · PDF pp. 17–21. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "The student council needs someone to manage the equipment cupboard. Faris nominates his best friend, who has never used the loan register. Another student has kept accurate records all term. The deciding vote is his.",
+  "sections": [
+    {
+      "heading": "A responsibility to others",
+      "certainty": "editorial",
+      "label": "A2 · lesson 1A · Minor signs and lost trust · PDF pp. 17–21",
+      "paragraphs": [
+        "His teacher recalls a report about the Hour. When asked how trust could be lost, the Prophet ﷺ described entrusting affairs to people unfit for them. Faris realises that keeping a promise to a friend is only one part of what trust can mean."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second role",
+      "certainty": "editorial",
+      "label": "A2 · lesson 1A · Minor signs and lost trust · PDF pp. 17–21",
+      "paragraphs": [
+        "The council chooses the experienced student. Faris asks whether his friend can train alongside her. A month later two people can run the register. Faris resists using a school election to make claims about the timing of the Hour."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Design a fair way to choose a new treasurer."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A position of trust should go to someone able to fulfil its responsibilities."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "59",
+      "usage": "Related passage for the lesson on Minor signs and lost trust.",
+      "url": "https://sunnah.com/bukhari:59"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:58",
+      "usage": "Related passage for the lesson on Minor signs and lost trust.",
+      "url": "https://quran.com/4/58"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "A2 · lesson 1A · Minor signs and lost trust · PDF pp. 17–21",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

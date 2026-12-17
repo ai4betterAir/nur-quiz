@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_invitation",
+  "title": "An Invitation Printed Too Soon",
+  "subtitle": "Nikāḥ and free agreement",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith7a_invitation",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · C2 · lesson 2 · Nikāḥ and free agreement · PDF pp. 356–397. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "In a radio play, two adults are considering marriage. A relative has already ordered invitations. The printer wants the final date by noon. One of the adults says, “I have not decided yet.” The script jumps straight to a wedding scene.",
+  "sections": [
+    {
+      "heading": "The missing conversation",
+      "certainty": "editorial",
+      "label": "C2 · lesson 2 · Nikāḥ and free agreement · PDF pp. 356–397",
+      "paragraphs": [
+        "Nadia stops the rehearsal. A booking and a family’s hopes cannot supply either person’s free agreement. The textbook describes nikāḥ as a marriage contract. The class reads a report about seeking a woman’s permission before marriage."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A new ending",
+      "certainty": "editorial",
+      "label": "C2 · lesson 2 · Nikāḥ and free agreement · PDF pp. 356–397",
+      "paragraphs": [
+        "In the revised scene the printer is asked to wait. Both adults have room to decide freely, including saying no. The class discusses the affection and mercy described in Qur’an 30:21 and why pressure would be a poor beginning for such a relationship."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which details in the play create pressure, and which change removes it?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A marriage decision belongs to the people concerned. Plans made by others cannot replace consent."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5136",
+      "usage": "Related passage for the lesson on Nikāḥ and free agreement.",
+      "url": "https://sunnah.com/bukhari:5136"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "30:21",
+      "usage": "Related passage for the lesson on Nikāḥ and free agreement.",
+      "url": "https://quran.com/30/21"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "C2 · lesson 2 · Nikāḥ and free agreement · PDF pp. 356–397",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

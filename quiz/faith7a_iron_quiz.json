@@ -1,0 +1,83 @@
+[
+  {
+    "question": "What did the team actually measure for its display?",
+    "options": [
+      "The width of the mountain pass",
+      "The height of the original wall",
+      "The thickness of the original iron",
+      "The thirty-centimetre model"
+    ],
+    "answer": "The thirty-centimetre model",
+    "explanation": "The pupils knew the size of their own model. They had no verified scale for the original.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_iron",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which two materials could Salma name from 18:96?",
+    "options": [
+      "Clay and straw",
+      "Iron and molten copper",
+      "Stone and gold",
+      "Timber and silver"
+    ],
+    "answer": "Iron and molten copper",
+    "explanation": "The account describes bringing iron and pouring molten copper.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_iron",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What do Salma’s two arrows distinguish in 18:97?",
+    "options": [
+      "Carrying iron and counting coins",
+      "Climbing over and piercing through",
+      "Building by day and by night",
+      "Approaching from east and west"
+    ],
+    "answer": "Climbing over and piercing through",
+    "explanation": "One difficulty concerns getting over the wall, the other making a way through it.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_iron",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which caption would claim more than the team could verify?",
+    "options": [
+      "The model depicts a barrier",
+      "The arrows illustrate two obstacles",
+      "Every centimetre represents exactly one metre",
+      "The text mentions iron"
+    ],
+    "answer": "Every centimetre represents exactly one metre",
+    "explanation": "A precise scale would require measurements that the team does not have.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_iron",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

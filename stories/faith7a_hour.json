@@ -1,0 +1,79 @@
+{
+  "id": "faith7a_hour",
+  "title": "The Date That Spread at Lunch",
+  "subtitle": "Signs of the Hour",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith7a_hour",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · A1 · lesson 1A · Signs of the Hour · PDF pp. 14–16. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "During lunch, a countdown appears in the class chat. It shows a date for the end of the world, a row of impressive calculations and the name of a famous speaker. Hamid nearly passes it on. Then he notices that the recording ends halfway through a sentence.",
+  "sections": [
+    {
+      "heading": "The missing question",
+      "certainty": "editorial",
+      "label": "A1 · lesson 1A · Signs of the Hour · PDF pp. 14–16",
+      "paragraphs": [
+        "In the full talk the speaker is reading a question from the audience. Her answer comes after the cut. She distinguishes knowing some signs of the Hour from knowing its time. Hamid checks Qur’an 7:187. Knowledge of that time belongs to Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the numbers cannot show",
+      "certainty": "editorial",
+      "label": "A1 · lesson 1A · Signs of the Hour · PDF pp. 14–16",
+      "paragraphs": [
+        "Hamid posts the source and explains the cut without sharing the countdown again. He and his friends agree to check what a speaker is actually claiming before putting a name beside a prediction."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you correct a rumour without making it travel further?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A report about a sign gives no one a date for the Hour."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:187",
+      "usage": "Related passage for the lesson on Signs of the Hour.",
+      "url": "https://quran.com/7/187"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "50",
+      "usage": "Related passage for the lesson on Signs of the Hour.",
+      "url": "https://sunnah.com/bukhari:50"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "A1 · lesson 1A · Signs of the Hour · PDF pp. 14–16",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

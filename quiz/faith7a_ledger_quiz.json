@@ -1,0 +1,80 @@
+[
+  {
+    "question": "How many counters remain after the two stated deductions?",
+    "options": [
+      "96",
+      "88",
+      "104",
+      "100"
+    ],
+    "answer": "96",
+    "explanation": "Starting with 104 and setting aside four twice leaves 96.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_ledger",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why was Sami’s first calculation of 104 divided by eight premature?",
+    "options": [
+      "The wife’s fraction was one half",
+      "It used the total before the stated deductions",
+      "He had left out a bequest in this exercise",
+      "The children had already taken 104"
+    ],
+    "answer": "It used the total before the stated deductions",
+    "explanation": "The exercise uses the net 96 as the base for the eighth, giving 12.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_ledger",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the team divide 84 by three when there are two children?",
+    "options": [
+      "The ratio has two parts plus one part",
+      "The wife receives the whole remainder",
+      "A third child was added to the example",
+      "Each child receives three equal shares"
+    ],
+    "answer": "The ratio has two parts plus one part",
+    "explanation": "A ratio of two to one has three equal parts. One part is 28.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_ledger",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which calculation checks every counter including the ones set aside?",
+    "options": [
+      "12 + 56 + 28 = 96",
+      "4 + 4 + 12 + 56 + 28 = 104",
+      "56 + 28 = 84",
+      "104 ÷ 8 = 13"
+    ],
+    "answer": "4 + 4 + 12 + 56 + 28 = 104",
+    "explanation": "The sum of all five amounts includes both deductions and all three shares. The other sums check smaller parts or use the wrong base.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_ledger",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

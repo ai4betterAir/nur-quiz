@@ -1,0 +1,77 @@
+[
+  {
+    "question": "Which detail did Jamil initially overlook in the report?",
+    "options": [
+      "The age of the judge",
+      "The judge’s effort before deciding",
+      "The courtroom’s location",
+      "The time of the hearing"
+    ],
+    "answer": "The judge’s effort before deciding",
+    "explanation": "His friend drew attention to the work that came before the verdict.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_judge",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What is ijtihād in this lesson?",
+    "options": [
+      "A decision made by chance",
+      "Disciplined reasoning by a qualified scholar",
+      "Picking the most popular reply",
+      "Copying a heading into a notebook"
+    ],
+    "answer": "Disciplined reasoning by a qualified scholar",
+    "explanation": "The lesson connects ijtihād with expertise and examining evidence.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_judge",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How does the report distinguish two sincere efforts with different results?",
+    "options": [
+      "Two rewards for a correct judgement and one for an error",
+      "Equal rewards regardless of the outcome",
+      "One reward only for a correct judgement",
+      "Two rewards for every error"
+    ],
+    "answer": "Two rewards for a correct judgement and one for an error",
+    "explanation": "Both judges made an effort, but the report distinguishes their conclusions.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_judge",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which claim would go beyond what this report supports?",
+    "options": [
+      "Diligence has value even when a judge errs",
+      "An uninformed guess earns the same recognition",
+      "A judge can make a mistake",
+      "Correctness still matters"
+    ],
+    "answer": "An uninformed guess earns the same recognition",
+    "explanation": "The report concerns a judge exercising judgement, so it gives no such guarantee for guessing.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_judge",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

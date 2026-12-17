@@ -1,0 +1,69 @@
+{
+  "id": "faith7a_name",
+  "title": "A Name on the Welcome Card",
+  "subtitle": "Welcoming a newborn",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith7a_name",
+  "status": "draft",
+  "editorialNote": "My Faith Islaam · Book 7a · C7 · lesson 7 · Welcoming a newborn · PDF pp. 448–459. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A baby has joined the extended family. Sara is making a welcome card with two spaces, one for a name and one for a prayer. Her cousin thinks a report about a baby named Ibrāhīm means they must use that name as well.",
+  "sections": [
+    {
+      "heading": "Reading the verbs",
+      "certainty": "editorial",
+      "label": "C7 · lesson 7 · Welcoming a newborn · PDF pp. 448–459",
+      "paragraphs": [
+        "They look at Abū Mūsā’s account. The Prophet ﷺ named Abū Mūsā’s son Ibrāhīm and asked Allah to bless the child. Sara underlines what happened to this particular child. She cannot find a command in this report to give every child the same name."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The family’s choice",
+      "certainty": "editorial",
+      "label": "C7 · lesson 7 · Welcoming a newborn · PDF pp. 448–459",
+      "paragraphs": [
+        "The parents have chosen Maryam. Sara writes the name carefully and adds a prayer for blessing in her own words. The family is welcoming a new person, and the prayer expresses gratitude for her arrival."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How can you distinguish an account of one event from an instruction for everyone?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A report about naming one child and praying for blessing need not prescribe the same name for all children."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5467",
+      "usage": "Related passage for the lesson on Welcoming a newborn.",
+      "url": "https://sunnah.com/bukhari:5467"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islaam · Book 7a",
+      "file": "Islamic_books2/My-Faith-Islam-BOOK-7a.pdf",
+      "locator": "C7 · lesson 7 · Welcoming a newborn · PDF pp. 448–459",
+      "usage": "Feizel Chothia, Book 7a. Lesson theme and background for this original example."
+    }
+  ]
+}

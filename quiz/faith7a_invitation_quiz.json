@@ -1,0 +1,80 @@
+[
+  {
+    "question": "What created the rush in the radio play?",
+    "options": [
+      "A change of venue",
+      "A printer’s deadline",
+      "A missing actor",
+      "A broken microphone"
+    ],
+    "answer": "A printer’s deadline",
+    "explanation": "The printer wanted the final date by noon.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_invitation",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence showed that the decision was unfinished?",
+    "options": [
+      "I have not decided yet",
+      "The microphone is ready",
+      "The invitations are printed",
+      "The play begins at noon"
+    ],
+    "answer": "I have not decided yet",
+    "explanation": "One adult had explicitly said the decision was still open.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_invitation",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Nadia challenge the jump to the wedding scene?",
+    "options": [
+      "Every wedding needs a printed invitation",
+      "A rehearsal requires a fixed ending",
+      "Arrangements by relatives did not establish the adults’ agreement",
+      "The printer had chosen the wrong colour"
+    ],
+    "answer": "Arrangements by relatives did not establish the adults’ agreement",
+    "explanation": "The scene omitted the essential issue of freely choosing whether to marry.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_invitation",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which revision best respects the teaching about permission?",
+    "options": [
+      "Ask the printer to decide",
+      "Let the audience vote on the marriage",
+      "Treat money already spent as agreement",
+      "Pause the plans and respect each adult’s answer"
+    ],
+    "answer": "Pause the plans and respect each adult’s answer",
+    "explanation": "Permission must come from the people concerned without pressure.",
+    "learningGroup": "young",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7a_invitation",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]
