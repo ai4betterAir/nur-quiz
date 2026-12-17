@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which month begins with Eid al-Fiṭr?",
+    "options": [
+      "Ramadan",
+      "Dhū al-Qaʿdah",
+      "Shawwāl",
+      "Muḥarram"
+    ],
+    "answer": "Shawwāl",
+    "explanation": "Shawwāl begins when Ramadan ends. Eid al-Fiṭr is its first day.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_moon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What helps people mark time in the Hijri calendar according to Qur’an 2:189?",
+    "options": [
+      "The length of a school term",
+      "The changing moon",
+      "The first rainfall",
+      "The height of a tree"
+    ],
+    "answer": "The changing moon",
+    "explanation": "The verse describes the moon’s phases as markers of time and pilgrimage.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_moon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which date should Ruqayyah circle for Eid al-Aḍḥā?",
+    "options": [
+      "1 Ramadan",
+      "10 Dhū al-Ḥijjah",
+      "1 Dhū al-Ḥijjah",
+      "10 Shawwāl"
+    ],
+    "answer": "10 Dhū al-Ḥijjah",
+    "explanation": "Dhū al-Ḥijjah is the twelfth month. Its tenth day is Eid al-Aḍḥā.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_moon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A label says “day 12 of month 10” for Eid al-Aḍḥā. How can her brother fix it?",
+    "options": [
+      "Swap the numbers to day 10 of month 12",
+      "Change both numbers to 10",
+      "Use day 1 of month 10",
+      "Keep day 12 and change to month 9"
+    ],
+    "answer": "Swap the numbers to day 10 of month 12",
+    "explanation": "The calendar has twelve months. Eid al-Aḍḥā is on the tenth day of the last month. Day one of month ten marks the other Eid.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_moon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

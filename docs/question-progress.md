@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **3,938 questions** across 750 readings. These include 732 stories with 3,752 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. That makes 3,481 additions in 700 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 4,068 active questions across the site.
+Islamic Studies now has **4,058 questions** across 780 readings. These include 762 stories with 3,872 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. That makes 3,601 additions in 730 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 4,188 active questions across the site.
+
+[Read My First Islamic Studies Book](https://ai4betterair.github.io/nur-quiz/junior.html) · [Review the 14 sections](junior-plan.md)
 
 [Read Grade 4 Akhlaq](https://ai4betterair.github.io/nur-quiz/akhlaq4.html) · [Review all 19 chapters](akhlaq4-plan.md)
 
@@ -44,7 +46,7 @@ Islamic Studies now has **3,938 questions** across 750 readings. These include 7
 
 ## Coverage by book
 
-The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first eight releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first nine releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
@@ -66,7 +68,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | Duʿā Flash Cards for Kids | 4 | 20 | Four new prayers and 11 occasions for review. [Card comparison](duas-plan.md). |
 | Akhlaq Activity Book | 30 | 90 | One story and an activity for each lesson. [Page map and sources](akhlaq-plan.md). |
 | Grade 4 Akhlaq | 19 | 76 | One scenario for each chapter. [Page map and sources](akhlaq4-plan.md). |
-| **Total** | **700** | **3,481** | |
+| My First Islamic Studies Book · Junior Level | 30 | 120 | Selected readings across all 14 sections. [Coverage of the 100 review prompts](junior-plan.md). |
+| **Total** | **730** | **3,601** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -74,15 +77,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 329 | 342 |
-| Hadith | 5 | 577 | 582 |
-| Seerah | 28 | 658 | 686 |
-| Fiqh (Islamic Rulings) | 5 | 54 | 59 |
-| Islamic History | 21 | 413 | 434 |
-| Prophets in Islam | 375 | 417 | 792 |
-| Worship (Ibadah) | 5 | 279 | 284 |
-| Islamic Manners and Character | 5 | 754 | 759 |
-| **Islamic Studies** | **457** | **3,481** | **3,938** |
+| Qur’an | 13 | 353 | 366 |
+| Hadith | 5 | 589 | 594 |
+| Seerah | 28 | 670 | 698 |
+| Fiqh (Islamic Rulings) | 5 | 74 | 79 |
+| Islamic History | 21 | 421 | 442 |
+| Prophets in Islam | 375 | 429 | 804 |
+| Worship (Ibadah) | 5 | 299 | 304 |
+| Islamic Manners and Character | 5 | 766 | 771 |
+| **Islamic Studies** | **457** | **3,601** | **4,058** |
 
 ## Review still needed
 
@@ -8480,3 +8483,333 @@ Grade 4 Akhlaq · Chapter 19 · PDF pp. 70–72 · Signs of faith in everyday de
 2. Which action most directly illustrates keeping a commitment in Qur’an 23:8?
 3. How can Yasir make good use of feeling uneasy after he laughed?
 4. Which conclusion can classmates support from seeing Yasir take his turn?
+
+### 701. [The Kite in the Margin](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_kite)
+
+My First Islamic Studies Book · Junior Level · Reading 1 · PDF pp. 6–8 · Distinguish revelation, the Prophet’s example and a teacher’s illustration.
+
+[Answers and explanations](../quiz/junior_kite_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Who added the kite to the lesson about the Qur’an?
+2. Which word means the way of the Prophet ﷺ?
+3. What task does Qur’an 16:44 give the Messenger in relation to revelation?
+4. A pupil says the kite is part of the verse. How could Maryam check?
+
+### 702. [Tracks Beside the Pond](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_tracks)
+
+My First Islamic Studies Book · Junior Level · Reading 2 · PDF pp. 9–12 · Notice different ways that living creatures move.
+
+[Answers and explanations](../quiz/junior_tracks_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which pond visitor walked on two feet?
+2. What does Qur’an 24:45 mention as the common origin of these creatures?
+3. Which animal could Bilal put beside the cat to show the same way of walking?
+4. Why can Bilal add the six-legged beetle to his page about creation?
+
+### 703. [A Voice Behind the Curtain](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_quiet)
+
+My First Islamic Studies Book · Junior Level · Reading 3 · PDF pp. 13–17 · Reflect on Allah’s hearing and sight without comparing Him to creation.
+
+[Answers and explanations](../quiz/junior_quiet_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which name helps Huda remember that Allah hears a quiet voice?
+2. What does al-Baṣīr mean in Huda’s lesson?
+3. What did Allah hear in the account at the start of Sūrat al-Mujādilah?
+4. Which conclusion fits both teachings in Qur’an 42:11?
+
+### 704. [The High Shelf](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_ladder)
+
+My First Islamic Studies Book · Junior Level · Reading 4 · PDF pp. 18–23 · Distinguish worship from everyday cooperation.
+
+[Answers and explanations](../quiz/junior_ladder_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Who could safely reach the dates for Ilyas?
+2. Which request is a duʿā in the supper story?
+3. What purpose for humans and jinn does Qur’an 51:56 teach?
+4. How can Ilyas apply Qur’an 5:2 while setting the tables?
+
+### 705. [The Empty Suitcase](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_case)
+
+My First Islamic Studies Book · Junior Level · Reading 5 · PDF pp. 24–26 · Identify the five pillars and the condition of ability for Hajj.
+
+[Answers and explanations](../quiz/junior_case_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which pillar do the coins stand for on Rafi’s poster?
+2. Which picture reminds Rafi of the testimony of faith?
+3. The class has drawn the testimony, prayer, fasting and Hajj. What completes the set?
+4. Why does Rafi keep Hajj on the poster when Nana cannot travel this year?
+
+### 706. [The Visitor Who Knew](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_visitor)
+
+My First Islamic Studies Book · Junior Level · Reading 6 · PDF pp. 27–28 · Identify Jibrīl’s two teaching roles and the six articles of faith.
+
+[Answers and explanations](../quiz/junior_visitor_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which angel came as a visitor to teach through questions?
+2. How many beliefs did the Prophet ﷺ name in his answer about īmān?
+3. Which item completes the list after Allah, angels, books, messengers and the Last Day?
+4. Which pair describes two roles of Jibrīl in this lesson?
+
+### 707. [Labels for the Library](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_spines)
+
+My First Islamic Studies Book · Junior Level · Reading 7 · PDF pp. 29–30 · Connect revealed books with their messengers.
+
+[Answers and explanations](../quiz/junior_spines_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Sara needs the English label for the Zabūr. Which one fits?
+2. Which two labels name the same revelation on Sara’s display?
+3. Which two labels should Sara swap if the Torah is beside Muḥammad ﷺ and the Qur’an beside Mūsā?
+4. Why does Qur’an 5:46 mention both the Torah and the Gospel?
+
+### 708. [A Mark Smaller Than a Seed](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_grain)
+
+My First Islamic Studies Book · Junior Level · Reading 8 · PDF pp. 31–35 · Consider even the smallest deeds on the Last Day.
+
+[Answers and explanations](../quiz/junior_grain_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. What did Zayd’s friend lose when the dot disappeared?
+2. Which small kindness did Zayd do later?
+3. What do the two closing verses of Sūrat az-Zalzalah teach together?
+4. Which action repairs the effect of the missing dot?
+
+### 709. [Two Questions Before Prayer](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_mirror)
+
+My First Islamic Studies Book · Junior Level · Reading 9 · PDF pp. 36–37 · Consider sincerity and learning from the Prophet’s example.
+
+[Answers and explanations](../quiz/junior_mirror_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Who is Safa seeking to please in worship?
+2. Whose example guides the way Safa learns prayer?
+3. Which question can the mirror least help Safa answer?
+4. A learner sincerely wants to pray but forgets a movement. What would help with the missing step?
+
+### 710. [Two Ribbons in One Notebook](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_ribbon)
+
+My First Islamic Studies Book · Junior Level · Reading 10 · PDF pp. 38–42 · Tell a verse from a hadith and identify the narrator.
+
+[Answers and explanations](../quiz/junior_ribbon_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which notebook gets the reference 98:5?
+2. Who heard and narrated the teaching on intentions in this report?
+3. What shared theme explains Nadir’s arrow between the notebooks?
+4. How should Nadir label the two roles in the hadith about intentions?
+
+### 711. [Rolled Sleeves](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_sleeve)
+
+My First Islamic Studies Book · Junior Level · Reading 11 · PDF pp. 43–48 · Distinguish washing and wiping in wudu.
+
+[Answers and explanations](../quiz/junior_sleeve_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which part does Yusuf wipe with wet hands in wudu?
+2. What must Yusuf uncover when he rolls his sleeves higher?
+3. Where does the washing of bare feet reach in this lesson?
+4. Which note correctly records the two actions in Qur’an 5:6?
+
+### 712. [A Prayer Stop at Camp](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_camp)
+
+My First Islamic Studies Book · Junior Level · Reading 12 · PDF pp. 49–54 · Check the time, direction, place and water supply.
+
+[Answers and explanations](../quiz/junior_camp_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. What did the group use when their prayer mats were at school?
+2. Where did the prayer arrow point the campers?
+3. Why did the teacher check a local timetable as well as the arrow?
+4. Which change would make the camp lesson about tayammum relevant to someone needing wudu?
+
+### 713. [The First Words](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_opening)
+
+My First Islamic Studies Book · Junior Level · Reading 13 · PDF pp. 55–58 · Connect the opening takbīr with the recitation that follows.
+
+[Answers and explanations](../quiz/junior_opening_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which words mark Lina’s entry into prayer?
+2. Which surah does Lina recite while standing in this lesson?
+3. What request does Lina find in verse six of al-Fātiḥah?
+4. Which sequence fits the beginning of Lina’s prayer?
+
+### 714. [The Missing Pause](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_pause)
+
+My First Islamic Studies Book · Junior Level · Reading 14 · PDF pp. 59–62 · Reconstruct a calm sequence of bowing, standing and prostrations.
+
+[Answers and explanations](../quiz/junior_pause_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which movement does the bend in Haris’s drawing represent?
+2. How many prostrations do the dots show in one rakʿah?
+3. What should Haris draw between the bow and the first prostration?
+4. Why would two dots touching each other give an incomplete picture of a rakʿah?
+
+### 715. [Where the Ribbon Ends](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_ending)
+
+My First Islamic Studies Book · Junior Level · Reading 15 · PDF pp. 63–66 · Follow the final sitting and salutation in a two-unit prayer.
+
+[Answers and explanations](../quiz/junior_ending_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. How many obligatory units does Amina show for Fajr?
+2. Which greeting closes the prayer in Amina’s lesson?
+3. Which order of turns matches the report in Ṣaḥīḥ Muslim 582?
+4. Which part belongs in the final sitting before the closing greeting?
+
+### 716. [The Word We](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_pair)
+
+My First Islamic Studies Book · Junior Level · Reading 16 · PDF pp. 67–72 · Read the shared prayer of Ādam and his wife.
+
+[Answers and explanations](../quiz/junior_pair_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Who joined Ādam in the prayer in Qur’an 7:23?
+2. Which word reminds the twins that both people spoke together?
+3. Which order follows the prayer in Qur’an 7:23?
+4. How can Hani take responsibility without putting all the blame on Hana?
+
+### 717. [After the Cave](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_blanket)
+
+My First Islamic Studies Book · Junior Level · Reading 17 · PDF pp. 73–78 · Find examples of care in the Prophet’s early life and first revelation.
+
+[Answers and explanations](../quiz/junior_blanket_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which place had the Prophet ﷺ just left before coming home shaken?
+2. What did the Prophet ask for on returning to Khadījah?
+3. Which memory would fit the way Khadījah offered reassurance?
+4. Which pair correctly matches Salma’s two drawings with the accounts?
+
+### 718. [A Ship Off Course](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_ship)
+
+My First Islamic Studies Book · Junior Level · Reading 18 · PDF pp. 79–82 · Follow Abū Mūsā’s route to the Muslims in Abyssinia and on to Madinah.
+
+[Answers and explanations](../quiz/junior_ship_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Where was Abū Mūsā when news of the Prophet’s departure reached him?
+2. Whom did the people of the ship meet and stay with in Abyssinia?
+3. What reward did the Prophet ﷺ mention for the people of the ship?
+4. Why would a single arrow straight from Yemen to Madinah leave out part of Abū Mūsā’s account?
+
+### 719. [Two Kinds of Family Labels](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_branches)
+
+My First Islamic Studies Book · Junior Level · Reading 19 · PDF pp. 83–84 · Distinguish a family relationship from a title of honour.
+
+[Answers and explanations](../quiz/junior_branches_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Who belongs on the branch for the Prophet’s mother?
+2. Which name belongs on a daughter’s branch of the Prophet’s family tree?
+3. In the report where the Prophet names ʿĀʾishah and then mentions her father, who is her father?
+4. Why does Nura place “Mothers of the Believers” above several names?
+
+### 720. [Two Almost Matching Names](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_names)
+
+My First Islamic Studies Book · Junior Level · Reading 20 · PDF pp. 85–86 · Read the names of the ten Companions given glad tidings carefully.
+
+[Answers and explanations](../quiz/junior_names_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. What good news links the ten Companions on the display?
+2. Which name on Sami’s slips ends with ibn Zayd?
+3. Which description matches the word Ṣaḥābī in this lesson?
+4. Why would “All the Companions” be an inaccurate title for Sami’s display?
+
+### 721. [One Hall and Two Jobs](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_hall)
+
+My First Islamic Studies Book · Junior Level · Reading 21 · PDF pp. 87–91 · Distinguish the caller and prayer leader at the mosque.
+
+[Answers and explanations](../quiz/junior_hall_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Who gives the adhān at Hamza’s mosque?
+2. Which person leads the congregation in prayer?
+3. The caller and leader are different people today. Whose bow should Hamza follow?
+4. Hamza knows the surah and expects it to end soon. What should he do before bowing?
+
+### 722. [A Path for Two Homes](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_path)
+
+My First Islamic Studies Book · Junior Level · Reading 22 · PDF pp. 92–95 · Connect duties to a parent and a neighbour.
+
+[Answers and explanations](../quiz/junior_path_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Who needed to use the shared path with a pram?
+2. Which place kept the path clear while Amal helped Mum?
+3. Which two groups mentioned in Qur’an 4:36 both appear in Amal’s problem?
+4. What does Jibrīl’s repeated advice about neighbours help Amal understand?
+
+### 723. [The Story at Break Time](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_whisper)
+
+My First Islamic Studies Book · Junior Level · Reading 23 · PDF pp. 96–100 · Recognise backbiting and false accusations. Practise restraint.
+
+[Answers and explanations](../quiz/junior_whisper_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. What feeling did the friends need to control after the missed goal?
+2. Whom could a pupil tell about a real problem to get help?
+3. Why does “it really happened” fail to excuse the playground story?
+4. What changes if someone invents the embarrassing detail and claims Yusuf did it?
+
+### 724. [Steam Above the Bowl](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_soup)
+
+My First Islamic Studies Book · Junior Level · Reading 24 · PDF pp. 101–106 · Apply mealtime manners to sharing food and pausing for breath.
+
+[Answers and explanations](../quiz/junior_soup_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Why does moving the plate closer help Sami put the teaching into practice?
+2. Steam is still rising from Sami’s bowl. What does he do before eating the hot soup?
+3. What should Sami do when he needs a breath between sips?
+4. Which plan combines both mealtime teachings in the reading?
+
+### 725. [Two Circles on the Calendar](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_moon)
+
+My First Islamic Studies Book · Junior Level · Reading 25 · PDF pp. 107–108 · Place the two Eids in the lunar calendar.
+
+[Answers and explanations](../quiz/junior_moon_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which month begins with Eid al-Fiṭr?
+2. What helps people mark time in the Hijri calendar according to Qur’an 2:189?
+3. Which date should Ruqayyah circle for Eid al-Aḍḥā?
+4. A label says “day 12 of month 10” for Eid al-Aḍḥā. How can her brother fix it?
+
+### 726. [Light Words on a Heavy Scale](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_scales)
+
+My First Islamic Studies Book · Junior Level · Reading 26 · PDF pp. 109–111 · Compare timed recitations with the value of short words of remembrance.
+
+[Answers and explanations](../quiz/junior_scales_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which surah goes with al-Falaq and an-Nās on Noor’s reminder?
+2. When does Noor use her three-surah reminder?
+3. Which meaning belongs especially to the words wa biḥamdihī?
+4. Why can the kitchen scales never show what the hadith means by heavy?
+
+### 727. [The Mountain and the Wool](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_wool)
+
+My First Islamic Studies Book · Junior Level · Reading 27 · PDF pp. 112–117 · Read the comparisons in Sūrat al-Qāriʿah.
+
+[Answers and explanations](../quiz/junior_wool_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. What are people compared to in Qur’an 101:4?
+2. What does the image of combed wool describe in the next verse?
+3. Why does the wool surprise Ayaan when he looks out of the window?
+4. What does the surah turn to just after the images of moths and wool?
+
+### 728. [The Borrowed Ladle](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_ladle)
+
+My First Islamic Studies Book · Junior Level · Reading 28 · PDF pp. 118–125 · Explore small acts of help in Sūrat al-Māʿūn.
+
+[Answers and explanations](../quiz/junior_ladle_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Who is pushed away in the warning in Sūrat al-Māʿūn?
+2. What small item did Zainab lend to help serve the meal?
+3. Which action best illustrates encouraging others to help feed people?
+4. What is the link between the borrowed ladle and verse 7?
+
+### 729. [Three Clues by the Water](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_clues)
+
+My First Islamic Studies Book · Junior Level · Reading 29 · PDF pp. 126–131 · Distinguish three prophets using paired clues.
+
+[Answers and explanations](../quiz/junior_clues_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which clue card belongs with a drawing of the Ark under construction?
+2. Which two pictures belong together on the Yūnus card?
+3. Idris needs one extra clue for the bird card. Which groups are mentioned alongside birds in Qur’an 27:17?
+4. Why did Idris need a second clue after saying “water”?
+
+### 730. [A Door with Two Labels](https://ai4betterair.github.io/nur-quiz/story.html?id=junior_door)
+
+My First Islamic Studies Book · Junior Level · Reading 30 · PDF pp. 132–141 · Use Arabic nouns and glossary terms to explain a visit to the mosque.
+
+[Answers and explanations](../quiz/junior_door_quiz.json) · [Source map](junior-plan.md#reading-plan)
+
+1. Which Arabic word labels the whole mosque building?
+2. Which item should Layla place beside the label qalam?
+3. Layla replaces one book with a pile of books. Which label changes from singular to plural?
+4. Which sentence uses both glossary words correctly?

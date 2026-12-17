@@ -1,0 +1,89 @@
+{
+  "id": "junior_opening",
+  "title": "The First Words",
+  "subtitle": "Which words start the prayer?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "junior_opening",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 13 · PDF pp. 55–58. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the kitchen table, Lina practises explaining a prayer she will offer on her own. Her brother starts by reciting al-Fātiḥah. “Wait,” Lina says. “What comes before the recitation?”",
+  "sections": [
+    {
+      "heading": "A beginning",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 13 · PDF pp. 55–58",
+      "paragraphs": [
+        "She knows in her heart which prayer she intends to offer. She stands and says Allāhu akbar, meaning Allah is the Greatest. This opening takbīr marks entry into the prayer. The recitation of al-Fātiḥah follows in the standing part."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A request she knows",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 13 · PDF pp. 55–58",
+      "paragraphs": [
+        "Lina pauses over verse six of al-Fātiḥah. In it she asks Allah to guide us on the straight path. Her brother is surprised that even when praying alone, the request includes others."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Explain the difference between intending a prayer and saying the opening words."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can recognise the opening takbīr and the request for guidance in al-Fātiḥah."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "757",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:757"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "756",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:756"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "1:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/1/6"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 13 · PDF pp. 55–58",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

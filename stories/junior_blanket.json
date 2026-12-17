@@ -1,0 +1,79 @@
+{
+  "id": "junior_blanket",
+  "title": "After the Cave",
+  "subtitle": "What helped after a frightening moment?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "junior_blanket",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 17 · PDF pp. 73–78. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At reading time, Salma hears two accounts of care in the life of the Prophet Muḥammad ﷺ. One is about his childhood. The other takes place many years later.",
+  "sections": [
+    {
+      "heading": "A place of safety",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 17 · PDF pp. 73–78",
+      "paragraphs": [
+        "Sūrat aḍ-Ḍuḥā reminds the Prophet that Allah gave him shelter when he was an orphan. Salma draws a little roof in her notes. For the second account she draws a covering."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Words of comfort",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 17 · PDF pp. 73–78",
+      "paragraphs": [
+        "When the Prophet came home deeply shaken after receiving revelation in the cave of Ḥirāʾ, he asked to be covered. Once his fear eased, he told Khadījah what had happened. She reassured him by recalling his kindness to relatives, guests and people in need. Salma writes down one way to comfort a worried friend."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a true example of a friend’s kindness that you could remind them of."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Khadījah offered reassurance by remembering specific good things the Prophet did."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/93/6"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:3"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 17 · PDF pp. 73–78",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Who belongs on the branch for the Prophet’s mother?",
+    "options": [
+      "ʿĀʾishah",
+      "Fāṭimah",
+      "Āminah",
+      "Khadījah"
+    ],
+    "answer": "Āminah",
+    "explanation": "The family list identifies Āminah as his mother.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which name belongs on a daughter’s branch of the Prophet’s family tree?",
+    "options": [
+      "Fāṭimah",
+      "ʿĀʾishah",
+      "Āminah",
+      "Ḥafṣah"
+    ],
+    "answer": "Fāṭimah",
+    "explanation": "Fāṭimah was one of the Prophet’s daughters.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "In the report where the Prophet names ʿĀʾishah and then mentions her father, who is her father?",
+    "options": [
+      "ʿUmar",
+      "ʿAlī",
+      "ʿAbbās",
+      "Abū Bakr"
+    ],
+    "answer": "Abū Bakr",
+    "explanation": "The family list supplies the name Abū Bakr for the father mentioned in the report.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Nura place “Mothers of the Believers” above several names?",
+    "options": [
+      "Qur’an 33:6 gives this honour to the Prophet’s wives",
+      "Each was the Prophet’s own mother",
+      "It identifies only the daughters of Abū Bakr",
+      "The title belongs to all his grandchildren"
+    ],
+    "answer": "Qur’an 33:6 gives this honour to the Prophet’s wives",
+    "explanation": "The title describes the wives’ relationship to the believers. Āminah’s place on the tree stays the same.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

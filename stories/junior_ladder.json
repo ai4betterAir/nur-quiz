@@ -1,0 +1,89 @@
+{
+  "id": "junior_ladder",
+  "title": "The High Shelf",
+  "subtitle": "Can I ask my uncle for help?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "junior_ladder",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 4 · PDF pp. 18–23. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Ilyas wants the box of dates for the mosque supper. It is on a shelf above his head. He remembers asking Allah for help in al-Fātiḥah and wonders whether he can ask his uncle to reach it.",
+  "sections": [
+    {
+      "heading": "Two requests",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 4 · PDF pp. 18–23",
+      "paragraphs": [
+        "His uncle explains that duʿā is worship. Muslims direct it to Allah alone. Asking someone nearby to pass a box is an ordinary request for something that person can do. The Qur’an also teaches people to help each other in good work."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "One box at a time",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 4 · PDF pp. 18–23",
+      "paragraphs": [
+        "Ilyas asks his uncle for the dates and makes duʿā to Allah to accept their work. Then he notices his little sister struggling with the cups. This time he is the one who can lend a hand."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Name a good job that is easier when two people help each other."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can worship Allah alone and work with people to do good."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:56",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/51/56"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "1:5",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/1/5"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:2",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/2"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 4 · PDF pp. 18–23",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

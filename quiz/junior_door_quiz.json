@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which Arabic word labels the whole mosque building?",
+    "options": [
+      "Kitāb",
+      "Qalam",
+      "Bāb",
+      "Masjid"
+    ],
+    "answer": "Masjid",
+    "explanation": "Masjid means mosque. Bāb names just the door.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_door",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which item should Layla place beside the label qalam?",
+    "options": [
+      "A door",
+      "A shelf",
+      "A pen",
+      "A book"
+    ],
+    "answer": "A pen",
+    "explanation": "Qalam is the word for a pen. It is the tool Layla uses to write.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_door",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Layla replaces one book with a pile of books. Which label changes from singular to plural?",
+    "options": [
+      "Qalam to kitāb",
+      "Bāb to masjid",
+      "Kitāb to kutub",
+      "Masjid to bāb"
+    ],
+    "answer": "Kitāb to kutub",
+    "explanation": "Kitāb means one book and kutub means books. The other pairs change the object.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_door",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence uses both glossary words correctly?",
+    "options": [
+      "The masjid writes with a qalam",
+      "The bāb gives the adhān",
+      "The adhān reads a kitāb",
+      "The muʾadhdhin gives the adhān"
+    ],
+    "answer": "The muʾadhdhin gives the adhān",
+    "explanation": "The muʾadhdhin is the caller. The adhān is the call that Layla hears.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_door",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "question": "What did the group use when their prayer mats were at school?",
+    "options": [
+      "The bus timetable",
+      "A wet patch by the tap",
+      "The middle of the footpath",
+      "A clean place on the ground"
+    ],
+    "answer": "A clean place on the ground",
+    "explanation": "A special mat is not required for prayer on a suitable clean surface.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_camp",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Where did the prayer arrow point the campers?",
+    "options": [
+      "Towards the Kaʿbah",
+      "Towards the school",
+      "Towards the nearest tap",
+      "Towards the bus"
+    ],
+    "answer": "Towards the Kaʿbah",
+    "explanation": "The arrow helped the group face the direction of prayer towards Makkah.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_camp",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the teacher check a local timetable as well as the arrow?",
+    "options": [
+      "Prayer has appointed times as well as a direction",
+      "The timetable replaces the need for a clean place",
+      "The arrow changes direction every hour",
+      "The timetable tells them how to wash"
+    ],
+    "answer": "Prayer has appointed times as well as a direction",
+    "explanation": "Qur’an 4:103 speaks about set times. The arrow answers a separate question about direction.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_camp",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which change would make the camp lesson about tayammum relevant to someone needing wudu?",
+    "options": [
+      "No water can be found for washing",
+      "The prayer arrow is hard to see",
+      "The first tap is dry but the second works",
+      "The mats are still on the bus"
+    ],
+    "answer": "No water can be found for washing",
+    "explanation": "The verse provides for a lack of water. Here the working second tap means water is available.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_camp",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  }
+]

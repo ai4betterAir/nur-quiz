@@ -1,0 +1,109 @@
+{
+  "id": "junior_clues",
+  "title": "Three Clues by the Water",
+  "subtitle": "Can the sea alone solve the puzzle?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "junior_clues",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 29 · PDF pp. 126–131. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Idris makes a guessing game for his cousins. The first clue is water. One child guesses Nūḥ and another guesses Yūnus. Idris checks his notes. They both have a reason.",
+  "sections": [
+    {
+      "heading": "Two water clues",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 29 · PDF pp. 126–131",
+      "paragraphs": [
+        "Allah directed Nūḥ to build the Ark. Yūnus was swallowed by a great fish and later reached the shore. Idris adds “building” to one clue and “swallowed” to the other. Now his cousins can tell which account he means."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "A voice overhead",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 29 · PDF pp. 126–131",
+      "paragraphs": [
+        "A bird calls from the roof. Idris gives one more clue. In Sūrat an-Naml, Sulaymān tells people that he was taught the language of birds. The very next verse says that birds were gathered with humans and jinn in his forces. His cousins now have two clues for the bird card too."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make a pair of clues for another prophet. Ask someone which clue helped them decide."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A precise clue helps me tell two related stories apart."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:37",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/11/37"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "27:16",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/27/16"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "27:17",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/27/17"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:142",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/37/142"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:145",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/37/145"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 29 · PDF pp. 126–131",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

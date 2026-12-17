@@ -1,0 +1,89 @@
+{
+  "id": "junior_soup",
+  "title": "Steam Above the Bowl",
+  "subtitle": "Where should I pause for a breath?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "junior_soup",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 24 · PDF pp. 101–106. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Steam rises from Sami’s soup. A plate of identical bread rolls sits between him and his cousin. Sami names Allah before eating and reaches across the plate for a roll on the far side.",
+  "sections": [
+    {
+      "heading": "The nearer roll",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 24 · PDF pp. 101–106",
+      "paragraphs": [
+        "His cousin nudges the plate so the nearest roll is easy to reach. Sami remembers how the Prophet ﷺ taught a boy to mention Allah’s name, eat with his right hand and take from the food near him. He lets the hot soup cool."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Between drinks",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 24 · PDF pp. 101–106",
+      "paragraphs": [
+        "Sami pauses for breath while drinking water. He moves the cup away from his mouth before breathing, then takes another sip. At home he shows his little brother the movement with an empty cup."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Pretend to drink from an empty cup. Show a partner where the cup is when you take a breath."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can take care with how I reach for food and how I pause while drinking."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5376",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:5376"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5630",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:5630"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "1888",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/tirmidhi:1888"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 24 · PDF pp. 101–106",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

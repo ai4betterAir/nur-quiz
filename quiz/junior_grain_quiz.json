@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What did Zayd’s friend lose when the dot disappeared?",
+    "options": [
+      "A bookmark",
+      "A turn",
+      "A book",
+      "A pencil"
+    ],
+    "answer": "A turn",
+    "explanation": "The mark held a place on the sign-up sheet.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_grain",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which small kindness did Zayd do later?",
+    "options": [
+      "Moved his friend to the back",
+      "Hid the sheet",
+      "Picked up a bookmark",
+      "Rubbed out a dot"
+    ],
+    "answer": "Picked up a bookmark",
+    "explanation": "Returning the fallen bookmark helped someone even though it took little effort.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_grain",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What do the two closing verses of Sūrat az-Zalzalah teach together?",
+    "options": [
+      "Only public deeds count",
+      "Even tiny amounts of good and evil will be seen",
+      "Only the biggest mistake will be seen",
+      "Small kindnesses matter only if rewarded immediately"
+    ],
+    "answer": "Even tiny amounts of good and evil will be seen",
+    "explanation": "Verse 7 speaks about good and verse 8 about evil. Both use the example of a tiny weight.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_grain",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which action repairs the effect of the missing dot?",
+    "options": [
+      "Tell the librarian so the lost turn can be restored",
+      "Put a dot on a different page",
+      "Replace the pencil without saying anything",
+      "Wait until everyone has left"
+    ],
+    "answer": "Tell the librarian so the lost turn can be restored",
+    "explanation": "The problem is the lost turn. Telling the librarian allows her to correct the list.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_grain",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

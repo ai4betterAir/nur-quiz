@@ -1,0 +1,69 @@
+{
+  "id": "junior_pause",
+  "title": "The Missing Pause",
+  "subtitle": "What belongs between two dots?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "junior_pause",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 14 · PDF pp. 59–62. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Haris draws a line for standing, a bend for bowing and two dots for two prostrations. His cousin tries to follow the sketch. “How do I get from this bend to the first dot?”",
+  "sections": [
+    {
+      "heading": "Room to stand",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 14 · PDF pp. 59–62",
+      "paragraphs": [
+        "They read how the Prophet ﷺ taught a man to bow calmly and then stand upright again. Haris draws a second standing line after the bow, called rukūʿ. He leaves room for each position to settle."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Room to sit",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 14 · PDF pp. 59–62",
+      "paragraphs": [
+        "The two dots need space too. After the first prostration, or sajdah, there is a calm sitting before the second. Haris redraws the sketch. He can now explain one unit of prayer, a rakʿah, without rushing his cousin."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Use your own symbols for standing, bowing, prostrating and sitting. Explain the spaces."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I give each movement time and remember the sitting between the two prostrations."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "757",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:757"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 14 · PDF pp. 59–62",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

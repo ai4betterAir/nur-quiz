@@ -1,0 +1,79 @@
+{
+  "id": "junior_ribbon",
+  "title": "Two Ribbons in One Notebook",
+  "subtitle": "Can two sources teach a similar lesson?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "junior_ribbon",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 10 · PDF pp. 38–42. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Nadir has tied blue ribbon round his verse notebook and green round his hadith notebook. A loose page mentions sincerity. He hesitates. Either notebook could be right.",
+  "sections": [
+    {
+      "heading": "Two clues",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 10 · PDF pp. 38–42",
+      "paragraphs": [
+        "One line has a chapter and verse number, 98:5. It teaches sincere worship, prayer and zakah. Another note says that ʿUmar ibn al-Khaṭṭāb heard the Prophet ﷺ teach about actions and intentions. This is a hadith, a report of the Prophet’s teaching."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The right names",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 10 · PDF pp. 38–42",
+      "paragraphs": [
+        "Nadir puts the verse reference in blue and the report in green. Next to the report he writes two names. The Prophet gave the teaching. ʿUmar narrated what he heard. Nadir draws a small arrow between the notebooks to show the shared theme."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Explain how a narrator helps a teaching reach someone who was away."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The same theme can appear in a Qur’anic verse and a report of the Prophet’s words."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "98:5",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/98/5"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 10 · PDF pp. 38–42",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

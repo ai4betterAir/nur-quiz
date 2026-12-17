@@ -1,0 +1,69 @@
+{
+  "id": "junior_ship",
+  "title": "A Ship Off Course",
+  "subtitle": "Why does the route turn west?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "junior_ship",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 18 · PDF pp. 79–82. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Adam draws a straight line from Yemen towards Madinah. He is following Abū Mūsā, who heard in Yemen that the Prophet ﷺ had left for Madinah. But the next place in the report is across the water.",
+  "sections": [
+    {
+      "heading": "An unexpected landing",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 18 · PDF pp. 79–82",
+      "paragraphs": [
+        "The ship took Abū Mūsā and his companions to the land of the Negus in Abyssinia. Some Muslims had already found safety there. The travellers met Jaʿfar ibn Abī Ṭālib and stayed with him. Adam rubs out the straight line and draws a boat."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two journeys remembered",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 18 · PDF pp. 79–82",
+      "paragraphs": [
+        "The group later joined the Prophet around the time of Khaybar. The Prophet told the people of the ship that they would have the reward of two migrations. Adam adds a second arrow. A plan for a journey and the route people actually take can be quite different."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Trace the starting place, the unexpected stop and the destination on a map with an adult."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Abū Mūsā’s account connects the Muslims in Abyssinia with the journey to Madinah."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3876",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:3876"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 18 · PDF pp. 79–82",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

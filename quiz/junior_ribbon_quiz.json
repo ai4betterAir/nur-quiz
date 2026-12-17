@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which notebook gets the reference 98:5?",
+    "options": [
+      "The blue verse notebook",
+      "The timetable",
+      "The spelling notebook",
+      "The green hadith notebook"
+    ],
+    "answer": "The blue verse notebook",
+    "explanation": "The numbers identify a surah and a verse in the Qur’an.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ribbon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who heard and narrated the teaching on intentions in this report?",
+    "options": [
+      "Nadir",
+      "Jibrīl",
+      "Abū Mūsā",
+      "ʿUmar ibn al-Khaṭṭāb"
+    ],
+    "answer": "ʿUmar ibn al-Khaṭṭāb",
+    "explanation": "The report in al-Bukhārī begins with ʿUmar relating what he heard.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ribbon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What shared theme explains Nadir’s arrow between the notebooks?",
+    "options": [
+      "The date of a journey",
+      "The purpose in a person’s heart",
+      "The number of daily prayers",
+      "The direction of prayer"
+    ],
+    "answer": "The purpose in a person’s heart",
+    "explanation": "The verse calls for sincere devotion and the report draws attention to intentions.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ribbon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How should Nadir label the two roles in the hadith about intentions?",
+    "options": [
+      "ʿUmar wrote the verse in the blue notebook",
+      "The Prophet taught it and ʿUmar reported it",
+      "Nadir heard it directly from the Prophet",
+      "ʿUmar taught it to the Prophet"
+    ],
+    "answer": "The Prophet taught it and ʿUmar reported it",
+    "explanation": "The narrator passes on the teaching he heard from the Prophet. The verse has its own reference.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ribbon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Which movement does the bend in Haris’s drawing represent?",
+    "options": [
+      "Standing",
+      "Turning to greet",
+      "Bowing",
+      "Sitting"
+    ],
+    "answer": "Bowing",
+    "explanation": "Rukūʿ is the bow in prayer.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_pause",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How many prostrations do the dots show in one rakʿah?",
+    "options": [
+      "Four",
+      "Two",
+      "One",
+      "Three"
+    ],
+    "answer": "Two",
+    "explanation": "Each dot represents one sajdah. There are two in this unit.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_pause",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What should Haris draw between the bow and the first prostration?",
+    "options": [
+      "An upright standing position",
+      "A second bow",
+      "The final sitting",
+      "The closing greeting"
+    ],
+    "answer": "An upright standing position",
+    "explanation": "The Prophet taught the man to stand straight again after bowing.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_pause",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why would two dots touching each other give an incomplete picture of a rakʿah?",
+    "options": [
+      "They leave out the calm sitting between prostrations",
+      "They suggest three different bows",
+      "They add an extra standing position",
+      "They show the prayer ending before the bow"
+    ],
+    "answer": "They leave out the calm sitting between prostrations",
+    "explanation": "There is a separate sitting between the two prostrations. The space reminds Haris to settle there.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_pause",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

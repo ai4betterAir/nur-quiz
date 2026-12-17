@@ -1,0 +1,99 @@
+{
+  "id": "junior_camp",
+  "title": "A Prayer Stop at Camp",
+  "subtitle": "What if we forgot the prayer mats?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "junior_camp",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 12 · PDF pp. 49–54. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "The camp bus stops near a picnic shelter. The group has time to pray, but their prayer mats are back at school. Sumayyah helps her teacher find a clean, suitable place away from the footpath.",
+  "sections": [
+    {
+      "heading": "Three things to check",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 12 · PDF pp. 49–54",
+      "paragraphs": [
+        "The teacher checks the local prayer time. An arrow in the shelter points towards the Kaʿbah in Makkah. Sumayyah lines up with it. The group can pray on the clean ground without a special mat."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Water at the next tap",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 12 · PDF pp. 49–54",
+      "paragraphs": [
+        "The first tap is dry. A second tap has water for wudu. Sumayyah learns that when water really cannot be found, Qur’an 5:6 provides for tayammum using clean earth. A missing mat is a different issue."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Plan a prayer stop. How would you check the time, the place and the direction?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can check each part of preparing for prayer separately."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:103",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/4/103"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/6"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:144",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/144"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "438",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:438"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 12 · PDF pp. 49–54",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

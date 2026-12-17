@@ -1,0 +1,79 @@
+{
+  "id": "junior_branches",
+  "title": "Two Kinds of Family Labels",
+  "subtitle": "Can someone have two labels?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "junior_branches",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 19 · PDF pp. 83–84. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Nura is making a family tree of the Prophet ﷺ. She puts Āminah beside the word “mother”. Her friend reads that ʿĀʾishah is a Mother of the Believers. Does Nura need to move her first label?",
+  "sections": [
+    {
+      "heading": "A place on the tree",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 19 · PDF pp. 83–84",
+      "paragraphs": [
+        "The family list names Āminah as the Prophet’s mother and Fāṭimah as one of his daughters. ʿĀʾishah, the daughter of Abū Bakr, was one of the Prophet’s wives. Nura writes each relationship beside a branch."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A title of honour",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 19 · PDF pp. 83–84",
+      "paragraphs": [
+        "Qur’an 33:6 calls the wives of the Prophet mothers of the believers. Nura adds a band above the names of the wives for this special title. Now the tree can show family ties and a title of honour at the same time."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Give an example of one person having different relationships to two people."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A family relationship and a title of honour can both describe the same person."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/33/6"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3662",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:3662"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 19 · PDF pp. 83–84",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "junior_ladle",
+  "title": "The Borrowed Ladle",
+  "subtitle": "Can a little help feed a whole queue?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "junior_ladle",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 28 · PDF pp. 118–125. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Soup is ready at the community kitchen, but the serving ladle has gone missing. Next door, Zainab is putting away a clean spare. The cook asks whether the team can borrow it.",
+  "sections": [
+    {
+      "heading": "A surah at the table",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 28 · PDF pp. 118–125",
+      "paragraphs": [
+        "Zainab has been reading Sūrat al-Māʿūn. Its opening warns about pushing an orphan away and failing to encourage feeding people in need. Its last verse mentions withholding even small help. A ladle is a small thing, but the queue is growing."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Something to lend",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 28 · PDF pp. 118–125",
+      "paragraphs": [
+        "With permission, Zainab lends the ladle. She also invites two friends to help pack meals. At the end, the cook washes it and returns it. Zainab has found a way to help with what the kitchen already has."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What useful thing could a group share with permission? How would you return it?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Helping can mean sharing a useful item or encouraging others to feed people in need."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "107:1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/107/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "107:2",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/107/2"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "107:3",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/107/3"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "107:7",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/107/7"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 28 · PDF pp. 118–125",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

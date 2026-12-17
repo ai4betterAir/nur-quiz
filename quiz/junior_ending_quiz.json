@@ -1,0 +1,78 @@
+[
+  {
+    "question": "How many obligatory units does Amina show for Fajr?",
+    "options": [
+      "Two",
+      "Four",
+      "One",
+      "Three"
+    ],
+    "answer": "Two",
+    "explanation": "Each ribbon stands for one rakʿah of the obligatory dawn prayer.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ending",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which greeting closes the prayer in Amina’s lesson?",
+    "options": [
+      "Iqāmah",
+      "Adhān",
+      "Taslīm",
+      "Opening takbīr"
+    ],
+    "answer": "Taslīm",
+    "explanation": "Taslīm is the greeting of peace that ends the prayer.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ending",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which order of turns matches the report in Ṣaḥīḥ Muslim 582?",
+    "options": [
+      "Right twice",
+      "Left twice",
+      "Left then right",
+      "Right then left"
+    ],
+    "answer": "Right then left",
+    "explanation": "The narrator describes seeing the Prophet give the salutation to his right and his left.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ending",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which part belongs in the final sitting before the closing greeting?",
+    "options": [
+      "The call to gather for prayer",
+      "The tashahhud",
+      "The first bow of the prayer",
+      "A fresh opening takbīr"
+    ],
+    "answer": "The tashahhud",
+    "explanation": "The tashahhud includes the testimony of faith. The taslīm comes later in this example.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ending",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

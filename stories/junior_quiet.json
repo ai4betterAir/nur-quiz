@@ -1,0 +1,79 @@
+{
+  "id": "junior_quiet",
+  "title": "A Voice Behind the Curtain",
+  "subtitle": "Can a curtain hide a quiet request?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "junior_quiet",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 3 · PDF pp. 13–17. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the school play, Huda whispers from behind the curtain. Her sister misses the cue. Later, as Huda makes a quiet duʿā, she wonders if she needs to speak louder.",
+  "sections": [
+    {
+      "heading": "A woman was heard",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 3 · PDF pp. 13–17",
+      "paragraphs": [
+        "Mum reads the start of Sūrat al-Mujādilah. A woman spoke with the Prophet ﷺ about her husband and took her concern to Allah. The verse says Allah heard their conversation. Huda’s sister needed a louder cue. Allah heard Huda even when she spoke softly."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two names together",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 3 · PDF pp. 13–17",
+      "paragraphs": [
+        "In Qur’an 42:11, Huda finds as-Samīʿ, the All-Hearing, and al-Baṣīr, the All-Seeing. The same verse teaches that nothing resembles Allah. Huda remembers both ideas as she folds the curtain."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you help someone whose voice is hard for you to hear?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Allah hears and sees. Nothing in creation is like Him."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "58:1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/58/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "42:11",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/42/11"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 3 · PDF pp. 13–17",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

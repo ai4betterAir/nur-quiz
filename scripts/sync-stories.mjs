@@ -166,6 +166,11 @@ const collections = [
     first: "akhlaq4_badge", parts: 4, bookends: false
   },
   {
+    id: "junior", title: "My First Islamic Studies Book · Junior Level", page: "junior.html",
+    source: "568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+    first: "junior_kite", parts: 6, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

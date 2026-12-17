@@ -1,0 +1,89 @@
+{
+  "id": "junior_mirror",
+  "title": "Two Questions Before Prayer",
+  "subtitle": "Who am I trying to please?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "junior_mirror",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 9 · PDF pp. 36–37. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At home, Safa practises the steps of prayer in front of a mirror. She can see whether she is standing straight. She cannot see why she wants to pray.",
+  "sections": [
+    {
+      "heading": "A question for the heart",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 9 · PDF pp. 36–37",
+      "paragraphs": [
+        "Her older sister helps her think about sincerity. Worship is for Allah alone. Safa turns away from the mirror and thinks about the prayer she is getting ready to offer."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A question for the teacher",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 9 · PDF pp. 36–37",
+      "paragraphs": [
+        "Safa is unsure what comes after bowing. Her teacher reminds her that the Prophet ﷺ taught his Companions to pray as they saw him pray. Together they check his example. The reason for praying and the way to pray each deserve attention."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Describe one thing a teacher can demonstrate and one thing only you can decide in your heart."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can check my intention and learn how to worship from the Prophet’s example."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:110",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/18/110"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:21",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/33/21"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "631",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:631"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 9 · PDF pp. 36–37",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

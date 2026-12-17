@@ -1,0 +1,86 @@
+[
+  {
+    "question": "Who added the kite to the lesson about the Qur’an?",
+    "options": [
+      "A visitor at home",
+      "Maryam’s brother",
+      "Maryam’s father",
+      "The teacher"
+    ],
+    "answer": "The teacher",
+    "explanation": "The teacher drew it to show how watching can help us learn.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_kite",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word means the way of the Prophet ﷺ?",
+    "options": [
+      "Surah",
+      "Zakah",
+      "Sunnah",
+      "Salah"
+    ],
+    "answer": "Sunnah",
+    "explanation": "The Sunnah includes what the Prophet taught and did. A surah is a chapter of the Qur’an.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_kite",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What task does Qur’an 16:44 give the Messenger in relation to revelation?",
+    "options": [
+      "Choose a notebook for each pupil",
+      "Explain it to people",
+      "Draw a picture for each verse",
+      "Ask people to guess its meaning"
+    ],
+    "answer": "Explain it to people",
+    "explanation": "The verse describes the Messenger explaining what Allah sent down.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_kite",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "A pupil says the kite is part of the verse. How could Maryam check?",
+    "options": [
+      "Count how many children drew a kite",
+      "Read the verse and compare it with the drawing",
+      "Ask who can fly a kite",
+      "Find which page has the biggest picture"
+    ],
+    "answer": "Read the verse and compare it with the drawing",
+    "explanation": "Reading the source separates the revealed words from the teacher’s illustration.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_kite",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

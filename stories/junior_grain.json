@@ -1,0 +1,79 @@
+{
+  "id": "junior_grain",
+  "title": "A Mark Smaller Than a Seed",
+  "subtitle": "Can a tiny mark matter?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "junior_grain",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 8 · PDF pp. 31–35. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the library, Zayd rubs out one dot on a sign-up sheet. Now his friend appears to have missed a turn. “It was only a dot,” he thinks. Then he remembers the last two verses of Sūrat az-Zalzalah.",
+  "sections": [
+    {
+      "heading": "A very small weight",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 8 · PDF pp. 31–35",
+      "paragraphs": [
+        "The verses describe seeing even the tiniest weight of good or evil on the Last Day. Zayd looks at the empty space. His friend has gone to the back of the line."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A pencil and an apology",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 8 · PDF pp. 31–35",
+      "paragraphs": [
+        "Zayd tells the librarian what happened. She restores the dot and calls his friend back. Later he quietly picks up a fallen bookmark for someone. He remembers that the verse about tiny good deeds comes first."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a small kindness that would be easy for someone else to miss."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Small acts of kindness and small acts of harm both matter."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "99:7",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/99/7"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "99:8",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/99/8"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 8 · PDF pp. 31–35",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

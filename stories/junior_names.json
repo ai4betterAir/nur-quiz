@@ -1,0 +1,69 @@
+{
+  "id": "junior_names",
+  "title": "Two Almost Matching Names",
+  "subtitle": "Did the printer repeat a name?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "junior_names",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 20 · PDF pp. 85–86. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the print table, Sami finds Saʿd on one slip and Saʿīd on another. The slips are for a class display of ten Companions named together in a report giving glad tidings of Paradise. He nearly puts one aside.",
+  "sections": [
+    {
+      "heading": "Read to the end",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 20 · PDF pp. 85–86",
+      "paragraphs": [
+        "A Companion, or Ṣaḥābī, met the Prophet ﷺ as a believer and died as a Muslim. Sami reads the full names aloud. Saʿd ibn Abī Waqqāṣ and Saʿīd ibn Zayd are two different Companions. Each needs a place."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Ten places",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 20 · PDF pp. 85–86",
+      "paragraphs": [
+        "The other slips name Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, az-Zubayr, ʿAbd ar-Raḥmān ibn ʿAwf and Abū ʿUbaydah ibn al-Jarrāḥ. Sami keeps all ten. His heading says “Ten named in this report”. Many more people were Companions."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Read two similar names slowly. Which sounds and family names help you tell them apart?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Checking the whole name can keep me from confusing two people in a report."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "3747",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/tirmidhi:3747"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 20 · PDF pp. 85–86",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

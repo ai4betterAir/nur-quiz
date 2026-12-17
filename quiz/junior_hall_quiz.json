@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Who gives the adhān at Hamza’s mosque?",
+    "options": [
+      "The librarian",
+      "A visitor finding a seat",
+      "The caretaker opening the gate",
+      "The muʾadhdhin"
+    ],
+    "answer": "The muʾadhdhin",
+    "explanation": "Muʾadhdhin is the title for the person giving the call to prayer.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_hall",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which person leads the congregation in prayer?",
+    "options": [
+      "The last person to arrive",
+      "The tallest person in the row",
+      "The person nearest the door",
+      "The imam"
+    ],
+    "answer": "The imam",
+    "explanation": "The imam leads the prayer and the congregation follows.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_hall",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "The caller and leader are different people today. Whose bow should Hamza follow?",
+    "options": [
+      "The first child’s bow",
+      "The imam’s bow",
+      "The caller’s bow wherever he stands",
+      "The last visitor’s bow"
+    ],
+    "answer": "The imam’s bow",
+    "explanation": "The role of leading belongs to the imam even if someone else gave the call.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_hall",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Hamza knows the surah and expects it to end soon. What should he do before bowing?",
+    "options": [
+      "Bow as soon as he recognises the verse",
+      "Wait for the imam to bow and then follow",
+      "Go ahead to show he knows the surah",
+      "Use the clock to choose the moment"
+    ],
+    "answer": "Wait for the imam to bow and then follow",
+    "explanation": "The Prophet taught worshippers to follow the imam. Recognising the verses does not set the timing.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_hall",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

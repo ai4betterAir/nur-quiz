@@ -1,0 +1,79 @@
+{
+  "id": "junior_door",
+  "title": "A Door with Two Labels",
+  "subtitle": "Which word belongs above the entrance?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "junior_door",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 30 · PDF pp. 132–141. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the mosque library, Layla helps make labels in Arabic and English. She holds up بَاب (bāb), meaning door, and مَسْجِد (masjid), meaning mosque. Both could go near the entrance. Which label names the whole building?",
+  "sections": [
+    {
+      "heading": "Inside the library",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 30 · PDF pp. 132–141",
+      "paragraphs": [
+        "Layla puts bāb on the door and masjid on a drawing of the building. She places كِتَاب (kitāb) beside a book and قَلَم (qalam) beside a pen. Her brother checks the glossary and finds that kutub means books."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A call from outside",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 30 · PDF pp. 132–141",
+      "paragraphs": [
+        "The children hear the adhān. Layla finds another pair of words. The adhān is the call. The muʾadhdhin is the person who gives it. She puts the pen down and closes the book."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Point to a book, a pen and a door. Practise the words slowly with someone who reads Arabic."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can tell the word for a place from the words for objects and people there."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "9:18",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/9/18"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "631",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:631"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 30 · PDF pp. 132–141",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

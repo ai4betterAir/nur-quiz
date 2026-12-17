@@ -1,0 +1,79 @@
+{
+  "id": "junior_path",
+  "title": "A Path for Two Homes",
+  "subtitle": "Where can the shopping bags go?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "junior_path",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 22 · PDF pp. 92–95. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Mum needs help getting groceries indoors. Amal puts three bags on the shared path, ready to carry them one at a time. Next door, Mrs Khan opens her gate and tries to wheel out a pram.",
+  "sections": [
+    {
+      "heading": "Two people to consider",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 22 · PDF pp. 92–95",
+      "paragraphs": [
+        "Amal remembers a verse her family read together. Qur’an 4:36 teaches kindness to parents and to neighbours, both near and farther away. She asks Mum where she can put the bags while leaving the path clear."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "An open gate",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 22 · PDF pp. 92–95",
+      "paragraphs": [
+        "Mum suggests the porch. Amal moves the bags there and brings them inside one by one. Later Dad tells her how often Jibrīl reminded the Prophet ﷺ to care for neighbours. The next time they go shopping, Amal has a plan before they reach the gate."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Look for a shared space. How could you make it easier for someone else to use?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can help at home while considering how my actions affect a neighbour."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:36",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/4/36"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6014",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6014"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 22 · PDF pp. 92–95",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

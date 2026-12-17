@@ -1,0 +1,69 @@
+{
+  "id": "junior_tracks",
+  "title": "Tracks Beside the Pond",
+  "subtitle": "How many feet made that trail?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "junior_tracks",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 2 · PDF pp. 9–12. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "After rain, Bilal finds three trails in the mud. A duck waddles away on two feet. A cat leaves four muddy paws on the steps. A snail glides along on its belly.",
+  "sections": [
+    {
+      "heading": "Three ways to move",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 2 · PDF pp. 9–12",
+      "paragraphs": [
+        "Grandma helps him find Qur’an 24:45. It tells of creatures Allah created from water. Some move on their bellies, some on two legs and some on four. Bilal draws the trails beside each other."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One more visitor",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 2 · PDF pp. 9–12",
+      "paragraphs": [
+        "A beetle crawls up his boot. He counts six legs. “Have I got the verse wrong?” Grandma points to the words about Allah creating whatever He wills. The examples help Bilal notice variety. There is room for another drawing."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw two different tracks. Let a partner guess which creatures made them."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Different ways of moving can remind us of the same Creator."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "24:45",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/24/45"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 2 · PDF pp. 9–12",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

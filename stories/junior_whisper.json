@@ -1,0 +1,79 @@
+{
+  "id": "junior_whisper",
+  "title": "The Story at Break Time",
+  "subtitle": "Does it matter if the story is true?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "junior_whisper",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 23 · PDF pp. 96–100. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At break, two friends are cross with Yusuf for missing a goal. One starts telling everyone about an embarrassing mistake Yusuf made at rehearsal. Yusuf is away. “But it really happened,” the friend says.",
+  "sections": [
+    {
+      "heading": "Two kinds of harm",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 23 · PDF pp. 96–100",
+      "paragraphs": [
+        "Their teacher explains that speaking about an absent person in a way they would dislike can be backbiting even when the detail is true. Making up a hurtful claim adds the harm of a false accusation. Spreading a rumour for fun is different from telling a trusted adult about a real problem to get help."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A stronger choice",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 23 · PDF pp. 96–100",
+      "paragraphs": [
+        "The friends remember the Prophet’s teaching that strength includes controlling yourself when angry. They stop spreading the story. After lunch they ask Yusuf if he wants to practise passing with them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Invent a sentence that could stop gossip kindly. Leave real people’s private details out."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can control my anger, protect someone’s dignity and still seek help when needed."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2589",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:2589"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6114",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6114"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 23 · PDF pp. 96–100",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

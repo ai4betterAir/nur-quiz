@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What good news links the ten Companions on the display?",
+    "options": [
+      "A new school",
+      "A sea voyage",
+      "A new market",
+      "Paradise"
+    ],
+    "answer": "Paradise",
+    "explanation": "The report names these ten Companions when giving glad tidings of Paradise.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_names",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which name on Sami’s slips ends with ibn Zayd?",
+    "options": [
+      "Ṭalḥah",
+      "ʿUthmān",
+      "Saʿīd",
+      "Saʿd"
+    ],
+    "answer": "Saʿīd",
+    "explanation": "Saʿīd ibn Zayd is distinct from Saʿd ibn Abī Waqqāṣ.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_names",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which description matches the word Ṣaḥābī in this lesson?",
+    "options": [
+      "Anyone who lived in Makkah centuries later",
+      "Anyone who has read a book about the Prophet",
+      "Someone who met the Prophet as a believer and died Muslim",
+      "Only a person with a name on Sami’s display"
+    ],
+    "answer": "Someone who met the Prophet as a believer and died Muslim",
+    "explanation": "The definition includes meeting the Prophet in faith and dying as a Muslim.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_names",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why would “All the Companions” be an inaccurate title for Sami’s display?",
+    "options": [
+      "Only travellers appear on the display",
+      "Two of the slips name the same person",
+      "The slips list the names of books",
+      "This report names a particular group of ten"
+    ],
+    "answer": "This report names a particular group of ten",
+    "explanation": "The ten belong to a larger community of Companions. The heading should describe the selection.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_names",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

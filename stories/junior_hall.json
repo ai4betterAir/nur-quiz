@@ -1,0 +1,79 @@
+{
+  "id": "junior_hall",
+  "title": "One Hall and Two Jobs",
+  "subtitle": "Who should I watch when the prayer begins?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "junior_hall",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 21 · PDF pp. 87–91. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the masjid, Hamza recognises the voice calling the adhān. Later he sees a different man at the front of the rows. He wonders which person to follow.",
+  "sections": [
+    {
+      "heading": "Calling and leading",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 21 · PDF pp. 87–91",
+      "paragraphs": [
+        "His grandfather explains that the muʾadhdhin gives the call to prayer. The imam leads the congregation. These are two jobs. Today two different people are doing them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Following together",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 21 · PDF pp. 87–91",
+      "paragraphs": [
+        "Hamza remembers a teaching about following the imam. When the imam bows, the people behind him follow. Hamza waits instead of trying to guess the moment from the length of the recitation."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would you explain the two jobs to a visitor sitting beside you?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I listen to the call to prayer and follow the imam when praying together."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "631",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:631"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "722",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:722"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 21 · PDF pp. 87–91",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

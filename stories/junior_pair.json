@@ -1,0 +1,69 @@
+{
+  "id": "junior_pair",
+  "title": "The Word We",
+  "subtitle": "Who is speaking in the prayer?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "junior_pair",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 16 · PDF pp. 67–72. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "A ball rolls across the classroom and knocks over a tray of seedlings. Twins Hana and Hani both reach for the tray. They had been passing the ball indoors. Each is waiting for the other to speak.",
+  "sections": [
+    {
+      "heading": "A small word",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 16 · PDF pp. 67–72",
+      "paragraphs": [
+        "Earlier they read the prayer of Ādam and his wife after they ate from the forbidden tree. In Qur’an 7:23 they acknowledge together that they have wronged themselves. They ask their Lord for forgiveness and mercy. Hana remembers the word “we”."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Starting again",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 16 · PDF pp. 67–72",
+      "paragraphs": [
+        "“We were playing with the ball,” Hana tells the teacher. Hani brings a dustpan. The twins ask Allah to forgive them and help replant the seedlings. Each can take responsibility for a part of the mistake."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could two people each help repair one shared mistake?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The prayer of Ādam and his wife teaches me to admit a wrong and seek mercy."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:23",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/7/23"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 16 · PDF pp. 67–72",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

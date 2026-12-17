@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Sara needs the English label for the Zabūr. Which one fits?",
+    "options": [
+      "Gospel",
+      "Torah",
+      "Library",
+      "Psalms"
+    ],
+    "answer": "Psalms",
+    "explanation": "The display gives the Arabic and English names together. Zabūr is the book of Psalms.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_spines",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two labels name the same revelation on Sara’s display?",
+    "options": [
+      "Tawrah and Psalms",
+      "Qur’an and Gospel",
+      "Injīl and Gospel",
+      "Zabūr and Torah"
+    ],
+    "answer": "Injīl and Gospel",
+    "explanation": "The Injīl is the Gospel. The display puts both names beside ʿĪsā.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_spines",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which two labels should Sara swap if the Torah is beside Muḥammad ﷺ and the Qur’an beside Mūsā?",
+    "options": [
+      "Mūsā and Dāwūd",
+      "Muḥammad ﷺ and ʿĪsā",
+      "Dāwūd and ʿĪsā",
+      "Mūsā and Muḥammad ﷺ"
+    ],
+    "answer": "Mūsā and Muḥammad ﷺ",
+    "explanation": "Swapping those two names restores the Torah to Mūsā and the Qur’an to Muḥammad ﷺ.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_spines",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Qur’an 5:46 mention both the Torah and the Gospel?",
+    "options": [
+      "The Torah came after the Gospel",
+      "ʿĪsā confirmed the earlier Torah and received the Gospel",
+      "Both names describe one book given to Dāwūd",
+      "Mūsā received both books on the same day"
+    ],
+    "answer": "ʿĪsā confirmed the earlier Torah and received the Gospel",
+    "explanation": "The verse distinguishes the earlier Torah from the Gospel Allah gave to ʿĪsā.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_spines",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "id": "junior_case",
+  "title": "The Empty Suitcase",
+  "subtitle": "Does an empty case tell the whole story?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "junior_case",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 5 · PDF pp. 24–26. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Nana takes an old suitcase down to air it. Rafi hopes she is leaving for Hajj. “I would love to go,” she says. “This year I can’t afford the journey.”",
+  "sections": [
+    {
+      "heading": "Five pictures",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 5 · PDF pp. 24–26",
+      "paragraphs": [
+        "Rafi’s class makes a poster about the five pillars of Islam. There is a speech bubble for the testimony of faith, a row for prayer, coins for zakah, a Ramadan calendar for fasting and a picture of the Kaʿbah for Hajj."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A flap to lift",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 5 · PDF pp. 24–26",
+      "paragraphs": [
+        "Rafi wants to leave the suitcase off the poster. Nana shows him Qur’an 3:97. The duty of pilgrimage applies to people able to make the journey. He draws a little suitcase flap beside the Kaʿbah and writes “for those able to go” underneath."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose a picture for one pillar and explain what it stands for."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The five pillars include Hajj, and ability matters for that journey."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "8",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:8"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:97",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/3/97"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 5 · PDF pp. 24–26",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

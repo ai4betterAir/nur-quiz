@@ -1,0 +1,69 @@
+{
+  "id": "junior_ending",
+  "title": "Where the Ribbon Ends",
+  "subtitle": "Does the second bow mean we have finished?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "junior_ending",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 15 · PDF pp. 63–66. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Amina lays two lengths of ribbon on the table to show the two obligatory units of Fajr. Her little brother follows the second ribbon with a finger. He stops at the bow. Amina points to the ribbon still ahead.",
+  "sections": [
+    {
+      "heading": "The last sitting",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 15 · PDF pp. 63–66",
+      "paragraphs": [
+        "In their lesson, the second unit still has the return to standing and two prostrations with a sitting in between. Then comes the final sitting. They learn the tashahhud, which includes the testimony of faith, and how to ask Allah to bless the Prophet ﷺ."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The greeting of peace",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 15 · PDF pp. 63–66",
+      "paragraphs": [
+        "At the end of the method they are learning, the worshipper turns to the right and then to the left with greetings of peace. This ending is called taslīm. Amina curls the ends of the ribbon in the two directions."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Trace a two-unit prayer with a finger. Where would you mark the final sitting?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The final sitting and the greeting of peace have different places at the end of prayer."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "582",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:582"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 15 · PDF pp. 63–66",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

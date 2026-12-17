@@ -1,0 +1,69 @@
+{
+  "id": "junior_sleeve",
+  "title": "Rolled Sleeves",
+  "subtitle": "Where should the water reach?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "junior_sleeve",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 11 · PDF pp. 43–48. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Yusuf rolls his sleeves just above his wrists. Dad points to his elbows. “What about these?” They read the part of Qur’an 5:6 about preparing for prayer.",
+  "sections": [
+    {
+      "heading": "Two different actions",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 11 · PDF pp. 43–48",
+      "paragraphs": [
+        "At the basin, Dad shows him how to wash his face and his arms up to and including his elbows. When he gets to his head, Dad wipes it with wet hands. Yusuf notices the change from washing to wiping."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A dry patch",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 11 · PDF pp. 43–48",
+      "paragraphs": [
+        "With his feet bare, Yusuf washes them up to and including the ankles. He finds a dry patch near one ankle and makes sure water reaches it. He rolls his sleeves a little higher for next time."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Point to your wrist, elbow and ankle. Which two mark the ends of the areas in this lesson?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "For wudu I pay attention to which parts I wash and which I wipe."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/6"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 11 · PDF pp. 43–48",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}

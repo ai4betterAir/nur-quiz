@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Where was Abū Mūsā when news of the Prophet’s departure reached him?",
+    "options": [
+      "Madinah",
+      "Khaybar",
+      "Yemen",
+      "Abyssinia"
+    ],
+    "answer": "Yemen",
+    "explanation": "The report starts in Yemen before the travellers go aboard.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ship",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Whom did the people of the ship meet and stay with in Abyssinia?",
+    "options": [
+      "Jaʿfar ibn Abī Ṭālib",
+      "Bilāl",
+      "ʿUmar ibn al-Khaṭṭāb",
+      "Abū Bakr"
+    ],
+    "answer": "Jaʿfar ibn Abī Ṭālib",
+    "explanation": "Abū Mūsā names Jaʿfar as the person they joined there.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ship",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What reward did the Prophet ﷺ mention for the people of the ship?",
+    "options": [
+      "A reward for building two ships",
+      "A prize for the shortest journey",
+      "The reward of two migrations",
+      "The reward of two pilgrimages"
+    ],
+    "answer": "The reward of two migrations",
+    "explanation": "The report connects their travels with the reward of two migrations.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ship",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why would a single arrow straight from Yemen to Madinah leave out part of Abū Mūsā’s account?",
+    "options": [
+      "It would place Jaʿfar in Yemen first",
+      "It would put the start in Abyssinia",
+      "It would skip the stay in Abyssinia",
+      "It would show two separate sea crossings"
+    ],
+    "answer": "It would skip the stay in Abyssinia",
+    "explanation": "The ship reached the land of the Negus, where they stayed with Jaʿfar before joining the Prophet.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_ship",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

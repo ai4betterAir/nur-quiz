@@ -1,0 +1,89 @@
+{
+  "id": "junior_kite",
+  "title": "The Kite in the Margin",
+  "subtitle": "Where did the picture come from?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "junior_kite",
+  "status": "draft",
+  "editorialNote": "My First Islamic Studies Book · Junior Level · Reading 1 · PDF pp. 6–8. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "On the way home, Maryam tells Dad she learnt about a kite in the Qur’an. “Which verse?” he asks. She opens her notebook and finds a red kite in the margin.",
+  "sections": [
+    {
+      "heading": "Three voices",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 1 · PDF pp. 6–8",
+      "paragraphs": [
+        "The class read a verse about the Messenger explaining what Allah revealed. Then the teacher told them how the Prophet ﷺ showed people how to pray. She drew a kite to remind them how much easier it is to learn by watching someone fly one."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A pencil line",
+      "certainty": "editorial",
+      "label": "Story and teaching · Reading 1 · PDF pp. 6–8",
+      "paragraphs": [
+        "Maryam draws a line between the verse and the picture. The Qur’an is Allah’s revelation. The Sunnah is the Prophet’s way, including what he taught and did. Maryam writes her teacher’s name under the kite. Now she can explain where each idea came from."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a skill you learnt by watching. How would you explain it to a friend?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "I can say which words come from a source and which example helped me understand them."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:44",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/16/44"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:21",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/33/21"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "631",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:631"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Islamic Studies Book · Junior Level",
+      "file": "Islamic_books2/568958581-My-First-Islamic-Studies-Book-Junior-Level.pdf",
+      "locator": "Reading 1 · PDF pp. 6–8",
+      "usage": "Markaz Muʿādh Bin Jabal, first edition (2019). Topic and vocabulary for this reading."
+    }
+  ]
+}
