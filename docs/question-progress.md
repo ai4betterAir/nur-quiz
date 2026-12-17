@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **5,426 questions** across 1,122 readings. These include 1,104 stories with 5,240 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. That makes 4,969 additions in 1,072 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,556 active questions across the site.
+Islamic Studies now has **5,466 questions** across 1,132 readings. These include 1,114 stories with 5,280 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. That makes 5,009 additions in 1,082 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,596 active questions across the site.
+
+[Open Prophet Muhammad ﷺ Life Story for Kids](https://ai4betterair.github.io/nur-quiz/lifekids.html) · [Review all 10 readings](lifekids-plan.md)
 
 [Open Muhammad ﷺ · An Exemplar of Love, Humility and Compassion](https://ai4betterair.github.io/nur-quiz/exemplar.html) · [Review all 28 lessons](exemplar-plan.md)
 
@@ -108,7 +110,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | The Night Journey Workbook | 20 | 80 | Five sections and 60 extra unscored matches. [Page map and sources](nightwork-plan.md). |
 | When the Moon Split · Chapter 1 Notebook | 16 | 64 | Four sections, a family tree and 48 unscored matches. [Page map and sources](moon-plan.md). |
 | Muhammad ﷺ · An Exemplar of Love, Humility and Compassion | 28 | 112 | Seven chapters and 84 unscored matches. [Page map and sources](exemplar-plan.md). |
-| **Total** | **1,072** | **4,969** | |
+| Prophet Muhammad ﷺ Life Story for Kids | 10 | 40 | Five sections and 30 unscored matches. [Page map and sources](lifekids-plan.md). |
+| **Total** | **1,082** | **5,009** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -117,14 +120,14 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
 | Qur’an | 13 | 533 | 546 |
-| Hadith | 5 | 721 | 726 |
-| Seerah | 28 | 898 | 926 |
+| Hadith | 5 | 737 | 742 |
+| Seerah | 28 | 910 | 938 |
 | Fiqh (Islamic Rulings) | 5 | 210 | 215 |
 | Islamic History | 21 | 533 | 554 |
 | Prophets in Islam | 375 | 549 | 924 |
 | Worship (Ibadah) | 5 | 499 | 504 |
-| Islamic Manners and Character | 5 | 1026 | 1031 |
-| **Islamic Studies** | **457** | **4,969** | **5,426** |
+| Islamic Manners and Character | 5 | 1038 | 1043 |
+| **Islamic Studies** | **457** | **5,009** | **5,466** |
 
 ## Review still needed
 
@@ -12614,3 +12617,113 @@ Muhammad ﷺ · An Exemplar of Love, Humility and Compassion · Chapter 7 · Les
 2. What did Abū Bakr remind the listeners about Allah?
 3. Why was the mention of earlier messengers in 3:144 important at that moment?
 4. Which response best puts the closing lesson into practice?
+
+### 1073. [The Ribbon Through the Family Tree](https://ai4betterair.github.io/nur-quiz/story.html?id=lifekids_ribbon)
+
+Prophet Muhammad ﷺ Life Story for Kids · Reading 1 · Family and care in Makkah · PDF pp. 3–4, 7, 10 · A family tree shows relationships. A ribbon can also show how responsibility passed from one person to another.
+
+[Answers and explanations](../quiz/lifekids_ribbon_quiz.json) · [Source map](lifekids-plan.md#reading-plan)
+
+1. Which city belongs at the beginning of Yusuf’s story?
+2. What does bint tell Yusuf in the name Āminah bint Wahb?
+3. Which name appears both in the father’s full name and on the ribbon after Āminah?
+4. Why does Yusuf move the ribbon across the family tree?
+
+### 1074. [The Bowl That Filled Again](https://ai4betterair.github.io/nur-quiz/story.html?id=lifekids_bowl)
+
+Prophet Muhammad ﷺ Life Story for Kids · Reading 2 · Ḥalīmah’s household · PDF pp. 5, 11 · We can notice a blessing in something ordinary and show gratitude by taking good care of it.
+
+[Answers and explanations](../quiz/lifekids_bowl_quiz.json) · [Source map](lifekids-plan.md#reading-plan)
+
+1. What made a bowl of milk especially precious in the childhood story?
+2. Which change does the story connect with the baby’s arrival?
+3. What does verse 16:66 help Layla notice at breakfast?
+4. Why does Layla stop pouring even though milk is left?
+
+### 1075. [What Belongs in the Retelling?](https://ai4betterair.github.io/nur-quiz/story.html?id=lifekids_basin)
+
+Prophet Muhammad ﷺ Life Story for Kids · Reading 3 · The childhood account from Anas · PDF pp. 6, 11 · When retelling a report, keep the details it gives and say when it leaves a question open.
+
+[Answers and explanations](../quiz/lifekids_basin_quiz.json) · [Source map](lifekids-plan.md#reading-plan)
+
+1. What do the two drawings on Amal’s page represent together?
+2. Which action is attributed to Jibrīl in this account?
+3. Why does Amal choose a caption about play instead of a number candle?
+4. Which answer is most careful if someone asks whether Anas gave a different age?
+
+### 1076. [Would You Believe the Warning?](https://ai4betterair.github.io/nur-quiz/story.html?id=lifekids_hill)
+
+Prophet Muhammad ﷺ Life Story for Kids · Reading 4 · Truthfulness at al-Ṣafā · PDF pp. 4, 8, 11 · People remember whether our words have proved true over time.
+
+[Answers and explanations](../quiz/lifekids_hill_quiz.json) · [Source map](lifekids-plan.md#reading-plan)
+
+1. Whom did the Prophet ﷺ call together at al-Ṣafā in this report?
+2. What did the listeners rely on when they said they would believe him?
+3. What was the purpose of mentioning riders in the valley?
+4. A headline says the crowd watched riders attack. What has the writer mixed up?
+
+### 1077. [The Key with the Green Tag](https://ai4betterair.github.io/nur-quiz/story.html?id=lifekids_key)
+
+Prophet Muhammad ﷺ Life Story for Kids · Reading 5 · Truthfulness and keeping a trust · PDF pp. 4, 10–12 · Honesty means telling what happened. Keeping a trust also means taking care of what someone gave you.
+
+[Answers and explanations](../quiz/lifekids_key_quiz.json) · [Source map](lifekids-plan.md#reading-plan)
+
+1. What made the missing object easier to spot under the watering can?
+2. Which action shows Mariam applying the meaning of al-Ṣādiq before she finds the key?
+3. Which action most directly applies the instruction in Qur’an 4:58?
+4. Why does Mariam ask for a clip after she has already told the truth?
+
+### 1078. [A Tug on a Thick Cloak](https://ai4betterair.github.io/nur-quiz/story.html?id=lifekids_cloak)
+
+Prophet Muhammad ﷺ Life Story for Kids · Reading 6 · Gentleness when treated roughly · PDF pp. 8, 12 · The Prophet ﷺ responded generously. We can learn gentleness while keeping safe boundaries.
+
+[Answers and explanations](../quiz/lifekids_cloak_quiz.json) · [Source map](lifekids-plan.md#reading-plan)
+
+1. Why is the thick edge of the cloak important to Anas’s account?
+2. What did the man want after catching up with the Prophet ﷺ?
+3. Which pair of actions shows how the Prophet ﷺ responded?
+4. A child at school has a sleeve pulled hard. Which response combines safety and restraint?
+
+### 1079. [How Would He Know Them?](https://ai4betterair.github.io/nur-quiz/story.html?id=lifekids_brothers)
+
+Prophet Muhammad ﷺ Life Story for Kids · Reading 7 · Believers who came later · PDF pp. 8, 12 · The Prophet ﷺ spoke with affection about believers who would come after his own lifetime.
+
+[Answers and explanations](../quiz/lifekids_brothers_quiz.json) · [Source map](lifekids-plan.md#reading-plan)
+
+1. Why were the people listening surprised by the wish to see his brothers?
+2. Who were still to come when the Prophet ﷺ spoke of his brothers in this report?
+3. What helps the owner pick out particular horses in the example?
+4. Which connection explains why the Prophet ﷺ used the example of the horses?
+
+### 1080. [A Prayer Kept for His People](https://ai4betterair.github.io/nur-quiz/story.html?id=lifekids_prayer)
+
+Prophet Muhammad ﷺ Life Story for Kids · Reading 8 · Concern for the ummah · PDF pp. 8–9, 12 · The Prophet ﷺ cared about his community. Asking Allah on someone’s behalf depends on Allah’s permission.
+
+[Answers and explanations](../quiz/lifekids_prayer_quiz.json) · [Source map](lifekids-plan.md#reading-plan)
+
+1. What does ummah mean in the two accounts Sami hears?
+2. Why does Sami draw two open hands beside the first account?
+3. For which occasion was the special prayer in the second account reserved?
+4. Which note should Sami add so that his explanation agrees with Qur’an 2:255?
+
+### 1081. [The Quiet End of the Lunch Table](https://ai4betterair.github.io/nur-quiz/story.html?id=lifekids_quiet)
+
+Prophet Muhammad ﷺ Life Story for Kids · Reading 9 · Noticing a need without embarrassing anyone · PDF pp. 8, 12–14 · Notice possible needs, avoid guesses about people and make it easy to ask privately. People who ask openly deserve kindness too.
+
+[Answers and explanations](../quiz/lifekids_quiet_quiz.json) · [Source map](lifekids-plan.md#reading-plan)
+
+1. What does Hana know for certain at the end of lunch?
+2. Why might a person in need be overlooked in the Prophet’s teaching?
+3. Which message gives the teacher an observation without pretending to know the whole story?
+4. How does the teacher make help available while protecting privacy?
+
+### 1082. [One Small Step Before Sleep](https://ai4betterair.github.io/nur-quiz/story.html?id=lifekids_tomorrow)
+
+Prophet Muhammad ﷺ Life Story for Kids · Reading 10 · Trusting Allah and making an effort · PDF pp. 9–10, 12–14 · Make a useful effort, ask Allah for help and pay attention to the person in front of you.
+
+[Answers and explanations](../quiz/lifekids_tomorrow_quiz.json) · [Source map](lifekids-plan.md#reading-plan)
+
+1. What worried Adam as he finished the bedtime story?
+2. How did Adam practise something useful before going to sleep?
+3. Why did the plan change in the morning?
+4. Which choice follows the teaching about effort and trust before a class presentation?

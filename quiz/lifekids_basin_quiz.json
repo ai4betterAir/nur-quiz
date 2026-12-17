@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What do the two drawings on Amal’s page represent together?",
+    "options": [
+      "A prize and a race",
+      "A well and a drinking cup",
+      "A basin and the water used in the account",
+      "A lamp and rain on a window"
+    ],
+    "answer": "A basin and the water used in the account",
+    "explanation": "The gold basin and the drop of water recall two details in Anas’s account.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_basin",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which action is attributed to Jibrīl in this account?",
+    "options": [
+      "Writing a caption under the picture",
+      "Drawing a number candle",
+      "Washing the young Prophet’s heart",
+      "Calling the other children back to play"
+    ],
+    "answer": "Washing the young Prophet’s heart",
+    "explanation": "Anas relates that the angel washed the heart with Zamzam water.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_basin",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Amal choose a caption about play instead of a number candle?",
+    "options": [
+      "Anas describes the activity without giving a precise age.",
+      "The report gives a date but no setting.",
+      "Her brother has already written the age.",
+      "She knows the event happened on a birthday."
+    ],
+    "answer": "Anas describes the activity without giving a precise age.",
+    "explanation": "The activity is part of the report she checked. An exact age would need other evidence.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_basin",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which answer is most careful if someone asks whether Anas gave a different age?",
+    "options": [
+      "He says the children were all the same age.",
+      "He must have meant a different age.",
+      "His account here gives no age to compare.",
+      "He gives an exact age in the last line."
+    ],
+    "answer": "His account here gives no age to compare.",
+    "explanation": "A detail left out of a report is different from a detail that contradicts another account.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_basin",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

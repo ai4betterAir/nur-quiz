@@ -1,0 +1,86 @@
+{
+  "id": "lifekids_basin",
+  "title": "What Belongs in the Retelling?",
+  "subtitle": "The childhood account from Anas",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "lifekids_basin",
+  "status": "draft",
+  "editorialNote": "Prophet Muhammad ﷺ Life Story for Kids · Reading 3 · The childhood account from Anas · PDF pp. 6, 11. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Amal has drawn a golden basin and a blue drop of water. Her little brother wants to put a number candle beside them. How old was the Prophet ﷺ when this happened?",
+  "sections": [
+    {
+      "heading": "A childhood miracle",
+      "certainty": "editorial",
+      "label": "Reading 3 · The childhood account from Anas · PDF pp. 6, 11",
+      "paragraphs": [
+        "Anas ibn Mālik relates that the young Muḥammad ﷺ was playing with other children when the angel Jibrīl came. In this miracle Jibrīl opened his chest, washed his heart with Zamzam water in a golden basin and restored it. The children hurried for help. When they came back, they found him alive."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A careful answer",
+      "certainty": "editorial",
+      "label": "Reading 3 · The childhood account from Anas · PDF pp. 6, 11",
+      "paragraphs": [
+        "The short article suggests an age. Amal checks the account from Anas in Ṣaḥīḥ Muslim. It tells her what was happening at the time, but gives no exact age. She leaves off the candle and writes “while he was playing with other children” beneath her drawing."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could you say if one version of a story gives a detail that another version leaves out?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "When retelling a report, keep the details it gives and say when it leaves a question open."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162c",
+      "usage": "Report used for the childhood account from anas.",
+      "url": "https://sunnah.com/muslim:162c"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Prophet Muhammad ﷺ Life Story for Kids",
+      "file": "Islamic_books2/934328382-Life-of-Nabi-SAW.pdf",
+      "locator": "Reading 3 · The childhood account from Anas · PDF pp. 6, 11",
+      "usage": "Noor Academy, 18 August 2025. Article theme and context."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Material of the basin",
+        "Gold"
+      ],
+      [
+        "Source of the water",
+        "Zamzam"
+      ],
+      [
+        "Detail left open by Anas",
+        "Exact age"
+      ]
+    ]
+  }
+}

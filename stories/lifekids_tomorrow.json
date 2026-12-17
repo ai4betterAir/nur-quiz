@@ -1,0 +1,108 @@
+{
+  "id": "lifekids_tomorrow",
+  "title": "One Small Step Before Sleep",
+  "subtitle": "Trusting Allah and making an effort",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "lifekids_tomorrow",
+  "status": "draft",
+  "editorialNote": "Prophet Muhammad ﷺ Life Story for Kids · Reading 10 · Trusting Allah and making an effort · PDF pp. 9–10, 12–14. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "The last page of the bedtime story is open on Adam’s blanket. Tomorrow he will welcome a new pupil to his class. He wants to be kind, but what if he forgets what to say?",
+  "sections": [
+    {
+      "heading": "Something useful tonight",
+      "certainty": "editorial",
+      "label": "Reading 10 · Trusting Allah and making an effort · PDF pp. 9–10, 12–14",
+      "paragraphs": [
+        "His father reminds him of the Prophet’s teaching to make an effort in what helps, ask Allah for help and keep going. Adam practises one sentence with his father. “Would you like me to show you where we keep the paints?” He asks Allah to make it easy to be welcoming."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Room for an answer",
+      "certainty": "editorial",
+      "label": "Reading 10 · Trusting Allah and making an effort · PDF pp. 9–10, 12–14",
+      "paragraphs": [
+        "In the morning the new pupil says she would rather see the library. Adam smiles. He knows the way there too. He had planned his first words, and listening helped him work out the next ones. Trusting Allah gave him courage to try."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which small kindness could you prepare for tomorrow, and how could you leave room for the other person to choose?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Make a useful effort, ask Allah for help and pay attention to the person in front of you."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2664",
+      "usage": "Report used for trusting allah and making an effort.",
+      "url": "https://sunnah.com/muslim:2664"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:159",
+      "usage": "Qur’anic teaching on trusting allah and making an effort.",
+      "url": "https://quran.com/3/159"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:21",
+      "usage": "Qur’anic teaching on trusting allah and making an effort.",
+      "url": "https://quran.com/33/21"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Prophet Muhammad ﷺ Life Story for Kids",
+      "file": "Islamic_books2/934328382-Life-of-Nabi-SAW.pdf",
+      "locator": "Reading 10 · Trusting Allah and making an effort · PDF pp. 9–10, 12–14",
+      "usage": "Noor Academy, 18 August 2025. Article theme and context."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Adam’s preparation",
+        "Practised a welcome"
+      ],
+      [
+        "What he asked Allah for",
+        "Help to be welcoming"
+      ],
+      [
+        "Pupil’s choice",
+        "The library"
+      ]
+    ]
+  }
+}

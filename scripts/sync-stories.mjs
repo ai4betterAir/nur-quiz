@@ -236,6 +236,11 @@ const collections = [
     first: "exemplar_valley", parts: 7, bookends: false
   },
   {
+    id: "lifekids", title: "Prophet Muhammad ﷺ Life Story for Kids", page: "lifekids.html",
+    source: "934328382-Life-of-Nabi-SAW.pdf",
+    first: "lifekids_ribbon", parts: 5, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

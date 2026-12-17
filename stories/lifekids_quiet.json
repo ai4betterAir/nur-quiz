@@ -1,0 +1,97 @@
+{
+  "id": "lifekids_quiet",
+  "title": "The Quiet End of the Lunch Table",
+  "subtitle": "Noticing a need without embarrassing anyone",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "lifekids_quiet",
+  "status": "draft",
+  "editorialNote": "Prophet Muhammad ﷺ Life Story for Kids · Reading 9 · Noticing a need without embarrassing anyone · PDF pp. 8, 12–14. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "At the end of lunch, Hana sees a classmate close an empty lunch box. Was the lunch delicious? Was there any lunch at all? From where she sits, Hana cannot tell.",
+  "sections": [
+    {
+      "heading": "A need that goes unnoticed",
+      "certainty": "editorial",
+      "label": "Reading 9 · Noticing a need without embarrassing anyone · PDF pp. 8, 12–14",
+      "paragraphs": [
+        "The Prophet ﷺ drew attention to a person who lacks enough to live on, yet does not ask others for help. People may miss the need altogether. Qur’an 2:273 also describes how someone unfamiliar with a person’s circumstances can think they have enough."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A quiet way to help",
+      "certainty": "editorial",
+      "label": "Reading 9 · Noticing a need without embarrassing anyone · PDF pp. 8, 12–14",
+      "paragraphs": [
+        "Hana speaks privately to her teacher. She explains what she saw and what she does not know. The teacher reminds the whole class that anyone who needs lunch can ask privately. No names are announced."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could a school do so that a pupil who needs help does not have to ask in front of everyone?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Notice possible needs, avoid guesses about people and make it easy to ask privately. People who ask openly deserve kindness too."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1479",
+      "usage": "Report used for noticing a need without embarrassing anyone.",
+      "url": "https://sunnah.com/bukhari:1479"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:273",
+      "usage": "Qur’anic teaching on noticing a need without embarrassing anyone.",
+      "url": "https://quran.com/2/273"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Prophet Muhammad ﷺ Life Story for Kids",
+      "file": "Islamic_books2/934328382-Life-of-Nabi-SAW.pdf",
+      "locator": "Reading 9 · Noticing a need without embarrassing anyone · PDF pp. 8, 12–14",
+      "usage": "Noor Academy, 18 August 2025. Article theme and context."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "What Hana saw",
+        "An empty box"
+      ],
+      [
+        "What she could not know",
+        "Whether anyone ate"
+      ],
+      [
+        "A trusted helper",
+        "The teacher"
+      ]
+    ]
+  }
+}

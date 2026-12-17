@@ -1,0 +1,97 @@
+{
+  "id": "lifekids_key",
+  "title": "The Key with the Green Tag",
+  "subtitle": "Truthfulness and keeping a trust",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "lifekids_key",
+  "status": "draft",
+  "editorialNote": "Prophet Muhammad ﷺ Life Story for Kids · Reading 5 · Truthfulness and keeping a trust · PDF pp. 4, 10–12. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Mariam’s teacher gives her the key to the class seed cupboard. It has a green tag with a tiny bean painted on it. After gardening, Mariam reaches into her pocket. The key is gone.",
+  "sections": [
+    {
+      "heading": "Two words from the story",
+      "certainty": "editorial",
+      "label": "Reading 5 · Truthfulness and keeping a trust · PDF pp. 4, 10–12",
+      "paragraphs": [
+        "Mariam remembers two words she learnt about the Prophet ﷺ. Al-Ṣādiq means the truthful one. Al-Amīn means the trustworthy one. She tells her teacher that she has lost the key and explains where she last used it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Back to its owner",
+      "certainty": "editorial",
+      "label": "Reading 5 · Truthfulness and keeping a trust · PDF pp. 4, 10–12",
+      "paragraphs": [
+        "Together they retrace her steps and spot the green tag under a watering can. Qur’an 4:58 teaches us to return what has been entrusted to us. Mariam takes the key back to her teacher and asks for a clip to keep it secure next time."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "If Mariam had been unable to find the key, how could she still have acted responsibly?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Honesty means telling what happened. Keeping a trust also means taking care of what someone gave you."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:58",
+      "usage": "Qur’anic teaching on truthfulness and keeping a trust.",
+      "url": "https://quran.com/4/58"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6094",
+      "usage": "Report used for truthfulness and keeping a trust.",
+      "url": "https://sunnah.com/bukhari:6094"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Prophet Muhammad ﷺ Life Story for Kids",
+      "file": "Islamic_books2/934328382-Life-of-Nabi-SAW.pdf",
+      "locator": "Reading 5 · Truthfulness and keeping a trust · PDF pp. 4, 10–12",
+      "usage": "Noor Academy, 18 August 2025. Article theme and context."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Green tag",
+        "Helped find the key"
+      ],
+      [
+        "Honest words",
+        "Admitted the loss"
+      ],
+      [
+        "Keeping a trust",
+        "Returned the key"
+      ]
+    ]
+  }
+}

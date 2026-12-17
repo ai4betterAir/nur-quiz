@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What does Hana know for certain at the end of lunch?",
+    "options": [
+      "Her classmate had forgotten to pack food.",
+      "The box was empty when she saw it.",
+      "Her classmate had eaten nothing.",
+      "There had been a large lunch."
+    ],
+    "answer": "The box was empty when she saw it.",
+    "explanation": "The same empty box could follow several different events. Hana only saw the end.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_quiet",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why might a person in need be overlooked in the Prophet’s teaching?",
+    "options": [
+      "They never spend time with other people.",
+      "They always tell everyone what they need.",
+      "They can always buy enough food.",
+      "They may never ask anyone for help."
+    ],
+    "answer": "They may never ask anyone for help.",
+    "explanation": "Others may assume a person has enough because they have not heard a request.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_quiet",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which message gives the teacher an observation without pretending to know the whole story?",
+    "options": [
+      "I know the family never packs lunch.",
+      "I saw an empty box and I am unsure whether there was lunch.",
+      "An empty box proves there was plenty to eat.",
+      "Everyone knows what happened at home."
+    ],
+    "answer": "I saw an empty box and I am unsure whether there was lunch.",
+    "explanation": "The message says what Hana saw and leaves the uncertain part open.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_quiet",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How does the teacher make help available while protecting privacy?",
+    "options": [
+      "Explain a private way to ask that anyone can use.",
+      "Check one child’s lunch box in front of everyone.",
+      "Ask the class to guess who needs lunch.",
+      "Read out a list of families at assembly."
+    ],
+    "answer": "Explain a private way to ask that anyone can use.",
+    "explanation": "Everyone hears the invitation, and nobody is singled out.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_quiet",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

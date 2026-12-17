@@ -1,0 +1,97 @@
+{
+  "id": "lifekids_hill",
+  "title": "Would You Believe the Warning?",
+  "subtitle": "Truthfulness at al-Ṣafā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "lifekids_hill",
+  "status": "draft",
+  "editorialNote": "Prophet Muhammad ﷺ Life Story for Kids · Reading 4 · Truthfulness at al-Ṣafā · PDF pp. 4, 8, 11. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Imagine standing below a hill. A person higher up can see beyond it. If that person warns you about something out of sight, what would help you decide whether to believe the warning?",
+  "sections": [
+    {
+      "heading": "A question for Quraysh",
+      "certainty": "editorial",
+      "label": "Reading 4 · Truthfulness at al-Ṣafā · PDF pp. 4, 8, 11",
+      "paragraphs": [
+        "The Prophet ﷺ stood on al-Ṣafā and called groups of Quraysh together. He asked whether they would believe him if he warned them of riders preparing to attack. They said they would. In their experience, he had always told the truth."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why the question mattered",
+      "certainty": "editorial",
+      "label": "Reading 4 · Truthfulness at al-Ṣafā · PDF pp. 4, 8, 11",
+      "paragraphs": [
+        "The riders were an example in a question. The Prophet ﷺ then warned the people of punishment. The word al-Ṣādiq means the truthful one. A reputation like that grows through choices made long before a difficult message has to be delivered."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What small truth could matter today even if the person listening cannot check it?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "People remember whether our words have proved true over time."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4770",
+      "usage": "Report used for truthfulness at al-ṣafā.",
+      "url": "https://sunnah.com/bukhari:4770"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6094",
+      "usage": "Report used for truthfulness at al-ṣafā.",
+      "url": "https://sunnah.com/bukhari:6094"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Prophet Muhammad ﷺ Life Story for Kids",
+      "file": "Islamic_books2/934328382-Life-of-Nabi-SAW.pdf",
+      "locator": "Reading 4 · Truthfulness at al-Ṣafā · PDF pp. 4, 8, 11",
+      "usage": "Noor Academy, 18 August 2025. Article theme and context."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Place of the gathering",
+        "Al-Ṣafā"
+      ],
+      [
+        "Example in the question",
+        "Riders in the valley"
+      ],
+      [
+        "Meaning of al-Ṣādiq",
+        "The truthful one"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "lifekids_ribbon",
+  "title": "The Ribbon Through the Family Tree",
+  "subtitle": "Family and care in Makkah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "lifekids_ribbon",
+  "status": "draft",
+  "editorialNote": "Prophet Muhammad ﷺ Life Story for Kids · Reading 1 · Family and care in Makkah · PDF pp. 3–4, 7, 10. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Yusuf lays a blue ribbon on a family tree. He wants it to tell the story of the people who cared for the young Prophet Muḥammad ﷺ. The ribbon has to travel in a surprising direction.",
+  "sections": [
+    {
+      "heading": "Two names for parents",
+      "certainty": "editorial",
+      "label": "Reading 1 · Family and care in Makkah · PDF pp. 3–4, 7, 10",
+      "paragraphs": [
+        "Muḥammad ﷺ was born in Makkah. His mother was Āminah bint Wahb. His father was ʿAbdullāh ibn ʿAbd al-Muṭṭalib. Bint means daughter of, and ibn means son of. These words help Yusuf find the next generation on each side."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Follow the ribbon",
+      "certainty": "editorial",
+      "label": "Reading 1 · Family and care in Makkah · PDF pp. 3–4, 7, 10",
+      "paragraphs": [
+        "The Prophet ﷺ lost his parents early in life. Yusuf starts the ribbon at Āminah. When she died, the boy’s grandfather ʿAbd al-Muṭṭalib cared for him. His uncle Abū Ṭālib took over when his grandfather died. Yusuf moves across to the father’s side of the tree to reach them both. He remembers how Sūrat al-Ḍuḥā speaks of Allah giving an orphan shelter."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "If you had two colours of ribbon, how would you show the difference between a family connection and a turn caring for someone?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A family tree shows relationships. A ribbon can also show how responsibility passed from one person to another."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:6",
+      "usage": "Qur’anic teaching on family and care in makkah.",
+      "url": "https://quran.com/93/6"
+    },
+    {
+      "id": "text-2",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Muḥammad",
+      "usage": "Historical background in Turkish on Muḥammad.",
+      "url": "https://islamansiklopedisi.org.tr/muhammed"
+    },
+    {
+      "id": "text-3",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Āminah",
+      "usage": "Historical background in Turkish on Āminah.",
+      "url": "https://islamansiklopedisi.org.tr/amine"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Prophet Muhammad ﷺ Life Story for Kids",
+      "file": "Islamic_books2/934328382-Life-of-Nabi-SAW.pdf",
+      "locator": "Reading 1 · Family and care in Makkah · PDF pp. 3–4, 7, 10",
+      "usage": "Noor Academy, 18 August 2025. Article theme and context."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Daughter of Wahb",
+        "Āminah"
+      ],
+      [
+        "Father of Muḥammad ﷺ",
+        "ʿAbdullāh"
+      ],
+      [
+        "Uncle who cared for him",
+        "Abū Ṭālib"
+      ]
+    ]
+  }
+}

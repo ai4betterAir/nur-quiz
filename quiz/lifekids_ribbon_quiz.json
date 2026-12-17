@@ -1,0 +1,86 @@
+[
+  {
+    "question": "Which city belongs at the beginning of Yusuf’s story?",
+    "options": [
+      "Qubāʾ",
+      "Makkah",
+      "Ṭāʾif",
+      "Madinah"
+    ],
+    "answer": "Makkah",
+    "explanation": "Makkah was the birthplace of the Prophet ﷺ.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_ribbon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does bint tell Yusuf in the name Āminah bint Wahb?",
+    "options": [
+      "Wahb was Āminah’s brother.",
+      "Āminah was Wahb’s daughter.",
+      "Āminah was Wahb’s mother.",
+      "Wahb was Āminah’s son."
+    ],
+    "answer": "Āminah was Wahb’s daughter.",
+    "explanation": "Bint means daughter of. It links Āminah to her father.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_ribbon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which name appears both in the father’s full name and on the ribbon after Āminah?",
+    "options": [
+      "ʿAbd al-Muṭṭalib",
+      "Wahb",
+      "Yusuf",
+      "Abū Ṭālib"
+    ],
+    "answer": "ʿAbd al-Muṭṭalib",
+    "explanation": "ʿAbdullāh was the son of ʿAbd al-Muṭṭalib. This grandfather cared for the boy after Āminah died.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_ribbon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Yusuf move the ribbon across the family tree?",
+    "options": [
+      "The ribbon marks a change of name.",
+      "The next carers were relatives on the father’s side.",
+      "The family left Makkah at that moment.",
+      "The dates on the two branches are identical."
+    ],
+    "answer": "The next carers were relatives on the father’s side.",
+    "explanation": "He moves from the boy’s mother to his paternal grandfather and then to a paternal uncle.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lifekids_ribbon",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

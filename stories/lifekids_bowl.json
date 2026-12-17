@@ -1,0 +1,108 @@
+{
+  "id": "lifekids_bowl",
+  "title": "The Bowl That Filled Again",
+  "subtitle": "Ḥalīmah’s household",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "lifekids_bowl",
+  "status": "draft",
+  "editorialNote": "Prophet Muhammad ﷺ Life Story for Kids · Reading 2 · Ḥalīmah’s household · PDF pp. 5, 11. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Layla pours milk into a bowl for breakfast. Last night she heard a story about a family for whom even a little milk was precious. She stops pouring when she has enough.",
+  "sections": [
+    {
+      "heading": "A difficult season",
+      "certainty": "editorial",
+      "label": "Reading 2 · Ḥalīmah’s household · PDF pp. 5, 11",
+      "paragraphs": [
+        "In the story of the Prophet’s childhood, Ḥalīmah al-Saʿdiyyah took the baby Muḥammad ﷺ into her care. Food was scarce. The account tells how her family noticed a change after his arrival. Their animals gave milk again, and the family had more to eat."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second helping",
+      "certainty": "editorial",
+      "label": "Reading 2 · Ḥalīmah’s household · PDF pp. 5, 11",
+      "paragraphs": [
+        "Sūrat al-Naḥl draws our attention to the milk we receive from livestock. It also teaches gratitude for what Allah provides. Layla thanks Allah. She can always pour a little more later. For now, she wants to finish what is in her bowl."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What work has to happen before a bowl of food reaches your table?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We can notice a blessing in something ordinary and show gratitude by taking good care of it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:66",
+      "usage": "Reflection on provision and gratitude alongside the biographical account.",
+      "url": "https://quran.com/16/66"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:114",
+      "usage": "Reflection on provision and gratitude alongside the biographical account.",
+      "url": "https://quran.com/16/114"
+    },
+    {
+      "id": "text-3",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Ḥalīmah",
+      "usage": "Historical background in Turkish on Ḥalīmah.",
+      "url": "https://islamansiklopedisi.org.tr/halime"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Prophet Muhammad ﷺ Life Story for Kids",
+      "file": "Islamic_books2/934328382-Life-of-Nabi-SAW.pdf",
+      "locator": "Reading 2 · Ḥalīmah’s household · PDF pp. 5, 11",
+      "usage": "Noor Academy, 18 August 2025. Article theme and context."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Family’s difficulty",
+        "Too little food"
+      ],
+      [
+        "Foster mother",
+        "Ḥalīmah"
+      ],
+      [
+        "Gift from the animals",
+        "Milk"
+      ]
+    ]
+  }
+}

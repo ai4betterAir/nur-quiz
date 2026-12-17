@@ -1,0 +1,108 @@
+{
+  "id": "lifekids_prayer",
+  "title": "A Prayer Kept for His People",
+  "subtitle": "Concern for the ummah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "lifekids_prayer",
+  "status": "draft",
+  "editorialNote": "Prophet Muhammad ﷺ Life Story for Kids · Reading 8 · Concern for the ummah · PDF pp. 8–9, 12. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Sami has heard the word ummah twice this evening. It means a community. In the two accounts his grandmother is reading, it means the people who follow the Prophet Muḥammad ﷺ.",
+  "sections": [
+    {
+      "heading": "A prayer with tears",
+      "certainty": "editorial",
+      "label": "Reading 8 · Concern for the ummah · PDF pp. 8–9, 12",
+      "paragraphs": [
+        "In one account the Prophet ﷺ recited verses that mention Ibrāhīm and ʿĪsā. He raised his hands, prayed for his own community and wept. Jibrīl brought a message of reassurance from Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A request for a later day",
+      "certainty": "editorial",
+      "label": "Reading 8 · Concern for the ummah · PDF pp. 8–9, 12",
+      "paragraphs": [
+        "In another account, the Prophet ﷺ explains that he kept a special prayer for the Day of Resurrection. He would ask Allah on behalf of his ummah. This is called intercession. Qur’an 2:255 teaches that no one can intercede without Allah’s permission. Sami draws two open hands beside the first account and writes “a prayer saved” beside the second."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What do the two accounts tell you about whom the Prophet ﷺ remembered in his prayers?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Prophet ﷺ cared about his community. Asking Allah on someone’s behalf depends on Allah’s permission."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "202",
+      "usage": "Report used for concern for the ummah.",
+      "url": "https://sunnah.com/muslim:202"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "199a",
+      "usage": "Report used for concern for the ummah.",
+      "url": "https://sunnah.com/muslim:199a"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:255",
+      "usage": "Qur’anic teaching on concern for the ummah.",
+      "url": "https://quran.com/2/255"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Prophet Muhammad ﷺ Life Story for Kids",
+      "file": "Islamic_books2/934328382-Life-of-Nabi-SAW.pdf",
+      "locator": "Reading 8 · Concern for the ummah · PDF pp. 8–9, 12",
+      "usage": "Noor Academy, 18 August 2025. Article theme and context."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Community of followers",
+        "Ummah"
+      ],
+      [
+        "Brought reassurance",
+        "Jibrīl"
+      ],
+      [
+        "Asking on others’ behalf",
+        "Intercession"
+      ]
+    ]
+  }
+}
