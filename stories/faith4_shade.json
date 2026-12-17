@@ -1,0 +1,69 @@
+{
+  "id": "faith4_shade",
+  "title": "The Stop by the Shady Tree",
+  "subtitle": "What is missing from the picnic map?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith4_shade",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · C3 · Istinjāʾ · PDF pp. 189–200. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Hamza’s class is planning a long walk. Their map shows a path, a shady tree for lunch and a drinking tap. His little brother has a question. “Where can I go to the toilet?”",
+  "sections": [
+    {
+      "heading": "A place other people use",
+      "certainty": "editorial",
+      "label": "Story and teaching · C3 · Istinjāʾ · PDF pp. 189–200",
+      "paragraphs": [
+        "The teacher explains that istinjāʾ means cleaning oneself after using the toilet. The chapter also asks where people should go. A hadith warns against relieving oneself on a path people use or in the shade where they rest."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two marks on the map",
+      "certainty": "editorial",
+      "label": "Story and teaching · C3 · Istinjāʾ · PDF pp. 189–200",
+      "paragraphs": [
+        "The teacher checks the park guide. There are toilets with washing facilities near the entrance and beside the playground. Hamza marks both. Now someone can ask for a stop early and have privacy."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Plan a walk with an adult. Locate a toilet and a place to wash before you set out."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Planning a private stop helps people keep clean and protects places everyone uses."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "269",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:269"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "C3 · Istinjāʾ · PDF pp. 189–200",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

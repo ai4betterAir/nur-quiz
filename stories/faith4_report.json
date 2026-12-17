@@ -1,0 +1,69 @@
+{
+  "id": "faith4_report",
+  "title": "The Part Missing from the Ledger",
+  "subtitle": "What could a travelling companion tell Khadījah that figures could not?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith4_report",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · F4 · Early career and marriage · PDF pp. 427–442. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Adam’s class runs a pretend shop. The till shows a profit, but Adam cannot tell from the total whether anyone spoke kindly to a customer. His teacher opens the chapter on the early work and marriage of Muḥammad ﷺ.",
+  "sections": [
+    {
+      "heading": "After the trading journey",
+      "certainty": "editorial",
+      "label": "Story and teaching · F4 · Early career and marriage · PDF pp. 427–442",
+      "paragraphs": [
+        "The chapter describes a successful trip for Khadījah. Maysarah, who travelled with Muḥammad ﷺ, gave her a favourable report about his character. The book describes how his gentle speech impressed her. Adam puts the report beside the figures."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What did you notice?",
+      "certainty": "editorial",
+      "label": "Story and teaching · F4 · Early career and marriage · PDF pp. 427–442",
+      "paragraphs": [
+        "Qur’an 33:70 calls believers to speak rightly. In the pretend shop, Adam changes “Every customer was delighted” to “I heard Sara explain the price twice when a customer asked.” He knows what he heard. He cannot know what every customer felt."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Describe a kind action you saw without guessing what the other person thought."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A careful report can tell us about someone’s conduct in a way a total cannot."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:70",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/33/70"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "F4 · Early career and marriage · PDF pp. 427–442",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

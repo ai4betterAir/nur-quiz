@@ -1,0 +1,79 @@
+[
+  {
+    "question": "What object did the reply identify?",
+    "options": [
+      "A saddle strap",
+      "A water jar",
+      "The king’s measuring cup",
+      "A trader’s purse"
+    ],
+    "answer": "The king’s measuring cup",
+    "explanation": "The men were told that the king’s measuring cup was missing.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_cup",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What was promised for bringing it back?",
+    "options": [
+      "A new saddle",
+      "A camel-load of grain",
+      "A herd of camels",
+      "A silver cup"
+    ],
+    "answer": "A camel-load of grain",
+    "explanation": "The reward was a load of provisions carried by a camel. The book describes grain.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_cup",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does the speaker guarantee in verse 72?",
+    "options": [
+      "That each traveller has seen the cup",
+      "That the cup is already back",
+      "That the king will join the search",
+      "That the promised reward will be given"
+    ],
+    "answer": "That the promised reward will be given",
+    "explanation": "The guarantee concerns the offer to whoever brings back the cup.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_cup",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Hanan leave the third column empty at this point?",
+    "options": [
+      "The two verses give no proof against a named person",
+      "The brothers have already gone home",
+      "The reply never names the missing item",
+      "Nobody has asked what was lost"
+    ],
+    "answer": "The two verses give no proof against a named person",
+    "explanation": "The exchange identifies the loss and the reward. Establishing responsibility would take further evidence.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_cup",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

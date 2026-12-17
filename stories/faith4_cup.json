@@ -1,0 +1,79 @@
+{
+  "id": "faith4_cup",
+  "title": "A Reward on the Road",
+  "subtitle": "Can an announcement tell you who took something?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith4_cup",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · E4 · The great famine · PDF pp. 327–360. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "On the road from Egypt, Yūsuf’s brothers hear a call and turn back. They ask what has been lost. As her class reads the exchange, Hanan divides her page into “Missing”, “Offered” and “Proved”.",
+  "sections": [
+    {
+      "heading": "The reply",
+      "certainty": "editorial",
+      "label": "Story and teaching · E4 · The great famine · PDF pp. 327–360",
+      "paragraphs": [
+        "The answer names the king’s measuring cup. A camel-load of grain is promised to whoever brings it back. The speaker guarantees the reward. Hanan puts the cup in her first column and a loaded camel in the second."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "An empty column",
+      "certainty": "editorial",
+      "label": "Story and teaching · E4 · The great famine · PDF pp. 327–360",
+      "paragraphs": [
+        "A friend wants to write a name under “Proved”. Hanan goes back to verses 71 and 72. They tell her what is missing and what is offered for its return. She needs more information before putting anyone’s name in the third column."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Write a short lost-property notice for a library book. How can you ask for its return without accusing anyone?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An offer of a reward gives people a reason to help. It does not establish who took an object."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:71",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/12/71"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:72",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/12/72"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "E4 · The great famine · PDF pp. 327–360",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

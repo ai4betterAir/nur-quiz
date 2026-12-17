@@ -1,0 +1,99 @@
+{
+  "id": "faith4_scroll",
+  "title": "The Line Above the Names",
+  "subtitle": "Why did the teacher ask for a longer strip of paper?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith4_scroll",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · A3 · Belief in revealed books · PDF pp. 55–76. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Ilyas cuts out the last line of Sūrah al-Aʿlā for a display about earlier scriptures. It names Ibrāhīm and Mūsā. His teacher reads the heading, “What did the scriptures teach?” She hands the strip back.",
+  "sections": [
+    {
+      "heading": "Reading upwards",
+      "certainty": "editorial",
+      "label": "Story and teaching · A3 · Belief in revealed books · PDF pp. 55–76",
+      "paragraphs": [
+        "Ilyas opens the page again. Verses 16 and 17 contrast choosing this worldly life with the Hereafter, which is better and lasts longer. Verse 18 connects the teaching with earlier scriptures. Then come the two names."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "A display that answers",
+      "certainty": "editorial",
+      "label": "Story and teaching · A3 · Belief in revealed books · PDF pp. 55–76",
+      "paragraphs": [
+        "He adds the earlier lines above the names. His little sister points first to the comparison and then to the names. Now she can tell him both what the passage teaches and whose scriptures it mentions."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make two headings, “What is taught?” and “Who is named?” Put one detail under each."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Reading the surrounding verses helps us follow a reference to earlier revelation."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "87:16",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/87/16"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "87:17",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/87/17"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "87:18",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/87/18"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "87:19",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/87/19"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "A3 · Belief in revealed books · PDF pp. 55–76",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

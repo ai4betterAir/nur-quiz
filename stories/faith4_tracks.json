@@ -1,0 +1,79 @@
+{
+  "id": "faith4_tracks",
+  "title": "A Trail Across the Hall",
+  "subtitle": "How did the mark get past a clean doormat?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith4_tracks",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · C2 · Ṭahārah · PDF pp. 175–188. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "A line of brown marks crosses the hall. Idris wipes them away. On his next trip from the garden the marks appear again, even though his shoes are by the door.",
+  "sections": [
+    {
+      "heading": "A clue at ankle height",
+      "certainty": "editorial",
+      "label": "Story and teaching · C2 · Ṭahārah · PDF pp. 175–188",
+      "paragraphs": [
+        "His sister spots the wet hem of his long trousers brushing the floor. Idris changes and washes the muddy hem. Then they clean the hall again. This time the marks stay gone."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two parts of the lesson",
+      "certainty": "editorial",
+      "label": "Story and teaching · C2 · Ṭahārah · PDF pp. 175–188",
+      "paragraphs": [
+        "Their lesson on ṭahārah, or purity and cleanliness, covers clothing and surroundings. Qur’an 74:4 draws their attention to garments. A saying in Ṣaḥīḥ Muslim gives purification an important place in faith. The children use ordinary mud to practise looking after both clothes and home."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Find two places that could be marked by one muddy object. Where would you start cleaning?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Looking for the source of a mess can help us care for our clothes and shared spaces."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "74:4",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/74/4"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "223",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:223"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "C2 · Ṭahārah · PDF pp. 175–188",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

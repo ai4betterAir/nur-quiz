@@ -1,0 +1,69 @@
+{
+  "id": "faith4_name",
+  "title": "The Name on the Family Page",
+  "subtitle": "Why did a name make the neighbours curious?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith4_name",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · F1 · The birth of the Prophet ﷺ · PDF pp. 384–398. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At home, Yasin asks why his parents chose his name. The next day he opens the Grade 4 account of the Prophet’s birth. People in that story have a question about a name too.",
+  "sections": [
+    {
+      "heading": "Grandfather’s choice",
+      "certainty": "editorial",
+      "label": "Story and teaching · F1 · The birth of the Prophet ﷺ · PDF pp. 384–398",
+      "paragraphs": [
+        "The book relates that the baby’s grandfather, ʿAbd al-Muṭṭalib, chose the name Muḥammad. The name was unusual among the people around him. The chapter explains its meaning as someone often praised."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two different questions",
+      "certainty": "editorial",
+      "label": "Story and teaching · F1 · The birth of the Prophet ﷺ · PDF pp. 384–398",
+      "paragraphs": [
+        "Yasin adds a bookmark at Qur’an 48:29, which identifies Muḥammad ﷺ as Allah’s Messenger. Beside his textbook he puts the question “Why did people ask about the name?” Beside the verse he puts “What does this passage tell us about his mission?”"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Ask someone how a name was chosen. Can you separate its meaning from the story of choosing it?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A name’s meaning, the account of how it was chosen and a person’s mission answer different questions."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "48:29",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/48/29"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "F1 · The birth of the Prophet ﷺ · PDF pp. 384–398",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

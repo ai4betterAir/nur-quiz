@@ -1,0 +1,75 @@
+[
+  {
+    "question": "Which word did Lina’s book use for a required duty?",
+    "options": [
+      "Farḍ",
+      "Nafl",
+      "Ḥarām",
+      "Makrūh"
+    ],
+    "answer": "Farḍ",
+    "explanation": "The glossary pairs farḍ with a duty that is required.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_labels",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which label in the story means voluntary?",
+    "options": [
+      "Makrūh",
+      "Farḍ",
+      "Nafl",
+      "Ḥarām"
+    ],
+    "answer": "Nafl",
+    "explanation": "An act described as nafl is voluntary.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_labels",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What was wrong with the two matching red labels?",
+    "options": [
+      "They used the wrong colour for every definition",
+      "They made “disliked” and “forbidden” mean the same thing",
+      "They made a required duty sound voluntary",
+      "They placed two copies of nafl together"
+    ],
+    "answer": "They made “disliked” and “forbidden” mean the same thing",
+    "explanation": "The glossary makes a distinction between makrūh and ḥarām. Matching definitions hid that difference.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_labels",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Lina leave one example blank after reading Qur’an 16:116?",
+    "options": [
+      "She wanted her partner to guess instead",
+      "She had run out of red paper",
+      "She thought the word had no meaning",
+      "She lacked a sound basis for making that judgement"
+    ],
+    "answer": "She lacked a sound basis for making that judgement",
+    "explanation": "The warning is about making false claims. Checking a case with a teacher is a responsible choice.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_labels",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "id": "faith4_pace",
+  "title": "Three Lines Before Breakfast",
+  "subtitle": "How could reading less help Maryam hear more?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith4_pace",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · C1 · Tilāwah · PDF pp. 158–174. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Maryam has five minutes before breakfast. Yesterday she tried to recite a whole page of the Qur’an before the toast popped up. Today her grandfather asks her to listen as he reads just three lines.",
+  "sections": [
+    {
+      "heading": "Room for the words",
+      "certainty": "editorial",
+      "label": "Story and teaching · C1 · Tilāwah · PDF pp. 158–174",
+      "paragraphs": [
+        "Maryam hears the end of a word she had rushed past. Grandfather explains that tilāwah means recitation. Qur’an 73:4 teaches a measured way of reciting. She takes her turn slowly and asks him to listen again."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A place to return to",
+      "certainty": "editorial",
+      "label": "Story and teaching · C1 · Tilāwah · PDF pp. 158–174",
+      "paragraphs": [
+        "They put a bookmark after the third line. The Prophet ﷺ taught the value of regular deeds, even small ones. Three lines suit Maryam this morning. On Saturday they have time to sit together for longer."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Read a short passage with a teacher. Which part became clearer when you slowed down?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A manageable routine can leave room for careful recitation."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "73:4",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/73/4"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6465",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6465"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "C1 · Tilāwah · PDF pp. 158–174",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

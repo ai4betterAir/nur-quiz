@@ -1,0 +1,69 @@
+{
+  "id": "faith4_seat",
+  "title": "A Seat Beside Grandfather",
+  "subtitle": "Would there still be room when the visitors arrived?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith4_seat",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · F3 · A visit to Yathrib · PDF pp. 415–426. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "After reading about the journey to Yathrib and the loss of Āminah on the return, Aliyah turns to the chapter’s next scene in Makkah. She draws a small mat beside a larger one near the Kaʿbah. Her brother asks why they are so close.",
+  "sections": [
+    {
+      "heading": "An important visit",
+      "certainty": "editorial",
+      "label": "Story and teaching · F3 · A visit to Yathrib · PDF pp. 415–426",
+      "paragraphs": [
+        "In the book, ʿAbd al-Muṭṭalib cared for his young grandson Muḥammad ﷺ. Even when important leaders visited, he called the child to sit close to him. Aliyah moves the paper figures representing the visitors to leave room."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "At Grandma’s house",
+      "certainty": "editorial",
+      "label": "Story and teaching · F3 · A visit to Yathrib · PDF pp. 415–426",
+      "paragraphs": [
+        "Qur’an 93:9 warns against mistreating an orphan. When relatives arrive at Grandma’s house, Aliyah notices a younger cousin standing at the edge of the room. She moves her bag and invites him to sit beside her."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you make room for a child who feels left out when adults are busy?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An ordinary choice about where a child sits can show that the child is welcome."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:9",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/93/9"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "F3 · A visit to Yathrib · PDF pp. 415–426",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

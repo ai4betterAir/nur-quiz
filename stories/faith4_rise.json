@@ -1,0 +1,69 @@
+{
+  "id": "faith4_rise",
+  "title": "Listening for Praise",
+  "subtitle": "Can the same idea appear in two different phrases?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith4_rise",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · D2 · Remembrance during prayer · PDF p. 244. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Ayman and his sister listen to their teacher explain the words that follow rukūʿ, the bow in prayer. Ayman is listening for the meaning of praise. He taps his finger when he hears it. To his surprise, he taps twice.",
+  "sections": [
+    {
+      "heading": "On the way up",
+      "certainty": "editorial",
+      "label": "Story and teaching · D2 · Remembrance during prayer · PDF p. 244",
+      "paragraphs": [
+        "They read Abū Hurayrah’s description of the Prophet’s prayer. As the Prophet ﷺ rose from bowing, he said words meaning that Allah hears whoever praises Him. Ayman’s sister asks him to find the word about listening."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Standing upright",
+      "certainty": "editorial",
+      "label": "Story and teaching · D2 · Remembrance during prayer · PDF p. 244",
+      "paragraphs": [
+        "In qawmah, the upright position after the bow, the Prophet ﷺ praised his Lord. Ayman hears the meaning “Our Lord, praise belongs to You.” He can now explain his two taps. The first phrase speaks of Allah hearing praise. In the next, the worshipper offers praise directly."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Explain the two phrases in your own words. Which one mentions hearing, and which one addresses our Lord directly?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The words on rising and the words while upright both involve praise, each in a different way."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "789",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:789"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "D2 · Remembrance during prayer · PDF p. 244",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

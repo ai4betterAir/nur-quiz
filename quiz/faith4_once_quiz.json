@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What were the children about to use to change their notes?",
+    "options": [
+      "A stamp",
+      "A bookmark",
+      "An eraser",
+      "A ruler"
+    ],
+    "answer": "An eraser",
+    "explanation": "They checked their sources before rubbing anything out.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_once",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "In the demonstration by ʿUthmān, how many times did he wash his face?",
+    "options": [
+      "Once",
+      "Four times",
+      "Twice",
+      "Three times"
+    ],
+    "answer": "Three times",
+    "explanation": "The account of ʿUthmān describes three washes of the face.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_once",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which label fits the account from Ibn ʿAbbās in al-Bukhārī 157?",
+    "options": [
+      "Three washes of the face only",
+      "A description of the call to prayer",
+      "A list of things to take on a trip",
+      "One wash of each part being washed"
+    ],
+    "answer": "One wash of each part being washed",
+    "explanation": "Ibn ʿAbbās described washing once in this report.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_once",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why can both notes stay on the page?",
+    "options": [
+      "They record two different accounts of washing",
+      "One number tells how many pupils were there",
+      "They are both counts of wiping the head",
+      "One describes a meal and the other a journey"
+    ],
+    "answer": "They record two different accounts of washing",
+    "explanation": "The accounts describe washing once and washing three times. The textbook explains the distinction for the face.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_once",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

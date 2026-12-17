@@ -1,0 +1,69 @@
+{
+  "id": "faith4_circle",
+  "title": "A Greeting That Travels",
+  "subtitle": "How many names will fit on a page?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith4_circle",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · D3 · Tashahhud · PDF p. 245. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Zara tries to write the names of everyone she wants to include in a greeting of peace. She reaches the bottom of the page before she gets past her cousins. Grandma remembers an account about people naming individuals during prayer.",
+  "sections": [
+    {
+      "heading": "A wider greeting",
+      "certainty": "editorial",
+      "label": "Story and teaching · D3 · Tashahhud · PDF p. 245",
+      "paragraphs": [
+        "In the tashahhud taught by the Prophet ﷺ, the worshipper sends peace upon the Prophet and asks for peace upon us and upon Allah’s righteous servants. The report explains how far that greeting reaches, in heaven and on earth."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Room beyond the page",
+      "certainty": "editorial",
+      "label": "Story and teaching · D3 · Tashahhud · PDF p. 245",
+      "paragraphs": [
+        "Zara draws a circle around her list. Outside the circle she writes, “People whose names I have never learnt.” She will keep the list for her letters. She no longer worries about fitting every name into the greeting."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a greeting that includes a whole group. Who might receive it without being named?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The words about Allah’s righteous servants include people far beyond those we know."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "831",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:831"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "D3 · Tashahhud · PDF p. 245",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

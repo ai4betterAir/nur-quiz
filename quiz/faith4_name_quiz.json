@@ -1,0 +1,75 @@
+[
+  {
+    "question": "Who chooses the baby’s name in the textbook account?",
+    "options": [
+      "His grandfather ʿAbd al-Muṭṭalib",
+      "His uncle Abū Ṭālib",
+      "A visitor from Yathrib",
+      "A merchant on a journey"
+    ],
+    "answer": "His grandfather ʿAbd al-Muṭṭalib",
+    "explanation": "The chapter describes the grandfather choosing the name Muḥammad.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_name",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What meaning does the chapter give for Muḥammad?",
+    "options": [
+      "A generous visitor",
+      "A trusted friend",
+      "Often praised",
+      "A frequent traveller"
+    ],
+    "answer": "Often praised",
+    "explanation": "The name is connected with praise in the explanation on the family page.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_name",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why were people curious about the choice according to the chapter?",
+    "options": [
+      "The family had kept the name secret",
+      "The visitors had chosen a name themselves",
+      "The name was unusual among them",
+      "Every baby nearby had that name"
+    ],
+    "answer": "The name was unusual among them",
+    "explanation": "The book explains the questions through how uncommon the choice seemed.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_name",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which note would Yasin need the textbook account to support beyond Qur’an 48:29?",
+    "options": [
+      "Muḥammad ﷺ is Allah’s Messenger",
+      "The verse describes his role as Messenger",
+      "The verse names Muḥammad ﷺ",
+      "The grandfather chose the baby’s name"
+    ],
+    "answer": "The grandfather chose the baby’s name",
+    "explanation": "The verse identifies the Messenger. The family decision is a detail from the textbook.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_name",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

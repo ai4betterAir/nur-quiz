@@ -1,0 +1,79 @@
+{
+  "id": "faith4_once",
+  "title": "Two Accounts at the Basin",
+  "subtitle": "Did one of the readers lose a line?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith4_once",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · C5 · Wuḍūʾ · PDF pp. 207–230. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Haris and Afia compare notes on wuḍūʾ. Beside washing the face, Haris wrote “once” and Afia wrote “three times”. They open their books again before either of them reaches for an eraser.",
+  "sections": [
+    {
+      "heading": "What the reports describe",
+      "certainty": "editorial",
+      "label": "Story and teaching · C5 · Wuḍūʾ · PDF pp. 207–230",
+      "paragraphs": [
+        "Ibn ʿAbbās reported that the Prophet ﷺ washed the parts to be washed once. Another account describes ʿUthmān demonstrating wuḍūʾ. In that demonstration he washed his face three times."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two headings",
+      "certainty": "editorial",
+      "label": "Story and teaching · C5 · Wuḍūʾ · PDF pp. 207–230",
+      "paragraphs": [
+        "The Grade 4 chapter separates what is required for washing the face from the practice of washing it three times. Haris and Afia add the names of the reports to their notes. Their teacher also reminds them that wiping the head has its own instructions."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Describe a task done once and the same task repeated carefully. What information would a reader need to tell the accounts apart?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Read what each witness described before deciding two accounts disagree."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "157",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:157"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "159",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:159"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "C5 · Wuḍūʾ · PDF pp. 207–230",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

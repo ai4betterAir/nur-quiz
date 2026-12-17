@@ -1,0 +1,79 @@
+{
+  "id": "faith4_grain",
+  "title": "The King’s Other Picture",
+  "subtitle": "What did the class miss when everyone drew cows?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith4_grain",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · E3 · The meaning of dreams · PDF pp. 297–326. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Every desk in Talha’s class has a picture of the cows in the king’s dream. Their teacher asks them to cover the animals and show the other part of the dream. Only one pupil has anything left to show.",
+  "sections": [
+    {
+      "heading": "At the king’s court",
+      "certainty": "editorial",
+      "label": "Story and teaching · E3 · The meaning of dreams · PDF pp. 297–326",
+      "paragraphs": [
+        "Talha reads Qur’an 12:43 again. The king also described seven green ears of grain and others that were dry. An ear is the part of a cereal plant that holds the grains. Talha draws one full green group and another dry group."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The question reaches Yūsuf",
+      "certainty": "editorial",
+      "label": "Story and teaching · E3 · The meaning of dreams · PDF pp. 297–326",
+      "paragraphs": [
+        "In verse 46, the man who takes the question to Yūsuf mentions both the animals and the grain. Talha puts the passages side by side. The speaker has changed, but the two pictures he needs are the same."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Retell a short message to a partner. Ask them to draw its two most important details. Did both arrive?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Comparing the two accounts helps us see which details the messenger carried accurately."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:43",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/12/43"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:46",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/12/46"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "E3 · The meaning of dreams · PDF pp. 297–326",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

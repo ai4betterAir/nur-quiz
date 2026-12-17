@@ -1,0 +1,75 @@
+[
+  {
+    "question": "Where were Idris’s shoes when the marks came back?",
+    "options": [
+      "Under the table",
+      "Beside the garden tap",
+      "By the door",
+      "On his feet"
+    ],
+    "answer": "By the door",
+    "explanation": "The shoes were already off when Idris crossed the hall.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_tracks",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What kept brushing the floor?",
+    "options": [
+      "His schoolbag",
+      "The bottom of his trousers",
+      "A loose shoelace",
+      "A wet towel"
+    ],
+    "answer": "The bottom of his trousers",
+    "explanation": "The muddy hem reached the floor as he walked.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_tracks",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which part of the clean-up connects most directly with Qur’an 74:4?",
+    "options": [
+      "Counting the footprints",
+      "Washing the trousers",
+      "Opening the garden gate",
+      "Moving the doormat"
+    ],
+    "answer": "Washing the trousers",
+    "explanation": "The verse refers specifically to garments, which are clothes.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_tracks",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the second clean-up last longer?",
+    "options": [
+      "They wiped the hall without looking at the hem",
+      "They cleaned both the source and the marked floor",
+      "They left the shoes closer to the door",
+      "They waited for someone else to cross first"
+    ],
+    "answer": "They cleaned both the source and the marked floor",
+    "explanation": "Cleaning the floor alone left the wet hem ready to make another trail.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_tracks",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

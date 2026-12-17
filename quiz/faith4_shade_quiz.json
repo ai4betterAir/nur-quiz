@@ -1,0 +1,75 @@
+[
+  {
+    "question": "What did Hamza’s brother need to find?",
+    "options": [
+      "A lunch table",
+      "A toilet",
+      "A bus stop",
+      "A drinking tap"
+    ],
+    "answer": "A toilet",
+    "explanation": "The first map showed a tap and a lunch stop but no toilet.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_shade",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Where was the second set of toilets marked?",
+    "options": [
+      "Inside the classroom",
+      "Beside the playground",
+      "Under the lunch tree",
+      "On the walking path"
+    ],
+    "answer": "Beside the playground",
+    "explanation": "The park guide showed facilities at the entrance and by the playground.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_shade",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the report mention both paths and shady resting places?",
+    "options": [
+      "People depend on them for walking and resting",
+      "Only children are allowed there",
+      "They both have drinking taps",
+      "They are always far from the entrance"
+    ],
+    "answer": "People depend on them for walking and resting",
+    "explanation": "The warning protects shared places that other people use.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_shade",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "A new route has a tap but no toilet marked. What should the class check next?",
+    "options": [
+      "Which tree makes the darkest shade",
+      "Where a private toilet with washing facilities is available",
+      "Whether the tap can fill a large bottle",
+      "How many picnic rugs they can carry"
+    ],
+    "answer": "Where a private toilet with washing facilities is available",
+    "explanation": "The tap alone tells them nothing about privacy or where to use a toilet.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_shade",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

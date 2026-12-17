@@ -1,0 +1,79 @@
+{
+  "id": "faith4_honour",
+  "title": "One Title for Two People",
+  "subtitle": "Why did ʿUmar use the same title for two people?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith4_honour",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · G2 · Bilāl · PDF pp. 483–502. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Amin reads how Bilāl held firmly to his faith while he was enslaved and how Abū Bakr secured his freedom. Then his teacher shares a saying of ʿUmar. Amin hears the same respectful title twice.",
+  "sections": [
+    {
+      "heading": "Two people in one sentence",
+      "certainty": "editorial",
+      "label": "Story and teaching · G2 · Bilāl · PDF pp. 483–502",
+      "paragraphs": [
+        "In the report, ʿUmar speaks of Abū Bakr as a leader among them. He gives the same honour to the person Abū Bakr freed, Bilāl. Amin draws a line under each name. The second mention makes him pause. He had been thinking only about the person who gave help."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Bilāl speaks for himself",
+      "certainty": "editorial",
+      "label": "Story and teaching · G2 · Bilāl · PDF pp. 483–502",
+      "paragraphs": [
+        "In another report, Bilāl asks Abū Bakr to let him devote himself to Allah’s work if he had bought him for Allah’s sake. Amin adds a final heading to his page, “What Bilāl wanted to do”."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Retell the lesson once beginning with Abū Bakr and once beginning with Bilāl. What becomes clearer in the second telling?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We can honour an act of help while listening carefully to the person who received it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3754",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:3754"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3755",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:3755"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "G2 · Bilāl · PDF pp. 483–502",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "faith4_sprout",
+  "title": "Who Kept the Bean Alive?",
+  "subtitle": "What did the gardener need?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith4_sprout",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · A1 · Belief in Allah · PDF pp. 11–34. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "A green shoot curls out of the pot on Sami’s windowsill. “I grew it all by myself,” he tells his sister. She hands him a pencil. “Draw everything you used.”",
+  "sections": [
+    {
+      "heading": "A crowded page",
+      "certainty": "editorial",
+      "label": "Story and teaching · A1 · Belief in Allah · PDF pp. 11–34",
+      "paragraphs": [
+        "Sami draws the watering can. Where did the water come from? He adds rain, then the sun that warmed the sill. He draws his own hands and remembers the lunch that gave him energy to work. The page fills up."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One more line",
+      "certainty": "editorial",
+      "label": "Story and teaching · A1 · Belief in Allah · PDF pp. 11–34",
+      "paragraphs": [
+        "The class reads Qur’an 35:15. People need Allah, who is free of need and worthy of praise. Under his picture Sami writes, “I cared for the bean with what Allah gave me.” He checks the soil before putting the can away."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose an ordinary job. Name two things you were given that made it possible."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We depend on Allah even when we do a job well ourselves."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "35:15",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/35/15"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "A1 · Belief in Allah · PDF pp. 11–34",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

@@ -196,6 +196,11 @@ const collections = [
     first: "faith3_voices", parts: 7, bookends: false
   },
   {
+    id: "faith4", title: "My Faith Islam · Grade 4", page: "faith4.html",
+    source: "398922274-My-Faith-Islam-4-Children.pdf",
+    first: "faith4_sprout", parts: 7, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

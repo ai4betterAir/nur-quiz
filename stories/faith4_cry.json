@@ -1,0 +1,69 @@
+{
+  "id": "faith4_cry",
+  "title": "The Sound Behind the Curtain",
+  "subtitle": "Can a good plan change when a child cries?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith4_cry",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · B2 · Respect for children · PDF pp. 101–130. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Behind the curtain at story time, a little boy starts to cry. His mother is trying to gather their bags. Asha has practised a long final scene and wants to read every line. She watches her teacher quietly shorten the ending.",
+  "sections": [
+    {
+      "heading": "A plan for prayer",
+      "certainty": "editorial",
+      "label": "Story and teaching · B2 · Respect for children · PDF pp. 101–130",
+      "paragraphs": [
+        "Later the teacher shares a report. The Prophet ﷺ sometimes planned to lead a long prayer. Hearing a child cry, he would shorten it because he did not want to cause hardship for the child’s mother."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another chance",
+      "certainty": "editorial",
+      "label": "Story and teaching · B2 · Respect for children · PDF pp. 101–130",
+      "paragraphs": [
+        "Asha saves the longer scene for the next meeting. She offers to bring the mother’s bag to the door. Walking home, she wonders how different the afternoon would have been if someone had scolded the little boy."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you make a gathering easier for a parent and child without drawing attention to them?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Taking a child seriously may mean changing a plan we liked."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "707",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:707"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "B2 · Respect for children · PDF pp. 101–130",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

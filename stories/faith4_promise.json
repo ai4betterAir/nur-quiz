@@ -1,0 +1,89 @@
+{
+  "id": "faith4_promise",
+  "title": "Who Will Keep Watch?",
+  "subtitle": "Is a big group the same as a good plan?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith4_promise",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · E1 · Yūsuf as a child · PDF pp. 255–274. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Before a class outing, Mariam hears three older pupils say they will all look after the youngest child. Her teacher asks each one, “Who will stay beside her when the game begins?” Nobody answers.",
+  "sections": [
+    {
+      "heading": "Before the brothers left",
+      "certainty": "editorial",
+      "label": "Story and teaching · E1 · Yūsuf as a child · PDF pp. 255–274",
+      "paragraphs": [
+        "In Sūrah Yūsuf, the brothers asked their father to let Yūsuf go out to enjoy himself and play. They promised to watch over him. Yaʿqūb said the separation would sadden him. He feared a wolf might reach Yūsuf while they were distracted."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A reply about strength",
+      "certainty": "editorial",
+      "label": "Story and teaching · E1 · Yūsuf as a child · PDF pp. 255–274",
+      "paragraphs": [
+        "The brothers spoke of how strong a group they were. Mariam notices that strength and attention are different. On the school outing, a teacher takes charge of supervision and the pupils agree how to include the youngest child in the game."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a team task. What question would tell you whether everyone knows their part?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A promise to take care of someone deserves careful thought about what could go wrong."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:12",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/12/12"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:13",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/12/13"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:14",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/12/14"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "E1 · Yūsuf as a child · PDF pp. 255–274",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "faith4_pardon",
+  "title": "A Prayer in the First Person",
+  "subtitle": "Who does “I” mean when a new person says the prayer?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith4_pardon",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · D5 · Istighfār · PDF p. 247. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Faris reads that Abū Bakr asked the Prophet ﷺ to teach him a supplication to say in prayer. Faris writes Abū Bakr’s name above the word “I”. His teacher asks, “And when you say it?”",
+  "sections": [
+    {
+      "heading": "Taking responsibility",
+      "certainty": "editorial",
+      "label": "Story and teaching · D5 · Istighfār · PDF p. 247",
+      "paragraphs": [
+        "The prayer begins with an admission that the speaker has wronged himself. It recognises that Allah alone forgives sins. Faris thinks of the time he blamed the wind for scattering his sister’s papers after he left a window open."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two requests",
+      "certainty": "editorial",
+      "label": "Story and teaching · D5 · Istighfār · PDF p. 247",
+      "paragraphs": [
+        "He finds a request for forgiveness and another for mercy. When Faris uses these words, he is asking for himself. He also tells his sister what happened and helps put her pages back in order."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Find the difference between “a mistake happened” and “I made a mistake”. When might the second sentence help someone?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A prayer for pardon gives the speaker words to acknowledge a personal wrong and seek Allah’s mercy."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "834",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:834"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "D5 · Istighfār · PDF p. 247",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

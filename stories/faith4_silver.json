@@ -1,0 +1,79 @@
+{
+  "id": "faith4_silver",
+  "title": "What the Silver Could Never Measure",
+  "subtitle": "Can a handful of coins tell you what a person is worth?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith4_silver",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · E2 · Yūsuf in Egypt · PDF pp. 275–296. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "During a lesson about Yūsuf, a pupil puts a little pile of silver paper circles beneath the heading “What Yūsuf was worth”. Amina looks at the heading for a long time. Something about it feels wrong.",
+  "sections": [
+    {
+      "heading": "What changed hands",
+      "certainty": "editorial",
+      "label": "Story and teaching · E2 · Yūsuf in Egypt · PDF pp. 275–296",
+      "paragraphs": [
+        "After the travellers found Yūsuf, he was sold for a very low price. Qur’an 12:20 describes just a few silver coins. Amina moves the circles to a new heading, “What the buyers paid”. She leaves the exact number blank."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What Allah gave",
+      "certainty": "editorial",
+      "label": "Story and teaching · E2 · Yūsuf in Egypt · PDF pp. 275–296",
+      "paragraphs": [
+        "As Yūsuf reached maturity, Allah gave him wisdom and knowledge. Amina reads verse 22 twice. She adds these gifts to a different part of the page. The small price tells her how the sellers treated him. It cannot tell her the value of a person."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would you change a museum label that confused the price someone paid with a human life’s worth?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The sale tells us about a transaction. Yūsuf’s worth cannot be measured in coins."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:20",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/12/20"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:22",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/12/22"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "E2 · Yūsuf in Egypt · PDF pp. 275–296",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

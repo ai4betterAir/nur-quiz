@@ -1,0 +1,69 @@
+{
+  "id": "faith4_year",
+  "title": "Four Leaves on a Wheel",
+  "subtitle": "Can a paper wheel help you read two Arabic words?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith4_year",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · D7 · Seasons · PDF p. 252. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Sana cuts a circle into four coloured sections. For spring she draws a new leaf and writes الربيع (ar-rabīʿ). For summer she draws a leaf in bright sun and writes الصيف (aṣ-ṣayf).",
+  "sections": [
+    {
+      "heading": "Around the wheel",
+      "certainty": "editorial",
+      "label": "Story and teaching · D7 · Seasons · PDF p. 252",
+      "paragraphs": [
+        "Her autumn leaf turns gold beside الخريف (al-kharīf). For winter she draws a fallen leaf and writes الشتاء (ash-shitāʾ). Her cousin’s garden stays green in winter. They agree to use the pictures as memory clues for this wheel."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The order in a verse",
+      "certainty": "editorial",
+      "label": "Story and teaching · D7 · Seasons · PDF p. 252",
+      "paragraphs": [
+        "In Sūrah Quraysh, verse 2, Sana finds the winter journey mentioned before the summer one. She puts her finger on winter and moves it straight across to summer. Those two parts of her wheel are opposite each other."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make a four-part wheel starting with a different season. Can you still find the two words from the verse?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The four Arabic names help us recognise the seasons even when a passage names only two."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "106:2",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/106/2"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "D7 · Seasons · PDF p. 252",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "faith4_chairs",
+  "title": "An Extra Row Before Sunset",
+  "subtitle": "Who should move the extra chairs?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith4_chairs",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · B1 · Respect for workers · PDF pp. 79–100. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Just before a community supper, the organiser asks Mr Karim to set out another forty chairs. He is already preparing the hall for guests. The doors will open in ten minutes. Sam sees him look from the clock to the stack.",
+  "sections": [
+    {
+      "heading": "Time to count again",
+      "certainty": "editorial",
+      "label": "Story and teaching · B1 · Respect for workers · PDF pp. 79–100",
+      "paragraphs": [
+        "Sam’s uncle asks how many people are still coming. Only twelve need seats. He asks three adult volunteers to bring those chairs while Mr Karim finishes clearing the entrance. Sam puts a paper menu at each place."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Why the adults helped",
+      "certainty": "editorial",
+      "label": "Story and teaching · B1 · Respect for workers · PDF pp. 79–100",
+      "paragraphs": [
+        "Sam’s uncle explains a teaching given in a time when people were enslaved. The Prophet ﷺ warned against burdening those under one’s authority beyond their ability and instructed people to help with heavy tasks. The family applies that lesson to the work in the hall."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a job that has grown too large. What can be left out, and who could share the rest?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Respect for workers includes checking what we ask of them and helping when a job is difficult."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "30",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:30"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "B1 · Respect for workers · PDF pp. 79–100",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

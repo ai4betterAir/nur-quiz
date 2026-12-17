@@ -1,0 +1,69 @@
+{
+  "id": "faith4_drawer",
+  "title": "Room in the Top Drawer",
+  "subtitle": "Does joining a family mean sharing everything?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith4_drawer",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · B3 · Respect for people in need · PDF pp. 131–154. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "When Rafi comes to live with his aunt after losing his parents, his cousins squeeze together to make room for him at the table. He joins their Friday game and takes a turn choosing supper. His small wooden box stays in his bag.",
+  "sections": [
+    {
+      "heading": "A place of his own",
+      "certainty": "editorial",
+      "label": "Story and teaching · B3 · Respect for people in need · PDF pp. 131–154",
+      "paragraphs": [
+        "One cousin spots coloured pencils inside the box and tips them into the family tin. Rafi goes quiet. The pencils were a gift from his father. His aunt helps the children put them back and clears a drawer for Rafi."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A better question",
+      "certainty": "editorial",
+      "label": "Story and teaching · B3 · Respect for people in need · PDF pp. 131–154",
+      "paragraphs": [
+        "In Qur’an 2:220, the family reads about seeking what is best for orphans and living together as brothers and sisters in faith. The next Friday, a cousin asks Rafi which game he wants to play and whether he would like to lend a pencil. He chooses the game and keeps the box closed."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Name one thing a household can share and one thing a person should be able to keep private."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A child can belong fully in a family and still have belongings of their own."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:220",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/220"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "B3 · Respect for people in need · PDF pp. 131–154",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

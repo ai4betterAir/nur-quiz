@@ -1,0 +1,69 @@
+{
+  "id": "faith4_map",
+  "title": "A Compass on a Turning Page",
+  "subtitle": "Does north move when you turn a map?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith4_map",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · D8 · Directions · PDF p. 252. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Zaki draws a compass on his map of the park. He writes الشمال (ash-shamāl) for north at the top and الجنوب (al-janūb) for south below. He adds الشرق (ash-sharq) for east on the right and الغرب (al-gharb) for west on the left.",
+  "sections": [
+    {
+      "heading": "At the bridge",
+      "certainty": "editorial",
+      "label": "Story and teaching · D8 · Directions · PDF p. 252",
+      "paragraphs": [
+        "From the fountain the path runs east to a bridge and then north to a garden. His sister turns the map halfway round. Suddenly the east arrow points towards Zaki’s left hand. The bridge is still east of the fountain. He follows the labels with his finger."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "More than a compass",
+      "certainty": "editorial",
+      "label": "Story and teaching · D8 · Directions · PDF p. 252",
+      "paragraphs": [
+        "Qur’an 2:177 mentions east and west when explaining righteousness. The verse goes on to describe belief and acts of care, including giving to people in need. Zaki can locate the two directions with a compass. For an example of care, he thinks of sharing lunch with a traveller."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw the route from the fountain. Turn the page around and trace the return trip using the compass labels."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A map can turn in our hands while the directions between places stay the same."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:177",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/177"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "D8 · Directions · PDF p. 252",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

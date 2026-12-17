@@ -1,0 +1,75 @@
+[
+  {
+    "question": "Which label did Sana put beside the new spring leaf?",
+    "options": [
+      "الربيع",
+      "الشتاء",
+      "الخريف",
+      "الصيف"
+    ],
+    "answer": "الربيع",
+    "explanation": "Ar-rabīʿ is the Arabic name for spring.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_year",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What does the gold leaf labelled الخريف mean on this wheel?",
+    "options": [
+      "Winter",
+      "Autumn",
+      "Spring",
+      "Summer"
+    ],
+    "answer": "Autumn",
+    "explanation": "Al-kharīf means autumn, the season Sana chose for her golden leaf.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_year",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which Arabic word does Sana touch first to follow the order in Qur’an 106:2?",
+    "options": [
+      "الشتاء",
+      "الربيع",
+      "الصيف",
+      "الخريف"
+    ],
+    "answer": "الشتاء",
+    "explanation": "The verse mentions winter before summer. Ash-shitāʾ means winter.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_year",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does her finger go across the wheel instead of moving one space along it?",
+    "options": [
+      "The summer section is opposite winter",
+      "The wheel has two winter sections",
+      "Both sections have the same label",
+      "The wheel leaves out spring"
+    ],
+    "answer": "The summer section is opposite winter",
+    "explanation": "In the order spring, summer, autumn, winter, the two journey seasons are two spaces apart.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_year",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

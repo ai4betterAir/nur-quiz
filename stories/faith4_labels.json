@@ -1,0 +1,69 @@
+{
+  "id": "faith4_labels",
+  "title": "The Trouble with Two Red Labels",
+  "subtitle": "Should two different words get the same warning label?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith4_labels",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · C4 · A glossary of fiqh · PDF pp. 201–206. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Lina makes a glossary for her fiqh group. She gives ḥarām and makrūh identical red labels that say “forbidden”. Her partner reads the book and asks her to look at the second label again.",
+  "sections": [
+    {
+      "heading": "A difference in meaning",
+      "certainty": "editorial",
+      "label": "Story and teaching · C4 · A glossary of fiqh · PDF pp. 201–206",
+      "paragraphs": [
+        "In this glossary, ḥarām means forbidden. Makrūh describes something disliked that should be avoided. Lina writes a separate explanation for each. Across the page she writes farḍ for a required duty and nafl for a voluntary act."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A word to check",
+      "certainty": "editorial",
+      "label": "Story and teaching · C4 · A glossary of fiqh · PDF pp. 201–206",
+      "paragraphs": [
+        "A friend asks Lina to label a new example. She is unsure, so she leaves a space for the teacher. Qur’an 16:116 warns people against falsely declaring things lawful or unlawful. Knowing a word is only the start of using it carefully."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Write a definition of “voluntary” in your own words. How does it differ from “required”?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A glossary helps us understand terms. Ask a knowledgeable teacher about an unfamiliar case."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:116",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/16/116"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "C4 · A glossary of fiqh · PDF pp. 201–206",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

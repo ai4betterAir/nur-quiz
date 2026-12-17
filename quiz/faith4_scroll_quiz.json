@@ -1,0 +1,80 @@
+[
+  {
+    "question": "What was Ilyas making?",
+    "options": [
+      "A family calendar",
+      "A classroom display",
+      "A shopping list",
+      "A book cover"
+    ],
+    "answer": "A classroom display",
+    "explanation": "His strip of paper was for a display about earlier scriptures.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_scroll",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which two prophets are named at the end of Sūrah al-Aʿlā?",
+    "options": [
+      "Ibrāhīm and Ismāʿīl",
+      "Mūsā and Hārūn",
+      "Dāwūd and Sulaymān",
+      "Ibrāhīm and Mūsā"
+    ],
+    "answer": "Ibrāhīm and Mūsā",
+    "explanation": "Verse 19 names the scriptures of Ibrāhīm and Mūsā.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_scroll",
+    "sourceIds": [
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which comparison should Ilyas place above the names?",
+    "options": [
+      "A newer page is easier to read",
+      "Every journey takes the same time",
+      "A longer scroll is always worth more",
+      "The Hereafter is better and lasts longer"
+    ],
+    "answer": "The Hereafter is better and lasts longer",
+    "explanation": "Verses 16 and 17 compare worldly life with the lasting good of the Hereafter.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_scroll",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the first strip leave the teacher’s question unanswered?",
+    "options": [
+      "It put the verses in reverse order",
+      "It mentioned only one prophet",
+      "It named the prophets but left out the teaching",
+      "It named a different chapter"
+    ],
+    "answer": "It named the prophets but left out the teaching",
+    "explanation": "Verse 18 points back to a teaching. Readers need the preceding lines to see it.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_scroll",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

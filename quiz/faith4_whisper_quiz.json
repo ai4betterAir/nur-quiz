@@ -1,0 +1,75 @@
+[
+  {
+    "question": "When did Layla’s teammate speak to her?",
+    "options": [
+      "On Tuesday morning",
+      "At the start of training",
+      "During the first goal",
+      "After the final whistle"
+    ],
+    "answer": "After the final whistle",
+    "explanation": "The match had finished and the players were in the changing room.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_whisper",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What did Layla remember about the keeper?",
+    "options": [
+      "She had scored twice",
+      "She had saved a hard shot",
+      "She had missed the match",
+      "She had changed teams"
+    ],
+    "answer": "She had saved a hard shot",
+    "explanation": "Layla remembered a successful save as well as the dropped ball.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_whisper",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which excuse would the reminder in Qur’an 50:18 challenge most directly?",
+    "options": [
+      "I forgot our training time",
+      "I did not see the first goal",
+      "Only my friend could hear me",
+      "I could not hear the whistle"
+    ],
+    "answer": "Only my friend could hear me",
+    "explanation": "The verse gives no exception for words spoken to a small audience.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_whisper",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How did Layla give a fairer account of the match?",
+    "options": [
+      "She said her team had won",
+      "She added a true detail her friend had left out",
+      "She said the keeper had caught every ball",
+      "She blamed the referee without evidence"
+    ],
+    "answer": "She added a true detail her friend had left out",
+    "explanation": "Mentioning the save helped her friend see more than one mistake.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_whisper",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

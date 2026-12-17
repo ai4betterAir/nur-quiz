@@ -1,0 +1,69 @@
+{
+  "id": "faith4_quiet",
+  "title": "A Home Without Clamour",
+  "subtitle": "What would the promised home sound like?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith4_quiet",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · G1 · Khadījah · PDF pp. 467–482. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "As Rania reads about Khadījah’s support for the Prophet ﷺ, she reaches the account of hardship during the boycott. The book describes a time of hunger and strain. In the margin Rania writes, “What would rest feel like after that?”",
+  "sections": [
+    {
+      "heading": "News brought by Jibrīl",
+      "certainty": "editorial",
+      "label": "Story and teaching · G1 · Khadījah · PDF pp. 467–482",
+      "paragraphs": [
+        "In a report from Abū Hurayrah, Jibrīl asked the Prophet ﷺ to give Khadījah good news of a home in Paradise. The description mentions two things absent from it, disturbing noise and weariness."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Drawing what is absent",
+      "certainty": "editorial",
+      "label": "Story and teaching · G1 · Khadījah · PDF pp. 467–482",
+      "paragraphs": [
+        "Rania draws a clanging bell and a heavy pack on a separate page. She crosses them out. The bell reminds her of noise and the pack of tiredness. Her little brother asks whether the report mentions a bell. Rania explains that she invented both pictures as reminders."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose a symbol for peace or rest. Explain which part is your idea and which part comes from the account."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The good news for Khadījah describes a place free of disturbance and exhaustion."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3820",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:3820"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "G1 · Khadījah · PDF pp. 467–482",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

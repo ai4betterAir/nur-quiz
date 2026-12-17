@@ -1,0 +1,79 @@
+{
+  "id": "faith4_wind",
+  "title": "News on the Wind",
+  "subtitle": "Which news arrived before the messenger?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith4_wind",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 4 · E5 · The dream comes true · PDF pp. 361–380. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "As the class reads about Yūsuf’s family, Safiya draws a caravan heading home. She puts a small flag beside the moment the messenger arrives. Her teacher points higher up the page. “His father has already noticed something.”",
+  "sections": [
+    {
+      "heading": "While the caravan travels",
+      "certainty": "editorial",
+      "label": "Story and teaching · E5 · The dream comes true · PDF pp. 361–380",
+      "paragraphs": [
+        "When the caravan set out, Yaʿqūb told those around him that he could sense Yūsuf’s scent. Safiya draws a curl of air beside verse 94. She moves it well before the flag."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "At the door",
+      "certainty": "editorial",
+      "label": "Story and teaching · E5 · The dream comes true · PDF pp. 361–380",
+      "paragraphs": [
+        "The bearer of good news later arrived with Yūsuf’s shirt. Verse 96 describes the shirt being laid over Yaʿqūb’s face and his sight returning. Safiya can now retell the two moments in order, first the scent and later the arrival."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Retell the story using just a curl of air and a flag. Which symbol would you point to first?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Reading the events in order shows what Yaʿqūb sensed before anyone brought the shirt to him."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:94",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/12/94"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:96",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/12/96"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 4",
+      "file": "Islamic_books2/398922274-My-Faith-Islam-4-Children.pdf",
+      "locator": "E5 · The dream comes true · PDF pp. 361–380",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 4. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+[
+  {
+    "question": "Which Arabic label means south on Zaki’s compass?",
+    "options": [
+      "الشمال",
+      "الجنوب",
+      "الشرق",
+      "الغرب"
+    ],
+    "answer": "الجنوب",
+    "explanation": "Al-janūb means south.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_map",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which place is east of the fountain?",
+    "options": [
+      "The park entrance",
+      "The picnic shelter",
+      "The drinking tap",
+      "The bridge"
+    ],
+    "answer": "The bridge",
+    "explanation": "The first part of the route goes east from the fountain to the bridge.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_map",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What label should Zaki follow from the bridge back to the fountain?",
+    "options": [
+      "الغرب",
+      "الشمال",
+      "الجنوب",
+      "الشرق"
+    ],
+    "answer": "الغرب",
+    "explanation": "He went east to reach the bridge. The reverse journey goes west, al-gharb, even on a turned page.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_map",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which example helps explain why a compass cannot show all that Qur’an 2:177 teaches?",
+    "options": [
+      "Writing west opposite east",
+      "Marking the top of the page",
+      "Sharing food with a traveller in need",
+      "Drawing a second arrow for north"
+    ],
+    "answer": "Sharing food with a traveller in need",
+    "explanation": "The verse describes actions such as giving to people in need, which a direction alone cannot express.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_map",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]
