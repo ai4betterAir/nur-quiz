@@ -1,0 +1,79 @@
+{
+  "id": "faith3_thread",
+  "title": "A Class That Spans Three Towns",
+  "subtitle": "What holds three classes together?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith3_thread",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · A3 · Islam, our religion · PDF pp. 40–59. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Three Muslim classes in different towns stitch pieces of a wall hanging. Each piece has its own colours. Trouble starts when two groups both want their piece in the middle.",
+  "sections": [
+    {
+      "heading": "One community",
+      "certainty": "editorial",
+      "label": "Story and teaching · A3 · Islam, our religion · PDF pp. 40–59",
+      "paragraphs": [
+        "Amal finds the word ummah in her book. It means a community. The classes speak different languages at home, but they worship Allah together when they meet. They read Qur’an 21:92 about worshipping one Lord."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A place for the seam",
+      "certainty": "editorial",
+      "label": "Story and teaching · A3 · Islam, our religion · PDF pp. 40–59",
+      "paragraphs": [
+        "Qur’an 49:10 calls believers to make peace between one another. The third class listens to both groups. They agree to stitch the two pieces side by side and use a shared border. Amal leaves a little of the joining thread visible."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Suggest another way for the three classes to agree on the design. How would you include both groups?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Belonging to one ummah gives us a reason to help one another make peace."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "21:92",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/21/92"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:10",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/49/10"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "A3 · Islam, our religion · PDF pp. 40–59",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+[
+  {
+    "question": "What do the forty counters represent in class?",
+    "options": [
+      "People in a queue",
+      "Days in a month",
+      "Prayer times",
+      "Savings in an example"
+    ],
+    "answer": "Savings in an example",
+    "explanation": "The counters are a model of eligible savings, with no personal amounts involved.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_tokens",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How many equal counters make one fortieth of forty?",
+    "options": [
+      "Four",
+      "Ten",
+      "One",
+      "Two"
+    ],
+    "answer": "One",
+    "explanation": "One of forty equal parts is one fortieth.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_tokens",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How should Nura show the same share with eighty equal counters?",
+    "options": [
+      "Move two counters",
+      "Move eight counters",
+      "Move four counters",
+      "Move one counter"
+    ],
+    "answer": "Move two counters",
+    "explanation": "Eighty contains two groups of forty. One counter from each group gives two.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_tokens",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which change in the giver fits the chapter’s idea of purification?",
+    "options": [
+      "Becoming less attached to keeping everything",
+      "Wanting praise for every gift",
+      "Feeling more important than the recipient",
+      "Keeping a list of people who owe favours"
+    ],
+    "answer": "Becoming less attached to keeping everything",
+    "explanation": "The chapter links giving with overcoming greed, alongside the theme of purification in Qur’an 9:103.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_tokens",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  }
+]

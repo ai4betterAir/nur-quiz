@@ -1,0 +1,79 @@
+{
+  "id": "faith3_tongue",
+  "title": "The Message That Stayed Unsent",
+  "subtitle": "Can a message matter during a fast?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith3_tongue",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · C3 · Fasting · PDF pp. 146–163. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Uncle Musa is fasting in Ramadan. Just before lunch, a message claims that a neighbour has taken the club’s footballs. Musa starts forwarding it to the team.",
+  "sections": [
+    {
+      "heading": "A moment to check",
+      "certainty": "editorial",
+      "label": "Story and teaching · C3 · Fasting · PDF pp. 146–163",
+      "paragraphs": [
+        "His niece asks whether anyone has spoken to the coach. Musa pauses. Qur’an 2:183 connects fasting with mindfulness of Allah. A hadith also warns against false speech and wrongful action while fasting."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the coach knew",
+      "certainty": "editorial",
+      "label": "Story and teaching · C3 · Fasting · PDF pp. 146–163",
+      "paragraphs": [
+        "The coach explains that she asked the neighbour to store the balls while the shed was being repaired. Musa deletes his draft. Instead he sends a thank-you to the neighbour and tells the sender what he has checked."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Invent a message that might be missing an important detail. Who could help you check it?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Fasting gives a person a chance to practise self-control in words as well as actions."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:183",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/183"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1903",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:1903"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "C3 · Fasting · PDF pp. 146–163",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

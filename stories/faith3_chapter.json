@@ -1,0 +1,99 @@
+{
+  "id": "faith3_chapter",
+  "title": "A Question in ʿUmar’s Gathering",
+  "subtitle": "Why invite a younger person to a gathering of elders?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith3_chapter",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · F7 · Victory · PDF pp. 400–413. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Sana reads the textbook’s passage about victory and the closing words of Sūrah al-Naṣr. She then finds a report by Ibn ʿAbbās about a meeting with ʿUmar and older Companions who had been at Badr.",
+  "sections": [
+    {
+      "heading": "A question for everyone",
+      "certainty": "editorial",
+      "label": "Story and teaching · F7 · Victory · PDF pp. 400–413",
+      "paragraphs": [
+        "Some elders wondered why Ibn ʿAbbās joined them when they had sons of a similar age. ʿUmar asked the gathering what the surah meant. Some explained the command to praise Allah and seek forgiveness when help and victory came. Others stayed quiet."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another insight",
+      "certainty": "editorial",
+      "label": "Story and teaching · F7 · Victory · PDF pp. 400–413",
+      "paragraphs": [
+        "ʿUmar asked Ibn ʿAbbās for his understanding. He saw a sign that the Prophet’s life was drawing to a close. ʿUmar agreed. Sana writes “words of the surah” above one note and “what Ibn ʿAbbās understood” above the other."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Compare a text with an explanation of it. What words could you use to show when you are giving an interpretation?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A careful reader can distinguish a direct instruction from an insight drawn from it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "110:1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/110/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "110:2",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/110/2"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "110:3",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/110/3"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4970",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:4970"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "F7 · Victory · PDF pp. 400–413",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

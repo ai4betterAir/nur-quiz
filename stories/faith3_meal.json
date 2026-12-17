@@ -1,0 +1,69 @@
+{
+  "id": "faith3_meal",
+  "title": "A Second Invitation",
+  "subtitle": "Would you invite the same guests a second time?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith3_meal",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · G2 · ʿAlī · PDF pp. 430–447. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "The Grade 3 book tells a story about young ʿAlī helping the Prophet ﷺ gather his relatives for a meal. He invites the elders and sees that the food is ready. Then an interruption prevents the gathering from going as planned.",
+  "sections": [
+    {
+      "heading": "Trying again",
+      "certainty": "editorial",
+      "label": "Story and teaching · G2 · ʿAlī · PDF pp. 430–447",
+      "paragraphs": [
+        "ʿAlī feels disappointed. In the textbook account, the Prophet encourages him to prepare another meal and invite the same family members. The second time, the Prophet is able to explain his message. The class reads Qur’an 26:214 about warning close relatives."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another way to help",
+      "certainty": "editorial",
+      "label": "Story and teaching · G2 · ʿAlī · PDF pp. 430–447",
+      "paragraphs": [
+        "When others hesitate, ʿAlī offers his support. Rehan draws two hands beside the story. One holds a serving dish. The other is raised to volunteer. They remind him of the quiet work before the gathering and the courage to speak during it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a group activity that went wrong the first time. What would help you try again and who could you invite back?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The textbook describes ʿAlī helping through practical service and a willingness to speak up."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "26:214",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/26/214"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "G2 · ʿAlī · PDF pp. 430–447",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "faith3_plate",
+  "title": "The Unfinished Slice",
+  "subtitle": "Can a generous host leave food on the plate?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith3_plate",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · B3 · Guests and hosts · PDF pp. 90–107. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "During a visit, Amina offers her cousin another slice of cake. He says he has had enough. Amina has saved the biggest piece for him and feels a little disappointed.",
+  "sections": [
+    {
+      "heading": "An offer is enough",
+      "certainty": "editorial",
+      "label": "Story and teaching · B3 · Guests and hosts · PDF pp. 90–107",
+      "paragraphs": [
+        "Grandma reminds her that the guest should feel comfortable. Amina puts the slice aside and offers water. Her cousin relaxes and tells her how much he enjoyed the first piece."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The guest notices too",
+      "certainty": "editorial",
+      "label": "Story and teaching · B3 · Guests and hosts · PDF pp. 90–107",
+      "paragraphs": [
+        "Later, the hosts start getting ready for an early journey. The visitors say goodbye. Amina walks them to the door. In al-Bukhārī 6135, the Prophet ﷺ teaches generosity to a guest and warns a guest against staying until the host is burdened."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Try offering something warmly. Then practise a kind reply if the guest declines."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A host can offer without pressure, and a guest can notice when it is time to leave."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6135",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6135"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "B3 · Guests and hosts · PDF pp. 90–107",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

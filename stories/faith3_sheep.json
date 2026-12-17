@@ -1,0 +1,69 @@
+{
+  "id": "faith3_sheep",
+  "title": "A Flock Outside Makkah",
+  "subtitle": "Why put a sheep beside a bundle of goods?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith3_sheep",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · F2 · Youth · PDF pp. 314–333. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Bilal draws a trader’s bundle for his class timeline. His sister draws a sheep beside it. They are reviewing the Prophet’s younger years and wondering how people learn to look after what belongs to others.",
+  "sections": [
+    {
+      "heading": "A question from the Companions",
+      "certainty": "editorial",
+      "label": "Story and teaching · F2 · Youth · PDF pp. 314–333",
+      "paragraphs": [
+        "In a report from Abū Hurayrah, the Prophet ﷺ spoke about prophets tending sheep. The Companions asked whether he too had done so. He explained that he had tended sheep for people in Makkah for a small payment."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two kinds of trust",
+      "certainty": "editorial",
+      "label": "Story and teaching · F2 · Youth · PDF pp. 314–333",
+      "paragraphs": [
+        "The textbook describes later work in trade. Bilal imagines being asked to care for twelve sheep and coming back with eleven. His sister imagines returning from a sale without accounting for one parcel. They add a question beneath both pictures. “What was put in my care?”"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Pick a job involving someone else’s belongings. Explain what you would check before handing them back."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Different kinds of work can teach care for what other people entrust to us."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2262",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:2262"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "F2 · Youth · PDF pp. 314–333",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

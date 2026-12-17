@@ -1,0 +1,79 @@
+{
+  "id": "faith3_tokens",
+  "title": "One Piece Out of Forty",
+  "subtitle": "What does one fortieth look like?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith3_tokens",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · C2 · Zakah · PDF pp. 130–145. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Nura lines up forty equal counters. Her teacher says that they stand for savings in a simple example where zakah is due. The class is using pretend money and nobody needs to discuss family finances.",
+  "sections": [
+    {
+      "heading": "One equal share",
+      "certainty": "editorial",
+      "label": "Story and teaching · C2 · Zakah · PDF pp. 130–145",
+      "paragraphs": [
+        "The teacher asks for one fortieth. Nura moves one counter to a small mat. With a second set of forty, she moves one more. The share is the same fraction each time even though the number of counters changes."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Beyond the counters",
+      "certainty": "editorial",
+      "label": "Story and teaching · C2 · Zakah · PDF pp. 130–145",
+      "paragraphs": [
+        "Qur’an 9:60 includes people in need among those eligible for zakah. The next page of the book asks what giving can do for the giver. Nura thinks of the words about purification in Qur’an 9:103 and how giving can loosen a person’s grip on possessions."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Use forty marks on paper. Circle one and explain what the marks stand for in this example."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The chapter’s savings example uses one part in forty and connects giving with purification."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "9:60",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/9/60"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "9:103",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/9/103"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "C2 · Zakah · PDF pp. 130–145",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

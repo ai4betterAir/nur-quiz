@@ -1,0 +1,76 @@
+[
+  {
+    "question": "What news came in the second message?",
+    "options": [
+      "A new uniform",
+      "A lost pet",
+      "A school prize",
+      "A cancelled trip"
+    ],
+    "answer": "A school prize",
+    "explanation": "Months after the loss, Dina’s friend shared a happy achievement.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_reply",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What does Dina wish for her friend after the good news?",
+    "options": [
+      "That she forget the prize",
+      "That she stop sending messages",
+      "That Allah keep her cheerful",
+      "That she hide her happiness"
+    ],
+    "answer": "That Allah keep her cheerful",
+    "explanation": "The second phrase in the book is a prayer for someone who is happy.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_reply",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Dina puts a bookmark one verse after the words she read about loss. What will she find there?",
+    "options": [
+      "A rule about how long to grieve",
+      "Blessings and mercy for those who face hardship patiently",
+      "A list of things people have lost",
+      "The wording for congratulating a friend"
+    ],
+    "answer": "Blessings and mercy for those who face hardship patiently",
+    "explanation": "Qur’an 2:156 records words said in hardship. Verse 157 describes blessings and mercy from Allah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_reply",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line could Dina add to her first note to give her friend a choice?",
+    "options": [
+      "We must talk about it every afternoon",
+      "I can listen whenever you feel ready",
+      "I will tell the whole class for you",
+      "Tell me what happened before lunch today"
+    ],
+    "answer": "I can listen whenever you feel ready",
+    "explanation": "Offering to listen allows her friend to choose whether and when to talk.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_reply",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

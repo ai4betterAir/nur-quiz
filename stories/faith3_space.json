@@ -1,0 +1,79 @@
+{
+  "id": "faith3_space",
+  "title": "Three Sketches by the Tap",
+  "subtitle": "Why is there a little house beside the tap?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith3_space",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · D1 · A supplication during wuḍūʾ · PDF p. 196. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "After revising wuḍūʾ, Hamza sees three sketches in his sister’s notebook. A rubber, a roomy house and a loaf of bread sit beside the picture of a tap. He wonders whether the drawings belong to another lesson.",
+  "sections": [
+    {
+      "heading": "Three requests",
+      "certainty": "editorial",
+      "label": "Story and teaching · D1 · A supplication during wuḍūʾ · PDF p. 196",
+      "paragraphs": [
+        "His sister explains the supplication in their Grade 3 book. The rubber reminds her to ask Allah for forgiveness. The house reminds her to ask for room and comfort at home. The bread stands for asking Allah to bless what He provides."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A place for each note",
+      "certainty": "editorial",
+      "label": "Story and teaching · D1 · A supplication during wuḍūʾ · PDF p. 196",
+      "paragraphs": [
+        "Hamza reads the washing instructions in Qur’an 5:6. He puts the sketches under a separate heading for the book’s prayer. He compares it with Qur’an 2:201, which asks for good in this life and the next."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose a different picture to stand for a blessing at home. Explain why you chose it."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The three requests help us understand the prayer in the book. They are separate from the actions of washing."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/6"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:201",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/201"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "D1 · A supplication during wuḍūʾ · PDF p. 196",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "faith3_date",
+  "title": "A Question About Thursday",
+  "subtitle": "What if the teacher and the notice say different things?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith3_date",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · B1 · Respect for teachers · PDF pp. 62–77. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Mr Karim tells the class that the library visit is on Thursday. Hana looks at the school notice. It says Tuesday. Two friends have already started writing Thursday in their diaries.",
+  "sections": [
+    {
+      "heading": "Checking the details",
+      "certainty": "editorial",
+      "label": "Story and teaching · B1 · Respect for teachers · PDF pp. 62–77",
+      "paragraphs": [
+        "Hana looks at the class number on the notice. It matches. She waits for a pause, raises her hand and asks, “Could we check the day together? Our notice says Tuesday.”"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A useful correction",
+      "certainty": "editorial",
+      "label": "Story and teaching · B1 · Respect for teachers · PDF pp. 62–77",
+      "paragraphs": [
+        "Mr Karim thanks her. Thursday belongs to the other class. He corrects the board before the bell. Their lesson on teachers includes offering a correction respectfully. The class also remembers the value of wise and kind words in Qur’an 16:125."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Practise asking for a correction when you have two different pieces of information."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A respectful question can help a teacher and the whole class."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:125",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/16/125"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "B1 · Respect for teachers · PDF pp. 62–77",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

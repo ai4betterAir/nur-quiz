@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Which label belongs beside five dates?",
+    "options": [
+      "تسعة",
+      "واحد",
+      "أربعة",
+      "خمسة"
+    ],
+    "answer": "خمسة",
+    "explanation": "Khamsah (خمسة) means five.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_count",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Huda turns over the card marked ثمانية. Which English word belongs on the back?",
+    "options": [
+      "Nine",
+      "Seven",
+      "Six",
+      "Eight"
+    ],
+    "answer": "Eight",
+    "explanation": "Thamāniyah (ثمانية) means eight.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_count",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair of cards shows the two groups of days in Qur’an 2:196 in order?",
+    "options": [
+      "أربعة and ستة",
+      "ثلاثة and سبعة",
+      "اثنان and ثمانية",
+      "واحد and تسعة"
+    ],
+    "answer": "ثلاثة and سبعة",
+    "explanation": "The verse describes three days during pilgrimage and seven after returning. Other pairs can also total ten, but the split is different.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_count",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which card shows the complete number of days in that example?",
+    "options": [
+      "عشرة",
+      "سبعة",
+      "تسعة",
+      "ثلاثة"
+    ],
+    "answer": "عشرة",
+    "explanation": "ʿAsharah (عشرة) means ten, the total of three and seven.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_count",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

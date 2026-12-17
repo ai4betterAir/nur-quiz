@@ -1,0 +1,69 @@
+{
+  "id": "faith3_voices",
+  "title": "Two Voices in One Room",
+  "subtitle": "Can you follow both sides of a conversation?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith3_voices",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · A1 · Allah, the All-Hearing · PDF pp. 12–23. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Hiba is making a classroom recording. Her microphone catches her own words perfectly. When her partner speaks from the other end of the table, the recording goes quiet.",
+  "sections": [
+    {
+      "heading": "A conversation in the Qur’an",
+      "certainty": "editorial",
+      "label": "Story and teaching · A1 · Allah, the All-Hearing · PDF pp. 12–23",
+      "paragraphs": [
+        "Their teacher reads Qur’an 58:1. A woman spoke to the Prophet ﷺ about her husband and appealed to Allah. The verse says that Allah heard their exchange. Hiba looks at the two chairs beside her recorder."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The missing half",
+      "certainty": "editorial",
+      "label": "Story and teaching · A1 · Allah, the All-Hearing · PDF pp. 12–23",
+      "paragraphs": [
+        "Hiba draws two speech bubbles beside the verse. She had first drawn only one, for the woman’s plea. Now she sees that the verse also mentions the conversation. A microphone may miss a voice. Allah hears both."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "With a partner, retell a conversation from two points of view. What would be lost if you heard only one side?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Allah hears a person’s plea and the entire exchange."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "58:1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/58/1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "A1 · Allah, the All-Hearing · PDF pp. 12–23",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

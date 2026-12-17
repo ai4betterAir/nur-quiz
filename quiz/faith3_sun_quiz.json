@@ -1,0 +1,75 @@
+[
+  {
+    "question": "What did the family want to shade?",
+    "options": [
+      "Their garden table",
+      "The neighbour’s plants",
+      "A bedroom window",
+      "The front gate"
+    ],
+    "answer": "Their garden table",
+    "explanation": "The afternoon sun fell on the table.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_sun",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What did the test sheet reveal?",
+    "options": [
+      "The table was too small",
+      "The seedlings needed a bigger pot",
+      "The screen could block light from seedlings",
+      "Mrs Lee wanted a taller fence"
+    ],
+    "answer": "The screen could block light from seedlings",
+    "explanation": "The sheet cast a shadow into the garden next door.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_sun",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why check the new shadow at the same time the following day?",
+    "options": [
+      "To measure how quickly plants grow at night",
+      "To compare the two screens under similar afternoon light",
+      "To avoid talking to Mrs Lee",
+      "To see whether the table had changed colour"
+    ],
+    "answer": "To compare the two screens under similar afternoon light",
+    "explanation": "The sun changes position during the day. A similar time makes the comparison fairer.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_sun",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How could Samir extend the lesson of Qur’an 4:36 beyond the next garden?",
+    "options": [
+      "Care only for the family sharing his fence",
+      "Keep the shared lane clear for people farther along it",
+      "Block the lane with the spare screen",
+      "Ask only neighbours who own gardens"
+    ],
+    "answer": "Keep the shared lane clear for people farther along it",
+    "explanation": "The verse includes neighbours farther away as well as those nearby.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_sun",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

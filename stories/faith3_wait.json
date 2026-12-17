@@ -1,0 +1,69 @@
+{
+  "id": "faith3_wait",
+  "title": "The Rider Who Asked for Peace",
+  "subtitle": "How did a chase end with a written promise?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith3_wait",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · F6 · Migration to Madinah · PDF pp. 380–399. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Nawfal reads Surāqah’s account of the Hijrah. When Surāqah hears of a reward for capturing the travellers, he sets out on horseback after the Prophet ﷺ and Abū Bakr.",
+  "sections": [
+    {
+      "heading": "A turning point",
+      "certainty": "editorial",
+      "label": "Story and teaching · F6 · Migration to Madinah · PDF pp. 380–399",
+      "paragraphs": [
+        "Surāqah’s horse stumbles. Later its front legs sink into the ground. He calls out to let the travellers know they are safe from him. When they stop, he tells them about the reward and the plans made against them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What each side wanted",
+      "certainty": "editorial",
+      "label": "Story and teaching · F6 · Migration to Madinah · PDF pp. 380–399",
+      "paragraphs": [
+        "Surāqah offers supplies. The travellers decline. The Prophet ﷺ asks him to keep their whereabouts private. Surāqah asks for a written assurance of safety, and the Prophet ﷺ has one written for him. Nawfal changes the title of his page from “A chase” to “A change of purpose”."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make two columns for Surāqah’s aims at the start and end of the account. Which action shows that his purpose changed?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A change in purpose can be seen in what someone chooses to do next."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3906",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:3906"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "F6 · Migration to Madinah · PDF pp. 380–399",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

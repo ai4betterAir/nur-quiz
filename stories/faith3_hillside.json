@@ -1,0 +1,79 @@
+{
+  "id": "faith3_hillside",
+  "title": "A Warning From Ṣafā",
+  "subtitle": "Why did the people on the hillside talk about riders?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith3_hillside",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · F4 · Opposition in Makkah · PDF pp. 350–363. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Zain’s class reads Qur’an 26:214 about warning close relatives. Then the teacher opens Ibn ʿAbbās’s account of the gathering at Ṣafā. The Prophet ﷺ called out to groups of Quraysh. Some who could not come sent someone to listen.",
+  "sections": [
+    {
+      "heading": "A question about trust",
+      "certainty": "editorial",
+      "label": "Story and teaching · F4 · Opposition in Makkah · PDF pp. 350–363",
+      "paragraphs": [
+        "The Prophet asked if they would believe him if he warned them about riders in the valley about to attack. The listeners said they would. They knew him to speak truthfully. Zain starts drawing horses, then stops. This was a question about what they would believe."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different response",
+      "certainty": "editorial",
+      "label": "Story and teaching · F4 · Opposition in Makkah · PDF pp. 350–363",
+      "paragraphs": [
+        "The Prophet then warned them about a severe punishment. Abū Lahab objected. Zain places the replies side by side. Recognising a speaker’s honesty and accepting a difficult warning can be two different things."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think about advice from someone you trust. Why might it still be difficult to act on it?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The question at Ṣafā brought the listeners’ own judgement of the Prophet’s honesty into the open."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "26:214",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/26/214"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4770",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:4770"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "F4 · Opposition in Makkah · PDF pp. 350–363",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

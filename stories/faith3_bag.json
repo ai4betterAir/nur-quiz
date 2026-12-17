@@ -1,0 +1,79 @@
+{
+  "id": "faith3_bag",
+  "title": "What Cannot Fit in the Bag?",
+  "subtitle": "Can a pilgrim pack patience?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith3_bag",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · C4 · Hajj · PDF pp. 164–185. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Auntie is preparing for Hajj. She shows Sara her travel documents, walking shoes and water bottle. At the bottom of her list she has written one more word, taqwā.",
+  "sections": [
+    {
+      "heading": "Two kinds of preparation",
+      "certainty": "editorial",
+      "label": "Story and teaching · C4 · Hajj · PDF pp. 164–185",
+      "paragraphs": [
+        "The book describes Hajj as worship involving both physical effort and resources. Qur’an 3:97 speaks of the duty for those able to make the journey. Sara understands the shoes and the travel costs, but she cannot find taqwā in the bag."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A crowded doorway",
+      "certainty": "editorial",
+      "label": "Story and teaching · C4 · Hajj · PDF pp. 164–185",
+      "paragraphs": [
+        "Qur’an 2:197 calls taqwā, being mindful of Allah, the best provision. It also teaches pilgrims to avoid arguments. When a crowd forms at the bus door, Auntie makes room and waits. “I think I found that last item,” Sara says."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw a bag. Put one practical supply inside and write one helpful quality beside it."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A pilgrim prepares for the journey with supplies and with care for how to behave."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:197",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/197"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:97",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/3/97"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "C4 · Hajj · PDF pp. 164–185",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

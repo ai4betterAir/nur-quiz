@@ -1,0 +1,69 @@
+{
+  "id": "faith3_slope",
+  "title": "The Road With Two Arrows",
+  "subtitle": "Can the same hill have two different reminders?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith3_slope",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · D4 · Travel · PDF pp. 205–208. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "On a trip to a lookout, Iman draws the road as a long sloping line. She puts an arrow near the bottom. Her brother draws one pointing the other way. “We’re taking this road home too,” he says.",
+  "sections": [
+    {
+      "heading": "On the way up",
+      "certainty": "editorial",
+      "label": "Story and teaching · D4 · Travel · PDF pp. 205–208",
+      "paragraphs": [
+        "They read Jābir’s account of travelling with the Prophet ﷺ. Going up, the travellers said Allāhu akbar, declaring Allah’s greatness. Iman writes the words beside the rising arrow."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Down the same road",
+      "certainty": "editorial",
+      "label": "Story and teaching · D4 · Travel · PDF pp. 205–208",
+      "paragraphs": [
+        "Going down, they said Subḥānallāh, glorifying Allah. Iman turns her paper round and laughs. She had labelled the route “to the lookout” and “home”. On a road with several hills, either journey could have both reminders."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Trace an imaginary road that goes up, down and up again. Say which reminder belongs to each slope."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Jābir links the words to rising and descending, wherever a journey ends."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2993",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:2993"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "D4 · Travel · PDF pp. 205–208",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

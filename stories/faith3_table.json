@@ -1,0 +1,89 @@
+{
+  "id": "faith3_table",
+  "title": "A Meal for the First and Last",
+  "subtitle": "Does everyone asking for a meal have the same reason?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith3_table",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · E2 · ʿĪsā · PDF pp. 258–293. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "After reading about the signs Allah gave ʿĪsā, Musa opens Sūrah al-Māʾidah. He draws two columns in his book. One is for the disciples, the followers of ʿĪsā. The other is for ʿĪsā’s prayer.",
+  "sections": [
+    {
+      "heading": "What the disciples said",
+      "certainty": "editorial",
+      "label": "Story and teaching · E2 · ʿĪsā · PDF pp. 258–293",
+      "paragraphs": [
+        "In Qur’an 5:112–113 the disciples ask about a table of food from heaven. They want to eat and feel reassured. They also want to be witnesses, people who could say what they had seen."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "What ʿĪsā asked",
+      "certainty": "editorial",
+      "label": "Story and teaching · E2 · ʿĪsā · PDF pp. 258–293",
+      "paragraphs": [
+        "In the next verse ʿĪsā asks Allah for the table as a feast for the first and last of them and as a sign from Him. He asks Allah to provide for them. Musa adds “Best Provider” beneath the prayer and circles the words about hearts in the other column."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Put a question under one heading and a prayer under another. Who is speaking in each case?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Reading the speakers’ words closely helps us understand why the table mattered to them."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:112",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/112"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:113",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/113"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:114",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/114"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "E2 · ʿĪsā · PDF pp. 258–293",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

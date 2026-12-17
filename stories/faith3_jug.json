@@ -1,0 +1,79 @@
+{
+  "id": "faith3_jug",
+  "title": "Who Is the Prayer For?",
+  "subtitle": "Who is meant by “them” after a meal?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith3_jug",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · D2 · Eating away from home and drinking · PDF pp. 197–199. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "When a neighbour serves lunch, Safa hears her father make a prayer for “them”. She looks around the table. Does he mean the guests or the people who welcomed them?",
+  "sections": [
+    {
+      "heading": "A prayer for the household",
+      "certainty": "editorial",
+      "label": "Story and teaching · D2 · Eating away from home and drinking · PDF pp. 197–199",
+      "paragraphs": [
+        "In a report by ʿAbdullāh ibn Busr, his father asked the Prophet ﷺ to pray for the family who had served him. The Prophet asked Allah to bless their provision, forgive them and show them mercy. Safa puts a name card beside the hosts."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two drinks",
+      "certainty": "editorial",
+      "label": "Story and teaching · D2 · Eating away from home and drinking · PDF pp. 197–199",
+      "paragraphs": [
+        "The textbook also gives words of praise after water and a prayer for blessing and more after milk. Safa draws a water jug and a milk bottle. She marks the family’s card with a little house so that all three reminders stay distinct."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Explain the different meanings of a house, a water jug and a milk bottle on Safa’s page."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A guest can pray for those who served a meal as well as thank Allah for the food and drink."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2042",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:2042"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "3730",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/abudawud:3730"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "D2 · Eating away from home and drinking · PDF pp. 197–199",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

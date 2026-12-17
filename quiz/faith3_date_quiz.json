@@ -1,0 +1,75 @@
+[
+  {
+    "question": "What did Hana read to check the visit day?",
+    "options": [
+      "A lunch menu",
+      "A bus ticket",
+      "A school notice",
+      "A library receipt"
+    ],
+    "answer": "A school notice",
+    "explanation": "The school notice gave a different day from the one on the board.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_date",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail helped Hana check that the notice was for her group?",
+    "options": [
+      "The size of the letters",
+      "The teacher’s handwriting",
+      "The colour of the paper",
+      "The class number"
+    ],
+    "answer": "The class number",
+    "explanation": "The class number matched her own.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_date",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Hana ask to check the day together?",
+    "options": [
+      "She wanted to cancel both visits",
+      "She wanted the other class to miss out",
+      "She had evidence of a mix-up and wanted to resolve it politely",
+      "She knew nobody had written the date"
+    ],
+    "answer": "She had evidence of a mix-up and wanted to resolve it politely",
+    "explanation": "Hana gave the teacher a chance to compare the two dates without embarrassment.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_date",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What should Hana do if a newer notice turns out to confirm Thursday?",
+    "options": [
+      "Hide the newer notice",
+      "Thank the teacher for checking and update her diary",
+      "Keep telling everyone the older date",
+      "Blame her friends for reading it"
+    ],
+    "answer": "Thank the teacher for checking and update her diary",
+    "explanation": "Being open to a correction herself is part of the same respectful approach.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_date",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

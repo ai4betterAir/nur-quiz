@@ -1,0 +1,76 @@
+[
+  {
+    "question": "What does the little house help Hamza’s sister remember?",
+    "options": [
+      "A reminder to repair the tap",
+      "A journey to a market",
+      "A visit to a neighbour",
+      "A request for a spacious home"
+    ],
+    "answer": "A request for a spacious home",
+    "explanation": "The house is a memory aid for asking for space and comfort at home.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_space",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What does the loaf stand for in the notebook?",
+    "options": [
+      "A gift for a visitor",
+      "A rule to eat before washing",
+      "Blessing in what Allah provides",
+      "A list of things to buy"
+    ],
+    "answer": "Blessing in what Allah provides",
+    "explanation": "Bread is one example of provision, which includes more than food.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_space",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Hamza give the sketches a separate heading?",
+    "options": [
+      "They illustrate requests in a prayer, not extra washing steps",
+      "They give the order for washing the face",
+      "They mark three places everyone must visit",
+      "They belong to a recipe"
+    ],
+    "answer": "They illustrate requests in a prayer, not extra washing steps",
+    "explanation": "The washing instructions and the textbook supplication have different purposes.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_space",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which request goes beyond the three pictures and appears explicitly in Qur’an 2:201?",
+    "options": [
+      "Good in the Hereafter",
+      "A new tap",
+      "A fresh loaf",
+      "A larger room"
+    ],
+    "answer": "Good in the Hereafter",
+    "explanation": "The verse asks for good in this world and the Hereafter as well as protection from the Fire.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_space",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  }
+]

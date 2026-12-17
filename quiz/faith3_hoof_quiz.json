@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What is a foal?",
+    "options": [
+      "A feeding bowl",
+      "A horse’s hoof",
+      "A young horse",
+      "A field gate"
+    ],
+    "answer": "A young horse",
+    "explanation": "The foal is the little horse beside its mother.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_hoof",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What harm does the mare avoid by lifting her hoof?",
+    "options": [
+      "Dropping her food",
+      "Breaking a fence",
+      "Stepping on her young",
+      "Losing her way"
+    ],
+    "answer": "Stepping on her young",
+    "explanation": "The hadith describes the mare protecting her young from her own step.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_hoof",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How much of the mercy described in the report was sent to earth?",
+    "options": [
+      "Half of it",
+      "Ninety-nine parts",
+      "One part out of a hundred",
+      "All one hundred parts"
+    ],
+    "answer": "One part out of a hundred",
+    "explanation": "The report describes one part on earth and ninety-nine kept with Allah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_hoof",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which action shows care in the same way as the mare’s movement?",
+    "options": [
+      "Counting the doors in a hall",
+      "Stopping a swinging door before it hits a child",
+      "Running ahead to reach a seat",
+      "Telling someone how fast a door swings"
+    ],
+    "answer": "Stopping a swinging door before it hits a child",
+    "explanation": "The pause prevents harm before anyone gets hurt.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_hoof",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

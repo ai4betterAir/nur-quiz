@@ -1,0 +1,69 @@
+{
+  "id": "faith3_caravan",
+  "title": "The Bid Nobody Could Match",
+  "subtitle": "Who could offer more than every trader in town?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith3_caravan",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · G1 · ʿUthmān · PDF pp. 416–429. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "In the Grade 3 book, rain has failed and people in Madinah need food. A caravan carrying supplies arrives for ʿUthmān. Traders want to buy the goods because they expect to sell them for much more.",
+  "sections": [
+    {
+      "heading": "A puzzling answer",
+      "certainty": "editorial",
+      "label": "Story and teaching · G1 · ʿUthmān · PDF pp. 416–429",
+      "paragraphs": [
+        "The traders raise their offers. In the textbook story, ʿUthmān keeps saying that someone has offered more. The traders are puzzled. They think all the buyers in town are already there. Laila stops reading to guess who is missing."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different reward",
+      "certainty": "editorial",
+      "label": "Story and teaching · G1 · ʿUthmān · PDF pp. 416–429",
+      "paragraphs": [
+        "ʿUthmān is thinking of Allah’s reward for giving. He gives the goods to the people and asks that they be shared fairly. Laila reads Qur’an 6:160 about the tenfold reward for a good deed. She crosses out the coins she had drawn beside the final offer."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Explain why the traders and ʿUthmān use the idea of a better offer in different ways."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The textbook story contrasts a higher selling price with the reward sought by giving to people in need."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:160",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/6/160"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "G1 · ʿUthmān · PDF pp. 416–429",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "faith3_list",
+  "title": "The Stall With Two Price Tags",
+  "subtitle": "Can one scoop mean two different amounts?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith3_list",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · D3 · Morning, evening and the market · PDF pp. 200–204. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At breakfast, Adam decides to be fair at the school market. First he buys a scoop of beans for a planting game. He checks that his scoop is full. Later it is his turn behind the stall.",
+  "sections": [
+    {
+      "heading": "A different measure",
+      "certainty": "editorial",
+      "label": "Story and teaching · D3 · Morning, evening and the market · PDF pp. 200–204",
+      "paragraphs": [
+        "As the beans run low, Adam is tempted to leave a gap at the top of each scoop while charging the usual price. He remembers Qur’an 83:1–3 about people who demand full measure when buying and give less when selling."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A clear offer",
+      "certainty": "editorial",
+      "label": "Story and teaching · D3 · Morning, evening and the market · PDF pp. 200–204",
+      "paragraphs": [
+        "Adam fills the next scoop. Only half a scoop remains. He writes a second price tag, “Half a scoop for half the price”, and explains it before the next child decides. That evening he checks his actions against his morning intention."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Act out buying and selling with the same cup. How could both people check the amount?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Fairness means using an honest measure on both sides of a sale."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "83:1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/83/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "83:2",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/83/2"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "83:3",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/83/3"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "D3 · Morning, evening and the market · PDF pp. 200–204",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

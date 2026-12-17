@@ -1,0 +1,69 @@
+{
+  "id": "faith3_village",
+  "title": "A Village for Two Children",
+  "subtitle": "What might a mother wonder about on the journey home?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith3_village",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · F1 · Birth and infancy · PDF pp. 297–313. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "In a lesson about the Prophet’s infancy, Zoya reads about Ḥalīmah taking the baby Muḥammad ﷺ into her care. Zoya has drawn a cradle. Her partner asks why there is room for only one child in the picture.",
+  "sections": [
+    {
+      "heading": "A second child",
+      "certainty": "editorial",
+      "label": "Story and teaching · F1 · Birth and infancy · PDF pp. 297–313",
+      "paragraphs": [
+        "The textbook tells how Ḥalīmah already had a little son about the same age. She could imagine the children growing up together. At the same time she worried about feeding them because her animals were thin and milk was scarce."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two thoughts at once",
+      "certainty": "editorial",
+      "label": "Story and teaching · F1 · Birth and infancy · PDF pp. 297–313",
+      "paragraphs": [
+        "Zoya adds a second sleeping place. She writes “company” beside the children and “food” beside the animals. The class reads Qur’an 93:6 about Allah providing shelter for the Prophet as an orphan. The details of the household come from their book."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Tell the story from the viewpoint of someone preparing a home for another child. What might they look forward to and what would they need?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Someone can welcome a child warmly and still have practical concerns about providing care."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/93/6"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "F1 · Birth and infancy · PDF pp. 297–313",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

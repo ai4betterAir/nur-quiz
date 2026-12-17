@@ -1,0 +1,79 @@
+[
+  {
+    "question": "What did Adam check when he was buying beans?",
+    "options": [
+      "That the stall was painted",
+      "That his scoop was full",
+      "That the queue was short",
+      "That the bag was blue"
+    ],
+    "answer": "That his scoop was full",
+    "explanation": "He expected the full amount he was paying for.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_list",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How much remained at the end of the sale?",
+    "options": [
+      "A whole sack",
+      "Two full scoops",
+      "Half a scoop",
+      "Three scoops"
+    ],
+    "answer": "Half a scoop",
+    "explanation": "The remaining beans were enough for only half the usual amount.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_list",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which choice would match the unfair behaviour in Qur’an 83:1–3?",
+    "options": [
+      "Showing the buyer how much remains",
+      "Explaining the smaller amount before accepting payment",
+      "Expecting a full scoop as a buyer but quietly selling less for the full price",
+      "Using a full scoop for everyone"
+    ],
+    "answer": "Expecting a full scoop as a buyer but quietly selling less for the full price",
+    "explanation": "The verses warn against demanding full measure for oneself and short-changing others.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_list",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the second price tag help the last buyer?",
+    "options": [
+      "It hides how few beans remain",
+      "It makes the last child buy the beans",
+      "It makes the scoop look bigger",
+      "It makes the smaller amount and its price clear before the sale"
+    ],
+    "answer": "It makes the smaller amount and its price clear before the sale",
+    "explanation": "An honest description lets the buyer decide whether to accept the offer.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_list",
+    "sourceIds": [
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

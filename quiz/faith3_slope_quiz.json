@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What did Iman’s brother add to the drawing?",
+    "options": [
+      "An arrow pointing back",
+      "A row of houses",
+      "A second lookout",
+      "A new bridge"
+    ],
+    "answer": "An arrow pointing back",
+    "explanation": "The family would use the same road on the way home.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_slope",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which words does Iman put beside the rising arrow?",
+    "options": [
+      "Alḥamdulillāh",
+      "In shāʾ Allāh",
+      "Allāhu akbar",
+      "Subḥānallāh"
+    ],
+    "answer": "Allāhu akbar",
+    "explanation": "Jābir describes declaring Allah’s greatness on the way up.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_slope",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "The road goes downhill before the family reaches the lookout. Which reminder fits that stretch?",
+    "options": [
+      "Allāhu akbar",
+      "Subḥānallāh",
+      "The supplication after drinking milk",
+      "The reminder for leaving a house"
+    ],
+    "answer": "Subḥānallāh",
+    "explanation": "The direction of the slope matters even if the family is still going towards the lookout.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_slope",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which labels would still work if the family chose a different destination?",
+    "options": [
+      "Morning and evening",
+      "First trip and second trip",
+      "Climbing and descending",
+      "Leaving town and entering town"
+    ],
+    "answer": "Climbing and descending",
+    "explanation": "The report connects the two phrases to changes in height.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_slope",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

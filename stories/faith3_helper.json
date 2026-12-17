@@ -1,0 +1,99 @@
+{
+  "id": "faith3_helper",
+  "title": "A Brother for a Difficult Task",
+  "subtitle": "Can two people share a task without one disappearing?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith3_helper",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · E1 · Mūsā · PDF pp. 218–257. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Yasmin and Idris have to explain the class garden to visitors. Yasmin worries that her directions are hard to follow. She asks Idris to help. He offers to do the whole talk himself.",
+  "sections": [
+    {
+      "heading": "A prayer about being understood",
+      "certainty": "editorial",
+      "label": "Story and teaching · E1 · Mūsā · PDF pp. 218–257",
+      "paragraphs": [
+        "Their teacher opens the chapter about Mūsā and Hārūn. When Mūsā was given a difficult mission, he asked Allah to ease his speech so people could understand him. In Qur’an 20:27–28, the second verse explains the purpose of the first request."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "A shared task",
+      "certainty": "editorial",
+      "label": "Story and teaching · E1 · Mūsā · PDF pp. 218–257",
+      "paragraphs": [
+        "Mūsā also asked for his brother Hārūn to share his task. Yasmin thinks about the word “share”. She will explain where the seeds go. Idris will show the visitors on the map. They practise together and keep both names on the programme."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Take one task such as showing a visitor around. Divide it so each person has a meaningful part."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Asking for support can help us take part in a difficult task."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:27",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/20/27"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:28",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/20/28"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:30",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/20/30"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:32",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/20/32"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "E1 · Mūsā · PDF pp. 218–257",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}

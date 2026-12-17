@@ -191,6 +191,11 @@ const collections = [
     first: "faith2_envelope", parts: 7, bookends: false
   },
   {
+    id: "faith3", title: "My Faith Islam · Grade 3", page: "faith3.html",
+    source: "162864540-My-Faith-Islam-3.pdf",
+    first: "faith3_voices", parts: 7, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

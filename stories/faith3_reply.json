@@ -1,0 +1,79 @@
+{
+  "id": "faith3_reply",
+  "title": "Two Notes for One Friend",
+  "subtitle": "How can two messages both be right for the same friend?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith3_reply",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 3 · D7 · Important phrases · PDF p. 215. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "In March, Dina hears that her friend has lost a much-loved pet. Months later the friend sends a cheerful note about winning a school prize. Dina opens the same page of her Grade 3 book both times.",
+  "sections": [
+    {
+      "heading": "After a loss",
+      "certainty": "editorial",
+      "label": "Story and teaching · D7 · Important phrases · PDF p. 215",
+      "paragraphs": [
+        "The first phrase reminds Dina that we belong to Allah and return to Him. She finds those words in Qur’an 2:156. The next verse speaks of blessings and mercy from Allah for those who patiently face hardship. She tells her friend she is sorry and offers to listen if she wants to talk."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Sharing happiness",
+      "certainty": "editorial",
+      "label": "Story and teaching · D7 · Important phrases · PDF p. 215",
+      "paragraphs": [
+        "The other phrase asks Allah to keep someone cheerful. Dina uses it in her congratulations. Her friend still misses her pet and is happy about the prize. Dina knows both feelings can be real."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Write a kind line for someone who has lost something dear and another for someone with good news."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A thoughtful reply pays attention to the moment and to the person receiving it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:156",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/156"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:157",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/157"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 3",
+      "file": "Islamic_books2/162864540-My-Faith-Islam-3.pdf",
+      "locator": "D7 · Important phrases · PDF p. 215",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 3. Chapter theme and background."
+    }
+  ]
+}
