@@ -1,0 +1,69 @@
+{
+  "id": "faith1_tent",
+  "title": "The Spare Tent Peg",
+  "subtitle": "Does another peg mean another pillar?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith1_tent",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · A3 · The Five Pillars · PDF pp. 36–49. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Omar makes a tiny tent. He writes a pillar of Islam on each of five flags. Then a spare peg rolls out of the box. “Do I need another flag?”",
+  "sections": [
+    {
+      "heading": "Checking the flags",
+      "certainty": "editorial",
+      "label": "Story and teaching · A3 · The Five Pillars · PDF pp. 36–49",
+      "paragraphs": [
+        "His sister reads the hadith about the five foundations of Islam. They find the testimony of faith, the five daily prayers, zakah, fasting in Ramadan and Hajj on the flags. Zakah is required giving for those who meet its conditions. Hajj is the pilgrimage to Makkah for those able to go."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One more good deed",
+      "certainty": "editorial",
+      "label": "Story and teaching · A3 · The Five Pillars · PDF pp. 36–49",
+      "paragraphs": [
+        "Omar had planned to write “visiting a sick friend” on a sixth flag. He draws a path from the tent to his friend’s house instead. A kind visit matters even though the five flags are complete."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make five paper flags. Draw a kind act beside the tent."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The five pillars give Islam its foundation. Many other good deeds matter too."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "8",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:8"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "A3 · The Five Pillars · PDF pp. 36–49",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

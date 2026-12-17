@@ -1,0 +1,79 @@
+{
+  "id": "faith1_words",
+  "title": "The Label That Fell Off",
+  "subtitle": "Which label belongs above both lines?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith1_words",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · D2 · Kalimāt · PDF pp. 145–147. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "A strip of paper falls from the class display. It says “The good declaration”. Below the gap are two lines. Bilal wants to stick the label above just the first.",
+  "sections": [
+    {
+      "heading": "Read them together",
+      "certainty": "editorial",
+      "label": "Story and teaching · D2 · Kalimāt · PDF pp. 145–147",
+      "paragraphs": [
+        "The first line says that only Allah is worthy of worship. The next says that Muḥammad ﷺ is Allah’s Messenger. The book calls the two lines together al-Kalimah al-Ṭayyibah, the good declaration."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A longer strip",
+      "certainty": "editorial",
+      "label": "Story and teaching · D2 · Kalimāt · PDF pp. 145–147",
+      "paragraphs": [
+        "Bilal reads the two lines again. He finds the first teaching in Qur’an 47:19 and the next at the start of Qur’an 48:29. He puts the strip across both columns and writes a small verse number beside each one."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Take turns asking what each line teaches. Use your own words to explain it."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The good declaration joins worship of Allah alone with belief in His Messenger."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "47:19",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/47/19"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "48:29",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/48/29"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "D2 · Kalimāt · PDF pp. 145–147",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

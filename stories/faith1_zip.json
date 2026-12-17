@@ -1,0 +1,69 @@
+{
+  "id": "faith1_zip",
+  "title": "The Zip That Would Not Move",
+  "subtitle": "Can you return a kindness without buying anything?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith1_zip",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · D10 · Thanking others · PDF pp. 163–164. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "The zip on Hana’s bag catches a thread. Her friend Yasmin gently frees it just before the bus comes. Hana has a thank-you card at home, but nothing in her hand.",
+  "sections": [
+    {
+      "heading": "A gift on the spot",
+      "certainty": "editorial",
+      "label": "Story and teaching · D10 · Thanking others · PDF pp. 163–164",
+      "paragraphs": [
+        "“Jazākillāhu khayran,” Hana says to Yasmin with a smile. She is asking Allah to reward her friend with good. Their teacher has explained that a prayer for someone is a way to respond when we cannot repay a favour."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A chance the next day",
+      "certainty": "editorial",
+      "label": "Story and teaching · D10 · Thanking others · PDF pp. 163–164",
+      "paragraphs": [
+        "The next morning Yasmin is carrying a stack of library books. Hana opens the door for her. The zip took only a moment to fix. Hana still remembers the help."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a small kindness. Say what you appreciated and wish the helper well."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Even a small favour deserves thanks. A prayer is one way to thank a helper."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "1672",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/abudawud:1672"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "D10 · Thanking others · PDF pp. 163–164",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

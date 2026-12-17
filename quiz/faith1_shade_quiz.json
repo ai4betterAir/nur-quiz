@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Who drank on the first trip down the well?",
+    "options": [
+      "A child",
+      "A shepherd",
+      "The traveller",
+      "The dog"
+    ],
+    "answer": "The traveller",
+    "explanation": "The traveller went down to relieve his own thirst first.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_shade",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What was the dog doing that helped the traveller notice its thirst?",
+    "options": [
+      "Carrying a stick",
+      "Digging beside a tent",
+      "Panting and licking wet earth",
+      "Sleeping in long grass"
+    ],
+    "answer": "Panting and licking wet earth",
+    "explanation": "The dog was trying to get moisture from the ground.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_shade",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the traveller understand the dog’s trouble so quickly?",
+    "options": [
+      "He had just felt the same need",
+      "He had followed a map of the well",
+      "He had been asked to fetch a pet",
+      "He recognised its collar"
+    ],
+    "answer": "He had just felt the same need",
+    "explanation": "His own recent thirst helped him recognise what the dog needed.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_shade",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What would be missing if Ilyas drew only the first pair of arrows?",
+    "options": [
+      "The first descent into the well",
+      "The man finding water for himself",
+      "The traveller’s return to help another creature",
+      "The climb out after his own drink"
+    ],
+    "answer": "The traveller’s return to help another creature",
+    "explanation": "It was the second journey that brought water to the dog.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_shade",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

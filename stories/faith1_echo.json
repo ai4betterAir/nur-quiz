@@ -1,0 +1,69 @@
+{
+  "id": "faith1_echo",
+  "title": "The Backwards Sneeze Puzzle",
+  "subtitle": "Can a mirror help with a sneeze?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith1_echo",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · D7 · Sneezing · PDF pp. 156–157. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Imran finds a puzzle in his book. A sentence is written backwards. He holds it up to a mirror. Now he can read the reminder to cover his face when he sneezes.",
+  "sections": [
+    {
+      "heading": "A quiet rehearsal",
+      "certainty": "editorial",
+      "label": "Story and teaching · D7 · Sneezing · PDF pp. 156–157",
+      "paragraphs": [
+        "Imran and Musa use two paper figures to act out the lesson. Imran turns his figure away from Musa’s face and makes a soft sneeze. His figure says Alḥamdulillāh, praising Allah. Musa’s figure answers with Yarḥamukallāh, asking Allah to have mercy on him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One last turn",
+      "certainty": "editorial",
+      "label": "Story and teaching · D7 · Sneezing · PDF pp. 156–157",
+      "paragraphs": [
+        "Imran asks Allah to guide the one who replied and set things right for him. The boys add three speech bubbles. Under the picture they write the book’s second tip in reverse. It tells the reader to muffle the sound, which means to make it quieter."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Write the word “soft” backwards and check it with a mirror."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Care for others shows in the way we sneeze as well as the words we say."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6224",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6224"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "D7 · Sneezing · PDF pp. 156–157",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

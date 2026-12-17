@@ -1,0 +1,69 @@
+{
+  "id": "faith1_sour",
+  "title": "The Lemon in the Soup",
+  "subtitle": "How can Yusuf say no to another bowl?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith1_sour",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · D4 · Eating · PDF pp. 150–151. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Yusuf takes a spoonful of soup. His cheeks pull in. There is much more lemon than he likes. Across the table his cousin asks for more.",
+  "sections": [
+    {
+      "heading": "A pause before speaking",
+      "certainty": "editorial",
+      "label": "Story and teaching · D4 · Eating · PDF pp. 150–151",
+      "paragraphs": [
+        "Yusuf nearly announces that the whole pot is awful. He remembers a report about the Prophet ﷺ. He ate food he liked and left what he did not want without criticising it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The next serving",
+      "certainty": "editorial",
+      "label": "Story and teaching · D4 · Eating · PDF pp. 150–151",
+      "paragraphs": [
+        "“Thank you, I’ve had enough soup,” Yusuf says when the bowl comes round. His cousin enjoys another helping. Next time Yusuf asks to try a little before filling his bowl."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Practise a polite way to decline another helping."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A person can have a preference and still speak kindly about a meal."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5409",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:5409"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "D4 · Eating · PDF pp. 150–151",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

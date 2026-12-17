@@ -1,0 +1,99 @@
+{
+  "id": "faith1_names",
+  "title": "The Missing Word Game",
+  "subtitle": "What can you say when you do not know a word?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith1_names",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · E2 · Ādam and Ḥawwāʾ · PDF pp. 184–213. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "A teacher brings a little wooden tool to class. Rayan has never seen one before. He almost guesses, then asks. It is a spindle for twisting fibres into thread.",
+  "sections": [
+    {
+      "heading": "Who spoke next?",
+      "certainty": "editorial",
+      "label": "Story and teaching · E2 · Ādam and Ḥawwāʾ · PDF pp. 184–213",
+      "paragraphs": [
+        "The class reads Qur’an 2:31–33. Allah taught Ādam the names. The angels acknowledged the limits of their knowledge. Then Allah directed Ādam to tell them the names. Rayan writes “learn” and “share” beside the passage."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two sources on the desk",
+      "certainty": "editorial",
+      "label": "Story and teaching · E2 · Ādam and Ḥawwāʾ · PDF pp. 184–213",
+      "paragraphs": [
+        "Further on, Qur’an 2:35 speaks of Ādam and his wife living in the Garden. The textbook calls her Ḥawwāʾ. Rayan puts a paper tab beside that name in the book and another beside the words about the couple in the verse."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Find a new word with a helper. Say where you learnt it before teaching it to someone else."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We can be honest about what we know and careful about where we learnt it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:31",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/31"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:32",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/32"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:33",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/33"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:35",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/35"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "E2 · Ādam and Ḥawwāʾ · PDF pp. 184–213",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

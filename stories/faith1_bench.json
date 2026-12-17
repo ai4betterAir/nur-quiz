@@ -1,0 +1,79 @@
+{
+  "id": "faith1_bench",
+  "title": "The Bench at the Far End",
+  "subtitle": "Should the greeting stop at the first friend?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith1_bench",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · D6 · Greetings · PDF pp. 154–155. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Two young cousins walk towards six older children seated on a long bench. Maryam sees a friend at the near end. She begins to greet her, then notices everyone else.",
+  "sections": [
+    {
+      "heading": "All the clues agree",
+      "certainty": "editorial",
+      "label": "Story and teaching · D6 · Greetings · PDF pp. 154–155",
+      "paragraphs": [
+        "The cousins remember the guidance about a smaller group greeting a larger one, a passer-by greeting people seated, and the young greeting the older. Here all three clues point to the cousins."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Room for everyone",
+      "certainty": "editorial",
+      "label": "Story and teaching · D6 · Greetings · PDF pp. 154–155",
+      "paragraphs": [
+        "Maryam turns so even the child at the far end can hear her salām. The group responds. Their teacher reminds them of Qur’an 4:86, which asks for a greeting at least as good as the one received."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Set up a pretend bench with chairs. Practise including someone at the far end."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A greeting can include people beyond the friend we recognise first."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6231",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6231"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:86",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/4/86"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "D6 · Greetings · PDF pp. 154–155",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

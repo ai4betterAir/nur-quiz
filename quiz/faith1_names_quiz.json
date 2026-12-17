@@ -1,0 +1,80 @@
+[
+  {
+    "question": "What did Rayan learn to call the wooden tool?",
+    "options": [
+      "A spindle",
+      "A ladle",
+      "A drum",
+      "A ruler"
+    ],
+    "answer": "A spindle",
+    "explanation": "A spindle helps twist fibres into thread.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_names",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which two words does Rayan write beside the passage about Ādam?",
+    "options": [
+      "Learn and share",
+      "Hide and seek",
+      "Cut and fold",
+      "Watch and wait"
+    ],
+    "answer": "Learn and share",
+    "explanation": "Ādam learnt the names and then shared them. Rayan picks one word for each step.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_names",
+    "sourceIds": [
+      "text-1",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Where should Rayan place the tab for the personal name Ḥawwāʾ?",
+    "options": [
+      "Beside a list of angels in the classroom",
+      "Beside the name in the textbook",
+      "Beside the word spindle",
+      "Beside a personal name in Qur’an 2:35"
+    ],
+    "answer": "Beside the name in the textbook",
+    "explanation": "The textbook supplies her name. The verse refers to Ādam’s wife.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_names",
+    "sourceIds": [
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "What can Rayan tell a friend who asks whether the spindle appears in these verses?",
+    "options": [
+      "It was the teacher’s example for learning a new word",
+      "The angels gave one to each pupil",
+      "The passage lists the parts of a spindle",
+      "It was named as the first tool in the Garden"
+    ],
+    "answer": "It was the teacher’s example for learning a new word",
+    "explanation": "The classroom object belongs to the modern story. The cited verses do not name it.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_names",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "question": "Which hand did Sam lift when he copied his sister like a mirror?",
+    "options": [
+      "Neither hand",
+      "His left hand",
+      "Both hands",
+      "His right hand"
+    ],
+    "answer": "His left hand",
+    "explanation": "Facing his sister, Sam lifted the opposite hand by mistake.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_cloth",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Where did Sam find the missing nose picture?",
+    "options": [
+      "Under a towel",
+      "Behind the face card",
+      "On the tap",
+      "Inside a shoe"
+    ],
+    "answer": "Behind the face card",
+    "explanation": "Two pictures had stuck together.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_cloth",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "In the book’s demonstration, which action goes between rinsing the mouth and washing the face?",
+    "options": [
+      "Rinsing the nose",
+      "Wiping the head",
+      "Washing the forearms",
+      "Washing the feet"
+    ],
+    "answer": "Rinsing the nose",
+    "explanation": "The chapter shows the mouth, then the nose, then the face.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_cloth",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which change helps Sam follow the preference reported in al-Bukhārī 168?",
+    "options": [
+      "Always copy the side nearest the window",
+      "Turn his drawing upside down each time",
+      "Start with whichever foot his partner faces",
+      "Mark his own right side before copying each pair"
+    ],
+    "answer": "Mark his own right side before copying each pair",
+    "explanation": "The report describes a preference for starting on the right when washing. Sam needs to recognise his own right side.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_cloth",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  }
+]

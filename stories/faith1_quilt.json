@@ -1,0 +1,89 @@
+{
+  "id": "faith1_quilt",
+  "title": "A Crumb Under the Quilt",
+  "subtitle": "Which half of the page needs a sunrise?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith1_quilt",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · D5 · Sleeping and waking · PDF pp. 152–153. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Laila is making a picture diary. When she lifts the quilt at bedtime, a dry crumb rolls out. She brushes down the bedding and draws the little crumb on the left page.",
+  "sections": [
+    {
+      "heading": "Before sleep",
+      "certainty": "editorial",
+      "label": "Story and teaching · D5 · Sleeping and waking · PDF pp. 152–153",
+      "paragraphs": [
+        "Dad reads the report about shaking out the bedding. Laila adds the corner of a cloth to her picture. Before bed Dad checks that the fire in the fireplace is completely out. He draws the empty fireplace beside her picture. Laila remembers Allah as she settles down. The right page stays empty overnight."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "After sleep",
+      "certainty": "editorial",
+      "label": "Story and teaching · D5 · Sleeping and waking · PDF pp. 152–153",
+      "paragraphs": [
+        "In the morning she draws sunlight on the other page. She learns that the Prophet ﷺ praised Allah on waking for giving life again after sleep. Laila writes “a new day” under the light."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw an evening object and a morning object. Explain which reminder goes with each."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A simple bedtime routine can make space for remembrance and morning gratitude."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6320",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6320"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6324",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6324"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6293",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6293"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "D5 · Sleeping and waking · PDF pp. 152–153",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

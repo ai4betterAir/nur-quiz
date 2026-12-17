@@ -1,0 +1,69 @@
+{
+  "id": "faith1_puddle",
+  "title": "The Next Pair of Socks",
+  "subtitle": "What will happen to the next pair of socks?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith1_puddle",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · D9 · Wuḍūʾ etiquette · PDF pp. 161–162. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "At the mosque, Talha finishes wuḍūʾ. He is about to put on his socks when a drop lands on his toe. A small puddle stretches from the tap to the dry bench.",
+  "sections": [
+    {
+      "heading": "Looking back",
+      "certainty": "editorial",
+      "label": "Story and teaching · D9 · Wuḍūʾ etiquette · PDF pp. 161–162",
+      "paragraphs": [
+        "Talha sees another child approaching in clean socks. He points out the wet patch and asks an adult for help. Together they leave the area dry for the next person."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two kinds of care",
+      "certainty": "editorial",
+      "label": "Story and teaching · D9 · Wuḍūʾ etiquette · PDF pp. 161–162",
+      "paragraphs": [
+        "The prayer in his lesson asks Allah to make him one of those who turn back to Him and keep themselves pure. Talha remembers the same two ideas at the end of Qur’an 2:222. He checks the floor once more before leaving."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Imagine you are next in line. What would you like the person before you to check?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A shared washing space deserves care even after we have finished using it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:222",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/222"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "D9 · Wuḍūʾ etiquette · PDF pp. 161–162",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

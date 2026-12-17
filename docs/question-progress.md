@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **4,258 questions** across 830 readings. These include 812 stories with 4,072 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. That makes 3,801 additions in 780 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 4,388 active questions across the site.
+Islamic Studies now has **4,370 questions** across 858 readings. These include 840 stories with 4,184 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. That makes 3,913 additions in 808 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 4,500 active questions across the site.
+
+[Read My Faith Islam · Grade 1](https://ai4betterair.github.io/nur-quiz/faith1.html) · [Review all 28 lessons](faith1-plan.md)
 
 [Read I Love Islam · Level 2](https://ai4betterair.github.io/nur-quiz/ilove2.html) · [Review all 25 chapters](ilove2-plan.md)
 
@@ -50,7 +52,7 @@ Islamic Studies now has **4,258 questions** across 830 readings. These include 8
 
 ## Coverage by book
 
-The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first eleven releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first twelve releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |
@@ -75,7 +77,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | My First Islamic Studies Book · Junior Level | 30 | 120 | Selected readings across all 14 sections. [Coverage of the 100 review prompts](junior-plan.md). |
 | Islamic Studies & Tarbiyah · Grade 3 | 25 | 100 | Five readings in each unit. [Edition and lesson map](tarbiyah3-plan.md). |
 | I Love Islam · International Edition 2 | 25 | 100 | One reading per chapter across five units. [Page map and sources](ilove2-plan.md). |
-| **Total** | **780** | **3,801** | |
+| My Faith Islam · Grade 1 | 28 | 112 | One reading per lesson across seven sections. [Page map and sources](faith1-plan.md). |
+| **Total** | **808** | **3,913** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -83,15 +86,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 377 | 390 |
+| Qur’an | 13 | 389 | 402 |
 | Hadith | 5 | 601 | 606 |
-| Seerah | 28 | 702 | 730 |
-| Fiqh (Islamic Rulings) | 5 | 98 | 103 |
-| Islamic History | 21 | 437 | 458 |
-| Prophets in Islam | 375 | 449 | 824 |
-| Worship (Ibadah) | 5 | 339 | 344 |
-| Islamic Manners and Character | 5 | 798 | 803 |
-| **Islamic Studies** | **457** | **3,801** | **4,258** |
+| Seerah | 28 | 714 | 742 |
+| Fiqh (Islamic Rulings) | 5 | 110 | 115 |
+| Islamic History | 21 | 449 | 470 |
+| Prophets in Islam | 375 | 453 | 828 |
+| Worship (Ibadah) | 5 | 359 | 364 |
+| Islamic Manners and Character | 5 | 838 | 843 |
+| **Islamic Studies** | **457** | **3,913** | **4,370** |
 
 ## Review still needed
 
@@ -9369,3 +9372,311 @@ I Love Islam · International Edition 2 · Chapter E6 · PDF pp. 218–227 · Co
 2. Where did the brothers put the castle so they could keep playing?
 3. Which two forms of charity from Muslim 1009 appear in the brothers’ solution?
 4. How can the brothers check tomorrow whether their plan still works?
+
+### 781. [The Last Drop in the Bottle](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_need)
+
+My Faith Islam · Grade 1 · A1 · Allah, the One · PDF pp. 13–23 · Distinguish our needs from Allah’s independence.
+
+[Answers and explanations](../quiz/faith1_need_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What made Zara stop at the tap?
+2. Who still needed water even though he was tall and strong?
+3. What does independent mean when Zara’s lesson describes Allah?
+4. Which example helps Zara see the limit of doing things by herself?
+
+### 782. [Three Colours in One Basket](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_orchard)
+
+My Faith Islam · Grade 1 · A2 · Allah, the Creator · PDF pp. 24–35 · Trace water to food, then notice differences in fruit.
+
+[Answers and explanations](../quiz/faith1_orchard_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. Which fruit in Hamza’s basket also appears in Qur’an 16:11?
+2. Where did Hamza see another stripe of colour on the way home?
+3. Which two uses of water do the children find in Qur’an 16:10–11?
+4. How could Hamza answer his sister’s question about coloured rain?
+
+### 783. [The Spare Tent Peg](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_tent)
+
+My Faith Islam · Grade 1 · A3 · The Five Pillars · PDF pp. 36–49 · Check the five labels on a model and sort daily and yearly acts.
+
+[Answers and explanations](../quiz/faith1_tent_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What rolled out after Omar finished his flags?
+2. How many flags does Omar need for all five daily prayers together?
+3. Which pair matches a daily act with one linked to Ramadan?
+4. Why does Omar draw a path instead of adding a sixth flag?
+
+### 784. [The Quiet Minute](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_volume)
+
+My Faith Islam · Grade 1 · B1 · Respect for Allah · PDF pp. 53–63 · Make space to listen when the Qur’an is read.
+
+[Answers and explanations](../quiz/faith1_volume_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What was Amani working on during the first reading?
+2. How did Amani keep her place the second time?
+3. Which part of the advice in Qur’an 7:204 did Amani miss at first?
+4. What shows that Amani listened closely the second time?
+
+### 785. [Two Ways to Say Rain](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_voices)
+
+My Faith Islam · Grade 1 · B2 · Respect for people · PDF pp. 64–75 · Value languages and learn a classmate’s name.
+
+[Answers and explanations](../quiz/faith1_voices_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What did Mina add to the weather chart?
+2. Who could best help Mina say the new classmate’s name as he likes it?
+3. Which difference on the chart illustrates a sign in Qur’an 30:22?
+4. How could the class build on the idea in Qur’an 49:13?
+
+### 786. [The Second Trip Down the Well](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_shade)
+
+My Faith Islam · Grade 1 · B3 · Respect for living creatures · PDF pp. 76–91 · Use the well story to notice thirst in another creature.
+
+[Answers and explanations](../quiz/faith1_shade_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. Who drank on the first trip down the well?
+2. What was the dog doing that helped the traveller notice its thirst?
+3. Why did the traveller understand the dog’s trouble so quickly?
+4. What would be missing if Ilyas drew only the first pair of arrows?
+
+### 787. [The Tidy Desk Puzzle](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_three)
+
+My Faith Islam · Grade 1 · C1 · Ṭahārah · PDF pp. 95–107 · Connect care of the heart, clothing and surroundings.
+
+[Answers and explanations](../quiz/faith1_three_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. Where was the ink after Sara wiped the desk?
+2. What did Sara clean just before she remembered the unfair blame?
+3. What problem stayed after the ink was gone?
+4. Which action adds the inner part of ṭahārah in Sara’s example?
+
+### 788. [A Missing Step on the Poster](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_soap)
+
+My Faith Islam · Grade 1 · C2 · Istinjāʾ · PDF pp. 108–121 · Separate personal cleaning from handwashing and respect privacy.
+
+[Answers and explanations](../quiz/faith1_soap_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What did Mariam want to add before the lunch queue?
+2. What does istinjāʾ mean in this lesson?
+3. What comes after personal cleaning in the textbook routine?
+4. Which design reminds everyone while respecting privacy?
+
+### 789. [Which Side First?](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_cloth)
+
+My Faith Islam · Grade 1 · C3 · Wuḍūʾ · PDF pp. 122–139 · Practise the sequence in the chapter and notice where to start with pairs.
+
+[Answers and explanations](../quiz/faith1_cloth_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. Which hand did Sam lift when he copied his sister like a mirror?
+2. Where did Sam find the missing nose picture?
+3. In the book’s demonstration, which action goes between rinsing the mouth and washing the face?
+4. Which change helps Sam follow the preference reported in al-Bukhārī 168?
+
+### 790. [Two Bookmarks at the Start](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_start)
+
+My Faith Islam · Grade 1 · D1 · Taʿawwudh and tasmiyah · PDF p. 144 · Distinguish seeking refuge from beginning in Allah’s name.
+
+[Answers and explanations](../quiz/faith1_start_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What did Huda draw to remind her of shelter?
+2. Which bookmark helps Huda remember tasmiyah?
+3. Which activity in Huda’s lesson brings Qur’an 16:98 to mind?
+4. Which explanation separates the two terms correctly?
+
+### 791. [The Label That Fell Off](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_words)
+
+My Faith Islam · Grade 1 · D2 · Kalimāt · PDF pp. 145–147 · Connect the two parts of the declaration with their meanings.
+
+[Answers and explanations](../quiz/faith1_words_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What fell from the class display?
+2. Which question does the first line answer?
+3. Which question does the opening of Qur’an 48:29 help Bilal answer?
+4. Why would covering the second line leave the display incomplete?
+
+### 792. [The Foldout Card](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_fold)
+
+My Faith Islam · Grade 1 · D3 · Īmān · PDF pp. 148–149 · Compare a short statement of belief with an expanded one.
+
+[Answers and explanations](../quiz/faith1_fold_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What did Lina pull to open the card?
+2. Which statement did Lina put on the short front of the card?
+3. Which two beliefs should both be circled in Lina’s search through Qur’an 2:285?
+4. What is the advantage of keeping the strip attached to the card?
+
+### 793. [The Lemon in the Soup](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_sour)
+
+My Faith Islam · Grade 1 · D4 · Eating · PDF pp. 150–151 · Express a preference without finding fault with food.
+
+[Answers and explanations](../quiz/faith1_sour_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. Which taste surprised Yusuf?
+2. Who wanted more of the same soup?
+3. Which reply follows the example about food in al-Bukhārī 5409?
+4. How could Yusuf avoid taking more than he wants next time?
+
+### 794. [A Crumb Under the Quilt](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_quilt)
+
+My Faith Islam · Grade 1 · D5 · Sleeping and waking · PDF pp. 152–153 · Pair preparing bedding with the words for waking.
+
+[Answers and explanations](../quiz/faith1_quilt_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What rolled out when Laila lifted her quilt?
+2. Which picture did Laila wait until morning to draw?
+3. Which detail on the evening page connects to the action in al-Bukhārī 6320?
+4. Why does Dad draw an empty fireplace on the evening page?
+
+### 795. [The Bench at the Far End](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_bench)
+
+My Faith Islam · Grade 1 · D6 · Greetings · PDF pp. 154–155 · Choose who greets first and include the whole group.
+
+[Answers and explanations](../quiz/faith1_bench_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. Where was Maryam’s friend sitting?
+2. Who formed the smaller group?
+3. Which clue would still apply if the cousins were the same age as the seated children?
+4. How does Maryam apply the book’s advice about greeting a gathering?
+
+### 796. [The Backwards Sneeze Puzzle](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_echo)
+
+My Faith Islam · Grade 1 · D7 · Sneezing · PDF pp. 156–157 · Decode two reminders and understand a prayer for mercy.
+
+[Answers and explanations](../quiz/faith1_echo_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What helped Imran read the backwards sentence?
+2. Which reminder did Imran read in the mirror first?
+3. What does Musa’s middle speech bubble ask for?
+4. How could the boys show what the word “muffle” means in their play?
+
+### 797. [Either Side of the Door](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_outside)
+
+My Faith Islam · Grade 1 · D8 · Toilet etiquette · PDF pp. 158–160 · Place the two supplications in time and protect shared spaces.
+
+[Answers and explanations](../quiz/faith1_outside_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. Which picture surprised Nadia in this lesson?
+2. Where does Nadia’s path lead visitors?
+3. Which part of the book explains why the teacher included a river?
+4. Which pair shows both a personal practice and care for the park?
+
+### 798. [The Next Pair of Socks](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_puddle)
+
+My Faith Islam · Grade 1 · D9 · Wuḍūʾ etiquette · PDF pp. 161–162 · Consider people using the area next and reflect on the prayer.
+
+[Answers and explanations](../quiz/faith1_puddle_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What lay between the tap and the dry bench?
+2. Why did Talha point to the floor as the next child arrived?
+3. Which two ideas from the prayer also appear at the end of Qur’an 2:222?
+4. What extra check belongs at the end of a poster about sharing the wash area?
+
+### 799. [The Zip That Would Not Move](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_zip)
+
+My Faith Islam · Grade 1 · D10 · Thanking others · PDF pp. 163–164 · Respond to a small favour when there is no gift to give.
+
+[Answers and explanations](../quiz/faith1_zip_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What had caught in Hana’s zip?
+2. What did Hana do when Yasmin had her hands full?
+3. What did Hana ask Allah to give Yasmin?
+4. Why could Hana thank Yasmin before she got home?
+
+### 800. [The Loose Wheel](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_wheel)
+
+My Faith Islam · Grade 1 · D11 · Islamic months · PDF pp. 165–166 · Repair gaps in a circular calendar and explore seasonal shifts.
+
+[Answers and explanations](../quiz/faith1_wheel_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. Which label fits between Rajab and Ramadan?
+2. Which label sits after Shawwāl and before Dhū al-Ḥijjah?
+3. Which two labels meet where the ends of Nabil’s calendar join?
+4. Why can a fixed Hijri date fall in different seasons over many years?
+
+### 801. [A Promise About Saturday](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_tomorrow)
+
+My Faith Islam · Grade 1 · D12 · Important phrases · PDF pp. 167–169 · Distinguish intention, a wish for blessing and seeking pardon.
+
+[Answers and explanations](../quiz/faith1_tomorrow_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What was Maryam unable to pack for the picnic?
+2. What did Maryam wish for her brother when he offered the rug?
+3. Which moment calls for asking Allah for pardon in Maryam’s story?
+4. Maryam says a prayer for pardon. What else does she do about her brother’s basket?
+
+### 802. [The Window After Dark](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_sky)
+
+My Faith Islam · Grade 1 · E1 · The beginning · PDF pp. 173–183 · Link creation by Allah’s command with signs in the sky.
+
+[Answers and explanations](../quiz/faith1_sky_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What changed in Safa’s house at the start of the story?
+2. What does Grandpa call a pattern of stars?
+3. Why does Grandpa open the Qur’an when Safa asks about the first night?
+4. How do the two passages help Safa in different ways?
+
+### 803. [The Missing Word Game](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_names)
+
+My Faith Islam · Grade 1 · E2 · Ādam and Ḥawwāʾ · PDF pp. 184–213 · Read the exchange about knowledge and identify both people addressed in the Garden.
+
+[Answers and explanations](../quiz/faith1_names_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What did Rayan learn to call the wooden tool?
+2. Which two words does Rayan write beside the passage about Ādam?
+3. Where should Rayan place the tab for the personal name Ḥawwāʾ?
+4. What can Rayan tell a friend who asks whether the spindle appears in these verses?
+
+### 804. [Looking Up from the Cradle](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_family)
+
+My Faith Islam · Grade 1 · F1 · Birth of the Prophet ﷺ · PDF pp. 217–231 · Read a family tree from two directions and recognise care in childhood.
+
+[Answers and explanations](../quiz/faith1_family_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What symbol did Nura use for the baby’s place?
+2. Which name belongs between the cradle and ʿAbd al-Muṭṭalib on the father’s side?
+3. Why is ʿAbdullāh on the tree even though he died before the birth?
+4. How can ʿAbd al-Muṭṭalib have two different labels on the same line?
+
+### 805. [Two Journeys on One String](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_road)
+
+My Faith Islam · Grade 1 · F2 · The Prophet’s youth · PDF pp. 232–251 · Separate the family visit from a later trading journey.
+
+[Answers and explanations](../quiz/faith1_road_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. Which picture does Khalid choose for a visit to relatives?
+2. Who travelled with the young Muḥammad ﷺ on the visit to Yathrib in the book?
+3. Why does Khalid pair the bundle with the journey towards Syria?
+4. A friend swaps the two pictures. Which event helps Khalid put them back?
+
+### 806. [The List Inside the Blanket](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_comfort)
+
+My Faith Islam · Grade 1 · F3 · The first revelation · PDF pp. 252–267 · Notice how Khadījah used specific examples to give comfort.
+
+[Answers and explanations](../quiz/faith1_comfort_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What did Safiya make out of paper?
+2. What do the two homes joined by a path stand for?
+3. Which detail belongs to Safiya’s own family story?
+4. How does Safiya follow Khadījah’s way of offering reassurance?
+
+### 807. [The Question That Took Courage](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_brave)
+
+My Faith Islam · Grade 1 · G1 · Abū Bakr · PDF pp. 271–285 · Compare a defence in Makkah with a question in the Qur’an.
+
+[Answers and explanations](../quiz/faith1_brave_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. What was the Prophet ﷺ doing when Abū Bakr came to help?
+2. Who spoke up in the account about Mūsā in Qur’an 40:28?
+3. Which pair belongs in Hasan’s column for Makkah?
+4. What does the question in both accounts challenge?
+
+### 808. [When the Companions Asked ʿĀʾishah](https://ai4betterair.github.io/nur-quiz/story.html?id=faith1_ask)
+
+My Faith Islam · Grade 1 · G2 · ʿĀʾishah · PDF pp. 286–299 · Recognise her role as a teacher and practise checking an answer.
+
+[Answers and explanations](../quiz/faith1_ask_quiz.json) · [Source map](faith1-plan.md#reading-plan)
+
+1. Where does Noor first put the slip with no source?
+2. What does Noor write on the back of the slip?
+3. What difficulty did Abū Mūsā describe when explaining why the Companions consulted ʿĀʾishah?
+4. A friend knows a story by heart but cannot say where it comes from. What fits Noor’s method?

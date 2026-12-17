@@ -161,5 +161,6 @@
 }
 .reading-shelf .book-feature[href="ilove2.html"] { background: linear-gradient(110deg, #374b18, #526d24); }
 @media (min-width: 761px) {
-  .reading-shelf .book-feature[href="ilove2.html"] { grid-column: 1 / -1; }
+  .reading-shelf .book-feature:is([href="faith1.html"], [href="ilove2.html"]) { grid-column: span 2; }
 }
+.reading-shelf .book-feature[href="faith1.html"] { background: linear-gradient(110deg, #193354, #265284); }

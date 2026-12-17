@@ -1,0 +1,69 @@
+{
+  "id": "faith1_soap",
+  "title": "A Missing Step on the Poster",
+  "subtitle": "What belongs between these two pictures?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith1_soap",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · C2 · Istinjāʾ · PDF pp. 108–121. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "A school poster shows a child going into the toilet and then joining the lunch queue. Mariam notices a gap. “Where is the sink?”",
+  "sections": [
+    {
+      "heading": "Different jobs",
+      "certainty": "editorial",
+      "label": "Story and teaching · C2 · Istinjāʾ · PDF pp. 108–121",
+      "paragraphs": [
+        "Her teacher explains that istinjāʾ means cleaning oneself after using the toilet. The class reads about water being brought for the Prophet ﷺ to clean himself. In the book’s routine, washing both hands with soap and water follows personal cleaning."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A poster for everyone",
+      "certainty": "editorial",
+      "label": "Story and teaching · C2 · Istinjāʾ · PDF pp. 108–121",
+      "paragraphs": [
+        "Mariam draws the sink and a bar of soap. Someone suggests asking every child how they use the toilet. The teacher says that private questions can be asked quietly with a trusted adult. The poster can remind everyone without naming anyone."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Sketch a handwashing reminder using just two objects."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Personal cleaning and washing our hands afterwards have different jobs."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "150",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:150"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "C2 · Istinjāʾ · PDF pp. 108–121",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "faith1_need",
+  "title": "The Last Drop in the Bottle",
+  "subtitle": "Who needs the water?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith1_need",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · A1 · Allah, the One · PDF pp. 13–23. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Zara tips her bottle upside down. One drop lands on her tongue. Her dad, tall and strong, has stopped in the shade to refill his bottle.",
+  "sections": [
+    {
+      "heading": "A question at the tap",
+      "certainty": "editorial",
+      "label": "Story and teaching · A1 · Allah, the One · PDF pp. 13–23",
+      "paragraphs": [
+        "“If everyone needs a drink, does Allah need one too?” she asks. Dad reads Qur’an 35:15 with her. People need Allah. Allah is free of need."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A word for the walk",
+      "certainty": "editorial",
+      "label": "Story and teaching · A1 · Allah, the One · PDF pp. 13–23",
+      "paragraphs": [
+        "Zara tries out the word “independent”. She can pack a bag by herself, but she still needs water, air and rest. When the lesson says that Allah is independent, it means He needs nothing at all. No one is like Him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Name something you can do by yourself. What do you still need to do it?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "All people depend on Allah, even when they can do many things for themselves."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "35:15",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/35/15"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "112:4",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/112/4"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "A1 · Allah, the One · PDF pp. 13–23",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

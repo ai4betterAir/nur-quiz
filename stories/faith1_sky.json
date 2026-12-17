@@ -1,0 +1,79 @@
+{
+  "id": "faith1_sky",
+  "title": "The Window After Dark",
+  "subtitle": "What can a window show about the beginning?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith1_sky",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · E1 · The beginning · PDF pp. 173–183. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "A power cut turns the living room dark. From the window, Safa can see the moon and a patch of stars. She asks Grandpa whether he can remember the very first night.",
+  "sections": [
+    {
+      "heading": "A question beyond memory",
+      "certainty": "editorial",
+      "label": "Story and teaching · E1 · The beginning · PDF pp. 173–183",
+      "paragraphs": [
+        "Grandpa laughs softly. Even his oldest story starts long after the sky was made. Together they read Qur’an 2:117. Allah originated the heavens and the earth. When He decides a matter, His command is enough for it to be."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second look",
+      "certainty": "editorial",
+      "label": "Story and teaching · E1 · The beginning · PDF pp. 173–183",
+      "paragraphs": [
+        "Qur’an 25:61 draws their attention to constellations, a radiant lamp and a shining moon. Grandpa explains that constellations are patterns of stars. Safa sketches the moon she can see and leaves a space for a pattern she hopes to find."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Look at a picture of the night sky. Name one thing you can see and one thing the reading teaches about it."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The sky we can see gives us a starting point for thinking about its Creator."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:117",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/117"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "25:61",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/25/61"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "E1 · The beginning · PDF pp. 173–183",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

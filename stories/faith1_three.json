@@ -1,0 +1,69 @@
+{
+  "id": "faith1_three",
+  "title": "The Tidy Desk Puzzle",
+  "subtitle": "Can a tidy desk hide a problem?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith1_three",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · C1 · Ṭahārah · PDF pp. 95–107. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "The teacher asks the class to find three ways to practise ṭahārah, or purity. Sara wipes her desk and sits down. Her desk shines. Her cuff has ink on it.",
+  "sections": [
+    {
+      "heading": "Two places to clean",
+      "certainty": "editorial",
+      "label": "Story and teaching · C1 · Ṭahārah · PDF pp. 95–107",
+      "paragraphs": [
+        "Sara rinses her cuff. Her teacher points to the instruction about clothing in Qur’an 74:4. Sara has now thought about her surroundings and her clothes."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One place she cannot wipe",
+      "certainty": "editorial",
+      "label": "Story and teaching · C1 · Ṭahārah · PDF pp. 95–107",
+      "paragraphs": [
+        "Sara remembers blaming her partner for the ink when she had spilled it herself. The chapter also speaks about keeping the heart clean. She tells her partner and the teacher what happened and says sorry. Now she has her third example."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Name one way to care for your surroundings and one way to put a wrong right."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The chapter connects cleanliness of our surroundings and bodies with care for our inner life."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "74:4",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/74/4"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "C1 · Ṭahārah · PDF pp. 95–107",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

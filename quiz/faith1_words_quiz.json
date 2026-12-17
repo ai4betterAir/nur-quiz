@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What fell from the class display?",
+    "options": [
+      "A shelf",
+      "The first line",
+      "The heading",
+      "A clock"
+    ],
+    "answer": "The heading",
+    "explanation": "The strip with the heading came loose.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_words",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which question does the first line answer?",
+    "options": [
+      "Where is Makkah?",
+      "When does Ramadan begin?",
+      "How many verses are on the wall?",
+      "Who alone deserves worship?"
+    ],
+    "answer": "Who alone deserves worship?",
+    "explanation": "The first line says that worship belongs to Allah alone.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_words",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which question does the opening of Qur’an 48:29 help Bilal answer?",
+    "options": [
+      "How many verses are in the Qur’an?",
+      "Which month comes after Ramadan?",
+      "Who is the Messenger named in the declaration?",
+      "When is the next prayer?"
+    ],
+    "answer": "Who is the Messenger named in the declaration?",
+    "explanation": "The opening identifies Muḥammad ﷺ as Allah’s Messenger.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_words",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why would covering the second line leave the display incomplete?",
+    "options": [
+      "The line about the Messenger would be hidden",
+      "The heading would change to a month’s name",
+      "Both lines say exactly the same thing",
+      "The first line would lose its meaning about worship"
+    ],
+    "answer": "The line about the Messenger would be hidden",
+    "explanation": "The two parts teach related ideas. Each contributes something to the declaration.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_words",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

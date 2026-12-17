@@ -1,0 +1,69 @@
+{
+  "id": "faith1_comfort",
+  "title": "The List Inside the Blanket",
+  "subtitle": "How can a memory help someone who is afraid?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith1_comfort",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · F3 · The first revelation · PDF pp. 252–267. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "After reading about the first revelation at Ḥirāʾ, Safiya folds a paper blanket. On the outside she draws a house. Inside she leaves room for examples of kindness.",
+  "sections": [
+    {
+      "heading": "What Khadījah remembered",
+      "certainty": "editorial",
+      "label": "Story and teaching · F3 · The first revelation · PDF pp. 252–267",
+      "paragraphs": [
+        "The Prophet ﷺ returned home shaken and asked to be covered. Khadījah reassured him. In the account in al-Bukhārī, she recalled how he kept ties with relatives, helped people in need and stood by people struck by hardship."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Inside the fold",
+      "certainty": "editorial",
+      "label": "Story and teaching · F3 · The first revelation · PDF pp. 252–267",
+      "paragraphs": [
+        "Safiya draws two homes linked by a path and a hand lifting a heavy bag. A week later her little brother worries he will be a poor helper at school. Safiya reminds him how he helped a new child find the classroom. He remembers that day and smiles."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a kind thing someone did. Practise using that memory to encourage them."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A real example can help a person understand why you have confidence in them."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:3"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "F3 · The first revelation · PDF pp. 252–267",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

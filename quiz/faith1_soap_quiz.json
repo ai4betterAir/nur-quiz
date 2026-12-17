@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What did Mariam want to add before the lunch queue?",
+    "options": [
+      "A clock",
+      "A lunchbox",
+      "A chair",
+      "A sink"
+    ],
+    "answer": "A sink",
+    "explanation": "The poster had skipped the handwashing step.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_soap",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What does istinjāʾ mean in this lesson?",
+    "options": [
+      "Washing clothes before school",
+      "Cleaning oneself after using the toilet",
+      "Brushing teeth before bed",
+      "Rinsing a cup after lunch"
+    ],
+    "answer": "Cleaning oneself after using the toilet",
+    "explanation": "Istinjāʾ is the name for personal cleaning after using the toilet.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_soap",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What comes after personal cleaning in the textbook routine?",
+    "options": [
+      "Going straight to lunch",
+      "Washing both hands with soap and water",
+      "Washing just the fingertips",
+      "Drying hands without washing"
+    ],
+    "answer": "Washing both hands with soap and water",
+    "explanation": "The book gives handwashing its own step after personal cleaning.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_soap",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which design reminds everyone while respecting privacy?",
+    "options": [
+      "A chart of each child’s private habits",
+      "A page of named questions about toilet visits",
+      "A list of children who used the toilet",
+      "A sink and soap with a short reminder"
+    ],
+    "answer": "A sink and soap with a short reminder",
+    "explanation": "A simple picture teaches the routine without collecting personal details.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_soap",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

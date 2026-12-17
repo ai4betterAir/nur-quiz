@@ -1,0 +1,69 @@
+{
+  "id": "faith1_shade",
+  "title": "The Second Trip Down the Well",
+  "subtitle": "Why climb down again?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith1_shade",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · B3 · Respect for living creatures · PDF pp. 76–91. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Ilyas draws a well with a ring of stones. He has space for one arrow down and one arrow up. Then his aunt reads him a report about a thirsty traveller.",
+  "sections": [
+    {
+      "heading": "A familiar feeling",
+      "certainty": "editorial",
+      "label": "Story and teaching · B3 · Respect for living creatures · PDF pp. 76–91",
+      "paragraphs": [
+        "The man went down into a well, drank and climbed out. Above him a dog was panting and licking wet earth. The man recognised the thirst he had just felt himself."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second journey",
+      "certainty": "editorial",
+      "label": "Story and teaching · B3 · Respect for living creatures · PDF pp. 76–91",
+      "paragraphs": [
+        "He went down again and brought up water for the dog. Allah rewarded his kindness and forgave him. Ilyas draws a second pair of arrows. He writes “for himself” beside the first pair and “for the dog” beside the second."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Trace the two trips with a finger. What changed between them?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Remembering a need of our own can help us notice it in another creature."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2363",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:2363"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "B3 · Respect for living creatures · PDF pp. 76–91",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Which label fits between Rajab and Ramadan?",
+    "options": [
+      "Muḥarram",
+      "Ṣafar",
+      "Shaʿbān",
+      "Shawwāl"
+    ],
+    "answer": "Shaʿbān",
+    "explanation": "Shaʿbān follows Rajab and comes just before Ramadan.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_wheel",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which label sits after Shawwāl and before Dhū al-Ḥijjah?",
+    "options": [
+      "Ramaḍān",
+      "Dhū al-Qaʿdah",
+      "Ṣafar",
+      "Rajab"
+    ],
+    "answer": "Dhū al-Qaʿdah",
+    "explanation": "Dhū al-Qaʿdah is the eleventh month, between months ten and twelve.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_wheel",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which two labels meet where the ends of Nabil’s calendar join?",
+    "options": [
+      "Ṣafar and Ramadan",
+      "Dhū al-Ḥijjah and Muḥarram",
+      "Shawwāl and Muḥarram",
+      "Rajab and Dhū al-Ḥijjah"
+    ],
+    "answer": "Dhū al-Ḥijjah and Muḥarram",
+    "explanation": "The final month of one Hijri year leads to the first month of the next.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_wheel",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why can a fixed Hijri date fall in different seasons over many years?",
+    "options": [
+      "The wheel loses one month every year",
+      "Each month lasts exactly four weeks",
+      "The months change their order",
+      "A lunar year is shorter than a solar year"
+    ],
+    "answer": "A lunar year is shorter than a solar year",
+    "explanation": "The difference in year length shifts the date through the seasons over time.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_wheel",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

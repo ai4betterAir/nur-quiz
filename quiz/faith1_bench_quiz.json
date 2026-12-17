@@ -1,0 +1,75 @@
+[
+  {
+    "question": "Where was Maryam’s friend sitting?",
+    "options": [
+      "Under the bench",
+      "Behind the cousins",
+      "At the near end",
+      "Across the road"
+    ],
+    "answer": "At the near end",
+    "explanation": "Maryam first noticed the friend closest to her.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_bench",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Who formed the smaller group?",
+    "options": [
+      "The whole class",
+      "The two cousins",
+      "All six seated children",
+      "The three teachers"
+    ],
+    "answer": "The two cousins",
+    "explanation": "There were two cousins and six children on the bench.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_bench",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which clue would still apply if the cousins were the same age as the seated children?",
+    "options": [
+      "They are riding past walkers",
+      "They are the larger group",
+      "They are younger than everyone else",
+      "They are passing people who are seated"
+    ],
+    "answer": "They are passing people who are seated",
+    "explanation": "Changing their ages leaves the walking and sitting roles unchanged.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_bench",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How does Maryam apply the book’s advice about greeting a gathering?",
+    "options": [
+      "She waits for her friend to leave",
+      "She includes the child at the far end too",
+      "She asks everyone to move seats",
+      "She whispers only to her friend"
+    ],
+    "answer": "She includes the child at the far end too",
+    "explanation": "The class lesson encourages a greeting for everyone present.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_bench",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

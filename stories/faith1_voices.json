@@ -1,0 +1,79 @@
+{
+  "id": "faith1_voices",
+  "title": "Two Ways to Say Rain",
+  "subtitle": "Which word belongs on the weather chart?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith1_voices",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · B2 · Respect for people · PDF pp. 64–75. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Rain taps the classroom roof. Two children know different words for rain from home. There is only one empty box on the class chart.",
+  "sections": [
+    {
+      "heading": "An extra flap",
+      "certainty": "editorial",
+      "label": "Story and teaching · B2 · Respect for people · PDF pp. 64–75",
+      "paragraphs": [
+        "Mina folds a piece of paper into a flap. Both words will fit. She asks each child to say the word slowly so she can repeat it. Qur’an 30:22 describes the variety of our languages and colours as signs of Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Getting a name right",
+      "certainty": "editorial",
+      "label": "Story and teaching · B2 · Respect for people · PDF pp. 64–75",
+      "paragraphs": [
+        "Mina realises she has been saying a new classmate’s name wrongly too. She listens, tries again and checks with him. The class connects this with Qur’an 49:13, which speaks of people getting to know one another."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Learn a word from someone who speaks another language. Ask them to check how you say it."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Learning a person’s words and name can show respect."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "30:22",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/30/22"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:13",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/49/13"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "B2 · Respect for people · PDF pp. 64–75",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

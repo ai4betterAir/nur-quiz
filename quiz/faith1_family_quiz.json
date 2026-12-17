@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What symbol did Nura use for the baby’s place?",
+    "options": [
+      "A lantern",
+      "A leaf",
+      "A cradle",
+      "A star"
+    ],
+    "answer": "A cradle",
+    "explanation": "The cradle marks the starting point of her drawing.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_family",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which name belongs between the cradle and ʿAbd al-Muṭṭalib on the father’s side?",
+    "options": [
+      "Abū Bakr",
+      "Bilāl",
+      "ʿAbdullāh",
+      "Anas"
+    ],
+    "answer": "ʿAbdullāh",
+    "explanation": "ʿAbdullāh was the child’s father and the son of ʿAbd al-Muṭṭalib.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_family",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why is ʿAbdullāh on the tree even though he died before the birth?",
+    "options": [
+      "The tree shows only people living in one house",
+      "The tree is a list of teachers",
+      "The line records a family relationship",
+      "The line lists visitors who held the baby"
+    ],
+    "answer": "The line records a family relationship",
+    "explanation": "Being the baby’s father is enough for his place on the family tree.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_family",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How can ʿAbd al-Muṭṭalib have two different labels on the same line?",
+    "options": [
+      "He was an uncle to both people",
+      "He and ʿAbdullāh were brothers",
+      "He was a father to ʿAbdullāh and grandfather to Muḥammad ﷺ",
+      "He was the baby’s father and ʿAbdullāh’s son"
+    ],
+    "answer": "He was a father to ʿAbdullāh and grandfather to Muḥammad ﷺ",
+    "explanation": "The label depends on which person Nura starts from.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_family",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

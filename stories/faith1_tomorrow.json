@@ -1,0 +1,79 @@
+{
+  "id": "faith1_tomorrow",
+  "title": "A Promise About Saturday",
+  "subtitle": "What can Maryam promise about the weather?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith1_tomorrow",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · D12 · Important phrases · PDF pp. 167–169. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Maryam is planning a Saturday picnic. “I’ll bring the cups, and I promise the sun will shine!” Her brother looks at a dark cloud. “Can you pack the sunshine too?”",
+  "sections": [
+    {
+      "heading": "The part she can plan",
+      "certainty": "editorial",
+      "label": "Story and teaching · D12 · Important phrases · PDF pp. 167–169",
+      "paragraphs": [
+        "They read Qur’an 18:23–24 about speaking of tomorrow. Maryam says she will bring the cups, in shāʾ Allāh, if Allah wills. She puts them by the door and leaves the sunshine off her list."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Words for other moments",
+      "certainty": "editorial",
+      "label": "Story and teaching · D12 · Important phrases · PDF pp. 167–169",
+      "paragraphs": [
+        "When her brother offers his picnic rug, she asks Allah to bless him. Then she remembers taking his basket without asking. She asks Allah for pardon, returns the basket and apologises to her brother."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Act out three moments. Make a plan, wish a friend well and put a mistake right."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Words of remembrance can express a plan, a good wish or regret."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:23",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/18/23"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:24",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/18/24"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "D12 · Important phrases · PDF pp. 167–169",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

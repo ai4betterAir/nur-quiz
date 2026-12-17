@@ -1,0 +1,69 @@
+{
+  "id": "faith1_volume",
+  "title": "The Quiet Minute",
+  "subtitle": "Can a quiet person still miss the words?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith1_volume",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · B1 · Respect for Allah · PDF pp. 53–63. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "During Qur’an time, Amani stops talking. Her pencil keeps moving. She is trying to finish a maze before the recitation ends.",
+  "sections": [
+    {
+      "heading": "Two instructions",
+      "certainty": "editorial",
+      "label": "Story and teaching · B1 · Respect for Allah · PDF pp. 53–63",
+      "paragraphs": [
+        "Afterwards, her teacher asks what she heard. Amani can remember the maze but very little else. The class reads Qur’an 7:204 together. It asks listeners to be quiet and pay attention when the Qur’an is recited."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another chance",
+      "certainty": "editorial",
+      "label": "Story and teaching · B1 · Respect for Allah · PDF pp. 53–63",
+      "paragraphs": [
+        "For the next reading, Amani turns the maze face down. She follows the line with her finger. Afterwards she asks about a word she heard twice. The pencil is useful again as she writes it down."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Ask someone to read a short line. Listen for one word and tell them what you heard."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Respectful listening involves giving the recitation our attention."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:204",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/7/204"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "B1 · Respect for Allah · PDF pp. 53–63",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

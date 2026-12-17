@@ -1,0 +1,69 @@
+{
+  "id": "faith1_ask",
+  "title": "When the Companions Asked ʿĀʾishah",
+  "subtitle": "When can a story change slots?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith1_ask",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · G2 · ʿĀʾishah · PDF pp. 286–299. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "A box in the reading corner has two slots. One says “We checked”. The other says “We need to ask”. A story about the Prophet ﷺ arrives on a slip with no source.",
+  "sections": [
+    {
+      "heading": "A teacher people trusted",
+      "certainty": "editorial",
+      "label": "Story and teaching · G2 · ʿĀʾishah · PDF pp. 286–299",
+      "paragraphs": [
+        "The Grade 1 book introduces ʿĀʾishah as a scholar. Abū Mūsā recalled that when the Companions found a hadith hard to understand and asked her about it, they found knowledge with her. A hadith is a report about the Prophet ﷺ."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "The slip changes places",
+      "certainty": "editorial",
+      "label": "Story and teaching · G2 · ʿĀʾishah · PDF pp. 286–299",
+      "paragraphs": [
+        "Noor puts the slip in “We need to ask”. Her teacher helps find the report and explains one unfamiliar word. Noor writes the reference on the back. Only then does she move it to “We checked”."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make up a question about a story. Decide who could help you check the answer and where you would look together."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Asking a knowledgeable person is part of careful learning."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "3883",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/tirmidhi:3883"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "G2 · ʿĀʾishah · PDF pp. 286–299",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

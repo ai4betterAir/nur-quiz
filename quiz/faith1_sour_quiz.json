@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Which taste surprised Yusuf?",
+    "options": [
+      "Lemon",
+      "Mint",
+      "Honey",
+      "Pepper"
+    ],
+    "answer": "Lemon",
+    "explanation": "There was more lemon in the soup than Yusuf liked.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sour",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Who wanted more of the same soup?",
+    "options": [
+      "His cousin",
+      "The cook",
+      "His neighbour",
+      "His teacher"
+    ],
+    "answer": "His cousin",
+    "explanation": "His cousin liked the taste that Yusuf found too strong.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which reply follows the example about food in al-Bukhārī 5409?",
+    "options": [
+      "“Tell everyone the soup is awful.”",
+      "“Take it away before anyone tastes it.”",
+      "“Thank you, I’ve had enough.”",
+      "“Nobody could like that.”"
+    ],
+    "answer": "“Thank you, I’ve had enough.”",
+    "explanation": "Yusuf can decline another serving without finding fault with the food.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How could Yusuf avoid taking more than he wants next time?",
+    "options": [
+      "Ask everyone to skip the soup",
+      "Ask for a small taste first",
+      "Fill a large bowl straight away",
+      "Take his cousin’s helping too"
+    ],
+    "answer": "Ask for a small taste first",
+    "explanation": "A small first serving lets him decide before he takes more.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sour",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

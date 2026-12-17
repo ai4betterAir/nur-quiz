@@ -1,0 +1,76 @@
+[
+  {
+    "question": "What rolled out when Laila lifted her quilt?",
+    "options": [
+      "A button",
+      "A crumb",
+      "A marble",
+      "A bead"
+    ],
+    "answer": "A crumb",
+    "explanation": "The dry crumb reminded Laila to brush down the bedding.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_quilt",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which picture did Laila wait until morning to draw?",
+    "options": [
+      "Sunlight",
+      "The cloth",
+      "The crumb",
+      "The quilt"
+    ],
+    "answer": "Sunlight",
+    "explanation": "She kept the second page for the moment she woke up.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_quilt",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail on the evening page connects to the action in al-Bukhārī 6320?",
+    "options": [
+      "Using the cloth to shake out the bedding",
+      "Writing the date on the cover",
+      "Counting the diary pages",
+      "Drawing a straight line"
+    ],
+    "answer": "Using the cloth to shake out the bedding",
+    "explanation": "The report describes using part of a garment to shake out the bed.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_quilt",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Dad draw an empty fireplace on the evening page?",
+    "options": [
+      "To show how the room looks at sunrise",
+      "To count the bricks in the house",
+      "To show where Laila keeps her book",
+      "To remember to put the fire out before sleep"
+    ],
+    "answer": "To remember to put the fire out before sleep",
+    "explanation": "In al-Bukhārī 6293 the Prophet ﷺ warns against leaving a fire burning while people sleep. Dad takes care of this job.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_quilt",
+    "sourceIds": [
+      "text-3",
+      "book"
+    ]
+  }
+]

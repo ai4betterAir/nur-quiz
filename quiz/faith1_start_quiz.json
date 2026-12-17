@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What did Huda draw to remind her of shelter?",
+    "options": [
+      "A roof",
+      "A basket",
+      "A river",
+      "A moon"
+    ],
+    "answer": "A roof",
+    "explanation": "The roof helps Huda remember the idea of protection.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_start",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which bookmark helps Huda remember tasmiyah?",
+    "options": [
+      "The one with Bismillāh",
+      "The one with a date",
+      "The one with a roof",
+      "The one with her name"
+    ],
+    "answer": "The one with Bismillāh",
+    "explanation": "Tasmiyah means beginning in Allah’s name.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_start",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which activity in Huda’s lesson brings Qur’an 16:98 to mind?",
+    "options": [
+      "Packing away her pens",
+      "Getting ready to recite the Qur’an",
+      "Putting a book on a shelf",
+      "Choosing the colour of a bookmark"
+    ],
+    "answer": "Getting ready to recite the Qur’an",
+    "explanation": "The verse directs the reader to seek refuge in Allah from Shayṭān when reciting.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_start",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which explanation separates the two terms correctly?",
+    "options": [
+      "Both terms are names of chapters",
+      "Tasmiyah seeks protection and taʿawwudh ends a meal",
+      "Both terms mean making a bookmark",
+      "Taʿawwudh seeks protection and tasmiyah begins in Allah’s name"
+    ],
+    "answer": "Taʿawwudh seeks protection and tasmiyah begins in Allah’s name",
+    "explanation": "One term describes asking Allah for refuge. The other describes beginning in His name.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_start",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

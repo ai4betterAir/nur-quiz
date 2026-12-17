@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Where does Noor first put the slip with no source?",
+    "options": [
+      "In the recycling bin",
+      "We checked",
+      "We need to ask",
+      "On the answer board"
+    ],
+    "answer": "We need to ask",
+    "explanation": "The class still needs to find where the report came from.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_ask",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What does Noor write on the back of the slip?",
+    "options": [
+      "A class score",
+      "The reference",
+      "A new ending",
+      "The price of the box"
+    ],
+    "answer": "The reference",
+    "explanation": "The reference helps another reader find the report.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_ask",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What difficulty did Abū Mūsā describe when explaining why the Companions consulted ʿĀʾishah?",
+    "options": [
+      "They were choosing a route",
+      "They needed a larger room",
+      "A hadith was unclear to them",
+      "They had lost a box"
+    ],
+    "answer": "A hadith was unclear to them",
+    "explanation": "They sought her knowledge to help them understand a report.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_ask",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "A friend knows a story by heart but cannot say where it comes from. What fits Noor’s method?",
+    "options": [
+      "Count how many classmates have heard it",
+      "Add a reference without looking it up",
+      "Look for the source together with a knowledgeable teacher",
+      "Treat a confident voice as proof"
+    ],
+    "answer": "Look for the source together with a knowledgeable teacher",
+    "explanation": "Noor checks the source before she marks a report as checked.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_ask",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What changed in Safa’s house at the start of the story?",
+    "options": [
+      "A window broke",
+      "A door opened",
+      "The clock stopped at noon",
+      "The power went out"
+    ],
+    "answer": "The power went out",
+    "explanation": "The dark room drew Safa’s attention to the sky.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sky",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What does Grandpa call a pattern of stars?",
+    "options": [
+      "A constellation",
+      "A crescent",
+      "A shadow",
+      "A reflection"
+    ],
+    "answer": "A constellation",
+    "explanation": "A constellation is a group of stars that forms a pattern in the sky.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sky",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Grandpa open the Qur’an when Safa asks about the first night?",
+    "options": [
+      "He has forgotten Safa’s name",
+      "He needs help turning on a lamp",
+      "He wants to measure their window",
+      "His own memories cannot reach the beginning of creation"
+    ],
+    "answer": "His own memories cannot reach the beginning of creation",
+    "explanation": "Grandpa turns to revelation for a question beyond his experience.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sky",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "How do the two passages help Safa in different ways?",
+    "options": [
+      "One names her town and the other names her street",
+      "One describes Allah’s command and the other points to features of the sky",
+      "Both teach her how to draw a perfect circle",
+      "Both tell her the exact date of the first night"
+    ],
+    "answer": "One describes Allah’s command and the other points to features of the sky",
+    "explanation": "Qur’an 2:117 speaks of creation by Allah’s command. Qur’an 25:61 draws attention to the sky.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sky",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

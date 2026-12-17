@@ -181,6 +181,11 @@ const collections = [
     first: "ilove2_brush", parts: 5, bookends: false
   },
   {
+    id: "faith1", title: "My Faith Islam · Grade 1", page: "faith1.html",
+    source: "59043810-My-Faith-Islam-1.pdf",
+    first: "faith1_need", parts: 7, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

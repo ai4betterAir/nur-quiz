@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What rolled out after Omar finished his flags?",
+    "options": [
+      "A spare peg",
+      "A toy wheel",
+      "A ball of string",
+      "A paper clip"
+    ],
+    "answer": "A spare peg",
+    "explanation": "The extra peg made Omar wonder whether he needed another label.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_tent",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How many flags does Omar need for all five daily prayers together?",
+    "options": [
+      "Two",
+      "Five",
+      "One",
+      "Four"
+    ],
+    "answer": "One",
+    "explanation": "The daily prayers are all part of one pillar, so they share a flag.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_tent",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair matches a daily act with one linked to Ramadan?",
+    "options": [
+      "Fasting and Hajj",
+      "Hajj and zakah",
+      "Five prayers and fasting",
+      "Zakah and five prayers"
+    ],
+    "answer": "Five prayers and fasting",
+    "explanation": "Muslims pray each day. The pillar of fasting is linked to Ramadan.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_tent",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Omar draw a path instead of adding a sixth flag?",
+    "options": [
+      "Visiting a sick friend is good and the five pillars are already listed",
+      "Only actions inside a tent can go on flags",
+      "Each peg must stand for a month",
+      "His friend is too far away to visit"
+    ],
+    "answer": "Visiting a sick friend is good and the five pillars are already listed",
+    "explanation": "The hadith lists five foundations. Omar can do other good deeds as well.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_tent",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

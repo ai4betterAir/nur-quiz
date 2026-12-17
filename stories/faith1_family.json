@@ -1,0 +1,69 @@
+{
+  "id": "faith1_family",
+  "title": "Looking Up from the Cradle",
+  "subtitle": "Why does one line on the family tree go up twice?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith1_family",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · F1 · Birth of the Prophet ﷺ · PDF pp. 217–231. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Nura draws a cradle as the starting point for a family tree about the birth of Muḥammad ﷺ in Makkah. She wants to show how a father and grandfather are related to the same child.",
+  "sections": [
+    {
+      "heading": "One step up",
+      "certainty": "editorial",
+      "label": "Story and teaching · F1 · Birth of the Prophet ﷺ · PDF pp. 217–231",
+      "paragraphs": [
+        "The textbook names his mother as Āminah and his father as ʿAbdullāh. It explains that ʿAbdullāh died before the baby was born. Nura still gives him a place on the tree."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second step",
+      "certainty": "editorial",
+      "label": "Story and teaching · F1 · Birth of the Prophet ﷺ · PDF pp. 217–231",
+      "paragraphs": [
+        "Above ʿAbdullāh she writes the name of his father, ʿAbd al-Muṭṭalib. Nura traces the line back down. One person is both a father and a grandfather. The class reads Qur’an 93:6 about Allah giving shelter to the Prophet as an orphan."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make a family tree for an imaginary child. Trace one line up two generations."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A family tree can show a relationship even when two people never met."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/93/6"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "F1 · Birth of the Prophet ﷺ · PDF pp. 217–231",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}

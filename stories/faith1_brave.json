@@ -1,0 +1,79 @@
+{
+  "id": "faith1_brave",
+  "title": "The Question That Took Courage",
+  "subtitle": "Why does a question appear in two places?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith1_brave",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 1 · G1 · Abū Bakr · PDF pp. 271–285. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Hasan has two open books. One tells how Abū Bakr defended the Prophet ﷺ. The other is open at Qur’an 40:28. The question he reads sounds familiar.",
+  "sections": [
+    {
+      "heading": "At the Kaʿbah",
+      "certainty": "editorial",
+      "label": "Story and teaching · G1 · Abū Bakr · PDF pp. 271–285",
+      "paragraphs": [
+        "In al-Bukhārī’s account, a man attacked the Prophet ﷺ while he prayed. Abū Bakr pulled the attacker away. He challenged the idea that a person could be harmed simply for saying that Allah was his Lord."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "In an earlier account",
+      "certainty": "editorial",
+      "label": "Story and teaching · G1 · Abū Bakr · PDF pp. 271–285",
+      "paragraphs": [
+        "In the verse, a believer from Pharaoh’s people speaks up in defence of Mūsā. Hasan draws two columns so he can match each speaker to the person he defended. He writes “courage” across both."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Describe a time a child could speak up for someone by getting help from a trusted adult."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Two different accounts show the courage to speak against injustice."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4815",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:4815"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "40:28",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/40/28"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 1",
+      "file": "Islamic_books2/59043810-My-Faith-Islam-1.pdf",
+      "locator": "G1 · Abū Bakr · PDF pp. 271–285",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 1. Chapter theme and background."
+    }
+  ]
+}
