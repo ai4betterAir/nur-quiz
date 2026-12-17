@@ -1,0 +1,108 @@
+{
+  "id": "moon_parents",
+  "title": "Two Grandfather Labels",
+  "subtitle": "The Prophet’s parents",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "moon_parents",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 9 · The Prophet’s parents · PDF pp. 22–24. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Nura has two cards that both say “grandfather”. She needs a way to tell which belongs above Āminah and which belongs above ʿAbdullāh.",
+  "sections": [
+    {
+      "heading": "Trace the mother’s side",
+      "certainty": "editorial",
+      "label": "Activity 9 · The Prophet’s parents · PDF pp. 22–24",
+      "paragraphs": [
+        "Āminah, the mother of the Prophet Muḥammad ﷺ, was a daughter of Wahb. Her family belonged to Banū Zuhrah. Nura writes “maternal” on Wahb’s card because she reached him through the Prophet’s mother."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Trace the father’s side",
+      "certainty": "editorial",
+      "label": "Activity 9 · The Prophet’s parents · PDF pp. 22–24",
+      "paragraphs": [
+        "ʿAbdullāh, the Prophet’s father, was a son of ʿAbd al-Muṭṭalib of Banū Hāshim. Nura labels this grandfather “paternal”. The familiar account says ʿAbdullāh died before the Prophet ﷺ was born. Nura remembers how Sūrat al-Ḍuḥā speaks of Allah giving him shelter as an orphan."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would the words maternal and paternal help you read a new family tree?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Maternal refers to the mother’s side and paternal to the father’s side."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Āminah",
+      "usage": "Historical background in Turkish for the prophet’s parents.",
+      "url": "https://islamansiklopedisi.org.tr/amine"
+    },
+    {
+      "id": "text-2",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Muḥammad",
+      "usage": "Historical background in Turkish for the prophet’s parents.",
+      "url": "https://islamansiklopedisi.org.tr/muhammed"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:6",
+      "usage": "Related passage for the prophet’s parents.",
+      "url": "https://quran.com/93/6"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 9 · The Prophet’s parents · PDF pp. 22–24",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Āminah’s father",
+        "Wahb"
+      ],
+      [
+        "ʿAbdullāh’s father",
+        "ʿAbd al-Muṭṭalib"
+      ],
+      [
+        "Āminah’s clan",
+        "Banū Zuhrah"
+      ]
+    ]
+  }
+}

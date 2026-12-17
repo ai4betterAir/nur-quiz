@@ -1,0 +1,97 @@
+{
+  "id": "moon_branches",
+  "title": "Six Names on a Paper Ladder",
+  "subtitle": "Tracing the paternal line",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "moon_branches",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 1 · Tracing the paternal line · PDF pp. 2–5. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "A gust of wind scatters six name cards across the classroom. Zayd finds a strip of paper with a rule on it. Each step down goes from a father to his son.",
+  "sections": [
+    {
+      "heading": "Rebuild the ladder",
+      "certainty": "editorial",
+      "label": "Activity 1 · Tracing the paternal line · PDF pp. 2–5",
+      "paragraphs": [
+        "Zayd puts Quṣayy first. Beneath him come ʿAbd Manāf, Hāshim and ʿAbd al-Muṭṭalib. The last two cards are ʿAbdullāh and his son, the Prophet Muḥammad ﷺ."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Climb back up",
+      "certainty": "editorial",
+      "label": "Activity 1 · Tracing the paternal line · PDF pp. 2–5",
+      "paragraphs": [
+        "Zayd starts at Muḥammad ﷺ. One step up takes him to his father. Two take him to his grandfather. Three take him to Hāshim, his great-grandfather. Six cards need only five lines to join them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you show a missing generation without guessing a name?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Each line on this ladder represents one generation."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2276",
+      "usage": "Related passage for tracing the paternal line.",
+      "url": "https://sunnah.com/muslim:2276"
+    },
+    {
+      "id": "text-2",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Muḥammad",
+      "usage": "Historical background in Turkish for tracing the paternal line.",
+      "url": "https://islamansiklopedisi.org.tr/muhammed"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 1 · Tracing the paternal line · PDF pp. 2–5",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Father of Muḥammad ﷺ",
+        "ʿAbdullāh"
+      ],
+      [
+        "Father of ʿAbdullāh",
+        "ʿAbd al-Muṭṭalib"
+      ],
+      [
+        "Father of Hāshim",
+        "ʿAbd Manāf"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "moon_fil",
+  "title": "Five Windows into Sūrat al-Fīl",
+  "subtitle": "The order of the verses",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "moon_fil",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 11 · The order of the verses · PDF pp. 29–37. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Huda cuts five windows into a strip of card. Behind each window she puts a short reminder in her own words. She keeps the Qur’an open so she can check the order.",
+  "sections": [
+    {
+      "heading": "Open the first two",
+      "certainty": "editorial",
+      "label": "Activity 11 · The order of the verses · PDF pp. 29–37",
+      "paragraphs": [
+        "The word al-fīl means the elephant. Verse 1 asks the listener to consider how Allah dealt with the people of the elephant. Verse 2 draws attention to how their plan failed."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "Open the last three",
+      "certainty": "editorial",
+      "label": "Activity 11 · The order of the verses · PDF pp. 29–37",
+      "paragraphs": [
+        "In verse 3 Huda hears ṭayran, birds sent in flocks. Verse 4 mentions ḥijārah, stones of baked clay that the birds hurled. Verse 5 compares the people to the remains of a crop after it has been eaten. Huda draws a chewed stalk for her last reminder."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "If windows 3 and 4 were swapped, what would a reader learn out of order?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Looking at the verses in order helps us connect an action with its result."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "105:1",
+      "usage": "Related passage for the order of the verses.",
+      "url": "https://quran.com/105/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "105:2",
+      "usage": "Related passage for the order of the verses.",
+      "url": "https://quran.com/105/2"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "105:3",
+      "usage": "Related passage for the order of the verses.",
+      "url": "https://quran.com/105/3"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "105:4",
+      "usage": "Related passage for the order of the verses.",
+      "url": "https://quran.com/105/4"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "105:5",
+      "usage": "Related passage for the order of the verses.",
+      "url": "https://quran.com/105/5"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 11 · The order of the verses · PDF pp. 29–37",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Al-fīl",
+        "Elephant"
+      ],
+      [
+        "Ṭayran",
+        "Birds"
+      ],
+      [
+        "Ḥijārah",
+        "Stones"
+      ]
+    ]
+  }
+}

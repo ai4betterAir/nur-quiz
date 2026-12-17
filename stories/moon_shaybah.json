@@ -1,0 +1,119 @@
+{
+  "id": "moon_shaybah",
+  "title": "Three Cards for Two People",
+  "subtitle": "Shaybah and his uncle",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "moon_shaybah",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 7 · Shaybah and his uncle · PDF pp. 16–18. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Bilal finds three cards in an envelope marked “Two travellers”. They read Shaybah, al-Muṭṭalib and ʿAbd al-Muṭṭalib. Which two should he clip together?",
+  "sections": [
+    {
+      "heading": "Start in Yathrib",
+      "certainty": "editorial",
+      "label": "Activity 7 · Shaybah and his uncle · PDF pp. 16–18",
+      "paragraphs": [
+        "Hāshim married Salmā bint ʿAmr of Yathrib, the city later known as Madinah. Their son Shaybah spent his early years there with his mother’s family."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Travel to Makkah",
+      "certainty": "editorial",
+      "label": "Activity 7 · Shaybah and his uncle · PDF pp. 16–18",
+      "paragraphs": [
+        "Hāshim’s brother al-Muṭṭalib took his nephew Shaybah to Makkah. Shaybah became known as ʿAbd al-Muṭṭalib. He later became the paternal grandfather of the Prophet ﷺ. Bilal clips the boy’s two names together and leaves his uncle’s card separate."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you label the cards so that a younger reader can tell the uncle and nephew apart?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Checking parents and places can help distinguish similar names."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "ʿAbd al-Muṭṭalib",
+      "usage": "Historical background in Turkish for shaybah and his uncle.",
+      "url": "https://islamansiklopedisi.org.tr/abdulmuttalib"
+    },
+    {
+      "id": "text-2",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Hāshim",
+      "usage": "Historical background in Turkish for shaybah and his uncle.",
+      "url": "https://islamansiklopedisi.org.tr/hasim-b-abdumenaf"
+    },
+    {
+      "id": "text-3",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Muḥammad",
+      "usage": "Historical background in Turkish for shaybah and his uncle.",
+      "url": "https://islamansiklopedisi.org.tr/muhammed"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2276",
+      "usage": "Related passage for shaybah and his uncle.",
+      "url": "https://sunnah.com/muslim:2276"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 7 · Shaybah and his uncle · PDF pp. 16–18",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Shaybah’s mother",
+        "Salmā"
+      ],
+      [
+        "Shaybah’s father",
+        "Hāshim"
+      ],
+      [
+        "Shaybah’s uncle",
+        "Al-Muṭṭalib"
+      ]
+    ]
+  }
+}

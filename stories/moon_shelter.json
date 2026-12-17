@@ -1,0 +1,130 @@
+{
+  "id": "moon_shelter",
+  "title": "A Road Home and a Place of Care",
+  "subtitle": "Loss and guardianship",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "moon_shelter",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 15 · Loss and guardianship · PDF pp. 54–55. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Mina draws a road from Makkah to Yathrib and back. Along the return road she places a small marker at al-Abwāʾ. Her teacher gives the class a quiet moment before they read on.",
+  "sections": [
+    {
+      "heading": "On the way home",
+      "certainty": "editorial",
+      "label": "Activity 15 · Loss and guardianship · PDF pp. 54–55",
+      "paragraphs": [
+        "The young Muḥammad ﷺ travelled with his mother Āminah and Umm Ayman to Yathrib. On their return his mother died at al-Abwāʾ. He was about six. Umm Ayman brought him home to Makkah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "People who cared for him",
+      "certainty": "editorial",
+      "label": "Activity 15 · Loss and guardianship · PDF pp. 54–55",
+      "paragraphs": [
+        "His grandfather ʿAbd al-Muṭṭalib looked after him. When his grandfather died about two years later, his uncle Abū Ṭālib took him into his care. Mina reads verses 6 and 9 of Sūrat al-Ḍuḥā together. Allah recalls giving the Prophet ﷺ shelter and teaches us to treat an orphan gently."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could a class make a child feel welcome without asking them to speak about a loss?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Kindness includes respecting someone’s privacy and making room for them."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Āminah",
+      "usage": "Historical background in Turkish for loss and guardianship.",
+      "url": "https://islamansiklopedisi.org.tr/amine"
+    },
+    {
+      "id": "text-2",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Al-Abwāʾ",
+      "usage": "Historical background in Turkish for loss and guardianship.",
+      "url": "https://islamansiklopedisi.org.tr/ebva"
+    },
+    {
+      "id": "text-3",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Abū Ṭālib",
+      "usage": "Historical background in Turkish for loss and guardianship.",
+      "url": "https://islamansiklopedisi.org.tr/ebu-talib"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:6",
+      "usage": "Related passage for loss and guardianship.",
+      "url": "https://quran.com/93/6"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "93:9",
+      "usage": "Related passage for loss and guardianship.",
+      "url": "https://quran.com/93/9"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 15 · Loss and guardianship · PDF pp. 54–55",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "City they visited",
+        "Yathrib"
+      ],
+      [
+        "Place where Āminah died",
+        "Al-Abwāʾ"
+      ],
+      [
+        "Brought him home",
+        "Umm Ayman"
+      ]
+    ]
+  }
+}

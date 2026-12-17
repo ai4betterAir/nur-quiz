@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which circle goes immediately around Banū Hāshim in the drawing?",
+    "options": [
+      "Kinānah",
+      "All descendants of Ismāʿīl",
+      "One household",
+      "Quraysh"
+    ],
+    "answer": "Quraysh",
+    "explanation": "The report places Banū Hāshim within Quraysh.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_circles",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Idris replace his ladder with circles?",
+    "options": [
+      "The names mark days of the week.",
+      "Each group is a different town.",
+      "The labels include groups within larger groups.",
+      "He wants to measure travel distances."
+    ],
+    "answer": "The labels include groups within larger groups.",
+    "explanation": "A tribe contains many people. Nested circles can show how groups belong together.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_circles",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which order moves from a wider group to a smaller one?",
+    "options": [
+      "Banū Hāshim, Quraysh, Kinānah",
+      "Quraysh, Kinānah, Banū Hāshim",
+      "Kinānah, Quraysh, Banū Hāshim",
+      "Kinānah, Banū Hāshim, Quraysh"
+    ],
+    "answer": "Kinānah, Quraysh, Banū Hāshim",
+    "explanation": "Quraysh is within Kinānah, and Banū Hāshim is within Quraysh.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_circles",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "A pupil says a famous family name proves a person is best. Which idea from 49:13 answers him?",
+    "options": [
+      "Large tribes always come first.",
+      "Allah values mindfulness of Him.",
+      "A longer family list earns more honour.",
+      "A familiar name proves good conduct."
+    ],
+    "answer": "Allah values mindfulness of Him.",
+    "explanation": "The verse points to taqwā, being mindful of Allah. A name alone cannot show that.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_circles",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

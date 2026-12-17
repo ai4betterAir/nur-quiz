@@ -1,0 +1,86 @@
+[
+  {
+    "question": "Which heading belongs above Makkah on the museum label?",
+    "options": [
+      "Place",
+      "Year",
+      "Month",
+      "Weekday"
+    ],
+    "answer": "Place",
+    "explanation": "Makkah tells the reader where the Prophet ﷺ was born.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_birth",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What was the Prophet ﷺ being asked about in Muslim 1162e?",
+    "options": [
+      "Counting the years",
+      "Naming a child",
+      "Travelling to Makkah",
+      "Fasting on Monday"
+    ],
+    "answer": "Fasting on Monday",
+    "explanation": "His answer about the Monday fast mentions the day of his birth.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_birth",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Where should Rayan record the information he found in al-Tirmidhī 3619?",
+    "options": [
+      "In the space for the town",
+      "In the space for the year",
+      "In the space for the month",
+      "In the space for the weekday"
+    ],
+    "answer": "In the space for the year",
+    "explanation": "The report names the Year of the Elephant. It does not supply a numbered day.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_birth",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Why can Rayan fill in “Monday” and still leave the day of the month open?",
+    "options": [
+      "Every Monday is the first day of a month.",
+      "A year name gives an exact date by itself.",
+      "The town decides the day of the month.",
+      "A weekday can occur several times in a month."
+    ],
+    "answer": "A weekday can occur several times in a month.",
+    "explanation": "Knowing the weekday alone leaves several possible dates. Accounts also differ on the exact date.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_birth",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

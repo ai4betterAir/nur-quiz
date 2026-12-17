@@ -1,0 +1,86 @@
+[
+  {
+    "question": "Who was the child on the earliest page of Yusuf’s scrapbook?",
+    "options": [
+      "Ismāʿīl",
+      "Al-Ḥasan",
+      "ʿAbdullāh",
+      "ʿAlī"
+    ],
+    "answer": "Ismāʿīl",
+    "explanation": "Hājar was searching for water for her son Ismāʿīl.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_well",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which caption should go between the search for water and the account of the workers?",
+    "options": [
+      "The workers heard praise for their service.",
+      "A child needed a drink for the first time.",
+      "Hājar began her search.",
+      "The well was dug out again."
+    ],
+    "answer": "The well was dug out again.",
+    "explanation": "The account of ʿAbd al-Muṭṭalib belongs after Hājar and before the Prophet’s visit to the workers.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_well",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the second caption include the word “again”?",
+    "options": [
+      "The workers dug a new well every morning.",
+      "Yusuf accidentally repeated a page.",
+      "The well was already known in an earlier account.",
+      "Two wells had the same name."
+    ],
+    "answer": "The well was already known in an earlier account.",
+    "explanation": "The earlier account already describes Zamzam. A later generation reopened it.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_well",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which source should Yusuf put under the picture of workers being encouraged?",
+    "options": [
+      "The biography of ʿAbd al-Muṭṭalib about digging",
+      "A map of Yathrib",
+      "Bukhārī 1635",
+      "Bukhārī 3364"
+    ],
+    "answer": "Bukhārī 1635",
+    "explanation": "Bukhārī 1635 describes people serving water and the Prophet ﷺ encouraging their work.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_well",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

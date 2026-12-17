@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which flap should Safa lift to find the two brothers?",
+    "options": [
+      "Zaynab",
+      "Umm Kulthūm",
+      "Fāṭimah",
+      "Ruqayyah"
+    ],
+    "answer": "Fāṭimah",
+    "explanation": "Al-Ḥasan and al-Ḥusayn were sons of Fāṭimah.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_aunts",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "How was Umm Kulthūm related to al-Ḥusayn through his mother?",
+    "options": [
+      "She was his aunt.",
+      "She was his daughter.",
+      "She was his sister.",
+      "She was his grandmother."
+    ],
+    "answer": "She was his aunt.",
+    "explanation": "Umm Kulthūm was a sister of his mother Fāṭimah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_aunts",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which path leads from al-Ḥasan to his maternal grandfather?",
+    "options": [
+      "Up to Fāṭimah, then across to Zaynab",
+      "Across to al-Ḥusayn, then to ʿAlī",
+      "Up to Fāṭimah, then to Muḥammad ﷺ",
+      "Up to ʿAlī, then to Abū Ṭālib"
+    ],
+    "answer": "Up to Fāṭimah, then to Muḥammad ﷺ",
+    "explanation": "Maternal means on the mother’s side. Follow Fāṭimah to her father.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_aunts",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "What can Safa safely conclude from the two names under one flap?",
+    "options": [
+      "It lists every grandchild in the family.",
+      "It shows two grandsons of the Prophet ﷺ.",
+      "The other daughters had no children.",
+      "Both boys had different mothers."
+    ],
+    "answer": "It shows two grandsons of the Prophet ﷺ.",
+    "explanation": "The flap shows two sons of one daughter. The other branches have yet to be explored.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_aunts",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  }
+]

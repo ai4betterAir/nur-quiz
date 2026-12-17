@@ -1,0 +1,108 @@
+{
+  "id": "moon_birth",
+  "title": "What Fits on a Calendar?",
+  "subtitle": "Reports about the Prophet’s birth",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "moon_birth",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 10 · Reports about the Prophet’s birth · PDF pp. 25–28. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Rayan is making a museum label for the birth of the Prophet ﷺ. His paper has spaces for a place, a weekday, a year and an exact day of the month.",
+  "sections": [
+    {
+      "heading": "Read the question too",
+      "certainty": "editorial",
+      "label": "Activity 10 · Reports about the Prophet’s birth · PDF pp. 25–28",
+      "paragraphs": [
+        "Rayan writes Makkah for the place. In Ṣaḥīḥ Muslim 1162e he finds a question about fasting on Monday. In his answer the Prophet ﷺ mentioned that he was born on that day. Rayan fills in the weekday."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Leave one space open",
+      "certainty": "editorial",
+      "label": "Activity 10 · Reports about the Prophet’s birth · PDF pp. 25–28",
+      "paragraphs": [
+        "A report in al-Tirmidhī 3619 places the birth in the Year of the Elephant. That gives Rayan a name for the year. Historical accounts differ about the exact day of the month, so he explains the difference on his label."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could a museum label tell visitors that some parts of a date are clearer than others?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A weekday and a named year can be known even when the exact day of the month is disputed."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "1162e",
+      "usage": "Related passage for reports about the prophet’s birth.",
+      "url": "https://sunnah.com/muslim:1162e"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "3619",
+      "usage": "Related passage for reports about the prophet’s birth.",
+      "url": "https://sunnah.com/tirmidhi:3619"
+    },
+    {
+      "id": "text-3",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Muḥammad",
+      "usage": "Historical background in Turkish for reports about the prophet’s birth.",
+      "url": "https://islamansiklopedisi.org.tr/muhammed"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 10 · Reports about the Prophet’s birth · PDF pp. 25–28",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Birthplace",
+        "Makkah"
+      ],
+      [
+        "Weekday",
+        "Monday"
+      ],
+      [
+        "Named year",
+        "Year of the Elephant"
+      ]
+    ]
+  }
+}

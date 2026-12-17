@@ -226,6 +226,11 @@ const collections = [
     first: "nightwork_learn", parts: 5, bookends: false
   },
   {
+    id: "moon", title: "When the Moon Split · Chapter 1 Notebook", page: "moon.html",
+    source: "513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+    first: "moon_branches", parts: 4, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

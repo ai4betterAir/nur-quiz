@@ -1,0 +1,119 @@
+{
+  "id": "moon_council",
+  "title": "A Meeting Room and Two Baskets",
+  "subtitle": "Serving visitors in Makkah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "moon_council",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 5 · Serving visitors in Makkah · PDF pp. 7–10. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "A class is building a model of old Makkah. Lina has three labels, a little cardboard room, a basket of cups and a basket of bread.",
+  "sections": [
+    {
+      "heading": "Find the meeting place",
+      "certainty": "editorial",
+      "label": "Activity 5 · Serving visitors in Makkah · PDF pp. 7–10",
+      "paragraphs": [
+        "Lina puts Dār al-Nadwah on the room. Historical accounts connect Quṣayy with this meeting place where leaders of Quraysh discussed matters affecting the town."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Meet the visitors",
+      "certainty": "editorial",
+      "label": "Activity 5 · Serving visitors in Makkah · PDF pp. 7–10",
+      "paragraphs": [
+        "Two other labels describe jobs. Siqāyah meant providing water for pilgrims. Rifādah involved feeding them. Lina places each label beside a basket. Later she reads in Bukhārī 1635 how the Prophet ﷺ encouraged people working at Zamzam to keep serving water."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could a group of thirsty visitors need besides a large supply of water?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A place for decisions and a service for visitors had different roles in Makkah."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Dār al-Nadwah",
+      "usage": "Historical background in Turkish for serving visitors in makkah.",
+      "url": "https://islamansiklopedisi.org.tr/darunnedve"
+    },
+    {
+      "id": "text-2",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Siqāyah",
+      "usage": "Historical background in Turkish for serving visitors in makkah.",
+      "url": "https://islamansiklopedisi.org.tr/sikaye"
+    },
+    {
+      "id": "text-3",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Hāshim",
+      "usage": "Historical background in Turkish for serving visitors in makkah.",
+      "url": "https://islamansiklopedisi.org.tr/hasim-b-abdumenaf"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1635",
+      "usage": "Related passage for serving visitors in makkah.",
+      "url": "https://sunnah.com/bukhari:1635"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 5 · Serving visitors in Makkah · PDF pp. 7–10",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Council meeting place",
+        "Dār al-Nadwah"
+      ],
+      [
+        "Water for pilgrims",
+        "Siqāyah"
+      ],
+      [
+        "Food for pilgrims",
+        "Rifādah"
+      ]
+    ]
+  }
+}

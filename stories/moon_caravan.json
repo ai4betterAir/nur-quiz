@@ -1,0 +1,108 @@
+{
+  "id": "moon_caravan",
+  "title": "A Question Mark Beside the Caravan",
+  "subtitle": "Checking a historical account",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "moon_caravan",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 16 · Checking a historical account · PDF pp. 55–57. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "On the final page Karim draws a caravan and writes “What does the story say?” on one side. On the other side he writes “How sure can we be?”",
+  "sections": [
+    {
+      "heading": "Read the account",
+      "certainty": "editorial",
+      "label": "Activity 16 · Checking a historical account · PDF pp. 55–57",
+      "paragraphs": [
+        "The notebook tells of a trip towards al-Shām with the Prophet’s uncle Abū Ṭālib. In this account a monk called Baḥīrā meets the caravan and urges the uncle to protect the boy. Karim starts his caption with “The story says”."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Look at the evidence",
+      "certainty": "editorial",
+      "label": "Activity 16 · Checking a historical account · PDF pp. 55–57",
+      "paragraphs": [
+        "Scholars have questioned details of this journey. The edition of al-Tirmidhī linked below marks this report as weak. Accounts also differ about the boy’s age. Remembering the guidance of Qur’an 17:36 about speaking with knowledge, Karim leaves the age out of his caption."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you retell a story responsibly if a friend asked about a detail that sources disagree on?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We can explain what a report says while being honest about uncertainty."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:36",
+      "usage": "Related passage for checking a historical account.",
+      "url": "https://quran.com/17/36"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "3620",
+      "usage": "Caravan report. Graded weak in the linked Darussalam edition. Details are disputed.",
+      "url": "https://sunnah.com/tirmidhi:3620"
+    },
+    {
+      "id": "text-3",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Baḥīrā",
+      "usage": "Historical background in Turkish for checking a historical account.",
+      "url": "https://islamansiklopedisi.org.tr/bahira"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 16 · Checking a historical account · PDF pp. 55–57",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Uncle in the account",
+        "Abū Ṭālib"
+      ],
+      [
+        "Monk in the account",
+        "Baḥīrā"
+      ],
+      [
+        "Region on the route",
+        "Al-Shām"
+      ]
+    ]
+  }
+}

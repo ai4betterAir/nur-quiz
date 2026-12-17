@@ -1,0 +1,108 @@
+{
+  "id": "moon_names",
+  "title": "Two Bookmarks for One Messenger",
+  "subtitle": "Muḥammad and Aḥmad",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "moon_names",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 12 · Muḥammad and Aḥmad · PDF pp. 38–41. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Asma puts a bookmark at Qur’an 61:6 for the name Aḥmad. A second bookmark at 33:40 carries the name Muḥammad. Should she make two separate entries in her notebook?",
+  "sections": [
+    {
+      "heading": "Read the words around the name",
+      "certainty": "editorial",
+      "label": "Activity 12 · Muḥammad and Aḥmad · PDF pp. 38–41",
+      "paragraphs": [
+        "In Sūrat al-Ṣaff, ʿĪsā son of Maryam tells the Children of Israel of a messenger to come after him named Aḥmad. In Sūrat al-Aḥzāb, the name Muḥammad appears with the description of Allah’s Messenger and the seal of the prophets."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Join the bookmarks",
+      "certainty": "editorial",
+      "label": "Activity 12 · Muḥammad and Aḥmad · PDF pp. 38–41",
+      "paragraphs": [
+        "In Ṣaḥīḥ al-Bukhārī 3532, the Prophet ﷺ lists several of his names. Both Muḥammad and Aḥmad are in the list. Asma keeps one entry and writes the two verse references below it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What would be missing from Asma’s notes if she copied the names without the surrounding words?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A hadith helps connect two names found in different passages of the Qur’an."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "61:6",
+      "usage": "Related passage for muḥammad and aḥmad.",
+      "url": "https://quran.com/61/6"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:40",
+      "usage": "Related passage for muḥammad and aḥmad.",
+      "url": "https://quran.com/33/40"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3532",
+      "usage": "Related passage for muḥammad and aḥmad.",
+      "url": "https://sunnah.com/bukhari:3532"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 12 · Muḥammad and Aḥmad · PDF pp. 38–41",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Name in 61:6",
+        "Aḥmad"
+      ],
+      [
+        "Name in 33:40",
+        "Muḥammad"
+      ],
+      [
+        "Speaker in 61:6",
+        "ʿĪsā"
+      ]
+    ]
+  }
+}

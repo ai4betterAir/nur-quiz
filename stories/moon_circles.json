@@ -1,0 +1,97 @@
+{
+  "id": "moon_circles",
+  "title": "A Small Circle Inside Quraysh",
+  "subtitle": "Lineage and respect",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "moon_circles",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 4 · Lineage and respect · PDF pp. 7–11. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Idris tries to turn a report in Ṣaḥīḥ Muslim into a family ladder. He stops at Quraysh. How can a whole tribe fit on a card meant for one person?",
+  "sections": [
+    {
+      "heading": "Draw circles instead",
+      "certainty": "editorial",
+      "label": "Activity 4 · Lineage and respect · PDF pp. 7–11",
+      "paragraphs": [
+        "The report traces Kinānah among the descendants of Ismāʿīl, Quraysh within Kinānah and Banū Hāshim within Quraysh. Idris draws each group inside a larger one. He places the Prophet Muḥammad ﷺ in Banū Hāshim."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Meet a new classmate",
+      "certainty": "editorial",
+      "label": "Activity 4 · Lineage and respect · PDF pp. 7–11",
+      "paragraphs": [
+        "A visitor introduces himself by his family name. Idris remembers Qur’an 49:13. Peoples and tribes help us know one another. What matters to Allah is how mindful of Him a person is. Idris asks the visitor how to pronounce his name."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How might you welcome someone whose family name you have never heard?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Family names help us recognise one another. Goodness cannot be read from a surname."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2276",
+      "usage": "Related passage for lineage and respect.",
+      "url": "https://sunnah.com/muslim:2276"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:13",
+      "usage": "Related passage for lineage and respect.",
+      "url": "https://quran.com/49/13"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 4 · Lineage and respect · PDF pp. 7–11",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Group inside Kinānah",
+        "Quraysh"
+      ],
+      [
+        "Clan inside Quraysh",
+        "Banū Hāshim"
+      ],
+      [
+        "Ancestor named first",
+        "Ismāʿīl"
+      ]
+    ]
+  }
+}

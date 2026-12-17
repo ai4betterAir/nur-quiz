@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which colour does Amal use for a journey towards Yemen?",
+    "options": [
+      "Blue",
+      "Green",
+      "Orange",
+      "Purple"
+    ],
+    "answer": "Blue",
+    "explanation": "Her blue arrow marks the winter journey south to Yemen.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_routes",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "A pupil draws the summer arrow down the map. How can Amal correct it?",
+    "options": [
+      "Replace it with a circle around Yemen.",
+      "Point it north from Makkah.",
+      "Start it in Yemen and end it in Makkah.",
+      "Point it south from Makkah."
+    ],
+    "answer": "Point it north from Makkah.",
+    "explanation": "On this map north is up. The summer route leads towards al-Shām.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_routes",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "What information does the history account add to verse 2?",
+    "options": [
+      "A promise about the length of every trip",
+      "The words winter and summer",
+      "Names of destinations",
+      "A command to worship"
+    ],
+    "answer": "Names of destinations",
+    "explanation": "The verse mentions the seasons. The named regions come from the historical account.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_routes",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair explains the loaf and shield beside verse 4?",
+    "options": [
+      "Summer and winter",
+      "South and north",
+      "Merchants and guides",
+      "Food and safety"
+    ],
+    "answer": "Food and safety",
+    "explanation": "Verse 4 recalls relief from hunger and protection from fear.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_routes",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  }
+]

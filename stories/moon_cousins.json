@@ -1,0 +1,108 @@
+{
+  "id": "moon_cousins",
+  "title": "Two Paths to One Grandfather",
+  "subtitle": "Cousins and in-laws",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "moon_cousins",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 2 · Cousins and in-laws · PDF pp. 2–5. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Maryam writes ʿAlī’s name twice. Her friend thinks she has counted an extra person. Maryam takes a green pencil and joins the two labels.",
+  "sections": [
+    {
+      "heading": "Follow the brothers",
+      "certainty": "editorial",
+      "label": "Activity 2 · Cousins and in-laws · PDF pp. 2–5",
+      "paragraphs": [
+        "Two sons of ʿAbd al-Muṭṭalib were ʿAbdullāh and Abū Ṭālib. Muḥammad ﷺ was the son of ʿAbdullāh. ʿAlī was the son of Abū Ṭālib. They had the same paternal grandfather, so they were cousins."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Follow the marriage",
+      "certainty": "editorial",
+      "label": "Activity 2 · Cousins and in-laws · PDF pp. 2–5",
+      "paragraphs": [
+        "Years later, ʿAlī married Fāṭimah, a daughter of the Prophet ﷺ. That made ʿAlī his son-in-law as well. Maryam uses green for marriage and brown for a line from parent to child."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which path would you trace to explain how ʿAlī and the Prophet ﷺ were cousins?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "One person can be connected to a family in more than one way."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Abū Ṭālib",
+      "usage": "Historical background in Turkish for cousins and in-laws.",
+      "url": "https://islamansiklopedisi.org.tr/ebu-talib"
+    },
+    {
+      "id": "text-2",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Fāṭimah",
+      "usage": "Historical background in Turkish for cousins and in-laws.",
+      "url": "https://islamansiklopedisi.org.tr/fatima"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "441",
+      "usage": "Related passage for cousins and in-laws.",
+      "url": "https://sunnah.com/bukhari:441"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 2 · Cousins and in-laws · PDF pp. 2–5",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Father of ʿAlī",
+        "Abū Ṭālib"
+      ],
+      [
+        "Wife of ʿAlī",
+        "Fāṭimah"
+      ],
+      [
+        "Shared grandfather",
+        "ʿAbd al-Muṭṭalib"
+      ]
+    ]
+  }
+}

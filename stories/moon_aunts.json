@@ -1,0 +1,119 @@
+{
+  "id": "moon_aunts",
+  "title": "The Fold Beneath Fāṭimah’s Name",
+  "subtitle": "Daughters and grandchildren",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "moon_aunts",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 3 · Daughters and grandchildren · PDF pp. 2–6. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Safa makes four paper flaps for the daughters of the Prophet ﷺ. She writes Zaynab, Ruqayyah, Umm Kulthūm and Fāṭimah across the top.",
+  "sections": [
+    {
+      "heading": "Lift one flap",
+      "certainty": "editorial",
+      "label": "Activity 3 · Daughters and grandchildren · PDF pp. 2–6",
+      "paragraphs": [
+        "Under Fāṭimah’s name Safa writes the names of two of her children, al-Ḥasan and al-Ḥusayn. Their father was ʿAlī. Through their mother, the two brothers were grandsons of the Prophet ﷺ."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Look sideways",
+      "certainty": "editorial",
+      "label": "Activity 3 · Daughters and grandchildren · PDF pp. 2–6",
+      "paragraphs": [
+        "Safa moves a finger up from al-Ḥasan to his mother, then sideways to Zaynab. A mother’s sister is a maternal aunt. Safa has only opened one flap, so her little chart cannot tell us how many grandchildren there were altogether."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would you use the four flaps to explain the word aunt?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A branch can show a true relationship while leaving other relatives off the page."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Fāṭimah",
+      "usage": "Historical background in Turkish for daughters and grandchildren.",
+      "url": "https://islamansiklopedisi.org.tr/fatima"
+    },
+    {
+      "id": "text-2",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Muḥammad",
+      "usage": "Historical background in Turkish for daughters and grandchildren.",
+      "url": "https://islamansiklopedisi.org.tr/muhammed"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3714",
+      "usage": "Related passage for daughters and grandchildren.",
+      "url": "https://sunnah.com/bukhari:3714"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3753",
+      "usage": "Related passage for daughters and grandchildren.",
+      "url": "https://sunnah.com/bukhari:3753"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 3 · Daughters and grandchildren · PDF pp. 2–6",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Mother of al-Ḥasan",
+        "Fāṭimah"
+      ],
+      [
+        "Brother of al-Ḥasan",
+        "Al-Ḥusayn"
+      ],
+      [
+        "An aunt of al-Ḥasan",
+        "Ruqayyah"
+      ]
+    ]
+  }
+}

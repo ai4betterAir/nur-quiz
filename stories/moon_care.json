@@ -1,0 +1,108 @@
+{
+  "id": "moon_care",
+  "title": "Three Names Beside a Cradle",
+  "subtitle": "Nursing and foster care",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "moon_care",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 13 · Nursing and foster care · PDF pp. 42–51. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Sara’s notebook asks who cared for the Prophet ﷺ when he was very young. She almost writes just one name. Then she notices that the questions ask about several different kinds of care.",
+  "sections": [
+    {
+      "heading": "A home in the countryside",
+      "certainty": "editorial",
+      "label": "Activity 13 · Nursing and foster care · PDF pp. 42–51",
+      "paragraphs": [
+        "Āminah was his mother. The story of his early years also tells of Ḥalīmah al-Saʿdiyyah, a foster mother who took him to live with her family among the Bedouin of Banū Saʿd. A foster family cares for a child for a time."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A link through milk",
+      "certainty": "editorial",
+      "label": "Activity 13 · Nursing and foster care · PDF pp. 42–51",
+      "paragraphs": [
+        "Another woman, Thuwaybah, also nursed the Prophet ﷺ. In Bukhārī 5101 he explains that she nursed Abū Salamah too. Sara labels the boys milk brothers. This means they received milk from the same woman, even though they had different birth mothers."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why is “Who cared for him?” a different question from “Who gave birth to him?”"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A child’s early life can involve the care of several families."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Ḥalīmah",
+      "usage": "Historical background in Turkish for nursing and foster care.",
+      "url": "https://islamansiklopedisi.org.tr/halime"
+    },
+    {
+      "id": "text-2",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Āminah",
+      "usage": "Historical background in Turkish for nursing and foster care.",
+      "url": "https://islamansiklopedisi.org.tr/amine"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5101",
+      "usage": "Related passage for nursing and foster care.",
+      "url": "https://sunnah.com/bukhari:5101"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 13 · Nursing and foster care · PDF pp. 42–51",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Birth mother",
+        "Āminah"
+      ],
+      [
+        "Foster home in Banū Saʿd",
+        "Ḥalīmah"
+      ],
+      [
+        "Nursed both boys in the report",
+        "Thuwaybah"
+      ]
+    ]
+  }
+}

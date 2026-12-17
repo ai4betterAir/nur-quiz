@@ -1,8 +1,10 @@
-# Islamic Studies question progress · 17 December 2026
+# Islamic Studies question progress · 18 December 2026
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **5,250 questions** across 1,078 readings. These include 1,060 stories with 5,064 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. That makes 4,793 additions in 1,028 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,380 active questions across the site.
+Islamic Studies now has **5,314 questions** across 1,094 readings. These include 1,076 stories with 5,128 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. That makes 4,857 additions in 1,044 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,444 active questions across the site.
+
+[Open When the Moon Split · Chapter 1 Notebook](https://ai4betterair.github.io/nur-quiz/moon.html) · [Review all 16 activities](moon-plan.md)
 
 [Open The Night Journey Workbook](https://ai4betterair.github.io/nur-quiz/nightwork.html) · [Review all 20 activities](nightwork-plan.md)
 
@@ -102,7 +104,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | My Faith Islaam · Book 7b | 44 | 176 | All six sections, including 20 moral themes. [Page map and sources](faith7b-plan.md). |
 | Al Isra Wal Miʿraj · Story Book for Kids | 16 | 64 | Introduction and all four chapters. [Page map and sources](isra-plan.md). |
 | The Night Journey Workbook | 20 | 80 | Five sections and 60 extra unscored matches. [Page map and sources](nightwork-plan.md). |
-| **Total** | **1,028** | **4,793** | |
+| When the Moon Split · Chapter 1 Notebook | 16 | 64 | Four sections, a family tree and 48 unscored matches. [Page map and sources](moon-plan.md). |
+| **Total** | **1,044** | **4,857** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -110,15 +113,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 513 | 526 |
-| Hadith | 5 | 689 | 694 |
-| Seerah | 28 | 826 | 854 |
+| Qur’an | 13 | 525 | 538 |
+| Hadith | 5 | 701 | 706 |
+| Seerah | 28 | 854 | 882 |
 | Fiqh (Islamic Rulings) | 5 | 210 | 215 |
-| Islamic History | 21 | 497 | 518 |
+| Islamic History | 21 | 509 | 530 |
 | Prophets in Islam | 375 | 549 | 924 |
 | Worship (Ibadah) | 5 | 487 | 492 |
 | Islamic Manners and Character | 5 | 1022 | 1027 |
-| **Islamic Studies** | **457** | **4,793** | **5,250** |
+| **Islamic Studies** | **457** | **4,857** | **5,314** |
 
 ## Review still needed
 
@@ -12124,3 +12127,179 @@ The Night Journey Workbook · Activity 20 · The Prophet’s mission · PDF p. 3
 2. Which two kinds of message are paired in 34:28?
 3. Which caption preserves the audience described in 34:28?
 4. Which plan gives both verses a clear job on the display?
+
+### 1029. [Six Names on a Paper Ladder](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_branches)
+
+When the Moon Split · Chapter 1 Notebook · Activity 1 · Tracing the paternal line · PDF pp. 2–5 · Each line on this ladder represents one generation.
+
+[Answers and explanations](../quiz/moon_branches_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Whose card goes directly below Quṣayy on Zayd’s ladder?
+2. Which card fills the space between Hāshim and ʿAbdullāh?
+3. How many steps up from Muḥammad ﷺ reach Hāshim?
+4. Why does Zayd draw five lines for six cards?
+
+### 1030. [Two Paths to One Grandfather](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_cousins)
+
+When the Moon Split · Chapter 1 Notebook · Activity 2 · Cousins and in-laws · PDF pp. 2–5 · One person can be connected to a family in more than one way.
+
+[Answers and explanations](../quiz/moon_cousins_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Which pair belongs side by side as brothers on Maryam’s tree?
+2. Who is one step above ʿAlī on the parent line?
+3. Which two names should Maryam join with a green marriage line?
+4. Why do two labels for ʿAlī belong on the same tree?
+
+### 1031. [The Fold Beneath Fāṭimah’s Name](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_aunts)
+
+When the Moon Split · Chapter 1 Notebook · Activity 3 · Daughters and grandchildren · PDF pp. 2–6 · A branch can show a true relationship while leaving other relatives off the page.
+
+[Answers and explanations](../quiz/moon_aunts_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Which flap should Safa lift to find the two brothers?
+2. How was Umm Kulthūm related to al-Ḥusayn through his mother?
+3. Which path leads from al-Ḥasan to his maternal grandfather?
+4. What can Safa safely conclude from the two names under one flap?
+
+### 1032. [A Small Circle Inside Quraysh](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_circles)
+
+When the Moon Split · Chapter 1 Notebook · Activity 4 · Lineage and respect · PDF pp. 7–11 · Family names help us recognise one another. Goodness cannot be read from a surname.
+
+[Answers and explanations](../quiz/moon_circles_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Which circle goes immediately around Banū Hāshim in the drawing?
+2. Why does Idris replace his ladder with circles?
+3. Which order moves from a wider group to a smaller one?
+4. A pupil says a famous family name proves a person is best. Which idea from 49:13 answers him?
+
+### 1033. [A Meeting Room and Two Baskets](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_council)
+
+When the Moon Split · Chapter 1 Notebook · Activity 5 · Serving visitors in Makkah · PDF pp. 7–10 · A place for decisions and a service for visitors had different roles in Makkah.
+
+[Answers and explanations](../quiz/moon_council_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Which object represents siqāyah in Lina’s model?
+2. Which label belongs beside a group preparing meals for pilgrims?
+3. Why does Lina put Quṣayy’s name beside the cardboard room?
+4. Which scene in the model best illustrates the work praised in Bukhārī 1635?
+
+### 1034. [Two Arrows from Makkah](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_routes)
+
+When the Moon Split · Chapter 1 Notebook · Activity 6 · Reading Sūrat Quraysh with a map · PDF pp. 11–15 · Read the verse carefully and label any extra information supplied by a history book.
+
+[Answers and explanations](../quiz/moon_routes_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Which colour does Amal use for a journey towards Yemen?
+2. A pupil draws the summer arrow down the map. How can Amal correct it?
+3. What information does the history account add to verse 2?
+4. Which pair explains the loaf and shield beside verse 4?
+
+### 1035. [Three Cards for Two People](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_shaybah)
+
+When the Moon Split · Chapter 1 Notebook · Activity 7 · Shaybah and his uncle · PDF pp. 16–18 · Checking parents and places can help distinguish similar names.
+
+[Answers and explanations](../quiz/moon_shaybah_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Which two cards name the same traveller?
+2. Which place should Bilal mark as Shaybah’s childhood home with Salmā?
+3. How were the two travellers related?
+4. A map calls the starting city Madinah. Why does the story say Yathrib?
+
+### 1036. [One Well on Three Pages](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_well)
+
+When the Moon Split · Chapter 1 Notebook · Activity 8 · Zamzam over time · PDF pp. 19–21 · A single place can appear in accounts from very different times.
+
+[Answers and explanations](../quiz/moon_well_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Who was the child on the earliest page of Yusuf’s scrapbook?
+2. Which caption should go between the search for water and the account of the workers?
+3. Why does the second caption include the word “again”?
+4. Which source should Yusuf put under the picture of workers being encouraged?
+
+### 1037. [Two Grandfather Labels](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_parents)
+
+When the Moon Split · Chapter 1 Notebook · Activity 9 · The Prophet’s parents · PDF pp. 22–24 · Maternal refers to the mother’s side and paternal to the father’s side.
+
+[Answers and explanations](../quiz/moon_parents_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Which parent does Nura follow to find the maternal side?
+2. What should Nura write beside Wahb’s name?
+3. Which pair of family names belongs beside the mother and father, in that order?
+4. What does verse 6 of Sūrat al-Ḍuḥā add to Nura’s family study?
+
+### 1038. [What Fits on a Calendar?](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_birth)
+
+When the Moon Split · Chapter 1 Notebook · Activity 10 · Reports about the Prophet’s birth · PDF pp. 25–28 · A weekday and a named year can be known even when the exact day of the month is disputed.
+
+[Answers and explanations](../quiz/moon_birth_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Which heading belongs above Makkah on the museum label?
+2. What was the Prophet ﷺ being asked about in Muslim 1162e?
+3. Where should Rayan record the information he found in al-Tirmidhī 3619?
+4. Why can Rayan fill in “Monday” and still leave the day of the month open?
+
+### 1039. [Five Windows into Sūrat al-Fīl](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_fil)
+
+When the Moon Split · Chapter 1 Notebook · Activity 11 · The order of the verses · PDF pp. 29–37 · Looking at the verses in order helps us connect an action with its result.
+
+[Answers and explanations](../quiz/moon_fil_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Which reminder belongs behind the second window?
+2. Which word should Huda write beside the flocks in window 3?
+3. Which detail in verse 4 explains what the birds did?
+4. Why does Huda place a chewed stalk after the picture of the stones?
+
+### 1040. [Two Bookmarks for One Messenger](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_names)
+
+When the Moon Split · Chapter 1 Notebook · Activity 12 · Muḥammad and Aḥmad · PDF pp. 38–41 · A hadith helps connect two names found in different passages of the Qur’an.
+
+[Answers and explanations](../quiz/moon_names_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Which bookmark takes Asma to the name Aḥmad?
+2. Who gives the news of the coming messenger in 61:6?
+3. Which description should Asma place beside the reference 33:40?
+4. How does Bukhārī 3532 help Asma organise her notes?
+
+### 1041. [Three Names Beside a Cradle](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_care)
+
+When the Moon Split · Chapter 1 Notebook · Activity 13 · Nursing and foster care · PDF pp. 42–51 · A child’s early life can involve the care of several families.
+
+[Answers and explanations](../quiz/moon_care_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Whose name belongs beside the home among Banū Saʿd?
+2. Which name completes Sara’s note about the other boy nursed by Thuwaybah?
+3. What does the label “milk brothers” explain in this report?
+4. Why can Sara keep both Ḥalīmah and Thuwaybah in her notes?
+
+### 1042. [The Children Run for Help](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_play)
+
+When the Moon Split · Chapter 1 Notebook · Activity 14 · A report from Anas · PDF pp. 52–53 · The setting and the order of events help us recognise a report.
+
+[Answers and explanations](../quiz/moon_play_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. What was happening just before Jibrīl came in the childhood report?
+2. Whom did the children run to tell?
+3. Which observation corrected the children’s first fear?
+4. Which clue best distinguishes the childhood report from the account before the ascent?
+
+### 1043. [A Road Home and a Place of Care](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_shelter)
+
+When the Moon Split · Chapter 1 Notebook · Activity 15 · Loss and guardianship · PDF pp. 54–55 · Kindness includes respecting someone’s privacy and making room for them.
+
+[Answers and explanations](../quiz/moon_shelter_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. Where does Mina put a marker on the way back to Makkah?
+2. Who took the young Prophet ﷺ back to Makkah after his mother died?
+3. Which sequence shows the care he received in Makkah after returning?
+4. Which classroom action best reflects the kindness Mina learnt from verse 9?
+
+### 1044. [A Question Mark Beside the Caravan](https://ai4betterair.github.io/nur-quiz/story.html?id=moon_caravan)
+
+When the Moon Split · Chapter 1 Notebook · Activity 16 · Checking a historical account · PDF pp. 55–57 · We can explain what a report says while being honest about uncertainty.
+
+[Answers and explanations](../quiz/moon_caravan_quiz.json) · [Source map](moon-plan.md#reading-plan)
+
+1. In the notebook account, who travels with the young Muḥammad ﷺ as his guardian?
+2. Which role does the story give Baḥīrā?
+3. Why does Karim leave the boy’s exact age off his picture?
+4. Which caption best follows the advice Karim took from Qur’an 17:36?

@@ -1,0 +1,119 @@
+{
+  "id": "moon_routes",
+  "title": "Two Arrows from Makkah",
+  "subtitle": "Reading Sūrat Quraysh with a map",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "moon_routes",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 6 · Reading Sūrat Quraysh with a map · PDF pp. 11–15. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "On a map with north at the top, Amal sticks a star on Makkah. She draws a blue arrow for winter and an orange one for summer. Both arrows begin at the star.",
+  "sections": [
+    {
+      "heading": "Use two kinds of clues",
+      "certainty": "editorial",
+      "label": "Activity 6 · Reading Sūrat Quraysh with a map · PDF pp. 11–15",
+      "paragraphs": [
+        "Verse 2 of Sūrat Quraysh mentions winter and summer journeys. A historical account of Hāshim helps Amal add destinations. She points blue south towards Yemen and orange north towards al-Shām, a region to the north of Arabia."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Read to the end",
+      "certainty": "editorial",
+      "label": "Activity 6 · Reading Sūrat Quraysh with a map · PDF pp. 11–15",
+      "paragraphs": [
+        "The last two verses call Quraysh to worship the Lord of the House, the Kaʿbah. Allah gave them food when they were hungry and safety from fear. Amal adds a loaf and a shield to remind herself of those gifts."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which parts of Amal’s map could you draw from verse 2 alone?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Read the verse carefully and label any extra information supplied by a history book."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "106:2",
+      "usage": "Related passage for reading sūrat quraysh with a map.",
+      "url": "https://quran.com/106/2"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "106:3",
+      "usage": "Related passage for reading sūrat quraysh with a map.",
+      "url": "https://quran.com/106/3"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "106:4",
+      "usage": "Related passage for reading sūrat quraysh with a map.",
+      "url": "https://quran.com/106/4"
+    },
+    {
+      "id": "text-4",
+      "kind": "secondary",
+      "title": "TDV İslâm Ansiklopedisi",
+      "locator": "Hāshim",
+      "usage": "Historical background in Turkish for reading sūrat quraysh with a map.",
+      "url": "https://islamansiklopedisi.org.tr/hasim-b-abdumenaf"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 6 · Reading Sūrat Quraysh with a map · PDF pp. 11–15",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Winter destination",
+        "Yemen"
+      ],
+      [
+        "Summer destination",
+        "Al-Shām"
+      ],
+      [
+        "Start of both arrows",
+        "Makkah"
+      ]
+    ]
+  }
+}

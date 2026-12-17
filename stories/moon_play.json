@@ -1,0 +1,97 @@
+{
+  "id": "moon_play",
+  "title": "The Children Run for Help",
+  "subtitle": "A report from Anas",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "moon_play",
+  "status": "draft",
+  "editorialNote": "When the Moon Split · Chapter 1 Notebook · Activity 14 · A report from Anas · PDF pp. 52–53. The children and their activities are fictional. Independent scholarly review is pending.",
+  "summary": "Hamza remembers hearing about Jibrīl and Zamzam in the Night Journey lesson. Now he meets both names again in a story about children at play. He looks for a clue that will tell the stories apart.",
+  "sections": [
+    {
+      "heading": "Begin with the setting",
+      "certainty": "editorial",
+      "label": "Activity 14 · A report from Anas · PDF pp. 52–53",
+      "paragraphs": [
+        "Anas relates that the young Muḥammad ﷺ was playing with other children when Jibrīl came to him. In this extraordinary event, Jibrīl opened his chest and washed his heart with Zamzam water in a golden basin. The frightened children ran to tell his nurse."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Check what happened next",
+      "certainty": "editorial",
+      "label": "Activity 14 · A report from Anas · PDF pp. 52–53",
+      "paragraphs": [
+        "When they came back, they found him alive, though his colour had changed. Hamza underlines “playing with other children”. In the other report, the scene begins in a home in Makkah before the ascent. The opening scene helps Hamza choose the right page."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What details would you use to tell two accounts apart if both mentioned the same angel and water?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The setting and the order of events help us recognise a report."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162c",
+      "usage": "Related passage for a report from anas.",
+      "url": "https://sunnah.com/muslim:162c"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1636",
+      "usage": "Related passage for a report from anas.",
+      "url": "https://sunnah.com/bukhari:1636"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "When the Moon Split · Chapter 1 Notebook",
+      "file": "Islamic_books2/513633887-1-Seerah-INB-When-the-Moon-Split-Chapter-1.pdf",
+      "locator": "Activity 14 · A report from Anas · PDF pp. 52–53",
+      "usage": "Iman’s Homeschool. Theme and context for the activity."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Narrator of the childhood account",
+        "Anas"
+      ],
+      [
+        "Angel who came",
+        "Jibrīl"
+      ],
+      [
+        "Water in the basin",
+        "Zamzam"
+      ]
+    ]
+  }
+}

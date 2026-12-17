@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Which two cards name the same traveller?",
+    "options": [
+      "Hāshim and ʿAbd al-Muṭṭalib",
+      "Shaybah and al-Muṭṭalib",
+      "Hāshim and al-Muṭṭalib",
+      "Shaybah and ʿAbd al-Muṭṭalib"
+    ],
+    "answer": "Shaybah and ʿAbd al-Muṭṭalib",
+    "explanation": "Shaybah was later known as ʿAbd al-Muṭṭalib. Al-Muṭṭalib was his uncle.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_shaybah",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which place should Bilal mark as Shaybah’s childhood home with Salmā?",
+    "options": [
+      "Al-Shām",
+      "Makkah",
+      "Yemen",
+      "Yathrib"
+    ],
+    "answer": "Yathrib",
+    "explanation": "Shaybah spent his early years with his mother’s family in Yathrib.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_shaybah",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "How were the two travellers related?",
+    "options": [
+      "Two cousins",
+      "Uncle and nephew",
+      "Father and son",
+      "Two brothers"
+    ],
+    "answer": "Uncle and nephew",
+    "explanation": "Al-Muṭṭalib was the brother of Hāshim, Shaybah’s father.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_shaybah",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "A map calls the starting city Madinah. Why does the story say Yathrib?",
+    "options": [
+      "The uncle began in a different country.",
+      "Madinah was their destination after Makkah.",
+      "Yathrib was the name of a traveller.",
+      "The two names refer to the same city."
+    ],
+    "answer": "The two names refer to the same city.",
+    "explanation": "Yathrib is an earlier name for Madinah. The journey in this account ended in Makkah.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_shaybah",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  }
+]

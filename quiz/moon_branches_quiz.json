@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Whose card goes directly below Quṣayy on Zayd’s ladder?",
+    "options": [
+      "ʿAbdullāh",
+      "ʿAbd al-Muṭṭalib",
+      "Hāshim",
+      "ʿAbd Manāf"
+    ],
+    "answer": "ʿAbd Manāf",
+    "explanation": "The first step leads from Quṣayy to his son ʿAbd Manāf.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which card fills the space between Hāshim and ʿAbdullāh?",
+    "options": [
+      "Quṣayy",
+      "Muḥammad ﷺ",
+      "ʿAbd al-Muṭṭalib",
+      "ʿAbd Manāf"
+    ],
+    "answer": "ʿAbd al-Muṭṭalib",
+    "explanation": "ʿAbd al-Muṭṭalib was the son of Hāshim and the father of ʿAbdullāh.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "How many steps up from Muḥammad ﷺ reach Hāshim?",
+    "options": [
+      "Four",
+      "Two",
+      "Three",
+      "One"
+    ],
+    "answer": "Three",
+    "explanation": "Pass ʿAbdullāh and ʿAbd al-Muṭṭalib to reach Hāshim on the third step.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Zayd draw five lines for six cards?",
+    "options": [
+      "Every card needs a line below it.",
+      "One card has no family connection.",
+      "Each line joins two neighbouring cards.",
+      "Two cards belong to the same person."
+    ],
+    "answer": "Each line joins two neighbouring cards.",
+    "explanation": "The first card starts the ladder. Each of the other five adds one link.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]
