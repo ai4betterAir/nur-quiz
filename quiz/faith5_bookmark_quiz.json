@@ -1,0 +1,76 @@
+[
+  {
+    "question": "What did Farah put between the pages?",
+    "options": [
+      "A photograph",
+      "A paper flower",
+      "A yellow bookmark",
+      "A blue thread"
+    ],
+    "answer": "A yellow bookmark",
+    "explanation": "The bookmark marked the report she was reading.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_bookmark",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which action was missed after the second unit?",
+    "options": [
+      "Beginning the prayer",
+      "Calling the adhān",
+      "Sitting",
+      "Washing"
+    ],
+    "answer": "Sitting",
+    "explanation": "The report describes rising instead of sitting.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_bookmark",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What do Farah’s two dots stand for?",
+    "options": [
+      "Two extra complete prayers",
+      "Two further calls to prayer",
+      "Two missed mornings",
+      "Two prostrations before the final greeting"
+    ],
+    "answer": "Two prostrations before the final greeting",
+    "explanation": "The report places the two prostrations near the end, before the greeting.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_bookmark",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Farah cross out “every mistake”?",
+    "options": [
+      "She had counted only one dot",
+      "The report was about fasting",
+      "A missed sitting never matters",
+      "Different mistakes may need different responses"
+    ],
+    "answer": "Different mistakes may need different responses",
+    "explanation": "This report illustrates a particular case. Other cases need their own guidance.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_bookmark",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

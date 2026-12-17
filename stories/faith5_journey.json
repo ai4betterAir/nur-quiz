@@ -1,0 +1,79 @@
+{
+  "id": "faith5_journey",
+  "title": "A Different Date on the Calendar",
+  "subtitle": "Who fasts in Ramadan?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith5_journey",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · C9 · Who fasts in Ramadan? · PDF pp. 163–170. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "During Ramadan, Adam’s aunt travels a long distance. She uses the allowance for travellers and plans to make up the missed day later. Adam wonders why she marks a second date on the calendar.",
+  "sections": [
+    {
+      "heading": "Two dates, one day to make up",
+      "certainty": "editorial",
+      "label": "C9 · Who fasts in Ramadan? · PDF pp. 163–170",
+      "paragraphs": [
+        "She points to the journey and then to a day after Ramadan. The Qur’an gives a concession for illness or travel and mentions completing the missed number on other days."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "More than a calendar",
+      "certainty": "editorial",
+      "label": "C9 · Who fasts in Ramadan? · PDF pp. 163–170",
+      "paragraphs": [
+        "Adam learns that fasting develops taqwā, awareness of Allah. He puts away his idea of a public chart showing who fasted. He has no way of knowing everyone’s circumstances."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could a class learn about Ramadan without asking anyone to share private details?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Qur’an teaches both the purpose of fasting and an allowance for travellers."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:183",
+      "usage": "Related teaching for this lesson on who fasts in Ramadan?.",
+      "url": "https://quran.com/2/183"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:185",
+      "usage": "Related teaching for this lesson on who fasts in Ramadan?.",
+      "url": "https://quran.com/2/185"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "C9 · Who fasts in Ramadan? · PDF pp. 163–170",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

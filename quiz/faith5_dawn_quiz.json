@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Which line did Nadia use at first?",
+    "options": [
+      "Sunset",
+      "Noon",
+      "Midnight",
+      "Sunrise"
+    ],
+    "answer": "Sunrise",
+    "explanation": "Her first draft started too late, at sunrise.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_dawn",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Where did the shaded part end?",
+    "options": [
+      "At midnight",
+      "At sunrise",
+      "At lunch",
+      "At sunset"
+    ],
+    "answer": "At sunset",
+    "explanation": "She kept the ending at sunset.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_dawn",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the corrected band grow longer?",
+    "options": [
+      "The timetable lost its labels",
+      "True dawn comes before sunrise",
+      "Sunrise and dawn are identical",
+      "Sunset comes before dawn"
+    ],
+    "answer": "True dawn comes before sunrise",
+    "explanation": "Moving the start earlier adds the interval between dawn and sunrise.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_dawn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What could Nadia never work out from a timetable alone?",
+    "options": [
+      "The order of the times",
+      "The gap between dawn and sunrise",
+      "The listed sunset",
+      "Someone’s intention"
+    ],
+    "answer": "Someone’s intention",
+    "explanation": "Niyyah concerns the person’s purpose, which a clock cannot show.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_dawn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

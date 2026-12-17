@@ -1,0 +1,76 @@
+[
+  {
+    "question": "How many counters did Aisha start with?",
+    "options": [
+      "Two",
+      "Four",
+      "Three",
+      "Six"
+    ],
+    "answer": "Three",
+    "explanation": "She used three to model the textbook example.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_odd",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How many were left alone after she made one pair?",
+    "options": [
+      "None",
+      "Two",
+      "One",
+      "Three"
+    ],
+    "answer": "One",
+    "explanation": "One counter remained beside the pair.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_odd",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What do the book’s example and the night prayer report have in common?",
+    "options": [
+      "A time before midday",
+      "An even count",
+      "An odd count",
+      "Exactly three units in every case"
+    ],
+    "answer": "An odd count",
+    "explanation": "The book uses three and the report describes ending with a single unit after pairs.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_odd",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which label accurately describes Aisha’s textbook example?",
+    "options": [
+      "Three units before ʿIshāʾ",
+      "Three units after ʿIshāʾ and before dawn",
+      "Two units after sunrise",
+      "Four units at midday"
+    ],
+    "answer": "Three units after ʿIshāʾ and before dawn",
+    "explanation": "The label gives the time and method presented in this book.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_odd",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

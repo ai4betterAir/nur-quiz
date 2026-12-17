@@ -1,0 +1,69 @@
+{
+  "id": "faith5_circles",
+  "title": "A Prayer With Wider Circles",
+  "subtitle": "Model supplications",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith5_circles",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · D3 · Model supplications · PDF pp. 208–214. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Bilal draws a tiny circle around the word me. He is illustrating a prayer of Ibrāhīm in the Qur’an. His sister reads on and points to two more groups of people.",
+  "sections": [
+    {
+      "heading": "Room for others",
+      "certainty": "editorial",
+      "label": "D3 · Model supplications · PDF pp. 208–214",
+      "paragraphs": [
+        "Bilal draws another circle for his parents. Around both he draws a wide ring for the believers. The verse asks Allah for forgiveness for all three on the Day of Reckoning."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Outside the room",
+      "certainty": "editorial",
+      "label": "D3 · Model supplications · PDF pp. 208–214",
+      "paragraphs": [
+        "Bilal had only been drawing people he knew. His pencil pauses at the edge of the page. The last ring includes believers he has never met. He leaves it open and draws an arrow beyond the paper."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Who might be included in a prayer even though they live far away?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ibrāhīm’s prayer in 14:41 asks forgiveness for himself, his parents and the believers."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "14:41",
+      "usage": "Related teaching for this lesson on model supplications.",
+      "url": "https://quran.com/14/41"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "D3 · Model supplications · PDF pp. 208–214",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

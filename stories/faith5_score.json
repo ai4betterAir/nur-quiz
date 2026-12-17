@@ -1,0 +1,69 @@
+{
+  "id": "faith5_score",
+  "title": "One Point Too Many",
+  "subtitle": "Truthfulness",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith5_score",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · B1 · Truthfulness · PDF pp. 51–58. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "The announcer calls Mariam’s team the winners. On the scoreboard, one answer appears twice. Only Mariam seems to have spotted it. Her friends are already waving their ribbons.",
+  "sections": [
+    {
+      "heading": "A quiet word",
+      "certainty": "editorial",
+      "label": "B1 · Truthfulness · PDF pp. 51–58",
+      "paragraphs": [
+        "Mariam asks the scorer to check question six. He finds that he pressed the key twice. With the extra point removed, the teams are level."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "An honest finish",
+      "certainty": "editorial",
+      "label": "B1 · Truthfulness · PDF pp. 51–58",
+      "paragraphs": [
+        "The teams play a tie-breaker. Mariam is nervous, but now she can trust the score. The Qur’an tells believers to be with those who are truthful. Her team thanks her for speaking up while the mistake could still be fixed."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Practise a polite sentence that asks for a score to be checked."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Telling the truth matters even when a mistake is in our favour."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "9:119",
+      "usage": "Related teaching for this lesson on truthfulness.",
+      "url": "https://quran.com/9/119"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "B1 · Truthfulness · PDF pp. 51–58",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

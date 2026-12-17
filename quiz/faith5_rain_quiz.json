@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Where did Omar record the changes?",
+    "options": [
+      "A recipe book",
+      "A shopping list",
+      "A school map",
+      "A weather journal"
+    ],
+    "answer": "A weather journal",
+    "explanation": "He made an entry for each change in the weather.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_rain",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What filled with water outside?",
+    "options": [
+      "A bird’s nest",
+      "A suitcase",
+      "A tank",
+      "A shoe box"
+    ],
+    "answer": "A tank",
+    "explanation": "He watched the tank fill from indoors.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_rain",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Omar draw the tank beside the word beneficial?",
+    "options": [
+      "A full tank always causes harm",
+      "Every storm ends a drought",
+      "Stored water could help the garden",
+      "Rain only helps when wind is strong"
+    ],
+    "answer": "Stored water could help the garden",
+    "explanation": "The tank shows one useful result of the rainfall.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_rain",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which idea belongs especially to the storm entry in the book?",
+    "options": [
+      "Give thanks for finishing a journey",
+      "Ask for the first fruit",
+      "Mark a new month",
+      "Seek protection from harm in the wind"
+    ],
+    "answer": "Seek protection from harm in the wind",
+    "explanation": "The storm supplication asks for good and for protection from harm.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_rain",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

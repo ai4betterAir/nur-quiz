@@ -1,0 +1,69 @@
+{
+  "id": "faith5_line",
+  "title": "A Toe Over the Line",
+  "subtitle": "Justice",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith5_line",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · B4 · Justice · PDF pp. 73–80. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Idris is measuring the long jump. His cousin makes the longest leap of the day. From beside the board, Idris sees the toe of her shoe land beyond the take-off line.",
+  "sections": [
+    {
+      "heading": "A second look",
+      "certainty": "editorial",
+      "label": "B4 · Justice · PDF pp. 73–80",
+      "paragraphs": [
+        "The rule gives anyone who steps over the line another try. His cousin asks him to keep the distance anyway. Idris checks the rule with the teacher, who gives her the same fresh attempt as everyone else."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Still cheering",
+      "certainty": "editorial",
+      "label": "B4 · Justice · PDF pp. 73–80",
+      "paragraphs": [
+        "Idris cheers her on as she runs again. The Qur’an calls for justice even when the evidence concerns a relative. He can want his cousin to do well and still report what he saw."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Swap the cousin for a stranger. Would your decision change?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Fair evidence matters even when a relative is involved."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:135",
+      "usage": "Related teaching for this lesson on justice.",
+      "url": "https://quran.com/4/135"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "B4 · Justice · PDF pp. 73–80",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

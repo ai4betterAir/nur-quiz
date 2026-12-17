@@ -1,0 +1,69 @@
+{
+  "id": "faith5_lens",
+  "title": "A Camera for One Job",
+  "subtitle": "Trustworthiness",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith5_lens",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · B3 · Trustworthiness · PDF pp. 65–72. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Aunt Salma lends Amal her camera to photograph the school garden. On the screen Amal sees a folder labelled Family. A friend asks to look at the holiday pictures.",
+  "sections": [
+    {
+      "heading": "A choice behind the lens",
+      "certainty": "editorial",
+      "label": "B3 · Trustworthiness · PDF pp. 65–72",
+      "paragraphs": [
+        "Amal leaves the folder closed. She takes three pictures of the new fern, switches the camera off and slips the strap inside the case."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Back in its case",
+      "certainty": "editorial",
+      "label": "B3 · Trustworthiness · PDF pp. 65–72",
+      "paragraphs": [
+        "When she returns the camera, she tells her aunt exactly what she used it for. The Qur’an commands us to return trusts to their owners. Amal protected both the camera and the privacy of the people whose photos it held."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What permission would you ask for before sharing a borrowed photo?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Being trusted with an object does not give permission to use everything it contains."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:58",
+      "usage": "Related teaching for this lesson on trustworthiness.",
+      "url": "https://quran.com/4/58"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "B3 · Trustworthiness · PDF pp. 65–72",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

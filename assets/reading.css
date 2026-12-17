@@ -171,5 +171,7 @@
 .reading-shelf .book-feature[href="faith3.html"] { background: linear-gradient(110deg, #16443d, #146359); }
 .reading-shelf .book-feature[href="faith4.html"] { background: linear-gradient(110deg, #343461, #4a487e); }
 @media (min-width: 761px) {
-  .reading-shelf .book-feature[href="faith4.html"] { grid-column: 1 / -1; }
+  .reading-shelf .book-feature:is([href="faith5.html"], [href="faith4.html"]) { grid-column: span 2; }
 }
+
+.reading-shelf .book-feature[href="faith5.html"] { background: linear-gradient(110deg, #104940, #136359); }

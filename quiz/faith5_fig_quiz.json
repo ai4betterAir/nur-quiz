@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Which fruit did Grandma pick first?",
+    "options": [
+      "An apple",
+      "A fig",
+      "A date",
+      "A plum"
+    ],
+    "answer": "A fig",
+    "explanation": "The family gathered around the first ripe fig.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_fig",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Who did Ali pass the saucer to?",
+    "options": [
+      "His uncle",
+      "His little sister",
+      "A shopkeeper",
+      "A gardener"
+    ],
+    "answer": "His little sister",
+    "explanation": "He wanted his little sister to be included.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_fig",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What else did the prayer include besides the fruit and the city?",
+    "options": [
+      "Measures used by the people",
+      "The height of the branches",
+      "The number of trees",
+      "The colour of the fruit"
+    ],
+    "answer": "Measures used by the people",
+    "explanation": "The prayer included measures people used when handling produce.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_fig",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which part of the story comes from the report itself?",
+    "options": [
+      "Grandma used a saucer",
+      "Ali had a little sister",
+      "The fruit was given to a young child",
+      "The fruit was definitely a fig"
+    ],
+    "answer": "The fruit was given to a young child",
+    "explanation": "The report mentions a young child. The fig and Ali’s family are part of the modern story.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_fig",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

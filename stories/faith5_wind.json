@@ -1,0 +1,79 @@
+{
+  "id": "faith5_wind",
+  "title": "When the Wind Changed",
+  "subtitle": "Divine decree and effort",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith5_wind",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · A3 · Divine decree and effort · PDF pp. 29–38. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "The paper boat race starts in an hour. A gust folds Rayyan’s sail in half. “If Allah has already decreed things, why bother fixing it?” he asks his sister.",
+  "sections": [
+    {
+      "heading": "A spare triangle",
+      "certainty": "editorial",
+      "label": "A3 · Divine decree and effort · PDF pp. 29–38",
+      "paragraphs": [
+        "She passes him a triangle of thick paper. Together they ask Allah for help, mend the sail and test it in a washing-up bowl. The boat stays upright."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "After the race",
+      "certainty": "editorial",
+      "label": "A3 · Divine decree and effort · PDF pp. 29–38",
+      "paragraphs": [
+        "Another boat wins. Rayyan starts to say, “If only the wind…” Then he remembers the Prophet’s teaching to pursue what helps, seek Allah’s help and avoid getting stuck in regrets. He congratulates the winner and saves his design for another day."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could Rayyan improve next time without blaming himself for the wind?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Belief in Allah’s decree leaves room for effort, learning and acceptance."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2664",
+      "usage": "Related teaching for this lesson on divine decree and effort.",
+      "url": "https://sunnah.com/muslim:2664"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "54:49",
+      "usage": "Related teaching for this lesson on divine decree and effort.",
+      "url": "https://quran.com/54/49"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "A3 · Divine decree and effort · PDF pp. 29–38",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

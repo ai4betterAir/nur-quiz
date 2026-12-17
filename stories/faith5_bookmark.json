@@ -1,0 +1,69 @@
+{
+  "id": "faith5_bookmark",
+  "title": "The Bookmark at the Second Unit",
+  "subtitle": "Prostrations of forgetfulness",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith5_bookmark",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · C8 · Prostrations of forgetfulness · PDF pp. 157–162. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Farah marks a report with a yellow bookmark. In it, the Prophet ﷺ rose after the second unit of prayer without sitting. Farah wants to know what happened next.",
+  "sections": [
+    {
+      "heading": "Reading to the end",
+      "certainty": "editorial",
+      "label": "C8 · Prostrations of forgetfulness · PDF pp. 157–162",
+      "paragraphs": [
+        "Near the end of that prayer he made two prostrations before the final greeting. The people praying with him followed. Farah draws two dots on her bookmark."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Which mistake was it?",
+      "certainty": "editorial",
+      "label": "C8 · Prostrations of forgetfulness · PDF pp. 157–162",
+      "paragraphs": [
+        "The teacher calls these prostrations sujūd al-sahw. Farah had written “for every mistake”. She replaces that with “for certain mistakes” because the remedy depends on what happened. She will ask her teacher about other cases."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Retell the particular example without turning it into a rule for every situation."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Two prostrations of forgetfulness addressed a missed sitting in this report."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1224",
+      "usage": "Related teaching for this lesson on prostrations of forgetfulness.",
+      "url": "https://sunnah.com/bukhari:1224"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "C8 · Prostrations of forgetfulness · PDF pp. 157–162",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

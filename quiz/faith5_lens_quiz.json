@@ -1,0 +1,76 @@
+[
+  {
+    "question": "What did Amal borrow for the garden visit?",
+    "options": [
+      "A tablet",
+      "A watering can",
+      "A spade",
+      "A camera"
+    ],
+    "answer": "A camera",
+    "explanation": "Aunt Salma lent her a camera for one task.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_lens",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which plant did Amal photograph?",
+    "options": [
+      "A fern",
+      "A rose",
+      "A sunflower",
+      "A cactus"
+    ],
+    "answer": "A fern",
+    "explanation": "She took three pictures of the fern.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_lens",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What was outside the permission Aunt Salma gave?",
+    "options": [
+      "Browsing the family folder",
+      "Using the camera in the garden",
+      "Taking a picture of a plant",
+      "Putting away the strap"
+    ],
+    "answer": "Browsing the family folder",
+    "explanation": "Permission covered the garden project. Private photographs were separate.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_lens",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "A friend lends you a tablet to read a map. A message appears. What protects the trust?",
+    "options": [
+      "Read it and promise to forget it",
+      "Leave it unopened and use the map",
+      "Open it to check who sent it",
+      "Forward it to your own device"
+    ],
+    "answer": "Leave it unopened and use the map",
+    "explanation": "The owner gave permission for the map only.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_lens",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

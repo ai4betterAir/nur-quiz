@@ -1,0 +1,69 @@
+{
+  "id": "faith5_pause",
+  "title": "The Missing Pause",
+  "subtitle": "Practising prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith5_pause",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · C3 · Practising prayer · PDF pp. 121–134. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "At a practice session, Sara moves a paper figure from a bow straight down into prostration. Her grandfather asks her to slow down and show what the figure did in between.",
+  "sections": [
+    {
+      "heading": "Upright again",
+      "certainty": "editorial",
+      "label": "C3 · Practising prayer · PDF pp. 121–134",
+      "paragraphs": [
+        "Sara lifts the figure out of the bow. This time she lets it stand upright and still before moving it down. “That part went missing when I rushed,” she says."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A steady rhythm",
+      "certainty": "editorial",
+      "label": "C3 · Practising prayer · PDF pp. 121–134",
+      "paragraphs": [
+        "Grandfather describes how the Prophet ﷺ taught a man to settle into his bow, rise fully and prostrate calmly. Sara adds a little pause to each position as she explains it to her brother."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Give slow spoken directions for rising from a bow."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Moving calmly helps each position in prayer become distinct."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "757",
+      "usage": "Related teaching for this lesson on practising prayer.",
+      "url": "https://sunnah.com/bukhari:757"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "C3 · Practising prayer · PDF pp. 121–134",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

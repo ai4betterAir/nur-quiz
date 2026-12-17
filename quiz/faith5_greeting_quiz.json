@@ -1,0 +1,76 @@
+[
+  {
+    "question": "What had the brothers argued about?",
+    "options": [
+      "A book",
+      "A football",
+      "A sandwich",
+      "A bicycle"
+    ],
+    "answer": "A football",
+    "explanation": "Hamza remembered their football argument.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_greeting",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "When did Hamza’s brother speak to him?",
+    "options": [
+      "During the first bow",
+      "While prostrating",
+      "Before Hamza arrived",
+      "After finishing prayer"
+    ],
+    "answer": "After finishing prayer",
+    "explanation": "He finished his prayer before greeting Hamza.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_greeting",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the brother wait to answer aloud?",
+    "options": [
+      "He was still angry about the ball",
+      "Ordinary speech would interrupt his prayer",
+      "He had forgotten the greeting",
+      "He wanted Hamza to guess the score"
+    ],
+    "answer": "Ordinary speech would interrupt his prayer",
+    "explanation": "The lesson distinguishes prayer from everyday conversation.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_greeting",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which conclusion best fits the report the boys read?",
+    "options": [
+      "A social chat belongs inside the prayer",
+      "Greetings are only for relatives",
+      "Every unanswered greeting shows anger",
+      "Silence during prayer can have a respectful reason"
+    ],
+    "answer": "Silence during prayer can have a respectful reason",
+    "explanation": "The explanation afterwards shows why the greeting waited.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_greeting",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

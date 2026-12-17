@@ -1,0 +1,79 @@
+{
+  "id": "faith5_dawn",
+  "title": "Two Lines Before Breakfast",
+  "subtitle": "The parts of a fast",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith5_dawn",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · C10 · The parts of a fast · PDF pp. 171–176. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Nadia helps make a Ramadan timetable. Her first draft shades the time from sunrise to sunset. Her uncle points to a second line above sunrise marked dawn.",
+  "sections": [
+    {
+      "heading": "The earlier line",
+      "certainty": "editorial",
+      "label": "C10 · The parts of a fast · PDF pp. 171–176",
+      "paragraphs": [
+        "The fast begins at true dawn, before sunrise, and continues until sunset. Nadia moves the shading up. For someone observing the fast, that interval includes going without food and drink."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A choice inside",
+      "certainty": "editorial",
+      "label": "C10 · The parts of a fast · PDF pp. 171–176",
+      "paragraphs": [
+        "Her uncle asks what the timetable cannot show. Nadia thinks of niyyah, the intention to fast for Allah. Two people may both miss lunch, yet only one may have intended to fast."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw dawn, sunrise and sunset in order. Shade the interval for fasting."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A timetable shows the hours of a fast. Intention gives the act its purpose."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:187",
+      "usage": "Related teaching for this lesson on the parts of a fast.",
+      "url": "https://quran.com/2/187"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1",
+      "usage": "Related teaching for this lesson on the parts of a fast.",
+      "url": "https://sunnah.com/bukhari:1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "C10 · The parts of a fast · PDF pp. 171–176",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

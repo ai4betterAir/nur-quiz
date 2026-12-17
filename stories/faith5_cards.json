@@ -1,0 +1,79 @@
+{
+  "id": "faith5_cards",
+  "title": "The Card That Belonged Outside",
+  "subtitle": "Parts of prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith5_cards",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · C2 · Parts of prayer · PDF pp. 113–120. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Musa arranges four picture cards under the heading During prayer. They show washing, standing, bowing and prostrating. His partner gives him a second heading, Before prayer.",
+  "sections": [
+    {
+      "heading": "Moving one card",
+      "certainty": "editorial",
+      "label": "C2 · Parts of prayer · PDF pp. 113–120",
+      "paragraphs": [
+        "Musa moves washing to the new heading. Making wuḍūʾ prepares a person for prayer. Standing, bowing and prostrating are actions in the prayer sequence they are studying."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A useful distinction",
+      "certainty": "editorial",
+      "label": "C2 · Parts of prayer · PDF pp. 113–120",
+      "paragraphs": [
+        "His partner names the bow rukūʿ and the prostration sujūd. Musa can now describe where the actions belong. The teacher reminds them that the three remaining cards show only part of a prayer."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make a second set of cards and explain your sorting rule."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A preparation for prayer and a movement within prayer have different roles."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:6",
+      "usage": "Related teaching for this lesson on parts of prayer.",
+      "url": "https://quran.com/5/6"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "757",
+      "usage": "Related teaching for this lesson on parts of prayer.",
+      "url": "https://sunnah.com/bukhari:757"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "C2 · Parts of prayer · PDF pp. 113–120",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

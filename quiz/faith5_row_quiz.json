@@ -1,0 +1,76 @@
+[
+  {
+    "question": "What helped Laila follow one row?",
+    "options": [
+      "A timer",
+      "A ribbon",
+      "A compass",
+      "A ruler"
+    ],
+    "answer": "A ruler",
+    "explanation": "The teacher slid a ruler across the table.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_row",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How many farḍ units does the chart show for Fajr?",
+    "options": [
+      "Three",
+      "Six",
+      "Two",
+      "Four"
+    ],
+    "answer": "Two",
+    "explanation": "The dawn prayer has two in that row.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_row",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Laila write four at first?",
+    "options": [
+      "She counted Maghrib twice",
+      "She left out the earlier units",
+      "She read the chart backwards",
+      "She combined the earlier units with the obligatory ones"
+    ],
+    "answer": "She combined the earlier units with the obligatory ones",
+    "explanation": "She added two separate categories when asked for only one.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_row",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Using Laila’s row, how many farḍ units do Maghrib and ʿIshāʾ have together?",
+    "options": [
+      "Seven",
+      "Five",
+      "Six",
+      "Eight"
+    ],
+    "answer": "Seven",
+    "explanation": "Maghrib has three and ʿIshāʾ has four. Three plus four is seven.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_row",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

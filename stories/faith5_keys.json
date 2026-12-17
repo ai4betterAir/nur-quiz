@@ -1,0 +1,69 @@
+{
+  "id": "faith5_keys",
+  "title": "The Gate at Nine",
+  "subtitle": "Keeping promises",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith5_keys",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · B2 · Keeping promises · PDF pp. 59–64. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Zayd promised to bring the garden key at nine. At breakfast his family learns their bus has been cancelled. The volunteers will be waiting outside with boxes of seedlings.",
+  "sections": [
+    {
+      "heading": "Before anyone sets out",
+      "certainty": "editorial",
+      "label": "B2 · Keeping promises · PDF pp. 59–64",
+      "paragraphs": [
+        "With Dad beside him, Zayd calls the organiser. They agree that Aunt Hana, who has a spare key, will open the gate. Zayd sends her the time and waits for her reply."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A promise has a listener",
+      "certainty": "editorial",
+      "label": "B2 · Keeping promises · PDF pp. 59–64",
+      "paragraphs": [
+        "At nine the volunteers walk straight in. Zayd arrives later and helps plant. The Qur’an tells us to fulfil commitments. When the journey changed, Zayd remembered the people depending on his word."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What details would you include in a message about a delay?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "When a promise is at risk, tell the people relying on you and agree on a solution."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:34",
+      "usage": "Related teaching for this lesson on keeping promises.",
+      "url": "https://quran.com/17/34"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "B2 · Keeping promises · PDF pp. 59–64",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

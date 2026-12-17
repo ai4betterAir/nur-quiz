@@ -1,0 +1,79 @@
+{
+  "id": "faith5_speck",
+  "title": "A Speck on the Scale",
+  "subtitle": "The Last Day",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith5_speck",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · A2 · The Last Day · PDF pp. 21–28. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "A brass scale tips when Hadi adds a paper clip. As he packs up, he finds a tiny screw under the table. He could leave it there. Nobody else has seen it.",
+  "sections": [
+    {
+      "heading": "An almost empty tray",
+      "certainty": "editorial",
+      "label": "A2 · The Last Day · PDF pp. 21–28",
+      "paragraphs": [
+        "Hadi puts the screw in the repair tray. Later the teacher finds it just when she needs to mend the scale. Hadi smiles. His part in the repair took only a second."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Small enough to miss",
+      "certainty": "editorial",
+      "label": "A2 · The Last Day · PDF pp. 21–28",
+      "paragraphs": [
+        "In Sūrat al-Zalzalah, Hadi reads that people will see even the smallest good or evil they have done. The scale in the classroom can miss a speck. Allah knows even the deeds people overlook."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Name a small kindness that often goes unnoticed."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "On the Last Day, even very small deeds matter."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "99:7",
+      "usage": "Related teaching for this lesson on the Last Day.",
+      "url": "https://quran.com/99/7"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "99:8",
+      "usage": "Related teaching for this lesson on the Last Day.",
+      "url": "https://quran.com/99/8"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "A2 · The Last Day · PDF pp. 21–28",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

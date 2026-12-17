@@ -201,6 +201,11 @@ const collections = [
     first: "faith4_sprout", parts: 7, bookends: false
   },
   {
+    id: "faith5", title: "My Faith Islam · Grade 5", page: "faith5.html",
+    source: "77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+    first: "faith5_arrows", parts: 4, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

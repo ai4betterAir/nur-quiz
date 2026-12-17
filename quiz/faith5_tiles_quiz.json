@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Which colour does azraq name in Lina’s game?",
+    "options": [
+      "Green",
+      "White",
+      "Blue",
+      "Red"
+    ],
+    "answer": "Blue",
+    "explanation": "Azraq is the label for blue.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_tiles",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which shape goes in the murabbaʿ tray?",
+    "options": [
+      "Triangle",
+      "Star",
+      "Square",
+      "Circle"
+    ],
+    "answer": "Square",
+    "explanation": "Murabbaʿ means square.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_tiles",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which two labels would Lina choose for a red triangle?",
+    "options": [
+      "Aḥmar and murabbaʿ",
+      "Azraq and muthallath",
+      "Aḥmar and muthallath",
+      "Azraq and murabbaʿ"
+    ],
+    "answer": "Aḥmar and muthallath",
+    "explanation": "Aḥmar gives the red colour and muthallath gives the triangle shape.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_tiles",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "If a blue square becomes a blue triangle, which label stays the same?",
+    "options": [
+      "Aḥmar",
+      "Muthallath",
+      "Murabbaʿ",
+      "Azraq"
+    ],
+    "answer": "Azraq",
+    "explanation": "Only the shape changes. The colour remains blue, so azraq still fits.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_tiles",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

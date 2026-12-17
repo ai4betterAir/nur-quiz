@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Where did Nura find a prayer space?",
+    "options": [
+      "At a pool",
+      "In a museum",
+      "On a farm",
+      "In a station"
+    ],
+    "answer": "In a museum",
+    "explanation": "The class was visiting a museum.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_clock",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How long was the wait for midday prayer?",
+    "options": [
+      "An hour",
+      "Two hours",
+      "Ten minutes",
+      "Thirty minutes"
+    ],
+    "answer": "Ten minutes",
+    "explanation": "The timetable showed ten minutes still to go.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_clock",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What had Nura’s first list overlooked?",
+    "options": [
+      "Whether the prayer time had begun",
+      "The direction of the Kaʿbah",
+      "Whether the space was clean",
+      "Washing for prayer"
+    ],
+    "answer": "Whether the prayer time had begun",
+    "explanation": "A clean place and wuḍūʾ did not tell her the time.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_clock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which item would help on another trip to a different city?",
+    "options": [
+      "The previous city’s lunch menu",
+      "A map with no times",
+      "The museum’s opening year",
+      "A local prayer timetable for that day"
+    ],
+    "answer": "A local prayer timetable for that day",
+    "explanation": "The scheduled time needs to match the place and date.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_clock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

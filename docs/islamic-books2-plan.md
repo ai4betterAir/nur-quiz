@@ -17,7 +17,7 @@ The starting point was [3,452 Islamic Studies questions across 637 readings](htt
 | Islamic Studies resources to assess book by book | 29 |
 | Language and reading resources held separately | 2 |
 
-No PDF matches the bytes of a file in the first archive. That check cannot detect the same story told in different books. The inventory uses the covers, contents and sample passages where available. The first fifteen releases cover Surah Ad-Duha, I Know Allah by His Names (Volume 1), Islamic Lessons from the Qur’an (Part 1), 60 Golden Hadiths for Children, Children’s Adhkaar & Ad’iyyah, Duʿā Flash Cards for Kids, the Akhlaq Activity Book, Grade 4 Akhlaq, My First Islamic Studies Book · Junior Level, Islamic Studies & Tarbiyah · Grade 3, I Love Islam · International Edition 2 and My Faith Islam · Grades 1–4. The queue describes work to do and makes no estimate of how many questions will survive source review.
+No PDF matches the bytes of a file in the first archive. That check cannot detect the same story told in different books. The inventory uses the covers, contents and sample passages where available. The first sixteen releases cover Surah Ad-Duha, I Know Allah by His Names (Volume 1), Islamic Lessons from the Qur’an (Part 1), 60 Golden Hadiths for Children, Children’s Adhkaar & Ad’iyyah, Duʿā Flash Cards for Kids, the Akhlaq Activity Book, Grade 4 Akhlaq, My First Islamic Studies Book · Junior Level, Islamic Studies & Tarbiyah · Grade 3, I Love Islam · International Edition 2 and My Faith Islam · Grades 1–5. The queue describes work to do and makes no estimate of how many questions will survive source review.
 
 ### Repeated and related material
 
@@ -74,7 +74,7 @@ The order starts with shorter, distinct subjects, then groups related books so t
 | 13 | My Faith Islam · Grade 2 | 71670094 | 396 | Added 25 readings and 100 questions. [Open Grade 2](https://ai4betterair.github.io/nur-quiz/faith2.html) · [Review all seven sections](faith2-plan.md). |
 | 14 | My Faith Islam · Grade 3 | 162864540 | 460 | Added 28 readings and 112 questions. [Open Grade 3](https://ai4betterair.github.io/nur-quiz/faith3.html) · [Review all seven sections](faith3-plan.md). |
 | 15 | My Faith Islam · Grade 4 | 398922274 | 514 | Added 31 readings and 124 questions. [Open Grade 4](https://ai4betterair.github.io/nur-quiz/faith4.html) · [Review all seven sections](faith4-plan.md). |
-| 16 | My Faith Islam · Grade 5 | 77570885 | 225 | Compare tafsīr and hadith units against the existing Qur’an and hadith banks, then use passages requiring evidence from the text. |
+| 16 | My Faith Islam · Grade 5 | 77570885 | 225 | Added 29 readings and 116 questions. Tafsīr and hadith chapters are absent from this edition. [Open Grade 5](https://ai4betterair.github.io/nur-quiz/faith5.html) · [Review all four sections](faith5-plan.md). |
 | 17 | My Faith Islaam · Book 7a | 7a | 556 | Map belief, conduct, fiqh and supplication sections. Indicate the teaching context for any school-specific rulings. |
 | 18 | My Faith Islaam · Book 7b | 7b | 544 | Treat the second part separately. Compare its prophets, Seerah, history, tafsīr, hadith and stories with the first archive. |
 | 19 | Al Isra Wal Miʿraj · Story Book for Kids | 498237183 | 55 | Map the narrative in sequence and check reports. Avoid repeating the prayer reduction, choice of drink and meeting with Idrīs. |

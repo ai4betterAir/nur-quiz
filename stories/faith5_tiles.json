@@ -1,0 +1,69 @@
+{
+  "id": "faith5_tiles",
+  "title": "The Tile With Two Labels",
+  "subtitle": "Arabic colours and shapes",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith5_tiles",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · D8 · Arabic colours and shapes · PDF p. 222. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "At the craft table, Lina sorts tiles for a mosaic. She learns four Arabic labels. أَحْمَر (aḥmar) means red and أَزْرَق (azraq) means blue. مُرَبَّع (murabbaʿ) means square and مُثَلَّث (muthallath) means triangle.",
+  "sections": [
+    {
+      "heading": "Two ways to sort",
+      "certainty": "editorial",
+      "label": "D8 · Arabic colours and shapes · PDF p. 222",
+      "paragraphs": [
+        "A blue square goes in the blue tray. Later it goes in the square tray. “Did I get it wrong the first time?” Lina asks. Her partner points to the headings. The first sort used colour. The second used shape."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A new pattern",
+      "certainty": "editorial",
+      "label": "D8 · Arabic colours and shapes · PDF p. 222",
+      "paragraphs": [
+        "Lina chooses a red triangle next. The two labels she needs are aḥmar and muthallath. The class reads a verse about different colours in creation. The Arabic words for the game come from the textbook chart."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw a blue triangle. Say the colour label and the shape label separately."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An Arabic colour label and a shape label can describe the same tile."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "35:27",
+      "usage": "Colours in creation. The vocabulary is from the textbook.",
+      "url": "https://quran.com/35/27"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "D8 · Arabic colours and shapes · PDF p. 222",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

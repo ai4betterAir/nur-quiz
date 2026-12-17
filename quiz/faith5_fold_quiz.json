@@ -1,0 +1,76 @@
+[
+  {
+    "question": "What hid part of Rafi’s chart?",
+    "options": [
+      "A fold",
+      "A thumbprint",
+      "A sticker",
+      "A stain"
+    ],
+    "answer": "A fold",
+    "explanation": "A crease covered a small box.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_fold",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What was in the hidden box?",
+    "options": [
+      "A sitting position",
+      "A bow",
+      "A call to prayer",
+      "A washbasin"
+    ],
+    "answer": "A sitting position",
+    "explanation": "The sitting was between two prostrations.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_fold",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How did the second column help Rafi?",
+    "options": [
+      "It showed the same sitting between prostrations",
+      "It removed the need for a first unit",
+      "It explained where to wash",
+      "It gave the prayer time"
+    ],
+    "answer": "It showed the same sitting between prostrations",
+    "explanation": "Comparing corresponding steps helped him check the sequence.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_fold",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which three boxes belong together on Rafi’s chart?",
+    "options": [
+      "Sit, stand, sit",
+      "Prostrate, bow, prostrate",
+      "Prostrate, sit, prostrate",
+      "Bow, bow, stand"
+    ],
+    "answer": "Prostrate, sit, prostrate",
+    "explanation": "The two prostrations have a calm sitting between them.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_fold",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

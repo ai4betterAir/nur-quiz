@@ -1,0 +1,79 @@
+{
+  "id": "faith5_clock",
+  "title": "The Clock in the Quiet Room",
+  "subtitle": "Preparing for prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith5_clock",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · C1 · Preparing for prayer · PDF pp. 104–112. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "On a museum trip, Nura finds a clean prayer space and checks the direction of the Kaʿbah. She is ready to put a tick beside every item on her list. Her teacher points at the clock.",
+  "sections": [
+    {
+      "heading": "One empty box",
+      "certainty": "editorial",
+      "label": "C1 · Preparing for prayer · PDF pp. 104–112",
+      "paragraphs": [
+        "Nura has made wuḍūʾ, the washing for prayer. The room is ready too. But the local timetable shows another ten minutes until the midday prayer begins."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Time to look around",
+      "certainty": "editorial",
+      "label": "C1 · Preparing for prayer · PDF pp. 104–112",
+      "paragraphs": [
+        "The class explores a nearby display and returns when the time begins. The Qur’an describes prayer at prescribed times. Nura adds a clock symbol beside the water and direction symbols on her list."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw a reminder for each of the three checks Nura makes."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Being ready for prayer includes checking its time."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:103",
+      "usage": "Related teaching for this lesson on preparing for prayer.",
+      "url": "https://quran.com/4/103"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:6",
+      "usage": "Related teaching for this lesson on preparing for prayer.",
+      "url": "https://quran.com/5/6"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "C1 · Preparing for prayer · PDF pp. 104–112",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

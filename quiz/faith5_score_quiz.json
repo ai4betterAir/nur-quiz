@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Which answer did Mariam ask about?",
+    "options": [
+      "Question one",
+      "Question eight",
+      "Question ten",
+      "Question six"
+    ],
+    "answer": "Question six",
+    "explanation": "She asked the scorer to check the sixth question.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_score",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What happened when the extra point came off?",
+    "options": [
+      "The clock stopped",
+      "The scores were equal",
+      "The ribbons broke",
+      "The match was cancelled"
+    ],
+    "answer": "The scores were equal",
+    "explanation": "The teams needed another question to settle the tie.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_score",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why was speaking up a test of truthfulness for Mariam?",
+    "options": [
+      "Her team had no points",
+      "The scorer asked her to keep quiet",
+      "She had forgotten the rules",
+      "Her team benefited from the error"
+    ],
+    "answer": "Her team benefited from the error",
+    "explanation": "The extra point appeared to give her team a win.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_score",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "A cashier gives you too much change. Which response follows Mariam’s example?",
+    "options": [
+      "Keep it because the cashier counted it",
+      "Ask the cashier to count it again",
+      "Spend it before leaving",
+      "Share the extra with a friend"
+    ],
+    "answer": "Ask the cashier to count it again",
+    "explanation": "A quiet request to check the amount can correct an error in your favour.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_score",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

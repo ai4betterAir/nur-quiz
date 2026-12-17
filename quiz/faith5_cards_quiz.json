@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Which picture moved to the Before heading?",
+    "options": [
+      "Prostrating",
+      "Washing",
+      "Standing",
+      "Bowing"
+    ],
+    "answer": "Washing",
+    "explanation": "Musa moved the picture of wuḍūʾ.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_cards",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did Musa hear for bowing?",
+    "options": [
+      "Wuḍūʾ",
+      "Sujūd",
+      "Adhān",
+      "Rukūʿ"
+    ],
+    "answer": "Rukūʿ",
+    "explanation": "His partner used rukūʿ for the bow.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_cards",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why is washing in a different group from sujūd?",
+    "options": [
+      "Both mean the same movement",
+      "Washing prepares a person for prayer",
+      "Sujūd happens before prayer starts",
+      "Washing comes after every bow"
+    ],
+    "answer": "Washing prepares a person for prayer",
+    "explanation": "Wuḍūʾ is preparation and sujūd is part of prayer.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_cards",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Can Musa teach the entire prayer using the three remaining pictures alone?",
+    "options": [
+      "No, they show only selected actions",
+      "Yes, if he reverses them",
+      "No, because bowing is outside prayer",
+      "Yes, every detail is pictured"
+    ],
+    "answer": "No, they show only selected actions",
+    "explanation": "The teacher says the sequence has more parts than the sample cards.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_cards",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

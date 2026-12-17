@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Why was Adam’s aunt away?",
+    "options": [
+      "She was at a concert",
+      "She was painting",
+      "She was gardening",
+      "She was travelling"
+    ],
+    "answer": "She was travelling",
+    "explanation": "She was making a long journey.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_journey",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What did the second date remind her to do?",
+    "options": [
+      "Call the school",
+      "Begin the journey",
+      "Buy a new calendar",
+      "Make up the missed fast"
+    ],
+    "answer": "Make up the missed fast",
+    "explanation": "The later date was for the fast she had deferred.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_journey",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which purpose of fasting did Adam learn from 2:183?",
+    "options": [
+      "Collecting public scores",
+      "Developing awareness of Allah",
+      "Comparing journey lengths",
+      "Making every timetable identical"
+    ],
+    "answer": "Developing awareness of Allah",
+    "explanation": "Taqwā means being mindful of Allah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_journey",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Adam put the public chart away?",
+    "options": [
+      "People may have private reasons for missing a fast",
+      "Only children use calendars",
+      "Travel always lasts one day",
+      "The month has no set days"
+    ],
+    "answer": "People may have private reasons for missing a fast",
+    "explanation": "A public tally could invite unfair judgements about another person’s situation.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_journey",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

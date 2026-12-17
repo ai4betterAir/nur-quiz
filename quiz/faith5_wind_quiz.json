@@ -1,0 +1,78 @@
+[
+  {
+    "question": "What did the gust damage?",
+    "options": [
+      "The starting flag",
+      "The sail",
+      "The bowl",
+      "The pier"
+    ],
+    "answer": "The sail",
+    "explanation": "It folded the paper sail in half.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_wind",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How did the children check their repair?",
+    "options": [
+      "They counted the boats",
+      "They weighed the prize",
+      "They timed the wind",
+      "They tested it in a bowl"
+    ],
+    "answer": "They tested it in a bowl",
+    "explanation": "The boat stayed upright in the water.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_wind",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair of actions reflects the advice Rayyan remembered?",
+    "options": [
+      "Wait for a win and skip the repair",
+      "Blame the wind and stop trying",
+      "Repair the boat and demand victory",
+      "Seek Allah’s help and work on the sail"
+    ],
+    "answer": "Seek Allah’s help and work on the sail",
+    "explanation": "Useful effort and asking Allah for help go together in the report.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_wind",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What could Rayyan say after losing that shows both learning and acceptance?",
+    "options": [
+      "I must replay the race in my mind all day",
+      "Effort was pointless because I lost",
+      "A better sail would guarantee first place",
+      "I can try a stronger sail next time"
+    ],
+    "answer": "I can try a stronger sail next time",
+    "explanation": "He can learn from the result without claiming control over the outcome.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_wind",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

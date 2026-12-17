@@ -1,0 +1,79 @@
+{
+  "id": "faith5_shelf",
+  "title": "The Shelf That Stayed",
+  "subtitle": "The Hereafter",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith5_shelf",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · A4 · The Hereafter · PDF pp. 39–48. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "The fair ends at four. Yasmin has enough tickets for a glitter badge. She also promised to help arrange a shelf of books for children who will visit the centre all year. The queue for badges curls around the hall.",
+  "sections": [
+    {
+      "heading": "Five minutes left",
+      "certainty": "editorial",
+      "label": "A4 · The Hereafter · PDF pp. 39–48",
+      "paragraphs": [
+        "She checks the clock and heads for the shelf. Together the helpers finish the labels. Next morning a small boy finds a book about whales all by himself."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "What lasts longer?",
+      "certainty": "editorial",
+      "label": "A4 · The Hereafter · PDF pp. 39–48",
+      "paragraphs": [
+        "Her father tells her that enjoying a badge is fine. Sūrat al-Aʿlā asks us to think beyond the life we can see. The Hereafter is better and more lasting. The shelf helps Yasmin picture a difference in duration, though even a shelf will wear out."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What enjoyable thing can you fit around a commitment to help someone?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Remembering the Hereafter can guide the choices we make today."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "87:16",
+      "usage": "Related teaching for this lesson on the Hereafter.",
+      "url": "https://quran.com/87/16"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "87:17",
+      "usage": "Related teaching for this lesson on the Hereafter.",
+      "url": "https://quran.com/87/17"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "A4 · The Hereafter · PDF pp. 39–48",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Where had Maryam’s aunt been?",
+    "options": [
+      "In a classroom",
+      "In a library",
+      "In the garden",
+      "At a station"
+    ],
+    "answer": "In the garden",
+    "explanation": "She came inside from gardening.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_sip",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What did she do when she remembered?",
+    "options": [
+      "Start lunch",
+      "Finish the whole glass",
+      "Fill another cup",
+      "Put the glass down"
+    ],
+    "answer": "Put the glass down",
+    "explanation": "She stopped drinking immediately.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_sip",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail makes the cited report apply to her?",
+    "options": [
+      "The garden was nearby",
+      "She used a glass",
+      "The water was cold",
+      "She had forgotten her fast"
+    ],
+    "answer": "She had forgotten her fast",
+    "explanation": "The teaching concerns eating or drinking forgetfully.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_sip",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What advice matches the report in this situation?",
+    "options": [
+      "Wait until next month to decide",
+      "Keep drinking until the glass is empty",
+      "Continue the fast once she remembers",
+      "End the fast for the whole day"
+    ],
+    "answer": "Continue the fast once she remembers",
+    "explanation": "The instruction is to complete the fast after the forgetful sip.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_sip",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

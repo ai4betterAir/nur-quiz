@@ -1,0 +1,79 @@
+{
+  "id": "faith5_box",
+  "title": "The Little Collar Box",
+  "subtitle": "Difficulty and loss",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith5_box",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · D7 · Difficulty and loss · PDF pp. 219–221. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "When the family’s elderly cat dies, Amina keeps its collar in a small box. She wants to comfort her brother. She is afraid that if she cries, he will think she has no patience.",
+  "sections": [
+    {
+      "heading": "Sitting together",
+      "certainty": "editorial",
+      "label": "D7 · Difficulty and loss · PDF pp. 219–221",
+      "paragraphs": [
+        "Mum sits beside them. She explains the words Muslims say when loss strikes. We belong to Allah and to Him we return. Amina whispers the words, lets her tears fall and offers her brother a seat."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A memory to keep",
+      "certainty": "editorial",
+      "label": "D7 · Difficulty and loss · PDF pp. 219–221",
+      "paragraphs": [
+        "They remember how the cat used to sleep on clean washing. Their mother explains that turning to Allah in sadness leaves room to miss someone. Amina asks Allah for help and listens as her brother talks."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could you offer a sad friend without asking them to explain their feelings?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Remembering Allah in a loss can go together with tears and caring for one another."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:156",
+      "usage": "Related teaching for this lesson on difficulty and loss.",
+      "url": "https://quran.com/2/156"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:157",
+      "usage": "Related teaching for this lesson on difficulty and loss.",
+      "url": "https://quran.com/2/157"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "D7 · Difficulty and loss · PDF pp. 219–221",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

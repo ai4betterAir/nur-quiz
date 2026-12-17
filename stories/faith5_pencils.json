@@ -1,0 +1,69 @@
+{
+  "id": "faith5_pencils",
+  "title": "The Tin of Good Pencils",
+  "subtitle": "Generosity",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith5_pencils",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · B6 · Generosity · PDF pp. 89–98. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "The art club is collecting supplies for a new class. Yusuf brings a tin of pencil stubs. At home he has a spare set that makes the deep blue he loves for drawing the sea.",
+  "sections": [
+    {
+      "heading": "A test on scrap paper",
+      "certainty": "editorial",
+      "label": "B6 · Generosity · PDF pp. 89–98",
+      "paragraphs": [
+        "He tries the stubs. Two scratch the paper and one crumbles. He saves the usable short ones for his own sketches and packs the spare set for the class."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A sea of blue",
+      "certainty": "editorial",
+      "label": "B6 · Generosity · PDF pp. 89–98",
+      "paragraphs": [
+        "At the next club meeting, a wide blue ocean fills the class mural. Yusuf grins. The Qur’an encourages giving from things we love. He had thought about what another artist would enjoy using."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you check whether a gift will be useful to its receiver?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Generosity includes choosing something valued and useful to give."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:92",
+      "usage": "Related teaching for this lesson on generosity.",
+      "url": "https://quran.com/3/92"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "B6 · Generosity · PDF pp. 89–98",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}

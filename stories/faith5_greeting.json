@@ -1,0 +1,69 @@
+{
+  "id": "faith5_greeting",
+  "title": "A Greeting That Could Wait",
+  "subtitle": "Actions that interrupt prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith5_greeting",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 5 · C4 · Actions that interrupt prayer · PDF pp. 135–138. This fictional example illustrates the lesson. Independent scholarly review is pending.",
+  "summary": "Hamza walks into the room and greets his older brother. His brother keeps praying. Hamza wonders if their little argument over a football is still bothering him.",
+  "sections": [
+    {
+      "heading": "After the prayer",
+      "certainty": "editorial",
+      "label": "C4 · Actions that interrupt prayer · PDF pp. 135–138",
+      "paragraphs": [
+        "As soon as he finishes, his brother greets him warmly. He explains that ordinary conversation, including a spoken reply to a greeting, would break the prayer in the method they are learning."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What silence meant",
+      "certainty": "editorial",
+      "label": "C4 · Actions that interrupt prayer · PDF pp. 135–138",
+      "paragraphs": [
+        "They read a report describing how the Prophet ﷺ did not answer a greeting aloud while praying and explained afterwards. Hamza realises the silence had nothing to do with the football."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could you do if you have a non-urgent question for someone praying?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Wait until the prayer is over for ordinary conversation."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1199",
+      "usage": "Related teaching for this lesson on actions that interrupt prayer.",
+      "url": "https://sunnah.com/bukhari:1199"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 5",
+      "file": "Islamic_books2/77570885-My-Faith-Islam-Grade-5-Textbook.pdf",
+      "locator": "C4 · Actions that interrupt prayer · PDF pp. 135–138",
+      "usage": "Feizel Chothia, Grade 5. Lesson theme and background for this original example."
+    }
+  ]
+}
