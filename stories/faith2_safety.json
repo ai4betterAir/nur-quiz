@@ -1,0 +1,69 @@
+{
+  "id": "faith2_safety",
+  "title": "Three Ways to Safety",
+  "subtitle": "Did everyone have to reach one house?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith2_safety",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · F4 · The victory in Makkah · PDF pp. 338–351. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Zaki’s class reads about the Prophet’s return to Makkah. The teacher shares a report from Abū Hurayrah about an announcement of safety. Zaki starts drawing arrows from every street to one house.",
+  "sections": [
+    {
+      "heading": "Listening to the whole announcement",
+      "certainty": "editorial",
+      "label": "Story and teaching · F4 · The victory in Makkah · PDF pp. 338–351",
+      "paragraphs": [
+        "One assurance concerned people who entered the house of Abū Sufyān. Zaki is about to finish the map when he hears two more. The announcement also offered safety to those who laid down their weapons and those who shut their doors."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Changing the map",
+      "certainty": "editorial",
+      "label": "Story and teaching · F4 · The victory in Makkah · PDF pp. 338–351",
+      "paragraphs": [
+        "Zaki adds a closed door and a drawing of weapons put aside. He rubs out the word “everyone” beside the first arrow. A family could stay behind its own closed door. Now his map shows all three choices."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Retell the announcement with three fingers. Use one finger for each assurance."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Hearing the whole announcement matters because the first assurance was only one of three."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "1780c",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:1780c"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "F4 · The victory in Makkah · PDF pp. 338–351",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "faith2_line",
+  "title": "A Line Behind the Curtain",
+  "subtitle": "Who saw the last piece go up?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith2_line",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · A2 · Allah, the All-Seeing · PDF pp. 22–35. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "The class has made a paper train for the school hall. Behind a curtain, Hani spots a loose end. The last carriage has fallen off the line.",
+  "sections": [
+    {
+      "heading": "A quiet repair",
+      "certainty": "editorial",
+      "label": "Story and teaching · A2 · Allah, the All-Seeing · PDF pp. 22–35",
+      "paragraphs": [
+        "He fixes the carriage with tape. By the time the curtain opens he is back in his seat. At the end, the teacher thanks the children who painted the engine. Nobody mentions the repair."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two things can be true",
+      "certainty": "editorial",
+      "label": "Story and teaching · A2 · Allah, the All-Seeing · PDF pp. 22–35",
+      "paragraphs": [
+        "Hani wishes someone had noticed. His sister reminds him of Qur’an 96:14, which asks whether a person knows that Allah sees. They also read in 2:110 that people will find the good they send ahead with Allah. Hani still thanks the classmate who lent him the tape."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Think of a small job people often miss. How could you thank someone who does it?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A good deed matters even when other people miss it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "96:14",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/96/14"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:110",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/2/110"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "A2 · Allah, the All-Seeing · PDF pp. 22–35",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

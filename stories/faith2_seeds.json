@@ -1,0 +1,89 @@
+{
+  "id": "faith2_seeds",
+  "title": "Two Labels for One Tray",
+  "subtitle": "Why do two lists of beliefs look different?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith2_seeds",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · A3 · The articles of faith · PDF pp. 36–57. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "In the classroom, a tray of dry soil looks empty. After several days of watering, tiny green shoots appear. Nadia’s teacher puts two labels beside the tray, “The Last Day” and “Life after death”.",
+  "sections": [
+    {
+      "heading": "What the shoots illustrate",
+      "certainty": "editorial",
+      "label": "Story and teaching · A3 · The articles of faith · PDF pp. 36–57",
+      "paragraphs": [
+        "The class reads Qur’an 22:5 about rain falling on lifeless earth and plants growing. Verse 7 speaks of Allah raising those in the graves. A shoot helps Nadia picture life appearing where she could see none."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "How the headings work",
+      "certainty": "editorial",
+      "label": "Story and teaching · A3 · The articles of faith · PDF pp. 36–57",
+      "paragraphs": [
+        "The Grade 2 book gives life after death a separate heading. In the hadith of Jibrīl the Prophet ﷺ names the Last Day among the beliefs. The teacher shows how resurrection belongs with belief in that Day. Nadia clips the two labels together."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw a dry patch of soil and the same patch after rain. Explain the idea the pictures help you remember."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A book can give resurrection its own heading while teaching it as part of belief in the Last Day."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "22:5",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/22/5"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "22:7",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/22/7"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "8a",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:8a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "A3 · The articles of faith · PDF pp. 36–57",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

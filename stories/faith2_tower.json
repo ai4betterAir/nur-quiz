@@ -1,0 +1,69 @@
+{
+  "id": "faith2_tower",
+  "title": "The Clock Without a Voice",
+  "subtitle": "If the clock is right, why do we need a caller?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith2_tower",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · C2 · Adhān · PDF pp. 126–149. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Yahya can read the prayer timetable by the door. His little brother is outside in the courtyard and cannot see it. When the adhān begins, both boys hear it.",
+  "sections": [
+    {
+      "heading": "An earlier question",
+      "certainty": "editorial",
+      "label": "Story and teaching · C2 · Adhān · PDF pp. 126–149",
+      "paragraphs": [
+        "In Madinah, before the call was introduced, people had to work out when to gather for prayer. They discussed a bell and a horn. In Ibn ʿUmar’s report, ʿUmar suggested that a person call out. The Prophet ﷺ asked Bilāl to make the call."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "What travels across the courtyard",
+      "certainty": "editorial",
+      "label": "Story and teaching · C2 · Adhān · PDF pp. 126–149",
+      "paragraphs": [
+        "Yahya draws a clock beside a tower. A clock helps him check the time. The voice reaches beyond the room and invites people to pray together. The call also praises Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Explain what a visitor can learn from a timetable and what the visitor can hear in the adhān."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The adhān is a spoken invitation to prayer that also praises Allah."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "604",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:604"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "C2 · Adhān · PDF pp. 126–149",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

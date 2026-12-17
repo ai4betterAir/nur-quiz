@@ -186,6 +186,11 @@ const collections = [
     first: "faith1_need", parts: 7, bookends: false
   },
   {
+    id: "faith2", title: "My Faith Islam · Grade 2", page: "faith2.html",
+    source: "71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+    first: "faith2_envelope", parts: 7, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

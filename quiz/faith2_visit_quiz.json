@@ -1,0 +1,75 @@
+[
+  {
+    "question": "Which story did Ali ask to hear?",
+    "options": [
+      "A book of jokes",
+      "The kite story",
+      "A long adventure",
+      "A story about a boat"
+    ],
+    "answer": "The kite story",
+    "explanation": "Usman let Ali choose what he wanted to hear.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_visit",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What clue made Usman put the other books away?",
+    "options": [
+      "Ali asked for another chapter",
+      "Ali was closing his eyes",
+      "The bag was too small",
+      "The kite story had no pictures"
+    ],
+    "answer": "Ali was closing his eyes",
+    "explanation": "Ali seemed tired, so Usman paused and gave him space.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_visit",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Usman has two more books to read when Ali looks tired. Which offer best fits the visit?",
+    "options": [
+      "“Shall I save the rest for another day?”",
+      "“Shall I read twice as fast?”",
+      "“Can you read the long story to me instead?”",
+      "“Can we invite more friends now?”"
+    ],
+    "answer": "“Shall I save the rest for another day?”",
+    "explanation": "A brief visit and a gentle offer to stop let Ali rest without making him feel obliged to listen.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_visit",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Who is speaking in the prayer about what “I feel and fear” in Muslim 2202?",
+    "options": [
+      "A classmate planning a visit",
+      "Someone arranging the chairs",
+      "The person who feels the pain",
+      "A visitor describing a book"
+    ],
+    "answer": "The person who feels the pain",
+    "explanation": "The wording helps identify a person seeking Allah’s protection about their own pain.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_visit",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  }
+]

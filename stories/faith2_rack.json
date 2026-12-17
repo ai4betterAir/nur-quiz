@@ -1,0 +1,79 @@
+{
+  "id": "faith2_rack",
+  "title": "An Arrow on the Shoe Rack",
+  "subtitle": "Why are there three stops on a very short walk?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith2_rack",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · D4 · The call and the mosque · PDF pp. 201–205. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "The mosque is near Mariam’s house. She draws a map with three stops for her little brother. The first is at their own gate, where they hear the adhān as they put away a ball.",
+  "sections": [
+    {
+      "heading": "From the call to the door",
+      "certainty": "editorial",
+      "label": "Story and teaching · D4 · The call and the mosque · PDF pp. 201–205",
+      "paragraphs": [
+        "After the call they make the supplication that asks Allah to grant the Prophet ﷺ the honoured position He promised. At the mosque entrance they ask Allah to open the doors of His mercy. Mariam puts their shoes neatly on the rack."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Turning the arrow around",
+      "certainty": "editorial",
+      "label": "Story and teaching · D4 · The call and the mosque · PDF pp. 201–205",
+      "paragraphs": [
+        "On the way out, they ask Allah for His bounty. Mariam draws a second arrow beside the same doorway. Her brother sees why the map has three stops even though there are only two places."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw a route for the end of the call, the entrance and the exit. Show which two moments share a place."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The end of the call and the two directions through a doorway each have a reminder."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "614",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:614"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "713a",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:713a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "D4 · The call and the mosque · PDF pp. 201–205",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

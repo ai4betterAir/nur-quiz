@@ -1,0 +1,99 @@
+{
+  "id": "faith2_knock",
+  "title": "A Name at the Door",
+  "subtitle": "Does “It’s me” tell Auntie enough?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith2_knock",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · D1 · Entering and leaving home · PDF pp. 194–196. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "As Zain leaves home with Dad he remembers the prayer about putting his trust in Allah. At Auntie’s house the front door stands slightly open. Zain stays to one side, gives salām and asks to come in.",
+  "sections": [
+    {
+      "heading": "A voice from inside",
+      "certainty": "editorial",
+      "label": "Story and teaching · D1 · Entering and leaving home · PDF pp. 194–196",
+      "paragraphs": [
+        "“Who is it?” Auntie calls. “It’s me!” Zain answers. Silence. He remembers the report about Jābir giving a similar reply. “It’s Zain and Dad,” he adds. Now Auntie knows who is there."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Another day",
+      "certainty": "editorial",
+      "label": "Story and teaching · D1 · Entering and leaving home · PDF pp. 194–196",
+      "paragraphs": [
+        "The next time they visit, they ask permission three times with pauses. Nobody answers. They head home. An open door lets in air, Dad points out. It cannot give permission."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Practise answering “Who is it?” with enough detail for a family member to recognise you."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A visitor identifies themselves and waits for permission to enter."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "24:27",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/24/27"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "24:28",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/24/28"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6250",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6250"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6245",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6245"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "D1 · Entering and leaving home · PDF pp. 194–196",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

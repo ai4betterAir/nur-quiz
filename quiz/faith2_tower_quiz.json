@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Why did Yahya’s brother miss the timetable?",
+    "options": [
+      "The timetable was blank",
+      "The clock covered it",
+      "He was outside in the courtyard",
+      "He had taken it home"
+    ],
+    "answer": "He was outside in the courtyard",
+    "explanation": "The timetable was by the door, out of his view.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_tower",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which two objects came up in the discussion in Madinah?",
+    "options": [
+      "A drum and a flag",
+      "A bell and a horn",
+      "A clock and a map",
+      "A lamp and a whistle"
+    ],
+    "answer": "A bell and a horn",
+    "explanation": "Both a bell and a horn were suggested before the spoken call.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_tower",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Whose suggestion led to the instruction given to Bilāl in this report?",
+    "options": [
+      "The younger brother’s",
+      "Yahya’s",
+      "ʿUmar’s",
+      "The timetable maker’s"
+    ],
+    "answer": "ʿUmar’s",
+    "explanation": "Ibn ʿUmar relates that ʿUmar proposed a person calling the people to prayer.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_tower",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What can the boys hear in the adhān that a printed time alone cannot express?",
+    "options": [
+      "The name of the clock maker",
+      "A map of the mosque",
+      "The number of people outside",
+      "Praise of Allah and an invitation to pray"
+    ],
+    "answer": "Praise of Allah and an invitation to pray",
+    "explanation": "A time tells them when. The words of the call also carry praise and an invitation.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_tower",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "id": "faith2_ring",
+  "title": "The Ring and the Gate",
+  "subtitle": "Why are a ring and a gate on the same page?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith2_ring",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · F2 · The Night Journey and ascent · PDF pp. 302–317. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "In her notebook Maryam draws a small ring and a tall gate. She uses them to keep two parts of the Prophet’s Night Journey and ascent in order.",
+  "sections": [
+    {
+      "heading": "A stop in Jerusalem",
+      "certainty": "editorial",
+      "label": "Story and teaching · F2 · The Night Journey and ascent · PDF pp. 302–317",
+      "paragraphs": [
+        "Qur’an 17:1 describes the night journey from the Sacred Mosque to the Farthest Mosque. In the report narrated by Anas, the Prophet ﷺ secured his mount, al-Burāq, to a ring used by the prophets in Jerusalem. He then entered the mosque and prayed two units."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "At the first heaven",
+      "certainty": "editorial",
+      "label": "Story and teaching · F2 · The Night Journey and ascent · PDF pp. 302–317",
+      "paragraphs": [
+        "Later Jibrīl asked for the gate to be opened. He was asked who he was, who was with him and whether Muḥammad ﷺ had been sent for. When the gate opened, Ādam welcomed the Prophet and prayed for his good. Maryam adds a small speech bubble beside the gate."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Point to the ring and then the gate. Retell one event linked to each."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The ring marks a stop in Jerusalem. The gate marks the next part of the account, the ascent."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:1",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/17/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "162a",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:162a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "F2 · The Night Journey and ascent · PDF pp. 302–317",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

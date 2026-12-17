@@ -1,0 +1,76 @@
+[
+  {
+    "question": "What did Maha ask to do at assembly?",
+    "options": [
+      "Ring the bell",
+      "Move the chairs",
+      "Read to the school",
+      "Hand out prizes"
+    ],
+    "answer": "Read to the school",
+    "explanation": "Her note asked for a turn to read aloud.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_envelope",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which feeling was missing from the written note?",
+    "options": [
+      "Nervousness",
+      "Jealousy",
+      "Anger",
+      "Boredom"
+    ],
+    "answer": "Nervousness",
+    "explanation": "Maha left out the part about her shaking knees.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_envelope",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why did her brother get only part of the picture?",
+    "options": [
+      "The teacher had erased the last sentence",
+      "He read another pupil’s letter",
+      "He had the words she wrote but could not see all her feelings",
+      "Maha had decided to stay home"
+    ],
+    "answer": "He had the words she wrote but could not see all her feelings",
+    "explanation": "Maha was excited and nervous at the same time. Her brother understood only one feeling.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_envelope",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What would change if Maha whispered her worry instead of saying it aloud?",
+    "options": [
+      "Allah would learn it only after the teacher heard",
+      "Her brother would know every feeling at once",
+      "Fewer people might hear it, but Allah would still know it",
+      "The worry would have to be written down first"
+    ],
+    "answer": "Fewer people might hear it, but Allah would still know it",
+    "explanation": "Qur’an 67:13 includes both quiet and open speech. Allah knows what is in the heart.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_envelope",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

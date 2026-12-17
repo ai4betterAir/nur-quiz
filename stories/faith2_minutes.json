@@ -1,0 +1,69 @@
+{
+  "id": "faith2_minutes",
+  "title": "Fifteen Minutes of Daylight",
+  "subtitle": "Is a quarter of an hour enough to learn something?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith2_minutes",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · B1 · Respect for myself · PDF pp. 60–71. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Every afternoon Sami waits fifteen minutes for his sister. He wants to learn to sketch buildings, but he thinks he needs a whole free day.",
+  "sections": [
+    {
+      "heading": "Two gifts",
+      "certainty": "editorial",
+      "label": "Story and teaching · B1 · Respect for myself · PDF pp. 60–71",
+      "paragraphs": [
+        "Grandpa tells him about a hadith on two blessings people often lose the benefit of, health and free time. The book also asks children to take care of their bodies and develop their talents. Sami slips a small notebook into his bag."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "One detail each day",
+      "certainty": "editorial",
+      "label": "Story and teaching · B1 · Respect for myself · PDF pp. 60–71",
+      "paragraphs": [
+        "On Monday he draws a window. On Tuesday he tries the arch above it. On Wednesday he is tired and rests. By Friday he has a whole front door on the page. He writes the date so he can compare it with his next sketch."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose a skill. What is one small part you could practise in a short wait?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We can care for our health and use small amounts of free time to develop a skill."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6412",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:6412"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "B1 · Respect for myself · PDF pp. 60–71",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

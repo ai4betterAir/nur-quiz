@@ -1,0 +1,79 @@
+{
+  "id": "faith2_drop",
+  "title": "The Patch That Stayed Dry",
+  "subtitle": "Can water reach the top and still miss a patch?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith2_drop",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · C1 · Ghusl · PDF pp. 107–125. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "For a lesson on ghusl, Ms Noor holds up a sheet of blue paper cut into a large leaf. She brushes it with water. A pale patch stays dry in one fold.",
+  "sections": [
+    {
+      "heading": "What the model shows",
+      "certainty": "editorial",
+      "label": "Story and teaching · C1 · Ghusl · PDF pp. 107–125",
+      "paragraphs": [
+        "Ghusl is a full ritual wash. The wet leaf helps the class think about water reaching the whole surface. The children talk about the paper. Nobody is asked to show or describe a private routine."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A step within a wash",
+      "certainty": "editorial",
+      "label": "Story and teaching · C1 · Ghusl · PDF pp. 107–125",
+      "paragraphs": [
+        "In a report from ʿĀʾishah, the Prophet ﷺ washed his hands, performed wuḍūʾ as for prayer and went on to wash thoroughly, including the roots of his hair. Sana draws a small box marked wuḍūʾ inside a bigger one for the full wash."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Fold a scrap of paper. Predict where a brush might miss the surface, then unfold it to check."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Wuḍūʾ can be a step in the full wash described in the report."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:6",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/5/6"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "248",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:248"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "C1 · Ghusl · PDF pp. 107–125",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

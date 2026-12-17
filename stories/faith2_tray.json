@@ -1,0 +1,79 @@
+{
+  "id": "faith2_tray",
+  "title": "The Tray in the Middle",
+  "subtitle": "How can everyone reach the dates at sunset?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith2_tray",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · D5 · Fasting · PDF pp. 206–208. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Salma’s aunt is fasting in Ramadan. She tells Salma that she had made up her mind to fast before the day began. Now she is getting ready for ifṭār, the meal that breaks the fast.",
+  "sections": [
+    {
+      "heading": "Two ways to help",
+      "certainty": "editorial",
+      "label": "Story and teaching · D5 · Fasting · PDF pp. 206–208",
+      "paragraphs": [
+        "At the table, two cousins start arguing about the last good seat. Auntie keeps her voice gentle. She remembers that a person fasting should avoid quarrelling. Salma notices that the tray of dates is out of reach at one end."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "No need to wait",
+      "certainty": "editorial",
+      "label": "Story and teaching · D5 · Fasting · PDF pp. 206–208",
+      "paragraphs": [
+        "They divide the dates between two plates and fill the water cups. At sunset the people fasting can break their fast promptly. Auntie thanks Allah for His provision and asks Him to accept her fast. Salma offers the nearer plate to a guest."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Plan a table where a guest at either end can reach the food without having to ask."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A shared ifṭār can be both prompt and considerate."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1904",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:1904"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1957",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:1957"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "D5 · Fasting · PDF pp. 206–208",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

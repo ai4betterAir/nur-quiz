@@ -1,0 +1,79 @@
+{
+  "id": "faith2_visit",
+  "title": "The Shortest Story in the Bag",
+  "subtitle": "Why take three stories and read only one?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith2_visit",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · D3 · Visiting the sick and responding to pain · PDF pp. 199–200. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Usman and his mother have arranged a short visit to his cousin Ali, who has been unwell. Usman brings a book of jokes, a long adventure and a tiny story about a kite.",
+  "sections": [
+    {
+      "heading": "Letting Ali choose",
+      "certainty": "editorial",
+      "label": "Story and teaching · D3 · Visiting the sick and responding to pain · PDF pp. 199–200",
+      "paragraphs": [
+        "Ali asks for the kite story. By the last page he is closing his eyes. Usman puts the other books away, speaks softly and asks Allah to grant Ali healing. His mother asks if they should let him rest. Ali nods."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Whose words are these?",
+      "certainty": "editorial",
+      "label": "Story and teaching · D3 · Visiting the sick and responding to pain · PDF pp. 199–200",
+      "paragraphs": [
+        "At home they compare two prayers. One asks Allah to heal someone who is unwell. In another report a person in pain is taught to seek Allah’s protection from the harm of what they feel and fear. Usman notices who is speaking in each case."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Write one kind sentence for a get-well card that does not ask the reader for a reply."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A thoughtful visitor notices when the other person needs quiet or rest."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5743",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:5743"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2202",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/muslim:2202"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "D3 · Visiting the sick and responding to pain · PDF pp. 199–200",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

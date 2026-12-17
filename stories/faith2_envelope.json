@@ -1,0 +1,79 @@
+{
+  "id": "faith2_envelope",
+  "title": "The Unopened Envelope",
+  "subtitle": "Can a sealed letter hide a feeling?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith2_envelope",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · A1 · Allah, the All-Knowing · PDF pp. 12–21. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Maha puts a note in an envelope for her teacher. It says she would like to read at assembly. She almost adds that her knees shake when she stands in front of the class.",
+  "sections": [
+    {
+      "heading": "Something left out",
+      "certainty": "editorial",
+      "label": "Story and teaching · A1 · Allah, the All-Knowing · PDF pp. 12–21",
+      "paragraphs": [
+        "At home, her brother reads the copy she kept. He thinks she is excited. He is right, but he has missed the nervous part. Maha never wrote that down."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Before the letter opens",
+      "certainty": "editorial",
+      "label": "Story and teaching · A1 · Allah, the All-Knowing · PDF pp. 12–21",
+      "paragraphs": [
+        "They read Qur’an 67:13–14. Whether people speak quietly or aloud, Allah knows what is in their hearts. Maha asks Allah for help. Next morning she tells her teacher about her knees too. They agree to practise in the empty hall."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make up a character who has two feelings at once. What might a friend notice and what might the friend miss?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Allah knows the feelings we share and the ones we keep inside."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "67:13",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/67/13"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "67:14",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/67/14"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "A1 · Allah, the All-Knowing · PDF pp. 12–21",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

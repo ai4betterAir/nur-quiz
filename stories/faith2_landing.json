@@ -1,0 +1,79 @@
+{
+  "id": "faith2_landing",
+  "title": "A Prayer Before Land Appears",
+  "subtitle": "Why ask about land while still aboard?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith2_landing",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · E1 · Nūḥ · PDF pp. 214–241. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Husna floats a paper boat in a basin. She is retelling the story of Nūḥ. Her little brother points to a folded towel on the far side. “Is that where the boat lands?”",
+  "sections": [
+    {
+      "heading": "Already safe aboard",
+      "certainty": "editorial",
+      "label": "Story and teaching · E1 · Nūḥ · PDF pp. 214–241",
+      "paragraphs": [
+        "Husna reads Qur’an 23:28. Once Nūḥ and those with him have settled aboard the Ark, he is told to praise Allah for rescuing them from those who did wrong. She writes “Thank You” on a card near the boat."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Looking ahead",
+      "certainty": "editorial",
+      "label": "Story and teaching · E1 · Nūḥ · PDF pp. 214–241",
+      "paragraphs": [
+        "The next verse teaches a prayer for a blessed landing. Husna places another card near the towel. Her brother notices that the first card thanks Allah for help already given. The other asks Allah for what comes next."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Tell a two-part story about a journey. Give thanks for one part and ask Allah for help with the next."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We can be grateful for help already received while asking Allah for help still needed."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "23:28",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/23/28"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "23:29",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/23/29"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "E1 · Nūḥ · PDF pp. 214–241",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

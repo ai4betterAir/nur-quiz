@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Which part of the paper train needed tape?",
+    "options": [
+      "The engine",
+      "The chimney",
+      "The first wheel",
+      "The last carriage"
+    ],
+    "answer": "The last carriage",
+    "explanation": "The carriage at the end had come loose.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_line",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the audience miss Hani’s repair?",
+    "options": [
+      "The train was outdoors",
+      "He fixed it after the show",
+      "The curtain was closed",
+      "The audience had left"
+    ],
+    "answer": "The curtain was closed",
+    "explanation": "Hani finished the job before the curtain opened.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_line",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which thought fits both verses Hani and his sister read?",
+    "options": [
+      "A public thank-you is the only reward",
+      "Allah saw the repair and the good deed still counts",
+      "A deed matters only if a teacher sees it",
+      "The work on the engine was the only useful job"
+    ],
+    "answer": "Allah saw the repair and the good deed still counts",
+    "explanation": "One verse recalls that Allah sees. The other speaks about finding the good we have done with Him.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_line",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does Hani do for someone whose help was easy to miss?",
+    "options": [
+      "He thanks the person who lent the tape",
+      "He asks for a bigger curtain",
+      "He hides the repaired carriage",
+      "He takes credit for painting the engine"
+    ],
+    "answer": "He thanks the person who lent the tape",
+    "explanation": "Remembering how it felt to go unnoticed helps Hani recognise another person’s contribution.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_line",
+    "sourceIds": [
+      "book"
+    ]
+  }
+]

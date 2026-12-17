@@ -1,0 +1,89 @@
+{
+  "id": "faith2_valley",
+  "title": "A Family Prayer That Travels",
+  "subtitle": "How far can a prayer reach?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith2_valley",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · E2 · Ibrāhīm and Ismāʿīl · PDF pp. 242–283. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Hamid draws a narrow valley by the Sacred House. His book tells how Ibrāhīm left members of his family there, including the young Ismāʿīl. There is barely room on the paper for two names.",
+  "sections": [
+    {
+      "heading": "Beyond the valley",
+      "certainty": "editorial",
+      "label": "Story and teaching · E2 · Ibrāhīm and Ismāʿīl · PDF pp. 242–283",
+      "paragraphs": [
+        "In Qur’an 14:37, Ibrāhīm speaks about settling some of his family in a valley without crops near the Sacred House so they may establish prayer. In 14:40 he asks Allah to help him and his descendants keep up prayer. Hamid adds a branch for future generations."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Room at the edges",
+      "certainty": "editorial",
+      "label": "Story and teaching · E2 · Ibrāhīm and Ismāʿīl · PDF pp. 242–283",
+      "paragraphs": [
+        "In verse 41, Ibrāhīm asks for forgiveness for himself, his parents and the believers on the Day of Reckoning. Hamid turns the page sideways. His drawing now reaches back to parents and out to people beyond a single family."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Draw three circles for yourself, your family and a wider community. Think of a good wish for each."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ibrāhīm’s prayers include his own needs, the next generations and the wider community of believers."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "14:37",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/14/37"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "14:40",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/14/40"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "14:41",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/14/41"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "E2 · Ibrāhīm and Ismāʿīl · PDF pp. 242–283",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

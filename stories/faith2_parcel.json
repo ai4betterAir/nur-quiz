@@ -1,0 +1,89 @@
+{
+  "id": "faith2_parcel",
+  "title": "Two Eid Parcels",
+  "subtitle": "Why are there two different notes on the fridge?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith2_parcel",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · C4 · The two Eids · PDF pp. 168–185. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Rafi sees an old reminder under a magnet. It says “before the Eid prayer”. The new note says “share after the prayer”. Has someone made a mistake?",
+  "sections": [
+    {
+      "heading": "The first note",
+      "certainty": "editorial",
+      "label": "Story and teaching · C4 · The two Eids · PDF pp. 168–185",
+      "paragraphs": [
+        "Dad explains that the old note was for Eid al-Fiṭr at the end of Ramadan. The family arranged zakāt al-fiṭr for people in need before leaving for the Eid prayer. A report from Ibn ʿUmar explains that timing."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "The second note",
+      "certainty": "editorial",
+      "label": "Story and teaching · C4 · The two Eids · PDF pp. 168–185",
+      "paragraphs": [
+        "Now it is Eid al-Aḍḥā. The new note is about sharing meat after the sacrifice. The book mentions relatives, neighbours and people in need. Qur’an 22:37 draws attention to the devotion behind the act. Rafi writes the name of each Eid above its note."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make two reminders, one for each Eid. Include who could benefit from the giving."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Different forms of giving can express gratitude and care for others."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1503",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:1503"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "22:36",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/22/36"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "22:37",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/22/37"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "C4 · The two Eids · PDF pp. 168–185",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

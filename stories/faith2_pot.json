@@ -1,0 +1,69 @@
+{
+  "id": "faith2_pot",
+  "title": "Why Was the Pot Still on the Fire?",
+  "subtitle": "Why did the children keep waiting for supper?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith2_pot",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · G1 · ʿUmar · PDF pp. 354–369. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "On the board, Sara draws a pot above a fire. Her class is reading a story from the Grade 2 book about ʿUmar, the second caliph. He hears children crying at night and wonders why their meal is taking so long.",
+  "sections": [
+    {
+      "heading": "What was in the pot?",
+      "certainty": "editorial",
+      "label": "Story and teaching · G1 · ʿUmar · PDF pp. 354–369",
+      "paragraphs": [
+        "In the book’s account, their mother tells him there is only water. She has no food to cook. The people at the public treasury have not heard of the family’s need. She thinks a leader should find out who needs help."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A second picture",
+      "certainty": "editorial",
+      "label": "Story and teaching · G1 · ʿUmar · PDF pp. 354–369",
+      "paragraphs": [
+        "ʿUmar brings supplies and prepares food for the children. Sara adds dates, butter and flour to her second picture. The class reads Qur’an 4:58 about trust and justice. They discuss how a leader can notice a family that has never come to ask for help."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Imagine a class has spare lunch packs. How could a teacher offer them without embarrassing anyone?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The story invites us to notice needs that may be hidden even when everything looks normal."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:58",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/4/58"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "G1 · ʿUmar · PDF pp. 354–369",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

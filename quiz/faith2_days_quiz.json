@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Which English day goes on the back of al-Khamīs?",
+    "options": [
+      "Saturday",
+      "Thursday",
+      "Sunday",
+      "Tuesday"
+    ],
+    "answer": "Thursday",
+    "explanation": "Al-Khamīs fits between Wednesday and Friday.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_days",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which Arabic tile finishes Amal’s row after al-Jumuʿah?",
+    "options": [
+      "Al-Aḥad",
+      "As-Sabt",
+      "Al-Ithnayn",
+      "Al-Arbiʿāʾ"
+    ],
+    "answer": "As-Sabt",
+    "explanation": "As-Sabt means Saturday, the day after Friday.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_days",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What belongs between al-Ithnayn and al-Arbiʿāʾ on the tiles?",
+    "options": [
+      "Al-Jumuʿah",
+      "Al-Khamīs",
+      "Ath-Thulāthāʾ",
+      "As-Sabt"
+    ],
+    "answer": "Ath-Thulāthāʾ",
+    "explanation": "Tuesday, ath-Thulāthāʾ, falls between Monday and Wednesday.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_days",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why is a market stall a useful reminder on the Friday tile?",
+    "options": [
+      "The verses give every stall a price list",
+      "The verses describe leaving trade for prayer and going out again afterwards",
+      "Friday is the only day mentioned on the tiles",
+      "The market must stay closed for the rest of the week"
+    ],
+    "answer": "The verses describe leaving trade for prayer and going out again afterwards",
+    "explanation": "The two verses show how work can pause for prayer and resume with remembrance of Allah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_days",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

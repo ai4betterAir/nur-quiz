@@ -1,0 +1,78 @@
+[
+  {
+    "question": "Where does Zain stand while waiting?",
+    "options": [
+      "Beside the doorway",
+      "At the kitchen table",
+      "Behind the sofa",
+      "Inside the hall"
+    ],
+    "answer": "Beside the doorway",
+    "explanation": "Standing to one side helps him avoid looking into the home.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_knock",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What does Zain add when “It’s me” leaves Auntie waiting?",
+    "options": [
+      "The time on his watch",
+      "His name and who is with him",
+      "The colour of the door",
+      "The number of steps outside"
+    ],
+    "answer": "His name and who is with him",
+    "explanation": "Naming himself and Dad tells Auntie who is asking.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_knock",
+    "sourceIds": [
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Why do Zain and Dad go home on the second visit?",
+    "options": [
+      "They forgot to bring a present",
+      "An open door always means visitors must leave",
+      "Auntie had already invited them inside",
+      "They asked three times without receiving permission"
+    ],
+    "answer": "They asked three times without receiving permission",
+    "explanation": "The report about seeking permission three times teaches the visitor to return if permission is not given.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_knock",
+    "sourceIds": [
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Why should Zain still wait after giving his name?",
+    "options": [
+      "Only the first visitor needs an invitation",
+      "Giving a name automatically opens the house to them",
+      "Giving a name identifies the visitors, but they still need permission",
+      "Family members can always enter without asking"
+    ],
+    "answer": "Giving a name identifies the visitors, but they still need permission",
+    "explanation": "The greeting and introduction let Auntie respond. She still decides whether to receive visitors.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_knock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

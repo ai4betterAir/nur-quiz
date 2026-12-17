@@ -1,0 +1,75 @@
+[
+  {
+    "question": "Which place did Farah add beyond the school fence?",
+    "options": [
+      "A classroom cupboard",
+      "The school office",
+      "A bus stop",
+      "The library desk"
+    ],
+    "answer": "A bus stop",
+    "explanation": "Her map included public spaces on the other side of the fence.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_boundary",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What brought a bird to the tree at the fair?",
+    "options": [
+      "A bright ribbon",
+      "A paper map",
+      "A ripe mulberry",
+      "An empty lunchbox"
+    ],
+    "answer": "A ripe mulberry",
+    "explanation": "Zayd saw the bird eating fruit from the tree.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_boundary",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why does the market belong on the class map?",
+    "options": [
+      "The map must show places indoors only",
+      "Every market is part of a school",
+      "The environment includes shared places people have built",
+      "Only places that sell fruit belong on it"
+    ],
+    "answer": "The environment includes shared places people have built",
+    "explanation": "The textbook includes neighbourhoods, markets and streets as well as natural places.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_boundary",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What makes the bird’s visit an example of charity in al-Bukhārī 2320?",
+    "options": [
+      "The school charged a fee for the fair",
+      "A creature ate from what someone had planted",
+      "Zayd drew a picture of the bird",
+      "The tree grew inside a fence"
+    ],
+    "answer": "A creature ate from what someone had planted",
+    "explanation": "The report includes food taken by birds and animals as well as by people.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_boundary",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

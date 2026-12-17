@@ -1,0 +1,79 @@
+{
+  "id": "faith2_friend",
+  "title": "A Reply in the Margin",
+  "subtitle": "Who is the last good wish for?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith2_friend",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · D7 · Important phrases · PDF pp. 210–211. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Rida and Amina write a short play for assembly. One character wants a friend to know that she loves her for Allah’s sake. Rida writes the first line, then leaves a wide margin.",
+  "sections": [
+    {
+      "heading": "A reply to remember",
+      "certainty": "editorial",
+      "label": "Story and teaching · D7 · Important phrases · PDF pp. 210–211",
+      "paragraphs": [
+        "They read a report in Sunan Abī Dāwūd. A man told the Prophet ﷺ that he loved another man. The Prophet asked whether he had told him and encouraged him to do so. The friend answered with a prayer that Allah would love the one who had spoken."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A different moment",
+      "certainty": "editorial",
+      "label": "Story and teaching · D7 · Important phrases · PDF pp. 210–211",
+      "paragraphs": [
+        "Amina writes the reply in the margin. On the next page is a line about Allah being enough for us and an excellent Guardian. Qur’an 3:173 describes trust in the face of a frightening warning. She saves that line for a scene about courage."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Act out the exchange. Point to the person who receives the prayer at the end."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An expression of love for Allah’s sake can be answered with a prayer for the speaker."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Sunan Abī Dāwūd",
+      "locator": "5125",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/abudawud:5125"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:173",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://quran.com/3/173"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "D7 · Important phrases · PDF pp. 210–211",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Why does Hamid turn his page sideways?",
+    "options": [
+      "He wants to cover the drawing",
+      "He has drawn the wrong valley",
+      "He needs to measure the crops",
+      "He needs room to show more people in the prayer"
+    ],
+    "answer": "He needs room to show more people in the prayer",
+    "explanation": "His picture grows as he notices more people included in the prayers.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_valley",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Who belongs on Hamid’s branch for descendants?",
+    "options": [
+      "Visitors passing through",
+      "Only brothers and sisters",
+      "Children and later generations",
+      "Only parents"
+    ],
+    "answer": "Children and later generations",
+    "explanation": "Descendants are people in the generations that follow a person.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_valley",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What request in Qur’an 14:40 links Ibrāhīm with his descendants?",
+    "options": [
+      "Help counting the crops",
+      "A larger drawing of the House",
+      "Help to keep up prayer",
+      "A new route out of the valley"
+    ],
+    "answer": "Help to keep up prayer",
+    "explanation": "Ibrāhīm asks for steadfastness in prayer for himself and his descendants.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_valley",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which group in verse 41 makes Hamid look beyond the family tree?",
+    "options": [
+      "The people in the drawing class",
+      "His parents alone",
+      "His descendants alone",
+      "The believers"
+    ],
+    "answer": "The believers",
+    "explanation": "The request for forgiveness includes believers beyond a single family.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_valley",
+    "sourceIds": [
+      "text-3",
+      "book"
+    ]
+  }
+]

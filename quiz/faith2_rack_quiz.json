@@ -1,0 +1,76 @@
+[
+  {
+    "question": "What did the children put away when they heard the call?",
+    "options": [
+      "A lunchbox",
+      "A tent",
+      "A kite",
+      "A ball"
+    ],
+    "answer": "A ball",
+    "explanation": "They paused their game at the gate.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_rack",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "How did Mariam leave the entrance ready for other people?",
+    "options": [
+      "She placed the shoes on the rack",
+      "She left the ball on the steps",
+      "She moved the rack into the path",
+      "She lined up the shoes across the door"
+    ],
+    "answer": "She placed the shoes on the rack",
+    "explanation": "Putting shoes away keeps the entrance clear.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_rack",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which part of the walk goes with asking for the promised position for the Prophet ﷺ?",
+    "options": [
+      "Just after hearing the call",
+      "While drawing the first line of the map",
+      "Before the game began",
+      "Only when picking up the shoes"
+    ],
+    "answer": "Just after hearing the call",
+    "explanation": "Al-Bukhārī 614 describes this request after listening to the adhān.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_rack",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why do two arrows share one spot on the map?",
+    "options": [
+      "The same doorway is used for entering and leaving",
+      "The mosque has two different prayer times at once",
+      "Both arrows show where they left the ball",
+      "The call must be made twice at the gate"
+    ],
+    "answer": "The same doorway is used for entering and leaving",
+    "explanation": "The supplications mark different moments at the same physical door.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_rack",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  }
+]

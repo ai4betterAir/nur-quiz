@@ -1,0 +1,76 @@
+[
+  {
+    "question": "Which label belongs in the window with the first light of dawn?",
+    "options": [
+      "ʿAṣr",
+      "ʿIshāʾ",
+      "Fajr",
+      "Maghrib"
+    ],
+    "answer": "Fajr",
+    "explanation": "Fajr is the dawn prayer.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_light",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which prayer goes in the afternoon window between Ẓuhr and Maghrib?",
+    "options": [
+      "Fajr",
+      "ʿAṣr",
+      "Ẓuhr",
+      "ʿIshāʾ"
+    ],
+    "answer": "ʿAṣr",
+    "explanation": "The afternoon prayer follows Ẓuhr and comes before sunset.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_light",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair is in the correct order from sunset into night?",
+    "options": [
+      "ʿIshāʾ then Maghrib",
+      "ʿAṣr then Ẓuhr",
+      "Maghrib then ʿIshāʾ",
+      "Fajr then Maghrib"
+    ],
+    "answer": "Maghrib then ʿIshāʾ",
+    "explanation": "Maghrib begins at sunset and ʿIshāʾ comes later in the night.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_light",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Nadia keep a local timetable beside her drawing?",
+    "options": [
+      "The windows show order but clock times can shift with the seasons",
+      "Sunset always occurs at the same hour",
+      "There are extra daily prayers in summer",
+      "The order reverses in winter"
+    ],
+    "answer": "The windows show order but clock times can shift with the seasons",
+    "explanation": "The drawing is a memory aid. A timetable gives local times for a particular day.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_light",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

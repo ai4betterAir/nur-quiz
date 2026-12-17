@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What showed that the brush had missed a spot?",
+    "options": [
+      "A dry patch in a fold",
+      "A hole in the desk",
+      "A broken pencil",
+      "A new leaf"
+    ],
+    "answer": "A dry patch in a fold",
+    "explanation": "Part of the folded paper stayed dry.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_drop",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What does ghusl mean in this lesson?",
+    "options": [
+      "A call to prayer",
+      "A prayer timetable",
+      "A full ritual wash",
+      "A visit to the mosque"
+    ],
+    "answer": "A full ritual wash",
+    "explanation": "Ghusl involves washing the whole body.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_drop",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why does Sana put the smaller box inside the larger one?",
+    "options": [
+      "The two terms mean exactly the same thing",
+      "The paper leaf must fit inside a box",
+      "The report includes wuḍūʾ as part of the full wash",
+      "The full wash ends after washing the hands"
+    ],
+    "answer": "The report includes wuḍūʾ as part of the full wash",
+    "explanation": "The account in al-Bukhārī 248 describes further washing after wuḍūʾ.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_drop",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which detail in the report best illustrates reaching beyond the outer surface?",
+    "options": [
+      "The colour of the paper",
+      "The size of Sana’s drawing",
+      "The shape of the leaf",
+      "Water reaching the roots of the hair"
+    ],
+    "answer": "Water reaching the roots of the hair",
+    "explanation": "The report specifically describes attention to the roots of the hair.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_drop",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "id": "faith2_boundary",
+  "title": "Where Does the Garden End?",
+  "subtitle": "Should the school map stop at the fence?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith2_boundary",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · B3 · Respect for the environment · PDF pp. 86–101. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Two classes are drawing a map of places they can care for. Zayd draws the school garden. Farah keeps going, adding the footpath, a bus stop and the market.",
+  "sections": [
+    {
+      "heading": "A wider map",
+      "certainty": "editorial",
+      "label": "Story and teaching · B3 · Respect for the environment · PDF pp. 86–101",
+      "paragraphs": [
+        "Their book includes streets and public places in the environment. The class arranges a tidy-up with the teacher. They also plant a mulberry tree inside the school fence."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A visitor without a lunchbox",
+      "certainty": "editorial",
+      "label": "Story and teaching · B3 · Respect for the environment · PDF pp. 86–101",
+      "paragraphs": [
+        "Years later, Zayd returns for a school fair. A bird pecks at a ripe mulberry. He remembers the teaching that when a Muslim plants a tree or sows a crop, what a bird, person or animal eats from it counts as charity for the grower."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Sketch a place beyond your front door that many people share. Who else benefits when it is cared for?"
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Care for the environment reaches beyond our property and can benefit other creatures."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2320",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:2320"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "B3 · Respect for the environment · PDF pp. 86–101",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}

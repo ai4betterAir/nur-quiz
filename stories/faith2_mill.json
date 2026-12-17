@@ -1,0 +1,69 @@
+{
+  "id": "faith2_mill",
+  "title": "The Last Counter in the Bowl",
+  "subtitle": "Why is one counter left over?",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith2_mill",
+  "status": "draft",
+  "editorialNote": "My Faith Islam · Grade 2 · G2 · Fāṭimah · PDF pp. 370–385. The children’s story and activity are original examples. The source links distinguish the religious teaching from the classroom exercise. Independent scholarly review is pending.",
+  "summary": "Jamal has a bowl of one hundred counters. He makes three equal rows of thirty-three. A single counter rolls to the edge. His sister opens the lesson about Fāṭimah, daughter of the Prophet ﷺ.",
+  "sections": [
+    {
+      "heading": "A request for help",
+      "certainty": "editorial",
+      "label": "Story and teaching · G2 · Fāṭimah · PDF pp. 370–385",
+      "paragraphs": [
+        "Using a hand mill had left Fāṭimah’s hand sore. In ʿAlī’s account she went to ask for help. The Prophet ﷺ later taught the couple words of remembrance to say at bedtime."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Where the last one goes",
+      "certainty": "editorial",
+      "label": "Story and teaching · G2 · Fāṭimah · PDF pp. 370–385",
+      "paragraphs": [
+        "They were taught to say Subḥānallāh thirty-three times, Alḥamdulillāh thirty-three times and Allāhu akbar thirty-four times. Jamal adds the spare counter to the last row. The counters are his way of learning the numbers."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Make three rows of marks and point out which two match. Explain how you know where the spare mark belongs."
+      ],
+      "sourceIds": [
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The bedtime remembrance taught to Fāṭimah and ʿAlī combines glorifying Allah, praising Him and declaring His greatness."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5361",
+      "usage": "Source for the teaching applied in this story.",
+      "url": "https://sunnah.com/bukhari:5361"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My Faith Islam · Grade 2",
+      "file": "Islamic_books2/71670094-My-Faith-Islam-Grade-2-Textbook.pdf",
+      "locator": "G2 · Fāṭimah · PDF pp. 370–385",
+      "usage": "Feizel Chothia, My Faith Islam, Grade 2. Chapter theme and background."
+    }
+  ]
+}
