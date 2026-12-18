@@ -400,3 +400,68 @@ html:has(.bedtime[open]) { overflow: hidden; }
 @media (max-width: 700px) {
   .story-find + .book-contents small { max-width: none; text-align: left; }
 }
+
+.reading-shelf .book-feature[href="isakids.html"] {
+  grid-column: 1 / -1;
+  background: linear-gradient(112deg, #422349, #68435e);
+}
+.isa-hero.story-hero {
+  background: radial-gradient(ellipse at top right, #795063, transparent 75%), #36203e;
+}
+.isa-hero h1 span { width: fit-content; line-height: 1.45; }
+.fruit-break {
+  margin-top: 20px;
+  border: 1px solid #decdb0;
+  border-radius: 16px;
+  background: #fff8e8;
+  color: #403244;
+}
+.fruit-break summary {
+  padding: 16px 20px;
+  font-size: 1.12rem;
+  font-weight: 750;
+  cursor: pointer;
+}
+.fruit-break summary span {
+  margin-left: .5em;
+  font-size: .92rem;
+  font-weight: 500;
+  color: #68435e;
+}
+.fruit-inner { margin: auto; max-width: 560px; padding: 8px 14px 22px; text-align: center; }
+#fruit-step { font-size: .94rem; font-weight: 700; color: #75435c; }
+#fruit-question { margin: 8px 0 18px; font-size: clamp(1.2rem, 3vw, 1.55rem); line-height: 1.3; }
+#fruit-row, #fruit-choices { display: grid; gap: 8px; margin: 12px 0; }
+#fruit-row { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+#fruit-row > span {
+  display: grid;
+  gap: 4px;
+  font-size: clamp(.69rem, 2.8vw, .85rem);
+  line-height: 1.4;
+}
+#fruit-row span span { font-size: clamp(1.5rem, 7vw, 2.4rem); font-weight: bold; }
+#fruit-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.fruit-break button {
+  border: 1px solid #86647d;
+  border-radius: 12px;
+  font: inherit;
+  font-weight: 700;
+  color: #502641;
+  background: #fff;
+  min-height: 46px;
+  padding: 8px 4px;
+  cursor: pointer;
+}
+.fruit-break button:disabled { color: #746972; cursor: default; }
+.fruit-break button:hover:enabled, .fruit-break button.fruit-right, #fruit-next { background: #154e42; color: white; }
+#fruit-next { padding-inline: 20px; }
+#fruit-result { margin: 12px auto 0; line-height: 1.5; }
+#fruit-next:not([hidden]) { margin-top: 14px; }
+.fruit-break :focus-visible { outline: 3px solid #8b5410; outline-offset: 2px; }
+@media (max-width: 410px) {
+  .fruit-break summary { padding: 14px 10px; font-size: 1rem; }
+  .fruit-break summary span { display: block; margin: 4px 0 0 18px; }
+  .fruit-inner { padding-inline: 6px; }
+  #fruit-row, #fruit-choices { gap: 3px; }
+  .fruit-break button { font-size: .88rem; }
+}

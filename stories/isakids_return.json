@@ -1,0 +1,108 @@
+{
+  "id": "isakids_return",
+  "title": "Two Cards for Two Times",
+  "subtitle": "Allah raised ʿĪsā and he will return",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "isakids_return",
+  "status": "draft",
+  "editorialNote": "Story of Prophet Isa · Reading 12 · Allah raised ʿĪsā and he will return · PDF p. 27. Safiya, Idris and the class display are fictional. The discussion questions are suggestions for families. Independent scholarly review is pending.",
+  "summary": "There are two cards left on the desk. One says “What happened”. The other says “What is still to come”. Idris almost puts both under the same heading.",
+  "sections": [
+    {
+      "heading": "What happened",
+      "certainty": "editorial",
+      "label": "Reading 12 · Allah raised ʿĪsā and he will return · PDF p. 27",
+      "paragraphs": [
+        "Some people claimed to have killed ʿĪsā. The Qur’an tells us they neither killed him nor crucified him. Allah raised him to Himself. Safiya places the reference to Sūrat al-Nisāʾ on the first card."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "What is still to come",
+      "certainty": "editorial",
+      "label": "Reading 12 · Allah raised ʿĪsā and he will return · PDF p. 27",
+      "paragraphs": [
+        "Prophet Muhammad ﷺ taught that ʿĪsā will descend and judge people fairly. The children put the hadith on the second card. A visitor asks when. The children leave the date blank. The report gives them no calendar date to write."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "If two friends disagree over whose turn it is, how could you practise fairness today?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We can distinguish what the Qur’an says happened from what the Prophet ﷺ taught us to expect."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:157",
+      "usage": "Qur’anic teaching on Allah raised ʿĪsā and he will return.",
+      "url": "https://quran.com/4/157"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:158",
+      "usage": "Qur’anic teaching on Allah raised ʿĪsā and he will return.",
+      "url": "https://quran.com/4/158"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3448",
+      "usage": "Report used for Allah raised ʿĪsā and he will return.",
+      "url": "https://sunnah.com/bukhari:3448"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Story of Prophet Isa",
+      "file": "Islamic_books2/619334733-Story-of-Prophet-Isa.pdf",
+      "locator": "Reading 12 · Allah raised ʿĪsā and he will return · PDF p. 27",
+      "usage": "Muslim Kids TV, Milo Productions Inc., 2022. Topic and activity guide."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First card",
+        "Raised by Allah"
+      ],
+      [
+        "Second card",
+        "Future return"
+      ],
+      [
+        "How he will judge",
+        "Justly"
+      ]
+    ]
+  }
+}

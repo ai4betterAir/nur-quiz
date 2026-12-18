@@ -1,0 +1,97 @@
+{
+  "id": "isakids_meal",
+  "title": "The Little Card Beside the Bowl",
+  "subtitle": "Bismillāh and gratitude at meals",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "isakids_meal",
+  "status": "draft",
+  "editorialNote": "Story of Prophet Isa · Reading 8 · Bismillāh and gratitude at meals · PDF pp. 21–22. Safiya, Idris and the class display are fictional. The discussion questions are suggestions for families. Independent scholarly review is pending.",
+  "summary": "Grandad brings a bowl of sliced pears to the two chairs. Idris makes a little folded card. On one side he writes Bismillāh, meaning “In the name of Allah”. What should he write on the back?",
+  "sections": [
+    {
+      "heading": "Before a bite",
+      "certainty": "editorial",
+      "label": "Reading 8 · Bismillāh and gratitude at meals · PDF pp. 21–22",
+      "paragraphs": [
+        "Grandad tells them about a boy whose hand moved all around a shared dish. Prophet Muhammad ﷺ taught him to mention Allah’s name, eat with his right hand and take from the part nearest him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Turn the card over",
+      "certainty": "editorial",
+      "label": "Reading 8 · Bismillāh and gratitude at meals · PDF pp. 21–22",
+      "paragraphs": [
+        "Idris begins with Allah’s name and takes a slice on his side. After the snack he turns the card over. Safiya has written Alḥamdulillāh, meaning “All praise belongs to Allah”. The family remembers to praise Allah for their food and drink."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Where would you place a reminder so that you would notice it just before a meal?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A small reminder can help us begin in Allah’s name and finish with gratitude."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5376",
+      "usage": "Report used for Bismillāh and gratitude at meals.",
+      "url": "https://sunnah.com/bukhari:5376"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2734a",
+      "usage": "Report used for Bismillāh and gratitude at meals.",
+      "url": "https://sunnah.com/muslim:2734a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Story of Prophet Isa",
+      "file": "Islamic_books2/619334733-Story-of-Prophet-Isa.pdf",
+      "locator": "Reading 8 · Bismillāh and gratitude at meals · PDF pp. 21–22",
+      "usage": "Muslim Kids TV, Milo Productions Inc., 2022. Topic and activity guide."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Before eating",
+        "Bismillāh"
+      ],
+      [
+        "From a shared dish",
+        "Nearest portion"
+      ],
+      [
+        "Words of praise",
+        "Alḥamdulillāh"
+      ]
+    ]
+  }
+}

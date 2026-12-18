@@ -1,0 +1,86 @@
+[
+  {
+    "question": "Why does Idris need two headings for the final part of the display?",
+    "options": [
+      "One event has happened and one is still to come.",
+      "The cards are different colours.",
+      "The class has two copies of the same book.",
+      "Two different people were named ʿĪsā."
+    ],
+    "answer": "One event has happened and one is still to come.",
+    "explanation": "The raising of ʿĪsā and his future descent belong to different times.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isakids_return",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which claim do the verses on the first card reject?",
+    "options": [
+      "That Allah has power over all things",
+      "That ʿĪsā was a messenger",
+      "That the people had killed ʿĪsā",
+      "That Maryam was his mother"
+    ],
+    "answer": "That the people had killed ʿĪsā",
+    "explanation": "Sūrat al-Nisāʾ rejects the claim that they killed or crucified him.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isakids_return",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "A visitor wants to read about judging fairly after the return. Which reference should they follow?",
+    "options": [
+      "The report about a shared dish",
+      "The verses about the date palm",
+      "The hadith on the second card",
+      "The verse about grapevines"
+    ],
+    "answer": "The hadith on the second card",
+    "explanation": "Ṣaḥīḥ al-Bukhārī 3448 describes the return and just judgement.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isakids_return",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Why is leaving the date blank a careful choice?",
+    "options": [
+      "The cited report gives no calendar date.",
+      "The first card already gives the exact year.",
+      "The report names only a school term.",
+      "The children forgot the day the display opened."
+    ],
+    "answer": "The cited report gives no calendar date.",
+    "explanation": "A report about a future event does not give permission to invent its date.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isakids_return",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  }
+]

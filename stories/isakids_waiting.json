@@ -1,0 +1,97 @@
+{
+  "id": "isakids_waiting",
+  "title": "The Morning the Gate Stayed Shut",
+  "subtitle": "Duʿā and patience",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "isakids_waiting",
+  "status": "draft",
+  "editorialNote": "Story of Prophet Isa · Reading 7 · Duʿā and patience · PDF p. 20. Safiya, Idris and the class display are fictional. The discussion questions are suggestions for families. Independent scholarly review is pending.",
+  "summary": "On the morning of the class display, the school gate is shut. A pipe has burst. The children have to go home. Idris made duʿā last night for his grandparents to see the display today.",
+  "sections": [
+    {
+      "heading": "A difficult question",
+      "certainty": "editorial",
+      "label": "Reading 7 · Duʿā and patience · PDF p. 20",
+      "paragraphs": [
+        "On the walk home, Idris asks whether Allah heard him. Mum reminds him of a verse in which Allah says He is near and responds when people call on Him. Prophet Muhammad ﷺ warned against impatiently deciding that a prayer has gone unanswered."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "A smaller display",
+      "certainty": "editorial",
+      "label": "Reading 7 · Duʿā and patience · PDF p. 20",
+      "paragraphs": [
+        "At home Idris makes duʿā again. Then he props the ribbon between two chairs. He can show his grandparents a little of the display right here. He still hopes they will see the whole thing another day."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "When plans change, what can you still ask Allah for and what could you try next?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We can keep making duʿā without setting a deadline for the answer."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:186",
+      "usage": "Qur’anic teaching on Duʿā and patience.",
+      "url": "https://quran.com/2/186"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6340",
+      "usage": "Report used for Duʿā and patience.",
+      "url": "https://sunnah.com/bukhari:6340"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Story of Prophet Isa",
+      "file": "Islamic_books2/619334733-Story-of-Prophet-Isa.pdf",
+      "locator": "Reading 7 · Duʿā and patience · PDF p. 20",
+      "usage": "Muslim Kids TV, Milo Productions Inc., 2022. Topic and activity guide."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Shut that morning",
+        "School gate"
+      ],
+      [
+        "Idris’s visitors",
+        "Grandparents"
+      ],
+      [
+        "New display stands",
+        "Two chairs"
+      ]
+    ]
+  }
+}

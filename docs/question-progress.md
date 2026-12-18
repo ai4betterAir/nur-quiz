@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **5,634 questions** across 1,174 readings. These include 1,156 stories with 5,448 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. My First Quran Storybook added 168 questions in 42 readings. That makes 5,177 additions in 1,124 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,764 active questions across the site.
+Islamic Studies now has **5,682 questions** across 1,186 readings. These include 1,168 stories with 5,496 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. My First Quran Storybook added 168 questions in 42 readings. Story of Prophet Isa added 48 questions in 12 readings. That makes 5,225 additions in 1,136 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,812 active questions across the site.
+
+[Open Story of Prophet Isa](https://ai4betterair.github.io/nur-quiz/isakids.html) · [Review all 12 readings](isakids-plan.md)
 
 [Open My First Quran Storybook](https://ai4betterair.github.io/nur-quiz/firstquran.html) · [Review all 42 readings](firstquran-plan.md)
 
@@ -114,7 +116,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | Muhammad ﷺ · An Exemplar of Love, Humility and Compassion | 28 | 112 | Seven chapters and 84 unscored matches. [Page map and sources](exemplar-plan.md). |
 | Prophet Muhammad ﷺ Life Story for Kids | 10 | 40 | Five sections and 30 unscored matches. [Page map and sources](lifekids-plan.md). |
 | My First Quran Storybook | 42 | 168 | Seven sections and 126 unscored matches. [Page map and sources](firstquran-plan.md). |
-| **Total** | **1,124** | **5,177** | |
+| Story of Prophet Isa | 12 | 48 | Four sections and 36 unscored matches. [Page map and sources](isakids-plan.md). |
+| **Total** | **1,136** | **5,225** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -122,15 +125,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 573 | 586 |
-| Hadith | 5 | 737 | 742 |
+| Qur’an | 13 | 581 | 594 |
+| Hadith | 5 | 741 | 746 |
 | Seerah | 28 | 910 | 938 |
 | Fiqh (Islamic Rulings) | 5 | 210 | 215 |
 | Islamic History | 21 | 537 | 558 |
-| Prophets in Islam | 375 | 657 | 1032 |
-| Worship (Ibadah) | 5 | 507 | 512 |
+| Prophets in Islam | 375 | 689 | 1064 |
+| Worship (Ibadah) | 5 | 511 | 516 |
 | Islamic Manners and Character | 5 | 1046 | 1051 |
-| **Islamic Studies** | **457** | **5,177** | **5,634** |
+| **Islamic Studies** | **457** | **5,225** | **5,682** |
 
 ## Review still needed
 
@@ -13192,3 +13195,135 @@ My First Quran Storybook · Reading 42 · Dhul-Qarnayn and the barrier · PDF pp
 2. How did Dhul-Qarnayn ask them to contribute instead?
 3. Which building step came just before the copper was poured?
 4. Why did Dhul-Qarnayn speak of the barrier being levelled one day?
+
+### 1125. [The Space Between Two Names](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_begin)
+
+Story of Prophet Isa · Reading 1 · ʿĪsā and the messengers · PDF p. 3 · The empty space helps us remember the order of the two prophets. The disciples show what it means to answer a call.
+
+[Answers and explanations](../quiz/isakids_begin_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. What did Idris pick up when he saw the empty space?
+2. Which caption would explain the gap on this particular timeline?
+3. Which invitation goes under the first card?
+4. How did the disciples go beyond listening when ʿĪsā asked for help?
+
+### 1126. [What Belongs on the Plate?](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_provision)
+
+Story of Prophet Isa · Reading 2 · Maryam and her guardian Zakariyyā · PDF pp. 4–5 · We can enjoy imagining a scene and still be careful about which details the Qur’an gives.
+
+[Answers and explanations](../quiz/isakids_provision_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. Why does Idris stop before drawing grapes on the plate?
+2. Which word in the reading shows that Zakariyyā visited more than once?
+3. Which subject would fit Safiya’s second card about Maryam?
+4. A visitor adds a picture of figs. Which label keeps the evidence clear?
+
+### 1127. [The Trail from a Grape to a Cloud](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_basket)
+
+Story of Prophet Isa · Reading 3 · A fruit basket and gratitude · PDF pp. 6–12 · Noticing water, plants and our own senses can turn an ordinary snack into a moment of gratitude.
+
+[Answers and explanations](../quiz/isakids_basket_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. Where does Idris start when he traces the grape’s journey backwards?
+2. Which sequence continues the story backwards from a bunch of grapes?
+3. What could Idris notice even with his eyes shut?
+4. Which pair of gifts would help a child spot a green pear and hear it drop?
+
+### 1128. [News Beyond Expectation](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_news)
+
+Story of Prophet Isa · Reading 4 · The angel’s message to Maryam · PDF p. 13 · The announcement described the child as both a sign for people and a mercy from Allah.
+
+[Answers and explanations](../quiz/isakids_news_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. What had Maryam put in place before the visitor appeared?
+2. Why could the visitor appear to be an ordinary person at first?
+3. Which pair completes the announcement about the child’s meaning for people?
+4. What belongs between Maryam’s question and her move to a distant place?
+
+### 1129. [Three Clues on a Palm Leaf](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_palm)
+
+Story of Prophet Isa · Reading 5 · Maryam beside the date palm · PDF pp. 14–18 · Practical help and comforting words can both matter to a person in distress.
+
+[Answers and explanations](../quiz/isakids_palm_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. Which of Safiya’s three words describes a feeling rather than something to eat or drink?
+2. Which part of the account helps Idris fill the hardest leaf?
+3. Which detail belongs to the children’s craft activity?
+4. What would carry the lesson of all three leaves into a visit to a tired relative?
+
+### 1130. [Before the Crowd Knew](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_home)
+
+Story of Prophet Isa · Reading 6 · The birth of ʿĪsā and Maryam’s return · PDF p. 19 · A glimpse of someone’s life is too little to justify an accusation.
+
+[Answers and explanations](../quiz/isakids_home_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. What could someone in the crowd actually see as Maryam came home?
+2. Which earlier teaching explains how ʿĪsā could be born without a father?
+3. What mistake did the people make before hearing from the child?
+4. A classmate walks away with a second lunch bag. Which sentence sticks to what you saw?
+
+### 1131. [The Morning the Gate Stayed Shut](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_waiting)
+
+Story of Prophet Isa · Reading 7 · Duʿā and patience · PDF p. 20 · We can keep making duʿā without setting a deadline for the answer.
+
+[Answers and explanations](../quiz/isakids_waiting_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. Why could the grandparents not see the school display that morning?
+2. Which part of Mum’s reminder answers the worry that Allah was too far away to hear?
+3. What conclusion did the Prophet ﷺ warn against making impatiently?
+4. How did Idris combine prayer with something he could do himself?
+
+### 1132. [The Little Card Beside the Bowl](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_meal)
+
+Story of Prophet Isa · Reading 8 · Bismillāh and gratitude at meals · PDF pp. 21–22 · A small reminder can help us begin in Allah’s name and finish with gratitude.
+
+[Answers and explanations](../quiz/isakids_meal_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. Why does Idris put the folded card beside the pears?
+2. What prompted the advice to the boy in Grandad’s account?
+3. Which action follows both instructions about taking a slice from the shared bowl?
+4. Why does the back of the card also make sense after a drink of water?
+
+### 1133. [The Youngest Speaker](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_cradle)
+
+Story of Prophet Isa · Reading 9 · What ʿĪsā said in the cradle · PDF pp. 23–24 · The miracle draws our attention to the child’s words about worship, generosity and humility.
+
+[Answers and explanations](../quiz/isakids_cradle_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. Which description comes at the very beginning of the baby’s reply?
+2. What is the difference between the miracle and its message in this scene?
+3. A child helps at home and then boasts about being better than everyone. Which part of the speech needs more attention?
+4. What do the three circles in Safiya’s drawing stand for?
+
+### 1134. [A Bird Shaped from Clay](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_clay)
+
+Story of Prophet Isa · Reading 10 · The signs given to ʿĪsā · PDF p. 24 · The signs given to ʿĪsā point to the power of Allah, who made each miracle possible.
+
+[Answers and explanations](../quiz/isakids_clay_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. What can the visitor’s model and the bird in the account share at the start?
+2. Which event belongs between shaping the clay and the bird becoming alive by Allah’s permission?
+3. Why do the children underline the same words beside different signs?
+4. A caption says that ʿĪsā found a dead bird and revived it. Which change matches the Qur’anic account?
+
+### 1135. [A Message Looking Back and Ahead](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_names)
+
+Story of Prophet Isa · Reading 11 · Tawḥīd and the news of Aḥmad · PDF pp. 25–26 · ʿĪsā confirmed earlier revelation and announced the messenger who would follow him.
+
+[Answers and explanations](../quiz/isakids_names_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. What does the backwards arrow beside ʿĪsā help a visitor remember?
+2. What could a visitor write to answer Safiya’s invitation?
+3. Which name would a reader find in the announcement in Qur’an 61:6?
+4. Why would a new card for a separate prophet called Aḥmad be misleading here?
+
+### 1136. [Two Cards for Two Times](https://ai4betterair.github.io/nur-quiz/story.html?id=isakids_return)
+
+Story of Prophet Isa · Reading 12 · Allah raised ʿĪsā and he will return · PDF p. 27 · We can distinguish what the Qur’an says happened from what the Prophet ﷺ taught us to expect.
+
+[Answers and explanations](../quiz/isakids_return_quiz.json) · [Source map](isakids-plan.md#reading-plan)
+
+1. Why does Idris need two headings for the final part of the display?
+2. Which claim do the verses on the first card reject?
+3. A visitor wants to read about judging fairly after the return. Which reference should they follow?
+4. Why is leaving the date blank a careful choice?

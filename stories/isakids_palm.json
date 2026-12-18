@@ -1,0 +1,141 @@
+{
+  "id": "isakids_palm",
+  "title": "Three Clues on a Palm Leaf",
+  "subtitle": "Maryam beside the date palm",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "isakids_palm",
+  "status": "draft",
+  "editorialNote": "Story of Prophet Isa · Reading 5 · Maryam beside the date palm · PDF pp. 14–18. Safiya, Idris and the class display are fictional. The discussion questions are suggestions for families. Independent scholarly review is pending.",
+  "summary": "Safiya draws a date palm for the display. On three paper leaves she writes a word each. The words are water, food and comfort. Can Idris find all three in Maryam’s story?",
+  "sections": [
+    {
+      "heading": "Beside the trunk",
+      "certainty": "editorial",
+      "label": "Reading 5 · Maryam beside the date palm · PDF pp. 14–18",
+      "paragraphs": [
+        "The pains of childbirth brought Maryam to a palm trunk. In her distress she heard a voice reassuring her. There was a stream below her. She was told to shake the trunk towards herself so ripe dates would drop within reach."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    },
+    {
+      "heading": "The third leaf",
+      "certainty": "editorial",
+      "label": "Reading 5 · Maryam beside the date palm · PDF pp. 14–18",
+      "paragraphs": [
+        "Idris quickly connects the stream with water and the dates with food. For comfort he chooses the words encouraging Maryam to eat, drink and let her heart rest. Later she carried her baby back to her people."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Trace your hand as a palm crown. What small kindness could you write on each finger for someone who is tired?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Practical help and comforting words can both matter to a person in distress."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "19:23",
+      "usage": "Qur’anic teaching on Maryam beside the date palm.",
+      "url": "https://quran.com/19/23"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "19:24",
+      "usage": "Qur’anic teaching on Maryam beside the date palm.",
+      "url": "https://quran.com/19/24"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "19:25",
+      "usage": "Qur’anic teaching on Maryam beside the date palm.",
+      "url": "https://quran.com/19/25"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "19:26",
+      "usage": "Qur’anic teaching on Maryam beside the date palm.",
+      "url": "https://quran.com/19/26"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "19:27",
+      "usage": "Qur’anic teaching on Maryam beside the date palm.",
+      "url": "https://quran.com/19/27"
+    },
+    {
+      "id": "text-6",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:11",
+      "usage": "Qur’anic teaching on Maryam beside the date palm.",
+      "url": "https://quran.com/16/11"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Story of Prophet Isa",
+      "file": "Islamic_books2/619334733-Story-of-Prophet-Isa.pdf",
+      "locator": "Reading 5 · Maryam beside the date palm · PDF pp. 14–18",
+      "usage": "Muslim Kids TV, Milo Productions Inc., 2022. Topic and activity guide."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Below the palm",
+        "A stream"
+      ],
+      [
+        "Ready to eat",
+        "Ripe dates"
+      ],
+      [
+        "On the third leaf",
+        "Comfort"
+      ]
+    ]
+  }
+}

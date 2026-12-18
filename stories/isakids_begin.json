@@ -1,0 +1,141 @@
+{
+  "id": "isakids_begin",
+  "title": "The Space Between Two Names",
+  "subtitle": "ʿĪsā and the messengers",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "isakids_begin",
+  "status": "draft",
+  "editorialNote": "Story of Prophet Isa · Reading 1 · ʿĪsā and the messengers · PDF p. 3. Safiya, Idris and the class display are fictional. The discussion questions are suggestions for families. Independent scholarly review is pending.",
+  "summary": "Safiya stretches a ribbon across her class display. She clips up two cards, one for Prophet ʿĪsā, son of Maryam, and one for Prophet Muhammad ﷺ. A long stretch of ribbon hangs between them.",
+  "sections": [
+    {
+      "heading": "Room for another card?",
+      "certainty": "editorial",
+      "label": "Reading 1 · ʿĪsā and the messengers · PDF p. 3",
+      "paragraphs": [
+        "Her brother Idris reaches for a spare clip. Their teacher reads a hadith in which Muhammad ﷺ explained that no prophet came between him and ʿĪsā. The children leave the space empty. Many years can pass without a new prophet."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    },
+    {
+      "heading": "A voice beside the ribbon",
+      "certainty": "editorial",
+      "label": "Reading 1 · ʿĪsā and the messengers · PDF p. 3",
+      "paragraphs": [
+        "Under the name of ʿĪsā they add his invitation to the Children of Israel to worship Allah, his Lord and theirs. When he asked who would help him in Allah’s cause, his disciples spoke up. They believed and offered their support."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could you explain to a visitor who thought the children had forgotten a name?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The empty space helps us remember the order of the two prophets. The disciples show what it means to answer a call."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:45",
+      "usage": "Qur’anic teaching on ʿĪsā and the messengers.",
+      "url": "https://quran.com/3/45"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:49",
+      "usage": "Qur’anic teaching on ʿĪsā and the messengers.",
+      "url": "https://quran.com/3/49"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:50",
+      "usage": "Qur’anic teaching on ʿĪsā and the messengers.",
+      "url": "https://quran.com/3/50"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:51",
+      "usage": "Qur’anic teaching on ʿĪsā and the messengers.",
+      "url": "https://quran.com/3/51"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:52",
+      "usage": "Qur’anic teaching on ʿĪsā and the messengers.",
+      "url": "https://quran.com/3/52"
+    },
+    {
+      "id": "text-6",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3442",
+      "usage": "Report used for ʿĪsā and the messengers.",
+      "url": "https://sunnah.com/bukhari:3442"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Story of Prophet Isa",
+      "file": "Islamic_books2/619334733-Story-of-Prophet-Isa.pdf",
+      "locator": "Reading 1 · ʿĪsā and the messengers · PDF p. 3",
+      "usage": "Muslim Kids TV, Milo Productions Inc., 2022. Topic and activity guide."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First card",
+        "ʿĪsā"
+      ],
+      [
+        "Later card",
+        "Muhammad ﷺ"
+      ],
+      [
+        "Offered support",
+        "The disciples"
+      ]
+    ]
+  }
+}

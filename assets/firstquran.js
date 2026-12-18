@@ -76,15 +76,15 @@
     moses: "musa", abraham: "ibrahim", joseph: "yusuf", yousuf: "yusuf",
     jesus: "isa", mary: "maryam", solomon: "sulayman",
     suleiman: "sulayman", sulaiman: "sulayman", aaron: "harun", ishmael: "ismail",
-    hagar: "hajar", nooh: "nuh", younus: "yunus", dhulqarnayn: "dhul qarnayn"
+    ahmed: "ahmad", essa: "isa", hagar: "hajar", nooh: "nuh", younus: "yunus", dhulqarnayn: "dhul qarnayn"
   };
   const clean = value => value.normalize("NFD").toLowerCase()
     .replace(/[\u0300-\u036fʿʾ’']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
   const rows = [...list.querySelectorAll("li")].map(item => {
-    const key = item.id.slice("firstquran_".length);
-    const topic = topics[key] || "";
+    const key = item.id.replace(/^firstquran_/, "");
+    const topic = item.dataset.topic || topics[key] || "";
     item.querySelector("small").prepend(topic + " · ");
-    return { item, words: clean([item.querySelector("span").textContent, topic, keywords[key]].join(" ")).split(" ") };
+    return { item, words: clean([item.querySelector("span").textContent, topic, item.dataset.keywords || keywords[key]].join(" ")).split(" ") };
   });
 
   function filter() {

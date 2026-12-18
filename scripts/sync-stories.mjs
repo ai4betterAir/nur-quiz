@@ -246,6 +246,11 @@ const collections = [
     first: "firstquran_begin", parts: 7, bookends: false
   },
   {
+    id: "isakids", title: "Story of Prophet Isa", page: "isakids.html",
+    source: "619334733-Story-of-Prophet-Isa.pdf",
+    first: "isakids_begin", parts: 4, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

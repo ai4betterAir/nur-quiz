@@ -1,0 +1,119 @@
+{
+  "id": "isakids_basket",
+  "title": "The Trail from a Grape to a Cloud",
+  "subtitle": "A fruit basket and gratitude",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "isakids_basket",
+  "status": "draft",
+  "editorialNote": "Story of Prophet Isa · Reading 3 · A fruit basket and gratitude · PDF pp. 6–12. Safiya, Idris and the class display are fictional. The discussion questions are suggestions for families. Independent scholarly review is pending.",
+  "summary": "There is a bowl of grapes on the table. Safiya picks up a grape and asks Idris to tell its story backwards. He starts at the fruit shop.",
+  "sections": [
+    {
+      "heading": "Further back",
+      "certainty": "editorial",
+      "label": "Reading 3 · A fruit basket and gratitude · PDF pp. 6–12",
+      "paragraphs": [
+        "Before the shop came the vineyard. Before the bunch came the vine. What helped the vine grow? In Sūrat al-Naḥl, the children read about rain that Allah sends and the crops, olives, date palms and grapevines He brings forth with it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Gifts we carry",
+      "certainty": "editorial",
+      "label": "Reading 3 · A fruit basket and gratitude · PDF pp. 6–12",
+      "paragraphs": [
+        "Idris closes his eyes. He can still hear the tap running as Safiya rinses the grapes. He adds hearing to their list of gifts. When he opens his eyes he adds sight. Now a single grape has given them three things to thank Allah for."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Choose a fruit at home. How far back can you follow its journey?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Noticing water, plants and our own senses can turn an ordinary snack into a moment of gratitude."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:10",
+      "usage": "Qur’anic teaching on A fruit basket and gratitude.",
+      "url": "https://quran.com/16/10"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:11",
+      "usage": "Qur’anic teaching on A fruit basket and gratitude.",
+      "url": "https://quran.com/16/11"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:12",
+      "usage": "Qur’anic teaching on A fruit basket and gratitude.",
+      "url": "https://quran.com/16/12"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:78",
+      "usage": "Qur’anic teaching on A fruit basket and gratitude.",
+      "url": "https://quran.com/16/78"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Story of Prophet Isa",
+      "file": "Islamic_books2/619334733-Story-of-Prophet-Isa.pdf",
+      "locator": "Reading 3 · A fruit basket and gratitude · PDF pp. 6–12",
+      "usage": "Muslim Kids TV, Milo Productions Inc., 2022. Topic and activity guide."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Before the shop",
+        "Vineyard"
+      ],
+      [
+        "Sound of the tap",
+        "Hearing"
+      ],
+      [
+        "Colour of a grape",
+        "Sight"
+      ]
+    ]
+  }
+}

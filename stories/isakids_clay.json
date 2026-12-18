@@ -1,0 +1,97 @@
+{
+  "id": "isakids_clay",
+  "title": "A Bird Shaped from Clay",
+  "subtitle": "The signs given to ʿĪsā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "isakids_clay",
+  "status": "draft",
+  "editorialNote": "Story of Prophet Isa · Reading 10 · The signs given to ʿĪsā · PDF p. 24. Safiya, Idris and the class display are fictional. The discussion questions are suggestions for families. Independent scholarly review is pending.",
+  "summary": "A visitor leaves a little clay bird on the class table. Its wings are spread wide. It looks ready to fly, but it stays exactly where it is placed.",
+  "sections": [
+    {
+      "heading": "Shape and life",
+      "certainty": "editorial",
+      "label": "Reading 10 · The signs given to ʿĪsā · PDF p. 24",
+      "paragraphs": [
+        "Idris explains the sign given to ʿĪsā. He shaped clay like a bird and breathed into it. By Allah’s permission it became a living bird. A person can shape a model. Giving it life was a miracle from Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Listen for the repeated words",
+      "certainty": "editorial",
+      "label": "Reading 10 · The signs given to ʿĪsā · PDF p. 24",
+      "paragraphs": [
+        "The Qur’an also tells of healing people born blind and people with leprosy, and of bringing the dead to life. Again the account draws attention to Allah’s permission. The children underline those words beside each sign."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why would a picture of the finished bird alone leave out something important about this sign?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The signs given to ʿĪsā point to the power of Allah, who made each miracle possible."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:49",
+      "usage": "Qur’anic teaching on The signs given to ʿĪsā.",
+      "url": "https://quran.com/3/49"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:110",
+      "usage": "Qur’anic teaching on The signs given to ʿĪsā.",
+      "url": "https://quran.com/5/110"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Story of Prophet Isa",
+      "file": "Islamic_books2/619334733-Story-of-Prophet-Isa.pdf",
+      "locator": "Reading 10 · The signs given to ʿĪsā · PDF p. 24",
+      "usage": "Muslim Kids TV, Milo Productions Inc., 2022. Topic and activity guide."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Starting material",
+        "Clay"
+      ],
+      [
+        "Ordinary artwork",
+        "A model"
+      ],
+      [
+        "Miraculous result",
+        "A living bird"
+      ]
+    ]
+  }
+}

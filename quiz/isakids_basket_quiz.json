@@ -1,0 +1,90 @@
+[
+  {
+    "question": "Where does Idris start when he traces the grape’s journey backwards?",
+    "options": [
+      "At the vineyard",
+      "In a rain cloud",
+      "On a mountain",
+      "At the fruit shop"
+    ],
+    "answer": "At the fruit shop",
+    "explanation": "He begins with the place the family could buy the grapes.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isakids_basket",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sequence continues the story backwards from a bunch of grapes?",
+    "options": [
+      "Rain, then a shopping bag",
+      "Shop, then the fruit bowl",
+      "Vine, then the rain that helped it grow",
+      "Bowl, then the kitchen table"
+    ],
+    "answer": "Vine, then the rain that helped it grow",
+    "explanation": "Following the fruit back to its plant leads to the water the plant needed.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isakids_basket",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "What could Idris notice even with his eyes shut?",
+    "options": [
+      "The colour of the grape",
+      "The writing on the display",
+      "The sound of running water",
+      "The shape of the bowl"
+    ],
+    "answer": "The sound of running water",
+    "explanation": "Closing his eyes helped him notice the gift of hearing.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isakids_basket",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which pair of gifts would help a child spot a green pear and hear it drop?",
+    "options": [
+      "Smell and touch",
+      "Sight and hearing",
+      "Taste and smell",
+      "Hearing and taste"
+    ],
+    "answer": "Sight and hearing",
+    "explanation": "Sight reveals the colour, and hearing picks up the sound of the fall.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "isakids_basket",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  }
+]
