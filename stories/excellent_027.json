@@ -1,0 +1,74 @@
+{
+  "id": "excellent_027",
+  "title": "A Bridge Upstream",
+  "subtitle": "Trust and planning",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_027",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 27 · PDF pp. 56–57. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "The stepping stones had disappeared beneath the river. Dan wanted to reach his cousins on the other side. His uncle checked the walking map with him.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 27 · PDF pp. 56–57",
+      "paragraphs": [
+        "They asked the ranger which route was open. Trusting Allah, they walked upstream to a safe bridge. They arrived just in time for tea."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 27 · PDF pp. 56–57",
+      "paragraphs": [
+        "Who could give you reliable advice when a plan changes?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Seek advice, make a sound decision and trust Allah."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:159",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/3/159"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 27 · PDF pp. 56–57",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Hidden path",
+        "Stepping stones"
+      ],
+      [
+        "Local advice",
+        "Ranger"
+      ],
+      [
+        "Safe crossing",
+        "Bridge"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "excellent_001",
+  "title": "A Sound Beside the Pulpit",
+  "subtitle": "Compassion",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "excellent_001",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 1 · PDF pp. 6–7. Hadith account. Independent scholarly review is pending.",
+  "summary": "On Fridays the Prophet ﷺ used to stand beside a date palm. Someone offered to make him a pulpit, a raised place from which to speak.",
+  "sections": [
+    {
+      "heading": "Hadith account",
+      "certainty": "editorial",
+      "label": "Story 1 · PDF pp. 6–7",
+      "paragraphs": [
+        "When he went up to the new pulpit, a cry like a child’s came from the palm. He came down and embraced it. Imagine the change in the room as everyone listened."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 1 · PDF pp. 6–7",
+      "paragraphs": [
+        "Who might need comfort when something familiar changes?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Notice distress even on an exciting day."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3584",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://sunnah.com/bukhari:3584"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 1 · PDF pp. 6–7",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Day",
+        "Friday"
+      ],
+      [
+        "Raised place",
+        "Pulpit"
+      ],
+      [
+        "Response",
+        "An embrace"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "question": "What did the visitor want the council to skip?",
+    "options": [
+      "Opening the doors",
+      "Hearing the families",
+      "Finding a meeting room",
+      "Counting the bags"
+    ],
+    "answer": "Hearing the families",
+    "explanation": "He wanted the families sent away unheard.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_075",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the council set the bags outside?",
+    "options": [
+      "To make space for more gold",
+      "To keep the offer from influencing the hearing",
+      "To hide the families",
+      "To invite a higher offer"
+    ],
+    "answer": "To keep the offer from influencing the hearing",
+    "explanation": "They wanted to listen fairly without a reward shaping the decision.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_075",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "id": "excellent_026",
+  "title": "Halfway Through Lunch",
+  "subtitle": "Bismillah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "excellent_026",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 26 · PDF p. 55. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Aisha was halfway through her bread when she remembered she had forgotten to mention Allah’s name before eating.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 26 · PDF p. 55",
+      "paragraphs": [
+        "She recalled the words for remembering partway through a meal, “Bismillāhi fī awwalihi wa ākhirihi.” She said them and finished her lunch. The words mention Allah’s name at the beginning and end."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 26 · PDF p. 55",
+      "paragraphs": [
+        "How could you help a younger child remember gently?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "When you remember during a meal, you can still mention Allah’s name."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Jāmiʿ al-Tirmidhī",
+      "locator": "1858",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://sunnah.com/tirmidhi:1858"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 26 · PDF p. 55",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Food",
+        "Bread"
+      ],
+      [
+        "Time remembered",
+        "Halfway through"
+      ],
+      [
+        "Bismillah",
+        "In Allah’s name"
+      ]
+    ]
+  }
+}

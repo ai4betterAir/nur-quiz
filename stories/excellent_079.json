@@ -1,0 +1,74 @@
+{
+  "id": "excellent_079",
+  "title": "The Last Bead",
+  "subtitle": "Fairness at home",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "excellent_079",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 79 · PDF p. 131. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Two children asked their mother which of them she loved more. On the table lay nine bright beads for their new bracelets.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 79 · PDF p. 131",
+      "paragraphs": [
+        "She counted four for each child. The last bead went onto a shared bookmark, with both children choosing the ribbon. Neither had to win a contest to feel valued."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 79 · PDF p. 131",
+      "paragraphs": [
+        "How would you share something that cannot be divided evenly?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Look for fair ways to give to children without playing favourites."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "1623a",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://sunnah.com/muslim:1623a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 79 · PDF p. 131",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Total beads",
+        "Nine"
+      ],
+      [
+        "Each bracelet",
+        "Four beads"
+      ],
+      [
+        "Shared item",
+        "Bookmark"
+      ]
+    ]
+  }
+}

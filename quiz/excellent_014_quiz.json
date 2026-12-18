@@ -1,0 +1,40 @@
+[
+  {
+    "question": "What actually fitted on the spoon’s surface?",
+    "options": [
+      "A mountain path",
+      "A pile of rocks",
+      "A reflection",
+      "The whole valley"
+    ],
+    "answer": "A reflection",
+    "explanation": "The spoon showed an image of a distant scene.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_014",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did Lina need more than sight to solve the puzzle?",
+    "options": [
+      "Her eyes were closed.",
+      "She had to interpret the image.",
+      "The spoon was hidden.",
+      "She had to climb the mountain."
+    ],
+    "answer": "She had to interpret the image.",
+    "explanation": "Thinking helped her distinguish the object from its reflection.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_014",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

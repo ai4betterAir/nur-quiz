@@ -1,0 +1,74 @@
+{
+  "id": "excellent_019",
+  "title": "The Interrupted Visit",
+  "subtitle": "Care at home",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_019",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 19 · PDF pp. 42–43. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A visitor noticed that her host kept excusing himself. Each time he returned he picked up the conversation exactly where they had left it.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 19 · PDF pp. 42–43",
+      "paragraphs": [
+        "At last he asked whether she would like to meet his elderly mother. He had been checking on her and helping her turn the pages of a much-loved book. The visitor offered to read aloud."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 19 · PDF pp. 42–43",
+      "paragraphs": [
+        "How could a guest make room for a family’s caring duties?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A pause in a conversation can hide a kindness."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:24",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/17/24"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 19 · PDF pp. 42–43",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Waiting",
+        "Visitor"
+      ],
+      [
+        "Turning pages",
+        "Host"
+      ],
+      [
+        "Enjoying the book",
+        "Mother"
+      ]
+    ]
+  }
+}

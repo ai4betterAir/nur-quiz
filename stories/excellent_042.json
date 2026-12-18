@@ -1,0 +1,94 @@
+{
+  "id": "excellent_042",
+  "title": "The Chase into the Sea",
+  "subtitle": "Pharaoh",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "excellent_042",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 42 · PDF pp. 76–77. Qur’an account. Independent scholarly review is pending.",
+  "summary": "Allah brought the Children of Israel across the sea. Pharaoh and his forces pursued them. Only when drowning overtook him did Pharaoh declare belief.",
+  "sections": [
+    {
+      "heading": "Qur’an account",
+      "certainty": "editorial",
+      "label": "Story 42 · PDF pp. 76–77",
+      "paragraphs": [
+        "The reply recalled his earlier disobedience and harm. The passage says his body would be preserved as a sign for those who came after him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 42 · PDF pp. 76–77",
+      "paragraphs": [
+        "Why might someone put off changing a harmful habit?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Take a warning seriously while there is time to change."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "10:90",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/10/90"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "10:91",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/10/91"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "10:92",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/10/92"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 42 · PDF pp. 76–77",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Pursuer",
+        "Pharaoh"
+      ],
+      [
+        "Crossing",
+        "Sea"
+      ],
+      [
+        "Sign for others",
+        "Preserved body"
+      ]
+    ]
+  }
+}

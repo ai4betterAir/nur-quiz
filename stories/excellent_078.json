@@ -1,0 +1,74 @@
+{
+  "id": "excellent_078",
+  "title": "Before My Own Name",
+  "subtitle": "Prayer for others",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "excellent_078",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 78 · PDF p. 130. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "As Mum made duʿā, Zoya heard the names of a neighbour waiting for news, a friend starting school and an aunt who lived far away.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 78 · PDF p. 130",
+      "paragraphs": [
+        "“Did you forget yourself?” Zoya asked. Mum smiled. There was room to pray for herself too. Zoya added a quiet prayer for a classmate who would never know she had remembered him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 78 · PDF p. 130",
+      "paragraphs": [
+        "Who might appreciate a prayer today even if they never hear about it?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Remember others in duʿā when they are away."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2732a",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://sunnah.com/muslim:2732a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 78 · PDF p. 130",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Waiting for news",
+        "Neighbour"
+      ],
+      [
+        "Starting school",
+        "Friend"
+      ],
+      [
+        "Living far away",
+        "Aunt"
+      ]
+    ]
+  }
+}

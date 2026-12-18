@@ -1,0 +1,74 @@
+{
+  "id": "excellent_066",
+  "title": "One Starfish",
+  "subtitle": "Helping within reach",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_066",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 66 · PDF p. 113. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A tide had left starfish scattered along the beach. A wildlife rescue team was already at work. Omar watched a rescuer return one starfish to the water.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 66 · PDF p. 113",
+      "paragraphs": [
+        "“But there are so many!” he said. The rescuer pointed to the one now safe beneath the waves. Omar found a way to help by showing the team another stranded group."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 66 · PDF p. 113",
+      "paragraphs": [
+        "Where could one small effort make a real difference today?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Helping one still matters when many need help."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "99:7",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/99/7"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 66 · PDF p. 113",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Place",
+        "Beach"
+      ],
+      [
+        "Animal",
+        "Starfish"
+      ],
+      [
+        "Helpers",
+        "Rescue team"
+      ]
+    ]
+  }
+}

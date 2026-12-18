@@ -1,0 +1,74 @@
+{
+  "id": "excellent_081",
+  "title": "Two Names at the Hearing",
+  "subtitle": "Equal respect",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_081",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 81 · PDF p. 134. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Two people came to settle a disagreement. The chair welcomed an old friend with a grand title, then called the other visitor simply “you”.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 81 · PDF p. 134",
+      "paragraphs": [
+        "The friend paused. Before either side spoke, he asked the chair to address both by name and give each the same time. The chair began again."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 81 · PDF p. 134",
+      "paragraphs": [
+        "How can a small choice of words make a meeting feel unfair?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Give both sides equal respect from the start."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:135",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/4/135"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 81 · PDF p. 134",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Person in charge",
+        "Chair"
+      ],
+      [
+        "First sign of favour",
+        "Grand title"
+      ],
+      [
+        "Proposed change",
+        "Use both names"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "excellent_020",
+  "title": "The Job Nobody Listed",
+  "subtitle": "Teamwork",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_020",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 20 · PDF pp. 44–45. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Everyone chose a picnic job. One person would make sandwiches, another pack fruit and a third bring water. Yusuf looked at the list and then at the empty bin by the gate.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 20 · PDF pp. 44–45",
+      "paragraphs": [
+        "He added one more job. After lunch he handed out bags and helped gather every scrap. The next family found a clean table."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 20 · PDF pp. 44–45",
+      "paragraphs": [
+        "Which job is often forgotten when your group makes plans?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Useful work includes the tasks people forget to assign."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:2",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/5/2"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 20 · PDF pp. 44–45",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Lunch",
+        "Sandwiches"
+      ],
+      [
+        "Drink",
+        "Water"
+      ],
+      [
+        "Last task",
+        "Cleaning up"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "excellent_011",
+  "title": "Listening at Marwah",
+  "subtitle": "Zamzam",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "excellent_011",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 11 · PDF pp. 26–27. Hadith account. Independent scholarly review is pending.",
+  "summary": "Hājar had searched between Ṣafā and Marwah for help for herself and her little son Ismāʿīl. At Marwah she heard something. She quietened herself to listen again.",
+  "sections": [
+    {
+      "heading": "Hadith account",
+      "certainty": "editorial",
+      "label": "Story 11 · PDF pp. 26–27",
+      "paragraphs": [
+        "At the place of Zamzam she saw an angel digging. Water flowed. Hājar gathered earth around it and filled her water skin. The search was over, but there was still work to do."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 11 · PDF pp. 26–27",
+      "paragraphs": [
+        "Which moment called for stillness and which called for action?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Trust in Allah can accompany both careful listening and hard work."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3364",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://sunnah.com/bukhari:3364"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 11 · PDF pp. 26–27",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Listening place",
+        "Marwah"
+      ],
+      [
+        "Source of water",
+        "Zamzam"
+      ],
+      [
+        "Container",
+        "Water skin"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "excellent_039",
+  "title": "A Greeting Around the Corner",
+  "subtitle": "Returning salām",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_039",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 39 · PDF p. 72. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "“Assalāmu ʿalaykum!” came a voice around the corner. Salma recognised the neighbour who delivered bread.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 39 · PDF p. 72",
+      "paragraphs": [
+        "“Wa ʿalaykum as-salām wa raḥmatullāh,” she replied, wishing him peace and Allah’s mercy. Her little brother spotted the extra words. On the way home they practised both replies, the short one and the longer one."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 39 · PDF p. 72",
+      "paragraphs": [
+        "How does a greeting feel when someone answers warmly?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Return a greeting with its equal or something better."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:86",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/4/86"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 39 · PDF p. 72",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First wish",
+        "Peace"
+      ],
+      [
+        "Added wish",
+        "Mercy"
+      ],
+      [
+        "Neighbour’s delivery",
+        "Bread"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "excellent_054",
+  "title": "Who Saw the Sale?",
+  "subtitle": "Honest testimony",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_054",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 54 · PDF pp. 90–91. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Naim saw a rider leading a brown horse from the market. Later a friend told him that the rider had bought it that morning.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 54 · PDF pp. 90–91",
+      "paragraphs": [
+        "When asked about the sale, Naim explained exactly what he had seen and what he had only heard. He could describe the horse, but he had seen no money change hands."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 54 · PDF pp. 90–91",
+      "paragraphs": [
+        "How would you introduce a detail you heard from someone else?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Separate what you witnessed from what you were told."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:36",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/17/36"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 54 · PDF pp. 90–91",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Observed",
+        "Rider with horse"
+      ],
+      [
+        "Reported",
+        "Purchase"
+      ],
+      [
+        "Unknown to Naim",
+        "Payment details"
+      ]
+    ]
+  }
+}

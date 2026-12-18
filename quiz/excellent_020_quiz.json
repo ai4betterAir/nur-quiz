@@ -1,0 +1,40 @@
+[
+  {
+    "question": "What did Yusuf notice was missing from the picnic list?",
+    "options": [
+      "A plan for rubbish",
+      "Something to drink",
+      "A fruit snack",
+      "Something to eat"
+    ],
+    "answer": "A plan for rubbish",
+    "explanation": "The list covered eating but left out clearing away.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_020",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who benefited even though they missed the picnic?",
+    "options": [
+      "The next family",
+      "Only the sandwich maker",
+      "Only the fruit seller",
+      "Only Yusuf"
+    ],
+    "answer": "The next family",
+    "explanation": "The clean table was ready for other visitors.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_020",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

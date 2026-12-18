@@ -1,0 +1,40 @@
+[
+  {
+    "question": "What did the search cost Omar’s sister besides worry?",
+    "options": [
+      "Her lunch tin",
+      "Her bus ride",
+      "A new ring",
+      "A school book"
+    ],
+    "answer": "Her bus ride",
+    "explanation": "She spent so long searching that her bus left.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_024",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why was putting the ring back only part of the repair?",
+    "options": [
+      "The ring had changed colour.",
+      "The delay had consequences too.",
+      "The tin was locked.",
+      "The bus had taken the ring."
+    ],
+    "answer": "The delay had consequences too.",
+    "explanation": "He also needed to address the journey she missed.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_024",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "id": "excellent_050",
+  "title": "A Prayer After a Mistake",
+  "subtitle": "Ādam and his wife",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "excellent_050",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 50 · PDF p. 86. Qur’an account. Independent scholarly review is pending.",
+  "summary": "Ādam and his wife turned to Allah together. In their prayer they acknowledged that they had wronged themselves.",
+  "sections": [
+    {
+      "heading": "Qur’an account",
+      "certainty": "editorial",
+      "label": "Story 50 · PDF p. 86",
+      "paragraphs": [
+        "They asked their Lord for forgiveness and mercy, knowing how much they needed both. Notice how the prayer begins with taking responsibility and then asks for help."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 50 · PDF p. 86",
+      "paragraphs": [
+        "How could admitting a mistake change the way you ask for help?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Turn to Allah honestly when you have done wrong."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:23",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/7/23"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 50 · PDF p. 86",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Speakers",
+        "Ādam and his wife"
+      ],
+      [
+        "Admission",
+        "Wronging themselves"
+      ],
+      [
+        "Request",
+        "Forgiveness and mercy"
+      ]
+    ]
+  }
+}

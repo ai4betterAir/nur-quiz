@@ -1,0 +1,74 @@
+{
+  "id": "excellent_070",
+  "title": "A Traveller’s Request",
+  "subtitle": "Making duʿā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "excellent_070",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 70 · PDF p. 117. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A tired guest arrived after a long walk. His host offered a seat, water and time to rest. Later the guest sat quietly by the window.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 70 · PDF p. 117",
+      "paragraphs": [
+        "He thought about how easily he had asked his host for water. He had also been carrying a worry about home. In his own words he asked Allah to care for his family."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 70 · PDF p. 117",
+      "paragraphs": [
+        "What worry could you put into a simple prayer?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Allah is near and hears those who call on Him."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:186",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/2/186"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 70 · PDF p. 117",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Guest’s need",
+        "Water"
+      ],
+      [
+        "Quiet spot",
+        "Window"
+      ],
+      [
+        "Concern",
+        "Family at home"
+      ]
+    ]
+  }
+}

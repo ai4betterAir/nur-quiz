@@ -1,0 +1,40 @@
+[
+  {
+    "question": "Why did a contestant put down his pen?",
+    "options": [
+      "He wanted time to think.",
+      "He had won already.",
+      "He disliked writing.",
+      "He needed more ink."
+    ],
+    "answer": "He wanted time to think.",
+    "explanation": "He wanted to avoid a hasty reply.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_076",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which next step fits the contestant’s reasoning?",
+    "options": [
+      "Check what happened once calm.",
+      "Blame the closest pupil.",
+      "Repeat the rumour widely.",
+      "Send the first angry reply."
+    ],
+    "answer": "Check what happened once calm.",
+    "explanation": "A pause gives him time to check before deciding.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_076",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

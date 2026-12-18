@@ -1,0 +1,94 @@
+{
+  "id": "excellent_009",
+  "title": "A Way Back to Mother",
+  "subtitle": "Mūsā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "excellent_009",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 9 · PDF pp. 22–23. Qur’an account. Independent scholarly review is pending.",
+  "summary": "Allah promised the mother of Mūsā that her baby would come back to her. While they were apart, a difficulty arose. The baby would not feed from the women brought to nurse him.",
+  "sections": [
+    {
+      "heading": "Qur’an account",
+      "certainty": "editorial",
+      "label": "Story 9 · PDF pp. 22–23",
+      "paragraphs": [
+        "His sister offered to direct the household to a family who could care for him. That difficulty became the opening through which mother and baby were reunited."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 9 · PDF pp. 22–23",
+      "paragraphs": [
+        "Can a problem help us notice a possibility we missed?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The account connects an unexpected difficulty with a promised reunion."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:7",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/28/7"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:12",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/28/12"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:13",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/28/13"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 9 · PDF pp. 22–23",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Needed milk",
+        "Mūsā"
+      ],
+      [
+        "Suggested a family",
+        "His sister"
+      ],
+      [
+        "Found relief",
+        "His mother"
+      ]
+    ]
+  }
+}

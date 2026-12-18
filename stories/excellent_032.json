@@ -1,0 +1,74 @@
+{
+  "id": "excellent_032",
+  "title": "Tracks Across the Field",
+  "subtitle": "Signs in creation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "excellent_032",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 32 · PDF pp. 64–65. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Tiny prints crossed the freshly watered field. The farmer’s son could tell a bird had passed even though he had missed its visit.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 32 · PDF pp. 64–65",
+      "paragraphs": [
+        "His father asked him to look farther, from the sky above the field to the patterns on his own fingertips. The Qur’an invites us to notice signs around us and in ourselves."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 32 · PDF pp. 64–65",
+      "paragraphs": [
+        "What detail in nature has made you pause lately?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Reflect on signs in the world and in yourself."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "41:53",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/41/53"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 32 · PDF pp. 64–65",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Field clue",
+        "Bird prints"
+      ],
+      [
+        "Above the field",
+        "Sky"
+      ],
+      [
+        "On the hand",
+        "Fingerprints"
+      ]
+    ]
+  }
+}

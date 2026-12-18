@@ -1,0 +1,84 @@
+{
+  "id": "excellent_083",
+  "title": "The Empty Basket",
+  "subtitle": "Patience in loss",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_083",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 83 · PDF p. 136. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Last season the family gave away baskets of plums. This year a storm knocked the fruit down before it ripened. Ali stared at his empty basket and cried.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 83 · PDF p. 136",
+      "paragraphs": [
+        "Dad sat beside him. They remembered that they belonged to Allah and would return to Him. Later, still sad about the harvest, they thanked a neighbour who came to help clear the branches."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 83 · PDF p. 136",
+      "paragraphs": [
+        "What kind of company might help someone after a loss?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Patience can live alongside sadness and gratitude."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:155",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/2/155"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:156",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/2/156"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 83 · PDF p. 136",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Fruit",
+        "Plums"
+      ],
+      [
+        "Cause of loss",
+        "Storm"
+      ],
+      [
+        "Help offered",
+        "Clearing branches"
+      ]
+    ]
+  }
+}

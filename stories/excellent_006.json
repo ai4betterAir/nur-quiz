@@ -1,0 +1,84 @@
+{
+  "id": "excellent_006",
+  "title": "Mum’s Favourite Hour",
+  "subtitle": "Parents",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_006",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 6 · PDF pp. 16–17. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Mum and Hamza did not share the same faith. They did share a love of garden birds. Since Mum’s eyesight had weakened, she missed watching them from the kitchen.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 6 · PDF pp. 16–17",
+      "paragraphs": [
+        "Every afternoon Hamza described the visitors at the feeder. One day Mum heard a familiar whistle and named the bird before he could. Now they each had something to teach the other."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 6 · PDF pp. 16–17",
+      "paragraphs": [
+        "What interest could you share with an older relative?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Differences in belief still leave room for kindness to parents."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "31:14",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/31/14"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "31:15",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/31/15"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 6 · PDF pp. 16–17",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Their shared interest",
+        "Birds"
+      ],
+      [
+        "Hamza offered",
+        "Descriptions"
+      ],
+      [
+        "Mum recognised",
+        "A whistle"
+      ]
+    ]
+  }
+}

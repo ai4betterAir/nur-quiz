@@ -1,0 +1,84 @@
+{
+  "id": "excellent_002",
+  "title": "A Boast About Fire",
+  "subtitle": "Pride",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "excellent_002",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 2 · PDF pp. 8–9. Qur’an account. Independent scholarly review is pending.",
+  "summary": "Allah commanded that Ādam be honoured. The angels obeyed. Iblīs, who was one of the jinn, refused.",
+  "sections": [
+    {
+      "heading": "Qur’an account",
+      "certainty": "editorial",
+      "label": "Story 2 · PDF pp. 8–9",
+      "paragraphs": [
+        "Asked what had stopped him, he compared the fire from which he was created with the clay from which Ādam was created. He claimed to be better. His whole answer was about rank. He had ignored the command."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 2 · PDF pp. 8–9",
+      "paragraphs": [
+        "What can we do when we catch ourselves looking down on someone?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Pride can distract us from what we ought to do."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:50",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/18/50"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:12",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/7/12"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 2 · PDF pp. 8–9",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Ādam",
+        "Clay"
+      ],
+      [
+        "Iblīs",
+        "Fire"
+      ],
+      [
+        "His mistake",
+        "Pride"
+      ]
+    ]
+  }
+}

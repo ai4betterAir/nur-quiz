@@ -1,0 +1,84 @@
+{
+  "id": "excellent_045",
+  "title": "The Last Piece of the Puzzle",
+  "subtitle": "Attention in prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "excellent_045",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 45 · PDF p. 80. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Only one piece was missing from Bilal’s puzzle. When he stood to pray, he kept thinking of the gap beside the blue boat.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 45 · PDF p. 80",
+      "paragraphs": [
+        "He gently brought his attention back to the words he was reciting. Before the next prayer he packed the puzzle away and gave himself a quiet moment to settle."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 45 · PDF p. 80",
+      "paragraphs": [
+        "What distraction could you put aside before prayer?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Approach prayer with humility and attention."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "23:1",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/23/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "23:2",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/23/2"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 45 · PDF p. 80",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Distraction",
+        "Puzzle"
+      ],
+      [
+        "Picture detail",
+        "Blue boat"
+      ],
+      [
+        "Focus",
+        "Words of prayer"
+      ]
+    ]
+  }
+}

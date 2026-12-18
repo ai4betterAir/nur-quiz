@@ -1,0 +1,94 @@
+{
+  "id": "excellent_052",
+  "title": "Footsteps in the Rain",
+  "subtitle": "Showing off",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "excellent_052",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 52 · PDF p. 88. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Rain tapped on the roof as a man prayed. Hearing footsteps behind him, he made his recitation louder. He hoped the visitor would admire his voice.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 52 · PDF p. 88",
+      "paragraphs": [
+        "Afterwards he turned around. A wet dog was sheltering by the door. Embarrassed, he thought about why he had changed his voice in the first place."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 52 · PDF p. 88",
+      "paragraphs": [
+        "How could you notice the wish to impress others and refocus?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Keep worship sincere even when someone might be watching."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "107:4",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/107/4"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "107:5",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/107/5"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "107:6",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/107/6"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 52 · PDF p. 88",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Weather",
+        "Rain"
+      ],
+      [
+        "Visitor",
+        "Dog"
+      ],
+      [
+        "Change",
+        "Louder voice"
+      ]
+    ]
+  }
+}

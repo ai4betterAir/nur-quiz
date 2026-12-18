@@ -1,0 +1,74 @@
+{
+  "id": "excellent_028",
+  "title": "Two Moments at Home",
+  "subtitle": "Daily remembrance",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "excellent_028",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 28 · PDF p. 58. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "When Yusuf came home with groceries, he remembered Allah as he stepped inside. His little brother followed him to the kitchen.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 28 · PDF p. 58",
+      "paragraphs": [
+        "At dinner Yusuf mentioned Allah’s name again. His brother looked puzzled. Yusuf explained that coming home and beginning a meal were two different chances to remember Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 28 · PDF p. 58",
+      "paragraphs": [
+        "Which two parts of your day could remind you of Allah?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Remember Allah when entering home and when eating."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2018a",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://sunnah.com/muslim:2018a"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 28 · PDF p. 58",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "At the door",
+        "Entering home"
+      ],
+      [
+        "At the table",
+        "Beginning dinner"
+      ],
+      [
+        "Daily habit",
+        "Remembrance"
+      ]
+    ]
+  }
+}

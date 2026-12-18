@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **5,742 questions** across 1,201 readings. These include 1,183 stories with 5,556 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. My First Quran Storybook added 168 questions in 42 readings. Story of Prophet Isa added 48 questions in 12 readings. The Amazing Story of Prophet Musa and Isa added 60 questions in 15 readings and reused 12 readings from Book 35. That makes 5,285 additions in 1,151 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,872 active questions across the site.
+Islamic Studies now has **5,912 questions** across 1,286 readings. These include 1,268 stories with 5,726 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. My First Quran Storybook added 168 questions in 42 readings. Story of Prophet Isa added 48 questions in 12 readings. The Amazing Story of Prophet Musa and Isa added 60 questions in 15 readings and reused 12 readings from Book 35. Excellent Stories · Volume 1 added 170 questions in 85 readings. That makes 5,455 additions in 1,236 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 6,042 active questions across the site.
+
+[Open Excellent Stories · Volume 1](https://ai4betterair.github.io/nur-quiz/excellent.html) · [Review all 85 readings](excellent-plan.md)
 
 [Open The Amazing Story of Prophet Musa and Isa](https://ai4betterair.github.io/nur-quiz/musaisa.html) · [Review 15 new and 12 shared readings](musaisa-plan.md)
 
@@ -120,7 +122,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | My First Quran Storybook | 42 | 168 | Seven sections and 126 unscored matches. [Page map and sources](firstquran-plan.md). |
 | Story of Prophet Isa | 12 | 48 | Four sections and 36 unscored matches. [Page map and sources](isakids-plan.md). |
 | The Amazing Story of Prophet Musa and Isa | 15 | 60 | Only new readings and questions counted. [Page map and shared lessons](musaisa-plan.md). |
-| **Total** | **1,151** | **5,285** | |
+| Excellent Stories · Volume 1 | 85 | 170 | Ten sections and 255 unscored matches. [Page map and sources](excellent-plan.md). |
+| **Total** | **1,236** | **5,455** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -128,15 +131,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 593 | 606 |
-| Hadith | 5 | 741 | 746 |
-| Seerah | 28 | 910 | 938 |
+| Qur’an | 13 | 607 | 620 |
+| Hadith | 5 | 757 | 762 |
+| Seerah | 28 | 912 | 940 |
 | Fiqh (Islamic Rulings) | 5 | 210 | 215 |
 | Islamic History | 21 | 537 | 558 |
-| Prophets in Islam | 375 | 717 | 1092 |
-| Worship (Ibadah) | 5 | 519 | 524 |
-| Islamic Manners and Character | 5 | 1058 | 1063 |
-| **Islamic Studies** | **457** | **5,285** | **5,742** |
+| Prophets in Islam | 375 | 731 | 1106 |
+| Worship (Ibadah) | 5 | 545 | 550 |
+| Islamic Manners and Character | 5 | 1156 | 1161 |
+| **Islamic Studies** | **457** | **5,455** | **5,912** |
 
 ## Review still needed
 
@@ -13495,3 +13498,768 @@ The Amazing Story of Prophet Musa and Isa · Reading 15 · Shade, manna and quai
 2. Which two gifts go on the food card together?
 3. Which question would help someone connect the previous reading to the third card?
 4. Why include shade in an activity about gratitude alongside food and water?
+
+### 1152. [A Sound Beside the Pulpit](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_001)
+
+Excellent Stories · Volume 1 · Story 1 · PDF pp. 6–7 · Notice distress even on an exciting day.
+
+[Answers and explanations](../quiz/excellent_001_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What changed before the palm cried?
+2. Which movement shows that he attended to the sound?
+
+### 1153. [A Boast About Fire](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_002)
+
+Excellent Stories · Volume 1 · Story 2 · PDF pp. 8–9 · Pride can distract us from what we ought to do.
+
+[Answers and explanations](../quiz/excellent_002_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Iblīs use to argue about rank?
+2. Why did that comparison fail to excuse his refusal?
+
+### 1154. [A Warning From Below](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_003)
+
+Excellent Stories · Volume 1 · Story 3 · PDF pp. 10–11 · Pay attention to people and creatures you might overlook.
+
+[Answers and explanations](../quiz/excellent_003_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Which danger did the ant foresee?
+2. What did Sulaymān want gratitude to lead to?
+
+### 1155. [A Seat on the Mat](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_004)
+
+Excellent Stories · Volume 1 · Story 4 · PDF pp. 12–13 · Everyone deserves a place without being judged by their clothes.
+
+[Answers and explanations](../quiz/excellent_004_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Which small movement made the boy feel unwelcome?
+2. Why was sharing the book a better repair than offering money?
+
+### 1156. [The Jug That Stayed](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_005)
+
+Excellent Stories · Volume 1 · Story 5 · PDF pp. 14–15 · A generous welcome includes giving people time.
+
+[Answers and explanations](../quiz/excellent_005_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What clue suggested the visitor felt rushed?
+2. How did the second jug help two groups at once?
+
+### 1157. [Mum’s Favourite Hour](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_006)
+
+Excellent Stories · Volume 1 · Story 6 · PDF pp. 16–17 · Differences in belief still leave room for kindness to parents.
+
+[Answers and explanations](../quiz/excellent_006_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Hamza’s descriptions help Mum enjoy again?
+2. What showed that Mum could teach Hamza too?
+
+### 1158. [Dinner in Two Pots](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_007)
+
+Excellent Stories · Volume 1 · Story 7 · PDF pp. 18–19 · Quiet help can protect a neighbour’s dignity.
+
+[Answers and explanations](../quiz/excellent_007_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Layla check before taking over dinner?
+2. Why does the pot come back full?
+
+### 1159. [A Pocket Full of Pebbles](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_008)
+
+Excellent Stories · Volume 1 · Story 8 · PDF pp. 20–21 · Small actions matter even when we forget them.
+
+[Answers and explanations](../quiz/excellent_008_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why was returning the pebbles harder than returning the stone?
+2. What do the forgotten remarks have in common with the pebbles?
+
+### 1160. [A Way Back to Mother](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_009)
+
+Excellent Stories · Volume 1 · Story 9 · PDF pp. 22–23 · The account connects an unexpected difficulty with a promised reunion.
+
+[Answers and explanations](../quiz/excellent_009_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Which need made the sister’s offer useful?
+2. What changed for the mother when the baby came back?
+
+### 1161. [The Reply Nobody Expected](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_010)
+
+Excellent Stories · Volume 1 · Story 10 · PDF pp. 24–25 · Listen to the meaning as well as the remarkable way it was delivered.
+
+[Answers and explanations](../quiz/excellent_010_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What made the crowd doubt that a conversation was possible?
+2. Which detail is about the meaning of the reply rather than the speaker’s age?
+
+### 1162. [Listening at Marwah](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_011)
+
+Excellent Stories · Volume 1 · Story 11 · PDF pp. 26–27 · Trust in Allah can accompany both careful listening and hard work.
+
+[Answers and explanations](../quiz/excellent_011_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did Hājar become quiet after all that movement?
+2. What did she do once the water appeared?
+
+### 1163. [Under One Cloak](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_012)
+
+Excellent Stories · Volume 1 · Story 12 · PDF pp. 28–29 · The cloak helps us remember an occasion when the Prophet ﷺ gathered members of his family.
+
+[Answers and explanations](../quiz/excellent_012_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Which two came under the cloak before Fāṭimah in this report?
+2. What makes the cloak a fitting reminder of this report?
+
+### 1164. [The Bus He Let Go](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_013)
+
+Excellent Stories · Volume 1 · Story 13 · PDF pp. 30–31 · Caring for someone can mean making time when it is inconvenient.
+
+[Answers and explanations](../quiz/excellent_013_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did Bilal stay at the stop?
+2. Which detail shows he still valued the outing?
+
+### 1165. [A Mountain in a Spoon](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_014)
+
+Excellent Stories · Volume 1 · Story 14 · PDF pp. 32–33 · Use your senses and think about what they show you.
+
+[Answers and explanations](../quiz/excellent_014_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What actually fitted on the spoon’s surface?
+2. Why did Lina need more than sight to solve the puzzle?
+
+### 1166. [Before Blowing the Whistle](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_015)
+
+Excellent Stories · Volume 1 · Story 15 · PDF pp. 34–35 · Pause before using authority to settle a personal score.
+
+[Answers and explanations](../quiz/excellent_015_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why was the referee tempted to give a harsher penalty?
+2. How did she test her own intention?
+
+### 1167. [The Pencil Had No Choice](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_016)
+
+Excellent Stories · Volume 1 · Story 16 · PDF pp. 36–37 · Taking responsibility makes repair possible.
+
+[Answers and explanations](../quiz/excellent_016_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did Farah lay the pencil down?
+2. Which action began the repair?
+
+### 1168. [The Stall at Midday](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_017)
+
+Excellent Stories · Volume 1 · Story 17 · PDF pp. 38–39 · Plan work around worship.
+
+[Answers and explanations](../quiz/excellent_017_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did closing the stall surprise the nephew?
+2. Which plan would help Uncle respond promptly next Friday?
+
+### 1169. [The Sound Behind the Door](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_018)
+
+Excellent Stories · Volume 1 · Story 18 · PDF pp. 40–41 · Separate what you know from what you guess.
+
+[Answers and explanations](../quiz/excellent_018_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Which part of Aisha’s first account was a guess?
+2. What did checking the room establish?
+
+### 1170. [The Interrupted Visit](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_019)
+
+Excellent Stories · Volume 1 · Story 19 · PDF pp. 42–43 · A pause in a conversation can hide a kindness.
+
+[Answers and explanations](../quiz/excellent_019_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Where was the host going between conversations?
+2. Why was reading aloud a thoughtful offer?
+
+### 1171. [The Job Nobody Listed](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_020)
+
+Excellent Stories · Volume 1 · Story 20 · PDF pp. 44–45 · Useful work includes the tasks people forget to assign.
+
+[Answers and explanations](../quiz/excellent_020_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Yusuf notice was missing from the picnic list?
+2. Who benefited even though they missed the picnic?
+
+### 1172. [Five Verses About an Army](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_021)
+
+Excellent Stories · Volume 1 · Story 21 · PDF pp. 46–47 · Even an enormous force cannot overcome Allah’s power.
+
+[Answers and explanations](../quiz/excellent_021_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did the flocks carry against the army?
+2. Why compare the first animal with the last image?
+
+### 1173. [Two in a Cave](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_022)
+
+Excellent Stories · Volume 1 · Story 22 · PDF pp. 48–49 · A companion can help someone remember Allah in a frightening moment.
+
+[Answers and explanations](../quiz/excellent_022_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Which part of the cave account describes a change of feeling?
+2. Why can a reader explain the reassurance without describing the entrance?
+
+### 1174. [Carry the Light Ahead](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_023)
+
+Excellent Stories · Volume 1 · Story 23 · PDF pp. 50–51 · Give while there is an opportunity to help.
+
+[Answers and explanations](../quiz/excellent_023_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What was wrong with the lantern’s position for Amal?
+2. How did Dad move his gift forward in time?
+
+### 1175. [A Ring in the Lunch Tin](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_024)
+
+Excellent Stories · Volume 1 · Story 24 · PDF pp. 52–53 · Respect other people’s belongings and time.
+
+[Answers and explanations](../quiz/excellent_024_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did the search cost Omar’s sister besides worry?
+2. Why was putting the ring back only part of the repair?
+
+### 1176. [Stop at the Gate](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_025)
+
+Excellent Stories · Volume 1 · Story 25 · PDF p. 54 · Hope can give us courage to put things right.
+
+[Answers and explanations](../quiz/excellent_025_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did Rida hesitate at the gate?
+2. How did hope change Rida’s next action?
+
+### 1177. [Halfway Through Lunch](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_026)
+
+Excellent Stories · Volume 1 · Story 26 · PDF p. 55 · When you remember during a meal, you can still mention Allah’s name.
+
+[Answers and explanations](../quiz/excellent_026_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What had slipped Aisha’s mind at lunch?
+2. Which two points do the longer words at lunch mention?
+
+### 1178. [A Bridge Upstream](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_027)
+
+Excellent Stories · Volume 1 · Story 27 · PDF pp. 56–57 · Seek advice, make a sound decision and trust Allah.
+
+[Answers and explanations](../quiz/excellent_027_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did Dan look for another crossing?
+2. Which step gave Dan current information about the river route?
+
+### 1179. [Two Moments at Home](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_028)
+
+Excellent Stories · Volume 1 · Story 28 · PDF p. 58 · Remember Allah when entering home and when eating.
+
+[Answers and explanations](../quiz/excellent_028_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. When did Yusuf first remember Allah in the grocery story?
+2. Why did Yusuf mention Allah again at dinner?
+
+### 1180. [Tomorrow at the Cattle Market](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_029)
+
+Excellent Stories · Volume 1 · Story 29 · PDF pp. 59–60 · A plan for tomorrow depends on Allah’s will.
+
+[Answers and explanations](../quiz/excellent_029_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What uncertainty did Hamid’s daughter point out?
+2. Which sentence uses the phrase for a future intention?
+
+### 1181. [A Bag of Palm Trees](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_030)
+
+Excellent Stories · Volume 1 · Story 30 · PDF p. 61 · Make a hopeful plan and do the work it needs.
+
+[Answers and explanations](../quiz/excellent_030_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did Grandad call his bag a grove?
+2. Which action helped turn Grandad’s plan into growth?
+
+### 1182. [A Thank You in the Dark](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_031)
+
+Excellent Stories · Volume 1 · Story 31 · PDF pp. 62–63 · There can be reasons for gratitude on a difficult day.
+
+[Answers and explanations](../quiz/excellent_031_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. How did the sisters continue the story during the power cut?
+2. What did Maryam learn to appreciate while the book stayed shut?
+
+### 1183. [Tracks Across the Field](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_032)
+
+Excellent Stories · Volume 1 · Story 32 · PDF pp. 64–65 · Reflect on signs in the world and in yourself.
+
+[Answers and explanations](../quiz/excellent_032_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What suggested a bird had visited the wet field?
+2. Which pair fits the farmer’s invitation to look outside and at ourselves?
+
+### 1184. [When the Wheel Stopped](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_033)
+
+Excellent Stories · Volume 1 · Story 33 · PDF p. 66 · The changing day and night invite careful thought.
+
+[Answers and explanations](../quiz/excellent_033_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What happened when Grandma stopped pushing the treadle?
+2. Which observation would help Noor study her new question?
+
+### 1185. [The Golden Chain](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_034)
+
+Excellent Stories · Volume 1 · Story 34 · PDF p. 67 · Many teachers can pass on one clear teaching.
+
+[Answers and explanations](../quiz/excellent_034_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Whose names went on the golden paper links?
+2. What stayed the same across the different teachers in the chain?
+
+### 1186. [The Quietest Secret](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_035)
+
+Excellent Stories · Volume 1 · Story 35 · PDF p. 68 · Allah knows what we say and what we keep inside.
+
+[Answers and explanations](../quiz/excellent_035_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What could Sam’s brother hear from the blanket?
+2. What changed when Sam thought the words silently?
+
+### 1187. [The Crumb Ferry](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_036)
+
+Excellent Stories · Volume 1 · Story 36 · PDF p. 69 · Allah can provide for a creature through the help of others.
+
+[Answers and explanations](../quiz/excellent_036_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did the ant need a ferry in the fable?
+2. What did the frog contribute to the worm’s meal?
+
+### 1188. [A Grain Beside the Sea](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_037)
+
+Excellent Stories · Volume 1 · Story 37 · PDF p. 70 · Trust Allah while arranging care for those who depend on you.
+
+[Answers and explanations](../quiz/excellent_037_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Grandpa show Mum before her trip?
+2. How did the ant help Mum think about provision?
+
+### 1189. [Room to Stretch](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_038)
+
+Excellent Stories · Volume 1 · Story 38 · PDF p. 71 · Respect each person’s abilities when learning together.
+
+[Answers and explanations](../quiz/excellent_038_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why was Grandpa missing sentences at the reading?
+2. How did making space help Hana too?
+
+### 1190. [A Greeting Around the Corner](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_039)
+
+Excellent Stories · Volume 1 · Story 39 · PDF p. 72 · Return a greeting with its equal or something better.
+
+[Answers and explanations](../quiz/excellent_039_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Salma add to her reply to the bread seller?
+2. Which reply also meets the rule about returning a wish of peace?
+
+### 1191. [One Drop at a Time](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_040)
+
+Excellent Stories · Volume 1 · Story 40 · PDF p. 73 · Even a tiny good deed matters.
+
+[Answers and explanations](../quiz/excellent_040_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Where did the lizard put its drop?
+2. What could the beetle do with the dew?
+
+### 1192. [Safety in the Fire](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_041)
+
+Excellent Stories · Volume 1 · Story 41 · PDF pp. 74–75 · Allah protected Ibrāhīm from the fire.
+
+[Answers and explanations](../quiz/excellent_041_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Ibrāhīm’s opponents hope to defend?
+2. Which pair best describes the fire as Allah commanded it to be for Ibrāhīm?
+
+### 1193. [The Chase into the Sea](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_042)
+
+Excellent Stories · Volume 1 · Story 42 · PDF pp. 76–77 · Take a warning seriously while there is time to change.
+
+[Answers and explanations](../quiz/excellent_042_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. At what point in the pursuit did Pharaoh declare belief?
+2. Who could learn from the sign left after Pharaoh’s pursuit?
+
+### 1194. [Why Was I Chosen?](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_043)
+
+Excellent Stories · Volume 1 · Story 43 · PDF p. 78 · Recognise blessings from Allah and share their benefits.
+
+[Answers and explanations](../quiz/excellent_043_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What had Zain done on many afternoons?
+2. How did Zain share the benefit of his gift?
+
+### 1195. [A Heart With Room](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_044)
+
+Excellent Stories · Volume 1 · Story 44 · PDF p. 79 · Caring for parents can express love for Allah.
+
+[Answers and explanations](../quiz/excellent_044_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did Safa move the game outside?
+2. What helped Safa understand the two loves?
+
+### 1196. [The Last Piece of the Puzzle](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_045)
+
+Excellent Stories · Volume 1 · Story 45 · PDF p. 80 · Approach prayer with humility and attention.
+
+[Answers and explanations](../quiz/excellent_045_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What kept drawing Bilal’s thoughts away during prayer?
+2. What change did Bilal make before his next prayer?
+
+### 1197. [The Brothers Change Places](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_046)
+
+Excellent Stories · Volume 1 · Story 46 · PDF p. 81 · Leave room for people to choose better today.
+
+[Answers and explanations](../quiz/excellent_046_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Who stayed with the crates on Saturday?
+2. Why would calling one brother “always lazy” be unfair?
+
+### 1198. [The Camel Excuse](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_047)
+
+Excellent Stories · Volume 1 · Story 47 · PDF p. 82 · Admit a wrong, seek forgiveness and stop repeating it.
+
+[Answers and explanations](../quiz/excellent_047_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did campers start offering Adil help?
+2. Which step saved the campers from wasting more time?
+
+### 1199. [Two Kinds of Help](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_048)
+
+Excellent Stories · Volume 1 · Story 48 · PDF p. 83 · Seeking care and making duʿā can go together.
+
+[Answers and explanations](../quiz/excellent_048_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Huda and her father prepare in the waiting room?
+2. Which two actions did Huda combine when unwell?
+
+### 1200. [A Parcel Without a Name](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_049)
+
+Excellent Stories · Volume 1 · Story 49 · PDF pp. 84–85 · Give for Allah’s sake without expecting thanks.
+
+[Answers and explanations](../quiz/excellent_049_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did the children put with the bread instead of their names?
+2. Why were the children content without a thank-you note?
+
+### 1201. [A Prayer After a Mistake](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_050)
+
+Excellent Stories · Volume 1 · Story 50 · PDF p. 86 · Turn to Allah honestly when you have done wrong.
+
+[Answers and explanations](../quiz/excellent_050_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Ādam and his wife acknowledge in their prayer?
+2. Which two gifts did the couple seek after their admission?
+
+### 1202. [Gold for Supper](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_051)
+
+Excellent Stories · Volume 1 · Story 51 · PDF p. 87 · Wanting more can distract us from what we need.
+
+[Answers and explanations](../quiz/excellent_051_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did the collector ask for bread beside a golden apple?
+2. What did counting coins distract the collector from?
+
+### 1203. [Footsteps in the Rain](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_052)
+
+Excellent Stories · Volume 1 · Story 52 · PDF p. 88 · Keep worship sincere even when someone might be watching.
+
+[Answers and explanations](../quiz/excellent_052_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Who had actually come to the doorway during the rain?
+2. What made the change in the man’s voice a concern?
+
+### 1204. [Three Answers at the Building Site](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_053)
+
+Excellent Stories · Volume 1 · Story 53 · PDF p. 89 · Think about the purpose behind an ordinary task.
+
+[Answers and explanations](../quiz/excellent_053_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Which mason spoke about feeding his children?
+2. What did the visitor learn about doing careful work and serving others?
+
+### 1205. [Who Saw the Sale?](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_054)
+
+Excellent Stories · Volume 1 · Story 54 · PDF pp. 90–91 · Separate what you witnessed from what you were told.
+
+[Answers and explanations](../quiz/excellent_054_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Which detail could Naim confirm with his own eyes?
+2. Why did Naim mention his friend when explaining the purchase?
+
+### 1206. [Beside the Pillar](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_055)
+
+Excellent Stories · Volume 1 · Story 55 · PDF pp. 92–93 · Sincere repentance can lead to repair and a change of habit.
+
+[Answers and explanations](../quiz/excellent_055_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did the pillar remind Reem of?
+2. How did Reem try to prevent another late return?
+
+### 1207. [A Gift Across the Desert](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_056)
+
+Excellent Stories · Volume 1 · Story 56 · PDF p. 94 · Appreciate the care behind a gift even when plans go wrong.
+
+[Answers and explanations](../quiz/excellent_056_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What changed during the journey from the spring?
+2. Why was the friend grateful for a flask he set aside?
+
+### 1208. [The Pigeons and the Net](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_057)
+
+Excellent Stories · Volume 1 · Story 57 · PDF p. 95 · Check whether actions match words.
+
+[Answers and explanations](../quiz/excellent_057_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What made the pigeons stay on the roof?
+2. Which clue mattered more than the visitor’s clothing?
+
+### 1209. [Two Streets Running](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_058)
+
+Excellent Stories · Volume 1 · Story 58 · PDF pp. 96–97 · Check a report before passing it on and causing harm.
+
+[Answers and explanations](../quiz/excellent_058_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What started the rush on the two streets?
+2. How did the shopkeeper separate a fact from a guess?
+
+### 1210. [One Hour Left](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_059)
+
+Excellent Stories · Volume 1 · Story 59 · PDF pp. 98–99 · Ask Allah for more knowledge and use the time you have to learn.
+
+[Answers and explanations](../quiz/excellent_059_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Iman choose to study in the final hour?
+2. What showed that Iman wanted to keep learning?
+
+### 1211. [The Heavy Water Bag](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_060)
+
+Excellent Stories · Volume 1 · Story 60 · PDF pp. 100–101 · Ask what a neighbour needs and follow through.
+
+[Answers and explanations](../quiz/excellent_060_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did the neighbour do before taking the water bag?
+2. What made the neighbours’ later plan useful beyond one afternoon?
+
+### 1212. [The Strongest Player](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_061)
+
+Excellent Stories · Volume 1 · Story 61 · PDF pp. 102–103 · Self-control in anger is a form of strength.
+
+[Answers and explanations](../quiz/excellent_061_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Which moment in the imagined match shows restraint?
+2. Why can a player who loses a point still show strength?
+
+### 1213. [The Tenth Question](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_062)
+
+Excellent Stories · Volume 1 · Story 62 · PDF pp. 104–105 · Ask someone knowledgeable when you are unsure.
+
+[Answers and explanations](../quiz/excellent_062_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did Mariam hesitate to open her notebook?
+2. How did Mariam’s final question help her classmates?
+
+### 1214. [The Body Has a Right](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_063)
+
+Excellent Stories · Volume 1 · Story 63 · PDF pp. 106–109 · Leave room for rest and responsibilities alongside voluntary worship.
+
+[Answers and explanations](../quiz/excellent_063_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did the Prophet ﷺ advise ʿAbdullāh to include at night?
+2. Why were guests mentioned in the advice to ʿAbdullāh?
+
+### 1215. [Who Carries the Last Tile?](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_064)
+
+Excellent Stories · Volume 1 · Story 64 · PDF pp. 110–111 · A fair solution can give each side a part to play.
+
+[Answers and explanations](../quiz/excellent_064_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did the four teams disagree about?
+2. Why did a square cloth help settle the dispute?
+
+### 1216. [A Window for the Adhān](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_065)
+
+Excellent Stories · Volume 1 · Story 65 · PDF p. 112 · An everyday choice can have a thoughtful intention.
+
+[Answers and explanations](../quiz/excellent_065_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What could Farah hear from the lemon tree side?
+2. What showed that Farah followed through on her intention?
+
+### 1217. [One Starfish](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_066)
+
+Excellent Stories · Volume 1 · Story 66 · PDF p. 113 · Helping one still matters when many need help.
+
+[Answers and explanations](../quiz/excellent_066_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What troubled Omar as he watched the beach rescue?
+2. How did Omar help the rescue team?
+
+### 1218. [One Word on the Board](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_067)
+
+Excellent Stories · Volume 1 · Story 67 · PDF p. 114 · Speak about faith with courage and kindness.
+
+[Answers and explanations](../quiz/excellent_067_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Which word did Samira read from the board?
+2. What showed courage even though Samira’s voice shook?
+
+### 1219. [Still at the River](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_068)
+
+Excellent Stories · Volume 1 · Story 68 · PDF p. 115 · Forgiving a small hurt can help us leave it behind.
+
+[Answers and explanations](../quiz/excellent_068_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did the stranger do after splashing the travellers?
+2. What did being “still down at the river” mean?
+
+### 1220. [The Other Chair](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_069)
+
+Excellent Stories · Volume 1 · Story 69 · PDF p. 116 · Look at your own behaviour before judging a friend.
+
+[Answers and explanations](../quiz/excellent_069_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Whose words did the aunt use while interrupting Talha?
+2. How did Talha show he had learnt from the chair exercise?
+
+### 1221. [A Traveller’s Request](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_070)
+
+Excellent Stories · Volume 1 · Story 70 · PDF p. 117 · Allah is near and hears those who call on Him.
+
+[Answers and explanations](../quiz/excellent_070_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Who was on the traveller’s mind by the window?
+2. What did the guest do with the worry he was carrying?
+
+### 1222. [The Centre of the Page](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_071)
+
+Excellent Stories · Volume 1 · Story 71 · PDF p. 118 · Let devotion to Allah guide ordinary choices throughout the day.
+
+[Answers and explanations](../quiz/excellent_071_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What connected all the circles on the student’s page?
+2. Which note would fit beside school on the student’s page?
+
+### 1223. [A Cry in the Branches](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_072)
+
+Excellent Stories · Volume 1 · Story 72 · PDF p. 119 · Notice the ways Allah provides for living creatures.
+
+[Answers and explanations](../quiz/excellent_072_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did Yasir miss the parent bird at first?
+2. Which event best explains why the chick became quiet?
+
+### 1224. [From the Far End of Town](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_073)
+
+Excellent Stories · Volume 1 · Story 73 · PDF pp. 120–122 · Read closely for the reasons he gave and the good he wished for others.
+
+[Answers and explanations](../quiz/excellent_073_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did the man from the far end say about the messengers’ fees?
+2. Which wish shows the man still thought of his people?
+
+### 1225. [Shoes by the Door](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_074)
+
+Excellent Stories · Volume 1 · Story 74 · PDF p. 123 · Turn back to Allah and take a step towards repair.
+
+[Answers and explanations](../quiz/excellent_074_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Sami usually remember when he saw the shoes?
+2. What changed the meaning of the shoes for Sami?
+
+### 1226. [A Mountain of Gold](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_075)
+
+Excellent Stories · Volume 1 · Story 75 · PDF pp. 124–125 · Stand for justice when money or influence could sway you.
+
+[Answers and explanations](../quiz/excellent_075_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did the visitor want the council to skip?
+2. Why did the council set the bags outside?
+
+### 1227. [Questions for Nineteen](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_076)
+
+Excellent Stories · Volume 1 · Story 76 · PDF pp. 126–127 · Pause before anger turns into an unfair decision.
+
+[Answers and explanations](../quiz/excellent_076_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did a contestant put down his pen?
+2. Which next step fits the contestant’s reasoning?
+
+### 1228. [A Traveller Takes a Turn](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_077)
+
+Excellent Stories · Volume 1 · Story 77 · PDF pp. 128–129 · Everyone can contribute to a useful task.
+
+[Answers and explanations](../quiz/excellent_077_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What surprised the caravan about the washing-up volunteer?
+2. Why did the owner keep his turn on the list?
+
+### 1229. [Before My Own Name](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_078)
+
+Excellent Stories · Volume 1 · Story 78 · PDF p. 130 · Remember others in duʿā when they are away.
+
+[Answers and explanations](../quiz/excellent_078_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Whom did Zoya add to her own prayer?
+2. What made Zoya’s prayer a private kindness?
+
+### 1230. [The Last Bead](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_079)
+
+Excellent Stories · Volume 1 · Story 79 · PDF p. 131 · Look for fair ways to give to children without playing favourites.
+
+[Answers and explanations](../quiz/excellent_079_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. How many beads were left after both bracelets received four?
+2. Why did the shared bookmark help with fairness?
+
+### 1231. [A Few Steps Farther](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_080)
+
+Excellent Stories · Volume 1 · Story 80 · PDF pp. 132–133 · A small courtesy can honour time spent together.
+
+[Answers and explanations](../quiz/excellent_080_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Which way did the hill traveller walk for a short time?
+2. Why was the detour a gesture of kindness?
+
+### 1232. [Two Names at the Hearing](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_081)
+
+Excellent Stories · Volume 1 · Story 81 · PDF p. 134 · Give both sides equal respect from the start.
+
+[Answers and explanations](../quiz/excellent_081_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What was unequal before the hearing even began?
+2. Why did the friend request equal speaking time?
+
+### 1233. [The Spilled Jug](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_082)
+
+Excellent Stories · Volume 1 · Story 82 · PDF p. 135 · After controlling anger, look for a way to do good.
+
+[Answers and explanations](../quiz/excellent_082_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Amal do just before she might have shouted?
+2. Which action went beyond saying “I forgive you”?
+
+### 1234. [The Empty Basket](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_083)
+
+Excellent Stories · Volume 1 · Story 83 · PDF p. 136 · Patience can live alongside sadness and gratitude.
+
+[Answers and explanations](../quiz/excellent_083_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why was Ali’s basket empty this season?
+2. How could Ali show patience while still feeling sad?
+
+### 1235. [The Frog Wants Credit](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_084)
+
+Excellent Stories · Volume 1 · Story 84 · PDF p. 137 · Pride can distract us from the task in front of us.
+
+[Answers and explanations](../quiz/excellent_084_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. Why did the frog lose his grip above the pond?
+2. What tempted the frog to speak at the wrong moment?
+
+### 1236. [The Open Cage](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_085)
+
+Excellent Stories · Volume 1 · Story 85 · PDF pp. 138–140 · Look honestly at your habits and practise one change at a time.
+
+[Answers and explanations](../quiz/excellent_085_quiz.json) · [Source map](excellent-plan.md#reading-plan)
+
+1. What did Layla write on the bars of her drawing?
+2. Why did Layla erase a bar after listening to another idea?

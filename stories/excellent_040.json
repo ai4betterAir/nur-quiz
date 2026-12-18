@@ -1,0 +1,74 @@
+{
+  "id": "excellent_040",
+  "title": "One Drop at a Time",
+  "subtitle": "Small good deeds",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_040",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 40 · PDF p. 73. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "In a fable, a garden dried up. A little lizard carried a single drop of water to a seedling. “Will that water the whole garden?” asked a beetle.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 40 · PDF p. 73",
+      "paragraphs": [
+        "“It will reach this root,” said the lizard. The beetle looked down at the dew on a leaf. There was room beside the root for another drop."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 40 · PDF p. 73",
+      "paragraphs": [
+        "What small job could you start even if the whole task looks huge?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Even a tiny good deed matters."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "99:7",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/99/7"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 40 · PDF p. 73",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Carrier",
+        "Lizard"
+      ],
+      [
+        "Water source for beetle",
+        "Dew"
+      ],
+      [
+        "Destination",
+        "Root"
+      ]
+    ]
+  }
+}

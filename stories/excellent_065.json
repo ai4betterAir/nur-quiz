@@ -1,0 +1,74 @@
+{
+  "id": "excellent_065",
+  "title": "A Window for the Adhān",
+  "subtitle": "Purpose",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "excellent_065",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 65 · PDF p. 112. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A builder asked where to put a study window. Farah liked the view of the lemon tree. Her father noticed that the call to prayer could be heard clearly from that side too.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 65 · PDF p. 112",
+      "paragraphs": [
+        "“Then let’s make it a reminder,” said Farah. When she heard the adhān the next afternoon, she marked her page and got ready for prayer."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 65 · PDF p. 112",
+      "paragraphs": [
+        "Which ordinary feature of your home helps you remember something good?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An everyday choice can have a thoughtful intention."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://sunnah.com/bukhari:1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 65 · PDF p. 112",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "View",
+        "Lemon tree"
+      ],
+      [
+        "Sound",
+        "Adhān"
+      ],
+      [
+        "Reading pause",
+        "Bookmark"
+      ]
+    ]
+  }
+}

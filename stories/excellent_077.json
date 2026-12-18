@@ -1,0 +1,74 @@
+{
+  "id": "excellent_077",
+  "title": "A Traveller Takes a Turn",
+  "subtitle": "Cooperation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_077",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 77 · PDF pp. 128–129. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A traveller joined a caravan and put his name on the washing-up list. That evening another traveller recognised him as the owner of the guesthouse ahead.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 77 · PDF pp. 128–129",
+      "paragraphs": [
+        "“We could have done your share,” the others offered. He handed out the drying cloths. “Then when would I get a turn to help you?” Together they finished before sunset."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 77 · PDF pp. 128–129",
+      "paragraphs": [
+        "Which shared task would you like to take a turn at?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Everyone can contribute to a useful task."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:2",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/5/2"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 77 · PDF pp. 128–129",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Group",
+        "Caravan"
+      ],
+      [
+        "Volunteer’s business",
+        "Guesthouse"
+      ],
+      [
+        "Shared job",
+        "Washing up"
+      ]
+    ]
+  }
+}

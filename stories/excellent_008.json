@@ -1,0 +1,84 @@
+{
+  "id": "excellent_008",
+  "title": "A Pocket Full of Pebbles",
+  "subtitle": "Repentance",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_008",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 8 · PDF pp. 20–21. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A teacher put one large stone beside a handful of pebbles. Each child had to return the stones to their exact places in the garden.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 8 · PDF pp. 20–21",
+      "paragraphs": [
+        "Idris remembered the spot beside the gate for the large stone. The little ones were harder. Which came from the path? Which from the roses? He thought of the tiny unkind remarks he had forgotten by lunchtime."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 8 · PDF pp. 20–21",
+      "paragraphs": [
+        "How could you put one small wrong right today?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Small actions matter even when we forget them."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "99:7",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/99/7"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "99:8",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/99/8"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 8 · PDF pp. 20–21",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "One large stone",
+        "Gate"
+      ],
+      [
+        "Many small stones",
+        "Pebbles"
+      ],
+      [
+        "Hard to remember",
+        "Exact places"
+      ]
+    ]
+  }
+}

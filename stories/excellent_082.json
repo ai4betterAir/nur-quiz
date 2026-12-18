@@ -1,0 +1,74 @@
+{
+  "id": "excellent_082",
+  "title": "The Spilled Jug",
+  "subtitle": "Restraint and forgiveness",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_082",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 82 · PDF p. 135. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Water from a jug spilled across Amal’s carefully drawn map. She felt a shout rising and took a breath. Her little brother looked close to tears.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 82 · PDF p. 135",
+      "paragraphs": [
+        "“It was an accident. I forgive you,” she said. Then she fetched two towels and showed him how to blot the paper gently. They saved most of the map."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 82 · PDF p. 135",
+      "paragraphs": [
+        "Which was hardest here, holding back, forgiving or offering help?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "After controlling anger, look for a way to do good."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:134",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/3/134"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 82 · PDF p. 135",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Damaged work",
+        "Map"
+      ],
+      [
+        "Pause",
+        "Breath"
+      ],
+      [
+        "Tools",
+        "Towels"
+      ]
+    ]
+  }
+}

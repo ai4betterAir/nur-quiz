@@ -1,0 +1,74 @@
+{
+  "id": "excellent_014",
+  "title": "A Mountain in a Spoon",
+  "subtitle": "Seeing and thinking",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_014",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 14 · PDF pp. 32–33. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "In the curved back of a shiny spoon, Lina could see an entire mountain. She handed the spoon to her cousin and asked him to hold the mountain steady.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 14 · PDF pp. 32–33",
+      "paragraphs": [
+        "He laughed. The real mountain was still across the valley. A tiny reflection could show them something enormous. Lina thanked Allah for sight and for a mind that could tell the difference."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 14 · PDF pp. 32–33",
+      "paragraphs": [
+        "What else can you see reflected in something small?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Use your senses and think about what they show you."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:78",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/16/78"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 14 · PDF pp. 32–33",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Mirror surface",
+        "Spoon"
+      ],
+      [
+        "Across the valley",
+        "Mountain"
+      ],
+      [
+        "Tiny image",
+        "Reflection"
+      ]
+    ]
+  }
+}

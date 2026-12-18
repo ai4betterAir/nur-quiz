@@ -1,0 +1,74 @@
+{
+  "id": "excellent_036",
+  "title": "The Crumb Ferry",
+  "subtitle": "Provision",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_036",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 36 · PDF p. 69. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "In a fable, a little ant waited at a pool with a crumb almost as big as herself. A frog offered her a ride across.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 36 · PDF p. 69",
+      "paragraphs": [
+        "On the far bank a worm that could not see was waiting under a leaf. The ant shared the crumb. The frog realised that its short swim had been part of a longer delivery."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 36 · PDF p. 69",
+      "paragraphs": [
+        "Who helps bring food to your table before you see it?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Allah can provide for a creature through the help of others."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:6",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/11/6"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 36 · PDF p. 69",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Passenger",
+        "Ant"
+      ],
+      [
+        "Swimmer",
+        "Frog"
+      ],
+      [
+        "Under the leaf",
+        "Worm"
+      ]
+    ]
+  }
+}

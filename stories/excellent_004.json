@@ -1,0 +1,74 @@
+{
+  "id": "excellent_004",
+  "title": "A Seat on the Mat",
+  "subtitle": "Dignity",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_004",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 4 · PDF pp. 12–13. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "When a boy in patched trousers sat down, Sami pulled his clean jacket away. The boy saw him do it. The room suddenly felt very quiet.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 4 · PDF pp. 12–13",
+      "paragraphs": [
+        "Sami offered him a coin. The boy shook his head. He had come to hear the story. Sami apologised, put his jacket beside him and opened the book between them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 4 · PDF pp. 12–13",
+      "paragraphs": [
+        "How could Sami have welcomed him from the start?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Everyone deserves a place without being judged by their clothes."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:11",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/49/11"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 4 · PDF pp. 12–13",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Pulled away",
+        "Jacket"
+      ],
+      [
+        "Declined",
+        "Coin"
+      ],
+      [
+        "Shared",
+        "Book"
+      ]
+    ]
+  }
+}

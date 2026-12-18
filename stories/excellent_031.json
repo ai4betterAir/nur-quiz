@@ -1,0 +1,74 @@
+{
+  "id": "excellent_031",
+  "title": "A Thank You in the Dark",
+  "subtitle": "Gratitude",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_031",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 31 · PDF pp. 62–63. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A power cut spoiled Maryam’s reading evening. “What can we be thankful for now?” she asked. Her sister began telling the next part of the story from memory.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 31 · PDF pp. 62–63",
+      "paragraphs": [
+        "“Alhamdulillah,” Maryam said. She was grateful for a sister who remembered every funny voice. By the time the lights returned, the book was still closed."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 31 · PDF pp. 62–63",
+      "paragraphs": [
+        "Which gift did you notice only when something went wrong?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "There can be reasons for gratitude on a difficult day."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "14:7",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/14/7"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 31 · PDF pp. 62–63",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Lost light",
+        "Power cut"
+      ],
+      [
+        "Gift noticed",
+        "Sister’s memory"
+      ],
+      [
+        "Alhamdulillah",
+        "Praise be to Allah"
+      ]
+    ]
+  }
+}

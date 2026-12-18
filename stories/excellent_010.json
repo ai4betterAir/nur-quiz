@@ -1,0 +1,84 @@
+{
+  "id": "excellent_010",
+  "title": "The Reply Nobody Expected",
+  "subtitle": "ʿĪsā",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "excellent_010",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 10 · PDF pp. 24–25. Qur’an account. Independent scholarly review is pending.",
+  "summary": "Maryam pointed to her little son. The people wondered how they could have a conversation with a baby in a cradle.",
+  "sections": [
+    {
+      "heading": "Qur’an account",
+      "certainty": "editorial",
+      "label": "Story 10 · PDF pp. 24–25",
+      "paragraphs": [
+        "Then ʿĪsā spoke. He identified himself as Allah’s servant and spoke of Scripture and prophethood. There were two reasons to listen carefully. One was his age. The other was what he was saying."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 10 · PDF pp. 24–25",
+      "paragraphs": [
+        "How would you explain the difference between the sign and the message?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Listen to the meaning as well as the remarkable way it was delivered."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "19:29",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/19/29"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "19:30",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/19/30"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 10 · PDF pp. 24–25",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Pointed",
+        "Maryam"
+      ],
+      [
+        "Spoke",
+        "ʿĪsā"
+      ],
+      [
+        "Place of rest",
+        "Cradle"
+      ]
+    ]
+  }
+}

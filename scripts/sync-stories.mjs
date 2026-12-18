@@ -256,6 +256,11 @@ const collections = [
     first: "musaisa_begin", sharedFrom: "isakids", parts: 9, bookends: false
   },
   {
+    id: "excellent", title: "Excellent Stories · Volume 1", page: "excellent.html",
+    source: "586036358-Islamic-stories.pdf",
+    first: "excellent_001", parts: 10, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

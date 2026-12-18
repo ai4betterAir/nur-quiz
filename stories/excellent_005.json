@@ -1,0 +1,74 @@
+{
+  "id": "excellent_005",
+  "title": "The Jug That Stayed",
+  "subtitle": "Guests",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_005",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 5 · PDF pp. 14–15. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "After lunch, a visitor held out one hand for a quick rinse. Nura stood ready with a jug and basin. She noticed him glancing at the long line behind him.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 5 · PDF pp. 14–15",
+      "paragraphs": [
+        "She asked her brother to bring another jug for the queue. Now she could pour slowly and offer the visitor a clean towel. He washed both hands without hurrying."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 5 · PDF pp. 14–15",
+      "paragraphs": [
+        "Which small detail helps a guest feel at ease in your home?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A generous welcome includes giving people time."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6018",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://sunnah.com/bukhari:6018"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 5 · PDF pp. 14–15",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "For pouring",
+        "Jug"
+      ],
+      [
+        "For catching water",
+        "Basin"
+      ],
+      [
+        "For drying",
+        "Towel"
+      ]
+    ]
+  }
+}

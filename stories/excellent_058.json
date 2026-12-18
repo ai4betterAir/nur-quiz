@@ -1,0 +1,74 @@
+{
+  "id": "excellent_058",
+  "title": "Two Streets Running",
+  "subtitle": "Checking news",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_058",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 58 · PDF pp. 96–97. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A baker ran down East Street to catch a bus. Someone on West Street saw him and shouted that everyone was escaping. Soon people on both streets were running.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 58 · PDF pp. 96–97",
+      "paragraphs": [
+        "A shopkeeper asked the baker what he had seen. “The back of my bus!” he gasped. She took the answer back to the worried crowd."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 58 · PDF pp. 96–97",
+      "paragraphs": [
+        "What could you ask before forwarding a frightening message?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Check a report before passing it on and causing harm."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:6",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/49/6"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 58 · PDF pp. 96–97",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Runner",
+        "Baker"
+      ],
+      [
+        "Destination",
+        "Bus"
+      ],
+      [
+        "Fact checker",
+        "Shopkeeper"
+      ]
+    ]
+  }
+}

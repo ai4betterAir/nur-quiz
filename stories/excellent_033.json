@@ -1,0 +1,74 @@
+{
+  "id": "excellent_033",
+  "title": "When the Wheel Stopped",
+  "subtitle": "Reflection",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "excellent_033",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 33 · PDF p. 66. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "As Grandma spun wool, Noor watched the wheel turn. When Grandma stopped pushing the treadle, the wheel slowed to a stop.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 33 · PDF p. 66",
+      "paragraphs": [
+        "Outside the window the light was fading. One turning thing had made Noor curious about a much bigger pattern. She decided to watch how daylight gave way to night all week."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 33 · PDF p. 66",
+      "paragraphs": [
+        "What would you draw in a notebook about the evening sky?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The changing day and night invite careful thought."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:190",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/3/190"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 33 · PDF p. 66",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Material",
+        "Wool"
+      ],
+      [
+        "Tool",
+        "Spinning wheel"
+      ],
+      [
+        "Sky pattern",
+        "Day and night"
+      ]
+    ]
+  }
+}

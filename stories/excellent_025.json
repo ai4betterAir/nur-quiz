@@ -1,0 +1,74 @@
+{
+  "id": "excellent_025",
+  "title": "Stop at the Gate",
+  "subtitle": "Hope in mercy",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "excellent_025",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 25 · PDF p. 54. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "At the school gate Rida nearly turned back. She had copied a friend’s work twice. What was the use of trying again?",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 25 · PDF p. 54",
+      "paragraphs": [
+        "She remembered Allah’s invitation to people who had wronged themselves to keep hoping in His mercy. She went in, told her teacher and asked for a blank sheet."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 25 · PDF p. 54",
+      "paragraphs": [
+        "What might help a person take a first step back after a mistake?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Hope can give us courage to put things right."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "39:53",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/39/53"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 25 · PDF p. 54",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Place of doubt",
+        "Gate"
+      ],
+      [
+        "Wrong choice",
+        "Copying"
+      ],
+      [
+        "Fresh start",
+        "Blank sheet"
+      ]
+    ]
+  }
+}

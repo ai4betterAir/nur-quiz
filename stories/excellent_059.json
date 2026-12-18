@@ -1,0 +1,74 @@
+{
+  "id": "excellent_059",
+  "title": "One Hour Left",
+  "subtitle": "Seeking knowledge",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_059",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 59 · PDF pp. 98–99. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "There was one hour left before the library closed for the summer. Iman had spent all morning collecting books about stars without opening any.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 59 · PDF pp. 98–99",
+      "paragraphs": [
+        "She picked one question about the moon and sat beside the librarian. They found a diagram together. Before leaving she wrote one answer and two new questions in her notebook."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 59 · PDF pp. 98–99",
+      "paragraphs": [
+        "What would you most like to learn in a spare hour?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ask Allah for more knowledge and use the time you have to learn."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "20:114",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/20/114"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 59 · PDF pp. 98–99",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Deadline",
+        "Library closing"
+      ],
+      [
+        "Helper",
+        "Librarian"
+      ],
+      [
+        "Visual aid",
+        "Diagram"
+      ]
+    ]
+  }
+}

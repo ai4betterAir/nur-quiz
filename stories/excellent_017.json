@@ -1,0 +1,74 @@
+{
+  "id": "excellent_017",
+  "title": "The Stall at Midday",
+  "subtitle": "Friday prayer",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "excellent_017",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 17 · PDF pp. 38–39. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Customers were still choosing scarves when the call to Friday prayer sounded. Uncle Musa had spent an hour arranging the stall. Now he began covering it.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 17 · PDF pp. 38–39",
+      "paragraphs": [
+        "His nephew wondered why he would stop at the busiest moment. Uncle showed him the verse about setting trade aside for Friday prayer. The scarves could wait."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 17 · PDF pp. 38–39",
+      "paragraphs": [
+        "How could the stall be prepared before the call next week?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Plan work around worship."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "62:9",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/62/9"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 17 · PDF pp. 38–39",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Goods",
+        "Scarves"
+      ],
+      [
+        "Signal",
+        "Call to prayer"
+      ],
+      [
+        "Paused activity",
+        "Trading"
+      ]
+    ]
+  }
+}

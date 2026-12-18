@@ -1,0 +1,74 @@
+{
+  "id": "excellent_015",
+  "title": "Before Blowing the Whistle",
+  "subtitle": "Intention",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_015",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 15 · PDF pp. 34–35. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "The referee had just been teased by a player. Seconds later the same player chased the ball out of bounds. The referee felt a sudden urge to send him off.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 15 · PDF pp. 34–35",
+      "paragraphs": [
+        "She paused. Would she give that penalty to anyone else? She awarded the usual throw-in and dealt with the teasing separately after the game."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 15 · PDF pp. 34–35",
+      "paragraphs": [
+        "What question could help you check your motive when angry?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Pause before using authority to settle a personal score."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://sunnah.com/bukhari:1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 15 · PDF pp. 34–35",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Role",
+        "Referee"
+      ],
+      [
+        "Ordinary restart",
+        "Throw-in"
+      ],
+      [
+        "Separate issue",
+        "Teasing"
+      ]
+    ]
+  }
+}

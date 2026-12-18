@@ -1,0 +1,74 @@
+{
+  "id": "excellent_007",
+  "title": "Dinner in Two Pots",
+  "subtitle": "Neighbours",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_007",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 7 · PDF pp. 18–19. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Three evenings in a row, Layla saw her neighbour come home late carrying shopping bags for other people. Today he sat on the step, too tired to cook.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 7 · PDF pp. 18–19",
+      "paragraphs": [
+        "Layla asked him privately if he would like some stew. He said yes. She and Dad filled a small pot and took it over. Next week he brought back the pot full of soup."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 7 · PDF pp. 18–19",
+      "paragraphs": [
+        "How can we offer food without putting someone on the spot?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Quiet help can protect a neighbour’s dignity."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:36",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/4/36"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 7 · PDF pp. 18–19",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First meal",
+        "Stew"
+      ],
+      [
+        "How she asked",
+        "Privately"
+      ],
+      [
+        "Meal returned",
+        "Soup"
+      ]
+    ]
+  }
+}

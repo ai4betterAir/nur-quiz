@@ -1,0 +1,74 @@
+{
+  "id": "excellent_055",
+  "title": "Beside the Pillar",
+  "subtitle": "Sincere repentance",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "excellent_055",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 55 · PDF pp. 92–93. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Each time she passed the hall pillar, Reem remembered a promise she had broken there. She had agreed to return a borrowed book before the holidays.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 55 · PDF pp. 92–93",
+      "paragraphs": [
+        "Today she stopped, asked Allah to forgive her and took the book straight to its owner. Together they marked a return date for the next loan."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 55 · PDF pp. 92–93",
+      "paragraphs": [
+        "What practical change could help you keep a promise next time?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Sincere repentance can lead to repair and a change of habit."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "66:8",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/66/8"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 55 · PDF pp. 92–93",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Reminder",
+        "Pillar"
+      ],
+      [
+        "Overdue item",
+        "Book"
+      ],
+      [
+        "Future safeguard",
+        "Return date"
+      ]
+    ]
+  }
+}

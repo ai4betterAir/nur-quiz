@@ -1,0 +1,40 @@
+[
+  {
+    "question": "Which part of Aisha’s first account was a guess?",
+    "options": [
+      "A broken window",
+      "A rolling ball",
+      "A loud sound",
+      "A nearby room"
+    ],
+    "answer": "A broken window",
+    "explanation": "She had never seen broken glass.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_018",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What did checking the room establish?",
+    "options": [
+      "Who had dropped the tray",
+      "Why the door was open",
+      "Who owned the ball",
+      "The windows were intact."
+    ],
+    "answer": "The windows were intact.",
+    "explanation": "Seeing whole windows ruled out her first explanation without answering everything.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_018",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

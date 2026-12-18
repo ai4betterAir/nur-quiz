@@ -9,6 +9,10 @@ function readingNav(story, quiz, back, kicker) {
   const candidates = booksFor(story.id);
   const book = candidates.find(item => item.id === params.get("book")) || candidates[0];
   if (!book) return null;
+  if (book.id === "excellent") {
+    try { localStorage.setItem("noorverse.excellent.bookmark", story.id); }
+    catch { /* Reading still works without browser storage. */ }
+  }
   const newOnly = book.newPrefix && story.id.startsWith(book.newPrefix) &&
     params.get("view") === "new";
   const context = id => booksFor(id)[0] === book ? "" : "&book=" + encodeURIComponent(book.id);

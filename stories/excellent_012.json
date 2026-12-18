@@ -1,0 +1,74 @@
+{
+  "id": "excellent_012",
+  "title": "Under One Cloak",
+  "subtitle": "The Prophet’s family",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "excellent_012",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 12 · PDF pp. 28–29. Hadith account. Independent scholarly review is pending.",
+  "summary": "ʿĀ’ishah described a morning when the Prophet ﷺ wore a striped cloak. Al-Ḥasan came and the Prophet ﷺ wrapped him in it. Al-Ḥusayn joined them too.",
+  "sections": [
+    {
+      "heading": "Hadith account",
+      "certainty": "editorial",
+      "label": "Story 12 · PDF pp. 28–29",
+      "paragraphs": [
+        "Then Fāṭimah and ʿAlī came under the cloak. The Prophet ﷺ recited words about the people of his household. The report brings a family gathering to life through one simple object."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 12 · PDF pp. 28–29",
+      "paragraphs": [
+        "Which familiar object brings your family together?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The cloak helps us remember an occasion when the Prophet ﷺ gathered members of his family."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "2424",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://sunnah.com/muslim:2424"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 12 · PDF pp. 28–29",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Narrator",
+        "ʿĀ’ishah"
+      ],
+      [
+        "First to join",
+        "Al-Ḥasan"
+      ],
+      [
+        "Garment",
+        "Striped cloak"
+      ]
+    ]
+  }
+}

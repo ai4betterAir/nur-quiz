@@ -1,0 +1,74 @@
+{
+  "id": "excellent_053",
+  "title": "Three Answers at the Building Site",
+  "subtitle": "Intention",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_053",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 53 · PDF p. 89. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Three masons chipped stone side by side. Asked about their work, the first described cutting a straight edge. The second spoke of earning dinner for his children.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 53 · PDF p. 89",
+      "paragraphs": [
+        "The third pictured a masjid where neighbours could pray together. He hoped the work would please Allah. The visitor realised a single worker could hold all three thoughts."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 53 · PDF p. 89",
+      "paragraphs": [
+        "What good intentions could you bring to a job you do every day?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Think about the purpose behind an ordinary task."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://sunnah.com/bukhari:1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 53 · PDF p. 89",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First mason",
+        "Straight edge"
+      ],
+      [
+        "Second mason",
+        "Family meal"
+      ],
+      [
+        "Third mason",
+        "Place of prayer"
+      ]
+    ]
+  }
+}

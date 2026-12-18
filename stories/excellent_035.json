@@ -1,0 +1,84 @@
+{
+  "id": "excellent_035",
+  "title": "The Quietest Secret",
+  "subtitle": "Allah’s knowledge",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_035",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 35 · PDF p. 68. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "“Can I whisper so softly that nobody hears?” Sam asked. He tried behind the curtain, then under a blanket. His brother could hear only a rustle.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 35 · PDF p. 68",
+      "paragraphs": [
+        "“What if I just think the words?” Sam wondered. His brother would never guess them, but Allah already knew what was in his heart."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 35 · PDF p. 68",
+      "paragraphs": [
+        "How can knowing that Allah understands a silent worry bring comfort?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Allah knows what we say and what we keep inside."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "67:13",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/67/13"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "67:14",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/67/14"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 35 · PDF p. 68",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Hiding place",
+        "Curtain"
+      ],
+      [
+        "Sound heard",
+        "Rustle"
+      ],
+      [
+        "Words kept inside",
+        "Thoughts"
+      ]
+    ]
+  }
+}

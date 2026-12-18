@@ -1,0 +1,40 @@
+[
+  {
+    "question": "Where was the host going between conversations?",
+    "options": [
+      "To the market",
+      "To his mother’s room",
+      "To buy a book",
+      "To answer the gate"
+    ],
+    "answer": "To his mother’s room",
+    "explanation": "He was helping his mother read.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_019",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why was reading aloud a thoughtful offer?",
+    "options": [
+      "It made the host leave.",
+      "The visitor could join in the care.",
+      "It tested the mother.",
+      "It ended the visit."
+    ],
+    "answer": "The visitor could join in the care.",
+    "explanation": "The guest found a way for everyone to share the time.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_019",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

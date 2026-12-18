@@ -1,0 +1,84 @@
+{
+  "id": "excellent_049",
+  "title": "A Parcel Without a Name",
+  "subtitle": "Sincere giving",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_049",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 49 · PDF pp. 84–85. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Two children packed flatbread for a family who needed supper. One reached for a card to write their names, then stopped.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 49 · PDF pp. 84–85",
+      "paragraphs": [
+        "“How will they know whom to thank?” she asked. Her brother slipped in a list of ingredients instead. They wanted Allah’s pleasure, and the family needed to know what was in the bread."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 49 · PDF pp. 84–85",
+      "paragraphs": [
+        "What information might help the person receiving a gift?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Give for Allah’s sake without expecting thanks."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "76:8",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/76/8"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "76:9",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/76/9"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 49 · PDF pp. 84–85",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Gift",
+        "Flatbread"
+      ],
+      [
+        "Useful note",
+        "Ingredients"
+      ],
+      [
+        "Intention",
+        "Allah’s pleasure"
+      ]
+    ]
+  }
+}

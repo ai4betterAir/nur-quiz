@@ -1,0 +1,74 @@
+{
+  "id": "excellent_084",
+  "title": "The Frog Wants Credit",
+  "subtitle": "Pride",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_084",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 84 · PDF p. 137. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "In a fable, two geese held the ends of a stick while a frog gripped the middle with his mouth. Together they flew over a pond.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 84 · PDF p. 137",
+      "paragraphs": [
+        "“Whose clever idea was that?” called a duck. The frog opened his mouth to claim the credit and splashed straight into the pond. The geese circled back to find him floating among the lilies."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 84 · PDF p. 137",
+      "paragraphs": [
+        "When might the urge to take credit make you forget your part in a team?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Pride can distract us from the task in front of us."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "31:18",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/31/18"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 84 · PDF p. 137",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Ends of the stick",
+        "Geese"
+      ],
+      [
+        "Middle grip",
+        "Frog"
+      ],
+      [
+        "Questioner",
+        "Duck"
+      ]
+    ]
+  }
+}

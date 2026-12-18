@@ -1,0 +1,74 @@
+{
+  "id": "excellent_047",
+  "title": "The Camel Excuse",
+  "subtitle": "Admitting a mistake",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_047",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 47 · PDF p. 82. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "“Where were you during clean-up?” asked the camp leader. “Looking for a missing camel,” said Adil. In fact, he had been playing cards.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 47 · PDF p. 82",
+      "paragraphs": [
+        "All afternoon people offered to help search. Adil stopped the search, told the truth and took the next cleaning shift. He asked Allah to forgive him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 47 · PDF p. 82",
+      "paragraphs": [
+        "How can one excuse make extra work for others?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Admit a wrong, seek forgiveness and stop repeating it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:135",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/3/135"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 47 · PDF p. 82",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Excuse",
+        "Lost camel"
+      ],
+      [
+        "Actual activity",
+        "Cards"
+      ],
+      [
+        "Repair",
+        "Cleaning shift"
+      ]
+    ]
+  }
+}

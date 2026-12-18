@@ -1,0 +1,104 @@
+{
+  "id": "excellent_073",
+  "title": "From the Far End of Town",
+  "subtitle": "Sūrat Yā Sīn",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "excellent_073",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 73 · PDF pp. 120–122. Qur’an account. Independent scholarly review is pending.",
+  "summary": "A man came running from the far end of the city. He urged his people to follow the messengers. They were rightly guided, he said, and asked no payment.",
+  "sections": [
+    {
+      "heading": "Qur’an account",
+      "certainty": "editorial",
+      "label": "Story 73 · PDF pp. 120–122",
+      "paragraphs": [
+        "Later the passage tells of his welcome into Paradise. He wished his people could know how his Lord had forgiven and honoured him. Even then he thought of them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 73 · PDF pp. 120–122",
+      "paragraphs": [
+        "What does the man’s wish suggest about his concern for his people?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Read closely for the reasons he gave and the good he wished for others."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "36:20",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/36/20"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "36:21",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/36/21"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "36:26",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/36/26"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "36:27",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/36/27"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 73 · PDF pp. 120–122",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Starting point",
+        "Far end of town"
+      ],
+      [
+        "Payment requested",
+        "None"
+      ],
+      [
+        "His Lord’s gift",
+        "Forgiveness"
+      ]
+    ]
+  }
+}

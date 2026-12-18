@@ -1,0 +1,84 @@
+{
+  "id": "excellent_003",
+  "title": "A Warning From Below",
+  "subtitle": "Gratitude",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "excellent_003",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 3 · PDF pp. 10–11. Qur’an account. Independent scholarly review is pending.",
+  "summary": "As Sulaymān and his forces approached a valley, an ant warned the others to get home quickly. The travellers might crush them without even noticing.",
+  "sections": [
+    {
+      "heading": "Qur’an account",
+      "certainty": "editorial",
+      "label": "Story 3 · PDF pp. 10–11",
+      "paragraphs": [
+        "Sulaymān smiled at what the ant said. Then he asked Allah to help him appreciate the blessings given to him and his parents and to do good that pleased Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 3 · PDF pp. 10–11",
+      "paragraphs": [
+        "When could you slow down to protect someone smaller?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Pay attention to people and creatures you might overlook."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "27:18",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/27/18"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "27:19",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/27/19"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 3 · PDF pp. 10–11",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Alarm raised by",
+        "An ant"
+      ],
+      [
+        "Safe place",
+        "Their homes"
+      ],
+      [
+        "Sulaymān’s response",
+        "A grateful prayer"
+      ]
+    ]
+  }
+}

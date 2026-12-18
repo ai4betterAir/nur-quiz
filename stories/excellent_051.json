@@ -1,0 +1,74 @@
+{
+  "id": "excellent_051",
+  "title": "Gold for Supper",
+  "subtitle": "Wanting more",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_051",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 51 · PDF p. 87. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A collector visited a town famous for its gold. At supper his host placed a golden apple on a golden plate. The visitor’s stomach growled.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 51 · PDF p. 87",
+      "paragraphs": [
+        "“Have you any bread?” he asked. The host handed him a warm loaf. For the first time in weeks, the collector stopped counting coins long enough to enjoy a meal."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 51 · PDF p. 87",
+      "paragraphs": [
+        "What might a person miss while always trying to collect more?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Wanting more can distract us from what we need."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "102:1",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/102/1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 51 · PDF p. 87",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Visitor",
+        "Collector"
+      ],
+      [
+        "Display piece",
+        "Golden apple"
+      ],
+      [
+        "Satisfying food",
+        "Bread"
+      ]
+    ]
+  }
+}

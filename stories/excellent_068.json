@@ -1,0 +1,74 @@
+{
+  "id": "excellent_068",
+  "title": "Still at the River",
+  "subtitle": "Letting go",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_068",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 68 · PDF p. 115. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A stranger had splashed mud on two travellers at a ford. He apologised and helped wash their cloaks. The travellers crossed the river and continued up the hill.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 68 · PDF p. 115",
+      "paragraphs": [
+        "By sunset one was still describing the muddy splash. “My cloak dried hours ago,” said the other. “I think part of us is still down at the river.”"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 68 · PDF p. 115",
+      "paragraphs": [
+        "When has a small annoyance lasted longer in your thoughts than in real life?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Forgiving a small hurt can help us leave it behind."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "24:22",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/24/22"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 68 · PDF p. 115",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Crossing",
+        "Ford"
+      ],
+      [
+        "Stain",
+        "Mud"
+      ],
+      [
+        "Time on hill",
+        "Sunset"
+      ]
+    ]
+  }
+}

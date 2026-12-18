@@ -1,0 +1,74 @@
+{
+  "id": "excellent_062",
+  "title": "The Tenth Question",
+  "subtitle": "Asking for help",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_062",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 62 · PDF pp. 104–105. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "After class Mariam held her notebook shut. She had already asked nine questions. Surely her teacher would be tired of a tenth?",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 62 · PDF pp. 104–105",
+      "paragraphs": [
+        "The teacher noticed and invited her to ask. This time Mariam pointed to the exact word that puzzled her. Two other pupils leaned closer. They had been wondering about it too."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 62 · PDF pp. 104–105",
+      "paragraphs": [
+        "What would make it easier to ask a question in your class?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ask someone knowledgeable when you are unsure."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:43",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/16/43"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 62 · PDF pp. 104–105",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Question number",
+        "Ten"
+      ],
+      [
+        "Helpful detail",
+        "Exact word"
+      ],
+      [
+        "Other listeners",
+        "Two pupils"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "excellent_021",
+  "title": "Five Verses About an Army",
+  "subtitle": "Sūrat al-Fīl",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "excellent_021",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 21 · PDF pp. 46–47. Qur’an account. Independent scholarly review is pending.",
+  "summary": "Sūrat al-Fīl opens with a question about the army of the elephant. Its plan failed. Allah sent flocks of birds that pelted the army with stones of baked clay.",
+  "sections": [
+    {
+      "heading": "Qur’an account",
+      "certainty": "editorial",
+      "label": "Story 21 · PDF pp. 46–47",
+      "paragraphs": [
+        "The closing image is of crops chewed down to scraps. Think of the distance between the strength suggested by an elephant and the fragility of broken stalks."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 21 · PDF pp. 46–47",
+      "paragraphs": [
+        "What do the opening and closing pictures make you imagine?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Even an enormous force cannot overcome Allah’s power."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "105:1",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/105/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "105:2",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/105/2"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "105:3",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/105/3"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "105:4",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/105/4"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "105:5",
+      "usage": "Source for the account. The reflection and activities are original.",
+      "url": "https://quran.com/105/5"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 21 · PDF pp. 46–47",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Opening animal",
+        "Elephant"
+      ],
+      [
+        "Flew in groups",
+        "Birds"
+      ],
+      [
+        "Final image",
+        "Chewed stalks"
+      ]
+    ]
+  }
+}

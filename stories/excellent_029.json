@@ -1,0 +1,84 @@
+{
+  "id": "excellent_029",
+  "title": "Tomorrow at the Cattle Market",
+  "subtitle": "In shā’ Allah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "excellent_029",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 29 · PDF pp. 59–60. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "“I’ll bring home a cow tomorrow,” Hamid told his family. His daughter asked what would happen if the market closed.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 29 · PDF pp. 59–60",
+      "paragraphs": [
+        "He paused. “I plan to buy a cow tomorrow, in shā’ Allah.” He checked the opening hours too. The phrase means “if Allah wills”."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 29 · PDF pp. 59–60",
+      "paragraphs": [
+        "What future plan could you describe using these words?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A plan for tomorrow depends on Allah’s will."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:23",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/18/23"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:24",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/18/24"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 29 · PDF pp. 59–60",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Planned purchase",
+        "Cow"
+      ],
+      [
+        "Place",
+        "Market"
+      ],
+      [
+        "In shā’ Allah",
+        "If Allah wills"
+      ]
+    ]
+  }
+}

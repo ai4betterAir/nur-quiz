@@ -1,0 +1,74 @@
+{
+  "id": "excellent_046",
+  "title": "The Brothers Change Places",
+  "subtitle": "A fresh start",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "excellent_046",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 46 · PDF p. 81. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "One brother always helped at the stall. The other had often slipped away early. On Saturday the usual helper left a pile of crates for someone else.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 46 · PDF p. 81",
+      "paragraphs": [
+        "His brother saw the crates. He had been wanting to change. He asked Allah for forgiveness for the times he had let others down, rolled up his sleeves and stayed until closing."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 46 · PDF p. 81",
+      "paragraphs": [
+        "When can an old label make it harder for someone to change?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Leave room for people to choose better today."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "39:53",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/39/53"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 46 · PDF p. 81",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Workplace",
+        "Stall"
+      ],
+      [
+        "Task left behind",
+        "Crates"
+      ],
+      [
+        "Time the brother stayed until",
+        "Closing"
+      ]
+    ]
+  }
+}

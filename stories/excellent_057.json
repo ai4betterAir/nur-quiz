@@ -1,0 +1,84 @@
+{
+  "id": "excellent_057",
+  "title": "The Pigeons and the Net",
+  "subtitle": "Words and deeds",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_057",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 57 · PDF p. 95. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "In a fable, a visitor wearing a scholar’s robe scattered grain and called himself a friend of birds. Two pigeons were about to land.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 57 · PDF p. 95",
+      "paragraphs": [
+        "One noticed a net tucked under the grain. They stayed on the roof. The visitor’s promise of safety did not fit what he had prepared."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 57 · PDF p. 95",
+      "paragraphs": [
+        "What actions would show that a person really cares for birds?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Check whether actions match words."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "61:2",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/61/2"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "61:3",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/61/3"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 57 · PDF p. 95",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Disguise",
+        "Robe"
+      ],
+      [
+        "Bait",
+        "Grain"
+      ],
+      [
+        "Hidden danger",
+        "Net"
+      ]
+    ]
+  }
+}

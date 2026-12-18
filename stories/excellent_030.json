@@ -1,0 +1,84 @@
+{
+  "id": "excellent_030",
+  "title": "A Bag of Palm Trees",
+  "subtitle": "Effort and hope",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "excellent_030",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 30 · PDF p. 61. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "“What’s in your bag?” asked Lina. “A whole grove of date palms, in shā’ Allah,” Grandad replied. Lina peered inside. All she saw were pits.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 30 · PDF p. 61",
+      "paragraphs": [
+        "They planted the pits and tended the soil. Weeks passed before the first green shoot appeared. Now Lina could picture the shade Grandad imagined."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 30 · PDF p. 61",
+      "paragraphs": [
+        "What small beginning might grow into something useful for others?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Make a hopeful plan and do the work it needs."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:23",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/18/23"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:24",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/18/24"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 30 · PDF p. 61",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "In the bag",
+        "Date pits"
+      ],
+      [
+        "First sign of growth",
+        "Green shoot"
+      ],
+      [
+        "Future shade",
+        "Palm grove"
+      ]
+    ]
+  }
+}

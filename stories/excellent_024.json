@@ -1,0 +1,74 @@
+{
+  "id": "excellent_024",
+  "title": "A Ring in the Lunch Tin",
+  "subtitle": "Respecting possessions",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_024",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 24 · PDF pp. 52–53. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Omar hid his sister’s ring in a lunch tin to see whether she would notice. She searched the whole room and missed her bus.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 24 · PDF pp. 52–53",
+      "paragraphs": [
+        "When he showed her the ring, she did not laugh. He apologised and helped arrange another lift. Returning the ring took seconds. Replacing her lost time was much harder."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 24 · PDF pp. 52–53",
+      "paragraphs": [
+        "When does a joke stop being fun for everyone?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Respect other people’s belongings and time."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:188",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/2/188"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 24 · PDF pp. 52–53",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Hidden object",
+        "Ring"
+      ],
+      [
+        "Hiding place",
+        "Lunch tin"
+      ],
+      [
+        "Missed ride",
+        "Bus"
+      ]
+    ]
+  }
+}

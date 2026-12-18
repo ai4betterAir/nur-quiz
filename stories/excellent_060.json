@@ -1,0 +1,74 @@
+{
+  "id": "excellent_060",
+  "title": "The Heavy Water Bag",
+  "subtitle": "Practical kindness",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_060",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 60 · PDF pp. 100–101. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A mother rested her water bag on a low wall. By the time she had caught her breath, a neighbour had come over to ask if she wanted help.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 60 · PDF pp. 100–101",
+      "paragraphs": [
+        "She gladly accepted. At home he noticed the long queue for the shared tap. The next day the neighbours arranged turns to collect water for families who needed a hand."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 60 · PDF pp. 100–101",
+      "paragraphs": [
+        "How could a one-time favour become regular help?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ask what a neighbour needs and follow through."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:36",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/4/36"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 60 · PDF pp. 100–101",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Heavy load",
+        "Water bag"
+      ],
+      [
+        "Resting place",
+        "Low wall"
+      ],
+      [
+        "Shared resource",
+        "Tap"
+      ]
+    ]
+  }
+}

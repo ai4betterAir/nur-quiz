@@ -1,0 +1,74 @@
+{
+  "id": "excellent_072",
+  "title": "A Cry in the Branches",
+  "subtitle": "Care for creatures",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_072",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 72 · PDF p. 119. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A small bird called from a nest above the garden. Yasir searched the sky. No other bird was in sight.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 72 · PDF p. 119",
+      "paragraphs": [
+        "“Look lower,” whispered his sister. Beneath the hedge a parent bird was tugging a worm from the earth. A moment later it flew straight to the nest. Yasir listened as the cries grew quiet."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 72 · PDF p. 119",
+      "paragraphs": [
+        "What work goes on out of sight before a meal reaches you?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Notice the ways Allah provides for living creatures."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:6",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/11/6"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 72 · PDF p. 119",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Sound",
+        "Chick calling"
+      ],
+      [
+        "Search spot",
+        "Under the hedge"
+      ],
+      [
+        "Food",
+        "Worm"
+      ]
+    ]
+  }
+}

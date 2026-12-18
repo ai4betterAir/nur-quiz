@@ -1,0 +1,74 @@
+{
+  "id": "excellent_034",
+  "title": "The Golden Chain",
+  "subtitle": "Oneness of Allah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "excellent_034",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 34 · PDF p. 67. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Each pupil wrote the name of someone who had taught them a surah on a strip of gold paper. They linked the strips into a chain around the classroom.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 34 · PDF p. 67",
+      "paragraphs": [
+        "One child had learnt from an aunt, another from a neighbour. When they recited the opening of Sūrat al-Ikhlāṣ, all those teachers had passed on the same message. Allah is One."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 34 · PDF p. 67",
+      "paragraphs": [
+        "Who helped you learn a verse and how did they teach you?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Many teachers can pass on one clear teaching."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "112:1",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/112/1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 34 · PDF p. 67",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Paper colour",
+        "Gold"
+      ],
+      [
+        "Linked strips",
+        "Chain"
+      ],
+      [
+        "Central teaching",
+        "Allah is One"
+      ]
+    ]
+  }
+}

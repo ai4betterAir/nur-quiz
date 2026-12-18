@@ -1,0 +1,74 @@
+{
+  "id": "excellent_056",
+  "title": "A Gift Across the Desert",
+  "subtitle": "Valuing effort",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_056",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 56 · PDF p. 94. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "A traveller filled a flask at a spring, hoping to share the lovely water with an old friend. The long journey left the flask warm and the water stale.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 56 · PDF p. 94",
+      "paragraphs": [
+        "His friend set the flask aside and thanked him for carrying it so far. “You thought of me all that way,” he said. He brought fresh water for them both."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 56 · PDF p. 94",
+      "paragraphs": [
+        "How could you thank someone when a gift arrives damaged?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Appreciate the care behind a gift even when plans go wrong."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://sunnah.com/bukhari:1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 56 · PDF p. 94",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Source",
+        "Spring"
+      ],
+      [
+        "Container",
+        "Flask"
+      ],
+      [
+        "Journey",
+        "Desert crossing"
+      ]
+    ]
+  }
+}

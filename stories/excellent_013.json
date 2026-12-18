@@ -1,0 +1,74 @@
+{
+  "id": "excellent_013",
+  "title": "The Bus He Let Go",
+  "subtitle": "Caring for parents",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_013",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 13 · PDF pp. 30–31. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Bilal had waited weeks to visit the book fair. Just as the bus arrived, Mum rang. Her lift home had fallen through and she needed someone to walk with her.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 13 · PDF pp. 30–31",
+      "paragraphs": [
+        "He let the bus go. On the walk home Mum asked about the books. By their front gate they had planned a visit together the following morning."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 13 · PDF pp. 30–31",
+      "paragraphs": [
+        "What might make it hard to change a much-loved plan?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Caring for someone can mean making time when it is inconvenient."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "17:23",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/17/23"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 13 · PDF pp. 30–31",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Outing",
+        "Book fair"
+      ],
+      [
+        "Missed ride",
+        "Bus"
+      ],
+      [
+        "New plan",
+        "Tomorrow"
+      ]
+    ]
+  }
+}

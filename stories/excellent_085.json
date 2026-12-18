@@ -1,0 +1,74 @@
+{
+  "id": "excellent_085",
+  "title": "The Open Cage",
+  "subtitle": "Examining our habits",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_085",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 85 · PDF pp. 138–140. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "In a story told in verse, a bird longed for freedom. After reading it, Layla drew a cage. On each bar she wrote a habit that kept getting in her way.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 85 · PDF pp. 138–140",
+      "paragraphs": [
+        "One bar said “I must always be right.” That evening she listened to a different idea and admitted it worked better. Back at her desk she rubbed out one bar. Her paper bird had a little more sky."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 85 · PDF pp. 138–140",
+      "paragraphs": [
+        "What would you write on one bar, and what could you do differently tomorrow?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Look honestly at your habits and practise one change at a time."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "59:18",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/59/18"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 85 · PDF pp. 138–140",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Picture",
+        "Cage"
+      ],
+      [
+        "Bars represent",
+        "Habits"
+      ],
+      [
+        "Change on paper",
+        "One bar erased"
+      ]
+    ]
+  }
+}

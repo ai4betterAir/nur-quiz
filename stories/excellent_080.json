@@ -1,0 +1,74 @@
+{
+  "id": "excellent_080",
+  "title": "A Few Steps Farther",
+  "subtitle": "Companionship",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "excellent_080",
+  "status": "draft",
+  "editorialNote": "Excellent Stories · Volume 1 · Story 80 · PDF pp. 132–133. Teaching story · Fiction. Independent scholarly review is pending.",
+  "summary": "Two travellers had walked together since dawn. At a fork one needed the hill road, the other the road towards the farms.",
+  "sections": [
+    {
+      "heading": "Teaching story · Fiction",
+      "certainty": "editorial",
+      "label": "Story 80 · PDF pp. 132–133",
+      "paragraphs": [
+        "The first walked a little way down the farm road with his companion before saying goodbye. “Did you miss your turn?” asked the second. He had simply wanted to see his companion on his way."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Story 80 · PDF pp. 132–133",
+      "paragraphs": [
+        "How could you make a goodbye warmer for a guest?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A small courtesy can honour time spent together."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:36",
+      "usage": "Related teaching only. The example and characters are fictional.",
+      "url": "https://quran.com/4/36"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Excellent Stories · Volume 1",
+      "file": "Islamic_books2/586036358-Islamic-stories.pdf",
+      "locator": "Story 80 · PDF pp. 132–133",
+      "usage": "Theme and reading order."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Starting time",
+        "Dawn"
+      ],
+      [
+        "Place of parting",
+        "Fork"
+      ],
+      [
+        "Brief detour",
+        "Farm road"
+      ]
+    ]
+  }
+}
