@@ -1,0 +1,74 @@
+{
+  "id": "umar_032",
+  "title": "A Spoonful at a Time",
+  "subtitle": "Roads, water and food · Practical help",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_032",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 32 · PDF p. 412 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "During the famine, ʿUmar came across a woman making ʿaṣīdah, a thick porridge. In the biography’s account he picked up a spoon to show her a way to keep the flour from forming lumps.",
+  "sections": [
+    {
+      "heading": "Practical help",
+      "certainty": "editorial",
+      "label": "Reading 32 · PDF p. 412",
+      "paragraphs": [
+        "The important detail was the timing. Once the water was hot, he showed her how to add a little flour at a time while stirring. The story gives us a close look at one small kitchen task in the middle of a much larger relief effort."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 32 · PDF p. 412",
+      "paragraphs": [
+        "What skill have you learned more easily by watching someone demonstrate it?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A short demonstration can explain a tricky step."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "90:14",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/90/14"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 32 · PDF p. 412",
+      "usage": "Roads, water and food. Printed 415."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Dish",
+        "ʿAṣīdah"
+      ],
+      [
+        "Tool in the account",
+        "Spoon"
+      ],
+      [
+        "Problem to avoid",
+        "Lumps of flour"
+      ]
+    ]
+  }
+}

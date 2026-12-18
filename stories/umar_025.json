@@ -1,0 +1,84 @@
+{
+  "id": "umar_025",
+  "title": "The Visitor Who Went Home",
+  "subtitle": "Listening and learning · Asking permission",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "umar_025",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 25 · PDF pp. 327–328 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "Abū Mūsā asked to enter three times. When no permission came, he went away. Later ʿUmar wanted to know why the visitor had left.",
+  "sections": [
+    {
+      "heading": "Asking permission",
+      "certainty": "editorial",
+      "label": "Reading 25 · PDF pp. 327–328",
+      "paragraphs": [
+        "Abū Mūsā explained what the Prophet ﷺ had taught about asking to enter. When ʿUmar asked for someone else who had heard it, Abū Mūsā went to a gathering of the Anṣār. Abū Saʿīd, the youngest there, went with him and confirmed the teaching."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 25 · PDF pp. 327–328",
+      "paragraphs": [
+        "What could you say if a friend thought you had been rude by going home?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Silence at the door does not give a visitor permission to enter."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "6245",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:6245"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "24:28",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://quran.com/24/28"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 25 · PDF pp. 327–328",
+      "usage": "Listening and learning. Printed 330–331."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Visitor",
+        "Abū Mūsā"
+      ],
+      [
+        "Requests to enter",
+        "Three"
+      ],
+      [
+        "Young witness",
+        "Abū Saʿīd"
+      ]
+    ]
+  }
+}

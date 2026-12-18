@@ -1,0 +1,74 @@
+{
+  "id": "umar_027",
+  "title": "When the Teachers Travelled",
+  "subtitle": "Listening and learning · Sharing knowledge",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_027",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 27 · PDF pp. 338–342 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "Madinah was a busy place to learn. Companions could meet there, ask one another questions and discuss what they remembered from the Prophet ﷺ. But what about a family living far away?",
+  "sections": [
+    {
+      "heading": "Sharing knowledge",
+      "certainty": "editorial",
+      "label": "Reading 27 · PDF pp. 338–342",
+      "paragraphs": [
+        "The biography describes how ʿUmar sent teachers to places including Syria and Iraq. They helped people study the Qur’an and the Sunnah, the Prophet’s example. A learner in one city could become a teacher in another."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 27 · PDF pp. 338–342",
+      "paragraphs": [
+        "Who taught you something that you have since passed on?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Travelling teachers brought learning closer to communities far from Madinah."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5027",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://sunnah.com/bukhari:5027"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 27 · PDF pp. 338–342",
+      "usage": "Listening and learning. Printed 341–345."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Centre of learning",
+        "Madinah"
+      ],
+      [
+        "Two destinations",
+        "Syria and Iraq"
+      ],
+      [
+        "The Prophet’s example",
+        "Sunnah"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "umar_026",
+  "title": "What Can We Really Know?",
+  "subtitle": "Listening and learning · Actions and intentions",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "umar_026",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 26 · PDF p. 333 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "Suppose you see someone return a lost purse. You know the purse was returned. Can you see the reason inside the finder’s heart?",
+  "sections": [
+    {
+      "heading": "Actions and intentions",
+      "certainty": "editorial",
+      "label": "Reading 26 · PDF p. 333",
+      "paragraphs": [
+        "In a report in al-Bukhārī, ʿUmar explained that revelation had ended. People could judge the actions they saw. What someone kept hidden was for Allah to judge. The purse is an example to help us practise that distinction."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 26 · PDF p. 333",
+      "paragraphs": [
+        "Think of a helpful act you saw today. Can you describe it without guessing why the person did it?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Be precise about what you saw and leave hidden intentions to Allah."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2641",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:2641"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 26 · PDF p. 333",
+      "usage": "Listening and learning. Printed 336."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Seen action",
+        "Returning a purse"
+      ],
+      [
+        "Hidden matter",
+        "The finder’s intention"
+      ],
+      [
+        "Judge of what is hidden",
+        "Allah"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "umar_040",
+  "title": "Before the Traders Part",
+  "subtitle": "Land, records and justice · A choice in a sale",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "umar_040",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 40 · PDF p. 541 · Related report. The book gives ʿUmar’s view. The linked hadith includes more detail about the choice in a sale. This is a historical example. Independent scholarly review is pending.",
+  "summary": "Near the end of the volume, the author lists some of ʿUmar’s views about everyday exchanges. One concerns the moment when a buyer and seller are still together after agreeing on a sale.",
+  "sections": [
+    {
+      "heading": "A choice in a sale",
+      "certainty": "editorial",
+      "label": "Reading 40 · PDF p. 541",
+      "paragraphs": [
+        "The book says ʿUmar held that either person could still call off the deal while they remained together. A related hadith describes the choice to confirm or cancel and also mentions a situation where a decision is requested sooner. This reading explores the historical example."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 40 · PDF p. 541",
+      "paragraphs": [
+        "Before swapping two books with a friend, what could you ask to make sure you both understand the swap?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Give both people a chance to understand what they are agreeing to."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2109",
+      "usage": "The book gives ʿUmar’s view. The linked hadith includes more detail about the choice in a sale. This is a historical example.",
+      "url": "https://sunnah.com/bukhari:2109"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 40 · PDF p. 541",
+      "usage": "Land, records and justice. Printed 544."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Two people",
+        "Buyer and seller"
+      ],
+      [
+        "Confirm",
+        "Go ahead with the sale"
+      ],
+      [
+        "Cancel",
+        "Call off the sale"
+      ]
+    ]
+  }
+}

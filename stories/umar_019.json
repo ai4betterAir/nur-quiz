@@ -1,0 +1,74 @@
+{
+  "id": "umar_019",
+  "title": "Two Purses and One Request",
+  "subtitle": "A leader’s daily choices · Public and private money",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "umar_019",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 19 · PDF p. 250 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "A relative by marriage came to ʿUmar asking for money from the treasury. In the biography’s account, ʿUmar refused. Later he helped the same person from his own wealth.",
+  "sections": [
+    {
+      "heading": "Public and private money",
+      "certainty": "editorial",
+      "label": "Reading 19 · PDF p. 250",
+      "paragraphs": [
+        "Imagine two purses on a table. One holds money collected for a whole class. The other holds your savings. The coins may look identical, but you have different responsibilities towards them. The purses are an example to help us think about ʿUmar’s decision."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 19 · PDF p. 250",
+      "paragraphs": [
+        "How could you help a friend without spending money entrusted to your group?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Check whose money it is before deciding how to help."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:58",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/4/58"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 19 · PDF p. 250",
+      "usage": "A leader’s daily choices. Printed 253."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First request",
+        "Public funds"
+      ],
+      [
+        "Later help",
+        "Personal wealth"
+      ],
+      [
+        "Classroom example",
+        "Two purses"
+      ]
+    ]
+  }
+}

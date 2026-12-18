@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **6,032 questions** across 1,326 readings. These include 1,308 stories with 5,846 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. My First Quran Storybook added 168 questions in 42 readings. Story of Prophet Isa added 48 questions in 12 readings. The Amazing Story of Prophet Musa and Isa added 60 questions in 15 readings and reused 12 readings from Book 35. Excellent Stories · Volume 1 added 170 questions in 85 readings. Stories of Sahaba Ikram added 120 questions in 40 readings. That makes 5,575 additions in 1,276 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 6,162 active questions across the site.
+Islamic Studies now has **6,152 questions** across 1,366 readings. These include 1,348 stories with 5,966 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. My First Quran Storybook added 168 questions in 42 readings. Story of Prophet Isa added 48 questions in 12 readings. The Amazing Story of Prophet Musa and Isa added 60 questions in 15 readings and reused 12 readings from Book 35. Excellent Stories · Volume 1 added 170 questions in 85 readings. Stories of Sahaba Ikram added 120 questions in 40 readings. ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 added 120 questions in 40 readings. That makes 5,695 additions in 1,316 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 6,282 active questions across the site.
+
+[Open ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1](https://ai4betterair.github.io/nur-quiz/umar.html) · [Review all four chapters](umar-plan.md)
 
 [Open Stories of Sahaba Ikram](https://ai4betterair.github.io/nur-quiz/sahaba.html) · [Review all 20 biographies](sahaba-plan.md)
 
@@ -126,7 +128,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | The Amazing Story of Prophet Musa and Isa | 15 | 60 | Only new readings and questions counted. [Page map and shared lessons](musaisa-plan.md). |
 | Excellent Stories · Volume 1 | 85 | 170 | Ten sections and 255 unscored matches. [Page map and sources](excellent-plan.md). |
 | Stories of Sahaba Ikram | 40 | 120 | Twenty biographies and 120 unscored matches. [Page map and sources](sahaba-plan.md). |
-| **Total** | **1,276** | **5,575** | |
+| ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 | 40 | 120 | Four chapters and 120 unscored matches. [Page map and sources](umar-plan.md). |
+| **Total** | **1,316** | **5,695** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -134,15 +137,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 619 | 632 |
+| Qur’an | 13 | 625 | 638 |
 | Hadith | 5 | 757 | 762 |
-| Seerah | 28 | 975 | 1003 |
+| Seerah | 28 | 990 | 1018 |
 | Fiqh (Islamic Rulings) | 5 | 210 | 215 |
-| Islamic History | 21 | 549 | 570 |
+| Islamic History | 21 | 606 | 627 |
 | Prophets in Islam | 375 | 731 | 1106 |
-| Worship (Ibadah) | 5 | 551 | 556 |
-| Islamic Manners and Character | 5 | 1183 | 1188 |
-| **Islamic Studies** | **457** | **5,575** | **6,032** |
+| Worship (Ibadah) | 5 | 554 | 559 |
+| Islamic Manners and Character | 5 | 1222 | 1227 |
+| **Islamic Studies** | **457** | **5,695** | **6,152** |
 
 ## Review still needed
 
@@ -14666,3 +14669,403 @@ Stories of Sahaba Ikram · Ubayy ibn Kaʿb · Biography 20 · PDF pp. 214–215 
 1. What name did the Prophet ﷺ use for Ubayy when asking about the greatest verse?
 2. Which verse did Ubayy identify by reciting its opening?
 3. How did the Prophet ﷺ respond to Ubayy’s answer about Āyat al-Kursī?
+
+### 1277. [A Handful of Raisins](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_001)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Makkah and the Hijrah · Reading 1 · PDF pp. 42–43 · Remember the work you did before people knew your name.
+
+[Answers and explanations](../quiz/umar_001_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Whose flocks did ʿUmar recall tending in his speech?
+2. What had made ʿUmar decide to tell the people about the raisins?
+3. Which action follows the example of the caliph’s speech?
+
+### 1278. [Two Seasons on the Road](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_002)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Makkah and the Hijrah · Reading 2 · PDF pp. 44–45 · Travel can teach us how other people live and think.
+
+[Answers and explanations](../quiz/umar_002_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Which direction did ʿUmar travel in summer according to the biography?
+2. What role did Quraysh sometimes give ʿUmar outside trade?
+3. Which skill could help both a trader and a representative?
+
+### 1279. [A Meeting Among the Trees](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_003)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Makkah and the Hijrah · Reading 3 · PDF pp. 58–59 · Talk through a possible difficulty while everyone is still together.
+
+[Answers and explanations](../quiz/umar_003_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Which two friends met at the agreed trees?
+2. When did the friends decide what to do if someone was missing?
+3. Why could the pair continue without guessing their friend’s wishes?
+
+### 1280. [A Camel for a Friend](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_004)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Makkah and the Hijrah · Reading 4 · PDF pp. 59–62 · An honest warning and practical kindness can go together.
+
+[Answers and explanations](../quiz/umar_004_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Why did ʿAyyāsh want to travel back towards Makkah?
+2. What did ʿUmar offer after his warning failed to persuade ʿAyyāsh?
+3. Why is the timing of the camel offer important?
+
+### 1281. [A Friday at ʿArafāt](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_005)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Revelation and giving · Reading 5 · PDF pp. 77–78 · Ask which passage someone means before explaining its context.
+
+[Answers and explanations](../quiz/umar_005_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What did ʿUmar ask the man who mentioned a day of celebration?
+2. Which detail did ʿUmar recall along with the location at ʿArafāt?
+3. Which idea helped identify the passage discussed at ʿArafāt?
+
+### 1282. [The Garden in the Question](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_006)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Revelation and giving · Reading 6 · PDF pp. 82–83 · Protect the good you have worked hard to do.
+
+[Answers and explanations](../quiz/umar_006_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What made the garden especially precious to its owner?
+2. What did Ibn ʿAbbās connect with the garden in ʿUmar’s discussion?
+3. How did ʿUmar help Ibn ʿAbbās develop his idea about the garden?
+
+### 1283. [The Horse Offered for Sale](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_007)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Revelation and giving · Reading 7 · PDF p. 116 · Let a gift go without looking for a benefit in return.
+
+[Answers and explanations](../quiz/umar_007_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What made ʿUmar consider buying the horse he had given away?
+2. Whose advice did ʿUmar seek about buying the horse back?
+3. Why did a very low price fail to settle the question about the horse?
+
+### 1284. [The Harvest That Kept Giving](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_008)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Revelation and giving · Reading 8 · PDF pp. 116–117 · An endowment preserves a resource so its benefits can be shared repeatedly.
+
+[Answers and explanations](../quiz/umar_008_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Which part of ʿUmar’s endowment was to remain intact?
+2. Which group could benefit from the harvest even while away from home?
+3. Which classroom project most closely resembles the idea of a waqf?
+
+### 1285. [The Answer He Almost Gave](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_009)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Learning from the Prophet ﷺ and the Companions · Reading 9 · PDF p. 118 · A learner may know an answer long before feeling ready to say it.
+
+[Answers and explanations](../quiz/umar_009_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What feature of the tree was part of the Prophet’s question?
+2. Which answer had ʿUmar’s son kept to himself?
+3. What did the conversation with his father reveal about the boy’s silence?
+
+### 1286. [The Cup Passed to ʿUmar](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_010)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Learning from the Prophet ﷺ and the Companions · Reading 10 · PDF pp. 125–126 · Distinguish an image in a report from the explanation given for it.
+
+[Answers and explanations](../quiz/umar_010_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What did ʿUmar receive in the dream about a cup?
+2. What did the listeners want to know after hearing about the milk?
+3. Which statement gives the interpretation of the cup dream?
+
+### 1287. [When the Bucket Grew](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_011)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Learning from the Prophet ﷺ and the Companions · Reading 11 · PDF pp. 130–131 · Look at who benefits from someone’s effort.
+
+[Answers and explanations](../quiz/umar_011_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Who drew water immediately before ʿUmar in the dream?
+2. What changed when ʿUmar took the bucket in the dream?
+3. Which detail shows the scale of the work in the well dream?
+
+### 1288. [Who Else Had a Say?](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_012)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Learning from the Prophet ﷺ and the Companions · Reading 12 · PDF pp. 146–147 · Consider who is affected before deciding whom to consult.
+
+[Answers and explanations](../quiz/umar_012_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Why did the two men request the marshy land?
+2. Whose views did ʿUmar worry might be missing from the land discussion?
+3. What would best apply shūrā to a shared playground?
+
+### 1289. [A Second Opinion About ʿUmar](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_013)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Becoming caliph · Reading 13 · PDF pp. 150–152 · Ask for different views even when you already have an opinion.
+
+[Answers and explanations](../quiz/umar_013_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Which decision led Abū Bakr to seek opinions about ʿUmar?
+2. Who was among those asked about ʿUmar’s suitability?
+3. What might have been missed if Abū Bakr had listened only to praise?
+
+### 1290. [A Trader With Less Time](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_014)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Becoming caliph · Reading 14 · PDF pp. 219–220 · Being responsible for a fund does not make it your personal spending money.
+
+[Answers and explanations](../quiz/umar_014_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Why did ʿUmar’s income from trade fall after he became caliph?
+2. What did ʿAlī mention in the conversation about living costs?
+3. Which choice matches ʿUmar’s approach to the treasury?
+
+### 1291. [Which Shaʿbān?](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_015)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Becoming caliph · Reading 15 · PDF pp. 222–224 · A clear record should still make sense to a reader in another year.
+
+[Answers and explanations](../quiz/umar_015_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What made the Shaʿbān document hard to place in time?
+2. What information would distinguish two notices for the same day of Shaʿbān in different years?
+3. Why did the community need to agree on a reference for counting years?
+
+### 1292. [A Title That Would Keep Growing](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_016)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Becoming caliph · Reading 16 · PDF pp. 224–225 · A useful title helps people understand a role.
+
+[Answers and explanations](../quiz/umar_016_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Why could a title based on successive leaders become awkward?
+2. Which part of Amīr al-Muʾminīn refers to the people being led?
+3. What could a listener learn from the shorter title alone?
+
+### 1293. [The Reminder That Stopped an Argument](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_017)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · A leader’s daily choices · Reading 17 · PDF pp. 241–242 · A reminder matters most when it changes what we do.
+
+[Answers and explanations](../quiz/umar_017_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What upset ʿUmar during ʿUyaynah’s visit?
+2. How did al-Ḥurr intervene in the argument?
+3. Which detail shows that the reminder reached ʿUmar?
+
+### 1294. [The Scent Left on a Hand](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_018)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · A leader’s daily choices · Reading 18 · PDF p. 247 · Think about small advantages that may go unnoticed.
+
+[Answers and explanations](../quiz/umar_018_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What skill did ʿĀtikah offer when the perfume arrived?
+2. What small benefit concerned ʿUmar in the perfume account?
+3. Which conclusion stays within the evidence about ʿĀtikah?
+
+### 1295. [Two Purses and One Request](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_019)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · A leader’s daily choices · Reading 19 · PDF p. 250 · Check whose money it is before deciding how to help.
+
+[Answers and explanations](../quiz/umar_019_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What changed between ʿUmar’s refusal and his later gift?
+2. What do the two purses in the classroom example represent?
+3. Which detail belongs only to the teaching example about ʿUmar’s relative?
+
+### 1296. [The Woman Who Caught Up](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_020)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · A leader’s daily choices · Reading 20 · PDF pp. 263–264 · Think through how help will reach the people who need it.
+
+[Answers and explanations](../quiz/umar_020_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Why did the woman approach ʿUmar on the way to market?
+2. What did ʿUmar hand the woman after the supplies were loaded?
+3. Which practical difficulty did the camel solve for the family?
+
+### 1297. [Before Opening a Stall](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_021)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Families and the marketplace · Reading 21 · PDF pp. 309–310 · Use the same honest measure when buying and selling.
+
+[Answers and explanations](../quiz/umar_021_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What did ʿUmar want merchants to learn before trading?
+2. When does the grain seller in the example use a smaller scoop?
+3. What would correct the double standard in the grain example?
+
+### 1298. [When Nobody Could See the Milk](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_022)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Families and the marketplace · Reading 22 · PDF pp. 321–322 · Customers should receive what they have been promised.
+
+[Answers and explanations](../quiz/umar_022_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What did the mother in the night-rounds story suggest adding to the milk?
+2. Why did the mother think they could ignore the instruction?
+3. Why could a full container still be unfair to the milk buyer?
+
+### 1299. [A Rule Changed by a Baby’s Cry](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_023)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Families and the marketplace · Reading 23 · PDF pp. 314–315 · A rule can cause problems its maker never intended.
+
+[Answers and explanations](../quiz/umar_023_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Where was ʿUmar when he heard the crying baby in this account?
+2. What had the mother been trying to qualify for?
+3. Why send the new instructions beyond one family’s camp?
+
+### 1300. [Four Days for a Fish](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_024)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Families and the marketplace · Reading 24 · PDF p. 324 · Consider the burden on another creature before asking for a favour.
+
+[Answers and explanations](../quiz/umar_024_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. How long did the camel travel in all to bring back the fish?
+2. Why did ʿUmar decide against eating the fish in the account?
+3. Which question best applies the lesson of the four-day journey?
+
+### 1301. [The Visitor Who Went Home](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_025)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Listening and learning · Reading 25 · PDF pp. 327–328 · Silence at the door does not give a visitor permission to enter.
+
+[Answers and explanations](../quiz/umar_025_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What did Abū Mūsā do after his third request went unanswered?
+2. Who went back with Abū Mūsā to confirm the teaching?
+3. What made the young Companion’s help useful at the door?
+
+### 1302. [What Can We Really Know?](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_026)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Listening and learning · Reading 26 · PDF p. 333 · Be precise about what you saw and leave hidden intentions to Allah.
+
+[Answers and explanations](../quiz/umar_026_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What change did ʿUmar mention when explaining how people judge actions?
+2. In the lost purse example, which detail can an onlooker see?
+3. A classmate shares a pencil. Which sentence stays closest to what you observed?
+
+### 1303. [When the Teachers Travelled](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_027)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Listening and learning · Reading 27 · PDF pp. 338–342 · Travelling teachers brought learning closer to communities far from Madinah.
+
+[Answers and explanations](../quiz/umar_027_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Which city served as a meeting place for the Companions in the account of travelling teachers?
+2. What did the teachers sent to Syria and Iraq help people study?
+3. How could a single teacher’s journey help learners years later?
+
+### 1304. [A Poet’s Choice of Words](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_028)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Listening and learning · Reading 28 · PDF pp. 382–383 · Specific, familiar words can make praise both vivid and true.
+
+[Answers and explanations](../quiz/umar_028_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Whose poetry does the biography use to explain ʿUmar’s taste in words?
+2. What did ʿUmar appreciate about the way Zuhayr praised people?
+3. Your friend stayed to stack chairs. Which line gives the clearest true picture of that kindness?
+
+### 1305. [Between Two Oases](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_029)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Roads, water and food · Reading 29 · PDF pp. 385–386 · A useful travel plan includes people who arrive without supplies or a ride.
+
+[Answers and explanations](../quiz/umar_029_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What helped travellers get from one oasis to the next in ʿUmar’s time?
+2. Which supplies went beyond what the name House of Flour suggests?
+3. Why would a traveller who had eaten still need help leaving the oasis?
+
+### 1306. [A Channel Under the Sand](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_030)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Roads, water and food · Reading 30 · PDF pp. 387–388 · Keeping a route open can take as much thought as opening it.
+
+[Answers and explanations](../quiz/umar_030_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Who was asked to reopen the waterway in Egypt?
+2. Which river was linked to the Red Sea by the restored route?
+3. What would best address the problem that later closed the channel again?
+
+### 1307. [The Plate Set Aside](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_031)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Roads, water and food · Reading 31 · PDF pp. 407–408 · A person in charge can notice who is missing from the table.
+
+[Answers and explanations](../quiz/umar_031_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What was special about the plate offered to ʿUmar during the famine?
+2. What did ʿUmar eat after sending the special plate away?
+3. Why did ʿUmar remember a household he had not visited recently?
+
+### 1308. [A Spoonful at a Time](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_032)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Roads, water and food · Reading 32 · PDF p. 412 · A short demonstration can explain a tricky step.
+
+[Answers and explanations](../quiz/umar_032_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What was the woman making when ʿUmar demonstrated a stirring technique?
+2. How did ʿUmar show the flour being added in the porridge account?
+3. Which way of teaching a knot most closely resembles the lesson with the spoon?
+
+### 1309. [Flour by Land and Sea](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_033)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Relief, prayer and consultation · Reading 33 · PDF pp. 412–415 · A delivery succeeds when the people who need the food receive it.
+
+[Answers and explanations](../quiz/umar_033_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. During the famine, what did ʿUmar ask governors in other regions to send?
+2. Which two ways of moving supplies appear in the account of aid from Egypt?
+3. Why did the relief workers still have work once the ships arrived?
+
+### 1310. [Asking for Rain](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_034)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Relief, prayer and consultation · Reading 34 · PDF pp. 415–417 · People can ask Allah for help while working to meet a need.
+
+[Answers and explanations](../quiz/umar_034_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Whom did ʿUmar ask to pray for rain in the report from Anas?
+2. To whom was the prayer for rain directed?
+3. What can we tell about the time from the linked report by Anas alone?
+
+### 1311. [A Halt at Sargh](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_035)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Relief, prayer and consultation · Reading 35 · PDF p. 421 · A careful listener can learn from people who disagree.
+
+[Answers and explanations](../quiz/umar_035_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. What news caused ʿUmar to pause at Sargh?
+2. How did the first groups consulted at Sargh respond?
+3. What happened after ʿUmar announced the plan to return from Sargh?
+
+### 1312. [Two Sides of a Valley](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_036)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Relief, prayer and consultation · Reading 36 · PDF p. 421 · Trust in Allah and thoughtful choices can go together.
+
+[Answers and explanations](../quiz/umar_036_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Who asked ʿUmar about Allah’s decree as the travellers prepared to turn back?
+2. What was different about the two sides of ʿUmar’s imaginary valley?
+3. How did the valley example explain making a choice?
+
+### 1313. [Two Fields of the Same Size](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_037)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Land, records and justice · Reading 37 · PDF pp. 459–461 · Equal areas of land can support very different harvests.
+
+[Answers and explanations](../quiz/umar_037_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Where did ʿUmar send the two men in the account of measuring farmland?
+2. What did the surveyors need to notice besides a field’s size?
+3. Why could asking the same amount from two equal-sized farms be a burden on one family?
+
+### 1314. [A Name and an Amount](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_038)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Land, records and justice · Reading 38 · PDF pp. 471–476 · A clear record helps people check how a trust is being cared for.
+
+[Answers and explanations](../quiz/umar_038_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Who raised a concern about losing track of payments in the biography’s discussion of records?
+2. What two details did the register of stipends connect?
+3. A class knows that six books are on loan. What extra detail would help the teacher find each book?
+
+### 1315. [A Fair Hearing](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_039)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Land, records and justice · Reading 39 · PDF pp. 494–496 · The way we listen can give someone the courage to speak.
+
+[Answers and explanations](../quiz/umar_039_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Who received the letter about hearing both sides fairly in this reading?
+2. Why did the letter stress the way a judge spoke to both people?
+3. Two teammates disagree about a game. What would give the quieter child a fair hearing?
+
+### 1316. [Before the Traders Part](https://ai4betterair.github.io/nur-quiz/story.html?id=umar_040)
+
+ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Land, records and justice · Reading 40 · PDF p. 541 · Give both people a chance to understand what they are agreeing to.
+
+[Answers and explanations](../quiz/umar_040_quiz.json) · [Source map](umar-plan.md#reading-plan)
+
+1. Who could reconsider the sale in the example from ʿUmar’s time?
+2. In the view attributed to ʿUmar on page 544, when could either trader still call off the deal?
+3. Two friends have agreed to swap books. Which question checks that both still agree?

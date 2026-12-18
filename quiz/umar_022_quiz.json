@@ -1,0 +1,59 @@
+[
+  {
+    "question": "What did the mother in the night-rounds story suggest adding to the milk?",
+    "options": [
+      "Dates",
+      "Honey",
+      "Flour",
+      "Water"
+    ],
+    "answer": "Water",
+    "explanation": "She wanted to increase the volume by adding water.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "umar_022",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the mother think they could ignore the instruction?",
+    "options": [
+      "The customer had asked for water.",
+      "The milk was for their own cooking.",
+      "She believed nobody in charge could see them.",
+      "The container was broken."
+    ],
+    "answer": "She believed nobody in charge could see them.",
+    "explanation": "She thought the absence of an observer made a difference.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "umar_022",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why could a full container still be unfair to the milk buyer?",
+    "options": [
+      "The seller would have to carry it.",
+      "Part of the promised milk would be water.",
+      "The customer could see the top.",
+      "The container might look too large."
+    ],
+    "answer": "Part of the promised milk would be water.",
+    "explanation": "A full container does not prove that the contents match the description.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "umar_022",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

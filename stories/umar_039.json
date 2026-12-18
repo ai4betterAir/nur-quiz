@@ -1,0 +1,74 @@
+{
+  "id": "umar_039",
+  "title": "A Fair Hearing",
+  "subtitle": "Land, records and justice · Advice to judges",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "umar_039",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 39 · PDF pp. 494–496 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "Two people bring a disagreement to a judge. One is well known and speaks easily. The other is a stranger who struggles to begin. What might they notice about the judge’s first words?",
+  "sections": [
+    {
+      "heading": "Advice to judges",
+      "certainty": "editorial",
+      "label": "Reading 39 · PDF pp. 494–496",
+      "paragraphs": [
+        "The biography gives advice attributed to ʿUmar in a letter to Abū Mūsā. A judge should understand the case and address both people fairly. A powerful visitor should have no reason to expect a favour. A person with little influence should still expect justice."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 39 · PDF pp. 494–496",
+      "paragraphs": [
+        "How could you invite a quiet teammate to explain what happened without putting words in their mouth?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The way we listen can give someone the courage to speak."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:135",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/4/135"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 39 · PDF pp. 494–496",
+      "usage": "Land, records and justice. Printed 497–499."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Recipient of the letter",
+        "Abū Mūsā"
+      ],
+      [
+        "Risk for the powerful",
+        "Expecting favours"
+      ],
+      [
+        "Risk for the overlooked",
+        "Losing hope of fairness"
+      ]
+    ]
+  }
+}

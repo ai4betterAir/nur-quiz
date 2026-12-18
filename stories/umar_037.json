@@ -1,0 +1,74 @@
+{
+  "id": "umar_037",
+  "title": "Two Fields of the Same Size",
+  "subtitle": "Land, records and justice · Measuring land fairly",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_037",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 37 · PDF pp. 459–461 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "Imagine two fields of equal size. One has rich soil and rows of fruit trees. The other grows very little. Would measuring their edges tell you how much each family could produce?",
+  "sections": [
+    {
+      "heading": "Measuring land fairly",
+      "certainty": "editorial",
+      "label": "Reading 37 · PDF pp. 459–461",
+      "paragraphs": [
+        "The biography describes ʿUmar sending two men to measure land in the Sawād region of Iraq. They were to notice the soil, the plants and what the people could afford. Families needed enough for everyday life and something left for hard times."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 37 · PDF pp. 459–461",
+      "paragraphs": [
+        "If you could ask each farmer one question before comparing the fields, what would it be?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Equal areas of land can support very different harvests."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:152",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/6/152"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 37 · PDF pp. 459–461",
+      "usage": "Land, records and justice. Printed 462–464."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Region surveyed",
+        "The Sawād"
+      ],
+      [
+        "Clue to fertility",
+        "How well plants grow"
+      ],
+      [
+        "Need beyond today",
+        "A reserve for hard times"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "umar_023",
+  "title": "A Rule Changed by a Baby’s Cry",
+  "subtitle": "Families and the marketplace · Listening to families",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_023",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 23 · PDF pp. 314–315 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "While guarding a group of visiting merchants, ʿUmar heard a baby crying. The biography tells how he first questioned the mother’s care. Then he listened to her explanation.",
+  "sections": [
+    {
+      "heading": "Listening to families",
+      "certainty": "editorial",
+      "label": "Reading 23 · PDF pp. 314–315",
+      "paragraphs": [
+        "At that time, she explained, a regular allowance was given only after a child had stopped nursing. She felt pressed to qualify for help. ʿUmar changed the arrangement so support could begin at birth. He sent word to other regions too."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 23 · PDF pp. 314–315",
+      "paragraphs": [
+        "What question could a leader ask before deciding that someone is at fault?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A rule can cause problems its maker never intended."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:233",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/2/233"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 23 · PDF pp. 314–315",
+      "usage": "Families and the marketplace. Printed 317–318."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Clue",
+        "Crying baby"
+      ],
+      [
+        "Regular payment",
+        "Allowance"
+      ],
+      [
+        "New starting point",
+        "Birth"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "umar_004",
+  "title": "A Camel for a Friend",
+  "subtitle": "Makkah and the Hijrah · Care during disagreement",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "umar_004",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 4 · PDF pp. 59–62 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "After reaching the area of Madinah, ʿAyyāsh heard worrying news about his mother. He wanted to return to Makkah. ʿUmar suspected that the people urging him to return had set a trap.",
+  "sections": [
+    {
+      "heading": "Care during disagreement",
+      "certainty": "editorial",
+      "label": "Reading 4 · PDF pp. 59–62",
+      "paragraphs": [
+        "The book says ʿUmar tried to persuade his friend to stay. When ʿAyyāsh still wanted to go, ʿUmar offered him his own well-trained camel. His fear for his friend proved justified. The offer shows how deeply he cared, even when they disagreed."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 4 · PDF pp. 59–62",
+      "paragraphs": [
+        "How might you help a friend who has chosen differently from you?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An honest warning and practical kindness can go together."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:36",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/4/36"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 4 · PDF pp. 59–62",
+      "usage": "Makkah and the Hijrah. Printed 62–65."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Reason to return",
+        "News about his mother"
+      ],
+      [
+        "Danger suspected",
+        "A trap"
+      ],
+      [
+        "Offer",
+        "A trained camel"
+      ]
+    ]
+  }
+}

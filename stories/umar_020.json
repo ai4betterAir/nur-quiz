@@ -1,0 +1,84 @@
+{
+  "id": "umar_020",
+  "title": "The Woman Who Caught Up",
+  "subtitle": "A leader’s daily choices · Listening in the marketplace",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_020",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 20 · PDF pp. 263–264 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "On the way to the market, a young woman caught up with ʿUmar. Her husband had died and she was worried about her children. Aslam, who was walking with ʿUmar, remembered that he stopped to listen.",
+  "sections": [
+    {
+      "heading": "Listening in the marketplace",
+      "certainty": "editorial",
+      "label": "Reading 20 · PDF pp. 263–264",
+      "paragraphs": [
+        "The account describes two sacks of grain loaded onto a camel, with clothing and money too. ʿUmar put the reins in the woman’s hands. Think about the difference between offering someone heavy supplies and also giving them a way to carry them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 20 · PDF pp. 263–264",
+      "paragraphs": [
+        "What practical obstacle might keep a family from using help that is offered?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Think through how help will reach the people who need it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4161",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:4161"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:36",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://quran.com/4/36"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 20 · PDF pp. 263–264",
+      "usage": "A leader’s daily choices. Printed 266–267."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Witness",
+        "Aslam"
+      ],
+      [
+        "Supplies",
+        "Food and clothing"
+      ],
+      [
+        "Transport",
+        "Camel"
+      ]
+    ]
+  }
+}

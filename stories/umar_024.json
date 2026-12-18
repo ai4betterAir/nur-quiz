@@ -1,0 +1,74 @@
+{
+  "id": "umar_024",
+  "title": "Four Days for a Fish",
+  "subtitle": "Families and the marketplace · Kindness to animals",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "umar_024",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 24 · PDF p. 324 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "The biography tells of a time when ʿUmar wanted fresh fish. Yarfaʾ took a camel to fetch some. The outward journey took two days. Coming back took another two.",
+  "sections": [
+    {
+      "heading": "Kindness to animals",
+      "certainty": "editorial",
+      "label": "Reading 24 · PDF p. 324",
+      "paragraphs": [
+        "Yarfaʾ washed the sweat from the camel. When ʿUmar realised how much effort his wish had cost the animal, he decided he would not eat the fish. The account invites us to notice an animal’s work even when all we see is the food that arrives."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 24 · PDF p. 324",
+      "paragraphs": [
+        "What questions would you ask about an animal’s needs before planning a long trip?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Consider the burden on another creature before asking for a favour."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2363",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://sunnah.com/bukhari:2363"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 24 · PDF p. 324",
+      "usage": "Families and the marketplace. Printed 327."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Traveller",
+        "Yarfaʾ"
+      ],
+      [
+        "Desired food",
+        "Fresh fish"
+      ],
+      [
+        "Total journey",
+        "Four days"
+      ]
+    ]
+  }
+}

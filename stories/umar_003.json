@@ -1,0 +1,74 @@
+{
+  "id": "umar_003",
+  "title": "A Meeting Among the Trees",
+  "subtitle": "Makkah and the Hijrah · Planning the Hijrah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "umar_003",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 3 · PDF pp. 58–59 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "Three friends planned to leave Makkah for Madinah. The biography names ʿUmar, ʿAyyāsh and Hishām. Their meeting place was a group of trees. There was one problem. What if someone was prevented from reaching it?",
+  "sections": [
+    {
+      "heading": "Planning the Hijrah",
+      "certainty": "editorial",
+      "label": "Reading 3 · PDF pp. 58–59",
+      "paragraphs": [
+        "They agreed in advance that the others would continue. ʿUmar and ʿAyyāsh reached the trees, but Hishām could not join them. The pair knew what to do because all three had discussed that possibility before setting out."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 3 · PDF pp. 58–59",
+      "paragraphs": [
+        "What should a family agree on before visiting a busy place together?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Talk through a possible difficulty while everyone is still together."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:100",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/4/100"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 3 · PDF pp. 58–59",
+      "usage": "Makkah and the Hijrah. Printed 61–62."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Meeting point",
+        "Trees"
+      ],
+      [
+        "Unable to join",
+        "Hishām"
+      ],
+      [
+        "Destination",
+        "Madinah"
+      ]
+    ]
+  }
+}

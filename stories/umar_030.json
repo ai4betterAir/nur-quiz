@@ -1,0 +1,74 @@
+{
+  "id": "umar_030",
+  "title": "A Channel Under the Sand",
+  "subtitle": "Roads, water and food · Restoring a waterway",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_030",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 30 · PDF pp. 387–388 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "A water route in Egypt had filled in. The biography tells how ʿUmar learned about it and asked ʿAmr ibn al-ʿĀṣ, the governor of Egypt, to have it dug out again.",
+  "sections": [
+    {
+      "heading": "Restoring a waterway",
+      "certainty": "editorial",
+      "label": "Reading 30 · PDF pp. 387–388",
+      "paragraphs": [
+        "The channel helped connect the Nile with the Red Sea. Goods could travel by water for part of the journey to the Hijaz, the region that includes Makkah and Madinah. Later, when care of the channel stopped, sand filled it again."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 30 · PDF pp. 387–388",
+      "paragraphs": [
+        "Which part of a project is easier to forget, opening it or caring for it each year?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Keeping a route open can take as much thought as opening it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:2",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/5/2"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 30 · PDF pp. 387–388",
+      "usage": "Roads, water and food. Printed 390–391."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Governor",
+        "ʿAmr ibn al-ʿĀṣ"
+      ],
+      [
+        "Sea on the route",
+        "Red Sea"
+      ],
+      [
+        "Blockage",
+        "Sand"
+      ]
+    ]
+  }
+}

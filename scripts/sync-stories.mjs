@@ -266,6 +266,11 @@ const collections = [
     first: "sahaba_001", parts: 20, bookends: false
   },
   {
+    id: "umar", title: "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1", page: "umar.html",
+    source: "894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+    first: "umar_001", parts: 10, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

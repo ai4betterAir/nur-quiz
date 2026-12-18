@@ -1,0 +1,74 @@
+{
+  "id": "umar_010",
+  "title": "The Cup Passed to ʿUmar",
+  "subtitle": "Learning from the Prophet ﷺ and the Companions · A dream about knowledge",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "umar_010",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 10 · PDF pp. 125–126 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "The Prophet ﷺ described a dream in which a cup of milk was brought to him. He drank until he was completely satisfied. Then he handed the remaining milk to ʿUmar.",
+  "sections": [
+    {
+      "heading": "A dream about knowledge",
+      "certainty": "editorial",
+      "label": "Reading 10 · PDF pp. 125–126",
+      "paragraphs": [
+        "The listeners asked what the dream meant. The Prophet ﷺ explained that the milk represented knowledge. Notice the difference between the image in the dream and the explanation given afterwards. A cup is easy to picture. Knowledge is something we recognise through what people learn and share."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 10 · PDF pp. 125–126",
+      "paragraphs": [
+        "What have you learnt recently that you could pass on to someone else?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Distinguish an image in a report from the explanation given for it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "82",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:82"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 10 · PDF pp. 125–126",
+      "usage": "Learning from the Prophet ﷺ and the Companions. Printed 128–129."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Container",
+        "Cup"
+      ],
+      [
+        "Drink",
+        "Milk"
+      ],
+      [
+        "Meaning in this dream",
+        "Knowledge"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "umar_035",
+  "title": "A Halt at Sargh",
+  "subtitle": "Relief, prayer and consultation · Seeking advice",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_035",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 35 · PDF p. 421 · Related report. The biography summarises the stop. The sequence of consultations comes from al-Bukhārī. Independent scholarly review is pending.",
+  "summary": "At Sargh, ʿUmar and his companions heard that plague had broken out in the region ahead. Should they continue their journey towards Syria? ʿUmar asked several groups for advice.",
+  "sections": [
+    {
+      "heading": "Seeking advice",
+      "certainty": "editorial",
+      "label": "Reading 35 · PDF p. 421",
+      "paragraphs": [
+        "The early emigrants differed. So did the Anṣār, the helpers of Madinah. A group of elders advised going back. After ʿUmar announced the return, ʿAbd al-Raḥmān ibn ʿAwf arrived and shared a teaching from the Prophet ﷺ that supported the decision. ʿUmar thanked Allah and returned to Madinah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 35 · PDF p. 421",
+      "paragraphs": [
+        "What can you learn by hearing two different answers to a difficult question?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A careful listener can learn from people who disagree."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "5729",
+      "usage": "The biography summarises the stop. The sequence of consultations comes from al-Bukhārī.",
+      "url": "https://sunnah.com/bukhari:5729"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 35 · PDF p. 421",
+      "usage": "Relief, prayer and consultation. Printed 424."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Stopping place",
+        "Sargh"
+      ],
+      [
+        "News from ahead",
+        "An outbreak of plague"
+      ],
+      [
+        "Destination on return",
+        "Madinah"
+      ]
+    ]
+  }
+}

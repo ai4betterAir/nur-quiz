@@ -1,0 +1,74 @@
+{
+  "id": "umar_031",
+  "title": "The Plate Set Aside",
+  "subtitle": "Roads, water and food · Sharing hardship",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_031",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 31 · PDF pp. 407–408 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "During the famine known as the Year of Ashes, meat was being shared out. Someone put the best pieces on a plate for ʿUmar. He asked where the food had come from.",
+  "sections": [
+    {
+      "heading": "Sharing hardship",
+      "certainty": "editorial",
+      "label": "Reading 31 · PDF pp. 407–408",
+      "paragraphs": [
+        "When he learned that the meat came from the animal prepared for the people, ʿUmar sent the plate away. The biography describes him dipping bread in oil instead. He remembered a household he had not visited for several days and asked that food reach them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 31 · PDF pp. 407–408",
+      "paragraphs": [
+        "If you were serving a meal and supplies were short, how would you decide who gets served first?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A person in charge can notice who is missing from the table."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "76:8",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/76/8"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 31 · PDF pp. 407–408",
+      "usage": "Roads, water and food. Printed 410–411."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Time of shortage",
+        "Year of Ashes"
+      ],
+      [
+        "Meal ʿUmar ate",
+        "Bread and oil"
+      ],
+      [
+        "People remembered",
+        "An absent household"
+      ]
+    ]
+  }
+}

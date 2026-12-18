@@ -1,0 +1,74 @@
+{
+  "id": "umar_015",
+  "title": "Which Shaʿbān?",
+  "subtitle": "Becoming caliph · Dating a document",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_015",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 15 · PDF pp. 222–224 · Biography. The document is from the biography. Al-Bukhārī describes the choice of the calendar’s starting point. Independent scholarly review is pending.",
+  "summary": "A document reached ʿUmar bearing the name of a month, Shaʿbān. The biography describes the puzzle it created. Was this last Shaʿbān, the present one or the next one? A perfectly legible word had left three possible answers.",
+  "sections": [
+    {
+      "heading": "Dating a document",
+      "certainty": "editorial",
+      "label": "Reading 15 · PDF pp. 222–224",
+      "paragraphs": [
+        "The community needed a common way to count years. The migration to Madinah became the reference for that count. Try writing two notices for the same month in different years. Cover the year on each and see what happens."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 15 · PDF pp. 222–224",
+      "paragraphs": [
+        "Which other details would help a reader understand an old notice?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A clear record should still make sense to a reader in another year."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3934",
+      "usage": "The document is from the biography. Al-Bukhārī describes the choice of the calendar’s starting point.",
+      "url": "https://sunnah.com/bukhari:3934"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 15 · PDF pp. 222–224",
+      "usage": "Becoming caliph. Printed 225–227."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Month shown",
+        "Shaʿbān"
+      ],
+      [
+        "Missing information",
+        "Year"
+      ],
+      [
+        "Shared reference",
+        "Hijrah"
+      ]
+    ]
+  }
+}

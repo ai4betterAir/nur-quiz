@@ -1,0 +1,74 @@
+{
+  "id": "umar_002",
+  "title": "Two Seasons on the Road",
+  "subtitle": "Makkah and the Hijrah · Life as a trader",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_002",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 2 · PDF pp. 44–45 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "Long before he became caliph, ʿUmar was a trader in Makkah. The biography follows him north to Syria in summer and south to Yemen in winter. Imagine packing for two such different journeys.",
+  "sections": [
+    {
+      "heading": "Life as a trader",
+      "certainty": "editorial",
+      "label": "Reading 2 · PDF pp. 44–45",
+      "paragraphs": [
+        "The roads introduced him to people from other places. Back in Makkah, Quraysh sometimes chose him to speak on their behalf to other tribes. A trader and a representative both have to listen closely to people they meet."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 2 · PDF pp. 44–45",
+      "paragraphs": [
+        "What might you learn on a journey that you could never pack in a bag?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Travel can teach us how other people live and think."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "106:2",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/106/2"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 2 · PDF pp. 44–45",
+      "usage": "Makkah and the Hijrah. Printed 47–48."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Summer destination",
+        "Syria"
+      ],
+      [
+        "Winter destination",
+        "Yemen"
+      ],
+      [
+        "Home city",
+        "Makkah"
+      ]
+    ]
+  }
+}

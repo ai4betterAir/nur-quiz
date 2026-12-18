@@ -1,0 +1,59 @@
+[
+  {
+    "question": "What made the Shaʿbān document hard to place in time?",
+    "options": [
+      "The month had no name.",
+      "The same month returns each year.",
+      "Nobody could read the letters.",
+      "The writing was upside down."
+    ],
+    "answer": "The same month returns each year.",
+    "explanation": "A month name by itself can refer to more than one year.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "umar_015",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What information would distinguish two notices for the same day of Shaʿbān in different years?",
+    "options": [
+      "A year number",
+      "A second copy of the day",
+      "A larger heading",
+      "The same month in darker ink"
+    ],
+    "answer": "A year number",
+    "explanation": "The year separates otherwise identical dates.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "umar_015",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why did the community need to agree on a reference for counting years?",
+    "options": [
+      "They wanted each town to start again each year.",
+      "They wanted to remove all month names.",
+      "Writers and readers needed numbers to mean the same thing.",
+      "Only one person wrote letters."
+    ],
+    "answer": "Writers and readers needed numbers to mean the same thing.",
+    "explanation": "A year number is useful when everyone counts from the same reference.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "umar_015",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

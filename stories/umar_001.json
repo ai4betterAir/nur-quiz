@@ -1,0 +1,74 @@
+{
+  "id": "umar_001",
+  "title": "A Handful of Raisins",
+  "subtitle": "Makkah and the Hijrah · Humility",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_001",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 1 · PDF pp. 42–43 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "One day, ʿUmar stood before the people as their caliph, or leader. According to the biography, he chose to tell them about an ordinary job he had done long ago. He once looked after his aunts’ flocks for a handful of dates or raisins.",
+  "sections": [
+    {
+      "heading": "Humility",
+      "certainty": "editorial",
+      "label": "Reading 1 · PDF pp. 42–43",
+      "paragraphs": [
+        "A friend wondered why the caliph had brought this up. ʿUmar explained that he had caught himself feeling rather important. Remembering a day’s work for a handful of fruit helped him see himself more clearly."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 1 · PDF pp. 42–43",
+      "paragraphs": [
+        "What memory helps you stay humble when you do well?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Remember the work you did before people knew your name."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "31:18",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/31/18"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 1 · PDF pp. 42–43",
+      "usage": "Makkah and the Hijrah. Printed 45–46."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Early job",
+        "Tending flocks"
+      ],
+      [
+        "Payment",
+        "Dried fruit"
+      ],
+      [
+        "Later role",
+        "Caliph"
+      ]
+    ]
+  }
+}

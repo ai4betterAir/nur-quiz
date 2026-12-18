@@ -1,0 +1,74 @@
+{
+  "id": "umar_033",
+  "title": "Flour by Land and Sea",
+  "subtitle": "Relief, prayer and consultation · Organising relief",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_033",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 33 · PDF pp. 412–415 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "People needed more food than the nearby stores could supply. The biography describes letters from ʿUmar asking governors in other regions to send help. One went to ʿAmr ibn al-ʿĀṣ in Egypt.",
+  "sections": [
+    {
+      "heading": "Organising relief",
+      "certainty": "editorial",
+      "label": "Reading 33 · PDF pp. 412–415",
+      "paragraphs": [
+        "Camels carried flour over land. Ships brought supplies by sea. But the work went on after the sacks arrived. People still had to take food to families living away from the unloading place, including families in Tihāmah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 33 · PDF pp. 412–415",
+      "paragraphs": [
+        "Imagine the supplies have just landed. What would you need to know before sending out the first cart?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A delivery succeeds when the people who need the food receive it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:2",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/5/2"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 33 · PDF pp. 412–415",
+      "usage": "Relief, prayer and consultation. Printed 415–418."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Request for help",
+        "Letters to governors"
+      ],
+      [
+        "Land transport",
+        "Camels"
+      ],
+      [
+        "Sea transport",
+        "Ships"
+      ]
+    ]
+  }
+}

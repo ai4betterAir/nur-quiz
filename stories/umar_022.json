@@ -1,0 +1,74 @@
+{
+  "id": "umar_022",
+  "title": "When Nobody Could See the Milk",
+  "subtitle": "Families and the marketplace · Honesty in private",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "umar_022",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 22 · PDF pp. 321–322 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "In a story from ʿUmar’s night rounds, he overheard a mother asking her daughter to mix water into milk. The daughter remembered a public instruction against diluting the milk for sale.",
+  "sections": [
+    {
+      "heading": "Honesty in private",
+      "certainty": "editorial",
+      "label": "Reading 22 · PDF pp. 321–322",
+      "paragraphs": [
+        "Her mother argued that nobody in charge could see them. The daughter refused to follow one rule in public and another in private. The customers would see a full container. They might never know how much milk they had actually received."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 22 · PDF pp. 321–322",
+      "paragraphs": [
+        "What makes a promise worth keeping when nobody is checking?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Customers should receive what they have been promised."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:85",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/11/85"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 22 · PDF pp. 321–322",
+      "usage": "Families and the marketplace. Printed 324–325."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Requested addition",
+        "Water"
+      ],
+      [
+        "Product",
+        "Milk"
+      ],
+      [
+        "Daughter’s choice",
+        "Refusal"
+      ]
+    ]
+  }
+}

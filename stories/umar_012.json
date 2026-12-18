@@ -1,0 +1,74 @@
+{
+  "id": "umar_012",
+  "title": "Who Else Had a Say?",
+  "subtitle": "Learning from the Prophet ﷺ and the Companions · Consulting the community",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_012",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 12 · PDF pp. 146–147 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "Two men asked Abū Bakr for a piece of marshy land. Nothing useful was growing there, they said. Perhaps they could cultivate it. Abū Bakr asked those nearby what they thought and had an agreement written.",
+  "sections": [
+    {
+      "heading": "Consulting the community",
+      "certainty": "editorial",
+      "label": "Reading 12 · PDF pp. 146–147",
+      "paragraphs": [
+        "The biography says that when ʿUmar was asked to witness the agreement, he raised another question. If the land belonged to the wider community, had its members had a say? This is a question about shūrā, or consultation."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 12 · PDF pp. 146–147",
+      "paragraphs": [
+        "Who should have a say before part of a shared playground is given to one club?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Consider who is affected before deciding whom to consult."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "42:38",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/42/38"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 12 · PDF pp. 146–147",
+      "usage": "Learning from the Prophet ﷺ and the Companions. Printed 149–150."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Proposal",
+        "Cultivate land"
+      ],
+      [
+        "Written record",
+        "Agreement"
+      ],
+      [
+        "Shūrā",
+        "Consultation"
+      ]
+    ]
+  }
+}

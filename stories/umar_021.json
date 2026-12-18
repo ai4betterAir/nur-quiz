@@ -1,0 +1,94 @@
+{
+  "id": "umar_021",
+  "title": "Before Opening a Stall",
+  "subtitle": "Families and the marketplace · Learning fair trade",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "umar_021",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 21 · PDF pp. 309–310 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "Why would a merchant need lessons before selling a single bag of grain? The book describes ʿUmar’s concern that people trading in the market should understand the rules of buying and selling.",
+  "sections": [
+    {
+      "heading": "Learning fair trade",
+      "certainty": "editorial",
+      "label": "Reading 21 · PDF pp. 309–310",
+      "paragraphs": [
+        "Try this example. A trader wants a full scoop when buying grain but uses a smaller scoop when selling the same measure. The Qur’an warns against this double standard. Knowing how to count coins would hardly correct that kind of unfairness."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 21 · PDF pp. 309–310",
+      "paragraphs": [
+        "How could a customer check that a measure is fair?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Use the same honest measure when buying and selling."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "83:1",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/83/1"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "83:2",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/83/2"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "83:3",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/83/3"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 21 · PDF pp. 309–310",
+      "usage": "Families and the marketplace. Printed 312–313."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Setting",
+        "Market"
+      ],
+      [
+        "Example goods",
+        "Grain"
+      ],
+      [
+        "Unfair practice",
+        "Giving short measure"
+      ]
+    ]
+  }
+}

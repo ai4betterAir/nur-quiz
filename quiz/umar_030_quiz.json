@@ -1,0 +1,59 @@
+[
+  {
+    "question": "Who was asked to reopen the waterway in Egypt?",
+    "options": [
+      "ʿAmr ibn al-ʿĀṣ",
+      "Yarfaʾ",
+      "Abū Mūsā",
+      "Abū Saʿīd"
+    ],
+    "answer": "ʿAmr ibn al-ʿĀṣ",
+    "explanation": "The biography identifies ʿAmr as the governor given this task.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "umar_030",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which river was linked to the Red Sea by the restored route?",
+    "options": [
+      "The Jordan",
+      "The Nile",
+      "The Tigris",
+      "The Euphrates"
+    ],
+    "answer": "The Nile",
+    "explanation": "The route let goods move from the Nile region towards the Red Sea.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "umar_030",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What would best address the problem that later closed the channel again?",
+    "options": [
+      "Draw a map only on opening day.",
+      "Plan regular checks for sand building up.",
+      "Buy larger sacks for grain.",
+      "Choose a longer name for it."
+    ],
+    "answer": "Plan regular checks for sand building up.",
+    "explanation": "The channel filled in when maintenance stopped, so checking it regularly could reveal the trouble early.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "umar_030",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  }
+]

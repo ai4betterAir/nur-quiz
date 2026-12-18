@@ -1,0 +1,84 @@
+{
+  "id": "umar_006",
+  "title": "The Garden in the Question",
+  "subtitle": "Revelation and giving · Learning from a parable",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "umar_006",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 6 · PDF pp. 82–83 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "Picture a garden with date palms, vines and streams. Its owner has grown old and has young children to care for. Then a fiery whirlwind destroys the garden. ʿUmar asked the people around him about this Qur’anic picture.",
+  "sections": [
+    {
+      "heading": "Learning from a parable",
+      "certainty": "editorial",
+      "label": "Reading 6 · PDF pp. 82–83",
+      "paragraphs": [
+        "Ibn ʿAbbās had an idea. ʿUmar encouraged him to speak. He suggested that the garden illustrated a person’s deeds. ʿUmar went on to explain how someone could do good for years and then spoil that effort through wrongdoing."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 6 · PDF pp. 82–83",
+      "paragraphs": [
+        "Why does the age of the gardener make the loss especially painful?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Protect the good you have worked hard to do."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:266",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://quran.com/2/266"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4538",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:4538"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 6 · PDF pp. 82–83",
+      "usage": "Revelation and giving. Printed 85–86."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Fruit trees",
+        "Date palms"
+      ],
+      [
+        "Cause of loss",
+        "Whirlwind"
+      ],
+      [
+        "Young contributor",
+        "Ibn ʿAbbās"
+      ]
+    ]
+  }
+}

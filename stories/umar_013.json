@@ -1,0 +1,74 @@
+{
+  "id": "umar_013",
+  "title": "A Second Opinion About ʿUmar",
+  "subtitle": "Becoming caliph · Choosing a successor",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "umar_013",
+  "status": "draft",
+  "editorialNote": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1 · Reading 13 · PDF pp. 150–152 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "Abū Bakr was ill and thinking about who might lead after him. He knew ʿUmar well. Why ask somebody else about a man he already knew?",
+  "sections": [
+    {
+      "heading": "Choosing a successor",
+      "certainty": "editorial",
+      "label": "Reading 13 · PDF pp. 150–152",
+      "paragraphs": [
+        "The biography describes Abū Bakr asking ʿAbd al-Raḥmān ibn ʿAwf, ʿUthmān and others. Even when a friend suggested that Abū Bakr knew better, he still wanted to hear that friend’s view. Some people worried about ʿUmar’s firmness. Asking made room for that concern to be heard."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Reading 13 · PDF pp. 150–152",
+      "paragraphs": [
+        "What could a teammate notice about a possible captain that a teacher might miss?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ask for different views even when you already have an opinion."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "42:38",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/42/38"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "ʿUmar ibn al-Khaṭṭāb · His Life & Times, Vol. 1",
+      "file": "Islamic_books2/894702310-Umar-Ibn-Al-khattab-Vol-1-cropped.pdf",
+      "locator": "Reading 13 · PDF pp. 150–152",
+      "usage": "Becoming caliph. Printed 153–155."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Person consulting",
+        "Abū Bakr"
+      ],
+      [
+        "Possible successor",
+        "ʿUmar"
+      ],
+      [
+        "Concern raised",
+        "Firmness"
+      ]
+    ]
+  }
+}
