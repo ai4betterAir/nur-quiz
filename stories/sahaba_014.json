@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_014",
+  "title": "A Trace of Yellow",
+  "subtitle": "ʿAbd al-Raḥmān ibn ʿAwf · Sharing wedding joy",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_014",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 7 · PDF pp. 94–95 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "A little yellow perfume caught the Prophet’s attention when ʿAbd al-Raḥmān came to see him. He asked whether ʿAbd al-Raḥmān had married. He had married a woman of the Anṣār.",
+  "sections": [
+    {
+      "heading": "Sharing wedding joy",
+      "certainty": "editorial",
+      "label": "Biography 7 · PDF pp. 94–95",
+      "paragraphs": [
+        "The conversation turned to the mahr, the marriage gift for the bride. He had given gold measured by the weight of a date stone. The Prophet ﷺ encouraged him to hold a walīmah, a wedding meal, even with a single sheep."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 7 · PDF pp. 94–95",
+      "paragraphs": [
+        "Which part of a family celebration makes people feel welcome?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A simple gathering can let others share in good news."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2048",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:2048"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 7 · PDF pp. 94–95",
+      "usage": "ʿAbd al-Raḥmān ibn ʿAwf. Printed pages for the lesson summary, questions and answers are 99, 99 and 100 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Clue",
+        "Yellow perfume"
+      ],
+      [
+        "Mahr",
+        "Marriage gift"
+      ],
+      [
+        "Walīmah",
+        "Wedding meal"
+      ]
+    ]
+  }
+}

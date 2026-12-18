@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_035",
+  "title": "A Question at Sea",
+  "subtitle": "ʿIkrimah ibn Abī Jahl · A change of direction",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_035",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 18 · PDF pp. 199–201 · Related report. The report in al-Nasāʾī describes a storm. The book gives a different account of the journey. Independent scholarly review is pending.",
+  "summary": "The book describes ʿIkrimah leaving Makkah and later returning. A report in Sunan al-Nasāʾī tells of a storm at sea. The crew urged those aboard to turn sincerely to Allah.",
+  "sections": [
+    {
+      "heading": "A change of direction",
+      "certainty": "editorial",
+      "label": "Biography 18 · PDF pp. 199–201",
+      "paragraphs": [
+        "ʿIkrimah thought about what that meant. If he needed to turn to Allah at sea, why would it be different on land? He resolved to meet the Prophet ﷺ if he reached safety. He did return and embraced Islam."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 18 · PDF pp. 199–201",
+      "paragraphs": [
+        "What good intention made in a difficult moment could you keep when life is easier?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A moment of reflection can change the direction of a life."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Sunan al-Nasāʾī",
+      "locator": "4067",
+      "usage": "The report in al-Nasāʾī describes a storm. The book gives a different account of the journey.",
+      "url": "https://sunnah.com/nasai:4067"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 18 · PDF pp. 199–201",
+      "usage": "ʿIkrimah ibn Abī Jahl. Printed pages for the lesson summary, questions and answers are 202, 202 and 203 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Danger",
+        "Storm"
+      ],
+      [
+        "People who spoke",
+        "Crew"
+      ],
+      [
+        "Decision",
+        "Return to meet the Prophet ﷺ"
+      ]
+    ]
+  }
+}

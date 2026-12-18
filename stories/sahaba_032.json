@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_032",
+  "title": "A Voice to Gather the City",
+  "subtitle": "Bilāl ibn Rabāḥ · The adhān",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "sahaba_032",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 16 · PDF pp. 183–185 · Related report. The hadith describes the choice of a caller in Madinah. The chapter also discusses Bilāl’s later service. Independent scholarly review is pending.",
+  "summary": "In Madinah, Muslims were trying to work out when to gather for prayer. There was no one yet calling them together. Some suggested a bell. Others thought of a horn.",
+  "sections": [
+    {
+      "heading": "The adhān",
+      "certainty": "editorial",
+      "label": "Biography 16 · PDF pp. 183–185",
+      "paragraphs": [
+        "ʿUmar proposed that a person call the people to prayer. The Prophet ﷺ asked Bilāl to do it. A voice once pressured into silence in Makkah now helped the community know when to gather in Madinah. The call to prayer is known as the adhān."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 16 · PDF pp. 183–185",
+      "paragraphs": [
+        "What familiar sound helps your family know it is time to gather?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Bilāl used his voice in service to the community."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "377",
+      "usage": "The hadith describes the choice of a caller in Madinah. The chapter also discusses Bilāl’s later service.",
+      "url": "https://sunnah.com/muslim:377"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 16 · PDF pp. 183–185",
+      "usage": "Bilāl ibn Rabāḥ. Printed pages for the lesson summary, questions and answers are 184, 184 and 185 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Suggested instrument",
+        "Bell"
+      ],
+      [
+        "Caller",
+        "Bilāl"
+      ],
+      [
+        "Call to prayer",
+        "Adhān"
+      ]
+    ]
+  }
+}

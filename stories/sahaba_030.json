@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_030",
+  "title": "The People of the Ship",
+  "subtitle": "Jaʿfar ibn Abī Ṭālib · Migration to Abyssinia",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_030",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 15 · PDF pp. 170–174 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "Abū Mūsā and his companions had heard about the Prophet’s migration to Madinah. They set sail from Yemen, but their ship carried them to Abyssinia, across the sea in Africa.",
+  "sections": [
+    {
+      "heading": "Migration to Abyssinia",
+      "certainty": "editorial",
+      "label": "Biography 15 · PDF pp. 170–174",
+      "paragraphs": [
+        "There they met Jaʿfar ibn Abī Ṭālib, who had already made a home among the migrants. They stayed with him and later joined the Prophet ﷺ. He told the people of the ship that they would have the reward of two migrations."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 15 · PDF pp. 170–174",
+      "paragraphs": [
+        "How might a familiar welcome help after a journey takes an unexpected turn?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A change of route can bring people together in unexpected ways."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3876",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3876"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 15 · PDF pp. 170–174",
+      "usage": "Jaʿfar ibn Abī Ṭālib. Printed pages for the lesson summary, questions and answers are 175, 175 and 176 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Departure",
+        "Yemen"
+      ],
+      [
+        "Landfall",
+        "Abyssinia"
+      ],
+      [
+        "Companion they met",
+        "Jaʿfar"
+      ]
+    ]
+  }
+}

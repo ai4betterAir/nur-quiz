@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_020",
+  "title": "When One Date Mattered",
+  "subtitle": "Abū ʿUbaydah ibn al-Jarrāḥ · Sharing scarce food",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_020",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 10 · PDF pp. 123–124 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "On a journey towards the coast, three hundred people under Abū ʿUbaydah’s care were running short of food. He gathered their remaining provisions and shared out the dates in daily portions.",
+  "sections": [
+    {
+      "heading": "Sharing scarce food",
+      "certainty": "editorial",
+      "label": "Biography 10 · PDF pp. 123–124",
+      "paragraphs": [
+        "Eventually each person received just one date. Jābir, who was there, remembered how much even that mattered once the dates were gone. At the coast the group found an enormous fish that provided food for many days."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 10 · PDF pp. 123–124",
+      "paragraphs": [
+        "What changes when you think about tomorrow’s needs as well as today’s?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A leader has to notice how much is left and who needs a share."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4360",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:4360"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 10 · PDF pp. 123–124",
+      "usage": "Abū ʿUbaydah ibn al-Jarrāḥ. Printed pages for the lesson summary, questions and answers are 125, 126 and 126 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Leader",
+        "Abū ʿUbaydah"
+      ],
+      [
+        "Daily portions",
+        "Dates"
+      ],
+      [
+        "Food at the coast",
+        "Fish"
+      ]
+    ]
+  }
+}

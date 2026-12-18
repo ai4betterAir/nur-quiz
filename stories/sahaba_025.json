@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_025",
+  "title": "A Poet at the Trench",
+  "subtitle": "ʿAbdullāh ibn Rawāḥah · Words of encouragement",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_025",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 13 · PDF pp. 149–151 · Related report. The book attributes the lines to Ibn Rawāḥah. The hadith records their recitation during the work. Independent scholarly review is pending.",
+  "summary": "When the people of Madinah dug a trench, they needed strength to lift the earth. They also needed courage. The biography connects the poet ʿAbdullāh ibn Rawāḥah with lines recited during that hard work.",
+  "sections": [
+    {
+      "heading": "Words of encouragement",
+      "certainty": "editorial",
+      "label": "Biography 13 · PDF pp. 149–151",
+      "paragraphs": [
+        "Al-Barāʾ remembered the Prophet ﷺ carrying soil, covered in dust, reciting words about Allah’s guidance. The words asked for calm and steady feet. Imagine the difference between hearing encouragement from far away and hearing it from someone carrying the same load."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 13 · PDF pp. 149–151",
+      "paragraphs": [
+        "Which words could help a tired group keep going?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A gift for words can be a way of serving others."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4104",
+      "usage": "The book attributes the lines to Ibn Rawāḥah. The hadith records their recitation during the work.",
+      "url": "https://sunnah.com/bukhari:4104"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 13 · PDF pp. 149–151",
+      "usage": "ʿAbdullāh ibn Rawāḥah. Printed pages for the lesson summary, questions and answers are 155, 155 and 156 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Poet",
+        "Ibn Rawāḥah"
+      ],
+      [
+        "Shared labour",
+        "Digging a trench"
+      ],
+      [
+        "Request",
+        "Calm and steadiness"
+      ]
+    ]
+  }
+}

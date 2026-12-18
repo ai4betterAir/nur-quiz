@@ -1,0 +1,84 @@
+{
+  "id": "sahaba_011",
+  "title": "The Ride His Son Remembered",
+  "subtitle": "Al-Zubayr ibn al-ʿAwwām · A trusted messenger",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_011",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 6 · PDF pp. 85–86 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "During the Battle of the Trench, young ʿAbdullāh saw his father, al-Zubayr, riding out and coming back. From where the boy stood he could see the journeys, but he could not hear the instructions.",
+  "sections": [
+    {
+      "heading": "A trusted messenger",
+      "certainty": "editorial",
+      "label": "Biography 6 · PDF pp. 85–86",
+      "paragraphs": [
+        "Later he asked his father. The Prophet ﷺ had wanted news, and al-Zubayr had gone to bring it. The Prophet ﷺ also called him his ḥawārī, a devoted helper. The boy’s question gave meaning to what he had seen."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 6 · PDF pp. 85–86",
+      "paragraphs": [
+        "What question could you ask before guessing why someone did something?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A careful question can turn an observation into understanding."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3720",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3720"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3719",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3719"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 6 · PDF pp. 85–86",
+      "usage": "Al-Zubayr ibn al-ʿAwwām. Printed pages for the lesson summary, questions and answers are 89, 89 and 90 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Observer",
+        "ʿAbdullāh"
+      ],
+      [
+        "Rider",
+        "Al-Zubayr"
+      ],
+      [
+        "Ḥawārī",
+        "Devoted helper"
+      ]
+    ]
+  }
+}

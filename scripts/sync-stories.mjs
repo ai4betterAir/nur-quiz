@@ -261,6 +261,11 @@ const collections = [
     first: "excellent_001", parts: 10, bookends: false
   },
   {
+    id: "sahaba", title: "Stories of Sahaba Ikram", page: "sahaba.html",
+    source: "199192493-Stories-of-Sahaba-Ikram.pdf",
+    first: "sahaba_001", parts: 20, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

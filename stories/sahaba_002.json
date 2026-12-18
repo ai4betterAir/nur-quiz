@@ -1,0 +1,84 @@
+{
+  "id": "sahaba_002",
+  "title": "A Glance Down at the Cave",
+  "subtitle": "Abū Bakr al-Ṣiddīq · Reassurance",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_002",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 1 · PDF p. 13 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "Inside a cave on the journey from Makkah, Abū Bakr could see the feet of the people searching for them. One glance down, he feared, and the two travellers would be found.",
+  "sections": [
+    {
+      "heading": "Reassurance",
+      "certainty": "editorial",
+      "label": "Biography 1 · PDF p. 13",
+      "paragraphs": [
+        "The Prophet ﷺ reminded Abū Bakr that Allah was with them. The Qur’an describes the two in the cave and the calm Allah sent. Abū Bakr’s own account helps us understand just how near the searchers were."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 1 · PDF p. 13",
+      "paragraphs": [
+        "How could you reassure a worried friend without dismissing the danger?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A calm reminder of Allah’s care can help someone face fear."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "9:40",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://quran.com/9/40"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3653",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3653"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 1 · PDF p. 13",
+      "usage": "Abū Bakr al-Ṣiddīq. Printed pages for the lesson summary, questions and answers are 19, 19 and 20 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Shelter",
+        "Cave"
+      ],
+      [
+        "Clue to distance",
+        "Feet overhead"
+      ],
+      [
+        "Gift of calm",
+        "Tranquillity"
+      ]
+    ]
+  }
+}

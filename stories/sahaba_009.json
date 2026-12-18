@@ -1,0 +1,84 @@
+{
+  "id": "sahaba_009",
+  "title": "What a Witness Saw",
+  "subtitle": "Ṭalḥah ibn ʿUbaydullāh · Protection at Uḥud",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_009",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 5 · PDF pp. 78–79 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "A witness named Qays remembered seeing Ṭalḥah’s hand. It had lost its movement. Behind that small detail was a moment from the Battle of Uḥud.",
+  "sections": [
+    {
+      "heading": "Protection at Uḥud",
+      "certainty": "editorial",
+      "label": "Biography 5 · PDF pp. 78–79",
+      "paragraphs": [
+        "In the danger around the Prophet ﷺ, Ṭalḥah had used his hand to protect him. A separate report remembers Ṭalḥah and Saʿd staying close to the Prophet ﷺ at a difficult moment. A witness can tell us something important without describing a whole battle."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 5 · PDF pp. 78–79",
+      "paragraphs": [
+        "How might a small detail help someone remember an act of courage?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Read carefully for what a witness actually saw."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3724",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3724"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3722",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3722"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 5 · PDF pp. 78–79",
+      "usage": "Ṭalḥah ibn ʿUbaydullāh. Printed pages for the lesson summary, questions and answers are 80, 80 and 81 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Witness",
+        "Qays"
+      ],
+      [
+        "Companion remembered",
+        "Ṭalḥah"
+      ],
+      [
+        "Place",
+        "Uḥud"
+      ]
+    ]
+  }
+}

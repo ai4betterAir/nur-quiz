@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_004",
+  "title": "What Was in the Pot?",
+  "subtitle": "ʿUmar ibn al-Khaṭṭāb · Caring for families",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "sahaba_004",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 2 · PDF pp. 36–38 · Biography. The linked teaching illustrates the theme. The event is from the biography. Independent scholarly review is pending.",
+  "summary": "The biography tells of ʿUmar and his companion Aslam seeing a fire at night. Children were crying beside a cooking pot. Their mother explained that there was no food in the pot. She was trying to soothe them until they fell asleep.",
+  "sections": [
+    {
+      "heading": "Caring for families",
+      "certainty": "editorial",
+      "label": "Biography 2 · PDF pp. 36–38",
+      "paragraphs": [
+        "ʿUmar brought flour and helped cook. The account describes him cooling the food so the children could eat. Only after seeing that the family had been fed was he ready to leave. A pot over a fire had looked like supper from a distance."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 2 · PDF pp. 36–38",
+      "paragraphs": [
+        "What could ʿUmar have missed if he had simply walked past?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ask about the need and stay long enough to see whether the help worked."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "76:8",
+      "usage": "Related teaching. The event comes from the biography.",
+      "url": "https://quran.com/76/8"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 2 · PDF pp. 36–38",
+      "usage": "ʿUmar ibn al-Khaṭṭāb. Printed pages for the lesson summary, questions and answers are 40, 40 and 41 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Companion on the walk",
+        "Aslam"
+      ],
+      [
+        "Problem",
+        "Hunger"
+      ],
+      [
+        "Ingredient brought",
+        "Flour"
+      ]
+    ]
+  }
+}

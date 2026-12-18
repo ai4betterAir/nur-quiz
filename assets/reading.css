@@ -520,6 +520,7 @@ html:has(.bedtime[open]) { overflow: hidden; }
 .excel-hero.story-hero {
   background: radial-gradient(ellipse at top right, #80445c, transparent 74%), #312445;
 }
+.sahaba-hero #resume-story:not([hidden]),
 .excel-hero #resume-story:not([hidden]) {
   display: inline-block;
   color: #ffe8b8;
@@ -545,3 +546,23 @@ html:has(.bedtime[open]) { overflow: hidden; }
   cursor: pointer;
 }
 .reading-types button:hover, .reading-types button:focus-visible { background: #f6e3ec; }
+
+.reading-shelf .book-feature[href="sahaba.html"] {
+  grid-column: 1 / -1;
+  background: linear-gradient(115deg, #143c40, #215949);
+}
+.sahaba-hero.story-hero {
+  background: radial-gradient(ellipse at top right, #246356, transparent 78%), #12353c;
+}
+.sahaba-hero.life-hero h1 span { font-size: 1em; }
+.sahaba-hero ~ .reading-types button {
+  background: #f2faf5;
+  color: #123b35;
+  border-color: #45736b;
+}
+.sahaba-hero ~ .reading-types button:is(:hover,:focus-visible) { background: #d5efe1; }
+.sahaba-hero ~ .book-contents small { white-space: normal; }
+.sahaba-hero ~ .book-contents h3 { overflow-wrap: anywhere; }
+@media (min-width: 721px) {
+  .sahaba-hero ~ .book-contents small { max-width: 48%; text-align: right; }
+}

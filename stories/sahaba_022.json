@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_022",
+  "title": "What to Teach First",
+  "subtitle": "Muʿādh ibn Jabal · Teaching in Yemen",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_022",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 11 · PDF pp. 131–132 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "Before Muʿādh left for Yemen, the Prophet ﷺ explained whom he would meet and how to begin. He would meet people of the Scripture. He was to begin by inviting them to faith in Allah alone and in His Messenger.",
+  "sections": [
+    {
+      "heading": "Teaching in Yemen",
+      "certainty": "editorial",
+      "label": "Biography 11 · PDF pp. 131–132",
+      "paragraphs": [
+        "As people accepted that teaching, Muʿādh was to explain the five daily prayers and then zakāh, an obligation to give from wealth. He learnt to take care with collection too. The best possessions were not to be singled out."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 11 · PDF pp. 131–132",
+      "paragraphs": [
+        "How would you break a new skill into steps for a beginner?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Start with the foundation and be fair when putting a lesson into practice."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "1496",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:1496"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 11 · PDF pp. 131–132",
+      "usage": "Muʿādh ibn Jabal. Printed pages for the lesson summary, questions and answers are 136, 136 and 137 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Destination",
+        "Yemen"
+      ],
+      [
+        "Daily worship",
+        "Five prayers"
+      ],
+      [
+        "Giving from wealth",
+        "Zakāh"
+      ]
+    ]
+  }
+}

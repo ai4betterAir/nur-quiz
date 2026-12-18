@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_005",
+  "title": "The Well of Rūmah",
+  "subtitle": "ʿUthmān ibn ʿAffān · Giving water",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "sahaba_005",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 3 · PDF pp. 48–49 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "When a household needs water every day, a single drink is soon gone. In Madinah, ʿUthmān used his wealth to secure a well called Rūmah for people to draw from.",
+  "sections": [
+    {
+      "heading": "Giving water",
+      "certainty": "editorial",
+      "label": "Biography 3 · PDF pp. 48–49",
+      "paragraphs": [
+        "Years later, ʿUthmān asked other Companions whether they remembered what the Prophet ﷺ had promised the person who provided the well. They confirmed his account. The community could keep drawing water long after the purchase."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 3 · PDF pp. 48–49",
+      "paragraphs": [
+        "What could you provide once that many people could use repeatedly?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A gift can keep helping people for years."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "2778",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:2778"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 3 · PDF pp. 48–49",
+      "usage": "ʿUthmān ibn ʿAffān. Printed pages for the lesson summary, questions and answers are 56, 56 and 57 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Donor",
+        "ʿUthmān"
+      ],
+      [
+        "Well",
+        "Rūmah"
+      ],
+      [
+        "Shared need",
+        "Water"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_001",
+  "title": "A Bag Tied in a Hurry",
+  "subtitle": "Abū Bakr al-Ṣiddīq · Preparing for the Hijrah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_001",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 1 · PDF pp. 12–13 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "A visitor arrived at Abū Bakr’s house at an unusual hour. It was the Prophet ﷺ. He had permission to leave Makkah. Abū Bakr wanted to know whether he could come too.",
+  "sections": [
+    {
+      "heading": "Preparing for the Hijrah",
+      "certainty": "editorial",
+      "label": "Biography 1 · PDF pp. 12–13",
+      "paragraphs": [
+        "The answer was yes. Abū Bakr offered a riding camel and the Prophet ﷺ insisted on paying for it. The family packed food quickly. Asmāʾ, Abū Bakr’s daughter, cut a strip from her own waistband to tie the food bag shut. Even that little knot had a part in the Hijrah, the migration to Madinah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 1 · PDF pp. 12–13",
+      "paragraphs": [
+        "Which family member solved a problem with something already at hand?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An important journey depends on small acts of preparation."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3905",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3905"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 1 · PDF pp. 12–13",
+      "usage": "Abū Bakr al-Ṣiddīq. Printed pages for the lesson summary, questions and answers are 19, 19 and 20 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Travelling companion",
+        "Abū Bakr"
+      ],
+      [
+        "Packed provisions",
+        "Food"
+      ],
+      [
+        "Tied the bag",
+        "Asmāʾ"
+      ]
+    ]
+  }
+}

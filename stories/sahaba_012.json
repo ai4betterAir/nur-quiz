@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_012",
+  "title": "A Promise About Money",
+  "subtitle": "Al-Zubayr ibn al-ʿAwwām · Repaying debts",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "sahaba_012",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 6 · PDF pp. 90–91 · Related report. This report about debts extends the character study in the book’s review. Independent scholarly review is pending.",
+  "summary": "The book asks what made al-Zubayr a devoted helper. His son’s account gives us another window into his character. Sometimes people brought al-Zubayr money for safekeeping. He worried that it might be lost.",
+  "sections": [
+    {
+      "heading": "Repaying debts",
+      "certainty": "editorial",
+      "label": "Biography 6 · PDF pp. 90–91",
+      "paragraphs": [
+        "He made clear that he would take the money as a debt. That meant he owed it back. Later he asked his son ʿAbdullāh to sell property to repay what he owed. The first question was how to return other people’s money."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 6 · PDF pp. 90–91",
+      "paragraphs": [
+        "What details would you write down when borrowing something valuable?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Be clear about what you owe and how you will return it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3129",
+      "usage": "This report about debts extends the character study in the book’s review.",
+      "url": "https://sunnah.com/bukhari:3129"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 6 · PDF pp. 90–91",
+      "usage": "Al-Zubayr ibn al-ʿAwwām. Printed pages for the lesson summary, questions and answers are 89, 89 and 90 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Money owed",
+        "Debt"
+      ],
+      [
+        "Son entrusted",
+        "ʿAbdullāh"
+      ],
+      [
+        "Means of repayment",
+        "Selling property"
+      ]
+    ]
+  }
+}

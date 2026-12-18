@@ -12876,5 +12876,405 @@
     "quizBank": "excellent_085",
     "status": "draft",
     "questionCount": 2
+  },
+  {
+    "id": "sahaba_001",
+    "title": "A Bag Tied in a Hurry",
+    "subtitle": "Abū Bakr al-Ṣiddīq · Preparing for the Hijrah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_001",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_002",
+    "title": "A Glance Down at the Cave",
+    "subtitle": "Abū Bakr al-Ṣiddīq · Reassurance",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_002",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_003",
+    "title": "A Change Remembered by Others",
+    "subtitle": "ʿUmar ibn al-Khaṭṭāb · Embracing Islam",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "quizBank": "sahaba_003",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_004",
+    "title": "What Was in the Pot?",
+    "subtitle": "ʿUmar ibn al-Khaṭṭāb · Caring for families",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "sahaba_004",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_005",
+    "title": "The Well of Rūmah",
+    "subtitle": "ʿUthmān ibn ʿAffān · Giving water",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "quizBank": "sahaba_005",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_006",
+    "title": "Pages Borrowed From Ḥafṣah",
+    "subtitle": "ʿUthmān ibn ʿAffān · Preserving the Qur’an",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "sahaba_006",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_007",
+    "title": "The Flag and the Red Camels",
+    "subtitle": "ʿAlī ibn Abī Ṭālib · Guidance at Khaybar",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_007",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_008",
+    "title": "The Responsibility of Staying",
+    "subtitle": "ʿAlī ibn Abī Ṭālib · Serving Madinah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_008",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_009",
+    "title": "What a Witness Saw",
+    "subtitle": "Ṭalḥah ibn ʿUbaydullāh · Protection at Uḥud",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_009",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_010",
+    "title": "A Restless Night and a Gift",
+    "subtitle": "Ṭalḥah ibn ʿUbaydullāh · Generosity",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "sahaba_010",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_011",
+    "title": "The Ride His Son Remembered",
+    "subtitle": "Al-Zubayr ibn al-ʿAwwām · A trusted messenger",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_011",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_012",
+    "title": "A Promise About Money",
+    "subtitle": "Al-Zubayr ibn al-ʿAwwām · Repaying debts",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "sahaba_012",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_013",
+    "title": "Directions to the Market",
+    "subtitle": "ʿAbd al-Raḥmān ibn ʿAwf · Brotherhood in Madinah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_013",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_014",
+    "title": "A Trace of Yellow",
+    "subtitle": "ʿAbd al-Raḥmān ibn ʿAwf · Sharing wedding joy",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_014",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_015",
+    "title": "A Difficult Request at Home",
+    "subtitle": "Saʿd ibn Abī Waqqāṣ · Kindness to parents",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "sahaba_015",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_016",
+    "title": "Words He Never Forgot",
+    "subtitle": "Saʿd ibn Abī Waqqāṣ · Encouragement at Uḥud",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_016",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_017",
+    "title": "A Memory Shared in Kufa",
+    "subtitle": "Saʿīd ibn Zayd · Steadfastness",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "quizBank": "sahaba_017",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_018",
+    "title": "A Handspan of Land",
+    "subtitle": "Saʿīd ibn Zayd · Respecting boundaries",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "sahaba_018",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_019",
+    "title": "Chosen for a Journey",
+    "subtitle": "Abū ʿUbaydah ibn al-Jarrāḥ · Trustworthiness",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_019",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_020",
+    "title": "When One Date Mattered",
+    "subtitle": "Abū ʿUbaydah ibn al-Jarrāḥ · Sharing scarce food",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_020",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_021",
+    "title": "A Hand Held Before Advice",
+    "subtitle": "Muʿādh ibn Jabal · Duʿā after prayer",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "quizBank": "sahaba_021",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_022",
+    "title": "What to Teach First",
+    "subtitle": "Muʿādh ibn Jabal · Teaching in Yemen",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_022",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_023",
+    "title": "A Prayer in the Confusion",
+    "subtitle": "Ḥudhayfah ibn al-Yamān · Forgiveness and grief",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "sahaba_023",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_024",
+    "title": "A Different Kind of Question",
+    "subtitle": "Ḥudhayfah ibn al-Yamān · Recognising harm",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "sahaba_024",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_025",
+    "title": "A Poet at the Trench",
+    "subtitle": "ʿAbdullāh ibn Rawāḥah · Words of encouragement",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_025",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_026",
+    "title": "The Third Name on the List",
+    "subtitle": "ʿAbdullāh ibn Rawāḥah · Responsibility at Muʾtah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_026",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_027",
+    "title": "Lessons Before the Welcome",
+    "subtitle": "Muṣʿab ibn ʿUmayr · Teaching the Qur’an",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "sahaba_027",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_028",
+    "title": "A Cloth Too Short",
+    "subtitle": "Muṣʿab ibn ʿUmayr · Remembering a teacher",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_028",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_029",
+    "title": "The Last Taste of Butter",
+    "subtitle": "Jaʿfar ibn Abī Ṭālib · Hospitality",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_029",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_030",
+    "title": "The People of the Ship",
+    "subtitle": "Jaʿfar ibn Abī Ṭālib · Migration to Abyssinia",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_030",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_031",
+    "title": "One Word in Makkah",
+    "subtitle": "Bilāl ibn Rabāḥ · Faith and freedom",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_031",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_032",
+    "title": "A Voice to Gather the City",
+    "subtitle": "Bilāl ibn Rabāḥ · The adhān",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "quizBank": "sahaba_032",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_033",
+    "title": "A Question About a Wooden Idol",
+    "subtitle": "ʿAmr ibn al-Jamūḥ · Thinking about worship",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "quizBank": "sahaba_033",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_034",
+    "title": "Listening to ʿAmr Himself",
+    "subtitle": "ʿAmr ibn al-Jamūḥ · Dignity and disability",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_034",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_035",
+    "title": "A Question at Sea",
+    "subtitle": "ʿIkrimah ibn Abī Jahl · A change of direction",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_035",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_036",
+    "title": "More Than a Family Name",
+    "subtitle": "ʿIkrimah ibn Abī Jahl · Personal responsibility",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "sahaba_036",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_037",
+    "title": "Umm Sulaym’s Answer",
+    "subtitle": "Abū Ṭalḥah Zayd ibn Sahl · A choice of faith",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "sahaba_037",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_038",
+    "title": "The Garden He Loved Most",
+    "subtitle": "Abū Ṭalḥah Zayd ibn Sahl · Giving what we cherish",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "sahaba_038",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_039",
+    "title": "Was My Name Mentioned?",
+    "subtitle": "Ubayy ibn Kaʿb · Listening to the Qur’an",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "sahaba_039",
+    "status": "draft",
+    "questionCount": 3
+  },
+  {
+    "id": "sahaba_040",
+    "title": "A Question About the Greatest Verse",
+    "subtitle": "Ubayy ibn Kaʿb · Āyat al-Kursī",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "sahaba_040",
+    "status": "draft",
+    "questionCount": 3
   }
 ]

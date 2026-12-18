@@ -1,0 +1,84 @@
+{
+  "id": "sahaba_039",
+  "title": "Was My Name Mentioned?",
+  "subtitle": "Ubayy ibn Kaʿb · Listening to the Qur’an",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "sahaba_039",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 20 · PDF pp. 213–214 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "Ubayy ibn Kaʿb knew the Qur’an well. One day the Prophet ﷺ told him that Allah had instructed him to recite to Ubayy the surah we know as al-Bayyinah.",
+  "sections": [
+    {
+      "heading": "Listening to the Qur’an",
+      "certainty": "editorial",
+      "label": "Biography 20 · PDF pp. 213–214",
+      "paragraphs": [
+        "Ubayy asked a very personal question. Had Allah mentioned him by name? When the Prophet ﷺ confirmed it, Ubayy wept. Listen carefully to the direction of the recitation in this account. The Prophet ﷺ was going to recite, and the knowledgeable Ubayy was to listen."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 20 · PDF pp. 213–214",
+      "paragraphs": [
+        "Why might being remembered by name move someone so deeply?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Even someone who knows a great deal can listen with humility."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4959",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:4959"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "98:1",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://quran.com/98/1"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 20 · PDF pp. 213–214",
+      "usage": "Ubayy ibn Kaʿb. Printed pages for the lesson summary, questions and answers are 216, 217 and 217 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Reciter",
+        "The Prophet ﷺ"
+      ],
+      [
+        "Listener",
+        "Ubayy"
+      ],
+      [
+        "Surah",
+        "Al-Bayyinah"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_006",
+  "title": "Pages Borrowed From Ḥafṣah",
+  "subtitle": "ʿUthmān ibn ʿAffān · Preserving the Qur’an",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "sahaba_006",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 3 · PDF pp. 52–53 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "Ḥudhayfah had heard disagreements over Qur’an recitation among Muslims from different regions. Worried that the arguments would divide people, he brought the matter to ʿUthmān.",
+  "sections": [
+    {
+      "heading": "Preserving the Qur’an",
+      "certainty": "editorial",
+      "label": "Biography 3 · PDF pp. 52–53",
+      "paragraphs": [
+        "ʿUthmān asked Ḥafṣah to lend the written pages in her care. A team including Zayd ibn Thābit prepared copies. The pages went back to Ḥafṣah, and copies went to different regions. Communities far apart now had a common written reference."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 3 · PDF pp. 52–53",
+      "paragraphs": [
+        "Why is keeping track of an original especially important when making copies?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Shared references and careful teamwork can help resolve disagreements."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "4987",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:4987"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 3 · PDF pp. 52–53",
+      "usage": "ʿUthmān ibn ʿAffān. Printed pages for the lesson summary, questions and answers are 56, 56 and 57 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Raised concern",
+        "Ḥudhayfah"
+      ],
+      [
+        "Kept the pages",
+        "Ḥafṣah"
+      ],
+      [
+        "Helped copy",
+        "Zayd ibn Thābit"
+      ]
+    ]
+  }
+}

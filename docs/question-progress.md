@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **5,912 questions** across 1,286 readings. These include 1,268 stories with 5,726 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. My First Quran Storybook added 168 questions in 42 readings. Story of Prophet Isa added 48 questions in 12 readings. The Amazing Story of Prophet Musa and Isa added 60 questions in 15 readings and reused 12 readings from Book 35. Excellent Stories · Volume 1 added 170 questions in 85 readings. That makes 5,455 additions in 1,236 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 6,042 active questions across the site.
+Islamic Studies now has **6,032 questions** across 1,326 readings. These include 1,308 stories with 5,846 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. My First Quran Storybook added 168 questions in 42 readings. Story of Prophet Isa added 48 questions in 12 readings. The Amazing Story of Prophet Musa and Isa added 60 questions in 15 readings and reused 12 readings from Book 35. Excellent Stories · Volume 1 added 170 questions in 85 readings. Stories of Sahaba Ikram added 120 questions in 40 readings. That makes 5,575 additions in 1,276 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 6,162 active questions across the site.
+
+[Open Stories of Sahaba Ikram](https://ai4betterair.github.io/nur-quiz/sahaba.html) · [Review all 20 biographies](sahaba-plan.md)
 
 [Open Excellent Stories · Volume 1](https://ai4betterair.github.io/nur-quiz/excellent.html) · [Review all 85 readings](excellent-plan.md)
 
@@ -123,7 +125,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | Story of Prophet Isa | 12 | 48 | Four sections and 36 unscored matches. [Page map and sources](isakids-plan.md). |
 | The Amazing Story of Prophet Musa and Isa | 15 | 60 | Only new readings and questions counted. [Page map and shared lessons](musaisa-plan.md). |
 | Excellent Stories · Volume 1 | 85 | 170 | Ten sections and 255 unscored matches. [Page map and sources](excellent-plan.md). |
-| **Total** | **1,236** | **5,455** | |
+| Stories of Sahaba Ikram | 40 | 120 | Twenty biographies and 120 unscored matches. [Page map and sources](sahaba-plan.md). |
+| **Total** | **1,276** | **5,575** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -131,15 +134,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 607 | 620 |
+| Qur’an | 13 | 619 | 632 |
 | Hadith | 5 | 757 | 762 |
-| Seerah | 28 | 912 | 940 |
+| Seerah | 28 | 975 | 1003 |
 | Fiqh (Islamic Rulings) | 5 | 210 | 215 |
-| Islamic History | 21 | 537 | 558 |
+| Islamic History | 21 | 549 | 570 |
 | Prophets in Islam | 375 | 731 | 1106 |
-| Worship (Ibadah) | 5 | 545 | 550 |
-| Islamic Manners and Character | 5 | 1156 | 1161 |
-| **Islamic Studies** | **457** | **5,455** | **5,912** |
+| Worship (Ibadah) | 5 | 551 | 556 |
+| Islamic Manners and Character | 5 | 1183 | 1188 |
+| **Islamic Studies** | **457** | **5,575** | **6,032** |
 
 ## Review still needed
 
@@ -14263,3 +14266,403 @@ Excellent Stories · Volume 1 · Story 85 · PDF pp. 138–140 · Look honestly 
 
 1. What did Layla write on the bars of her drawing?
 2. Why did Layla erase a bar after listening to another idea?
+
+### 1237. [A Bag Tied in a Hurry](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_001)
+
+Stories of Sahaba Ikram · Abū Bakr al-Ṣiddīq · Biography 1 · PDF pp. 12–13 · An important journey depends on small acts of preparation.
+
+[Answers and explanations](../quiz/sahaba_001_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What did Abū Bakr hope to do when he heard about the migration?
+2. What did Asmāʾ use to fasten the travellers’ provisions?
+3. Which detail shows the Prophet ﷺ considered the cost of travel?
+
+### 1238. [A Glance Down at the Cave](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_002)
+
+Stories of Sahaba Ikram · Abū Bakr al-Ṣiddīq · Biography 1 · PDF p. 13 · A calm reminder of Allah’s care can help someone face fear.
+
+[Answers and explanations](../quiz/sahaba_002_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What made Abū Bakr realise how close the searchers were?
+2. What did Abū Bakr fear a searcher might do?
+3. Which detail does Abū Bakr’s report add to the Qur’anic cave passage?
+
+### 1239. [A Change Remembered by Others](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_003)
+
+Stories of Sahaba Ikram · ʿUmar ibn al-Khaṭṭāb · Biography 2 · PDF pp. 23–27 · People can change, and others can feel the difference.
+
+[Answers and explanations](../quiz/sahaba_003_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Whose early experience with ʿUmar involved pressure to leave Islam?
+2. What did Ibn Masʿūd remember about the community after ʿUmar joined?
+3. Why can the two memories of ʿUmar both be true?
+
+### 1240. [What Was in the Pot?](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_004)
+
+Stories of Sahaba Ikram · ʿUmar ibn al-Khaṭṭāb · Biography 2 · PDF pp. 36–38 · Ask about the need and stay long enough to see whether the help worked.
+
+[Answers and explanations](../quiz/sahaba_004_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What did ʿUmar learn by asking about the pot?
+2. Why was the fire alone a poor clue to the family’s situation?
+3. Which action showed ʿUmar checked the result of his help?
+
+### 1241. [The Well of Rūmah](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_005)
+
+Stories of Sahaba Ikram · ʿUthmān ibn ʿAffān · Biography 3 · PDF pp. 48–49 · A gift can keep helping people for years.
+
+[Answers and explanations](../quiz/sahaba_005_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Which resource did ʿUthmān secure at Rūmah?
+2. Who confirmed ʿUthmān’s recollection about the well?
+3. What made the well different from giving one cup of water?
+
+### 1242. [Pages Borrowed From Ḥafṣah](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_006)
+
+Stories of Sahaba Ikram · ʿUthmān ibn ʿAffān · Biography 3 · PDF pp. 52–53 · Shared references and careful teamwork can help resolve disagreements.
+
+[Answers and explanations](../quiz/sahaba_006_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What prompted Ḥudhayfah to speak to ʿUthmān about recitation?
+2. What happened to the pages Ḥafṣah lent to the team?
+3. How did sending copies help distant communities?
+
+### 1243. [The Flag and the Red Camels](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_007)
+
+Stories of Sahaba Ikram · ʿAlī ibn Abī Ṭālib · Biography 4 · PDF pp. 64–65 · A leader needs patience and the ability to explain.
+
+[Answers and explanations](../quiz/sahaba_007_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Why was ʿAlī being asked for on the morning at Khaybar?
+2. What difficulty was ʿAlī experiencing that morning?
+3. What did the comparison with red camels teach ʿAlī?
+
+### 1244. [The Responsibility of Staying](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_008)
+
+Stories of Sahaba Ikram · ʿAlī ibn Abī Ṭālib · Biography 4 · PDF p. 66 · Look for the responsibility in the task you have been given.
+
+[Answers and explanations](../quiz/sahaba_008_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Where did ʿAlī serve while the Prophet ﷺ went to Tabūk?
+2. Which two prophets were mentioned to reassure ʿAlī?
+3. What limit did the Prophet ﷺ make clear in the comparison to Hārūn?
+
+### 1245. [What a Witness Saw](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_009)
+
+Stories of Sahaba Ikram · Ṭalḥah ibn ʿUbaydullāh · Biography 5 · PDF pp. 78–79 · Read carefully for what a witness actually saw.
+
+[Answers and explanations](../quiz/sahaba_009_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What detail did Qays remember about Ṭalḥah?
+2. What had Ṭalḥah used his hand to do at Uḥud?
+3. What can a reader learn from the account of Ṭalḥah’s hand alone?
+
+### 1246. [A Restless Night and a Gift](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_010)
+
+Stories of Sahaba Ikram · Ṭalḥah ibn ʿUbaydullāh · Biography 5 · PDF pp. 79–80 · Kindness includes what we say after we give.
+
+[Answers and explanations](../quiz/sahaba_010_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Why was Ṭalḥah restless in the account of his gift?
+2. Who helped Ṭalḥah think about people in need during that night?
+3. Which choice follows the Qur’anic teaching linked to Ṭalḥah’s gift?
+
+### 1247. [The Ride His Son Remembered](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_011)
+
+Stories of Sahaba Ikram · Al-Zubayr ibn al-ʿAwwām · Biography 6 · PDF pp. 85–86 · A careful question can turn an observation into understanding.
+
+[Answers and explanations](../quiz/sahaba_011_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What could ʿAbdullāh see before he spoke to his father?
+2. Why did al-Zubayr make the journey his son asked about?
+3. Which description best explains ḥawārī in al-Zubayr’s story?
+
+### 1248. [A Promise About Money](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_012)
+
+Stories of Sahaba Ikram · Al-Zubayr ibn al-ʿAwwām · Biography 6 · PDF pp. 90–91 · Be clear about what you owe and how you will return it.
+
+[Answers and explanations](../quiz/sahaba_012_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Why did al-Zubayr discuss the risk of loss with people bringing money?
+2. What did al-Zubayr ask his son to sell to settle debts?
+3. Which question came first in al-Zubayr’s instructions about money?
+
+### 1249. [Directions to the Market](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_013)
+
+Stories of Sahaba Ikram · ʿAbd al-Raḥmān ibn ʿAwf · Biography 7 · PDF pp. 93–94 · Offer help generously and listen to the kind of help a person wants.
+
+[Answers and explanations](../quiz/sahaba_013_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What did Saʿd ibn al-Rabīʿ offer the newcomer in Madinah?
+2. Who were the Anṣār in the story of the two new brothers?
+3. Which action would follow Saʿd ibn al-Rabīʿ’s example when a new pupil arrives?
+
+### 1250. [A Trace of Yellow](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_014)
+
+Stories of Sahaba Ikram · ʿAbd al-Raḥmān ibn ʿAwf · Biography 7 · PDF pp. 94–95 · A simple gathering can let others share in good news.
+
+[Answers and explanations](../quiz/sahaba_014_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What prompted the question about ʿAbd al-Raḥmān’s marriage?
+2. What was the date stone used to describe in the wedding account?
+3. How did the walīmah differ from the mahr in this story?
+
+### 1251. [A Difficult Request at Home](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_015)
+
+Stories of Sahaba Ikram · Saʿd ibn Abī Waqqāṣ · Biography 8 · PDF pp. 103–104 · A respectful refusal can go together with continued care.
+
+[Answers and explanations](../quiz/sahaba_015_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What did Saʿd’s mother want him to change in the biography?
+2. What did Saʿd hold on to despite the pressure at home?
+3. Which response combines both parts of the teaching linked to Saʿd’s family?
+
+### 1252. [Words He Never Forgot](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_016)
+
+Stories of Sahaba Ikram · Saʿd ibn Abī Waqqāṣ · Biography 8 · PDF pp. 105–106 · A few sincere words can be remembered for years.
+
+[Answers and explanations](../quiz/sahaba_016_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Who is named alongside Saʿd near the Prophet ﷺ in the account of danger?
+2. What did Saʿd remember about the expression he heard at Uḥud?
+3. How do the Uḥud readings about Saʿd and Ṭalḥah differ in focus?
+
+### 1253. [A Memory Shared in Kufa](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_017)
+
+Stories of Sahaba Ikram · Saʿīd ibn Zayd · Biography 9 · PDF pp. 114–115 · A first-hand memory can reveal what it cost someone to stand firm.
+
+[Answers and explanations](../quiz/sahaba_017_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Where did Saʿīd share his memory of being pressured?
+2. What were others trying to make Saʿīd give up?
+3. Why is Saʿīd’s account an example of first-hand testimony?
+
+### 1254. [A Handspan of Land](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_018)
+
+Stories of Sahaba Ikram · Saʿīd ibn Zayd · Biography 9 · PDF pp. 117–118 · The size of something does not decide whether it belongs to you.
+
+[Answers and explanations](../quiz/sahaba_018_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What was disputed in the case involving Saʿīd and Arwā?
+2. How did Saʿīd respond when asked about the land?
+3. Why use a handspan in the warning about land?
+
+### 1255. [Chosen for a Journey](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_019)
+
+Stories of Sahaba Ikram · Abū ʿUbaydah ibn al-Jarrāḥ · Biography 10 · PDF pp. 123–124 · Trust becomes visible in the responsibilities people give us.
+
+[Answers and explanations](../quiz/sahaba_019_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Which visitors were promised a particularly trustworthy person?
+2. Who was selected to fulfil the promise to Najrān?
+3. How do the two reports about Abū ʿUbaydah’s trustworthiness fit together?
+
+### 1256. [When One Date Mattered](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_020)
+
+Stories of Sahaba Ikram · Abū ʿUbaydah ibn al-Jarrāḥ · Biography 10 · PDF pp. 123–124 · A leader has to notice how much is left and who needs a share.
+
+[Answers and explanations](../quiz/sahaba_020_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What did Abū ʿUbaydah do when provisions ran low?
+2. When did Jābir especially appreciate a single date?
+3. What eventually provided the travellers with food for many days?
+
+### 1257. [A Hand Held Before Advice](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_021)
+
+Stories of Sahaba Ikram · Muʿādh ibn Jabal · Biography 11 · PDF p. 131 · Kindness can make a lesson easier to receive and remember.
+
+[Answers and explanations](../quiz/sahaba_021_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. How did the Prophet ﷺ begin the lesson Muʿādh remembered?
+2. Which three things did the duʿā taught to Muʿādh ask for help with?
+3. How did the lesson about duʿā reach others after Muʿādh learnt it?
+
+### 1258. [What to Teach First](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_022)
+
+Stories of Sahaba Ikram · Muʿādh ibn Jabal · Biography 11 · PDF pp. 131–132 · Start with the foundation and be fair when putting a lesson into practice.
+
+[Answers and explanations](../quiz/sahaba_022_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What was Muʿādh asked to introduce first in Yemen?
+2. Which teaching came between the invitation to faith and zakāh?
+3. Which practice would go against the instructions Muʿādh received about collection?
+
+### 1259. [A Prayer in the Confusion](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_023)
+
+Stories of Sahaba Ikram · Ḥudhayfah ibn al-Yamān · Biography 12 · PDF pp. 141–142 · A person can feel deep loss and still choose to pray for others.
+
+[Answers and explanations](../quiz/sahaba_023_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Why did Ḥudhayfah urgently call out at Uḥud?
+2. What did Ḥudhayfah ask Allah to grant those responsible?
+3. Which response respects a grieving friend’s feelings?
+
+### 1260. [A Different Kind of Question](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_024)
+
+Stories of Sahaba Ikram · Ḥudhayfah ibn al-Yamān · Biography 12 · PDF pp. 144–146 · Learn to recognise harm and speak to someone who can help.
+
+[Answers and explanations](../quiz/sahaba_024_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What was unusual about Ḥudhayfah’s questions compared with many others?
+2. Why did Ḥudhayfah want to recognise harmful things?
+3. What should a child do if a secret involves someone being hurt?
+
+### 1261. [A Poet at the Trench](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_025)
+
+Stories of Sahaba Ikram · ʿAbdullāh ibn Rawāḥah · Biography 13 · PDF pp. 149–151 · A gift for words can be a way of serving others.
+
+[Answers and explanations](../quiz/sahaba_025_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What talent of ʿAbdullāh ibn Rawāḥah does the trench story highlight?
+2. What was the Prophet ﷺ doing as he recited during the trench work?
+3. Why might the words have meant more to the workers as they dug?
+
+### 1262. [The Third Name on the List](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_026)
+
+Stories of Sahaba Ikram · ʿAbdullāh ibn Rawāḥah · Biography 13 · PDF pp. 153–156 · Planning ahead can help a community through a hard moment.
+
+[Answers and explanations](../quiz/sahaba_026_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Who was named to lead first at Muʾtah?
+2. Who carried the flag immediately before Ibn Rawāḥah?
+3. What detail shows the Prophet’s grief when he spoke about the three leaders?
+
+### 1263. [Lessons Before the Welcome](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_027)
+
+Stories of Sahaba Ikram · Muṣʿab ibn ʿUmayr · Biography 14 · PDF pp. 161–164 · A teacher’s work can be seen in what a learner remembers.
+
+[Answers and explanations](../quiz/sahaba_027_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Who taught alongside Muṣʿab in the account of early arrivals?
+2. What was already happening in Madinah before the Prophet ﷺ arrived?
+3. Which memory gives an example of a pupil’s progress in Madinah?
+
+### 1264. [A Cloth Too Short](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_028)
+
+Stories of Sahaba Ikram · Muṣʿab ibn ʿUmayr · Biography 14 · PDF pp. 165–166 · A person’s contribution can be much greater than their possessions.
+
+[Answers and explanations](../quiz/sahaba_028_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What difficulty did Khabbāb remember after Muṣʿab died?
+2. How did the Companions cover Muṣʿab’s feet?
+3. What part of Muṣʿab’s life gives a fuller picture than his possessions alone?
+
+### 1265. [The Last Taste of Butter](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_029)
+
+Stories of Sahaba Ikram · Jaʿfar ibn Abī Ṭālib · Biography 15 · PDF p. 170 · A small welcome can be remembered long afterwards.
+
+[Answers and explanations](../quiz/sahaba_029_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Who remembered being welcomed into Jaʿfar’s home when hungry?
+2. What could still be found inside Jaʿfar’s nearly empty container?
+3. What makes the memory of the butter container especially useful?
+
+### 1266. [The People of the Ship](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_030)
+
+Stories of Sahaba Ikram · Jaʿfar ibn Abī Ṭālib · Biography 15 · PDF pp. 170–174 · A change of route can bring people together in unexpected ways.
+
+[Answers and explanations](../quiz/sahaba_030_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. From where did Abū Mūsā’s group set sail?
+2. Whom did the people of the ship find in Abyssinia?
+3. Which sequence fits the journey described by Abū Mūsā?
+
+### 1267. [One Word in Makkah](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_031)
+
+Stories of Sahaba Ikram · Bilāl ibn Rabāḥ · Biography 16 · PDF pp. 178–181 · Remember Bilāl for his own faith and dignity.
+
+[Answers and explanations](../quiz/sahaba_031_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What did Bilāl affirm when he repeated Aḥad?
+2. Who secured Bilāl’s freedom in the account recalled by ʿUmar?
+3. How did ʿUmar show respect for Bilāl as well as Abū Bakr?
+
+### 1268. [A Voice to Gather the City](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_032)
+
+Stories of Sahaba Ikram · Bilāl ibn Rabāḥ · Biography 16 · PDF pp. 183–185 · Bilāl used his voice in service to the community.
+
+[Answers and explanations](../quiz/sahaba_032_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What problem were the people discussing before Bilāl was asked to call?
+2. What did ʿUmar suggest during the discussion about a bell and a horn?
+3. How does Bilāl’s service in Madinah connect to his earlier story in Makkah?
+
+### 1269. [A Question About a Wooden Idol](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_033)
+
+Stories of Sahaba Ikram · ʿAmr ibn al-Jamūḥ · Biography 17 · PDF pp. 187–190 · Think carefully about where help really comes from.
+
+[Answers and explanations](../quiz/sahaba_033_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What did ʿAmr keep having to do in the account of the wooden idol?
+2. What question did the repeated searches raise for ʿAmr?
+3. Which teaching does the story of the wooden idol illustrate?
+
+### 1270. [Listening to ʿAmr Himself](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_034)
+
+Stories of Sahaba Ikram · ʿAmr ibn al-Jamūḥ · Biography 17 · PDF pp. 191–192 · Respect a person’s choices and the support they may need.
+
+[Answers and explanations](../quiz/sahaba_034_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Why did ʿAmr’s sons remind him of the exemption?
+2. What does being excused mean in the passage connected to ʿAmr’s story?
+3. Which question best respects a person’s independence when planning an activity?
+
+### 1271. [A Question at Sea](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_035)
+
+Stories of Sahaba Ikram · ʿIkrimah ibn Abī Jahl · Biography 18 · PDF pp. 199–201 · A moment of reflection can change the direction of a life.
+
+[Answers and explanations](../quiz/sahaba_035_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. In the ship report, what prompted ʿIkrimah to think about his beliefs?
+2. What connection did ʿIkrimah make between sea and land?
+3. How did ʿIkrimah follow through on the decision made aboard the ship?
+
+### 1272. [More Than a Family Name](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_036)
+
+Stories of Sahaba Ikram · ʿIkrimah ibn Abī Jahl · Biography 18 · PDF pp. 200–203 · Judge people by their own choices and guard your words about their families.
+
+[Answers and explanations](../quiz/sahaba_036_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What could ʿIkrimah’s family name tell people directly?
+2. Which mistake would unfairly burden ʿIkrimah with someone else’s actions?
+3. Which two lessons come together in the reading about ʿIkrimah’s family?
+
+### 1273. [Umm Sulaym’s Answer](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_037)
+
+Stories of Sahaba Ikram · Abū Ṭalḥah Zayd ibn Sahl · Biography 19 · PDF pp. 205–206 · Listen carefully when someone explains a decision that matters to them.
+
+[Answers and explanations](../quiz/sahaba_037_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Who had already embraced Islam when Abū Ṭalḥah proposed?
+2. What did Umm Sulaym accept as her mahr in this report?
+3. Which detail lets us understand Umm Sulaym’s priorities?
+
+### 1274. [The Garden He Loved Most](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_038)
+
+Stories of Sahaba Ikram · Abū Ṭalḥah Zayd ibn Sahl · Biography 19 · PDF pp. 206–207 · Generosity can begin with something especially dear to us.
+
+[Answers and explanations](../quiz/sahaba_038_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Which property did Abū Ṭalḥah choose when he heard the verse about giving?
+2. What did the Prophet ﷺ enjoy in Bayruḥāʾ according to the account?
+3. How did Abū Ṭalḥah put the advice about his garden into practice?
+
+### 1275. [Was My Name Mentioned?](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_039)
+
+Stories of Sahaba Ikram · Ubayy ibn Kaʿb · Biography 20 · PDF pp. 213–214 · Even someone who knows a great deal can listen with humility.
+
+[Answers and explanations](../quiz/sahaba_039_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. Which surah was the Prophet ﷺ instructed to recite to Ubayy in this account?
+2. What did Ubayy want to know before he wept?
+3. Who was to listen in the account of al-Bayyinah and Ubayy?
+
+### 1276. [A Question About the Greatest Verse](https://ai4betterair.github.io/nur-quiz/story.html?id=sahaba_040)
+
+Stories of Sahaba Ikram · Ubayy ibn Kaʿb · Biography 20 · PDF pp. 214–215 · Give people time to think and recognise what they have learnt.
+
+[Answers and explanations](../quiz/sahaba_040_quiz.json) · [Source map](sahaba-plan.md#reading-plan)
+
+1. What name did the Prophet ﷺ use for Ubayy when asking about the greatest verse?
+2. Which verse did Ubayy identify by reciting its opening?
+3. How did the Prophet ﷺ respond to Ubayy’s answer about Āyat al-Kursī?

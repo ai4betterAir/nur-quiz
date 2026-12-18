@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_029",
+  "title": "The Last Taste of Butter",
+  "subtitle": "Jaʿfar ibn Abī Ṭālib · Hospitality",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_029",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 15 · PDF p. 170 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "Abū Hurayrah sometimes went hungry. He remembered one person in particular for his kindness to people with little food. Jaʿfar ibn Abī Ṭālib would take them home and share whatever he could find.",
+  "sections": [
+    {
+      "heading": "Hospitality",
+      "certainty": "editorial",
+      "label": "Biography 15 · PDF p. 170",
+      "paragraphs": [
+        "One detail stayed with Abū Hurayrah. Even when a leather butter container looked empty, Jaʿfar offered it to them. They opened it to reach the last traces inside. This is a memory told by someone who had actually received his hospitality."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 15 · PDF p. 170",
+      "paragraphs": [
+        "What can you offer a visitor if you have very little to share?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A small welcome can be remembered long afterwards."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3708",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3708"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 15 · PDF p. 170",
+      "usage": "Jaʿfar ibn Abī Ṭālib. Printed pages for the lesson summary, questions and answers are 175, 175 and 176 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Guest remembering",
+        "Abū Hurayrah"
+      ],
+      [
+        "Host",
+        "Jaʿfar"
+      ],
+      [
+        "Container material",
+        "Leather"
+      ]
+    ]
+  }
+}

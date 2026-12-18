@@ -1,0 +1,84 @@
+{
+  "id": "sahaba_003",
+  "title": "A Change Remembered by Others",
+  "subtitle": "ʿUmar ibn al-Khaṭṭāb · Embracing Islam",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "sahaba_003",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 2 · PDF pp. 23–27 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "Two Companions remembered different sides of ʿUmar’s story. Saʿīd ibn Zayd remembered a time when ʿUmar had tried to force him to leave Islam.",
+  "sections": [
+    {
+      "heading": "Embracing Islam",
+      "certainty": "editorial",
+      "label": "Biography 2 · PDF pp. 23–27",
+      "paragraphs": [
+        "Then ʿUmar himself embraced Islam. Ibn Masʿūd remembered how much stronger the Muslims felt from that time. Put the two memories together. The person who had once added to their difficulties was now a source of strength."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 2 · PDF pp. 23–27",
+      "paragraphs": [
+        "How might a changed person build trust through their actions?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "People can change, and others can feel the difference."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3684",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3684"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3862",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3862"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 2 · PDF pp. 23–27",
+      "usage": "ʿUmar ibn al-Khaṭṭāb. Printed pages for the lesson summary, questions and answers are 40, 40 and 41 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Earlier witness",
+        "Saʿīd ibn Zayd"
+      ],
+      [
+        "Turning point",
+        "Accepting Islam"
+      ],
+      [
+        "Later witness",
+        "Ibn Masʿūd"
+      ]
+    ]
+  }
+}

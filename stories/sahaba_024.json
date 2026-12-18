@@ -1,0 +1,84 @@
+{
+  "id": "sahaba_024",
+  "title": "A Different Kind of Question",
+  "subtitle": "Ḥudhayfah ibn al-Yamān · Recognising harm",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "sahaba_024",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 12 · PDF pp. 144–146 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "Many people asked the Prophet ﷺ about good things. Ḥudhayfah explained why he also asked about evil. He was afraid it might reach him, and he wanted to recognise it.",
+  "sections": [
+    {
+      "heading": "Recognising harm",
+      "certainty": "editorial",
+      "label": "Biography 12 · PDF pp. 144–146",
+      "paragraphs": [
+        "Another memory describes him as someone trusted with a secret. Knowing which questions to ask and which information to keep private are both useful skills. If someone is at risk of harm, always tell a trusted adult who can help."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 12 · PDF pp. 144–146",
+      "paragraphs": [
+        "What is the difference between keeping a surprise private and hiding a danger?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Learn to recognise harm and speak to someone who can help."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3606",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3606"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3743",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/bukhari:3743"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 12 · PDF pp. 144–146",
+      "usage": "Ḥudhayfah ibn al-Yamān. Printed pages for the lesson summary, questions and answers are 146, 146 and 147 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Questioner",
+        "Ḥudhayfah"
+      ],
+      [
+        "Reason for asking",
+        "Recognising danger"
+      ],
+      [
+        "Trust",
+        "Keeping a confidence"
+      ]
+    ]
+  }
+}

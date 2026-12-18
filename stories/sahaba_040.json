@@ -1,0 +1,84 @@
+{
+  "id": "sahaba_040",
+  "title": "A Question About the Greatest Verse",
+  "subtitle": "Ubayy ibn Kaʿb · Āyat al-Kursī",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "sahaba_040",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 20 · PDF pp. 214–215 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "The Prophet ﷺ addressed Ubayy by another name, Abū al-Mundhir. He asked which verse in Allah’s Book was the greatest. Ubayy first replied that Allah and His Messenger knew best.",
+  "sections": [
+    {
+      "heading": "Āyat al-Kursī",
+      "certainty": "editorial",
+      "label": "Biography 20 · PDF pp. 214–215",
+      "paragraphs": [
+        "When asked again, Ubayy answered with the opening of Āyat al-Kursī, verse 255 of Sūrat al-Baqarah. It tells us that Allah alone is worthy of worship and that He is the Ever-Living, the Sustainer. The Prophet ﷺ warmly praised Ubayy’s knowledge."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 20 · PDF pp. 214–215",
+      "paragraphs": [
+        "How could you encourage a learner who pauses before answering?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Give people time to think and recognise what they have learnt."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "810",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/muslim:810"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:255",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://quran.com/2/255"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 20 · PDF pp. 214–215",
+      "usage": "Ubayy ibn Kaʿb. Printed pages for the lesson summary, questions and answers are 216, 217 and 217 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Name used for Ubayy",
+        "Abū al-Mundhir"
+      ],
+      [
+        "Surah",
+        "Al-Baqarah"
+      ],
+      [
+        "Verse number",
+        "255"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "sahaba_018",
+  "title": "A Handspan of Land",
+  "subtitle": "Saʿīd ibn Zayd · Respecting boundaries",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "sahaba_018",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 9 · PDF pp. 117–118 · Hadith reading. Independent scholarly review is pending.",
+  "summary": "A woman named Arwā accused Saʿīd of taking part of her land. When the dispute came before Marwān, Saʿīd denied taking it and recalled a warning he had heard from the Prophet ﷺ.",
+  "sections": [
+    {
+      "heading": "Respecting boundaries",
+      "certainty": "editorial",
+      "label": "Biography 9 · PDF pp. 117–118",
+      "paragraphs": [
+        "The warning concerned taking even a handspan of land unjustly. Spread your thumb and little finger apart. The space between them looks small. Does a small distance make it fair to move a boundary into someone else’s garden?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 9 · PDF pp. 117–118",
+      "paragraphs": [
+        "How could neighbours check a boundary before moving a fence?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The size of something does not decide whether it belongs to you."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ Muslim",
+      "locator": "1610c",
+      "usage": "Passage for comparison with the reading. The reflection and exercises are original.",
+      "url": "https://sunnah.com/muslim:1610c"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 9 · PDF pp. 117–118",
+      "usage": "Saʿīd ibn Zayd. Printed pages for the lesson summary, questions and answers are 117, 117 and 117 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Claimant",
+        "Arwā"
+      ],
+      [
+        "Heard the dispute",
+        "Marwān"
+      ],
+      [
+        "Small measure",
+        "Handspan"
+      ]
+    ]
+  }
+}

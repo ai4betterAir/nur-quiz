@@ -1,0 +1,84 @@
+{
+  "id": "sahaba_019",
+  "title": "Chosen for a Journey",
+  "subtitle": "Abū ʿUbaydah ibn al-Jarrāḥ · Trustworthiness",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "sahaba_019",
+  "status": "draft",
+  "editorialNote": "Stories of Sahaba Ikram · Biography 10 · PDF pp. 123–124 · Related report. The report identifies Najrān. The book describes a delegation from Yemen. Independent scholarly review is pending.",
+  "summary": "A group from Najrān heard that the Prophet ﷺ would send them someone especially trustworthy. The Companions hoped to be chosen. Who would receive such a vote of confidence?",
+  "sections": [
+    {
+      "heading": "Trustworthiness",
+      "certainty": "editorial",
+      "label": "Biography 10 · PDF pp. 123–124",
+      "paragraphs": [
+        "The Prophet ﷺ sent Abū ʿUbaydah ibn al-Jarrāḥ. In another report he described Abū ʿUbaydah as the particularly trustworthy person of this community. The two memories fit together. One names a quality and the other shows a responsibility given because of it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Biography 10 · PDF pp. 123–124",
+      "paragraphs": [
+        "What would make you trust a classmate to deliver an important message?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Trust becomes visible in the responsibilities people give us."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3744",
+      "usage": "The report identifies Najrān. The book describes a delegation from Yemen.",
+      "url": "https://sunnah.com/bukhari:3744"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3745",
+      "usage": "The report identifies Najrān. The book describes a delegation from Yemen.",
+      "url": "https://sunnah.com/bukhari:3745"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "Stories of Sahaba Ikram",
+      "file": "Islamic_books2/199192493-Stories-of-Sahaba-Ikram.pdf",
+      "locator": "Biography 10 · PDF pp. 123–124",
+      "usage": "Abū ʿUbaydah ibn al-Jarrāḥ. Printed pages for the lesson summary, questions and answers are 125, 126 and 126 respectively."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Visitors",
+        "People of Najrān"
+      ],
+      [
+        "Chosen Companion",
+        "Abū ʿUbaydah"
+      ],
+      [
+        "Quality",
+        "Trustworthiness"
+      ]
+    ]
+  }
+}
