@@ -1,0 +1,108 @@
+{
+  "id": "firstquran_walls",
+  "title": "A Prayer as the Walls Rose",
+  "subtitle": "Ibrāhīm and Ismāʿīl at the Kaʿbah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "firstquran_walls",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 16 · Ibrāhīm and Ismāʿīl at the Kaʿbah · PDF pp. 62–63. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "As Ibrāhīm and Ismāʿīl raised the foundations of the House in Makkah, they made a prayer together.",
+  "sections": [
+    {
+      "heading": "Work and words",
+      "certainty": "editorial",
+      "label": "Reading 16 · Ibrāhīm and Ismāʿīl at the Kaʿbah · PDF pp. 62–63",
+      "paragraphs": [
+        "Father and son asked Allah to accept their work. They knew He could hear their prayer and knew all about them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Thinking ahead",
+      "certainty": "editorial",
+      "label": "Reading 16 · Ibrāhīm and Ismāʿīl at the Kaʿbah · PDF pp. 62–63",
+      "paragraphs": [
+        "They asked Allah to show them how to worship. Their prayer even reached into the future. They asked that among their descendants there would be a community devoted to Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could you ask Allah after doing something helpful in secret?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We can work hard on a good deed and still humbly ask Allah to accept it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:125",
+      "usage": "Qur’anic teaching on Ibrāhīm and Ismāʿīl at the Kaʿbah.",
+      "url": "https://quran.com/2/125"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:127",
+      "usage": "Qur’anic teaching on Ibrāhīm and Ismāʿīl at the Kaʿbah.",
+      "url": "https://quran.com/2/127"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:128",
+      "usage": "Qur’anic teaching on Ibrāhīm and Ismāʿīl at the Kaʿbah.",
+      "url": "https://quran.com/2/128"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 16 · Ibrāhīm and Ismāʿīl at the Kaʿbah · PDF pp. 62–63",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "The House",
+        "Kaʿbah"
+      ],
+      [
+        "Their work",
+        "Raising foundations"
+      ],
+      [
+        "Future family",
+        "Descendants"
+      ]
+    ]
+  }
+}

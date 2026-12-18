@@ -1,0 +1,130 @@
+{
+  "id": "firstquran_bucket",
+  "title": "A Surprise in the Bucket",
+  "subtitle": "Yūsuf and the caravan",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_bucket",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 18 · Yūsuf and the caravan · PDF pp. 66–67. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "One of Yūsuf’s brothers suggested leaving him deep in a well where passing travellers might find him. The brothers left him there.",
+  "sections": [
+    {
+      "heading": "A shirt at home",
+      "certainty": "editorial",
+      "label": "Reading 18 · Yūsuf and the caravan · PDF pp. 66–67",
+      "paragraphs": [
+        "They took his shirt to their father with false blood on it. Their father did not accept the story they told. He turned to Allah for help to be patient."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "A discovery on the road",
+      "certainty": "editorial",
+      "label": "Reading 18 · Yūsuf and the caravan · PDF pp. 66–67",
+      "paragraphs": [
+        "Meanwhile, a caravan stopped for water. The water carrier lowered his bucket and discovered a boy! The travellers hid Yūsuf as goods to sell. His journey was far from over."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How was the discovery at the well different from what the travellers expected?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A convincing-looking clue can be used to hide the truth."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:10",
+      "usage": "Qur’anic teaching on Yūsuf and the caravan.",
+      "url": "https://quran.com/12/10"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:15",
+      "usage": "Qur’anic teaching on Yūsuf and the caravan.",
+      "url": "https://quran.com/12/15"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:18",
+      "usage": "Qur’anic teaching on Yūsuf and the caravan.",
+      "url": "https://quran.com/12/18"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:19",
+      "usage": "Qur’anic teaching on Yūsuf and the caravan.",
+      "url": "https://quran.com/12/19"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:20",
+      "usage": "Qur’anic teaching on Yūsuf and the caravan.",
+      "url": "https://quran.com/12/20"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 18 · Yūsuf and the caravan · PDF pp. 66–67",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "False evidence",
+        "Shirt"
+      ],
+      [
+        "Passing travellers",
+        "Caravan"
+      ],
+      [
+        "Lowered for water",
+        "Bucket"
+      ]
+    ]
+  }
+}

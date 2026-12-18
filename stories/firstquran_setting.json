@@ -1,0 +1,119 @@
+{
+  "id": "firstquran_setting",
+  "title": "When the Brightest Light Set",
+  "subtitle": "Ibrāhīm considers the sky",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_setting",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 12 · Ibrāhīm considers the sky · PDF pp. 50–51. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "A star appeared in the dark. Ibrāhīm watched it until it set.",
+  "sections": [
+    {
+      "heading": "Brighter still",
+      "certainty": "editorial",
+      "label": "Reading 12 · Ibrāhīm considers the sky · PDF pp. 50–51",
+      "paragraphs": [
+        "Then the moon rose, and it too disappeared. Next came the sun. It looked so much bigger! Yet even the sun went down."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Beyond the horizon",
+      "certainty": "editorial",
+      "label": "Reading 12 · Ibrāhīm considers the sky · PDF pp. 50–51",
+      "paragraphs": [
+        "Ibrāhīm turned in worship to the One who made the heavens and the earth. The star, the moon and the sun were all part of that creation."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What did the biggest light have in common with the smallest?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Brightness and size do not make something worthy of worship."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:76",
+      "usage": "Qur’anic teaching on Ibrāhīm considers the sky.",
+      "url": "https://quran.com/6/76"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:77",
+      "usage": "Qur’anic teaching on Ibrāhīm considers the sky.",
+      "url": "https://quran.com/6/77"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:78",
+      "usage": "Qur’anic teaching on Ibrāhīm considers the sky.",
+      "url": "https://quran.com/6/78"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:79",
+      "usage": "Qur’anic teaching on Ibrāhīm considers the sky.",
+      "url": "https://quran.com/6/79"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 12 · Ibrāhīm considers the sky · PDF pp. 50–51",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First light",
+        "Star"
+      ],
+      [
+        "After the star",
+        "Moon"
+      ],
+      [
+        "Largest in the story",
+        "Sun"
+      ]
+    ]
+  }
+}

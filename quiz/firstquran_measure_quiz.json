@@ -1,0 +1,94 @@
+[
+  {
+    "question": "What did the buyer pay for in the rice example?",
+    "options": [
+      "A small handful",
+      "An empty bag",
+      "A whole sack",
+      "A full scoop"
+    ],
+    "answer": "A full scoop",
+    "explanation": "The price was for a full scoop even though less reached the bag.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "firstquran_measure",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "text-5",
+      "book"
+    ]
+  },
+  {
+    "question": "What would make that sale fair at the agreed price?",
+    "options": [
+      "Replace the missing rice.",
+      "Use a larger sack.",
+      "Serve the next person first.",
+      "Tie the bag tightly."
+    ],
+    "answer": "Replace the missing rice.",
+    "explanation": "The customer must receive the amount that was promised.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "firstquran_measure",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "text-5",
+      "book"
+    ]
+  },
+  {
+    "question": "How did Shuʿayb want to act when he was the seller himself?",
+    "options": [
+      "Let only friends see the scales",
+      "Follow the same rules he taught",
+      "Use a private measure",
+      "Charge extra for a full scoop"
+    ],
+    "answer": "Follow the same rules he taught",
+    "explanation": "He did not want to do what he warned others against.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "firstquran_measure",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "text-5",
+      "book"
+    ]
+  },
+  {
+    "question": "Ten buyers each lose a handful. Why does Shuʿayb’s warning apply to every sale?",
+    "options": [
+      "Each buyer has lost part of what was owed.",
+      "The seller still has enough rice.",
+      "A small loss never counts.",
+      "Only the last buyer matters."
+    ],
+    "answer": "Each buyer has lost part of what was owed.",
+    "explanation": "Every person has a right to a full measure.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "firstquran_measure",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "text-5",
+      "book"
+    ]
+  }
+]

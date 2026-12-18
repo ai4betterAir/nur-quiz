@@ -1,0 +1,108 @@
+{
+  "id": "firstquran_river",
+  "title": "A Pear on a Riverboat",
+  "subtitle": "Water and the gifts around us",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "firstquran_river",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 4 · Water and the gifts around us · PDF pp. 17–20. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "From the deck of a little ferry, Sami can see an orchard on the riverbank. He takes a bite of a pear and wonders how many gifts he can count in that one view.",
+  "sections": [
+    {
+      "heading": "Water in two places",
+      "certainty": "editorial",
+      "label": "Reading 4 · Water and the gifts around us · PDF pp. 17–20",
+      "paragraphs": [
+        "Sūrat Ibrāhīm describes rain bringing forth fruit. It also reminds us of ships moving by Allah’s command and rivers made useful to people. Sami draws a raindrop beside his pear and a wave beneath the ferry."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "The list keeps growing",
+      "certainty": "editorial",
+      "label": "Reading 4 · Water and the gifts around us · PDF pp. 17–20",
+      "paragraphs": [
+        "The verses go on to mention the sun, moon, night and day. Sami runs out of room on his ticket. He begins to understand why we could never count all of Allah’s blessings."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How many gifts can you find in the journey of one piece of fruit to your table?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Look for the gifts behind an ordinary meal or journey."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "14:32",
+      "usage": "Qur’anic teaching on Water and the gifts around us.",
+      "url": "https://quran.com/14/32"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "14:33",
+      "usage": "Qur’anic teaching on Water and the gifts around us.",
+      "url": "https://quran.com/14/33"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "14:34",
+      "usage": "Qur’anic teaching on Water and the gifts around us.",
+      "url": "https://quran.com/14/34"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 4 · Water and the gifts around us · PDF pp. 17–20",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Fruit on the ferry",
+        "Pear"
+      ],
+      [
+        "Water for the orchard",
+        "Rain"
+      ],
+      [
+        "Path of the ferry",
+        "River"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "firstquran_seed",
+  "title": "A Seed Inside a Rock",
+  "subtitle": "Luqmān’s advice to his son",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "firstquran_seed",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 25 · Luqmān’s advice to his son · PDF pp. 91–94. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "How would you find a mustard seed hidden inside a rock? Luqmān asked his son to think about something that tiny.",
+  "sections": [
+    {
+      "heading": "Nothing too small",
+      "certainty": "editorial",
+      "label": "Reading 25 · Luqmān’s advice to his son · PDF pp. 91–94",
+      "paragraphs": [
+        "Even if a deed were that small and hidden away, Allah could bring it to light. Luqmān encouraged his son to pray, stand up for what is good and be patient when things get difficult."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Feet and voices",
+      "certainty": "editorial",
+      "label": "Reading 25 · Luqmān’s advice to his son · PDF pp. 91–94",
+      "paragraphs": [
+        "His advice went right down to the way his son walked and spoke. Walk without showing off. Lower your voice. Treat people with respect."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What is one quiet kindness you could do even if no one saw it?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Allah knows the smallest deed, even when people miss it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "31:16",
+      "usage": "Qur’anic teaching on Luqmān’s advice to his son.",
+      "url": "https://quran.com/31/16"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "31:17",
+      "usage": "Qur’anic teaching on Luqmān’s advice to his son.",
+      "url": "https://quran.com/31/17"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "31:18",
+      "usage": "Qur’anic teaching on Luqmān’s advice to his son.",
+      "url": "https://quran.com/31/18"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "31:19",
+      "usage": "Qur’anic teaching on Luqmān’s advice to his son.",
+      "url": "https://quran.com/31/19"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 25 · Luqmān’s advice to his son · PDF pp. 91–94",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Tiny example",
+        "Mustard seed"
+      ],
+      [
+        "At prayer time",
+        "Worship"
+      ],
+      [
+        "In conversation",
+        "Lower your voice"
+      ]
+    ]
+  }
+}

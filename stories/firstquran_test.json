@@ -1,0 +1,130 @@
+{
+  "id": "firstquran_test",
+  "title": "A Father Speaks to His Son",
+  "subtitle": "Ibrāhīm and the great test",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_test",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 14 · Ibrāhīm and the great test · PDF pp. 57–58. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Ibrāhīm’s son was old enough to work beside him when his father told him about a difficult dream.",
+  "sections": [
+    {
+      "heading": "A courageous reply",
+      "certainty": "editorial",
+      "label": "Reading 14 · Ibrāhīm and the great test · PDF pp. 57–58",
+      "paragraphs": [
+        "In the dream, the prophet saw himself sacrificing his son. He asked what his son thought. His son said that, if Allah willed, his father would find him patient."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "The call",
+      "certainty": "editorial",
+      "label": "Reading 14 · Ibrāhīm and the great test · PDF pp. 57–58",
+      "paragraphs": [
+        "As they submitted to Allah, Allah called to Ibrāhīm. He had fulfilled the vision. Allah provided a great sacrifice in the boy’s place. The boy was safe."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which words show that the son was asking Allah for help to be patient?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "This was a special test for a prophet. Our dreams are never instructions to hurt anyone."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:102",
+      "usage": "Qur’anic teaching on Ibrāhīm and the great test.",
+      "url": "https://quran.com/37/102"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:103",
+      "usage": "Qur’anic teaching on Ibrāhīm and the great test.",
+      "url": "https://quran.com/37/103"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:104",
+      "usage": "Qur’anic teaching on Ibrāhīm and the great test.",
+      "url": "https://quran.com/37/104"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:105",
+      "usage": "Qur’anic teaching on Ibrāhīm and the great test.",
+      "url": "https://quran.com/37/105"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "37:107",
+      "usage": "Qur’anic teaching on Ibrāhīm and the great test.",
+      "url": "https://quran.com/37/107"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 14 · Ibrāhīm and the great test · PDF pp. 57–58",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "The father",
+        "Ibrāhīm"
+      ],
+      [
+        "The son’s hope",
+        "Patience"
+      ],
+      [
+        "In the boy’s place",
+        "A sacrifice"
+      ]
+    ]
+  }
+}

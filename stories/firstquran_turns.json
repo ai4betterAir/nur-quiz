@@ -1,0 +1,130 @@
+{
+  "id": "firstquran_turns",
+  "title": "The She-Camel’s Share of Water",
+  "subtitle": "Ṣāliḥ and the she-camel",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_turns",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 10 · Ṣāliḥ and the she-camel · PDF pp. 44–46. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Suppose a whole village uses one water place. Now imagine a turn on the schedule has been set aside for a she-camel. Would everyone honour it?",
+  "sections": [
+    {
+      "heading": "A test for Thamūd",
+      "certainty": "editorial",
+      "label": "Reading 10 · Ṣāliḥ and the she-camel · PDF pp. 44–46",
+      "paragraphs": [
+        "Allah sent the she-camel as a sign to the people of Ṣāliḥ. They were to let her graze without harm. The drinking water was to be shared, with a turn for each."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "A broken agreement",
+      "certainty": "editorial",
+      "label": "Reading 10 · Ṣāliḥ and the she-camel · PDF pp. 44–46",
+      "paragraphs": [
+        "Some urged one of their companions to act, and he killed the camel. The test had involved an everyday resource. Respecting the sign meant leaving the animal safe and respecting her share."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What would a fair water schedule show even on a day when everyone was busy?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A share promised to another must still be available when their turn comes."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:73",
+      "usage": "Qur’anic teaching on Ṣāliḥ and the she-camel.",
+      "url": "https://quran.com/7/73"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:77",
+      "usage": "Qur’anic teaching on Ṣāliḥ and the she-camel.",
+      "url": "https://quran.com/7/77"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "54:27",
+      "usage": "Qur’anic teaching on Ṣāliḥ and the she-camel.",
+      "url": "https://quran.com/54/27"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "54:28",
+      "usage": "Qur’anic teaching on Ṣāliḥ and the she-camel.",
+      "url": "https://quran.com/54/28"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "54:29",
+      "usage": "Qur’anic teaching on Ṣāliḥ and the she-camel.",
+      "url": "https://quran.com/54/29"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 10 · Ṣāliḥ and the she-camel · PDF pp. 44–46",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "People of Ṣāliḥ",
+        "Thamūd"
+      ],
+      [
+        "Sign sent to them",
+        "She-camel"
+      ],
+      [
+        "Resource to divide",
+        "Water"
+      ]
+    ]
+  }
+}

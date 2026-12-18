@@ -1,0 +1,108 @@
+{
+  "id": "firstquran_staff",
+  "title": "The Staff That Gave Way",
+  "subtitle": "Sulaymān and the knowledge of the jinn",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_staff",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 41 · Sulaymān and the knowledge of the jinn · PDF pp. 150–153. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "By Allah’s permission, jinn worked for Sulaymān. Among the things they made were huge basins like pools and cooking pots that stayed in place.",
+  "sections": [
+    {
+      "heading": "A tiny worker",
+      "certainty": "editorial",
+      "label": "Reading 41 · Sulaymān and the knowledge of the jinn · PDF pp. 150–153",
+      "paragraphs": [
+        "When Sulaymān died, the jinn went on working. A creature of the earth was quietly eating through the staff that supported him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "What the fall revealed",
+      "certainty": "editorial",
+      "label": "Reading 41 · Sulaymān and the knowledge of the jinn · PDF pp. 150–153",
+      "paragraphs": [
+        "When the staff gave way and Sulaymān fell, the truth became clear. If the jinn had known the unseen, they would not have kept working in hardship for so long."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What could the jinn build, and what important fact did they still not know?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Great skill at making things does not mean knowing what is hidden."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "34:12",
+      "usage": "Qur’anic teaching on Sulaymān and the knowledge of the jinn.",
+      "url": "https://quran.com/34/12"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "34:13",
+      "usage": "Qur’anic teaching on Sulaymān and the knowledge of the jinn.",
+      "url": "https://quran.com/34/13"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "34:14",
+      "usage": "Qur’anic teaching on Sulaymān and the knowledge of the jinn.",
+      "url": "https://quran.com/34/14"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 41 · Sulaymān and the knowledge of the jinn · PDF pp. 150–153",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Like pools",
+        "Large basins"
+      ],
+      [
+        "Eaten away",
+        "The staff"
+      ],
+      [
+        "Continued working",
+        "The jinn"
+      ]
+    ]
+  }
+}

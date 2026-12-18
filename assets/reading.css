@@ -360,3 +360,43 @@ html:has(.bedtime[open]) { overflow: hidden; }
   .bedtime :is(header, footer) { padding: 8px 10px; font-size: .86rem; }
   .bedtime button { padding-inline: 8px; }
 }
+
+.reading-shelf .book-feature[href="firstquran.html"] {
+  grid-column: 1 / -1;
+  background: linear-gradient(115deg, #073b46, #146052);
+}
+.quran-hero.story-hero {
+  background: radial-gradient(ellipse at top right, #1c6857, transparent 76%), #083542;
+}
+.story-find:not([hidden]) {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 10px 14px;
+  align-items: center;
+  margin: 0 0 16px;
+  color: #134c41;
+}
+.story-find label { font-weight: 750; }
+.story-find input, .story-find button {
+  font: inherit;
+  font-size: 1rem;
+  padding: 10px 14px;
+  border: 1px solid #73958a;
+  border-radius: 12px;
+  background: white;
+  color: inherit;
+  min-height: 46px;
+  min-width: 0;
+}
+.story-find button { cursor: pointer; font-weight: 700; }
+.story-find button:hover { background: #e0f1e8; }
+.story-find :focus-visible { outline: 3px solid #926719; outline-offset: 2px; }
+.story-find span { font-size: .94rem; grid-column: 1 / -1; }
+@media (max-width: 620px) {
+  .story-find:not([hidden]) { grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+  .story-find label { grid-column: 1 / -1; }
+}
+.story-find + .book-contents small { white-space: normal; max-width: 48%; text-align: right; }
+@media (max-width: 700px) {
+  .story-find + .book-contents small { max-width: none; text-align: left; }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "firstquran_pride",
+  "title": "The Comparison That Went Wrong",
+  "subtitle": "The pride of Iblīs",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "firstquran_pride",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 3 · The pride of Iblīs · PDF pp. 12–16. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "The angels obeyed Allah’s command to bow before Ādam. Iblīs refused. When asked what had stopped him, he began comparing himself with Ādam.",
+  "sections": [
+    {
+      "heading": "Fire and clay",
+      "certainty": "editorial",
+      "label": "Reading 3 · The pride of Iblīs · PDF pp. 12–16",
+      "paragraphs": [
+        "Iblīs was one of the jinn. He spoke of being made from fire and of Ādam being made from clay. Then he claimed that this made him better."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A missing reason",
+      "certainty": "editorial",
+      "label": "Reading 3 · The pride of Iblīs · PDF pp. 12–16",
+      "paragraphs": [
+        "The two materials were different. That difference gave Iblīs no right to disobey Allah. His answer reveals how pride can turn a difference into an excuse."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How might someone use a real difference between two classmates to make an unfair claim?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Being different gives nobody a reason to look down on someone else."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:50",
+      "usage": "Qur’anic teaching on The pride of Iblīs.",
+      "url": "https://quran.com/18/50"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "38:75",
+      "usage": "Qur’anic teaching on The pride of Iblīs.",
+      "url": "https://quran.com/38/75"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "38:76",
+      "usage": "Qur’anic teaching on The pride of Iblīs.",
+      "url": "https://quran.com/38/76"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 3 · The pride of Iblīs · PDF pp. 12–16",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Origin Iblīs mentioned",
+        "Fire"
+      ],
+      [
+        "Origin he gave for Ādam",
+        "Clay"
+      ],
+      [
+        "Excuse behind refusal",
+        "Pride"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "firstquran_ground",
+  "title": "A Lesson from a Digging Bird",
+  "subtitle": "The two sons of Ādam",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "firstquran_ground",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 7 · The two sons of Ādam · PDF pp. 31–35. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Two brothers each made an offering to Allah. One offering was accepted and the other was not. The disappointed brother let his anger grow until he threatened the other.",
+  "sections": [
+    {
+      "heading": "A choice before harm",
+      "certainty": "editorial",
+      "label": "Reading 7 · The two sons of Ādam · PDF pp. 31–35",
+      "paragraphs": [
+        "The threatened brother refused to answer the threat with one of his own. He explained that he feared Allah. Sadly, his brother killed him."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "A lesson too late",
+      "certainty": "editorial",
+      "label": "Reading 7 · The two sons of Ādam · PDF pp. 31–35",
+      "paragraphs": [
+        "Allah sent a crow that scratched at the earth. Watching it, the brother learnt how to cover his brother’s body. He felt regret. A much earlier choice could have prevented the harm."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "If anger turns into a threat, which trusted adult could a child go to for help?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "When someone threatens harm, move to safety and seek help. Anger does not have to decide our actions."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:27",
+      "usage": "Qur’anic teaching on The two sons of Ādam.",
+      "url": "https://quran.com/5/27"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:28",
+      "usage": "Qur’anic teaching on The two sons of Ādam.",
+      "url": "https://quran.com/5/28"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:30",
+      "usage": "Qur’anic teaching on The two sons of Ādam.",
+      "url": "https://quran.com/5/30"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "5:31",
+      "usage": "Qur’anic teaching on The two sons of Ādam.",
+      "url": "https://quran.com/5/31"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 7 · The two sons of Ādam · PDF pp. 31–35",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "The first event",
+        "Two offerings"
+      ],
+      [
+        "The bird’s action",
+        "Digging"
+      ],
+      [
+        "The later feeling",
+        "Regret"
+      ]
+    ]
+  }
+}

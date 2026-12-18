@@ -241,6 +241,11 @@ const collections = [
     first: "lifekids_ribbon", parts: 5, bookends: false
   },
   {
+    id: "firstquran", title: "My First Quran Storybook", page: "firstquran.html",
+    source: "633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+    first: "firstquran_begin", parts: 7, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }

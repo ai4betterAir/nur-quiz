@@ -1,0 +1,141 @@
+{
+  "id": "firstquran_shade",
+  "title": "A Place in the Shade",
+  "subtitle": "Mūsā at the water of Madyan",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_shade",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 32 · Mūsā at the water of Madyan · PDF pp. 119–122. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Mūsā left his city in fear and headed towards Madyan. At the water he saw a crowd watering animals. Two women held their flock back.",
+  "sections": [
+    {
+      "heading": "Waiting for a turn",
+      "certainty": "editorial",
+      "label": "Reading 32 · Mūsā at the water of Madyan · PDF pp. 119–122",
+      "paragraphs": [
+        "They explained that they waited until the shepherds left. Their father was very old. Mūsā watered their animals for them, then sat in the shade and prayed to Allah for whatever good He might send."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    },
+    {
+      "heading": "An invitation",
+      "certainty": "editorial",
+      "label": "Reading 32 · Mūsā at the water of Madyan · PDF pp. 119–122",
+      "paragraphs": [
+        "One woman returned with an invitation from her father to reward Mūsā. Later one of the women suggested hiring him. Strength and trustworthiness were good qualities in a worker."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why would a person caring for someone else’s animals need both qualities?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A helpful act can show what a person is like before they say a word about themselves."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:21",
+      "usage": "Qur’anic teaching on Mūsā at the water of Madyan.",
+      "url": "https://quran.com/28/21"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:22",
+      "usage": "Qur’anic teaching on Mūsā at the water of Madyan.",
+      "url": "https://quran.com/28/22"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:23",
+      "usage": "Qur’anic teaching on Mūsā at the water of Madyan.",
+      "url": "https://quran.com/28/23"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:24",
+      "usage": "Qur’anic teaching on Mūsā at the water of Madyan.",
+      "url": "https://quran.com/28/24"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:25",
+      "usage": "Qur’anic teaching on Mūsā at the water of Madyan.",
+      "url": "https://quran.com/28/25"
+    },
+    {
+      "id": "text-6",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:26",
+      "usage": "Qur’anic teaching on Mūsā at the water of Madyan.",
+      "url": "https://quran.com/28/26"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 32 · Mūsā at the water of Madyan · PDF pp. 119–122",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Destination",
+        "Madyan"
+      ],
+      [
+        "Watered by Mūsā",
+        "The flock"
+      ],
+      [
+        "Place of prayer",
+        "Shade"
+      ]
+    ]
+  }
+}

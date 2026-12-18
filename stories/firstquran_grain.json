@@ -1,0 +1,119 @@
+{
+  "id": "firstquran_grain",
+  "title": "Grain for Tomorrow",
+  "subtitle": "Yūsuf explains the king’s dream",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_grain",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 19 · Yūsuf explains the king’s dream · PDF pp. 68–69. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "The king dreamed of seven thin cows eating seven fat ones. He also saw green ears of grain and dry ones.",
+  "sections": [
+    {
+      "heading": "A store inside a stalk",
+      "certainty": "editorial",
+      "label": "Reading 19 · Yūsuf explains the king’s dream · PDF pp. 68–69",
+      "paragraphs": [
+        "Yūsuf explained how to prepare. For seven years people should keep growing crops. They should leave most of the grain in its ears, the parts of the stalks that hold the seeds, taking only a little to eat."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Opening the stores",
+      "certainty": "editorial",
+      "label": "Reading 19 · Yūsuf explains the king’s dream · PDF pp. 68–69",
+      "paragraphs": [
+        "Seven hard years would use up nearly all those savings. After that, people would have rain and would press produce again for juice or oil."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "If the harvest looked wonderful, why would it still be wise to store most of it?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Good planning in plentiful times helps a community through lean years."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:43",
+      "usage": "Qur’anic teaching on Yūsuf explains the king’s dream.",
+      "url": "https://quran.com/12/43"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:47",
+      "usage": "Qur’anic teaching on Yūsuf explains the king’s dream.",
+      "url": "https://quran.com/12/47"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:48",
+      "usage": "Qur’anic teaching on Yūsuf explains the king’s dream.",
+      "url": "https://quran.com/12/48"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "12:49",
+      "usage": "Qur’anic teaching on Yūsuf explains the king’s dream.",
+      "url": "https://quran.com/12/49"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 19 · Yūsuf explains the king’s dream · PDF pp. 68–69",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "In the dream",
+        "Thin cows"
+      ],
+      [
+        "Saved for later",
+        "Grain"
+      ],
+      [
+        "After hardship",
+        "Rain"
+      ]
+    ]
+  }
+}

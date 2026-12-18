@@ -1,0 +1,119 @@
+{
+  "id": "firstquran_cloud",
+  "title": "A Cloud over the Valleys",
+  "subtitle": "Hūd warns ʿĀd",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_cloud",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 9 · Hūd warns ʿĀd · PDF pp. 41–43. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Hūd warned the people of ʿĀd to worship Allah alone. They were proud of their strength. Who, they wondered, could possibly be stronger?",
+  "sections": [
+    {
+      "heading": "What they expected",
+      "certainty": "editorial",
+      "label": "Reading 9 · Hūd warns ʿĀd · PDF pp. 41–43",
+      "paragraphs": [
+        "A dark cloud appeared over their valleys. The people saw it and expected welcome rain. Their eyes could see a cloud. They could not see what it would bring."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "What came instead",
+      "certainty": "editorial",
+      "label": "Reading 9 · Hūd warns ʿĀd · PDF pp. 41–43",
+      "paragraphs": [
+        "The cloud brought a destructive wind. The people who had boasted of their strength could not turn it back. The Qur’an asks them to consider the power of the One who created them."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What is the difference between noticing a cloud and knowing exactly what it will bring?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Confidence can turn into pride when it stops us listening to a warning."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "46:21",
+      "usage": "Qur’anic teaching on Hūd warns ʿĀd.",
+      "url": "https://quran.com/46/21"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "46:24",
+      "usage": "Qur’anic teaching on Hūd warns ʿĀd.",
+      "url": "https://quran.com/46/24"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "46:25",
+      "usage": "Qur’anic teaching on Hūd warns ʿĀd.",
+      "url": "https://quran.com/46/25"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "41:15",
+      "usage": "Qur’anic teaching on Hūd warns ʿĀd.",
+      "url": "https://quran.com/41/15"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 9 · Hūd warns ʿĀd · PDF pp. 41–43",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Messenger",
+        "Hūd"
+      ],
+      [
+        "People warned",
+        "ʿĀd"
+      ],
+      [
+        "What arrived",
+        "A fierce wind"
+      ]
+    ]
+  }
+}

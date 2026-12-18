@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **5,466 questions** across 1,132 readings. These include 1,114 stories with 5,280 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. That makes 5,009 additions in 1,082 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,596 active questions across the site.
+Islamic Studies now has **5,634 questions** across 1,174 readings. These include 1,156 stories with 5,448 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. My First Quran Storybook added 168 questions in 42 readings. That makes 5,177 additions in 1,124 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,764 active questions across the site.
+
+[Open My First Quran Storybook](https://ai4betterair.github.io/nur-quiz/firstquran.html) · [Review all 42 readings](firstquran-plan.md)
 
 [Open Prophet Muhammad ﷺ Life Story for Kids](https://ai4betterair.github.io/nur-quiz/lifekids.html) · [Review all 10 readings](lifekids-plan.md)
 
@@ -111,7 +113,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | When the Moon Split · Chapter 1 Notebook | 16 | 64 | Four sections, a family tree and 48 unscored matches. [Page map and sources](moon-plan.md). |
 | Muhammad ﷺ · An Exemplar of Love, Humility and Compassion | 28 | 112 | Seven chapters and 84 unscored matches. [Page map and sources](exemplar-plan.md). |
 | Prophet Muhammad ﷺ Life Story for Kids | 10 | 40 | Five sections and 30 unscored matches. [Page map and sources](lifekids-plan.md). |
-| **Total** | **1,082** | **5,009** | |
+| My First Quran Storybook | 42 | 168 | Seven sections and 126 unscored matches. [Page map and sources](firstquran-plan.md). |
+| **Total** | **1,124** | **5,177** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -119,15 +122,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 533 | 546 |
+| Qur’an | 13 | 573 | 586 |
 | Hadith | 5 | 737 | 742 |
 | Seerah | 28 | 910 | 938 |
 | Fiqh (Islamic Rulings) | 5 | 210 | 215 |
-| Islamic History | 21 | 533 | 554 |
-| Prophets in Islam | 375 | 549 | 924 |
-| Worship (Ibadah) | 5 | 499 | 504 |
-| Islamic Manners and Character | 5 | 1038 | 1043 |
-| **Islamic Studies** | **457** | **5,009** | **5,466** |
+| Islamic History | 21 | 537 | 558 |
+| Prophets in Islam | 375 | 657 | 1032 |
+| Worship (Ibadah) | 5 | 507 | 512 |
+| Islamic Manners and Character | 5 | 1046 | 1051 |
+| **Islamic Studies** | **457** | **5,177** | **5,634** |
 
 ## Review still needed
 
@@ -12727,3 +12730,465 @@ Prophet Muhammad ﷺ Life Story for Kids · Reading 10 · Trusting Allah and mak
 2. How did Adam practise something useful before going to sleep?
 3. Why did the plan change in the morning?
 4. Which choice follows the teaching about effort and trust before a class presentation?
+
+### 1083. [When Allah Wills](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_begin)
+
+My First Quran Storybook · Reading 1 · The beginning of creation · PDF pp. 3–8 · We make things from materials Allah has already provided. Allah creates by His command.
+
+[Answers and explanations](../quiz/firstquran_begin_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Why did Hana fetch silver paper?
+2. What went wrong as Hana finished her fifth star?
+3. What does verse 2:117 tell Hana about the real heavens and earth?
+4. Which difference is the point of the two skies?
+
+### 1084. [The Names Ādam Learnt](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_names)
+
+My First Quran Storybook · Reading 2 · Ādam and the angels · PDF pp. 9–11 · Admitting what we do not know is part of learning.
+
+[Answers and explanations](../quiz/firstquran_names_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What did Ādam learn before the angels were asked a question?
+2. How did the angels respond when they could not supply the names?
+3. Which event belongs last in this exchange?
+4. What would echo the angels’ honesty during a quiz?
+
+### 1085. [The Comparison That Went Wrong](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_pride)
+
+My First Quran Storybook · Reading 3 · The pride of Iblīs · PDF pp. 12–16 · Being different gives nobody a reason to look down on someone else.
+
+[Answers and explanations](../quiz/firstquran_pride_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Which group does Sūrat al-Kahf say Iblīs belonged to?
+2. What was Iblīs asked to explain?
+3. Where did the reasoning of Iblīs go wrong?
+4. Which reply avoids the mistake in this story?
+
+### 1086. [A Pear on a Riverboat](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_river)
+
+My First Quran Storybook · Reading 4 · Water and the gifts around us · PDF pp. 17–20 · Look for the gifts behind an ordinary meal or journey.
+
+[Answers and explanations](../quiz/firstquran_river_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What connects Sami’s snack to the orchard?
+2. Why does Sami draw a wave below the ferry?
+3. Which pair from the passage describes a repeating change in time?
+4. What does the crowded ticket help Sami understand?
+
+### 1087. [A Home in a Tree](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_bee)
+
+My First Quran Storybook · Reading 5 · The bee in Sūrat al-Naḥl · PDF pp. 21–25 · The homes, paths and produce of bees give us signs to think about.
+
+[Answers and explanations](../quiz/firstquran_bee_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Which natural home for bees is mentioned alongside mountains?
+2. What makes the garden hive different from the hollow tree?
+3. Which two activities follow the description of making homes?
+4. Why compare a pale jar with a dark amber jar?
+
+### 1088. [Leaves in the Garden](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_return)
+
+My First Quran Storybook · Reading 6 · Ādam and his wife seek forgiveness · PDF pp. 26–30 · A wrong choice can be followed by honest repentance and a better choice.
+
+[Answers and explanations](../quiz/firstquran_return_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What made the instruction in the garden a boundary rather than a ban on all food?
+2. When did the two begin using leaves as a covering?
+3. Which words best describe how they approached their Lord?
+4. What gives a reader hope at the end of this account?
+
+### 1089. [A Lesson from a Digging Bird](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_ground)
+
+My First Quran Storybook · Reading 7 · The two sons of Ādam · PDF pp. 31–35 · When someone threatens harm, move to safety and seek help. Anger does not have to decide our actions.
+
+[Answers and explanations](../quiz/firstquran_ground_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What disappointment began the quarrel in this account?
+2. How did the threatened brother explain his restraint?
+3. Which problem did the digging bird help the brother understand?
+4. At which point could the disappointed brother still have prevented the harm?
+
+### 1090. [Before the Water Rose](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_ark)
+
+My First Quran Storybook · Reading 8 · Nūḥ builds the Ark · PDF pp. 36–40 · Trust can be seen in the work someone does before the need becomes obvious.
+
+[Answers and explanations](../quiz/firstquran_ark_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What did Nūḥ need to do before anyone could board?
+2. What did continuing the work show about Nūḥ?
+3. Which two moments did Nūḥ link with Allah’s name?
+4. Which change made the final scene different from the flood?
+
+### 1091. [A Cloud over the Valleys](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_cloud)
+
+My First Quran Storybook · Reading 9 · Hūd warns ʿĀd · PDF pp. 41–43 · Confidence can turn into pride when it stops us listening to a warning.
+
+[Answers and explanations](../quiz/firstquran_cloud_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What did Hūd ask his people to do?
+2. Which part of the scene was an observation rather than a prediction?
+3. Why did the arrival of the wind challenge their boast?
+4. What question would have helped them think more humbly?
+
+### 1092. [The She-Camel’s Share of Water](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_turns)
+
+My First Quran Storybook · Reading 10 · Ṣāliḥ and the she-camel · PDF pp. 44–46 · A share promised to another must still be available when their turn comes.
+
+[Answers and explanations](../quiz/firstquran_turns_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What was special about the animal in Ṣāliḥ’s message?
+2. What did leaving the she-camel unharmed include?
+3. Which water plan respects the arrangement in the story?
+4. Why did the people who urged the attack share responsibility?
+
+### 1093. [The One Left Standing](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_silent)
+
+My First Quran Storybook · Reading 11 · Ibrāhīm and the idols · PDF pp. 47–49 · An idol that cannot even answer a question deserves no worship.
+
+[Answers and explanations](../quiz/firstquran_silent_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Which sight would have stood out among the broken pieces?
+2. Whom did Ibrāhīm challenge the people to question?
+3. What did the crowd already know about the figures?
+4. What could the fire do only by Allah’s command in this story?
+
+### 1094. [When the Brightest Light Set](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_setting)
+
+My First Quran Storybook · Reading 12 · Ibrāhīm considers the sky · PDF pp. 50–51 · Brightness and size do not make something worthy of worship.
+
+[Answers and explanations](../quiz/firstquran_setting_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Which light came between the star and the sun in Ibrāhīm’s account?
+2. What made the sun stand out when it appeared?
+3. How did all three observations end?
+4. Why would finding an even brighter star leave the lesson unchanged?
+
+### 1095. [A Sound Near the Valley](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_water)
+
+My First Quran Storybook · Reading 13 · Hājar, Ismāʿīl and Zamzam · PDF pp. 52–56 · Trust in Allah can go hand in hand with looking for help.
+
+[Answers and explanations](../quiz/firstquran_water_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What was Hājar hoping to spot from higher ground?
+2. Why did Hājar pause during her search?
+3. What did Hājar do with earth beside the water?
+4. Which detail about Zamzam comes from the Bukhārī account in this reading?
+
+### 1096. [A Father Speaks to His Son](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_test)
+
+My First Quran Storybook · Reading 14 · Ibrāhīm and the great test · PDF pp. 57–58 · This was a special test for a prophet. Our dreams are never instructions to hurt anyone.
+
+[Answers and explanations](../quiz/firstquran_test_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What could the son already do when Ibrāhīm spoke to him?
+2. How did the father make room for his son to speak?
+3. Why did the son mention Allah’s will when speaking about patience?
+4. How did the call to Ibrāhīm change the ending?
+
+### 1097. [A Meal Left Untouched](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_meal)
+
+My First Quran Storybook · Reading 15 · Ibrāhīm welcomes visitors · PDF pp. 59–61 · A greeting and a small act of care can make a stranger feel welcome.
+
+[Answers and explanations](../quiz/firstquran_meal_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. How did Ibrāhīm answer the visitors’ greeting?
+2. Which small action made the meal easy to reach?
+3. What changed the mood after the visitors left the meal untouched?
+4. Why was the news so surprising to Ibrāhīm’s wife?
+
+### 1098. [A Prayer as the Walls Rose](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_walls)
+
+My First Quran Storybook · Reading 16 · Ibrāhīm and Ismāʿīl at the Kaʿbah · PDF pp. 62–63 · We can work hard on a good deed and still humbly ask Allah to accept it.
+
+[Answers and explanations](../quiz/firstquran_walls_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What were father and son raising as they prayed together?
+2. What did the builders ask Allah to do with their work?
+3. What did they still want to learn as they built?
+4. Which request shows the builders were thinking beyond their own lives?
+
+### 1099. [From Faraway Paths](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_roads)
+
+My First Quran Storybook · Reading 17 · Ibrāhīm and the call to Hajj · PDF pp. 64–65 · Hajj brings worship and care for people in need together.
+
+[Answers and explanations](../quiz/firstquran_roads_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Why might a camel arriving in this scene look lean?
+2. What common purpose joined the walkers and riders?
+3. What are pilgrims encouraged to do on the appointed days in these verses?
+4. Which choice follows the instruction about food during Hajj?
+
+### 1100. [A Surprise in the Bucket](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_bucket)
+
+My First Quran Storybook · Reading 18 · Yūsuf and the caravan · PDF pp. 66–67 · A convincing-looking clue can be used to hide the truth.
+
+[Answers and explanations](../quiz/firstquran_bucket_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Why had one brother suggested a well beside a travel route?
+2. What made the shirt a misleading clue?
+3. What had the caravan wanted before finding Yūsuf?
+4. Why was coming out of the well only part of Yūsuf’s trouble?
+
+### 1101. [Grain for Tomorrow](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_grain)
+
+My First Quran Storybook · Reading 19 · Yūsuf explains the king’s dream · PDF pp. 68–69 · Good planning in plentiful times helps a community through lean years.
+
+[Answers and explanations](../quiz/firstquran_grain_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Which two images in the dream were about crops?
+2. How much of each good harvest should people take out to eat?
+3. Why keep planting during seven good years?
+4. What would pressing produce again suggest at the end of the account?
+
+### 1102. [The Missing Handful](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_measure)
+
+My First Quran Storybook · Reading 20 · Shuʿayb and fair measures · PDF pp. 70–71 · Being fair means giving people everything they are owed.
+
+[Answers and explanations](../quiz/firstquran_measure_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What did the buyer pay for in the rice example?
+2. What would make that sale fair at the agreed price?
+3. How did Shuʿayb want to act when he was the seller himself?
+4. Ten buyers each lose a handful. Why does Shuʿayb’s warning apply to every sale?
+
+### 1103. [Cool Water for Ayyūb](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_spring)
+
+My First Quran Storybook · Reading 21 · Ayyūb asks Allah for mercy · PDF pp. 72–76 · Patience leaves room to ask for help and to speak about pain.
+
+[Answers and explanations](../quiz/firstquran_spring_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Which two things did Ayyūb mention in his prayer?
+2. What movement came just before the water in this account?
+3. Which two uses did the spring have for Ayyūb?
+4. A child says patient people must hide their pain. What in this account answers that idea?
+
+### 1104. [From Darkness to a Bare Shore](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_shore)
+
+My First Quran Storybook · Reading 22 · Yūnus and the great fish · PDF pp. 77–82 · We can admit a mistake and still have hope in Allah’s mercy.
+
+[Answers and explanations](../quiz/firstquran_shore_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Which event took place aboard the loaded ship?
+2. What did Yūnus say about his own actions in the darkness?
+3. Why might a broad leaf have been welcome on the shore?
+4. Which order takes Yūnus from danger towards recovery?
+
+### 1105. [Keys Too Heavy to Carry](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_keys)
+
+My First Quran Storybook · Reading 23 · Qārūn and the watching crowd · PDF pp. 83–86 · What someone owns cannot tell us whether they are living wisely.
+
+[Answers and explanations](../quiz/firstquran_keys_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What surprised people about the keys alone?
+2. Whose knowledge did Qārūn credit for his fortune?
+3. What advice could Qārūn have followed with his treasure?
+4. What made some spectators rethink their earlier wish?
+
+### 1106. [How Long Was I Here?](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_years)
+
+My First Quran Storybook · Reading 24 · The traveller and the ruined town · PDF pp. 87–90 · The traveller saw signs that Allah can restore life.
+
+[Answers and explanations](../quiz/firstquran_years_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What sight first made the traveller wonder about life after death?
+2. Which guess was much shorter than the time that had passed?
+3. Why was the food a surprising clue about time?
+4. Which sight most directly answered his question about restoring life?
+
+### 1107. [A Seed Inside a Rock](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_seed)
+
+My First Quran Storybook · Reading 25 · Luqmān’s advice to his son · PDF pp. 91–94 · Allah knows the smallest deed, even when people miss it.
+
+[Answers and explanations](../quiz/firstquran_seed_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What made Luqmān’s tiny example especially hard to find?
+2. What did Luqmān teach about a deed as small as that seed?
+3. Which advice could help when standing up for good becomes difficult?
+4. How could someone follow both pieces of advice about walking and speaking?
+
+### 1108. [A Silver Coin for Lunch](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_coin)
+
+My First Quran Storybook · Reading 26 · The young believers in the cave · PDF pp. 95–98 · The young believers trusted Allah and took sensible steps to protect one another.
+
+[Answers and explanations](../quiz/firstquran_coin_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What did the young believers ask for when they found shelter?
+2. Which detail describes the dog’s position?
+3. Why did the person with the coin need to be discreet?
+4. Which larger lesson did their discovery teach the townspeople?
+
+### 1109. [A Prayer Beside the Sanctuary](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_sanctuary)
+
+My First Quran Storybook · Reading 27 · Zakariyyā, Maryam and the news of Yaḥyā · PDF pp. 99–101 · Another person’s blessing can give us hope when we make our own duʿā.
+
+[Answers and explanations](../quiz/firstquran_sanctuary_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What kept catching Zakariyyā’s attention on his visits?
+2. What did Zakariyyā do where he heard Maryam’s answer?
+3. What was Zakariyyā doing when the angels announced Yaḥyā?
+4. How could Zakariyyā communicate with people during the three days?
+
+### 1110. [Fresh Dates Within Reach](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_dates)
+
+My First Quran Storybook · Reading 28 · Maryam and the infant ʿĪsā · PDF pp. 102–105 · Food, water and gentle reassurance can all be acts of care.
+
+[Answers and explanations](../quiz/firstquran_dates_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Where was the water Maryam could drink in the story?
+2. What was Maryam told to do to bring the fruit within reach?
+3. Why did Maryam’s gesture surprise her people?
+4. What did the infant’s words teach about his relationship with Maryam?
+
+### 1111. [A Table from Heaven](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_table)
+
+My First Quran Storybook · Reading 29 · ʿĪsā and his disciples · PDF pp. 106–109 · When we ask for proof, we should be ready to take it seriously.
+
+[Answers and explanations](../quiz/firstquran_table_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What was unusual about the meal the disciples requested?
+2. What did the disciples hope to gain besides food?
+3. Whom did ʿĪsā include when he prayed for a feast?
+4. What did the warning concern after the promise of a feast?
+
+### 1112. [The Garden He Thought Would Last](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_gardens)
+
+My First Quran Storybook · Reading 30 · The companions and the two vineyards · PDF pp. 110–113 · A beautiful harvest is a reason to thank Allah and treat a friend with humility.
+
+[Answers and explanations](../quiz/firstquran_gardens_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What grew around the edges of the two vineyards?
+2. What did the owner assume when he entered his garden?
+3. What did the companion encourage him to recognise at the gate?
+4. Why does the detail about fallen vines matter after the owner’s boast?
+
+### 1113. [A Sister Watches from Afar](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_sister)
+
+My First Quran Storybook · Reading 31 · Baby Mūsā and Pharaoh’s wife · PDF pp. 114–118 · A careful observer may notice a way to help that everyone else has missed.
+
+[Answers and explanations](../quiz/firstquran_sister_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What promise gave the mother of Mūsā hope about their separation?
+2. What possibility did Pharaoh’s wife suggest for the baby?
+3. What difficulty gave the sister a chance to speak up?
+4. How did the sister’s offer help fulfil the earlier promise?
+
+### 1114. [A Place in the Shade](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_shade)
+
+My First Quran Storybook · Reading 32 · Mūsā at the water of Madyan · PDF pp. 119–122 · A helpful act can show what a person is like before they say a word about themselves.
+
+[Answers and explanations](../quiz/firstquran_shade_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What were the two women waiting for at the water?
+2. What did Mūsā do before finding shade?
+3. Why did one woman come back to Mūsā?
+4. Which pair of qualities would help a worker manage a flock honestly and safely?
+
+### 1115. [What Is in Your Hand?](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_stick)
+
+My First Quran Storybook · Reading 33 · Mūsā in the valley of Ṭuwā · PDF pp. 123–124 · An everyday object became an extraordinary sign by Allah’s command.
+
+[Answers and explanations](../quiz/firstquran_stick_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Besides a burning brand, what did Mūsā hope to find near the fire?
+2. What was Mūsā asked to remove on sacred ground?
+3. How could the staff help the sheep without touching them?
+4. What reassurance did Mūsā receive when told to pick up the snake?
+
+### 1116. [When the Experts Bowed](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_ropes)
+
+My First Quran Storybook · Reading 34 · Mūsā and the magicians · PDF pp. 125–126 · Recognising the truth can mean changing our minds in front of others.
+
+[Answers and explanations](../quiz/firstquran_ropes_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Who decided that the magicians could take the first turn?
+2. What effect did the trick have on the ropes and staffs?
+3. What came between the fear Mūsā felt and his own turn to throw?
+4. Why was the magicians’ declaration such a striking ending?
+
+### 1117. [When Both Sides Could See Each Other](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_crossing)
+
+My First Quran Storybook · Reading 35 · Mūsā and the sea crossing · PDF pp. 127–130 · We can ask Allah for guidance even when we cannot yet see a solution.
+
+[Answers and explanations](../quiz/firstquran_crossing_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. How close had the pursuers come when the companions grew afraid?
+2. What was Mūsā confident about before the sea divided?
+3. Which instruction opened the way through the water?
+4. What does the comparison with mountains help us picture?
+
+### 1118. [Ten More Nights](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_mountain)
+
+My First Quran Storybook · Reading 36 · Mūsā and the mountain · PDF pp. 131–132 · Even a mountain is fragile before Allah’s power.
+
+[Answers and explanations](../quiz/firstquran_mountain_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. How long was the appointment after the extra nights were added?
+2. What did Mūsā ask his brother to do during the appointment?
+3. What happened to the mountain Mūsā was told to watch?
+4. Which action belongs after Mūsā regained consciousness?
+
+### 1119. [A Sound Without an Answer](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_calf)
+
+My First Quran Storybook · Reading 37 · Hārūn warns the people while Mūsā is away · PDF pp. 133–134 · A striking sound is no proof that something has power to help us.
+
+[Answers and explanations](../quiz/firstquran_calf_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What drew attention to the figure of a calf?
+2. Which ability did the calf lack despite the sound?
+3. How did Hārūn explain the calf to the people?
+4. What did the people’s decision to wait for Mūsā show?
+
+### 1120. [A Handful at the River](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_handful)
+
+My First Quran Storybook · Reading 38 · Ṭālūt, Dāwūd and Jālūt · PDF pp. 135–139 · Courage can begin with a prayer for patience and the strength to stand firm.
+
+[Answers and explanations](../quiz/firstquran_handful_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What was the limit for a soldier who drank during the river test?
+2. What worried some of the people who crossed the river?
+3. Why did others still have hope despite the difference in numbers?
+4. Which gifts went together for Dāwūd after the victory?
+
+### 1121. [A Warning Underfoot](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_ant)
+
+My First Quran Storybook · Reading 39 · Sulaymān in the valley of ants · PDF pp. 140–144 · When we have power, we should pay attention to those we could hurt by accident.
+
+[Answers and explanations](../quiz/firstquran_ant_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Which group was part of the moving ranks along with people and jinn?
+2. Where did the ant tell the others to go for safety?
+3. Which detail suggests the ant did not accuse the army of cruelty?
+4. Whose blessings did Sulaymān remember along with his own?
+
+### 1122. [A Letter and a Glass Floor](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_letter)
+
+My First Quran Storybook · Reading 40 · Sulaymān, the hoopoe and the Queen of Sabaʾ · PDF pp. 145–149 · Taking a closer look can change what we think we know.
+
+[Answers and explanations](../quiz/firstquran_letter_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What detail did the hoopoe report about the ruler of Sabaʾ?
+2. How did Sulaymān follow up on the bird’s report?
+3. What shows that the queen valued advice?
+4. Why did the queen lift her clothing as she approached the floor?
+
+### 1123. [The Staff That Gave Way](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_staff)
+
+My First Quran Storybook · Reading 41 · Sulaymān and the knowledge of the jinn · PDF pp. 150–153 · Great skill at making things does not mean knowing what is hidden.
+
+[Answers and explanations](../quiz/firstquran_staff_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. Which objects made by the jinn are compared with pools?
+2. Why did the jinn carry on with their work after Sulaymān died?
+3. What weakened the support little by little?
+4. What does their continued labour tell us about the jinn in this account?
+
+### 1124. [Between Two Mountains](https://ai4betterair.github.io/nur-quiz/story.html?id=firstquran_barrier)
+
+My First Quran Storybook · Reading 42 · Dhul-Qarnayn and the barrier · PDF pp. 154–158 · A good leader can ask for help and give thanks to Allah for success.
+
+[Answers and explanations](../quiz/firstquran_barrier_quiz.json) · [Source map](firstquran-plan.md#reading-plan)
+
+1. What did the people first offer in return for protection?
+2. How did Dhul-Qarnayn ask them to contribute instead?
+3. Which building step came just before the copper was poured?
+4. Why did Dhul-Qarnayn speak of the barrier being levelled one day?

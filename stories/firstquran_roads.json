@@ -1,0 +1,119 @@
+{
+  "id": "firstquran_roads",
+  "title": "From Faraway Paths",
+  "subtitle": "Ibrāhīm and the call to Hajj",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "firstquran_roads",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 17 · Ibrāhīm and the call to Hajj · PDF pp. 64–65. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Imagine standing beside a road to Makkah. Some travellers come on foot. Others arrive on camels worn lean by the journey.",
+  "sections": [
+    {
+      "heading": "One destination",
+      "certainty": "editorial",
+      "label": "Reading 17 · Ibrāhīm and the call to Hajj · PDF pp. 64–65",
+      "paragraphs": [
+        "Allah commanded Ibrāhīm to announce the pilgrimage. People would come from distant paths to the Sacred House."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "A share for others",
+      "certainty": "editorial",
+      "label": "Reading 17 · Ibrāhīm and the call to Hajj · PDF pp. 64–65",
+      "paragraphs": [
+        "The verses describe pilgrims remembering Allah’s name on appointed days. They also describe sharing meat with people in need and walking around the House."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What might a pilgrim remember about other people even after a tiring journey?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Hajj brings worship and care for people in need together."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "22:26",
+      "usage": "Qur’anic teaching on Ibrāhīm and the call to Hajj.",
+      "url": "https://quran.com/22/26"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "22:27",
+      "usage": "Qur’anic teaching on Ibrāhīm and the call to Hajj.",
+      "url": "https://quran.com/22/27"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "22:28",
+      "usage": "Qur’anic teaching on Ibrāhīm and the call to Hajj.",
+      "url": "https://quran.com/22/28"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "22:29",
+      "usage": "Qur’anic teaching on Ibrāhīm and the call to Hajj.",
+      "url": "https://quran.com/22/29"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 17 · Ibrāhīm and the call to Hajj · PDF pp. 64–65",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Journey",
+        "Hajj"
+      ],
+      [
+        "Travelling on foot",
+        "Walking"
+      ],
+      [
+        "Food to share",
+        "Meat"
+      ]
+    ]
+  }
+}

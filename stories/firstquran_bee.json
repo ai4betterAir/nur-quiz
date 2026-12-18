@@ -1,0 +1,97 @@
+{
+  "id": "firstquran_bee",
+  "title": "A Home in a Tree",
+  "subtitle": "The bee in Sūrat al-Naḥl",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "firstquran_bee",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 5 · The bee in Sūrat al-Naḥl · PDF pp. 21–25. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "There is a quiet hum beside the blossom. A bee moves from flower to flower. Where might it go when it leaves the tree?",
+  "sections": [
+    {
+      "heading": "Places to live",
+      "certainty": "editorial",
+      "label": "Reading 5 · The bee in Sūrat al-Naḥl · PDF pp. 21–25",
+      "paragraphs": [
+        "The Qur’an tells how Allah guided bees to make homes in mountains, in trees and in structures people build. A hive in a garden is one example. A hollow in a tree is another."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Following a path",
+      "certainty": "editorial",
+      "label": "Reading 5 · The bee in Sūrat al-Naḥl · PDF pp. 21–25",
+      "paragraphs": [
+        "The next verse describes bees feeding and following paths made easy for them. It tells of a drink of different colours. Look at two jars of honey. One may be pale gold and the other deep amber."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would you draw the journey from a blossom to a jar without disturbing the bees?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The homes, paths and produce of bees give us signs to think about."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:68",
+      "usage": "Qur’anic teaching on The bee in Sūrat al-Naḥl.",
+      "url": "https://quran.com/16/68"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:69",
+      "usage": "Qur’anic teaching on The bee in Sūrat al-Naḥl.",
+      "url": "https://quran.com/16/69"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 5 · The bee in Sūrat al-Naḥl · PDF pp. 21–25",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Sound near the blossom",
+        "Humming"
+      ],
+      [
+        "Human-made home",
+        "Garden hive"
+      ],
+      [
+        "Different shades",
+        "Honey"
+      ]
+    ]
+  }
+}

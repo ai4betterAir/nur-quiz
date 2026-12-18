@@ -1,0 +1,108 @@
+{
+  "id": "firstquran_water",
+  "title": "A Sound Near the Valley",
+  "subtitle": "Hājar, Ismāʿīl and Zamzam",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "firstquran_water",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 13 · Hājar, Ismāʿīl and Zamzam · PDF pp. 52–56. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Ibrāhīm prayed for his family in a valley without crops near Allah’s Sacred House. There, Hājar’s water ran out.",
+  "sections": [
+    {
+      "heading": "Looking for help",
+      "certainty": "editorial",
+      "label": "Reading 13 · Hājar, Ismāʿīl and Zamzam · PDF pp. 52–56",
+      "paragraphs": [
+        "In the account in Ṣaḥīḥ al-Bukhārī, Hājar climbed Ṣafā and looked for someone. She crossed to Marwah and looked again. She went back and forth. Then she heard a sound and stopped to listen."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Water in the sand",
+      "certainty": "editorial",
+      "label": "Reading 13 · Hājar, Ismāʿīl and Zamzam · PDF pp. 52–56",
+      "paragraphs": [
+        "An angel uncovered water at the place of Zamzam. Hājar gathered earth around it and scooped water into her water skin. She drank and could nurse little Ismāʿīl."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which actions show how hard Hājar worked before and after water appeared?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Trust in Allah can go hand in hand with looking for help."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "14:37",
+      "usage": "Qur’anic teaching on Hājar, Ismāʿīl and Zamzam.",
+      "url": "https://quran.com/14/37"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:158",
+      "usage": "Qur’anic teaching on Hājar, Ismāʿīl and Zamzam.",
+      "url": "https://quran.com/2/158"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Ṣaḥīḥ al-Bukhārī",
+      "locator": "3364",
+      "usage": "Report used for Hājar, Ismāʿīl and Zamzam.",
+      "url": "https://sunnah.com/bukhari:3364"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 13 · Hājar, Ismāʿīl and Zamzam · PDF pp. 52–56",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "High lookout",
+        "Ṣafā"
+      ],
+      [
+        "Water source",
+        "Zamzam"
+      ],
+      [
+        "Water container",
+        "Skin"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "firstquran_ant",
+  "title": "A Warning Underfoot",
+  "subtitle": "Sulaymān in the valley of ants",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_ant",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 39 · Sulaymān in the valley of ants · PDF pp. 140–144. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Sulaymān’s forces moved in ordered ranks. There were people, jinn and birds. Down in a valley, a much smaller community was in their path.",
+  "sections": [
+    {
+      "heading": "A call to hurry",
+      "certainty": "editorial",
+      "label": "Reading 39 · Sulaymān in the valley of ants · PDF pp. 140–144",
+      "paragraphs": [
+        "An ant warned the others to get inside their homes so that Sulaymān and his forces would not crush them without realising it."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "A smile and a prayer",
+      "certainty": "editorial",
+      "label": "Reading 39 · Sulaymān in the valley of ants · PDF pp. 140–144",
+      "paragraphs": [
+        "Sulaymān smiled at the ant’s words. He asked Allah to help him give thanks for the favours shown to him and his parents and to do good deeds pleasing to Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What did the ant understand about the danger of being too small to notice?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "When we have power, we should pay attention to those we could hurt by accident."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "27:17",
+      "usage": "Qur’anic teaching on Sulaymān in the valley of ants.",
+      "url": "https://quran.com/27/17"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "27:18",
+      "usage": "Qur’anic teaching on Sulaymān in the valley of ants.",
+      "url": "https://quran.com/27/18"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "27:19",
+      "usage": "Qur’anic teaching on Sulaymān in the valley of ants.",
+      "url": "https://quran.com/27/19"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 39 · Sulaymān in the valley of ants · PDF pp. 140–144",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Gave the warning",
+        "An ant"
+      ],
+      [
+        "Place of safety",
+        "Their homes"
+      ],
+      [
+        "Sulaymān’s response",
+        "A grateful prayer"
+      ]
+    ]
+  }
+}

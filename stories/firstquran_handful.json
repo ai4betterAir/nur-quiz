@@ -1,0 +1,108 @@
+{
+  "id": "firstquran_handful",
+  "title": "A Handful at the River",
+  "subtitle": "Ṭālūt, Dāwūd and Jālūt",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_handful",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 38 · Ṭālūt, Dāwūd and Jālūt · PDF pp. 135–139. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Ṭālūt told his soldiers that a river would be a test. Only a single scoop in the hand was allowed for anyone who drank. Most drank more.",
+  "sections": [
+    {
+      "heading": "Across the river",
+      "certainty": "editorial",
+      "label": "Reading 38 · Ṭālūt, Dāwūd and Jālūt · PDF pp. 135–139",
+      "paragraphs": [
+        "Some who crossed felt too weak to face Jālūt and his forces. Others remembered that, with Allah’s permission, a smaller group could overcome a larger one. They prayed for patience, firm feet and help."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "After the struggle",
+      "certainty": "editorial",
+      "label": "Reading 38 · Ṭālūt, Dāwūd and Jālūt · PDF pp. 135–139",
+      "paragraphs": [
+        "By Allah’s permission they won. Dāwūd defeated Jālūt. Allah gave Dāwūd authority and wisdom and taught him much."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "What might it mean to ask for firm feet when you are afraid?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Courage can begin with a prayer for patience and the strength to stand firm."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:249",
+      "usage": "Qur’anic teaching on Ṭālūt, Dāwūd and Jālūt.",
+      "url": "https://quran.com/2/249"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:250",
+      "usage": "Qur’anic teaching on Ṭālūt, Dāwūd and Jālūt.",
+      "url": "https://quran.com/2/250"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:251",
+      "usage": "Qur’anic teaching on Ṭālūt, Dāwūd and Jālūt.",
+      "url": "https://quran.com/2/251"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 38 · Ṭālūt, Dāwūd and Jālūt · PDF pp. 135–139",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Led the soldiers",
+        "Ṭālūt"
+      ],
+      [
+        "Defeated Jālūt",
+        "Dāwūd"
+      ],
+      [
+        "Allowed at the river",
+        "One handful"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "firstquran_years",
+  "title": "How Long Was I Here?",
+  "subtitle": "The traveller and the ruined town",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "firstquran_years",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 24 · The traveller and the ruined town · PDF pp. 87–90. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "A traveller passed a town whose roofs had fallen in. How could Allah bring it back to life after such ruin?",
+  "sections": [
+    {
+      "heading": "A very short guess",
+      "certainty": "editorial",
+      "label": "Reading 24 · The traveller and the ruined town · PDF pp. 87–90",
+      "paragraphs": [
+        "Allah caused the traveller to die and brought him back to life a hundred years later. Asked how long he had stayed, the man guessed a day, or perhaps part of one."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "A closer look",
+      "certainty": "editorial",
+      "label": "Reading 24 · The traveller and the ruined town · PDF pp. 87–90",
+      "paragraphs": [
+        "His food and drink had not spoiled. He was told to look at his donkey and to watch how bones were raised and covered with flesh. He recognised Allah’s power over all things."
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why might the food alone have made a hundred years seem impossible?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The traveller saw signs that Allah can restore life."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:259",
+      "usage": "Qur’anic teaching on The traveller and the ruined town.",
+      "url": "https://quran.com/2/259"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 24 · The traveller and the ruined town · PDF pp. 87–90",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First guess",
+        "About a day"
+      ],
+      [
+        "Time that passed",
+        "A hundred years"
+      ],
+      [
+        "Still fresh",
+        "Food and drink"
+      ]
+    ]
+  }
+}

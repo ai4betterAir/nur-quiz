@@ -1,0 +1,141 @@
+{
+  "id": "firstquran_meal",
+  "title": "A Meal Left Untouched",
+  "subtitle": "Ibrāhīm welcomes visitors",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_meal",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 15 · Ibrāhīm welcomes visitors · PDF pp. 59–61. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "The visitors greeted Ibrāhīm with peace. He answered them with peace, although he did not recognise them.",
+  "sections": [
+    {
+      "heading": "Close enough to reach",
+      "certainty": "editorial",
+      "label": "Reading 15 · Ibrāhīm welcomes visitors · PDF pp. 59–61",
+      "paragraphs": [
+        "He slipped away to his family and brought a roasted calf for the meal. He set it close to his guests and invited them to eat. They did not eat, and he felt uneasy."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    },
+    {
+      "heading": "Unexpected news",
+      "certainty": "editorial",
+      "label": "Reading 15 · Ibrāhīm welcomes visitors · PDF pp. 59–61",
+      "paragraphs": [
+        "The visitors were angels. They told him there was no need to fear. They brought happy news of a son who would grow up to have knowledge. His wife was astonished at such news in her old age."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How could you make a guest feel welcome without preparing a big meal?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A greeting and a small act of care can make a stranger feel welcome."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:24",
+      "usage": "Qur’anic teaching on Ibrāhīm welcomes visitors.",
+      "url": "https://quran.com/51/24"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:25",
+      "usage": "Qur’anic teaching on Ibrāhīm welcomes visitors.",
+      "url": "https://quran.com/51/25"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:26",
+      "usage": "Qur’anic teaching on Ibrāhīm welcomes visitors.",
+      "url": "https://quran.com/51/26"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:27",
+      "usage": "Qur’anic teaching on Ibrāhīm welcomes visitors.",
+      "url": "https://quran.com/51/27"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:28",
+      "usage": "Qur’anic teaching on Ibrāhīm welcomes visitors.",
+      "url": "https://quran.com/51/28"
+    },
+    {
+      "id": "text-6",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "51:29",
+      "usage": "Qur’anic teaching on Ibrāhīm welcomes visitors.",
+      "url": "https://quran.com/51/29"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 15 · Ibrāhīm welcomes visitors · PDF pp. 59–61",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Greeting",
+        "Peace"
+      ],
+      [
+        "Food offered",
+        "A calf"
+      ],
+      [
+        "Happy news",
+        "A son"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "firstquran_begin",
+  "title": "When Allah Wills",
+  "subtitle": "The beginning of creation",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "firstquran_begin",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 1 · The beginning of creation · PDF pp. 3–8. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Hana sits under a window full of stars. She wants to make a sky of her own, so she finds a sheet of dark paper.",
+  "sections": [
+    {
+      "heading": "One star at a time",
+      "certainty": "editorial",
+      "label": "Reading 1 · The beginning of creation · PDF pp. 3–8",
+      "paragraphs": [
+        "She needs scissors, glue and silver paper. Her first star has a crooked point. By the time she finishes the fifth, the glue is dry."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Look up",
+      "certainty": "editorial",
+      "label": "Reading 1 · The beginning of creation · PDF pp. 3–8",
+      "paragraphs": [
+        "Her father reads from Sūrat al-Baqarah. Allah originated the heavens and the earth. When He decides that something should exist, He commands it to be, and it is. Hana looks from her little paper sky to the real one outside."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which things did Hana need before she could make even one star?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "We make things from materials Allah has already provided. Allah creates by His command."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:117",
+      "usage": "Qur’anic teaching on The beginning of creation.",
+      "url": "https://quran.com/2/117"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "36:82",
+      "usage": "Qur’anic teaching on The beginning of creation.",
+      "url": "https://quran.com/36/82"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 1 · The beginning of creation · PDF pp. 3–8",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Hana’s sky",
+        "Dark paper"
+      ],
+      [
+        "Stuck the stars down",
+        "Glue"
+      ],
+      [
+        "The Creator",
+        "Allah"
+      ]
+    ]
+  }
+}

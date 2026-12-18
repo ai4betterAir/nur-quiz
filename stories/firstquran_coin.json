@@ -1,0 +1,152 @@
+{
+  "id": "firstquran_coin",
+  "title": "A Silver Coin for Lunch",
+  "subtitle": "The young believers in the cave",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "firstquran_coin",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 26 · The young believers in the cave · PDF pp. 95–98. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "A group of young believers took shelter in a cave. They prayed for mercy and guidance. Allah let them sleep there for a very long time.",
+  "sections": [
+    {
+      "heading": "A question on waking",
+      "certainty": "editorial",
+      "label": "Reading 26 · The young believers in the cave · PDF pp. 95–98",
+      "paragraphs": [
+        "How long had they stayed? Some guessed a day or part of a day. Others left the answer to Allah. Their dog lay at the entrance with its front legs stretched out."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "text-7",
+        "book"
+      ]
+    },
+    {
+      "heading": "An errand in town",
+      "certainty": "editorial",
+      "label": "Reading 26 · The young believers in the cave · PDF pp. 95–98",
+      "paragraphs": [
+        "They sent one of their group to buy pure food with a silver coin. He had to be discreet because they feared being forced back to their people’s religion. Later their discovery helped people understand that Allah’s promise of resurrection is true."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "text-7",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why did a simple trip for food need such careful planning?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "text-6",
+        "text-7",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The young believers trusted Allah and took sensible steps to protect one another."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:10",
+      "usage": "Qur’anic teaching on The young believers in the cave.",
+      "url": "https://quran.com/18/10"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:17",
+      "usage": "Qur’anic teaching on The young believers in the cave.",
+      "url": "https://quran.com/18/17"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:18",
+      "usage": "Qur’anic teaching on The young believers in the cave.",
+      "url": "https://quran.com/18/18"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:19",
+      "usage": "Qur’anic teaching on The young believers in the cave.",
+      "url": "https://quran.com/18/19"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:20",
+      "usage": "Qur’anic teaching on The young believers in the cave.",
+      "url": "https://quran.com/18/20"
+    },
+    {
+      "id": "text-6",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:21",
+      "usage": "Qur’anic teaching on The young believers in the cave.",
+      "url": "https://quran.com/18/21"
+    },
+    {
+      "id": "text-7",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "18:25",
+      "usage": "Qur’anic teaching on The young believers in the cave.",
+      "url": "https://quran.com/18/25"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 26 · The young believers in the cave · PDF pp. 95–98",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Shelter",
+        "Cave"
+      ],
+      [
+        "At the entrance",
+        "Dog"
+      ],
+      [
+        "For buying food",
+        "Silver coin"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "firstquran_ark",
+  "title": "Before the Water Rose",
+  "subtitle": "Nūḥ builds the Ark",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "firstquran_ark",
+  "status": "draft",
+  "editorialNote": "My First Quran Storybook · Reading 8 · Nūḥ builds the Ark · PDF pp. 36–40. Modern family and classroom examples are fictional. Independent scholarly review is pending.",
+  "summary": "Before there were waves to ride, there was a boat to build. Allah instructed Nūḥ to make the Ark under His guidance.",
+  "sections": [
+    {
+      "heading": "Work before the journey",
+      "certainty": "editorial",
+      "label": "Reading 8 · Nūḥ builds the Ark · PDF pp. 36–40",
+      "paragraphs": [
+        "People passing by made fun of him as he worked. Nūḥ carried on. When the command came, he took aboard the believers and pairs of creatures as instructed."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "Words for two moments",
+      "certainty": "editorial",
+      "label": "Reading 8 · Nūḥ builds the Ark · PDF pp. 36–40",
+      "paragraphs": [
+        "Nūḥ told the passengers to board. He mentioned Allah’s name for the sailing and the coming to rest. Later the earth took in the water, the sky held back its rain and the Ark settled on al-Jūdī."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Why would waiting for the flood before starting work have been too late?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "text-5",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Trust can be seen in the work someone does before the need becomes obvious."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:37",
+      "usage": "Qur’anic teaching on Nūḥ builds the Ark.",
+      "url": "https://quran.com/11/37"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:38",
+      "usage": "Qur’anic teaching on Nūḥ builds the Ark.",
+      "url": "https://quran.com/11/38"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:40",
+      "usage": "Qur’anic teaching on Nūḥ builds the Ark.",
+      "url": "https://quran.com/11/40"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:41",
+      "usage": "Qur’anic teaching on Nūḥ builds the Ark.",
+      "url": "https://quran.com/11/41"
+    },
+    {
+      "id": "text-5",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:44",
+      "usage": "Qur’anic teaching on Nūḥ builds the Ark.",
+      "url": "https://quran.com/11/44"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "My First Quran Storybook",
+      "file": "Islamic_books2/633596109-Noor-Book-com-My-First-Quran-Storybook-pdf.pdf",
+      "locator": "Reading 8 · Nūḥ builds the Ark · PDF pp. 36–40",
+      "usage": "Saniyasnain Khan, Goodword. Story sequence and theme."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Before the flood",
+        "Building"
+      ],
+      [
+        "At departure",
+        "Boarding"
+      ],
+      [
+        "At journey’s end",
+        "Al-Jūdī"
+      ]
+    ]
+  }
+}
