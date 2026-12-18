@@ -1,0 +1,119 @@
+{
+  "id": "musaisa_begin",
+  "title": "A Promise in Two Parts",
+  "subtitle": "Mūsā’s mother and a powerful ruler",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "musaisa_begin",
+  "status": "draft",
+  "editorialNote": "The Amazing Story of Prophet Musa and Isa · Reading 1 · Mūsā’s mother and a powerful ruler · PDF pp. 3–6. The examples and activities are original classroom illustrations. The discussion questions are suggestions for families. Independent scholarly review is pending.",
+  "summary": "In a land ruled by Pharaoh, a mother held her new baby. She had a reason to be afraid. Pharaoh had divided the people into groups and was killing the sons of a group he oppressed.",
+  "sections": [
+    {
+      "heading": "A mother’s work",
+      "certainty": "editorial",
+      "label": "Reading 1 · Mūsā’s mother and a powerful ruler · PDF pp. 3–6",
+      "paragraphs": [
+        "The baby was Mūsā. Allah guided his mother to nurse him. If she feared for him, she was to place him in the river. This was a special instruction for her and her baby."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Two times to remember",
+      "certainty": "editorial",
+      "label": "Reading 1 · Mūsā’s mother and a powerful ruler · PDF pp. 3–6",
+      "paragraphs": [
+        "Allah promised that He would return Mūsā to her and make him one of His messengers. Imagine two bookmarks. One marks the day she will hold her baby again. The other belongs much further on, when he has grown up."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Which bookmark would you expect to use first, and why?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "One part of Allah’s promise concerned the baby’s return. The other reached far into his future."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:4",
+      "usage": "Qur’anic teaching on Mūsā’s mother and a powerful ruler.",
+      "url": "https://quran.com/28/4"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:5",
+      "usage": "Qur’anic teaching on Mūsā’s mother and a powerful ruler.",
+      "url": "https://quran.com/28/5"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:6",
+      "usage": "Qur’anic teaching on Mūsā’s mother and a powerful ruler.",
+      "url": "https://quran.com/28/6"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:7",
+      "usage": "Qur’anic teaching on Mūsā’s mother and a powerful ruler.",
+      "url": "https://quran.com/28/7"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Amazing Story of Prophet Musa and Isa",
+      "file": "Islamic_books2/703280996-Story-of-Prophet-Isa-and-Prophet-Musa.pdf",
+      "locator": "Reading 1 · Mūsā’s mother and a powerful ruler · PDF pp. 3–6",
+      "usage": "Muslim Kids TV, Milo Productions Inc., 2023. Topic and activity guide."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "Ruled the land",
+        "Pharaoh"
+      ],
+      [
+        "First bookmark",
+        "Reunion"
+      ],
+      [
+        "Later bookmark",
+        "A messenger"
+      ]
+    ]
+  }
+}

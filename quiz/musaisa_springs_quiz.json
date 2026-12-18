@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What changed about the place the staff touched between the crossing and this story?",
+    "options": [
+      "First a spring, then a tree",
+      "First a tree, then the sea",
+      "First a rock, then a well",
+      "First the sea, then a rock"
+    ],
+    "answer": "First the sea, then a rock",
+    "explanation": "At the crossing the instruction concerned the sea. Here it concerned rock.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "musaisa_springs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Why are twelve counters useful for acting out this passage?",
+    "options": [
+      "Each can mark a night at sea.",
+      "Each can stand for one tribe.",
+      "Each can stand for a different staff.",
+      "Each can stand for a year of work."
+    ],
+    "answer": "Each can stand for one tribe.",
+    "explanation": "The account describes twelve tribes, each a community.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "musaisa_springs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What detail would be missing from a drawing of twelve springs with no people or labels?",
+    "options": [
+      "The river had a bank.",
+      "The staff belonged to a shepherd.",
+      "Each group knew its drinking place.",
+      "The travellers had once seen a fire."
+    ],
+    "answer": "Each group knew its drinking place.",
+    "explanation": "The number of springs alone does not show how people knew where to drink.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "musaisa_springs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which comparison best explains the different needs at the sea and at the rock?",
+    "options": [
+      "They needed a boat in both places.",
+      "They needed leaves for animals in both places.",
+      "At the sea they wanted a drink. At the rock they needed a road.",
+      "At the sea they needed a way through. At the rock they needed a drink."
+    ],
+    "answer": "At the sea they needed a way through. At the rock they needed a drink.",
+    "explanation": "Allah provided a way through water in one account and drinking water in the other.",
+    "learningGroup": "junior",
+    "difficulty": "hard",
+    "classification": "source-linked-draft-v1",
+    "storyId": "musaisa_springs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  }
+]

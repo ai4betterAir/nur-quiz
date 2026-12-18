@@ -465,3 +465,50 @@ html:has(.bedtime[open]) { overflow: hidden; }
   #fruit-row, #fruit-choices { gap: 3px; }
   .fruit-break button { font-size: .88rem; }
 }
+
+.reading-shelf .book-feature[href="musaisa.html"] {
+  grid-column: 1 / -1;
+  background: linear-gradient(110deg, #14385a, #086065);
+}
+.duo-hero.story-hero {
+  background: radial-gradient(ellipse at top right, #106766, transparent 76%), #122f51;
+}
+.duo-hero.life-hero h1 { font-size: clamp(1.18rem, 5vw, 2.7rem); }
+.duo-hero.life-hero h1 span { font-size: 1.15em; }
+.time-path {
+  margin-top: 18px;
+  background: #f4fafa;
+  border: 1px solid #bfd6d7;
+  color: #143858;
+  border-radius: 16px;
+}
+.time-path summary { padding: 16px 20px; font-weight: 750; cursor: pointer; font-size: 1.08rem; }
+.time-path summary span { font-weight: 550; color: #0e5c5a; margin-left: 1em; font-size: .92rem; }
+.path-inner { margin: auto; padding: 8px 16px 20px; max-width: 660px; }
+#path-count { font-weight: 700; font-size: .95rem; color: #0d5f59; }
+#path-title { margin: 8px 0; line-height: 1.25; font-size: clamp(1.2rem, 3.5vw, 1.55rem); }
+.path-inner p { margin: 8px 0; line-height: 1.5; }
+#path-done { margin: 14px 0; padding-left: 1.7em; color: #105546; line-height: 1.5; }
+#path-done li { padding: 4px 0; }
+#path-done li::marker { font-weight: bold; }
+#path-choices { display: grid; gap: 9px; }
+.path-inner button {
+  border: 1px solid #659196;
+  border-radius: 10px;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  line-height: 1.4;
+  background: white;
+  color: #143858;
+  padding: 11px 14px;
+  min-height: 46px;
+}
+.path-inner button:hover { background: #e2efed; }
+.time-path :focus-visible { outline: 3px solid #956320; outline-offset: 2px; }
+#path-next { color: white; background: #105546; font-weight: 700; }
+#path-status { color: #124851; font-weight: 600; }
+@media (max-width: 510px) {
+  .time-path summary { padding-inline: 12px; font-size: 1rem; }
+  .time-path summary span { display: block; margin-top: .35em; }
+}

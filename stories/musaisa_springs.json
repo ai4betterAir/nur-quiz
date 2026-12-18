@@ -1,0 +1,97 @@
+{
+  "id": "musaisa_springs",
+  "title": "A Place for Every Group",
+  "subtitle": "Mūsā and the twelve springs",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "musaisa_springs",
+  "status": "draft",
+  "editorialNote": "The Amazing Story of Prophet Musa and Isa · Reading 14 · Mūsā and the twelve springs · PDF p. 37. The examples and activities are original classroom illustrations. The discussion questions are suggestions for families. Independent scholarly review is pending.",
+  "summary": "The Children of Israel needed water. Mūsā asked Allah for water for his people. This time the instruction was to strike a rock with his staff.",
+  "sections": [
+    {
+      "heading": "Water for many people",
+      "certainty": "editorial",
+      "label": "Reading 14 · Mūsā and the twelve springs · PDF p. 37",
+      "paragraphs": [
+        "Twelve springs flowed out. The people belonged to twelve tribes, and each group knew where it could drink. Picture twelve groups coming towards the water. Knowing where to go would make such a difference."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "The same staff again",
+      "certainty": "editorial",
+      "label": "Reading 14 · Mūsā and the twelve springs · PDF p. 37",
+      "paragraphs": [
+        "Think back to the sea. There, a path opened through water. Here, water came from rock. In both places Mūsā followed Allah’s instruction. The power to provide what people needed belonged to Allah."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "Use twelve counters for the groups and twelve dots for the springs. How could you show that each group has a drinking place?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The account tells us both that water was provided and that people knew where to find their share."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:60",
+      "usage": "Qur’anic teaching on Mūsā and the twelve springs.",
+      "url": "https://quran.com/2/60"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:160",
+      "usage": "Qur’anic teaching on Mūsā and the twelve springs.",
+      "url": "https://quran.com/7/160"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Amazing Story of Prophet Musa and Isa",
+      "file": "Islamic_books2/703280996-Story-of-Prophet-Isa-and-Prophet-Musa.pdf",
+      "locator": "Reading 14 · Mūsā and the twelve springs · PDF p. 37",
+      "usage": "Muslim Kids TV, Milo Productions Inc., 2023. Topic and activity guide."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "What was struck",
+        "Rock"
+      ],
+      [
+        "Water sources",
+        "Twelve springs"
+      ],
+      [
+        "People in groups",
+        "Twelve tribes"
+      ]
+    ]
+  }
+}

@@ -2,7 +2,9 @@
 
 [Open Islamic Studies](https://ai4betterair.github.io/nur-quiz/islamic-history.html) · [See all 457 original questions](question-assessment.md) · [Read the new questions](#new-questions-in-order-of-addition)
 
-Islamic Studies now has **5,682 questions** across 1,186 readings. These include 1,168 stories with 5,496 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. My First Quran Storybook added 168 questions in 42 readings. Story of Prophet Isa added 48 questions in 12 readings. That makes 5,225 additions in 1,136 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,812 active questions across the site.
+Islamic Studies now has **5,742 questions** across 1,201 readings. These include 1,183 stories with 5,556 questions. The 18 topic guides connect the 186 original standalone questions to sources without changing the total. The initial archive review added 285 questions in 60 lessons. The first four book releases added 138, 144, 160 and 140 questions respectively. Books 5–7 each added 180 questions, Book 8 added 160, Book 9 added 180 and Book 10 added 200. The second Luqmān selection added another 48 questions in eight stories. The second Miracles & Merits selection added 100 questions in 20 readings. The second Winning Hearts & Souls selection added 120 questions in 24 readings. The second selection from The Life of the Prophet Muḥammad, volume II, added 120 questions in 24 readings. The second selection from Discourses on Islamic Way of Life, volume I, added 100 questions in 20 readings. The second selection from The Sublime Beauty of the Prophet added 100 questions in 20 readings. The second selection from Early Days added 120 questions in 24 readings. The second selection from Life and Times of the Messengers added 120 questions in 24 readings. The second selection from The Stories of the Prophets added 120 questions in 20 readings. The second Atlas selection added 100 questions in 20 readings. The first booklet in the second archive, Surah Ad-Duha, added 30 questions in six readings. I Know Allah by His Names, Volume 1, added 75 questions in 15 readings. Islamic Lessons from the Qur’an, Part 1, added 60 questions in 12 readings. The two copies of 60 Golden Hadiths for Children contributed a single set of 60 questions in 12 readings. Children’s Adhkaar & Ad’iyyah added 75 questions in 15 readings. Duʿā Flash Cards for Kids added 20 questions in four stories. The Akhlaq Activity Book added 90 questions in 30 stories. Grade 4 Akhlaq added 76 questions in 19 stories. My First Islamic Studies Book · Junior Level added 120 questions in 30 stories. Islamic Studies & Tarbiyah · Grade 3 added 100 questions in 25 stories. I Love Islam · International Edition 2 added 100 questions in 25 stories. My Faith Islam · Grade 1 added 112 questions in 28 stories. My Faith Islam · Grade 2 added 100 questions in 25 stories. My Faith Islam · Grade 3 added 112 questions in 28 stories. My Faith Islam · Grade 4 added 124 questions in 31 stories. My Faith Islam · Grade 5 added 116 questions in 29 stories. My Faith Islaam · Book 7a added 108 questions in 27 stories. My Faith Islaam · Book 7b added 176 questions in 44 stories. Al Isra Wal Miʿraj · Story Book for Kids added 64 questions in 16 stories. The Night Journey Workbook added 80 questions in 20 activities. When the Moon Split · Chapter 1 Notebook added 64 questions in 16 activities. Muhammad ﷺ · An Exemplar of Love, Humility and Compassion added 112 questions in 28 lessons. Prophet Muhammad ﷺ Life Story for Kids added 40 questions in 10 readings. My First Quran Storybook added 168 questions in 42 readings. Story of Prophet Isa added 48 questions in 12 readings. The Amazing Story of Prophet Musa and Isa added 60 questions in 15 readings and reused 12 readings from Book 35. That makes 5,285 additions in 1,151 lessons since the original 457. General Knowledge and Science retain 76 and 54 questions respectively, for 5,872 active questions across the site.
+
+[Open The Amazing Story of Prophet Musa and Isa](https://ai4betterair.github.io/nur-quiz/musaisa.html) · [Review 15 new and 12 shared readings](musaisa-plan.md)
 
 [Open Story of Prophet Isa](https://ai4betterair.github.io/nur-quiz/isakids.html) · [Review all 12 readings](isakids-plan.md)
 
@@ -117,7 +119,8 @@ The first archive has 11 Islamic PDFs covering 10 works. The [second archive](is
 | Prophet Muhammad ﷺ Life Story for Kids | 10 | 40 | Five sections and 30 unscored matches. [Page map and sources](lifekids-plan.md). |
 | My First Quran Storybook | 42 | 168 | Seven sections and 126 unscored matches. [Page map and sources](firstquran-plan.md). |
 | Story of Prophet Isa | 12 | 48 | Four sections and 36 unscored matches. [Page map and sources](isakids-plan.md). |
-| **Total** | **1,136** | **5,225** | |
+| The Amazing Story of Prophet Musa and Isa | 15 | 60 | Only new readings and questions counted. [Page map and shared lessons](musaisa-plan.md). |
+| **Total** | **1,151** | **5,285** | |
 
 The two *Miracles & Merits* files have different page layouts. All 58 lessons cite both. The Qur’anic counsel of Luqmān is counted under *Life and Times* and also cites the separate Luqmān collection. The title page of the file named *The Valley Came Alive* says *Winning Hearts & Souls*. All ten works from the first archive have a second selection of readings and questions. The Atlas readings cover selections from all six parts and the reference tables. The Luqmān review covers all 162 numbered entries. The Grade 5 maths workbook was excluded.
 
@@ -125,15 +128,15 @@ The two *Miracles & Merits* files have different page layouts. All 58 lessons ci
 
 | Topic | Before | Added | Now |
 | --- | ---: | ---: | ---: |
-| Qur’an | 13 | 581 | 594 |
+| Qur’an | 13 | 593 | 606 |
 | Hadith | 5 | 741 | 746 |
 | Seerah | 28 | 910 | 938 |
 | Fiqh (Islamic Rulings) | 5 | 210 | 215 |
 | Islamic History | 21 | 537 | 558 |
-| Prophets in Islam | 375 | 689 | 1064 |
-| Worship (Ibadah) | 5 | 511 | 516 |
-| Islamic Manners and Character | 5 | 1046 | 1051 |
-| **Islamic Studies** | **457** | **5,225** | **5,682** |
+| Prophets in Islam | 375 | 717 | 1092 |
+| Worship (Ibadah) | 5 | 519 | 524 |
+| Islamic Manners and Character | 5 | 1058 | 1063 |
+| **Islamic Studies** | **457** | **5,285** | **5,742** |
 
 ## Review still needed
 
@@ -13327,3 +13330,168 @@ Story of Prophet Isa · Reading 12 · Allah raised ʿĪsā and he will return ·
 2. Which claim do the verses on the first card reject?
 3. A visitor wants to read about judging fairly after the return. Which reference should they follow?
 4. Why is leaving the date blank a careful choice?
+
+### 1137. [A Promise in Two Parts](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_begin)
+
+The Amazing Story of Prophet Musa and Isa · Reading 1 · Mūsā’s mother and a powerful ruler · PDF pp. 3–6 · One part of Allah’s promise concerned the baby’s return. The other reached far into his future.
+
+[Answers and explanations](../quiz/musaisa_begin_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. Why would families in one group feel especially unsafe under Pharaoh?
+2. Which detail belongs to the time before the river journey?
+3. A child puts the reunion bookmark beside the grown prophet’s mission. Where should it go?
+4. Why would one bookmark at the river leave the promise unfinished?
+
+### 1138. [From the Current to the Shore](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_shore)
+
+The Amazing Story of Prophet Musa and Isa · Reading 2 · Baby Mūsā and Āsiyah · PDF pp. 7–10 · Āsiyah used her voice to protect a child who could not speak for himself.
+
+[Answers and explanations](../quiz/musaisa_shore_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. What does the word bank mean in the journey of the chest?
+2. Why was this household such a surprising destination?
+3. Which detail can you add to the river scene after reading Sūrat al-Qaṣaṣ?
+4. A reader wants to check the name Āsiyah. Which source in the reading gives it?
+
+### 1139. [Two People Waiting for News](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_watch)
+
+The Amazing Story of Prophet Musa and Isa · Reading 3 · Mūsā’s sister and the reunion · PDF pp. 11–15 · Listening and watching can help us offer just the help another person needs.
+
+[Answers and explanations](../quiz/musaisa_watch_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. Which sentence would belong on a card about the mother while her daughter watched?
+2. Which problem could the sister’s suggestion actually solve?
+3. Which order makes sense from the sister’s point of view?
+4. Why does the story end by returning to the mother’s feelings?
+
+### 1140. [The Home Āsiyah Asked For](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_house)
+
+The Amazing Story of Prophet Musa and Isa · Reading 4 · Pharaoh’s wife and her prayer · PDF pp. 16–20 · Faith is a choice we make ourselves. Āsiyah and Maryam are examples for believers.
+
+[Answers and explanations](../quiz/musaisa_house_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. What detail does Āsiyah choose to describe her hoped-for home?
+2. Which request goes beyond asking for a home?
+3. What do the different choices in Pharaoh’s home show?
+4. Which pair would you put on facing pages about the examples in verses 66:11–12?
+
+### 1141. [When a Friend Calls for Help](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_fight)
+
+The Amazing Story of Prophet Musa and Isa · Reading 5 · Mūsā takes responsibility · PDF pp. 21–22 · Helping a person can mean stopping harm without taking their side in a fight.
+
+[Answers and explanations](../quiz/musaisa_fight_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. What connection made the first call for help especially personal for Mūsā?
+2. Which fact makes the account more serious than an ordinary argument?
+3. What is surprising about the call the following morning?
+4. A friend wants you to join a playground fight. Which response helps without adding to the harm?
+
+### 1142. [Three Prayers on One Journey](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_well)
+
+The Amazing Story of Prophet Musa and Isa · Reading 6 · Mūsā on the road to Madyan · PDF pp. 22–25 · We can turn to Allah with a different need at each step of a journey.
+
+[Answers and explanations](../quiz/musaisa_well_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. Which person brought urgent news before the journey began?
+2. Which request belongs under a picture of the road towards Madyan?
+3. Which event fits in the gap between noticing the two women and resting in the shade?
+4. Why might a reader put the words “helping and needing help” under the picture of the well?
+
+### 1143. [Eight Stones and Two More](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_agreement)
+
+The Amazing Story of Prophet Musa and Isa · Reading 7 · An agreement in Madyan · PDF pp. 23–24 · Make clear what you promise to do and what you freely choose to give beyond it.
+
+[Answers and explanations](../quiz/musaisa_agreement_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. Why did the father first want Mūsā to visit?
+2. If each stone stands for one year, how many belong beyond the agreed eight to reach ten?
+3. What would be wrong with labelling all ten stones “required”?
+4. You agree to put away eight books and offer to do two more if you have time. How do you keep the original promise?
+
+### 1144. [Warmth for a Travelling Family](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_fire)
+
+The Amazing Story of Prophet Musa and Isa · Reading 8 · The fire near Mount Ṭūr · PDF pp. 26–27 · Mūsā went looking for help for his family and was called to listen to revelation.
+
+[Answers and explanations](../quiz/musaisa_fire_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. What had Mūsā finished before setting out with his family?
+2. How could a burning stick have helped the people waiting for Mūsā?
+3. Which pair places the fire and the call in their settings?
+4. Which change best describes what happened during the stop?
+
+### 1145. [So They Can Understand Me](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_voice)
+
+The Amazing Story of Prophet Musa and Isa · Reading 9 · Mūsā asks for Hārūn’s help · PDF pp. 27–29 · We can ask Allah for help and recognise a strength in someone else.
+
+[Answers and explanations](../quiz/musaisa_voice_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. Which result would show that the request about speech had helped the listeners?
+2. Which family relationship is missing from the label “Hārūn, a helpful speaker”?
+3. What is the difference between sharing the task and handing it away?
+4. One child explains ideas clearly and another draws helpful diagrams. Which plan follows the lesson?
+
+### 1146. [Gentle Words for a Difficult Meeting](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_gentle)
+
+The Amazing Story of Prophet Musa and Isa · Reading 10 · Mūsā and Hārūn approach Pharaoh · PDF pp. 28–30 · We can speak gently while standing up for someone who is being treated unfairly.
+
+[Answers and explanations](../quiz/musaisa_gentle_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. Which part of the brothers’ preparation concerned how they would sound?
+2. Which reply addressed the brothers’ worry about being hurt?
+3. An invitation says “Let the people come with us.” Which part of the full request is still missing?
+4. A pupil says gentle speech means leaving out anything difficult. What in this story challenges that idea?
+
+### 1147. [What Changed and What Stayed the Same?](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_signs)
+
+The Amazing Story of Prophet Musa and Isa · Reading 11 · Two signs given to Mūsā · PDF pp. 27, 31–34 · The staff and the hand were familiar to Mūsā. Allah made each a remarkable sign.
+
+[Answers and explanations](../quiz/musaisa_signs_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. Which detail belongs on a list of ordinary uses before the signs?
+2. A storyteller ends the first sign with a snake on the ground. What reassurance has been left out?
+3. Which description places the shining in the right part of the account?
+4. What connects the two signs even though they looked different?
+
+### 1148. [After the Trouble Passed](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_promise)
+
+The Amazing Story of Prophet Musa and Isa · Reading 12 · Pharaoh’s people break a promise · PDF p. 35 · Relief from a difficulty is a time to remember what we promised.
+
+[Answers and explanations](../quiz/musaisa_promise_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. Which group of warnings belongs to this reading about Pharaoh’s people?
+2. Who did the people expect Mūsā to ask for relief?
+3. A note records only “We will believe you.” What else did the people promise to do?
+4. Which moment best showed whether the words had been sincere?
+
+### 1149. [A Dry Path Through Water](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_passage)
+
+The Amazing Story of Prophet Musa and Isa · Reading 13 · Mūsā leads the night journey across the sea · PDF pp. 33, 36 · Two passages about one event can each give us a different detail.
+
+[Answers and explanations](../quiz/musaisa_passage_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. Which clue would you use to choose the sky for the start of the journey?
+2. Why might the words “dry route” be hard to imagine before the crossing?
+3. A drawing shows the travellers swimming between high walls of water. What should change?
+4. What does the comparison with mountains add to the description of the dry route?
+
+### 1150. [A Place for Every Group](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_springs)
+
+The Amazing Story of Prophet Musa and Isa · Reading 14 · Mūsā and the twelve springs · PDF p. 37 · The account tells us both that water was provided and that people knew where to find their share.
+
+[Answers and explanations](../quiz/musaisa_springs_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. What changed about the place the staff touched between the crossing and this story?
+2. Why are twelve counters useful for acting out this passage?
+3. What detail would be missing from a drawing of twelve springs with no people or labels?
+4. Which comparison best explains the different needs at the sea and at the rock?
+
+### 1151. [Look Up, Then Look Around](https://ai4betterair.github.io/nur-quiz/story.html?id=musaisa_shade)
+
+The Amazing Story of Prophet Musa and Isa · Reading 15 · Shade, manna and quails for the Children of Israel · PDF pp. 38–39 · Gratitude can begin with noticing a patch of shade as well as the food on our plates.
+
+[Answers and explanations](../quiz/musaisa_shade_quiz.json) · [Source map](musaisa-plan.md#reading-plan)
+
+1. Which change in the opening scene could someone notice without looking up?
+2. Which two gifts go on the food card together?
+3. Which question would help someone connect the previous reading to the third card?
+4. Why include shade in an activity about gratitude alongside food and water?

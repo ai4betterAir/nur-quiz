@@ -251,6 +251,11 @@ const collections = [
     first: "isakids_begin", parts: 4, bookends: false
   },
   {
+    id: "musaisa", title: "The Amazing Story of Prophet Musa and Isa", page: "musaisa.html",
+    source: "703280996-Story-of-Prophet-Isa-and-Prophet-Musa.pdf",
+    first: "musaisa_begin", sharedFrom: "isakids", parts: 9, bookends: false
+  },
+  {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
     first: "guide_islam_quran", parts: 8, topicGuides: true
   }
@@ -260,17 +265,29 @@ const bookStats = new Map();
 // Keep the original URL for a lesson's first collection. A later collection
 // needs its own return path when it uses the same story and question bank.
 const defaultBooks = new Map();
-const readingBooks = collections.map(({ id, title, page, source, first, parts, bookends, newPrefix, topicGuides }) => {
+const readingBooks = collections.map(({ id, title, page, source, first, parts, bookends, newPrefix, topicGuides, sharedFrom }) => {
   const file = "stories/" + id + "-book.json";
   const chapters = readJSON(file);
   const order = chapters.flatMap(chapter => chapter.lessons);
+  // A combined book may end with an existing collection in its original order.
+  // Validate that section separately so that its banks never have to be copied.
+  let own = order;
+  if (sharedFrom) {
+    const shared = readJSON("stories/" + sharedFrom + "-book.json").flatMap(c => c.lessons);
+    const start = order.length - shared.length;
+    if (!shared.length || start < 1 || shared.some((key, i) =>
+      order[start + i] !== key || defaultBooks.get(key) !== sharedFrom)) {
+      throw new Error("Check shared lessons from " + sharedFrom + " in " + file);
+    }
+    own = order.slice(0, start);
+  }
   // Topic guides combine sources without becoming new chapters of each cited book.
   // Keep the completeness check for every edition of a book and for all guides.
   const editions = topicGuides ? ["topic guides"] : Array.isArray(source) ? source : [source];
   for (const edition of editions) {
     const cited = stories.filter(s => topicGuides ? s.topicGuide :
       !s.topicGuide && sourceFiles.get(s.id).includes(edition));
-    if (order.length !== cited.length || cited.some(s => !order.includes(s.id))) {
+    if (own.length !== cited.length || cited.some(s => !own.includes(s.id))) {
       throw new Error("Check source coverage for " + edition + " in " + file);
     }
   }

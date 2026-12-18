@@ -1,0 +1,119 @@
+{
+  "id": "musaisa_agreement",
+  "title": "Eight Stones and Two More",
+  "subtitle": "An agreement in Madyan",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "musaisa_agreement",
+  "status": "draft",
+  "editorialNote": "The Amazing Story of Prophet Musa and Isa · Reading 7 · An agreement in Madyan · PDF pp. 23–24. The examples and activities are original classroom illustrations. The discussion questions are suggestions for families. Independent scholarly review is pending.",
+  "summary": "One of the women returned with an invitation. Her father wanted to reward Mūsā for watering the flock. After hearing his story, the father reassured him that he was safe from the people who had wronged him.",
+  "sections": [
+    {
+      "heading": "An offer",
+      "certainty": "editorial",
+      "label": "Reading 7 · An agreement in Madyan · PDF pp. 23–24",
+      "paragraphs": [
+        "One daughter suggested employing Mūsā because he was strong and trustworthy. Her father proposed that Mūsā marry one of his daughters and work for him for eight years. Completing ten would be an extra kindness."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Count it out",
+      "certainty": "editorial",
+      "label": "Reading 7 · An agreement in Madyan · PDF pp. 23–24",
+      "paragraphs": [
+        "Imagine eight stones in a row, one for each agreed year. Lay two more a little apart. Mūsā made sure that either length of service would fulfil the agreement. Both knew what was required and what was a gift."
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    },
+    {
+      "heading": "Talk it over",
+      "certainty": "editorial",
+      "label": "Optional discussion",
+      "paragraphs": [
+        "How would you explain the small gap before the last two stones to a younger child?"
+      ],
+      "sourceIds": [
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Make clear what you promise to do and what you freely choose to give beyond it."
+  ],
+  "sources": [
+    {
+      "id": "text-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:25",
+      "usage": "Qur’anic teaching on An agreement in Madyan.",
+      "url": "https://quran.com/28/25"
+    },
+    {
+      "id": "text-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:26",
+      "usage": "Qur’anic teaching on An agreement in Madyan.",
+      "url": "https://quran.com/28/26"
+    },
+    {
+      "id": "text-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:27",
+      "usage": "Qur’anic teaching on An agreement in Madyan.",
+      "url": "https://quran.com/28/27"
+    },
+    {
+      "id": "text-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:28",
+      "usage": "Qur’anic teaching on An agreement in Madyan.",
+      "url": "https://quran.com/28/28"
+    },
+    {
+      "id": "book",
+      "kind": "local",
+      "title": "The Amazing Story of Prophet Musa and Isa",
+      "file": "Islamic_books2/703280996-Story-of-Prophet-Isa-and-Prophet-Musa.pdf",
+      "locator": "Reading 7 · An agreement in Madyan · PDF pp. 23–24",
+      "usage": "Muslim Kids TV, Milo Productions Inc., 2023. Topic and activity guide."
+    }
+  ],
+  "workbookActivity": {
+    "pairs": [
+      [
+        "First eight stones",
+        "Agreed years"
+      ],
+      [
+        "Last two stones",
+        "Extra kindness"
+      ],
+      [
+        "Kept his word",
+        "Fulfilled the terms"
+      ]
+    ]
+  }
+}
