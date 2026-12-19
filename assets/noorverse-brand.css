@@ -1,0 +1,6 @@
+/* Approved NoorVerse golden-orbit logo. Original artwork retained in a horizontal header composition. */
+.nur-brand,.brand{display:inline-flex;align-items:center;flex-shrink:0;text-decoration:none}
+img.noorverse-logo{display:block;width:clamp(195px,23vw,278px);height:auto;max-width:100%;object-fit:contain;aspect-ratio:500/102}
+.noorverse-footer-logo{display:inline-flex;align-items:center;flex-shrink:0}.noorverse-footer-logo img{display:block;width:155px;height:auto;border-radius:3px}
+.noorverse-credits-header{max-width:1330px;margin:auto;padding:12px 24px;background:#fff}.noorverse-credits-header a{display:inline-block}
+@media(max-width:700px){img.noorverse-logo{width:215px;max-width:100%}.noorverse-footer-logo img{width:145px}.noorverse-credits-header{padding:10px 16px}}
