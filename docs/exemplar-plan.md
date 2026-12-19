@@ -6,7 +6,7 @@
 
 Mohammed Yunus, *Muhammad ﷺ · An Exemplar of Love, Humility and Compassion*, third edition, November 2024. The supplied file has 114 PDF pages. Page numbers below count the cover as page 1, one ahead of the printed folios.
 
-NoorVerse presents a selection from all seven chapters. Each chapter has four original readings, four discussion prompts, twelve matching pairs and sixteen quiz questions for ages 8–10. There are 112 scored questions and 84 unscored matches in total. The links under Love, Humility and Compassion revisit those same readings without counting them again.
+NURYN presents a selection from all seven chapters. Each chapter has four original readings, four discussion prompts, twelve matching pairs and sixteen quiz questions for ages 8–10. There are 112 scored questions and 84 unscored matches in total. The links under Love, Humility and Compassion revisit those same readings without counting them again.
 
 ## Teaching and source notes
 

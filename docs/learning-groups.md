@@ -1,4 +1,4 @@
-# NoorVerse learning groups (v1)
+# NURYN learning groups (v1)
 
 Active question records carry `learningGroup`, `difficulty` and `classification`. The December 14 story additions use `source-linked-draft-v1` to identify the new material pending independent review. Original question, options, answer and explanation fields are retained. Legacy duplicate GK banks remain unchanged and are not used by the current catalog.
 

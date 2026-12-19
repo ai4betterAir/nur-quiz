@@ -86,7 +86,7 @@ Islamic Studies now has **6,152 questions** across 1,366 readings. These include
 
 ## Coverage by book
 
-The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first fifteen releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NoorVerse questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
+The first archive has 11 Islamic PDFs covering 10 works. The [second archive](islamic-books2-plan.md) adds a queue of 29 Islamic Studies resources. Its first fifteen releases appear at the end of the table. They contain narrative accounts, commentary, maps and teachings. There is no answer key listing a finite set of Islamic Studies exercises. The numbers below count original NURYN questions based on selected passages. Each question counts once under its main book. A second edition or a parallel passage shares the credit in the story references. The first table is an inventory of new material, not a claim that all pages were converted.
 
 | Book | New units | New questions | Further passages to review |
 | --- | ---: | ---: | --- |

@@ -44,7 +44,7 @@ The first column follows the book’s chapter numbering. Each row adds six quest
 
 ## Plan for the first complete book collection
 
-Use the 183-page PDF of al-Saʿdī’s *The Stories of the Prophets* supplied for NoorVerse. Page numbers below count PDF pages, including the cover. The contents are on PDF page 5. Keep the collection inside Islamic Studies.
+Use the 183-page PDF of al-Saʿdī’s *The Stories of the Prophets* supplied for NURYN. Page numbers below count PDF pages, including the cover. The contents are on PDF page 5. Keep the collection inside Islamic Studies.
 
 ### Starting point
 

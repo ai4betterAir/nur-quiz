@@ -8,11 +8,11 @@ The 85 numbered pieces in the 145-page PDF `586036358-Islamic-stories.pdf` each 
 
 The ten Qur’an accounts and four hadith accounts summarise the linked passages. The remaining 71 pieces are teaching stories. They use new characters or fables to explore a theme from the corresponding entry. In those rows the references support the teaching only. For example, the classroom mosaic in reading 64 illustrates reconciliation, and the birdcage in reading 85 prompts self-examination. Neither is presented as religious history.
 
-The collection follows the source order. Titles in the second column identify the original entries. The labels describe the NoorVerse readings. Independent scholarly review remains pending.
+The collection follows the source order. Titles in the second column identify the original entries. The labels describe the NURYN readings. Independent scholarly review remains pending.
 
 ## Reading plan
 
-| No. | Source title | PDF | NoorVerse reading | Reading type | Related texts |
+| No. | Source title | PDF | NURYN reading | Reading type | Related texts |
 | ---: | --- | ---: | --- | --- | --- |
 | 1 | Hannaanaa | 6–7 | [A Sound Beside the Pulpit](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_001) | Hadith account | [bukhari:3584](https://sunnah.com/bukhari:3584) |
 | 2 | Azazeel | 8–9 | [A Boast About Fire](https://ai4betterair.github.io/nur-quiz/story.html?id=excellent_002) | Qur’an account | [18:50](https://quran.com/18/50) · [7:12](https://quran.com/7/12) |

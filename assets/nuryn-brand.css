@@ -1,0 +1,40 @@
+/* Preserve the natural proportions of the NURYN wordmark at every size. */
+.nur-brand, .brand, .nuryn-footer-logo {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+img.nuryn-logo, .nuryn-footer-logo img {
+  display: block;
+  width: clamp(146px, 16vw, 178px);
+  height: auto;
+  max-width: 100%;
+}
+.nuryn-footer-logo img, .footer-inner img.nuryn-logo { width: 120px; }
+.nur-footer > div { align-items: center; }
+.nur-footer a.nuryn-footer-logo { margin-left: 0; }
+.nur-footer .nuryn-footer-logo + span { margin-right: auto; }
+.nuryn-credits-header {
+  max-width: 1330px;
+  margin: auto;
+  padding: 12px 24px;
+  background: #fff;
+}
+.nuryn-credits-header a { display: inline-block; }
+@media (max-width: 700px) {
+  img.nuryn-logo { width: 144px; }
+  .nuryn-footer-logo img, .footer-inner img.nuryn-logo { width: 108px; }
+  .nuryn-credits-header { padding: 10px 16px; }
+}
+/* Fit the four navigation links below the mark on narrow screens. */
+@media (max-width: 430px) {
+  .nur-nav nav > a, .nur-nav .subject-menu summary {
+    padding-inline: 5px;
+    gap: 3px;
+  }
+}
+@media (max-width: 379px) {
+  .nur-nav nav > a > svg, .nur-nav .subject-menu summary > svg { display: none; }
+  .nur-nav nav { gap: 0; }
+}

@@ -148,7 +148,7 @@ if (!story.topicGuide) {
   story.sources.forEach(source => sources.append(sourceLine(source)));
   shell.append(sources);
 }
-document.title = story.title + " | NoorVerse";
+document.title = story.title + " | NURYN";
 root.replaceChildren(shell);
 const target = story.topicGuide && /^#part-\d+$/.test(location.hash) && document.getElementById(location.hash.slice(1));
 h1.tabIndex = -1;

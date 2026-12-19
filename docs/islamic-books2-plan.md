@@ -31,7 +31,7 @@ No PDF matches the bytes of a file in the first archive. That check cannot detec
 
 The initial search covered prompts, answers and explanations in all 3,452 active Islamic Studies questions, followed by inspection of likely matches. Similar words are a reason to read the question, not a count of duplicates.
 
-| Focus | Examples already assessed in NoorVerse | Decision |
+| Focus | Examples already assessed in NURYN | Decision |
 | --- | --- | --- |
 | Surah 93 | [Mid-morning prayer](../quiz/shamail_morning_quiz.json), [guardianship](../quiz/shamail_family_quiz.json), [helping orphans](../quiz/luqman_gem_rain_quiz.json) and [gratitude](../quiz/saadi_more_thanks_quiz.json) | No dedicated sequence on this surah was found. Avoid asking for the prayer time or the name of the guardian. |
 | Night Journey | [Meeting Idrīs](../quiz/prophet_idris_quiz.json), [prayers](../quiz/sirah_ease_quiz.json), [the vessels](../quiz/sirah_more_cups_quiz.json) | Compare episodes across both incoming books before writing questions. |

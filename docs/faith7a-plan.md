@@ -8,7 +8,7 @@ Feizel Chothia, reviewed by Naeema Desai. The uploaded file `My-Faith-Islam-BOOK
 
 ## Reading plan
 
-The 27 readings cover the main themes of all 17 lessons. Each has a fictional case, a discussion prompt and four questions with explanations for Young Scholars aged 11–13. The final two questions in each set ask learners to apply an idea or distinguish sources. There are 108 questions. Each row pairs a NoorVerse reading with its textbook pages, followed by references for the teaching. The textbook provides the school names and terminology. The religious sources are not attributed the fictional details.
+The 27 readings cover the main themes of all 17 lessons. Each has a fictional case, a discussion prompt and four questions with explanations for Young Scholars aged 11–13. The final two questions in each set ask learners to apply an idea or distinguish sources. There are 108 questions. Each row pairs a NURYN reading with its textbook pages, followed by references for the teaching. The textbook provides the school names and terminology. The religious sources are not attributed the fictional details.
 
 ### Teaching choices
 

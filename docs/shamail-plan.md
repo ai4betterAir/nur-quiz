@@ -51,7 +51,7 @@ At [the starting revision](https://github.com/ai4betterAir/nur-quiz/tree/dac935d
 
 ## First release plan
 
-Organise the book into ten sections for NoorVerse. Each new lesson has five questions with answer explanations. The collection has 34 readings with 168 questions, including 32 new lessons and 160 new questions.
+Organise the book into ten sections for NURYN. Each new lesson has five questions with answer explanations. The collection has 34 readings with 168 questions, including 32 new lessons and 160 new questions.
 
 | Section | Source coverage | PDF pages | New | Reused |
 |---|---|---|---:|---:|

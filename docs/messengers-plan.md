@@ -51,7 +51,7 @@ The [first release](#first-release-inventory) covers all 12 sections in 83 readi
 
 At [the Book 8 release](https://github.com/ai4betterAir/nur-quiz/tree/e8221120a245b21f41d519dbdaa7f70e1517bfe9), 47 lessons cited this volume in their quizzes. The six original lessons from Mūsā’s childhood to the believer in Pharaoh’s family contain 60 questions. The earlier archive update added 205 questions in 41 lessons. Preserve all 265 questions, including the five on Luqmān that can also be read in his own collection.
 
-The source is the 190-page A4 edition of Ibn Kathīr’s *Life and Times of the Messengers* from *Al-Bidāyah wa al-Nihāyah*, translated and researched by the Darussalam Research Center. File 458653555 in the supplied archive identifies the edition on PDF page 2. The contents on pages 3–6 guide the sequence below. Section titles are for NoorVerse readers. Page numbers count from the front cover.
+The source is the 190-page A4 edition of Ibn Kathīr’s *Life and Times of the Messengers* from *Al-Bidāyah wa al-Nihāyah*, translated and researched by the Darussalam Research Center. File 458653555 in the supplied archive identifies the edition on PDF page 2. The contents on pages 3–6 guide the sequence below. Section titles are for NURYN readers. Page numbers count from the front cover.
 
 ## First release plan
 

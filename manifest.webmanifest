@@ -1,17 +1,14 @@
 {
-  "name": "NoorVerse — A Universe of Knowledge",
-  "short_name": "NoorVerse",
+  "name": "NURYN",
+  "short_name": "NURYN",
   "description": "Educational quizzes in General Knowledge, Science and Islamic Studies.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f7f5ef",
-  "theme_color": "#075441",
+  "background_color": "#FAF7F0",
+  "theme_color": "#004C40",
   "icons": [
-    {
-      "src": "assets/noorverse-favicon.webp",
-      "sizes": "64x64",
-      "type": "image/webp"
-    }
+    { "src": "assets/nuryn-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/nuryn-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }

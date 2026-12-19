@@ -1,4 +1,4 @@
-/* Nur Quiz: interactive subject-colour quiz screens. */
+/* NURYN: interactive subject-colour quiz screens. */
 .quiz-page{--q:#075441;--qd:#063629;--ql:#148052;--qt:#e9f5ed;--qbg:#faf6ed;--qborder:#dcdcc8;--qart:url('nur-library-hero.webp');--gold:#d7a338;background:var(--qbg);color:#172c36;font-family:Arial,Helvetica,sans-serif}
 .quiz-page[data-theme="general-knowledge"]{--q:#0954a4;--qd:#073466;--ql:#2587d9;--qt:#e7f2ff;--qbg:#edf5fc;--qborder:#d0dfef;--qart:url('gk-hero.webp')}
 .quiz-page[data-theme="science"]{--q:#672095;--qd:#371052;--ql:#944bca;--qt:#f1e7fc;--qbg:#f7f1fc;--qborder:#e0d2ec;--qart:url('science-hero.webp')}

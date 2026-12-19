@@ -51,7 +51,7 @@ The source is the 492-page Darussalam scan of *Atlas of the Islamic Conquests*, 
 
 ## First release plan
 
-Follow the introduction and all six parts of the atlas in ten groups for NoorVerse. Add four readings per group, each with five questions, explanations and passage references. Include the existing geography lesson in the first group. Each question must work on its own in a mixed quiz without the original scan. Use original prose and identify material drawn from notes, captions and tables.
+Follow the introduction and all six parts of the atlas in ten groups for NURYN. Add four readings per group, each with five questions, explanations and passage references. Include the existing geography lesson in the first group. Each question must work on its own in a mixed quiz without the original scan. Use original prose and identify material drawn from notes, captions and tables.
 
 | Section | Source | New readings |
 | --- | --- | --- |

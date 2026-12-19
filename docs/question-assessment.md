@@ -1,4 +1,4 @@
-# NoorVerse question assessment · 14 December 2026
+# NURYN question assessment · 14 December 2026
 
 The [starting revision](https://github.com/ai4betterAir/nur-quiz/tree/b249dc141cac3cd0f36e173b9b60fc984ea61b8c) contained 587 active questions across 68 banks. All 587 prompts were distinct after trimming and ignoring case. The catalogue excludes three older general knowledge files. General Knowledge had 76 questions, Science 54 and Islamic Studies 457. The home page still displayed 333.
 
@@ -99,7 +99,7 @@ Early Days · ‘What Has Been Mentioned About Idrees,’ printed and PDF pages 
 2. What does Qur’an 19:57 say Allah did for Idrīs?
 3. According to the authentic Night Journey report cited by Ibn Kathīr, where did the Prophet Muḥammad meet Idrīs?
 4. Which statement about Idrīs is attributed to Ibn Isḥāq rather than stated in Qur’an 19:56–57?
-5. Why does this NoorVerse unit avoid a long biography of Idrīs?
+5. Why does this NURYN unit avoid a long biography of Idrīs?
 
 ### Prophet Nūḥ: The Call and the Ark
 
@@ -299,7 +299,7 @@ Early Days · Yūsuf narrative, printed and PDF pages 314–319 · [`yusuf_king_
 7. What did the women say when the king questioned them about Yūsuf?
 8. What did the woman who had pursued Yūsuf finally admit?
 9. Why did Yūsuf ask to oversee the land’s storehouses?
-10. How should NoorVerse treat the identity of the speaker in Qur’an 12:52–53?
+10. How should NURYN treat the identity of the speaker in Qur’an 12:52–53?
 
 ### Yūsuf and His Brothers’ Return
 
@@ -377,7 +377,7 @@ Early Days · ‘The Story of the People of YaSeen Who Were the Dwellers of the 
 7. Why did the believing man say he should worship Allah?
 8. What did the honoured believer wish his people knew?
 9. How was the rejecting town ended?
-10. Why does NoorVerse not identify the town as Antioch?
+10. Why does NURYN not identify the town as Antioch?
 
 ### Prophet Yūnus: The Call in the Darkness
 

@@ -69,7 +69,7 @@ The PDF page count starts at the cover. The accompanying sources below are disti
 
 ## First release plan
 
-The nine sections are NoorVerse groupings for this edition. Page references count from the cover. The same page sometimes contains the end of one entry and the start of another.
+The nine sections are NURYN groupings for this edition. Page references count from the cover. The same page sometimes contains the end of one entry and the start of another.
 
 | Reading section | PDF pages | Numbered entries | New lessons | Earlier lessons |
 |---|---|---|---:|---:|
