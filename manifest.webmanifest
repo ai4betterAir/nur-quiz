@@ -9,9 +9,19 @@
   "theme_color": "#075441",
   "icons": [
     {
-      "src": "assets/noorverse-favicon.webp",
-      "sizes": "64x64",
-      "type": "image/webp"
+      "src": "assets/nuryn-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/nuryn-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/NURYN-App-Icon.png",
+      "sizes": "2048x2048",
+      "type": "image/png"
     }
   ]
 }
