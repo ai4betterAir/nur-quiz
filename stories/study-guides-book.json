@@ -12,11 +12,41 @@
     ]
   },
   {
-    "title": "Seerah",
+    "title": "Stories of the Prophets",
+    "lessons": [
+      "guide_prophets",
+      "guide_idris_ibrahim",
+      "guide_ishaq_yaqub_yusuf",
+      "guide_musa",
+      "guide_ilyas_kifl_yusha_samuel_dawud_sulaiman"
+    ]
+  },
+  {
+    "title": "Seerah of Muhammad ﷺ",
     "lessons": [
       "guide_last_prophet_muhammad",
       "guide_seerah",
       "guide_prophet_battles"
+    ]
+  },
+  {
+    "title": "Sahaba & Khulafa-e-Rashideen",
+    "lessons": [
+      "guide_companions",
+      "guide_ummahat_al_muminin"
+    ]
+  },
+  {
+    "title": "Islamic History",
+    "lessons": [
+      "guide_early_days_prophets",
+      "guide_islamic_history"
+    ]
+  },
+  {
+    "title": "Aqeedah (Belief)",
+    "lessons": [
+      "guide_iblis_rebellion"
     ]
   },
   {
@@ -26,33 +56,13 @@
     ]
   },
   {
-    "title": "Islamic History",
-    "lessons": [
-      "guide_companions",
-      "guide_ummahat_al_muminin",
-      "guide_islamic_history"
-    ]
-  },
-  {
-    "title": "Prophets in Islam",
-    "lessons": [
-      "guide_prophets",
-      "guide_iblis_rebellion",
-      "guide_early_days_prophets",
-      "guide_idris_ibrahim",
-      "guide_ishaq_yaqub_yusuf",
-      "guide_musa",
-      "guide_ilyas_kifl_yusha_samuel_dawud_sulaiman"
-    ]
-  },
-  {
-    "title": "Worship (Ibadah)",
+    "title": "Ibadah (Worship)",
     "lessons": [
       "guide_islam_worship"
     ]
   },
   {
-    "title": "Islamic Manners and Character",
+    "title": "Manners & Character",
     "lessons": [
       "guide_islam_manners"
     ]

@@ -1,3 +1,4 @@
+import { renderLibrary, guideChapters, guideLevels } from "./islamic-library.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
@@ -272,7 +273,7 @@ const collections = [
   },
   {
     id: "study-guides", title: "Islamic Studies topic guides", page: "study-guides.html",
-    first: "guide_islam_quran", parts: 8, topicGuides: true
+    first: "guide_islam_quran", parts: guideChapters.length, topicGuides: true
   }
 ];
 const byId = new Map(stories.map(s => [s.id, s]));
@@ -282,7 +283,8 @@ const bookStats = new Map();
 const defaultBooks = new Map();
 const readingBooks = collections.map(({ id, title, page, source, first, parts, bookends, newPrefix, topicGuides, sharedFrom }) => {
   const file = "stories/" + id + "-book.json";
-  const chapters = readJSON(file);
+  const chapters = topicGuides ? guideChapters : readJSON(file);
+  if (topicGuides) update(file, JSON.stringify(chapters, null, 2) + "\n");
   const order = chapters.flatMap(chapter => chapter.lessons);
   // A combined book may end with an existing collection in its original order.
   // Validate that section separately so that its banks never have to be copied.
@@ -326,7 +328,8 @@ const readingBooks = collections.map(({ id, title, page, source, first, parts, b
       const badge = newPrefix && key.startsWith(newPrefix) ? '<span class="book-new">New</span>' : '';
       return '          <li id="' + s.id + '"' +
         (badge ? ' data-questions="' + s.questionCount + '"' : '') + '><a href="' + storyLink(key) + '">' +
-        '<span>' + badge + escapeText(s.title) + '</span><small>' + s.questionCount + ' questions →</small></a></li>';
+        '<span>' + badge + escapeText(s.title) + '</span><small>' +
+        (topicGuides ? guideLevels.get(key) + ' · ' : '') + s.questionCount + ' questions →</small></a></li>';
     });
     return '        <section class="book-chapter">\n          <h3><span>' + number + '</span>' +
       escapeText(chapter.title) + '</h3>\n          <ul>\n' + links.join("\n") +
@@ -376,7 +379,7 @@ let page = read("islamic-history.html")
 for (const s of stories) {
   if (!page.includes('href="story.html?id=' + s.id + '"')) throw new Error("Missing story link " + s.id);
 }
-update("islamic-history.html", withBookStats(page));
+update("islamic-history.html", withBookStats(renderLibrary(page, byId)));
 update("index.html", read("index.html").replace(/<strong>\d+<\/strong><span>Quiz Questions/,
   "<strong>" + sum + "</strong><span>Quiz Questions"));
 for (const file of ["islamic-history.html", "quiz.html", "story.html", "progress.html", "science.html"]) {
