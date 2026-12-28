@@ -27,12 +27,88 @@
     ["faith-worship", ["aqeedah", "fiqh", "ibadah"]]
   ]);
 
+  const pathBox = library.querySelector(".prophet-library");
+  const routes = [...pathBox.querySelectorAll(".prophet-path")].map(panel => ({
+    panel,
+    name: searchable(panel.querySelector("summary b").textContent + " " + panel.dataset.aliases),
+    stages: [...panel.querySelectorAll(".path-stage")].map(stage => ({
+      stage, title: searchable(stage.querySelector("h4").textContent),
+      rows: [...stage.querySelectorAll("li")].map(row => {
+        const link = row.querySelector(".path-read");
+        const id = new URL(link.href).searchParams.get("id");
+        for (const action of row.querySelectorAll("a:not(.path-read)")) {
+          action.setAttribute("aria-label", action.textContent + " · " + link.querySelector("b").textContent);
+        }
+        return { row, id, title: searchable(link.querySelector("b").textContent + " " + id) };
+      })
+    }))
+  }));
+
+  for (const { panel, stages } of routes) {
+    const summary = panel.querySelector("summary");
+    if (stages.length >= 3) {
+      const jump = document.createElement("select");
+      jump.className = "path-jump";
+      jump.setAttribute("aria-label", "Jump to an episode in " + summary.querySelector("b").textContent);
+      jump.add(new Option("Jump to an episode…", ""));
+      stages.forEach(({ stage }, i) => jump.add(new Option(stage.querySelector("h4").textContent, i)));
+      jump.addEventListener("change", () => {
+        if (jump.value === "") return;
+        const stage = stages[Number(jump.value)].stage;
+        stage.querySelector(".path-read").focus({ preventScroll: true });
+        stage.scrollIntoView({ block: "start", behavior: "instant" });
+        jump.value = "";
+      });
+      summary.after(jump);
+    }
+    const close = document.createElement("button");
+    close.type = "button";
+    close.className = "path-close";
+    close.textContent = "↑ Close and return to " + summary.querySelector("b").textContent;
+    close.addEventListener("click", () => {
+      panel.open = false;
+      summary.focus({ preventScroll: true });
+      summary.scrollIntoView({ block: "center", behavior: "instant" });
+    });
+    panel.append(close);
+  }
+
+  function filterPaths(term, target) {
+    const matched = new Set();
+    const browsing = !term && !level.value;
+    for (const { panel, name, stages } of routes) {
+      const byName = !term || name.includes(term) || ["prophets lives", "stories of the prophets"].includes(term);
+      let count = 0;
+      for (const { stage, title, rows } of stages) {
+        let visible = 0;
+        for (const item of rows) {
+          item.row.hidden = !!(level.value && item.row.dataset.level !== level.value) ||
+            !(byName || title.includes(term) || item.title.includes(term));
+          if (!item.row.hidden) {
+            matched.add(item.id);
+            visible++;
+          }
+        }
+        stage.hidden = !visible;
+        count += visible;
+      }
+      const jump = panel.querySelector(".path-jump");
+      if (jump) jump.hidden = !browsing;
+      panel.hidden = !count;
+      panel.open = browsing ? panel.contains(target) : count > 0;
+      panel.querySelector("summary small").textContent = count + (count === 1 ? " reading" : " readings");
+    }
+    pathBox.hidden = !matched.size;
+    return matched;
+  }
+
   function browse(moveFocus) {
     const hash = location.hash.slice(1);
     const target = document.getElementById(hash);
     const selected = target?.closest(".study-group");
+    filterPaths("", target);
     const choices = legacy.get(hash);
-    heading.textContent = selected ? "Choose a subgroup" : "Choose a group";
+    heading.textContent = selected?.id === "prophets" ? "Choose a prophet or family" : selected ? "Choose a subgroup" : "Choose a group";
     menu.hidden = Boolean(selected);
     for (const link of menu.children) link.hidden = Boolean(choices && !choices.includes(link.hash.slice(1)));
     back.hidden = !selected && !choices;
@@ -43,6 +119,12 @@
       section.hidden = false;
       section.open = false;
       section.querySelector("summary span").textContent = counts.get(section);
+    }
+    if (moveFocus && target?.closest(".prophet-path")) {
+      const focus = target.querySelector(".path-read, summary");
+      focus?.focus({ preventScroll: true });
+      target.scrollIntoView({ behavior: "instant", block: target.matches(".prophet-path") ? "start" : "center" });
+      return;
     }
     if (moveFocus) {
       const destination = target?.matches(".gk-card") ? target : library;
@@ -58,6 +140,7 @@
     if (!term && !level.value) return browse(false);
     menu.hidden = true;
     back.hidden = reset.hidden = false;
+    const matched = filterPaths(term);
     // Guides are also in the original quiz story lists. Show each result once.
     for (const { card, details, stories } of topics) {
       if (level.value) card.hidden = true;
@@ -66,7 +149,8 @@
       for (const { item } of stories) {
         if (item.hidden) continue;
         const guide = guideLinks.get(item.querySelector("a").href);
-        if (guide && searchable(guide.querySelector("b").textContent).includes(term)) item.hidden = true;
+        const id = new URL(item.querySelector("a").href).searchParams.get("id");
+        if (matched.has(id) || (guide && searchable(guide.querySelector("b").textContent).includes(term))) item.hidden = true;
         else remaining++;
       }
       card.hidden = !remaining;
@@ -88,7 +172,7 @@
         section.open = Boolean(matches);
         section.querySelector("summary span").textContent = matches + (matches === 1 ? " match" : " matches");
       }
-      group.hidden = !group.querySelector(".subgroup:not([hidden]), .gk-card:not([hidden])");
+      group.hidden = !group.querySelector(".subgroup:not([hidden]), .gk-card:not([hidden]), .prophet-library:not([hidden])");
       if (!group.hidden) count++;
     }
     heading.textContent = count === 1 ? "Results in 1 group" : "Results in " + count + " groups";

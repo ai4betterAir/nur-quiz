@@ -379,7 +379,7 @@ let page = read("islamic-history.html")
 for (const s of stories) {
   if (!page.includes('href="story.html?id=' + s.id + '"')) throw new Error("Missing story link " + s.id);
 }
-update("islamic-history.html", withBookStats(renderLibrary(page, byId)));
+update("islamic-history.html", withBookStats(renderLibrary(page, byId, readingBooks)));
 update("index.html", read("index.html").replace(/<strong>\d+<\/strong><span>Quiz Questions/,
   "<strong>" + sum + "</strong><span>Quiz Questions"));
 for (const file of ["islamic-history.html", "quiz.html", "story.html", "progress.html", "science.html"]) {

@@ -1,3 +1,5 @@
+import { prophetLibrary, pathCount } from "./prophet-library.mjs";
+
 // Each collection has one primary home. The quiz catalogue keeps its own topic IDs.
 // Levels describe reading support, not a formal assessment or an age restriction.
 const beginner = "Beginner", intermediate = "Intermediate", advanced = "Advanced";
@@ -124,7 +126,7 @@ const counts = items => {
     .map(([num, name]) => num + " " + name + (num === 1 ? "" : "s")).join(" · ");
 };
 
-export function renderLibrary(html, stories) {
+export function renderLibrary(html, stories, readingBooks) {
   // Preserve each book's artwork, action text and stats, and the original quiz links.
   const books = new Map(Array.from(html.matchAll(/<a class="book-feature" href="([^"]+)">[\s\S]*?<\/a>/g), m => [m[1], m[0]]));
   const quizzes = new Map(Array.from(html.matchAll(/<article id="islam_(\w+)"[\s\S]*?<\/article>/g), m => [m[1], m[0]]));
@@ -151,10 +153,12 @@ export function renderLibrary(html, stories) {
   }
   const tiles = groups.map(g => `    <a class="group-link" href="#${g.id}">
       <img src="assets/${g.image}.webp" alt="">
-      <span><b>${escape(g.title)}</b><span>${escape(g.description)}</span><small>${g.sections.length} subgroups <span aria-hidden="true">→</span></small></span>
+      <span><b>${escape(g.title)}</b><span>${escape(g.description)}</span><small>${g.id === "prophets" ? pathCount : g.sections.length} subgroups <span aria-hidden="true">→</span></small></span>
     </a>`).join("\n");
   const panels = groups.map(g => {
-    const content = g.sections.map(section => `    <details class="subgroup">
+    const paths = g.id === "prophets" ? prophetLibrary(stories, readingBooks, groups) : "";
+    const sections = paths ? [section("Full books and study guides", ...g.sections.flatMap(s => s.items))] : g.sections;
+    const content = sections.map(section => `    <details class="subgroup">
       <summary><b>${escape(section.title)}</b><span>${counts(section.items)}</span></summary>
 ${section.items.map(resource).join("\n")}
     </details>`).join("\n");
@@ -163,7 +167,7 @@ ${section.items.map(resource).join("\n")}
     quizzes.delete(g.quiz);
     return `  <section class="study-group" id="${g.id}" aria-labelledby="${g.id}-title">
     <h2 id="${g.id}-title" tabindex="-1">${escape(g.title)}</h2>
-${content}${quiz ? '\n    <div class="topic-quizzes" role="group" aria-label="Topic quizzes and stories">\n' + quiz + '\n    </div>' : ''}
+${paths}${content}${quiz ? '\n    <div class="topic-quizzes" role="group" aria-label="Topic quizzes and stories">\n' + quiz + '\n    </div>' : ''}
   </section>`;
   }).join("\n");
   if (books.size || quizzes.size) throw Error("Unassigned library books or quizzes");
