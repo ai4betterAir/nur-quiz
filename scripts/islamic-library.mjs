@@ -1,4 +1,4 @@
-import { prophetLibrary, pathCount } from "./prophet-library.mjs";
+import { prophetLibrary, pathCount, seerahLibrary, seerahCount } from "./prophet-library.mjs";
 
 // Each collection has one primary home. The quiz catalogue keeps its own topic IDs.
 // Levels describe reading support, not a formal assessment or an age restriction.
@@ -37,7 +37,7 @@ export const groups = [
   },
   {
     id: "seerah", title: "Our Beloved Prophet Muhammad ﷺ", image: "islamic-seerah", quiz: "seerah",
-    description: "Follow his Seerah from childhood in Makkah to his final years in Madinah.",
+    description: "Follow his life from birth to death, then explore his battles, children and wisdom.",
     sections: [
       section("Family and early life", book("lifekids", beginner), book("moon", beginner)),
       section("Makkah, the Hijrah and Madinah", guide("last_prophet_muhammad", intermediate), guide("seerah", intermediate), book("seerah", advanced)),
@@ -153,10 +153,10 @@ export function renderLibrary(html, stories, readingBooks) {
   }
   const tiles = groups.map(g => `    <a class="group-link" href="#${g.id}">
       <img src="assets/${g.image}.webp" alt="">
-      <span><b>${escape(g.title)}</b><span>${escape(g.description)}</span><small>${g.id === "prophets" ? pathCount : g.sections.length} subgroups <span aria-hidden="true">→</span></small></span>
+      <span><b>${escape(g.title)}</b><span>${escape(g.description)}</span><small>${g.id === "seerah" ? seerahCount + " stories" : (g.id === "prophets" ? pathCount : g.sections.length) + " subgroups"} <span aria-hidden="true">→</span></small></span>
     </a>`).join("\n");
   const panels = groups.map(g => {
-    const paths = g.id === "prophets" ? prophetLibrary(stories, readingBooks, groups) : "";
+    const paths = g.id === "prophets" ? prophetLibrary(stories, readingBooks, groups) : g.id === "seerah" ? seerahLibrary() : "";
     const sections = paths ? [section("Full books and study guides", ...g.sections.flatMap(s => s.items))] : g.sections;
     const content = sections.map(section => `    <details class="subgroup">
       <summary><b>${escape(section.title)}</b><span>${counts(section.items)}</span></summary>

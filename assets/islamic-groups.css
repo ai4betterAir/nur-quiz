@@ -270,3 +270,32 @@
   .life-lesson button:not([role=tab]) { padding-inline: 5px; font-size: 15px; }
   .life-lesson [role=tablist] { padding: 0; }
 }
+
+/* Seerah timeline and topic navigation */
+.seerah-jumps, .seerah-turn { display: flex; flex-wrap: wrap; gap: 8px; }
+.seerah-jumps a, .seerah-turn a {
+  display: flex;
+  justify-content: center;
+  min-height: 44px;
+  padding: 11px 14px;
+  color: #084939;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.4;
+  background: #f0f7f1;
+  border: 1px solid #cbded3;
+  border-radius: 10px;
+}
+.seerah-jumps a { align-items: center; text-align: center; flex: 1 0 auto; }
+.seerah-jumps a:hover, .seerah-turn a:hover { background: #fff4d6; border-color: #c69235; }
+.seerah-block { margin: 25px 0; scroll-margin-top: 20px; }
+.seerah-block > h3 { font: bold clamp(21px,2.1vw,27px)/1.2 Georgia,serif; color: #064c3b; }
+.seerah-block > p { margin: 6px 0 14px; color: #415b50; font-size: 15px; line-height: 1.55; }
+.seerah-turn { margin: 0 14px 14px; }
+.seerah-turn a { flex: 1 1 0; flex-direction: column; }
+.seerah-turn small { color: #805b14; font-size: 13px; }
+@media (max-width: 660px) {
+  .seerah-jumps { display: grid; grid-template-columns: 1fr 1fr; }
+  .seerah-jumps a, .seerah-turn a { font-size: 14px; padding: 9px; min-width: 0; }
+  .seerah-block .prophet-path summary small { white-space: normal; }
+}

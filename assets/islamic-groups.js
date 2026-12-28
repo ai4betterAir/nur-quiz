@@ -27,13 +27,16 @@
     ["faith-worship", ["aqeedah", "fiqh", "ibadah"]]
   ]);
 
-  const pathBox = library.querySelector(".prophet-library");
+  const pathBoxes = [...library.querySelectorAll(".prophet-library")];
+  const seerahBlocks = [...library.querySelectorAll(".seerah-block")];
   function findTarget(hash) {
     // Old links to individual episodes now lead to the corresponding full story.
     return document.getElementById(hash) || document.getElementById(hash.replace(/-\d+$/, ""));
   }
-  const routes = [...pathBox.querySelectorAll(".prophet-path")].map(panel => ({
+  const routes = [...library.querySelectorAll(".prophet-path")].map(panel => ({
     panel,
+    category: panel.closest(".seerah-block") ? searchable("Seerah Sirah Our Beloved Prophet Muhammad " +
+      panel.closest(".seerah-block").dataset.keywords + " " + panel.closest(".seerah-block").querySelector("h3").textContent) : "prophets lives stories of the prophets",
     storyTerms: searchable(panel.querySelector(".life-prose")?.textContent || ""),
     name: searchable(panel.querySelector("summary b").textContent + " " + panel.dataset.aliases),
     stages: [...panel.querySelectorAll(".path-stage")].map(stage => ({
@@ -81,8 +84,8 @@
   function filterPaths(term, target) {
     const matched = new Set();
     const browsing = !term && !level.value;
-    for (const { panel, name, stages, storyTerms } of routes) {
-      const byName = !term || name.includes(term) || ["prophets lives", "stories of the prophets"].includes(term);
+    for (const { panel, name, stages, storyTerms, category } of routes) {
+      const byName = !term || name.includes(term) || category.includes(term);
       if (storyTerms) {
         panel.hidden = Boolean(level.value && level.value !== "Intermediate") ||
           !(byName || storyTerms.includes(term));
@@ -110,7 +113,12 @@
       panel.open = browsing ? panel.contains(target) : count > 0;
       panel.querySelector("summary small").textContent = count + (count === 1 ? " reading" : " readings");
     }
-    pathBox.hidden = !matched.size;
+    for (const block of seerahBlocks) block.hidden = !block.querySelector(".prophet-path:not([hidden])");
+    for (const box of pathBoxes) {
+      box.hidden = !box.querySelector(".prophet-path:not([hidden])");
+      const jumps = box.querySelector(".seerah-jumps");
+      if (jumps) jumps.hidden = !browsing;
+    }
     return matched;
   }
 
@@ -120,7 +128,7 @@
     const selected = target?.closest(".study-group");
     filterPaths("", target);
     const choices = legacy.get(hash);
-    heading.textContent = selected?.id === "prophets" ? "Choose a prophet or family" : selected ? "Choose a subgroup" : "Choose a group";
+    heading.textContent = selected?.id === "prophets" ? "Choose a prophet or family" : selected?.id === "seerah" ? "Choose a story" : selected ? "Choose a subgroup" : "Choose a group";
     menu.hidden = Boolean(selected);
     for (const link of menu.children) link.hidden = Boolean(choices && !choices.includes(link.hash.slice(1)));
     back.hidden = !selected && !choices;
@@ -131,6 +139,13 @@
       section.hidden = false;
       section.open = false;
       section.querySelector("summary span").textContent = counts.get(section);
+    }
+    if (moveFocus && target?.matches(".seerah-block")) {
+      const title = target.querySelector("h3");
+      title.tabIndex = -1;
+      title.focus({ preventScroll: true });
+      target.scrollIntoView({ behavior: "instant" });
+      return;
     }
     if (moveFocus && target?.closest(".prophet-path")) {
       const focus = target.querySelector(".path-read, summary");
@@ -208,6 +223,10 @@
   level.addEventListener("change", refresh);
   reset.addEventListener("click", () => { clear(); input.focus(); });
   window.addEventListener("hashchange", navigate);
+  library.addEventListener("click", event => {
+    const link = event.target.closest(".seerah-library a[href^='#']");
+    if (link && location.hash === link.hash) navigate();
+  });
   back.addEventListener("click", () => {
     if (location.hash === back.hash) navigate();
   });

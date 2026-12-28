@@ -7,6 +7,7 @@
 
   function initialise(lesson) {
     const panel = lesson.closest(".prophet-path");
+    const topicId = panel.closest("#seerah") ? "islam_seerah" : "islam_prophets";
     const storyTitle = panel.querySelector("summary b").textContent;
     const prefix = lesson.dataset.life + "-";
     const get = id => document.getElementById(prefix + id);
@@ -270,7 +271,7 @@
       try {
         const key = "nur-quiz-progress-v1";
         const logs = JSON.parse(localStorage.getItem(key) || "[]");
-        logs.unshift({subject: subject.name, topic: storyTitle, topicId: "islam_prophets",
+        logs.unshift({subject: subject.name, topic: storyTitle, topicId,
           mode: "test", score, total: quiz.length, unanswered: 0, date: new Date().toISOString()});
         localStorage.setItem(key, JSON.stringify(logs.slice(0, 200)));
       } catch { note.textContent = "Your browser could not save this result."; }

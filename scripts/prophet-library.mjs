@@ -1,5 +1,6 @@
 import * as adam from "./adam-and-eve.mjs";
 import { accounts } from "./prophet-accounts.mjs";
+import { seerah } from "./seerah-accounts.mjs";
 import fs from "node:fs";
 import vm from "node:vm";
 
@@ -9,9 +10,22 @@ const { paths, context } = vm.runInNewContext(read("assets/prophet-paths.js") +
 export const pathCount = paths.filter(path => path.id !== "shared").length;
 const escape = s => s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 
-function lesson(path) {
+const sourcesByName = {
+  stone: ["https://al-islam.org/ar/node/12977", "Early years · the Black Stone"],
+  sisters: ["https://d1.islamhouse.com/data/en/ih_books/single/en-the-ten-given-glad-tidings-of-paradise-02-p.pdf#page=279", "Uthman and the Prophet’s daughters (PDF)"],
+  timeline: ["https://www.pbs.org/muhammad/timeline_html.shtml", "PBS · Life of Muhammad"],
+  family: ["https://islamqa.info/en/answers/23294", "The Prophet’s children · family references"],
+  moon: ["moon.html", "When the Moon Split"],
+  seerah: ["seerah.html", "Seerah readings"],
+  hearts: ["hearts.html", "The later years"],
+  isra: ["isra.html", "The Night Journey"],
+  battles: ["story.html?id=guide_prophet_battles", "Battles and expeditions · source guide"],
+  exemplar: ["exemplar.html", "The Prophet’s example"],
+  shamail: ["shamail.html", "Character and daily life"]
+};
+
+function lesson(path, account = path.id === "adam" ? adam : accounts[path.id]) {
   const id = path.id, title = escape(path.title);
-  const account = id === "adam" ? adam : accounts[id];
   if (!account) throw Error("Missing account for " + id);
   const { quiz } = account;
   if (quiz.length !== 10 || new Set(quiz.map(q => q[0])).size !== 10 ||
@@ -22,12 +36,16 @@ function lesson(path) {
   const sources = account.sources || [
     account.note && `<p>${escape(account.note)}</p>`,
     "<p>" + account.references.map(ref => {
+      if (Object.hasOwn(sourcesByName, ref)) {
+        const [url, label] = sourcesByName[ref];
+        return `<a href="${url}">${escape(label)}</a>`;
+      }
       if (/^\d+\/\d+(-\d+)?$/.test(ref)) {
         return `<a href="https://quran.com/${ref}">Qur’an ${ref.replace("/", ":").replace("-", "–")}</a>`;
       }
-      if (!/^(muslim|bukhari):\d+[a-z]?$/.test(ref)) throw Error("Check reference " + ref);
+      if (!/^(muslim|bukhari|abudawud):\d+[a-z]?$/.test(ref)) throw Error("Check reference " + ref);
       const [book, number] = ref.split(":");
-      return `<a href="https://sunnah.com/${ref}">Sahih ${book === "muslim" ? "Muslim" : "al-Bukhari"} ${number}</a>`;
+      return `<a href="https://sunnah.com/${ref}">${book === "abudawud" ? "Sunan Abi Dawud" : book === "muslim" ? "Sahih Muslim" : "Sahih al-Bukhari"} ${number}</a>`;
     }).join(" · ") + "</p>"
   ].filter(Boolean).join("\n      ");
   return `<div class="life-lesson" data-life="${id}" data-test="${escape(JSON.stringify(quiz))}">
@@ -142,5 +160,35 @@ ${sections.join("\n")}
   return `<div class="prophet-library">
 <p class="path-intro">Follow the stories from Adam to Isa. Choose a prophet or family to read, listen or test yourself. The order is approximate where dates are uncertain. Shared lessons and the original books are below the stories.</p>
 ${rendered.join("\n")}
+</div>`;
+}
+
+export const seerahCount = seerah.reduce((n, group) => n + group.stories.length, 0);
+
+export function seerahLibrary() {
+  const all = seerah.flatMap(group => group.stories);
+  const jumps = seerah.map(group =>
+    `<a href="#${group.id}">${escape(group.title)}</a>`).join("\n");
+  const sections = seerah.map(group => {
+    const stories = group.stories.map(story => {
+      const i = all.indexOf(story);
+      const links = [[i-1, "← Previous"], [i+1, "Next →"]].map(([j, label]) =>
+        all[j] ? `<a href="#${all[j].id}"><small>${label}</small>${escape(all[j].title)}</a>` : "").join("");
+      return `<details class="prophet-path" id="${story.id}" data-aliases="${escape(story.aliases || "")}">
+<summary><span class="path-number">${String(i + 1).padStart(2,"0")}</span><b>${escape(story.title)}</b><small>${escape(story.period)}</small></summary>
+${lesson(story, story)}
+<nav class="seerah-turn" aria-label="Stories before and after ${escape(story.title)}">${links}</nav>
+</details>`;
+    });
+    return `<section class="seerah-block" id="${group.id}" data-keywords="${escape(group.aliases)}">
+<h3>${escape(group.title)}</h3>
+<p>${escape(group.description)}</p>
+${stories.join("\n")}
+</section>`;
+  });
+  return `<div class="prophet-library seerah-library">
+<nav class="seerah-jumps" aria-label="Browse the Seerah">${jumps}</nav>
+${sections.join("\n")}
+
 </div>`;
 }
