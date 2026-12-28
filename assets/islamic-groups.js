@@ -28,10 +28,13 @@
   ]);
 
   const pathBox = library.querySelector(".prophet-library");
-  const adam = pathBox.querySelector("#path-adam");
-  const storyTerms = searchable(adam.querySelector(".adam-prose").textContent);
+  function findTarget(hash) {
+    // Old links to individual episodes now lead to the corresponding full story.
+    return document.getElementById(hash) || document.getElementById(hash.replace(/-\d+$/, ""));
+  }
   const routes = [...pathBox.querySelectorAll(".prophet-path")].map(panel => ({
     panel,
+    storyTerms: searchable(panel.querySelector(".life-prose")?.textContent || ""),
     name: searchable(panel.querySelector("summary b").textContent + " " + panel.dataset.aliases),
     stages: [...panel.querySelectorAll(".path-stage")].map(stage => ({
       stage, title: searchable(stage.querySelector("h4").textContent),
@@ -66,7 +69,7 @@
     const close = document.createElement("button");
     close.type = "button";
     close.className = "path-close";
-    close.textContent = "↑ Close and return to " + summary.querySelector("b").textContent;
+    close.textContent = "↑ Close " + summary.querySelector("b").textContent;
     close.addEventListener("click", () => {
       panel.open = false;
       summary.focus({ preventScroll: true });
@@ -78,13 +81,13 @@
   function filterPaths(term, target) {
     const matched = new Set();
     const browsing = !term && !level.value;
-    for (const { panel, name, stages } of routes) {
+    for (const { panel, name, stages, storyTerms } of routes) {
       const byName = !term || name.includes(term) || ["prophets lives", "stories of the prophets"].includes(term);
-      if (panel === adam) {
+      if (storyTerms) {
         panel.hidden = Boolean(level.value && level.value !== "Intermediate") ||
           !(byName || storyTerms.includes(term));
-        panel.open = !panel.hidden && (browsing ? panel.contains(target) : Boolean(term));
-        if (!panel.hidden) matched.add("adam-and-eve");
+        panel.open = !panel.hidden && (browsing ? panel.contains(target) : Boolean(term && (" " + name + " ").includes(" " + term + " ")));
+        if (!panel.hidden) matched.add(panel.id);
         continue;
       }
       let count = 0;
@@ -113,7 +116,7 @@
 
   function browse(moveFocus) {
     const hash = location.hash.slice(1);
-    const target = /^path-adam-\d+$/.test(hash) ? adam : document.getElementById(hash);
+    const target = findTarget(hash);
     const selected = target?.closest(".study-group");
     filterPaths("", target);
     const choices = legacy.get(hash);
@@ -209,6 +212,6 @@
     if (location.hash === back.hash) navigate();
   });
   if (input.value || level.value) refresh();
-  else browse(Boolean(/^path-adam-\d+$/.test(location.hash.slice(1)) || document.getElementById(location.hash.slice(1))?.closest(".study-group") ||
+  else browse(Boolean(findTarget(location.hash.slice(1))?.closest(".study-group") ||
     legacy.has(location.hash.slice(1))));
 })();

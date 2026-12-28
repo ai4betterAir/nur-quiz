@@ -129,7 +129,7 @@ function prophetContext(params, storyId) {
   const index = items.indexOf(key);
   if (index === -1) return null;
   const pathParam = "&path=" + path.id;
-  const overview = "islamic-history.html#path-" + path.id + (path.id === "adam" ? "" : "-" + (index + 1));
+  const overview = "islamic-history.html#path-" + path.id + (path.id !== "shared" ? "" : "-" + (index + 1));
   const url = entry => {
     const [id, section] = entry.split(":");
     return "story.html?id=" + id + pathParam + (section ? "&part=" + section + "#part-" + section : "");
