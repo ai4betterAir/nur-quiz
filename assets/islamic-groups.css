@@ -209,3 +209,64 @@
 .path-jump[hidden] { display: none; }
 .path-close { font-weight: 700; }
 .path-stage, .prophet-path { scroll-margin-top: 16px; }
+
+/* Adam and Eve */
+.adam-lesson { color: #173e35; line-height: 1.55; font-size: 16px; }
+.adam-lesson [role=tablist] {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.3fr;
+  padding: 0 8px;
+  background: #f0f6f2;
+  border-bottom: 1px solid #cfdfd3;
+}
+.adam-lesson button, .adam-lesson select {
+  border: 1px solid #a4bbb0;
+  border-radius: 10px;
+  color: #064c3b;
+  font: inherit;
+  font-weight: 700;
+  min-height: 46px;
+  background: white;
+  cursor: pointer;
+  padding: 9px 16px;
+  max-width: 100%;
+}
+.adam-lesson [role=tab] {
+  font-size: clamp(13px, 2.2vw, 17px);
+  border: 0;
+  border-bottom: 4px solid transparent;
+  border-radius: 0;
+  padding: 13px 1px 9px;
+  background: transparent;
+}
+.adam-lesson [role=tab][aria-selected=true] { border-color: #c28d22; background: #fff; color: #063e2f; }
+.adam-lesson [role=tabpanel] { max-width: 760px; margin: auto; padding: clamp(14px,3vw,32px); }
+.adam-lesson .adam-primary { color: white; background: #07634c; border-color: #07634c; }
+.adam-lesson button:disabled { opacity: .5; cursor: default; }
+.adam-lesson :focus-visible { outline: 3px solid #ad7405; outline-offset: 2px; }
+.adam-prose p, #adam-spoken { font: 400 clamp(18px,2vw,21px)/1.72 Georgia,serif; color: #21382e; margin: 0 0 1.1em; }
+.adam-prose p:first-child::first-letter { float: left; font: bold 3em/.92 Georgia,serif; padding: .07em .09em 0 0; color: #09654a; }
+.adam-lesson summary { font-weight: bold; cursor: pointer; padding: 12px 0; }
+.adam-lesson summary::after { display: none; }
+.adam-lesson summary::-webkit-details-marker { display: inline; }
+.adam-sources, .adam-review { border-top: 1px solid #d6e1d9; margin: 18px 0; }
+.adam-sources a { color: #07573f; text-decoration: underline; }
+.adam-lesson h3 { font: bold 23px/1.25 Georgia,serif; color: #064c3b; margin: 0 0 14px; }
+.adam-audio { padding: clamp(13px,2vw,24px); background: #f2f7f3; border-radius: 14px; margin-bottom: 24px; }
+.adam-audio label, .adam-lesson small { display: block; font-size: 14px; margin-top: 12px; }
+.adam-lesson input { accent-color: #07634c; }
+.adam-audio input { width: 100%; height: 32px; display: block; cursor: pointer; }
+.adam-actions, .adam-options { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.adam-options { grid-template-columns: minmax(0,1fr) 6em; }
+.adam-options select { width: 100%; display: block; margin-top: 4px; font-weight: normal; font-size: 16px; padding: 6px; }
+#adam-questions fieldset { min-width: 0; margin: 0 0 14px; padding: 0; border: 0; }
+#adam-questions legend { font-weight: bold; font-size: 19px; padding: 0; margin-bottom: 6px; }
+#adam-questions label { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid #bfcec5; border-radius: 10px; margin-top: 10px; cursor: pointer; }
+#adam-questions label:has(:checked) { border-color: #07634c; background: #e8f7ed; }
+#adam-questions input { width: 18px; height: 18px; flex-shrink: 0; }
+#adam-questions .adam-primary { margin-bottom: 0; }
+#adam-questions .adam-review strong { display: block; color: #06684f; }
+@media (max-width: 460px) {
+  .adam-lesson button:not([role=tab]) { padding-inline: 5px; font-size: 15px; }
+  .adam-lesson [role=tablist] { padding: 0; }
+}

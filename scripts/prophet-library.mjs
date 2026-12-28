@@ -1,3 +1,4 @@
+import { adamStory } from "./adam-and-eve.mjs";
 import fs from "node:fs";
 import vm from "node:vm";
 
@@ -60,6 +61,13 @@ export function prophetLibrary(stories, books, groups) {
       return `<section class="path-stage"><h4>${escape(heading)}</h4><ol start="${index - entries.length + 1}">${rows.join("\n")}</ol></section>`;
     });
     const number = path.id === "shared" ? "＋" : String(position + 1).padStart(2, "0");
+    // Keep original readings and quizzes indexed for existing book and story links.
+    if (path.id === "adam") {
+      return `<details class="prophet-path" id="path-adam" data-aliases="${escape(path.aliases)}">
+<summary><span class="path-number">${number}</span><b>${escape(path.title)}</b><small>Full story</small></summary>
+${adamStory}
+</details>`;
+    }
     return `<details class="prophet-path" id="path-${path.id}" data-aliases="${escape(path.aliases)}">
 <summary><span class="path-number">${number}</span><b>${escape(path.title)}</b><small>${index} readings</small></summary>
 ${sections.join("\n")}
@@ -69,7 +77,7 @@ ${sections.join("\n")}
     if (story.topicId === "islam_prophets" && !unique.has(id)) throw Error("Assign a prophet reading for " + id);
   }
   return `<div class="prophet-library">
-<p class="path-intro">Follow the stories from Adam to Isa. Select a title to read, or choose Practice or Test for that reading. The order is approximate where dates are uncertain. Some readings appear with more than one prophet.</p>
+<p class="path-intro">Follow the stories from Adam to Isa. Open Adam and Eve to read, listen or test yourself. For other prophets, choose a reading, Practice or Test. The order is approximate where dates are uncertain. Some readings appear with more than one prophet.</p>
 ${rendered.join("\n")}
 </div>`;
 }

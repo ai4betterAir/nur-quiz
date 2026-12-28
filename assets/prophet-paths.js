@@ -1,7 +1,7 @@
 "use strict";
 // Ordered by episode. A suffix selects one reading and its own questions in a shared guide.
 const PROPHET_PATHS = [
-  { id: "adam", title: "Adam and Sheth", aliases: "Sheeth Seth Shith Hawa Hawwa Qabil Habil",
+  { id: "adam", title: "Adam and Eve", aliases: "Sheth Sheeth Seth Shith Hawa Hawwa Qabil Habil",
     stages: [
       ["Creation and the names Adam learnt", ["creation_of_adam", "firstquran_names", "faith1_names", "saadi_adam", "early_greeting", "guide_early_days_prophets:6", "firstquran_pride", "guide_iblis_rebellion:1", "guide_iblis_rebellion:2"]],
       ["The Garden and the return to Allah", ["ilove2_garden", "saadi_more_turn", "firstquran_return", "junior_pair", "excellent_050", "guide_early_days_prophets:7"]],
@@ -129,7 +129,7 @@ function prophetContext(params, storyId) {
   const index = items.indexOf(key);
   if (index === -1) return null;
   const pathParam = "&path=" + path.id;
-  const overview = "islamic-history.html#path-" + path.id + "-" + (index + 1);
+  const overview = "islamic-history.html#path-" + path.id + (path.id === "adam" ? "" : "-" + (index + 1));
   const url = entry => {
     const [id, section] = entry.split(":");
     return "story.html?id=" + id + pathParam + (section ? "&part=" + section + "#part-" + section : "");

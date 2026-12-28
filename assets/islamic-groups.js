@@ -28,6 +28,8 @@
   ]);
 
   const pathBox = library.querySelector(".prophet-library");
+  const adam = pathBox.querySelector("#path-adam");
+  const storyTerms = searchable(adam.querySelector(".adam-prose").textContent);
   const routes = [...pathBox.querySelectorAll(".prophet-path")].map(panel => ({
     panel,
     name: searchable(panel.querySelector("summary b").textContent + " " + panel.dataset.aliases),
@@ -78,6 +80,13 @@
     const browsing = !term && !level.value;
     for (const { panel, name, stages } of routes) {
       const byName = !term || name.includes(term) || ["prophets lives", "stories of the prophets"].includes(term);
+      if (panel === adam) {
+        panel.hidden = Boolean(level.value && level.value !== "Intermediate") ||
+          !(byName || storyTerms.includes(term));
+        panel.open = !panel.hidden && (browsing ? panel.contains(target) : Boolean(term));
+        if (!panel.hidden) matched.add("adam-and-eve");
+        continue;
+      }
       let count = 0;
       for (const { stage, title, rows } of stages) {
         let visible = 0;
@@ -104,7 +113,7 @@
 
   function browse(moveFocus) {
     const hash = location.hash.slice(1);
-    const target = document.getElementById(hash);
+    const target = /^path-adam-\d+$/.test(hash) ? adam : document.getElementById(hash);
     const selected = target?.closest(".study-group");
     filterPaths("", target);
     const choices = legacy.get(hash);
@@ -200,6 +209,6 @@
     if (location.hash === back.hash) navigate();
   });
   if (input.value || level.value) refresh();
-  else browse(Boolean(document.getElementById(location.hash.slice(1))?.closest(".study-group") ||
+  else browse(Boolean(/^path-adam-\d+$/.test(location.hash.slice(1)) || document.getElementById(location.hash.slice(1))?.closest(".study-group") ||
     legacy.has(location.hash.slice(1))));
 })();
