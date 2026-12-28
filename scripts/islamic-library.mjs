@@ -24,8 +24,8 @@ export const groups = [
     ]
   },
   {
-    id: "prophets", title: "Stories of the Prophets", image: "islamic-prophets", quiz: "prophets",
-    description: "Follow the lives of the prophets and their communities.",
+    id: "prophets", title: "Prophets’ Lives", image: "islamic-prophets", quiz: "prophets",
+    description: "Explore the lives of the prophets before Muhammad ﷺ, from Adam to Isa.",
     sections: [
       section("Prophets and messengers", book("prophets", intermediate), book("messengers", advanced), guide("prophets", intermediate)),
       section("Idris, Ibrahim and the family of Yusuf", guide("idris_ibrahim", advanced), guide("ishaq_yaqub_yusuf", intermediate)),
@@ -34,8 +34,8 @@ export const groups = [
     ]
   },
   {
-    id: "seerah", title: "Seerah of Muhammad ﷺ", image: "islamic-seerah", quiz: "seerah",
-    description: "Explore the Prophet’s life, journeys and character.",
+    id: "seerah", title: "Our Beloved Prophet Muhammad ﷺ", image: "islamic-seerah", quiz: "seerah",
+    description: "Follow his Seerah from childhood in Makkah to his final years in Madinah.",
     sections: [
       section("Family and early life", book("lifekids", beginner), book("moon", beginner)),
       section("Makkah, the Hijrah and Madinah", guide("last_prophet_muhammad", intermediate), guide("seerah", intermediate), book("seerah", advanced)),

@@ -16,6 +16,11 @@
   const titles = new Map(entries.map(link => [link, searchable(link.querySelector("b").textContent)]));
   const counts = new Map(sections.map(section => [section, section.querySelector("summary span").textContent]));
   const guideLinks = new Map(entries.filter(link => link.matches(".study-link")).map(link => [link.href, link]));
+  // Keep earlier group names searchable alongside the new titles.
+  const aliases = new Map([
+    ["prophets", "Stories of the Prophets"],
+    ["seerah", "Seerah of Muhammad ﷺ"]
+  ]);
   const legacy = new Map([
     ["quran-hadith", ["quran", "hadith"]],
     ["prophets-seerah", ["prophets", "seerah"]],
@@ -69,7 +74,8 @@
     }
     let count = 0;
     for (const group of groups) {
-      const wholeGroup = searchable(group.querySelector("h2").textContent).includes(term);
+      const wholeGroup = searchable(group.querySelector("h2").textContent).includes(term) ||
+        searchable(aliases.get(group.id) || "").includes(term);
       for (const section of group.querySelectorAll(".subgroup")) {
         const wholeSection = wholeGroup || searchable(section.querySelector("summary b").textContent).includes(term);
         let matches = 0;
