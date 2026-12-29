@@ -5,9 +5,100 @@
   let worker, context, sequence = 0, activeStop, receive, workerError;
   for (const lesson of document.querySelectorAll("[data-life]")) initialise(lesson);
 
+  // Keep large courses off the initial download. Reuse the same in-flight request
+  // for search, deep links and subsequent stories in the group.
+  const collections = new Map();
+  function load(url) {
+    if (!collections.has(url)) {
+      const request = fetch(url).then(response => {
+        if (!response.ok) throw Error("Could not open collection");
+        return response.json();
+      }).catch(error => {
+        collections.delete(url);
+        throw error;
+      });
+      collections.set(url, request);
+    }
+    return collections.get(url);
+  }
+
+  for (const group of document.querySelectorAll("[data-collection]")) {
+    const url = group.dataset.collection;
+    const entries = [...group.querySelectorAll("[data-story]")];
+    for (const section of group.querySelectorAll(".topic-section, details.topic-chapter")) {
+      section.addEventListener("toggle", () => {
+        if (section.open) load(url).catch(() => {}); // A story can retry.
+        else for (const panel of section.querySelectorAll("[data-story][open]")) panel.open = false;
+      });
+    }
+    entries.forEach((panel, index) => {
+      const slot = panel.querySelector(".topic-content");
+      const original = slot.querySelector("a");
+      async function openStory() {
+        if (!panel.open || slot.dataset.state) return;
+        slot.dataset.state = "loading";
+        const message = document.createElement("p");
+        message.setAttribute("role", "status");
+        message.textContent = "Opening story…";
+        slot.replaceChildren(message, original);
+        try {
+          const records = await load(url);
+          const { paragraphs, quiz, note } = records[panel.dataset.story];
+          const lesson = document.getElementById("topic-template").content.firstElementChild.cloneNode(true);
+          for (const node of lesson.querySelectorAll("[id], [aria-controls], [aria-labelledby]")) {
+            for (const attr of ["id", "aria-controls", "aria-labelledby"]) {
+              if (node.hasAttribute(attr)) node.setAttribute(attr, node.getAttribute(attr).replace("topic-slot", panel.id));
+            }
+          }
+          const title = panel.querySelector("summary b").textContent;
+          lesson.dataset.life = panel.id;
+          lesson.dataset.test = JSON.stringify(quiz);
+          lesson.querySelector("[role=tablist]").setAttribute("aria-label", title);
+          lesson.querySelector(".life-audio h3").textContent = "Listen to " + title;
+          const article = lesson.querySelector("article");
+          article.setAttribute("aria-label", title);
+          for (const text of paragraphs) {
+            const p = document.createElement("p");
+            p.textContent = text;
+            article.append(p);
+          }
+          const sources = lesson.querySelector(".life-sources");
+          const context = document.createElement("p");
+          context.textContent = note;
+          original.textContent = "Original lesson, references and discussion";
+          sources.append(context, original);
+          const nav = document.createElement("nav");
+          nav.className = "seerah-turn";
+          nav.setAttribute("aria-label", "Stories before and after " + title);
+          for (const [sibling, label] of [[entries[index-1], "← Previous"], [entries[index+1], "Next →"]]) {
+            if (!sibling) continue;
+            const link = document.createElement("a");
+            link.href = "#" + sibling.id;
+            const arrow = document.createElement("small");
+            arrow.textContent = label;
+            link.append(arrow, sibling.querySelector("summary b").textContent);
+            nav.append(link);
+          }
+          slot.replaceChildren(lesson, nav);
+          initialise(lesson);
+          slot.dataset.state = "ready";
+        } catch {
+          message.textContent = "The story could not load. Check your connection or open the original lesson.";
+          const retry = document.createElement("button");
+          retry.type = "button";
+          retry.textContent = "Try again";
+          retry.onclick = () => { delete slot.dataset.state; openStory(); };
+          slot.replaceChildren(message, retry, original);
+        }
+      }
+      panel.addEventListener("toggle", openStory);
+      if (panel.open) openStory();
+    });
+  }
+
   function initialise(lesson) {
     const panel = lesson.closest(".prophet-path");
-    const topicId = panel.closest("#sahaba, #islamic-history") ? "islam_history" : panel.closest("#seerah") ? "islam_seerah" : "islam_prophets";
+    const topicId = panel.dataset.topicId || (panel.closest("#sahaba, #islamic-history") ? "islam_history" : panel.closest("#seerah") ? "islam_seerah" : "islam_prophets");
     const storyTitle = panel.querySelector("summary b").textContent;
     const prefix = lesson.dataset.life + "-";
     const get = id => document.getElementById(prefix + id);
@@ -222,9 +313,9 @@
     function resetTest(focus = true) {
       index = 0;
       answers = Array(quiz.length).fill(null);
-      choices = quiz.map(() => {
-        const order = [1, 2, 3];
-        for (let i = 2; i > 0; i--) {
+      choices = quiz.map(row => {
+        const order = row.slice(1, -1).map((_, i) => i + 1);
+        for (let i = order.length - 1; i > 0; i--) {
           const j = Math.floor(Math.random() * (i + 1));
           [order[i], order[j]] = [order[j], order[i]];
         }
@@ -260,7 +351,7 @@
         field.append(label);
       }
       nav.append(prev, next);
-      test.replaceChildren(heading, field, nav, element("small", "See your score and explanations after all ten questions."));
+      test.replaceChildren(heading, field, nav, element("small", "See your score and explanations after submitting your answers."));
       if (focus) heading.focus();
     }
     function finish() {
@@ -282,7 +373,7 @@
         review.open = !correct;
         review.append(element("summary", (correct ? "Correct" : "Incorrect") + " · " + (i + 1) + ". " + row[0]));
         if (!correct) review.append(element("p", "You chose “" + row[answers[i]] + "”"));
-        review.append(element("strong", row[1]), element("p", row[4]));
+        review.append(element("strong", row[1]), element("p", row[row.length - 1]));
         test.append(review);
       });
       title.focus();

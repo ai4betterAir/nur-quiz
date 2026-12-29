@@ -1,4 +1,5 @@
-import { prophetLibrary, pathCount, seerahLibrary, seerahCount, companionLibrary, companionCount, eventLibrary, eventCount } from "./prophet-library.mjs";
+import { topicLibrary } from "./topic-library.mjs";
+import { topicTemplate, prophetLibrary, pathCount, seerahLibrary, seerahCount, companionLibrary, companionCount, eventLibrary, eventCount } from "./prophet-library.mjs";
 
 // Each collection has one primary home. The quiz catalogue keeps its own topic IDs.
 // Levels describe reading support, not a formal assessment or an age restriction.
@@ -126,7 +127,7 @@ const counts = items => {
     .map(([num, name]) => num + " " + name + (num === 1 ? "" : "s")).join(" · ");
 };
 
-export function renderLibrary(html, stories, readingBooks) {
+export function renderLibrary(html, stories, readingBooks, update) {
   // Preserve each book's artwork, action text and stats, and the original quiz links.
   const books = new Map(Array.from(html.matchAll(/<a class="book-feature" href="([^"]+)">[\s\S]*?<\/a>/g), m => [m[1], m[0]]));
   const quizzes = new Map(Array.from(html.matchAll(/<article id="islam_(\w+)"[\s\S]*?<\/article>/g), m => [m[1], m[0]]));
@@ -157,13 +158,17 @@ export function renderLibrary(html, stories, readingBooks) {
     ["sahaba", [companionCount + " stories", companionLibrary]],
     ["islamic-history", [eventCount + " events", eventLibrary]]
   ]);
+  for (const group of groups) {
+    if (!collections.has(group.id)) collections.set(group.id, topicLibrary(group, stories, readingBooks, update));
+  }
   const tiles = groups.map(g => `    <a class="group-link" href="#${g.id}">
       <img src="assets/${g.image}.webp" alt="">
-      <span><b>${escape(g.title)}</b><span>${escape(g.description)}</span><small>${collections.get(g.id)?.[0] ?? g.sections.length + " subgroups"} <span aria-hidden="true">→</span></small></span>
+      <span><b>${escape(g.title)}</b><span>${escape(g.description)}</span><small>${collections.get(g.id)[0]} <span aria-hidden="true">→</span></small></span>
     </a>`).join("\n");
   const panels = groups.map(g => {
-    const paths = collections.get(g.id)?.[1]() ?? "";
-    const sections = paths ? [section("Full books and study guides", ...g.sections.flatMap(s => s.items))] : g.sections;
+    const paths = collections.get(g.id)[1]();
+    const resources = g.sections.flatMap(s => s.items);
+    const sections = [section(resources.some(item => item.id) ? "Full books and study guides" : "Full books", ...resources)];
     const content = sections.map(section => `    <details class="subgroup">
       <summary><b>${escape(section.title)}</b><span>${counts(section.items)}</span></summary>
 ${section.items.map(resource).join("\n")}
@@ -179,5 +184,5 @@ ${paths}${content}${quiz ? '\n    <div class="topic-quizzes" role="group" aria-l
   if (books.size || quizzes.size) throw Error("Unassigned library books or quizzes");
   return html.replace(/<b>\d+<\/b><small>Main Groups/, "<b>" + groups.length + "</b><small>Main Groups")
     .replace(/(<nav class="group-menu"[^>]*>)[\s\S]*?(<a class="guide-feature")/, (_, start, end) => start + "\n" + tiles + "\n    " + end)
-    .replace(/  <section class="study-group"[\s\S]*?(?=<p class="subject-disclaimer">)/, () => panels + "\n");
+    .replace(/  <section class="study-group"[\s\S]*?(?=<p class="subject-disclaimer">)/, () => panels + "\n" + topicTemplate() + "\n");
 }

@@ -86,7 +86,16 @@ function lesson(path, account = path.id === "adam" ? adam : accounts[path.id]) {
       return `<a href="https://sunnah.com/${ref}">${book === "nasai" ? "Sunan an-Nasa’i" : book === "ibnmajah" ? "Sunan Ibn Majah" : book === "abudawud" ? "Sunan Abi Dawud" : book === "muslim" ? "Sahih Muslim" : "Sahih al-Bukhari"} ${number}</a>`;
     }).join(" · ") + "</p>"
   ].filter(Boolean).join("\n      ");
-  return `<div class="life-lesson" data-life="${id}" data-test="${escape(JSON.stringify(quiz))}">
+  return lessonMarkup(id, title, prose, sources, escape(JSON.stringify(quiz)));
+}
+
+// The topic reader clones this once per opened story and fills it with text nodes.
+export function topicTemplate() {
+  return '<template id="topic-template">' + lessonMarkup("topic-slot", "", "", "", "") + '</template>';
+}
+
+function lessonMarkup(id, title, prose, sources, test) {
+  return `<div class="life-lesson" data-life="${id}" data-test="${test}">
   <div role="tablist" aria-label="${title}">
     <button type="button" role="tab" id="${id}-reading" aria-selected="true" aria-controls="${id}-text">Reading</button>
     <button type="button" role="tab" id="${id}-listen" aria-selected="false" tabindex="-1" aria-controls="${id}-player">Listen</button>

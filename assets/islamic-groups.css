@@ -309,3 +309,39 @@
 @media (max-width: 980px) {
   #islamic-history .seerah-jumps { grid-template-columns: repeat(2, minmax(0,1fr)); }
 }
+
+/* Book and course topics */
+.topic-section { margin: 12px 0; scroll-margin-top: 16px; }
+.topic-section > summary, details.topic-chapter > summary {
+  list-style: none; cursor: pointer; display: grid; align-items: center;
+  grid-template-columns: minmax(0,1fr) auto auto; gap: 5px 14px;
+  padding: 16px 18px; color: #084d39; background: #edf6ee;
+  border: 1px solid #ccdfd3; border-radius: 12px; font-size: 18px; line-height: 1.35;
+}
+.topic-section > summary::-webkit-details-marker, .topic-chapter > summary::-webkit-details-marker { display: none; }
+.topic-section > summary span { font-size: 14px; }
+.topic-section > summary::after, .topic-chapter > summary::after { content: "+"; color: #835b20; font-size: 22px; }
+.topic-section[open] > summary::after, .topic-chapter[open] > summary::after { content: "−"; }
+.topic-section[open] > summary { margin-bottom: 12px; background: #fff4d6; border-color: #dfc993; }
+.topic-section summary:focus-visible, .topic-content a:focus-visible { outline: 3px solid #bc8324; }
+.topic-chapter { margin: 10px 0; }
+.topic-chapter > h4, details.topic-chapter > summary {
+  color: #164e3f; font-size: 17px; font-weight: bold; line-height: 1.35;
+  margin: 0 0 9px; padding: 10px 16px;
+}
+details.topic-chapter > summary { grid-template-columns: minmax(0,1fr) auto; background: #f8faf7; }
+.topic-chapter > summary::after { grid-column: 2; grid-row: 1/3; }
+.topic-chapter > summary small, .topic-chapter h4 small {
+  display: block; color: #73521e; font-size: 13px; font-weight: 600; margin-bottom: 2px;
+}
+.topic-section .prophet-path > summary span small { display: block; margin-top: 3px; }
+.topic-section .prophet-path > summary { overflow-wrap: anywhere; }
+.topic-content { overflow-wrap: anywhere; }
+.topic-content:not([data-state=ready]) { padding: 16px; }
+.topic-content > a, .topic-content > button { display: inline-block; padding: 12px; color: #065440; }
+@media (max-width: 660px) {
+  .topic-section > summary { padding: 12px; grid-template-columns: minmax(0,1fr) auto; gap: 3px 10px; font-size: 17px; }
+  .topic-section > summary span { grid-column: 1; }
+  .topic-section > summary::after { grid-column: 2; grid-row: 1/3; }
+  .topic-chapter > h4, details.topic-chapter > summary { padding: 10px 12px; font-size: 16px; }
+}

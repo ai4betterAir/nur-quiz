@@ -39,7 +39,18 @@
     seerah: "Choose a story",
     "islamic-history": "Choose an event"
   };
+  const topicSections = [...library.querySelectorAll(".topic-section")];
+  const chapters = [...library.querySelectorAll(".topic-chapter")];
   function category(panel) {
+    if (panel.dataset.story) {
+      return searchable([
+        panel.closest(".study-group").querySelector("h2").textContent,
+        panel.closest(".topic-section").querySelector("summary b").textContent,
+        panel.closest(".topic-chapter")?.firstElementChild.innerText || "",
+        panel.querySelector("summary small").textContent,
+        panel.dataset.story
+      ].join(" "));
+    }
     const block = panel.closest(".seerah-block");
     if (!block) return "prophets lives stories of the prophets";
     const terms = panel.closest("#islamic-history") ? "Islamic history events timeline" :
@@ -51,7 +62,7 @@
     panel,
     category: category(panel),
     storyTerms: searchable(panel.querySelector(".life-prose")?.textContent || ""),
-    name: searchable(panel.querySelector("summary b").textContent + " " + panel.dataset.aliases),
+    name: searchable(panel.querySelector("summary b").textContent + " " + (panel.dataset.aliases || "")),
     stages: [...panel.querySelectorAll(".path-stage")].map(stage => ({
       stage, title: searchable(stage.querySelector("h4").textContent),
       rows: [...stage.querySelectorAll("li")].map(row => {
@@ -99,6 +110,12 @@
     const browsing = !term && !level.value;
     for (const { panel, name, stages, storyTerms, category } of routes) {
       const byName = !term || name.includes(term) || category.includes(term);
+      if (panel.dataset.story) {
+        panel.hidden = !byName || Boolean(level.value && panel.dataset.level !== level.value);
+        panel.open = !panel.hidden && (browsing ? panel.contains(target) : Boolean(term && name === term));
+        if (!panel.hidden) matched.add(panel.dataset.story);
+        continue;
+      }
       if (storyTerms) {
         panel.hidden = Boolean(level.value && level.value !== "Intermediate") ||
           !(byName || storyTerms.includes(term));
@@ -126,6 +143,16 @@
       panel.open = browsing ? panel.contains(target) : count > 0;
       panel.querySelector("summary small").textContent = count + (count === 1 ? " reading" : " readings");
     }
+    for (const chapter of chapters) {
+      chapter.hidden = !chapter.querySelector(".prophet-path:not([hidden])");
+      if (chapter.matches("details")) chapter.open = !chapter.hidden && (!browsing || chapter.contains(target));
+    }
+    for (const section of topicSections) {
+      const count = section.querySelectorAll(".prophet-path:not([hidden])").length;
+      section.hidden = !count;
+      section.open = count > 0 && (!browsing || section.contains(target));
+      section.querySelector("summary span").textContent = count + (count === 1 ? " story" : " stories");
+    }
     for (const block of seerahBlocks) block.hidden = !block.querySelector(".prophet-path:not([hidden])");
     for (const box of pathBoxes) {
       box.hidden = !box.querySelector(".prophet-path:not([hidden])");
@@ -152,6 +179,11 @@
       section.hidden = false;
       section.open = false;
       section.querySelector("summary span").textContent = counts.get(section);
+    }
+    if (moveFocus && target?.matches(".topic-section")) {
+      target.querySelector("summary").focus({ preventScroll: true });
+      target.scrollIntoView({ behavior: "instant" });
+      return;
     }
     if (moveFocus && target?.matches(".seerah-block")) {
       const title = target.querySelector("h3");
@@ -237,7 +269,7 @@
   reset.addEventListener("click", () => { clear(); input.focus(); });
   window.addEventListener("hashchange", navigate);
   library.addEventListener("click", event => {
-    const link = event.target.closest(".seerah-library a[href^='#']");
+    const link = event.target.closest(".prophet-library a[href^='#']");
     if (link && location.hash === link.hash) navigate();
   });
   back.addEventListener("click", () => {
