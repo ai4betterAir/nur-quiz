@@ -1,0 +1,49 @@
+{
+  "id": "faith6_tools",
+  "title": "The Gate That Would Not Open",
+  "subtitle": "Wisdom and practical knowledge",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith6_tools",
+  "status": "draft",
+  "editorialNote": "Grade 6 · J9 · Wisdom and practical knowledge. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "An engineer drew a plan for a garden gate at the community centre. Every measurement was correct. On the first wet morning, the new gate dragged against the ground and stuck.",
+  "sections": [
+    {
+      "heading": "The Gate That Would Not Open",
+      "label": "Grade 6 · J9",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The groundskeeper fetched a spade. She had watched that corner through years of storms and knew where soil collected when water ran down the path.",
+        "The engineer measured the build-up and saw that raising the gate alone would leave the drainage problem untouched. Together they planned a way for the water to drain away from the opening.",
+        "After the next storm the groundskeeper opened the gate with one finger. The engineer added a question to every new site visit. “Who has seen this place in bad weather?”"
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Local experience and technical knowledge can improve each other."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "16:43",
+      "url": "https://quran.com/16/43",
+      "usage": "Background for the lesson on Wisdom and practical knowledge."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "J9 · Wisdom and practical knowledge · printed p. 679",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=681",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

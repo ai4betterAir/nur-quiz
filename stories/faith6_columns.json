@@ -1,0 +1,58 @@
+{
+  "id": "faith6_columns",
+  "title": "The Question Above the Valley",
+  "subtitle": "Hud and the people of Ad",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith6_columns",
+  "status": "draft",
+  "editorialNote": "Grade 6 · E1 · Hud and the people of Ad. A retelling based on the sources below. Independent scholarly review is pending.",
+  "summary": "The people of Ad had wealth, strength and impressive buildings. In their country, someone looking up at a high place could see a monument that spoke of its builders’ power.",
+  "sections": [
+    {
+      "heading": "The Question Above the Valley",
+      "label": "Grade 6 · E1",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Allah sent Hud, a man from among them. He called them to worship Allah alone. Some leaders responded by questioning his judgement and truthfulness.",
+        "Hud reminded them of the livestock, children, gardens and springs that Allah had given them. The very things they trusted in were gifts for which they owed thanks.",
+        "He challenged their habit of building to show off and using force without restraint. His question still matters when we admire a great building. What do the people with power do with it?"
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Hud called the people of Ad to worship Allah and use their strength responsibly."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:65–69",
+      "url": "https://quran.com/7/65-69",
+      "usage": "Background for the lesson on Hud and the people of Ad."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "26:123–135",
+      "url": "https://quran.com/26/123-135",
+      "usage": "Background for the lesson on Hud and the people of Ad."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "E1 · Hud and the people of Ad · printed p. 362",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=364",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

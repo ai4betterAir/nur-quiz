@@ -1,0 +1,49 @@
+{
+  "id": "faith6_pair",
+  "title": "A Pause in the Right Place",
+  "subtitle": "Learning and teaching the Qur’an",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith6_pair",
+  "status": "draft",
+  "editorialNote": "Grade 6 · I10 · Learning and teaching the Qur’an. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "At the mosque reading circle, Huda longed to help the beginners. Her own teacher had just corrected a pause in a short surah. Huda felt embarrassed about still needing help.",
+  "sections": [
+    {
+      "heading": "A Pause in the Right Place",
+      "label": "Grade 6 · I10",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Her teacher shared a hadith praising those who learn the Qur’an and teach it. Huda noticed that the saying placed learning beside teaching. She returned to the verse and practised with her teacher.",
+        "Once the teacher had checked her recitation, Huda helped a younger reader follow the same line. When he asked about a different word, she wrote it down for the teacher instead of guessing.",
+        "Next week the boy showed her where to pause. This time Huda smiled. A correction that had once made her feel small had become something useful to share."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A learner can share what they know and ask for help with what they do not know."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "5027",
+      "url": "https://sunnah.com/bukhari:5027",
+      "usage": "Background for the lesson on Learning and teaching the Qur’an."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "I10 · Learning and teaching the Qur’an · printed p. 655",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=657",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

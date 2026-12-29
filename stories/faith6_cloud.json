@@ -1,0 +1,67 @@
+{
+  "id": "faith6_cloud",
+  "title": "What the Cloud Carried",
+  "subtitle": "The warning to Ad",
+  "subjectId": "islamic-history",
+  "topicId": "islam_prophets",
+  "quizBank": "faith6_cloud",
+  "status": "draft",
+  "editorialNote": "Grade 6 · E2 · The warning to Ad. A retelling based on the sources below. Independent scholarly review is pending.",
+  "summary": "A cloud stretched across the sky towards the valleys of Ad. Those who saw it expected rain. To people looking for water, the sight seemed full of promise.",
+  "sections": [
+    {
+      "heading": "What the Cloud Carried",
+      "label": "Grade 6 · E2",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Hud had warned his people, but they had challenged him to bring what he warned them about. Now what they thought would water their land was bringing a destructive wind.",
+        "Surah al-Haqqah describes the wind continuing for seven nights and eight days. The people who had taken such pride in their strength could not stop it.",
+        "Allah saved Hud and the believers by His mercy. The account closes with a contrast between what Ad thought would save them and the mercy that protected those who believed."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "ref-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "What the people of Ad mistook for rain brought a destructive wind."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "46:24–25",
+      "url": "https://quran.com/46/24-25",
+      "usage": "Background for the lesson on The warning to Ad."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "69:6–8",
+      "url": "https://quran.com/69/6-8",
+      "usage": "Background for the lesson on The warning to Ad."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "11:58",
+      "url": "https://quran.com/11/58",
+      "usage": "Background for the lesson on The warning to Ad."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "E2 · The warning to Ad · printed p. 381",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=383",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

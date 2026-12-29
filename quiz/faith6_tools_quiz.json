@@ -1,0 +1,74 @@
+[
+  {
+    "question": "When did the problem first appear?",
+    "options": [
+      "Before the gate was built",
+      "On a wet morning",
+      "During the drawing lesson"
+    ],
+    "answer": "On a wet morning",
+    "explanation": "An engineer drew a plan for a garden gate at the community centre. Every measurement was correct. On the first wet morning, the new gate dragged against the ground and stuck.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith6_tools",
+    "sourceIds": [
+      "ref-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What knowledge did the groundskeeper bring?",
+    "options": [
+      "The price of the gate",
+      "How the site changed in storms",
+      "The engineer’s timetable"
+    ],
+    "answer": "How the site changed in storms",
+    "explanation": "The groundskeeper fetched a spade. She had watched that corner through years of storms and knew where soil collected when water ran down the path.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith6_tools",
+    "sourceIds": [
+      "ref-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Why was raising the gate alone insufficient?",
+    "options": [
+      "The path was entirely dry",
+      "Water would still carry soil there",
+      "The gate was too wide"
+    ],
+    "answer": "Water would still carry soil there",
+    "explanation": "The engineer measured the build-up and saw that raising the gate alone would leave the drainage problem untouched. Together they planned a way for the water to drain away from the opening.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith6_tools",
+    "sourceIds": [
+      "ref-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What made the final solution work?",
+    "options": [
+      "Combining observation with technical skill",
+      "Repeating the original measurements",
+      "Ignoring local experience"
+    ],
+    "answer": "Combining observation with technical skill",
+    "explanation": "After the next storm the groundskeeper opened the gate with one finger. The engineer added a question to every new site visit. “Who has seen this place in bad weather?”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith6_tools",
+    "sourceIds": [
+      "ref-1",
+      "book"
+    ]
+  }
+]

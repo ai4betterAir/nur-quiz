@@ -1,0 +1,49 @@
+{
+  "id": "faith6_wheel",
+  "title": "The Bicycle That Clicked",
+  "subtitle": "Honesty in trade",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith6_wheel",
+  "status": "draft",
+  "editorialNote": "Grade 6 · I4 · Honesty in trade. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Hassan was selling his old bicycle. On smooth ground it glided quietly. Uphill, the gears sometimes slipped with a click. The buyer tested it only on the flat driveway.",
+  "sections": [
+    {
+      "heading": "The Bicycle That Clicked",
+      "label": "Grade 6 · I4",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The buyer reached for his wallet. Hassan remembered a hadith teaching that truthfulness and disclosing defects bring blessing to a transaction, while hiding the truth can take that blessing away.",
+        "He explained the slipping gear and offered a test on the slope. The click came halfway up. Now both knew why the bicycle might need work.",
+        "The buyer made a lower offer to allow for repairs. Hassan agreed. He went home with less money than he had hoped, but the buyer knew exactly what he was taking home."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Honesty in trade includes revealing defects that a buyer could miss."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "2079",
+      "url": "https://sunnah.com/bukhari:2079",
+      "usage": "Background for the lesson on Honesty in trade."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "I4 · Honesty in trade · printed p. 643",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=645",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

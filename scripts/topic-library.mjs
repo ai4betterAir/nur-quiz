@@ -115,7 +115,7 @@ export function topicLibrary(group, stories, books, update) {
         ? `<details class="topic-chapter"><summary>${heading}</summary>${entries}</details>`
         : `<section class="topic-chapter"><h4>${heading}</h4>${entries}</section>`;
     }).join("\n");
-    return `<details class="topic-section" id="${group.id}-section-${index+1}">
+    return `<details class="topic-section" id="${section.anchor || group.id + "-section-" + (index + 1)}">
 <summary><b>${escape(section.title)}</b><span>${total} ${total === 1 ? "story" : "stories"}</span></summary>
 ${contents}
 </details>`;

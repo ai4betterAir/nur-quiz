@@ -1,0 +1,49 @@
+{
+  "id": "faith6_visitor",
+  "title": "Why Umm Ayman Wept",
+  "subtitle": "Barakah, known as Umm Ayman",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith6_visitor",
+  "status": "draft",
+  "editorialNote": "Grade 6 · G3 · Barakah, known as Umm Ayman. A retelling based on the sources below. Independent scholarly review is pending.",
+  "summary": "Barakah, known as Umm Ayman, had long been close to the Prophet Muhammad ﷺ and his family. After his death, Abu Bakr remembered that the Prophet used to visit her.",
+  "sections": [
+    {
+      "heading": "Why Umm Ayman Wept",
+      "label": "Grade 6 · G3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "He invited Umar to go with him. When they reached Umm Ayman, she began to cry. The visitors asked why she wept when what Allah had prepared for His Messenger was better.",
+        "She understood that, she explained. What moved her was that the revelation which had come from heaven to the Prophet had now ceased.",
+        "Her words brought tears to both men and they wept with her. They had arrived ready to comfort an old friend. By listening, they came to understand a part of their own grief."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Umm Ayman helped her visitors understand what the end of revelation meant to her."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih Muslim",
+      "locator": "2454",
+      "url": "https://sunnah.com/muslim:2454",
+      "usage": "Background for the lesson on Barakah, known as Umm Ayman."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "G3 · Barakah, known as Umm Ayman · printed p. 569",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=571",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

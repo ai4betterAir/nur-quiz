@@ -1,0 +1,58 @@
+{
+  "id": "faith6_debt",
+  "title": "The Payment Nobody Expected",
+  "subtitle": "Integrity when repaying a debt",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith6_debt",
+  "status": "draft",
+  "editorialNote": "Grade 6 · J8 · Integrity when repaying a debt. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "A stall owner lent Hana thirty dollars for art materials. She wrote the amount and repayment date in her diary. When she returned with the money, the market had closed for renovations.",
+  "sections": [
+    {
+      "heading": "The Payment Nobody Expected",
+      "label": "Grade 6 · J8",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Her friend suggested waiting for the owner to call. Hana had borrowed the money intending to return it. She put the thirty dollars in a labelled envelope and contacted the market office herself.",
+        "The office passed along her message. On the agreed day she met the owner with her mother. He remembered lending twenty dollars. Hana opened her diary and showed him the original entry.",
+        "They counted the full thirty and both marked the debt paid. In the diary the word “returned” took less room than the amount. It had taken considerably more effort to put it there."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Integrity includes correcting a mistake even when the error benefits you."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:282",
+      "url": "https://quran.com/2/282",
+      "usage": "Background for the lesson on Integrity when repaying a debt."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "2387",
+      "url": "https://sunnah.com/bukhari:2387",
+      "usage": "Background for the lesson on Integrity when repaying a debt."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "J8 · Integrity when repaying a debt · printed p. 676",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=678",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

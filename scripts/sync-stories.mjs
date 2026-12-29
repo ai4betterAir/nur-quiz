@@ -207,6 +207,11 @@ const collections = [
     first: "faith5_arrows", parts: 4, bookends: false
   },
   {
+    id: "faith6", title: "My Faith Islam · Grade 6", page: "faith6.html",
+    source: "my_faith_islam_6.pdf",
+    first: "faith6_bridge", parts: 10, bookends: false, tabbed: true
+  },
+  {
     id: "faith7a", title: "My Faith Islaam · Book 7a", page: "faith7a.html",
     source: "My-Faith-Islam-BOOK-7a.pdf",
     first: "faith7a_hour", parts: 4, bookends: false
@@ -281,7 +286,7 @@ const bookStats = new Map();
 // Keep the original URL for a lesson's first collection. A later collection
 // needs its own return path when it uses the same story and question bank.
 const defaultBooks = new Map();
-const readingBooks = collections.map(({ id, title, page, source, first, parts, bookends, newPrefix, topicGuides, sharedFrom }) => {
+const readingBooks = collections.map(({ id, title, page, source, first, parts, bookends, newPrefix, topicGuides, tabbed, sharedFrom }) => {
   const file = "stories/" + id + "-book.json";
   const chapters = topicGuides ? guideChapters : readJSON(file);
   if (topicGuides) update(file, JSON.stringify(chapters, null, 2) + "\n");
@@ -313,7 +318,8 @@ const readingBooks = collections.map(({ id, title, page, source, first, parts, b
     throw new Error("Check sections and unique lesson IDs in " + file);
   }
   for (const key of order) if (!defaultBooks.has(key)) defaultBooks.set(key, id);
-  const storyLink = key => "story.html?id=" + key + (defaultBooks.get(key) === id ? "" : "&amp;book=" + id);
+  const storyLink = key => tabbed ? "islamic-history.html#topic-" + key :
+    "story.html?id=" + key + (defaultBooks.get(key) === id ? "" : "&amp;book=" + id);
   const count = order.reduce((sum, key) => sum + byId.get(key).questionCount, 0);
   const stats = topicGuides
     ? parts + " topics · " + order.length + " guides · " + count + " questions"

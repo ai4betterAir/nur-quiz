@@ -1,0 +1,58 @@
+{
+  "id": "faith6_seven",
+  "title": "The Seventh Crossing",
+  "subtitle": "Umrah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith6_seven",
+  "status": "draft",
+  "editorialNote": "Grade 6 · C7 · Umrah. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Before her first Umrah, Noor made a little practice map. She marked where she would enter ihram with the intention of Umrah. At the mosque in Makkah she would perform tawaf.",
+  "sections": [
+    {
+      "heading": "The Seventh Crossing",
+      "label": "Grade 6 · C7",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Her brother drew seven circles around the Kaaba. Noor checked that each loop returned to its starting point. That made seven complete circuits for tawaf.",
+        "For sa’i, she began at Safa. She counted the trip to Marwah as one and the return to Safa as two. Her brother had thought a return trip counted as one.",
+        "On the seventh length her pencil reached Marwah. Noor added a final reminder to trim her hair to complete her Umrah. Her brother rubbed out seven unnecessary return arrows."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Each one-way length counts in sa’i. The seventh ends at Marwah."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:158",
+      "url": "https://quran.com/2/158",
+      "usage": "Background for the lesson on Umrah."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Ministry of Hajj and Umrah",
+      "locator": "Umrah guide",
+      "url": "https://haj.gov.sa/-/media/Project/HAJJ/PDF-and-FILES/umrah-hero-guide/EN-Umrah-Guide.pdf",
+      "usage": "Background for the lesson on Umrah."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "C7 · Umrah · printed p. 281",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=283",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

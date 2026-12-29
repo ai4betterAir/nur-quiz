@@ -1,0 +1,76 @@
+{
+  "id": "faith6_badr",
+  "title": "Two Paths to Badr",
+  "subtitle": "Madinah and the Battle of Badr",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith6_badr",
+  "status": "draft",
+  "editorialNote": "Grade 6 · F1 · Madinah and the Battle of Badr. A retelling based on the sources below. Independent scholarly review is pending.",
+  "summary": "In Madinah the Muslims were building a community after the Hijrah. The conflict with Quraysh in Makkah continued. In the second year after the migration, news came of a caravan returning from Syria.",
+  "sections": [
+    {
+      "heading": "Two Paths to Badr",
+      "label": "Grade 6 · F1",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The Muslims went out expecting to encounter the caravan. It escaped along another route. Instead, they faced a much larger force from Makkah near the wells of Badr.",
+        "The Prophet Muhammad ﷺ arranged his companions for the encounter and called earnestly upon Allah for help. Centuries later a reader can still hear the urgency of that appeal in the reports of the day.",
+        "The Muslims won. When the Qur’an recalls the victory, it reminds them how weak they had been and calls them to gratitude. The people who returned to Madinah had a reason to be humble."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "ref-3",
+        "ref-4",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "At Badr the Muslims prepared for the encounter and sought Allah’s help."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:123–126",
+      "url": "https://quran.com/3/123-126",
+      "usage": "Background for the lesson on Madinah and the Battle of Badr."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "8:5–12",
+      "url": "https://quran.com/8/5-12",
+      "usage": "Background for the lesson on Madinah and the Battle of Badr."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "3957",
+      "url": "https://sunnah.com/bukhari:3957",
+      "usage": "Background for the lesson on Madinah and the Battle of Badr."
+    },
+    {
+      "id": "ref-4",
+      "kind": "primary",
+      "title": "Sahih Muslim",
+      "locator": "1763",
+      "url": "https://sunnah.com/muslim:1763",
+      "usage": "Background for the lesson on Madinah and the Battle of Badr."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "F1 · Madinah and the Battle of Badr · printed p. 437",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=439",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

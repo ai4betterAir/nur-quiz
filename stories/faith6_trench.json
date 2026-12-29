@@ -1,0 +1,67 @@
+{
+  "id": "faith6_trench",
+  "title": "A Line Across Open Ground",
+  "subtitle": "The Battle of the Trench",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith6_trench",
+  "status": "draft",
+  "editorialNote": "Grade 6 · F3 · The Battle of the Trench. A retelling based on the sources below. Independent scholarly review is pending.",
+  "summary": "In the fifth year after the Hijrah, several groups gathered against Madinah. Their combined forces gave this crisis another name, the Battle of the Confederates.",
+  "sections": [
+    {
+      "heading": "A Line Across Open Ground",
+      "label": "Grade 6 · F3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "At a vulnerable approach to the city, the Muslims dug a trench. The Prophet ﷺ joined the work. Reports describe him carrying earth alongside his companions.",
+        "The trench made it difficult for the attackers to cross in force. It could not remove the strain of a siege. The Qur’an describes the fear and uncertainty people felt as the danger continued.",
+        "Allah sent a wind and help the believers could not see. The allied forces withdrew without achieving their purpose. The line across the ground had been dug by many hands, each carrying a little earth."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "ref-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Digging the trench required shared effort and perseverance."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "33:9–25",
+      "url": "https://quran.com/33/9-25",
+      "usage": "Background for the lesson on The Battle of the Trench."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "4100",
+      "url": "https://sunnah.com/bukhari:4100",
+      "usage": "Background for the lesson on The Battle of the Trench."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "4102",
+      "url": "https://sunnah.com/bukhari:4102",
+      "usage": "Background for the lesson on The Battle of the Trench."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "F3 · The Battle of the Trench · printed p. 483",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=485",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

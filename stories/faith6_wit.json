@@ -1,0 +1,49 @@
+{
+  "id": "faith6_wit",
+  "title": "A Riddle in the Rain",
+  "subtitle": "Wit and careful questions",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith6_wit",
+  "status": "draft",
+  "editorialNote": "Grade 6 · J2 · Wit and careful questions. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Water dripped onto the market books. Three stallholders blamed the same leaking roof. Zaki looked up. All the sheets above them seemed dry, even around the nails.",
+  "sections": [
+    {
+      "heading": "A Riddle in the Rain",
+      "label": "Grade 6 · J2",
+      "certainty": "editorial",
+      "paragraphs": [
+        "He asked when the dripping began. The bookseller said it started after the flower stall opened. Had it happened yesterday? Yes, although yesterday had been sunny.",
+        "His third question was who worked above the books. A florist watered hanging baskets on the balcony. A narrow pipe carried water along a beam, well away from the plants.",
+        "The florist moved a tray under the pipe and the dripping stopped. Someone asked how Zaki had solved the mystery. He grinned. “I asked a question that yesterday’s sunshine could answer.”"
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A useful question tests a possible explanation against evidence."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "49:6",
+      "url": "https://quran.com/49/6",
+      "usage": "Background for the lesson on Wit and careful questions."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "J2 · Wit and careful questions · printed p. 662",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=664",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

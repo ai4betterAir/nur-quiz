@@ -1,0 +1,58 @@
+{
+  "id": "faith6_fund",
+  "title": "Two Lines in the Accounts",
+  "subtitle": "Zakat and its recipients",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith6_fund",
+  "status": "draft",
+  "editorialNote": "Grade 6 · C1 · Zakat and its recipients. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "At the community centre, Safa counted the envelopes for a winter appeal. Her uncle entered some amounts in a separate column labelled zakat. Why split the money if everyone wanted to help?",
+  "sections": [
+    {
+      "heading": "Two Lines in the Accounts",
+      "label": "Grade 6 · C1",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Her uncle explained that zakat is an obligation for Muslims whose wealth meets the relevant conditions. Someone giving extra help voluntarily can also give sadaqah.",
+        "They read the categories in Surah at-Tawbah. People living in poverty and those in need were among the recipients. An envelope marked zakat could not simply pay for new curtains in the hall.",
+        "Safa prepared two receipts. The general fund could buy a new collection box. The zakat went to eligible families through the centre’s private support service. Now the columns made sense."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Zakat has conditions and designated recipients."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "9:60",
+      "url": "https://quran.com/9/60",
+      "usage": "Background for the lesson on Zakat and its recipients."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:43",
+      "url": "https://quran.com/2/43",
+      "usage": "Background for the lesson on Zakat and its recipients."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "C1 · Zakat and its recipients · printed p. 191",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=193",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

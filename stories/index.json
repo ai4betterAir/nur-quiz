@@ -13676,5 +13676,615 @@
     "quizBank": "umar_040",
     "status": "draft",
     "questionCount": 3
+  },
+  {
+    "id": "faith6_bridge",
+    "title": "A Bridge of Two Colours",
+    "subtitle": "The Companions",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "quizBank": "faith6_bridge",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_friends",
+    "title": "The Name on the Envelope",
+    "subtitle": "The friends of Allah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "faith6_friends",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_neighbour",
+    "title": "Two Invitations",
+    "subtitle": "Belief, disbelief and fairness",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "faith6_neighbour",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_ledger",
+    "title": "The Unfinished Correction",
+    "subtitle": "Major sins and repentance",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "faith6_ledger",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_voice",
+    "title": "A Recording in the Roof",
+    "subtitle": "Jinn and the unseen",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "faith6_voice",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_knot",
+    "title": "The Knot by the Gate",
+    "subtitle": "Sihr, protection and suspicion",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "faith6_knot",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_podium",
+    "title": "The Other Name on the Poster",
+    "subtitle": "Humility",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_podium",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_whistle",
+    "title": "Seven Seconds on the Clock",
+    "subtitle": "Self-control",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_whistle",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_lens",
+    "title": "The Camera Already in the Cupboard",
+    "subtitle": "Contentment",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_lens",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_curtain",
+    "title": "A Gap in the Curtain",
+    "subtitle": "Modesty and privacy",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_curtain",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_fund",
+    "title": "Two Lines in the Accounts",
+    "subtitle": "Zakat and its recipients",
+    "subjectId": "islamic-history",
+    "topicId": "islam_fiqh",
+    "quizBank": "faith6_fund",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_forty",
+    "title": "Forty Squares and One Coin",
+    "subtitle": "Calculating zakat on savings",
+    "subjectId": "islamic-history",
+    "topicId": "islam_fiqh",
+    "quizBank": "faith6_forty",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_ramp",
+    "title": "An Empty Coin Purse",
+    "subtitle": "Voluntary charity",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_ramp",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_ability",
+    "title": "The Suitcase That Stayed Home",
+    "subtitle": "The meaning of Hajj",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "quizBank": "faith6_ability",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_plain",
+    "title": "The Missing Plain",
+    "subtitle": "Essential rites of Hajj",
+    "subjectId": "islamic-history",
+    "topicId": "islam_fiqh",
+    "quizBank": "faith6_plain",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_route",
+    "title": "Postcards Without Dates",
+    "subtitle": "Following the Hajj journey",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "quizBank": "faith6_route",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_seven",
+    "title": "The Seventh Crossing",
+    "subtitle": "Umrah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "quizBank": "faith6_seven",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_three",
+    "title": "Three Pilgrims at One Table",
+    "subtitle": "Ifrad, Qiran and Tamattu",
+    "subjectId": "islamic-history",
+    "topicId": "islam_fiqh",
+    "quizBank": "faith6_three",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_gift",
+    "title": "A Receipt From Mina",
+    "subtitle": "Hady and sharing food",
+    "subjectId": "islamic-history",
+    "topicId": "islam_fiqh",
+    "quizBank": "faith6_gift",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_visit",
+    "title": "The Last Stop on the Ticket",
+    "subtitle": "Ziyarah and visiting Madinah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "quizBank": "faith6_visit",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_birth",
+    "title": "The Card Beside the Cradle",
+    "subtitle": "Remembering Allah at an aqiqah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "quizBank": "faith6_birth",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_ferry",
+    "title": "The Ferry Pulls Away",
+    "subtitle": "Farewell and travel prayers",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "quizBank": "faith6_ferry",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_town",
+    "title": "The Lights Beyond the Hill",
+    "subtitle": "Entering a town and seeking safety",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "quizBank": "faith6_town",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_keys",
+    "title": "After the Hall Fell Silent",
+    "subtitle": "Dua in difficulty and loss",
+    "subjectId": "islamic-history",
+    "topicId": "islam_worship",
+    "quizBank": "faith6_keys",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_tent",
+    "title": "A Picnic in Three Languages",
+    "subtitle": "Arabic prepositions, ordinals and fractions",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "faith6_tent",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_columns",
+    "title": "The Question Above the Valley",
+    "subtitle": "Hud and the people of Ad",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "faith6_columns",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_cloud",
+    "title": "What the Cloud Carried",
+    "subtitle": "The warning to Ad",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "faith6_cloud",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_margin",
+    "title": "The Question in the Margin",
+    "subtitle": "Ayyub and patience",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "faith6_margin",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_spring",
+    "title": "Water Beneath His Feet",
+    "subtitle": "Allah’s mercy to Ayyub",
+    "subjectId": "islamic-history",
+    "topicId": "islam_prophets",
+    "quizBank": "faith6_spring",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_badr",
+    "title": "Two Paths to Badr",
+    "subtitle": "Madinah and the Battle of Badr",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "faith6_badr",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_hill",
+    "title": "The View From the Hill",
+    "subtitle": "The Battle of Uhud",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "faith6_hill",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_trench",
+    "title": "A Line Across Open Ground",
+    "subtitle": "The Battle of the Trench",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "faith6_trench",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_treaty",
+    "title": "A Journey That Ended Early",
+    "subtitle": "The Treaty of Hudaybiyyah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_seerah",
+    "quizBank": "faith6_treaty",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_third",
+    "title": "A Question About Giving",
+    "subtitle": "Sa’d ibn Abi Waqqas",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "quizBank": "faith6_third",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_reciter",
+    "title": "The Listener’s Tears",
+    "subtitle": "Abdullah ibn Masud",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "quizBank": "faith6_reciter",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_visitor",
+    "title": "Why Umm Ayman Wept",
+    "subtitle": "Barakah, known as Umm Ayman",
+    "subjectId": "islamic-history",
+    "topicId": "islam_history",
+    "quizBank": "faith6_visitor",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_victory",
+    "title": "The Last Line of the Speech",
+    "subtitle": "Surah an-Nasr",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "faith6_victory",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_boundary",
+    "title": "The Translation That Changed the Poster",
+    "subtitle": "Surah al-Kafirun",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "faith6_boundary",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_abundance",
+    "title": "A Word Bigger Than the Box",
+    "subtitle": "Surah al-Kawthar",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "faith6_abundance",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_loan",
+    "title": "The Measuring Cup Next Door",
+    "subtitle": "Surah al-Ma’un",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "faith6_loan",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_caravan",
+    "title": "Two Seasons on a Map",
+    "subtitle": "Surah Quraysh",
+    "subjectId": "islamic-history",
+    "topicId": "islam_quran",
+    "quizBank": "faith6_caravan",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_return",
+    "title": "The Compass on the Wrong Shelf",
+    "subtitle": "Tawbah and making amends",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "faith6_return",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_mat",
+    "title": "The Match After the Match",
+    "subtitle": "Strength and restraint",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "faith6_mat",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_greeting",
+    "title": "The Quiet End of the Table",
+    "subtitle": "Ulfah and warmth between people",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "faith6_greeting",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_wheel",
+    "title": "The Bicycle That Clicked",
+    "subtitle": "Honesty in trade",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "faith6_wheel",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_signs",
+    "title": "Three Ticks in a Notebook",
+    "subtitle": "Recognising hypocrisy in conduct",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "faith6_signs",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_desk",
+    "title": "The Desk by the Window",
+    "subtitle": "Hubb and wanting good for others",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "faith6_desk",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_hands",
+    "title": "Before You Press Send",
+    "subtitle": "Keeping others safe from words and actions",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "faith6_hands",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_body",
+    "title": "One Hand in a Sling",
+    "subtitle": "Takaful and mutual care",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "faith6_body",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_path",
+    "title": "A Question Worth the Walk",
+    "subtitle": "Ilm and seeking knowledge",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "faith6_path",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_pair",
+    "title": "A Pause in the Right Place",
+    "subtitle": "Learning and teaching the Qur’an",
+    "subjectId": "islamic-history",
+    "topicId": "islam_hadith",
+    "quizBank": "faith6_pair",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_pledge",
+    "title": "The Last Signature",
+    "subtitle": "Conviction under pressure",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_pledge",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_wit",
+    "title": "A Riddle in the Rain",
+    "subtitle": "Wit and careful questions",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_wit",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_shade",
+    "title": "Room in the Shade",
+    "subtitle": "Virtue and kindness to animals",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_shade",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_wings",
+    "title": "A Feather on the Step",
+    "subtitle": "Devotion through quiet service",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_wings",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_jewel",
+    "title": "The Necklace in the Blue Box",
+    "subtitle": "Accepting loss and returning a trust",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_jewel",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_legacy",
+    "title": "The Inheritance in the Reading Room",
+    "subtitle": "Passing knowledge on",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_legacy",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_honour",
+    "title": "A Name on the Repair List",
+    "subtitle": "Dignity and avoiding ridicule",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_honour",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_debt",
+    "title": "The Payment Nobody Expected",
+    "subtitle": "Integrity when repaying a debt",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_debt",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_tools",
+    "title": "The Gate That Would Not Open",
+    "subtitle": "Wisdom and practical knowledge",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_tools",
+    "questionCount": 4,
+    "status": "draft"
+  },
+  {
+    "id": "faith6_widow",
+    "title": "A Place at the Market",
+    "subtitle": "Faith, effort and reliance on Allah",
+    "subjectId": "islamic-history",
+    "topicId": "islam_manners",
+    "quizBank": "faith6_widow",
+    "questionCount": 4,
+    "status": "draft"
   }
 ]

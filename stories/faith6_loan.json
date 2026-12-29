@@ -1,0 +1,49 @@
+{
+  "id": "faith6_loan",
+  "title": "The Measuring Cup Next Door",
+  "subtitle": "Surah al-Ma’un",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith6_loan",
+  "status": "draft",
+  "editorialNote": "Grade 6 · H4 · Surah al-Ma’un. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "A neighbour knocked just as Samir finished arranging food parcels for a photograph. She asked to borrow a measuring cup. He told her to come back later. The camera was ready.",
+  "sections": [
+    {
+      "heading": "The Measuring Cup Next Door",
+      "label": "Grade 6 · H4",
+      "certainty": "editorial",
+      "paragraphs": [
+        "That evening his class read Surah al-Ma’un. Its opening challenges the person who pushes an orphan away and fails to encourage feeding someone in need.",
+        "The surah also warns those careless about prayer who show off and withhold small kindnesses. Samir pictured the carefully arranged parcels and the cupboard full of cups behind him.",
+        "He took the cup next door and asked what else was needed. The neighbour was cooking for a family that had just moved in. This time he helped carry the meal and left the camera at home."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Surah al-Ma’un challenges the gap between a public display of piety and everyday neglect."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "107:1–7",
+      "url": "https://quran.com/107/1-7",
+      "usage": "Background for the lesson on Surah al-Ma’un."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "H4 · Surah al-Ma’un · printed p. 617",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=619",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "faith6_legacy",
+  "title": "The Inheritance in the Reading Room",
+  "subtitle": "Passing knowledge on",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith6_legacy",
+  "status": "draft",
+  "editorialNote": "Grade 6 · J6 · Passing knowledge on. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "An old teacher left the centre a locked case. The envelope on top said, “For the next class.” The pupils expected a rare book or a set of medals. Inside were thirty badly worn reading cards.",
+  "sections": [
+    {
+      "heading": "The Inheritance in the Reading Room",
+      "label": "Grade 6 · J6",
+      "certainty": "editorial",
+      "paragraphs": [
+        "On the back of each card was a date and a small note about a sound someone had once found difficult. The oldest card carried the name of their present headteacher.",
+        "She told them how her teacher had helped her recite the Qur’an slowly, then asked her to help a younger child under supervision. That child later taught another. The dates on the cards stretched across decades.",
+        "The pupils copied the faded letters onto fresh cards and invited the beginners in. By sunset there was one new date in the case. They finally understood why their teacher had called the cards an inheritance."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Knowledge grows in value when learners pass it on with care."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "5027",
+      "url": "https://sunnah.com/bukhari:5027",
+      "usage": "Background for the lesson on Passing knowledge on."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "J6 · Passing knowledge on · printed p. 671",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=673",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

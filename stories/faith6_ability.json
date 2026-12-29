@@ -1,0 +1,58 @@
+{
+  "id": "faith6_ability",
+  "title": "The Suitcase That Stayed Home",
+  "subtitle": "The meaning of Hajj",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith6_ability",
+  "status": "draft",
+  "editorialNote": "Grade 6 · C4 · The meaning of Hajj. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Each year Aunt Salma took a green suitcase down from the wardrobe. Inside were letters about Hajj, the pilgrimage to Makkah at an appointed time of year.",
+  "sections": [
+    {
+      "heading": "The Suitcase That Stayed Home",
+      "label": "Grade 6 · C4",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Rayan had learnt that Hajj is a pillar of Islam. He wondered why his aunt had spent so long preparing. Together they read the verse about the duty of those able to make the journey.",
+        "For years the travel costs would have left her family without enough for essentials. She had kept saving gradually. Now she could arrange the journey and provide for those who depended on her.",
+        "When the booking was confirmed, Rayan expected her to pack immediately. Instead she opened a notebook and went to a class on the rites. Being ready also meant knowing how to worship."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The duty to undertake Hajj depends on the ability to make the journey."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:97",
+      "url": "https://quran.com/3/97",
+      "usage": "Background for the lesson on The meaning of Hajj."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "8",
+      "url": "https://sunnah.com/bukhari:8",
+      "usage": "Background for the lesson on The meaning of Hajj."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "C4 · The meaning of Hajj · printed p. 237",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=239",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

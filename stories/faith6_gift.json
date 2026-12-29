@@ -1,0 +1,58 @@
+{
+  "id": "faith6_gift",
+  "title": "A Receipt From Mina",
+  "subtitle": "Hady and sharing food",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith6_gift",
+  "status": "draft",
+  "editorialNote": "Grade 6 · C9 · Hady and sharing food. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "A receipt slipped out of Mum’s travel diary. Idris recognised the word Mina, but the next word was new. Hady was a sacrificial offering connected with pilgrimage.",
+  "sections": [
+    {
+      "heading": "A Receipt From Mina",
+      "label": "Grade 6 · C9",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Mum had performed Tamattu. Her group had arranged the offering through a trusted service on her behalf. She showed him where the guide explained that Qiran also normally includes an offering.",
+        "Idris wondered why the diary also mentioned families receiving food. In Surah al-Hajj he found instructions about feeding people in need from the animals offered.",
+        "The next verse turned his attention from the amount of meat to the piety of the worshipper. He slid the receipt back into the diary, beside Mum’s note about gratitude."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Hady is an act of worship that can also provide food to others."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "22:36–37",
+      "url": "https://quran.com/22/36-37",
+      "usage": "Background for the lesson on Hady and sharing food."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Nusuk",
+      "locator": "Hajj rituals",
+      "url": "https://hajj.nusuk.sa/nusuk/hajj-rituals",
+      "usage": "Background for the lesson on Hady and sharing food."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "C9 · Hady and sharing food · printed p. 299",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=301",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

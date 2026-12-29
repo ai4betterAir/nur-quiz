@@ -1,0 +1,58 @@
+{
+  "id": "faith6_route",
+  "title": "Postcards Without Dates",
+  "subtitle": "Following the Hajj journey",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith6_route",
+  "status": "draft",
+  "editorialNote": "Grade 6 · C6 · Following the Hajj journey. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Grandad’s postcards from Hajj had slipped out of their album. The first showed tents at Mina, where his group had spent the eighth day of Dhul Hijjah before travelling on.",
+  "sections": [
+    {
+      "heading": "Postcards Without Dates",
+      "label": "Grade 6 · C6",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The next described the ninth day at Arafat. Grandad had spent the afternoon there praying and asking Allah for forgiveness. The group left after sunset.",
+        "One card mentioned a night in the open at Muzdalifah. In the morning they went back to Mina. Nabil had thought a place could appear only once in the album.",
+        "He put Mina on the route twice. A later card described the large pillar at the Jamarat and another described tawaf in Makkah. Nabil drew arrows between the cards so a reader could follow this particular journey."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "In this account the pilgrims travel from Mina to Arafat, then to Muzdalifah and back to Mina."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Nusuk",
+      "locator": "Hajj rituals",
+      "url": "https://hajj.nusuk.sa/nusuk/hajj-rituals",
+      "usage": "Background for the lesson on Following the Hajj journey."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:198–199",
+      "url": "https://quran.com/2/198-199",
+      "usage": "Background for the lesson on Following the Hajj journey."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "C6 · Following the Hajj journey · printed p. 259",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=261",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

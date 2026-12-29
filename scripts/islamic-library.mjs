@@ -107,7 +107,9 @@ export const groups = [
       section("Grade 3", book("faith3", beginner), book("tarbiyah3", beginner)),
       section("Grade 4", book("faith4", intermediate)),
       section("Grade 5", book("faith5", intermediate)),
-      section("Grade 7 · Books 7a and 7b", book("faith7a", intermediate), book("faith7b", intermediate))
+      { ...section("Grade 6", book("faith6", intermediate)), anchor: "grade-6" },
+      // Keep the original Grade 7 bookmark when inserting Grade 6.
+      { ...section("Grade 7 · Books 7a and 7b", book("faith7a", intermediate), book("faith7b", intermediate)), anchor: "courses-guides-section-7" }
     ]
   }
 ];

@@ -1,0 +1,58 @@
+{
+  "id": "faith6_plain",
+  "title": "The Missing Plain",
+  "subtitle": "Essential rites of Hajj",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith6_plain",
+  "status": "draft",
+  "editorialNote": "Grade 6 · C5 · Essential rites of Hajj. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Farah built a model of the pilgrimage sites. It had a careful outline of the Kaaba and two small hills. Her grandfather studied it and asked where the pilgrims would spend the ninth day of Dhul Hijjah.",
+  "sections": [
+    {
+      "heading": "The Missing Plain",
+      "label": "Grade 6 · C5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "She had left out the plain of Arafat. Being present there at the prescribed time is essential to Hajj. She cleared a broad space and added the name.",
+        "Grandfather asked her to trace two other rites. Farah moved a counter around the Kaaba for tawaf. For sa’i she moved it between Safa and Marwah.",
+        "Her teacher gave her a final card marked ihram. Farah almost built another landmark. Then she put the card beside the pilgrim. Ihram is the sacred state a pilgrim enters with intention."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Ihram is a sacred state. Tawaf, sa’i and presence at Arafat are distinct parts of Hajj."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Nusuk",
+      "locator": "Hajj rituals",
+      "url": "https://hajj.nusuk.sa/nusuk/hajj-rituals",
+      "usage": "Background for the lesson on Essential rites of Hajj."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Sahih Muslim",
+      "locator": "1218a",
+      "url": "https://sunnah.com/muslim:1218a",
+      "usage": "Background for the lesson on Essential rites of Hajj."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "C5 · Essential rites of Hajj · printed p. 251",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=253",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

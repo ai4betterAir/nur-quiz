@@ -1,0 +1,49 @@
+{
+  "id": "faith6_pledge",
+  "title": "The Last Signature",
+  "subtitle": "Conviction under pressure",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith6_pledge",
+  "status": "draft",
+  "editorialNote": "Grade 6 · J1 · Conviction under pressure. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "The robotics team needed one more signature to confirm that every part of its machine had been built at school. Hanan held the pen. She recognised a motor housing her uncle had made at home.",
+  "sections": [
+    {
+      "heading": "The Last Signature",
+      "label": "Grade 6 · J1",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Her teammates argued that the housing was just a cover. Nobody would check inside. Hanan read the declaration aloud. It said every part, including the covers.",
+        "She put down the pen and rang the organiser. They could enter the demonstration class, or make a replacement before noon. They had forty minutes and a piece of scrap plastic.",
+        "Their new cover was crooked but it worked. Hanan signed at eleven fifty-eight. The team finished fourth. When she kept a copy of the form, her friends understood why she was proud of it."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Honesty matters even if nobody is likely to check."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:135",
+      "url": "https://quran.com/4/135",
+      "usage": "Background for the lesson on Conviction under pressure."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "J1 · Conviction under pressure · printed p. 659",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=661",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

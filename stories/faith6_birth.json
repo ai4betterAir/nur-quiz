@@ -1,0 +1,67 @@
+{
+  "id": "faith6_birth",
+  "title": "The Card Beside the Cradle",
+  "subtitle": "Remembering Allah at an aqiqah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith6_birth",
+  "status": "draft",
+  "editorialNote": "Grade 6 · D1 · Remembering Allah at an aqiqah. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "At her baby brother’s aqiqah, Amina had a job. She was to write a little card explaining why family and neighbours were sharing a meal. She began with the baby’s name.",
+  "sections": [
+    {
+      "heading": "The Card Beside the Cradle",
+      "label": "Grade 6 · D1",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Grandpa explained that an aqiqah is a sacrifice offered in gratitude to Allah for a child. The baby was the reason for their thanks, and Allah was the One they thanked.",
+        "Together they read about mentioning Allah’s name at the time of slaughter and asking Him to accept an offering. Amina chose to include the meaning of that prayer on her card.",
+        "Her first card had described only the feast. The new one ended, “May Allah accept this from our family.” Amina attached a copy to the meal going to a neighbour who could not attend."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "ref-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An aqiqah expresses gratitude to Allah for a child."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "6:118",
+      "url": "https://quran.com/6/118",
+      "usage": "Background for the lesson on Remembering Allah at an aqiqah."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Sahih Muslim",
+      "locator": "1967",
+      "url": "https://sunnah.com/muslim:1967",
+      "usage": "Background for the lesson on Remembering Allah at an aqiqah."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "5472",
+      "url": "https://sunnah.com/bukhari:5472",
+      "usage": "Background for the lesson on Remembering Allah at an aqiqah."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "D1 · Remembering Allah at an aqiqah · printed p. 338",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=340",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

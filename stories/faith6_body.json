@@ -1,0 +1,49 @@
+{
+  "id": "faith6_body",
+  "title": "One Hand in a Sling",
+  "subtitle": "Takaful and mutual care",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith6_body",
+  "status": "draft",
+  "editorialNote": "Grade 6 · I8 · Takaful and mutual care. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "After a fall, Maryam returned to school with one arm in a sling. Her classmates offered to carry her bag. Nobody noticed that she could not hold a ruler and draw a line at the same time.",
+  "sections": [
+    {
+      "heading": "One Hand in a Sling",
+      "label": "Grade 6 · I8",
+      "certainty": "editorial",
+      "paragraphs": [
+        "A hadith compares believers in their mutual compassion to a body. When one part hurts, the rest of the body responds. The class wondered whether their first offer had met Maryam’s needs.",
+        "They asked her. She wanted someone to steady the ruler, not to draw the diagram for her. A classmate held it in place while Maryam plotted each point herself.",
+        "At the end of the lesson, Maryam spotted a reversed scale on her partner’s graph and helped fix it. Help had travelled in both directions across a single desk."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Mutual care begins with asking what help someone needs."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "6011",
+      "url": "https://sunnah.com/bukhari:6011",
+      "usage": "Background for the lesson on Takaful and mutual care."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "I8 · Takaful and mutual care · printed p. 651",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=653",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

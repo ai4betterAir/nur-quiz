@@ -1,0 +1,49 @@
+{
+  "id": "faith6_caravan",
+  "title": "Two Seasons on a Map",
+  "subtitle": "Surah Quraysh",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith6_caravan",
+  "status": "draft",
+  "editorialNote": "Grade 6 · H5 · Surah Quraysh. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Laila marked winter and summer on opposite sides of a map of Makkah. She had expected a geography lesson. Her teacher opened Surah Quraysh and asked what made regular journeys possible.",
+  "sections": [
+    {
+      "heading": "Two Seasons on a Map",
+      "label": "Grade 6 · H5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The surah recalls the familiar journeys of Quraysh. Laila imagined traders setting out with goods and families depending on their safe return. A route on paper seemed very simple compared with a real journey.",
+        "At the centre of the map she marked the Kaaba. The surah calls on Quraysh to worship the Lord of this House, who fed them against hunger and gave them security against fear.",
+        "Laila changed her map key. Beside the arrows for travel she drew a bowl and a sheltered doorway. Her caption asked readers to remember the One who made ordinary life possible."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Surah Quraysh links the blessings of food and security to worship of the Lord of the Kaaba."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "106:1–4",
+      "url": "https://quran.com/106/1-4",
+      "usage": "Background for the lesson on Surah Quraysh."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "H5 · Surah Quraysh · printed p. 625",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=627",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

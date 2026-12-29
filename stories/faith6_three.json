@@ -1,0 +1,58 @@
+{
+  "id": "faith6_three",
+  "title": "Three Pilgrims at One Table",
+  "subtitle": "Ifrad, Qiran and Tamattu",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith6_three",
+  "status": "draft",
+  "editorialNote": "Grade 6 · C8 · Ifrad, Qiran and Tamattu. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "At supper, three relatives compared their Hajj journeys. Ibrahim had entered ihram for Hajj alone. His niece wrote Ifrad beside his name on a folded card.",
+  "sections": [
+    {
+      "heading": "Three Pilgrims at One Table",
+      "label": "Grade 6 · C8",
+      "certainty": "editorial",
+      "paragraphs": [
+        "His brother had intended Umrah and Hajj together and remained in ihram between them. That combination was called Qiran.",
+        "Their cousin had performed Umrah during the Hajj months, left ihram and later entered ihram again for Hajj in the same year. She had followed Tamattu.",
+        "The niece had written only the names of cities on the back of her card. She crossed them out. To tell the three forms apart she needed to ask about intention and whether ihram continued."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Intention and the continuity of ihram help distinguish the three forms of Hajj."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Nusuk",
+      "locator": "Hajj rituals",
+      "url": "https://hajj.nusuk.sa/nusuk/hajj-rituals",
+      "usage": "Background for the lesson on Ifrad, Qiran and Tamattu."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:196",
+      "url": "https://quran.com/2/196",
+      "usage": "Background for the lesson on Ifrad, Qiran and Tamattu."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "C8 · Ifrad, Qiran and Tamattu · printed p. 291",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=293",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

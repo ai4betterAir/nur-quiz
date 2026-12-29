@@ -1,0 +1,58 @@
+{
+  "id": "faith6_jewel",
+  "title": "The Necklace in the Blue Box",
+  "subtitle": "Accepting loss and returning a trust",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith6_jewel",
+  "status": "draft",
+  "editorialNote": "Grade 6 · J5 · Accepting loss and returning a trust. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "For six months, a silver necklace in a blue box had lived in Yasmin’s drawer. Her aunt had left it with her for safekeeping while she lived overseas. Yasmin liked to look at its tiny stars.",
+  "sections": [
+    {
+      "heading": "The Necklace in the Blue Box",
+      "label": "Grade 6 · J5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "One Sunday her aunt asked for it back. Yasmin felt an unexpected pang of loss. She had begun to picture herself wearing the necklace on graduation day.",
+        "Mum sat beside her while she checked every clasp. “You can miss something and still give it back,” she said. They talked about amanah and how a long time in one’s care does not change ownership.",
+        "Yasmin returned the box and told her aunt which star she liked best. That evening she drew the necklace from memory. She could keep the drawing without keeping what had been entrusted to her."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An entrusted object remains the property of its owner."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:156",
+      "url": "https://quran.com/2/156",
+      "usage": "Background for the lesson on Accepting loss and returning a trust."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:58",
+      "url": "https://quran.com/4/58",
+      "usage": "Background for the lesson on Accepting loss and returning a trust."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "J5 · Accepting loss and returning a trust · printed p. 669",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=671",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

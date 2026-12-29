@@ -1,0 +1,49 @@
+{
+  "id": "faith6_greeting",
+  "title": "The Quiet End of the Table",
+  "subtitle": "Ulfah and warmth between people",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith6_greeting",
+  "status": "draft",
+  "editorialNote": "Grade 6 · I3 · Ulfah and warmth between people. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Every afternoon, chess club began with a clatter of boards at one end of the table. At the other, two newcomers watched quietly. Neither had played a game in a week.",
+  "sections": [
+    {
+      "heading": "The Quiet End of the Table",
+      "label": "Grade 6 · I3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "The club captain, Sana, heard a hadith linking love between believers with spreading the greeting of peace. She wondered who actually heard her greeting when she rushed straight to her friends.",
+        "On Monday she walked to the quiet end first. She offered salam, learnt both names and asked whether they would teach her a move. One boy showed her a clever opening.",
+        "By Friday the new players were greeting people at the door. Sana recognised ulfah, the warmth that makes it easier to be together, in the way they pulled up an extra chair before anyone asked."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Spreading salam helps build affection and a sense of belonging."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih Muslim",
+      "locator": "54a",
+      "url": "https://sunnah.com/muslim:54a",
+      "usage": "Background for the lesson on Ulfah and warmth between people."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "I3 · Ulfah and warmth between people · printed p. 641",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=643",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

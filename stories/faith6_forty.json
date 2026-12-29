@@ -1,0 +1,58 @@
+{
+  "id": "faith6_forty",
+  "title": "Forty Squares and One Coin",
+  "subtitle": "Calculating zakat on savings",
+  "subjectId": "islamic-history",
+  "topicId": "islam_fiqh",
+  "quizBank": "faith6_forty",
+  "status": "draft",
+  "editorialNote": "Grade 6 · C2 · Calculating zakat on savings. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "In a classroom exercise, a fictional saver had twenty thousand dollars in eligible savings. The question said the wealth had stayed above the nisab, the minimum threshold, for a full lunar year.",
+  "sections": [
+    {
+      "heading": "Forty Squares and One Coin",
+      "label": "Grade 6 · C2",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Haris read the rate for the example as two and a half per cent. His calculator showed five thousand dollars. “That’s a quarter of everything,” his partner objected.",
+        "They drew forty equal squares. Two and a half per cent is one fortieth. Each square represented five hundred dollars, so they shaded just one.",
+        "Haris checked by multiplying five hundred by forty. He added a note that the class had already been told which savings qualified. In real cases, families may need guidance about what to include."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "For the eligible savings in this example, 2.5 per cent means one part in forty."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Islamic Relief UK",
+      "locator": "Zakat facts",
+      "url": "https://www.islamic-relief.org.uk/giving/islamic-giving/zakat/zakat-facts/",
+      "usage": "Background for the lesson on Calculating zakat on savings."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "9:60",
+      "url": "https://quran.com/9/60",
+      "usage": "Background for the lesson on Calculating zakat on savings."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "C2 · Calculating zakat on savings · printed p. 219",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=221",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

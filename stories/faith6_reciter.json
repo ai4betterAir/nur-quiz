@@ -1,0 +1,58 @@
+{
+  "id": "faith6_reciter",
+  "title": "The Listener’s Tears",
+  "subtitle": "Abdullah ibn Masud",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith6_reciter",
+  "status": "draft",
+  "editorialNote": "Grade 6 · G2 · Abdullah ibn Masud. A retelling based on the sources below. Independent scholarly review is pending.",
+  "summary": "Abdullah ibn Masud knew the Qur’an well. One day the Prophet Muhammad ﷺ asked him to recite it aloud for him. The request took Abdullah by surprise.",
+  "sections": [
+    {
+      "heading": "The Listener’s Tears",
+      "label": "Grade 6 · G2",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Abdullah wondered how he could recite to the very person to whom the Qur’an had been revealed. The Prophet wanted to hear it from another person.",
+        "He began Surah an-Nisa. He reached the verse about a witness being brought from every community and the Prophet being brought as a witness over his people.",
+        "The Prophet indicated that Abdullah could stop. When Abdullah looked at him, his eyes were filled with tears. The person who taught others to recite had also shown them how deeply one could listen."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Attentive listening is part of learning from the Qur’an."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "5050",
+      "url": "https://sunnah.com/bukhari:5050",
+      "usage": "Background for the lesson on Abdullah ibn Masud."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:41",
+      "url": "https://quran.com/4/41",
+      "usage": "Background for the lesson on Abdullah ibn Masud."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "G2 · Abdullah ibn Masud · printed p. 551",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=553",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

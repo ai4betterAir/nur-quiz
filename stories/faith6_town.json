@@ -1,0 +1,58 @@
+{
+  "id": "faith6_town",
+  "title": "The Lights Beyond the Hill",
+  "subtitle": "Entering a town and seeking safety",
+  "subjectId": "islamic-history",
+  "topicId": "islam_worship",
+  "quizBank": "faith6_town",
+  "status": "draft",
+  "editorialNote": "Grade 6 · D3 · Entering a town and seeking safety. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "After dark the bus rounded a hill and lights appeared across the valley. Mum made a quiet prayer for good in the town they were entering and protection from harm.",
+  "sections": [
+    {
+      "heading": "The Lights Beyond the Hill",
+      "label": "Grade 6 · D3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "At their stop, she reminded Zaid of a prayer seeking refuge in Allah’s perfect words from the harm of what He created. They checked the address together before leaving the station.",
+        "The next morning, a young guide described Musa leaving a city in fear and asking Allah to save him from wrongdoing people. Zaid realised a prayer for protection could also be a plea for freedom from oppression.",
+        "On the ride home Zaid saw the lights again. This time he remembered a cousin facing bullying. He prayed for her, then sat with her while she told a trusted adult what had happened."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Asking Allah for protection goes hand in hand with sensible precautions."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "28:21",
+      "url": "https://quran.com/28/21",
+      "usage": "Background for the lesson on Entering a town and seeking safety."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Sahih Muslim",
+      "locator": "2708a",
+      "url": "https://sunnah.com/muslim:2708a",
+      "usage": "Background for the lesson on Entering a town and seeking safety."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "D3 · Entering a town and seeking safety · printed p. 351",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=353",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

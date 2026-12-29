@@ -1,0 +1,58 @@
+{
+  "id": "faith6_voice",
+  "title": "A Recording in the Roof",
+  "subtitle": "Jinn and the unseen",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith6_voice",
+  "status": "draft",
+  "editorialNote": "Grade 6 · A5 · Jinn and the unseen. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Each night a scratch echoed above Amira’s room. A cousin heard a recording and sent a dramatic reply. “You’ve recorded a jinn!” By morning half the family had the clip.",
+  "sections": [
+    {
+      "heading": "A Recording in the Roof",
+      "label": "Grade 6 · A5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Amira read the opening of Surah al-Jinn. It describes a group of jinn listening to the Qur’an and believing in its guidance.",
+        "Further on, the jinn describe differences among themselves. Some are righteous and others are not. Her cousin’s claim that every jinn was wicked did not fit the passage.",
+        "A roofer found a loose branch scraping the gutter. Amira sent a second clip, this time showing the branch moving. Belief in the unseen had given her no reason to guess the cause of a particular sound."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Qur’an teaches about the unseen. An unexplained sound still calls for investigation."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "72:1–2",
+      "url": "https://quran.com/72/1-2",
+      "usage": "Background for the lesson on Jinn and the unseen."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "72:11",
+      "url": "https://quran.com/72/11",
+      "usage": "Background for the lesson on Jinn and the unseen."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "A5 · Jinn and the unseen · printed p. 71",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=73",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

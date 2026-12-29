@@ -1,0 +1,49 @@
+{
+  "id": "faith6_shade",
+  "title": "Room in the Shade",
+  "subtitle": "Virtue and kindness to animals",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith6_shade",
+  "status": "draft",
+  "editorialNote": "Grade 6 · J3 · Virtue and kindness to animals. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Farid helped his aunt deliver water at a summer fair. Beyond the last tent a dog lay panting beside an empty bowl. Each time the queue moved, the bowl slid further into the sun.",
+  "sections": [
+    {
+      "heading": "Room in the Shade",
+      "label": "Grade 6 · J3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "He remembered a report about a thirsty man who drank from a well, then recognised the same thirst in a dog. The man made another effort to bring it water.",
+        "Farid told his aunt. She found the owner, who moved the dog into the shade and refilled its bowl. Farid marked out space so the queue could pass without disturbing it.",
+        "The fair closed with a speech thanking the stallholders. Nobody mentioned the small patch of shade. Farid thought of the teaching that kindness to a living creature can bring reward, even when the crowd never notices."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Compassion includes noticing and responding to the needs of animals."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "2363",
+      "url": "https://sunnah.com/bukhari:2363",
+      "usage": "Background for the lesson on Virtue and kindness to animals."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "J3 · Virtue and kindness to animals · printed p. 665",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=667",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

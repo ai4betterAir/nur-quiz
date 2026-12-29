@@ -1,0 +1,49 @@
+{
+  "id": "faith6_desk",
+  "title": "The Desk by the Window",
+  "subtitle": "Hubb and wanting good for others",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith6_desk",
+  "status": "draft",
+  "editorialNote": "Grade 6 · I6 · Hubb and wanting good for others. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "There was one desk by the library window with a working power point. Yusuf always reached it first. Without that socket, his old laptop rarely lasted until the end of study club.",
+  "sections": [
+    {
+      "heading": "The Desk by the Window",
+      "label": "Grade 6 · I6",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Then he noticed Hamid copying an essay by hand. His battery had run flat. Yusuf recognised the look on his face and remembered how much he hated losing a paragraph.",
+        "A hadith taught Yusuf to love for his brother what he loved for himself. He wanted enough power to finish his work. Hamid needed exactly that too.",
+        "Yusuf checked his battery. It was nearly full. He moved to the next desk and they agreed to switch when necessary. Both essays were ready before the librarian turned out the lights."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Wanting good for others can change how we share a scarce resource."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "13",
+      "url": "https://sunnah.com/bukhari:13",
+      "usage": "Background for the lesson on Hubb and wanting good for others."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "I6 · Hubb and wanting good for others · printed p. 647",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=649",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

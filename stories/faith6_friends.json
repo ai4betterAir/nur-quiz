@@ -1,0 +1,49 @@
+{
+  "id": "faith6_friends",
+  "title": "The Name on the Envelope",
+  "subtitle": "The friends of Allah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith6_friends",
+  "status": "draft",
+  "editorialNote": "Grade 6 · A2 · The friends of Allah. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "A visitor left a plain envelope at the community garden. Inside was enough money to fix the leaking tank. “It must be from a wali,” said Bilal. He wanted to find the donor.",
+  "sections": [
+    {
+      "heading": "The Name on the Envelope",
+      "label": "Grade 6 · A2",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Grandma explained that awliya is the plural of wali. When the Qur’an describes friends of Allah, it mentions faith and taqwa, being mindful of Allah.",
+        "Bilal had imagined a famous person. Grandma asked whether a photograph could show what someone believed or why they gave. Bilal put his list of likely names away.",
+        "He helped fit the new seal. When the garden committee asked what to put on the thank-you card, he wrote, “To the neighbour who saved our seedlings.” They could thank someone without claiming to know their rank with Allah."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Faith and mindfulness of Allah matter more than public recognition."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "10:62–64",
+      "url": "https://quran.com/10/62-64",
+      "usage": "Background for the lesson on The friends of Allah."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "A2 · The friends of Allah · printed p. 19",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=21",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "faith6_hill",
+  "title": "The View From the Hill",
+  "subtitle": "The Battle of Uhud",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith6_hill",
+  "status": "draft",
+  "editorialNote": "Grade 6 · F2 · The Battle of Uhud. A retelling based on the sources below. Independent scholarly review is pending.",
+  "summary": "A year after Badr, the army of Quraysh approached Madinah. Near Mount Uhud, the Prophet ﷺ placed archers under Abdullah ibn Jubayr to guard an approach to the Muslim force.",
+  "sections": [
+    {
+      "heading": "The View From the Hill",
+      "label": "Grade 6 · F2",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Their instruction was to remain in position whatever happened below. When many opponents began to retreat, some archers thought the fighting was over. Their leader reminded them of the order.",
+        "Many left despite the reminder. The gap exposed the Muslims to attack. The course of the battle changed, the Prophet was wounded and many Companions lost their lives.",
+        "After this painful loss, the Qur’an directed the Prophet to pardon his companions, seek forgiveness for them and consult them. Those who had made a mistake still had a place in rebuilding trust."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "ref-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Uhud teaches the importance of keeping a responsibility even when circumstances seem to change."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "3:152–159",
+      "url": "https://quran.com/3/152-159",
+      "usage": "Background for the lesson on The Battle of Uhud."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "3039",
+      "url": "https://sunnah.com/bukhari:3039",
+      "usage": "Background for the lesson on The Battle of Uhud."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "4075",
+      "url": "https://sunnah.com/bukhari:4075",
+      "usage": "Background for the lesson on The Battle of Uhud."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "F2 · The Battle of Uhud · printed p. 461",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=463",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

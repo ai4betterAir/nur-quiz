@@ -1,0 +1,58 @@
+{
+  "id": "faith6_ramp",
+  "title": "An Empty Coin Purse",
+  "subtitle": "Voluntary charity",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith6_ramp",
+  "status": "draft",
+  "editorialNote": "Grade 6 · C3 · Voluntary charity. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "The school had declared a day of sadaqah. Mariam opened her coin purse at the gate and found a single button. She nearly went home for money.",
+  "sections": [
+    {
+      "heading": "An Empty Coin Purse",
+      "label": "Grade 6 · C3",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Near the library a fallen cardboard display blocked the ramp. Mariam and a friend moved it aside. A parent pushing a pram thanked them.",
+        "Inside, the teacher described a hadith in which removing an obstacle from a path and speaking a good word both count as charity. Mariam looked back at the ramp.",
+        "That afternoon she helped a nervous new pupil find the bus and told him she had once missed it too. Her purse was still empty. Her list of things she could give had grown."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A kind word or a cleared path can be a form of charity."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "2989",
+      "url": "https://sunnah.com/bukhari:2989",
+      "usage": "Background for the lesson on Voluntary charity."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "2:263",
+      "url": "https://quran.com/2/263",
+      "usage": "Background for the lesson on Voluntary charity."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "C3 · Voluntary charity · printed p. 227",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=229",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

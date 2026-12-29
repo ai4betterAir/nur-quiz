@@ -1,0 +1,67 @@
+{
+  "id": "faith6_treaty",
+  "title": "A Journey That Ended Early",
+  "subtitle": "The Treaty of Hudaybiyyah",
+  "subjectId": "islamic-history",
+  "topicId": "islam_seerah",
+  "quizBank": "faith6_treaty",
+  "status": "draft",
+  "editorialNote": "Grade 6 · F4 · The Treaty of Hudaybiyyah. A retelling based on the sources below. Independent scholarly review is pending.",
+  "summary": "In the sixth year after the Hijrah, the Prophet ﷺ and his companions set out from Madinah intending to perform Umrah. They were stopped near Makkah at Hudaybiyyah.",
+  "sections": [
+    {
+      "heading": "A Journey That Ended Early",
+      "label": "Grade 6 · F4",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Negotiations followed. One term of the agreement meant that the Muslims would go home without entering Makkah that year. They could return for their pilgrimage the following year.",
+        "The Prophet accepted the treaty. When the disappointed pilgrims hesitated, Umm Salamah advised him to go out and carry out the concluding rites himself. His companions followed his example.",
+        "The Muslims returned without completing the journey they had planned. Yet the opening of Surah al-Fath spoke of a clear victory. The truce gave people a chance to meet and hear each other without fighting."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "ref-3",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "An agreement that disappoints people immediately can still open the way to peace."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "48:1–3",
+      "url": "https://quran.com/48/1-3",
+      "usage": "Background for the lesson on The Treaty of Hudaybiyyah."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "48:18",
+      "url": "https://quran.com/48/18",
+      "usage": "Background for the lesson on The Treaty of Hudaybiyyah."
+    },
+    {
+      "id": "ref-3",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "2731",
+      "url": "https://sunnah.com/bukhari:2731",
+      "usage": "Background for the lesson on The Treaty of Hudaybiyyah."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "F4 · The Treaty of Hudaybiyyah · printed p. 503",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=505",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "faith6_bridge",
+  "title": "A Bridge of Two Colours",
+  "subtitle": "The Companions",
+  "subjectId": "islamic-history",
+  "topicId": "islam_history",
+  "quizBank": "faith6_bridge",
+  "status": "draft",
+  "editorialNote": "Grade 6 · A1 · The Companions. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Sami painted every Companion on his map with the same blue dot. Then he reached the account of the move from Makkah to Madinah. How could a dot show who travelled and who made room?",
+  "sections": [
+    {
+      "heading": "A Bridge of Two Colours",
+      "label": "Grade 6 · A1",
+      "certainty": "editorial",
+      "paragraphs": [
+        "He cut out blue arrows for the Muhajirun, the emigrants who left their homes for their faith. The arrows ended in a crowded corner of the map.",
+        "A friend added green circles for the Ansar. These helpers in Madinah welcomed the newcomers and shared what they had, even when they needed it themselves.",
+        "At the exhibition, a pupil asked which colour meant Companion. Sami joined the colours in a little bridge. Both groups included people who had met the Prophet ﷺ as believers and died as Muslims."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "The Muhajirun and the Ansar played different roles in the same community of believers."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "9:100",
+      "url": "https://quran.com/9/100",
+      "usage": "Background for the lesson on The Companions."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "59:9",
+      "url": "https://quran.com/59/9",
+      "usage": "Background for the lesson on The Companions."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "A1 · The Companions · printed p. 11",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=13",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

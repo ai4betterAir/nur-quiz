@@ -1,0 +1,49 @@
+{
+  "id": "faith6_path",
+  "title": "A Question Worth the Walk",
+  "subtitle": "Ilm and seeking knowledge",
+  "subjectId": "islamic-history",
+  "topicId": "islam_hadith",
+  "quizBank": "faith6_path",
+  "status": "draft",
+  "editorialNote": "Grade 6 · I9 · Ilm and seeking knowledge. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "Rashid’s grandfather wrote a word in Arabic on a parcel. Two translation apps gave different meanings. The library was a long walk away, and Rashid nearly picked the answer he liked better.",
+  "sections": [
+    {
+      "heading": "A Question Worth the Walk",
+      "label": "Grade 6 · I9",
+      "certainty": "editorial",
+      "paragraphs": [
+        "His sister reminded him of a hadith about someone taking a path in search of knowledge and Allah making a path to Paradise easier for that person. They set out with the whole label.",
+        "The librarian showed them how to find the word in a dictionary. Its neighbours in the sentence helped them choose between two possible meanings. They checked their choice with Grandfather.",
+        "On the walk home, Rashid made a note of the steps. The next time an app gave him a doubtful answer, he would know how to investigate it. The walk had taught him more than one word."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "A careful search for knowledge can teach a method that works beyond one question."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Sahih Muslim",
+      "locator": "2699a",
+      "url": "https://sunnah.com/muslim:2699a",
+      "usage": "Background for the lesson on Ilm and seeking knowledge."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "I9 · Ilm and seeking knowledge · printed p. 653",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=655",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

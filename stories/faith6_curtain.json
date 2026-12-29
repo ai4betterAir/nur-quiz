@@ -1,0 +1,58 @@
+{
+  "id": "faith6_curtain",
+  "title": "A Gap in the Curtain",
+  "subtitle": "Modesty and privacy",
+  "subjectId": "islamic-history",
+  "topicId": "islam_manners",
+  "quizBank": "faith6_curtain",
+  "status": "draft",
+  "editorialNote": "Grade 6 · B4 · Modesty and privacy. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "At the swimming carnival, a curtain between the changing area and the corridor came loose. Lina noticed a gap just as a group arrived with phones ready for team pictures.",
+  "sections": [
+    {
+      "heading": "A Gap in the Curtain",
+      "label": "Grade 6 · B4",
+      "certainty": "editorial",
+      "paragraphs": [
+        "She looked away and asked everyone to keep their cameras down. The Qur’an teaches believing men and women to lower their gaze. Respect for privacy begins with the person looking.",
+        "Lina felt awkward telling the organiser. Then she thought about haya, the sense of modesty that can guide a person away from wrongdoing. Here it gave her a reason to speak.",
+        "The organiser secured the curtain and moved the photo session to the oval. The team got its picture without anyone having to wonder who might be behind them."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "ref-2",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Respecting privacy can mean looking away and speaking up."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "24:30–31",
+      "url": "https://quran.com/24/30-31",
+      "usage": "Background for the lesson on Modesty and privacy."
+    },
+    {
+      "id": "ref-2",
+      "kind": "primary",
+      "title": "Sahih al-Bukhari",
+      "locator": "24",
+      "url": "https://sunnah.com/bukhari:24",
+      "usage": "Background for the lesson on Modesty and privacy."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "B4 · Modesty and privacy · printed p. 165",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=167",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

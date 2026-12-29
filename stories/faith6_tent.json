@@ -1,0 +1,49 @@
+{
+  "id": "faith6_tent",
+  "title": "A Picnic in Three Languages",
+  "subtitle": "Arabic prepositions, ordinals and fractions",
+  "subjectId": "islamic-history",
+  "topicId": "islam_quran",
+  "quizBank": "faith6_tent",
+  "status": "draft",
+  "editorialNote": "Grade 6 · D5 · Arabic prepositions, ordinals and fractions. An original fictional example illustrating the lesson. Independent scholarly review is pending.",
+  "summary": "The visiting cousins spoke Arabic, English and Bengali. To help them find the picnic, Yasmin drew three tents. Inside one she wrote fi, meaning in. On a plate she wrote the word ala, meaning on.",
+  "sections": [
+    {
+      "heading": "A Picnic in Three Languages",
+      "label": "Grade 6 · D5",
+      "certainty": "editorial",
+      "paragraphs": [
+        "Her brother pointed to the first tent, al-awwal. The family had booked the second one, al-thani. Yasmin circled it and left the third, al-thalith, unmarked.",
+        "Inside, they divided a round loaf. One half was a nisf. Cutting that half into two equal pieces gave two quarters. Each quarter of the original loaf was a rubʿ.",
+        "A cousin placed a quarter on a plate in the second tent. Yasmin laughed. One snack had given them a fraction for how much, an ordinal for which tent and prepositions for where it was."
+      ],
+      "sourceIds": [
+        "ref-1",
+        "book"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "Prepositions show relationships, ordinals indicate order and fractions describe parts of a whole."
+  ],
+  "sources": [
+    {
+      "id": "ref-1",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "4:11",
+      "url": "https://quran.com/4/11",
+      "usage": "Background for the lesson on Arabic prepositions, ordinals and fractions."
+    },
+    {
+      "id": "book",
+      "kind": "curriculum",
+      "title": "My Faith Islam · Grade 6",
+      "locator": "D5 · Arabic prepositions, ordinals and fractions · printed p. 355",
+      "file": "my_faith_islam_6.pdf",
+      "url": "https://www.islamicstudiesresources.com/uploads/1/9/8/1/19819855/my_faith_islam_6.pdf#page=357",
+      "usage": "Feizel Chothia and Naeema Desai. Topic and sequence for an original Grade 6 reading."
+    }
+  ]
+}

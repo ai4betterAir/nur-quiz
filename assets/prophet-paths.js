@@ -20,8 +20,8 @@ const PROPHET_PATHS = [
     ] },
   { id: "hud", title: "Hud", aliases: "Aad Ad",
     stages: [
-      ["The call to ʿAd", ["prophet_hud", "saadi_hud", "early_more_heights", "saadi_more_gifts"]],
-      ["A cloud and a warning", ["firstquran_cloud", "early_rain", "guide_early_days_prophets:2"]],
+      ["The call to ʿAd", ["prophet_hud", "saadi_hud", "early_more_heights", "saadi_more_gifts", "faith6_columns"]],
+      ["A cloud and a warning", ["faith6_cloud", "firstquran_cloud", "early_rain", "guide_early_days_prophets:2"]],
     ] },
   { id: "salih", title: "Salih", aliases: "Saleh Thamud",
     stages: [
@@ -53,7 +53,7 @@ const PROPHET_PATHS = [
     ] },
   { id: "ayyub", title: "Ayyub", aliases: "Ayub Job",
     stages: [
-      ["Patience, prayer and relief", ["prophet_ayyoob", "early_more_visitors", "saadi_ayyub", "saadi_more_comfort", "firstquran_spring", "guide_early_days_prophets:5", "guide_early_days_prophets:9"]],
+      ["Patience, prayer and relief", ["faith6_margin", "faith6_spring", "prophet_ayyoob", "early_more_visitors", "saadi_ayyub", "saadi_more_comfort", "firstquran_spring", "guide_early_days_prophets:5", "guide_early_days_prophets:9"]],
     ] },
   { id: "shuayb", title: "Shuʿayb", aliases: "Shuaib Shoaib Madyan Midian",
     stages: [
