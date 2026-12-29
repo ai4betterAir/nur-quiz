@@ -7,7 +7,7 @@
 
   function initialise(lesson) {
     const panel = lesson.closest(".prophet-path");
-    const topicId = panel.closest("#sahaba") ? "islam_history" : panel.closest("#seerah") ? "islam_seerah" : "islam_prophets";
+    const topicId = panel.closest("#sahaba, #islamic-history") ? "islam_history" : panel.closest("#seerah") ? "islam_seerah" : "islam_prophets";
     const storyTitle = panel.querySelector("summary b").textContent;
     const prefix = lesson.dataset.life + "-";
     const get = id => document.getElementById(prefix + id);

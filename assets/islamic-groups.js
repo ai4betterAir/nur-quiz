@@ -33,10 +33,23 @@
     // Old links to individual episodes now lead to the corresponding full story.
     return document.getElementById(hash) || document.getElementById(hash.replace(/-\d+$/, ""));
   }
+  const headings = {
+    prophets: "Choose a prophet or family",
+    sahaba: "Choose a companion",
+    seerah: "Choose a story",
+    "islamic-history": "Choose an event"
+  };
+  function category(panel) {
+    const block = panel.closest(".seerah-block");
+    if (!block) return "prophets lives stories of the prophets";
+    const terms = panel.closest("#islamic-history") ? "Islamic history events timeline" :
+      panel.closest("#sahaba") ? "Sahaba Sahabah Companions Khulafa e Rashideen" :
+        "Seerah Sirah Our Beloved Prophet Muhammad";
+    return searchable([terms, block.dataset.keywords, block.querySelector("h3").textContent].join(" "));
+  }
   const routes = [...library.querySelectorAll(".prophet-path")].map(panel => ({
     panel,
-    category: panel.closest(".seerah-block") ? searchable((panel.closest("#sahaba") ? "Sahaba Sahabah Companions Khulafa e Rashideen " : "Seerah Sirah Our Beloved Prophet Muhammad ") +
-      panel.closest(".seerah-block").dataset.keywords + " " + panel.closest(".seerah-block").querySelector("h3").textContent) : "prophets lives stories of the prophets",
+    category: category(panel),
     storyTerms: searchable(panel.querySelector(".life-prose")?.textContent || ""),
     name: searchable(panel.querySelector("summary b").textContent + " " + panel.dataset.aliases),
     stages: [...panel.querySelectorAll(".path-stage")].map(stage => ({
@@ -128,7 +141,7 @@
     const selected = target?.closest(".study-group");
     filterPaths("", target);
     const choices = legacy.get(hash);
-    heading.textContent = selected?.id === "prophets" ? "Choose a prophet or family" : selected?.id === "sahaba" ? "Choose a companion" : selected?.id === "seerah" ? "Choose a story" : selected ? "Choose a subgroup" : "Choose a group";
+    heading.textContent = selected ? headings[selected.id] || "Choose a subgroup" : "Choose a group";
     menu.hidden = Boolean(selected);
     for (const link of menu.children) link.hidden = Boolean(choices && !choices.includes(link.hash.slice(1)));
     back.hidden = !selected && !choices;

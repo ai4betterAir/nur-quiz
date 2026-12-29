@@ -1,4 +1,4 @@
-import { prophetLibrary, pathCount, seerahLibrary, seerahCount, companionLibrary, companionCount } from "./prophet-library.mjs";
+import { prophetLibrary, pathCount, seerahLibrary, seerahCount, companionLibrary, companionCount, eventLibrary, eventCount } from "./prophet-library.mjs";
 
 // Each collection has one primary home. The quiz catalogue keeps its own topic IDs.
 // Levels describe reading support, not a formal assessment or an age restriction.
@@ -57,7 +57,7 @@ export const groups = [
   },
   {
     id: "islamic-history", title: "Islamic History", image: "islamic-history", quiz: "history",
-    description: "Explore early history, historical records and conquests.",
+    description: "Explore a timeline of faith, migration, learning and change across the Muslim world.",
     sections: [
       section("Creation and early history", book("early-days", advanced), guide("early_days_prophets", advanced)),
       section("Dates and historical records", guide("islamic_history", intermediate)),
@@ -151,12 +151,18 @@ export function renderLibrary(html, stories, readingBooks) {
   <strong>Read guide →</strong>
 </a>`;
   }
+  const collections = new Map([
+    ["prophets", [pathCount + " subgroups", () => prophetLibrary(stories, readingBooks, groups)]],
+    ["seerah", [seerahCount + " stories", seerahLibrary]],
+    ["sahaba", [companionCount + " stories", companionLibrary]],
+    ["islamic-history", [eventCount + " events", eventLibrary]]
+  ]);
   const tiles = groups.map(g => `    <a class="group-link" href="#${g.id}">
       <img src="assets/${g.image}.webp" alt="">
-      <span><b>${escape(g.title)}</b><span>${escape(g.description)}</span><small>${g.id === "seerah" ? seerahCount + " stories" : g.id === "sahaba" ? companionCount + " stories" : (g.id === "prophets" ? pathCount : g.sections.length) + " subgroups"} <span aria-hidden="true">→</span></small></span>
+      <span><b>${escape(g.title)}</b><span>${escape(g.description)}</span><small>${collections.get(g.id)?.[0] ?? g.sections.length + " subgroups"} <span aria-hidden="true">→</span></small></span>
     </a>`).join("\n");
   const panels = groups.map(g => {
-    const paths = g.id === "prophets" ? prophetLibrary(stories, readingBooks, groups) : g.id === "seerah" ? seerahLibrary() : g.id === "sahaba" ? companionLibrary() : "";
+    const paths = collections.get(g.id)?.[1]() ?? "";
     const sections = paths ? [section("Full books and study guides", ...g.sections.flatMap(s => s.items))] : g.sections;
     const content = sections.map(section => `    <details class="subgroup">
       <summary><b>${escape(section.title)}</b><span>${counts(section.items)}</span></summary>

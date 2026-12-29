@@ -299,3 +299,13 @@
   .seerah-jumps a, .seerah-turn a { font-size: 14px; padding: 9px; min-width: 0; }
   .seerah-block .prophet-path summary small { white-space: normal; }
 }
+
+#islamic-history .seerah-jumps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+}
+#islamic-history .seerah-jumps a { line-height: 1.35; }
+#islamic-history .prophet-path > summary small { font-variant-numeric: tabular-nums; }
+@media (max-width: 980px) {
+  #islamic-history .seerah-jumps { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}

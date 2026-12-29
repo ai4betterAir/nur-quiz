@@ -1,6 +1,7 @@
 import * as adam from "./adam-and-eve.mjs";
 import { accounts } from "./prophet-accounts.mjs";
 import { companions } from "./companion-accounts.mjs";
+import { eras } from "./history-events.mjs";
 import { seerah } from "./seerah-accounts.mjs";
 import fs from "node:fs";
 import vm from "node:vm";
@@ -12,6 +13,31 @@ export const pathCount = paths.filter(path => path.id !== "shared").length;
 const escape = s => s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 
 const sourcesByName = {
+  amman: ["https://ammanmessage.com/media/Amman-Message-pdf-booklet-v-2-5-2-08.pdf#page=8", "Amman Message · Three points (PDF)"],
+  hajj2020: ["https://www.who.int/docs/default-source/sri-lanka-documents/5th-edition-august-2020-covid-19-country-case-studies.pdf#page=74", "WHO · Hajj in 2020 (PDF)"],
+  war67: ["https://www.un.org/unispal/en/history", "United Nations · History of the question of Palestine"],
+  andal: ["https://smarthistory.org/the-great-mosque-of-cordoba","Smarthistory · Great Mosque of Córdoba"],
+  mansa: ["https://caravans.library.northwestern.edu/tour/mansa-musas-hajj-to-mecca/","Northwestern University · Mansa Musa’s Hajj"],
+  malacca: ["https://whc.unesco.org/en/list/1223/","UNESCO · Melaka and George Town"],
+  beng: ["https://en.banglapedia.org/index.php?title=Iliyas_Shah","Banglapedia · Iliyas Shah"],
+  bgd: ["https://en.banglapedia.org/index.php?redirect=no&amp;title=Bangalah","Banglapedia · Bangalah"],
+  taj: ["https://whc.unesco.org/en/list/252","UNESCO · Taj Mahal"],
+  plassey: ["https://www.nam.ac.uk/explore/battle-plassey","National Army Museum · Plassey"],
+  modern: ["https://www.nam.ac.uk/explore/decisive-events-indian-mutiny","National Army Museum · Rebellion of 1857"],
+  aus: ["https://recollections.nma.gov.au/issues/vol_2_no2/notes_and_comments/australias_muslim_cameleer_heritage","National Museum of Australia · Cameleers"],
+  ausmos: ["https://sahistoryhub.history.sa.gov.au/places/adelaide-mosque/","History Trust of South Australia · Adelaide Mosque"],
+  indi: ["https://www.naa.gov.au/help-your-research/fact-sheets/indonesian-independence","National Archives of Australia · Indonesian independence"],
+  part: ["https://www.nam.ac.uk/explore/independence-and-partition-1947","National Army Museum · Partition"],
+  pal: ["https://www.un.org/unispal/en/about-the-nakba","United Nations · The Nakba"],
+  oic: ["https://www.oic-oci.org/en/page/1","Organisation of Islamic Cooperation · History"],
+  bd: ["https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The","Banglapedia · War of Liberation"],
+  bos: ["https://www.un.org/en/observances/srebrenica-genocide-commemoration-day/about","United Nations · Srebrenica"],
+  abd: ["https://saudipedia.com/en/when-was-the-unification-of-saudi-arabia-officially-announced","Saudipedia · Unification"],
+  fust: ["https://www.ucl.ac.uk/museums-static/digitalegypt/fustat/info.html","UCL · Fustat"],
+  qadis: ["https://www.iranicaonline.org/articles/qadesiya-battle/","Encyclopaedia Iranica · Qadesiya"],
+  egy: ["https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalHistory.aspx","Suez Canal Authority · Canal history"],
+  ottoman: ["https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/958990/pdf/1914-1918-Online-mudros_armistice_of-2021-04-06.pdf#page=1","1914–1918 Online · Mudros (PDF)"],
+  delhi: ["https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_IVa%20silk%20road_the%20delhi%20sultanate.pdf#page=3","UNESCO · Delhi Sultanate (PDF)"],
   stone: ["https://al-islam.org/ar/node/12977", "Early years · the Black Stone"],
   sisters: ["https://d1.islamhouse.com/data/en/ih_books/single/en-the-ten-given-glad-tidings-of-paradise-02-p.pdf#page=279", "Uthman and the Prophet’s daughters (PDF)"],
   timeline: ["https://www.pbs.org/muhammad/timeline_html.shtml", "PBS · Life of Muhammad"],
@@ -40,6 +66,14 @@ function lesson(path, account = path.id === "adam" ? adam : accounts[path.id]) {
     account.lessons && "<p>" + account.lessons.map(id =>
       `<a href="story.html?id=${id}">${escape(JSON.parse(read("stories/" + id + ".json")).title)}</a>`).join(" · ") + "</p>",
     account.references.length && "<p>" + account.references.map(ref => {
+      if (/^tdv:[a-z0-9-]+$/.test(ref)) {
+        const slug = ref.slice(4);
+        return `<a href="https://islamansiklopedisi.org.tr/${slug}">TDV İslâm Ansiklopedisi · ${slug.replaceAll("-", " ")} (Turkish)</a>`;
+      }
+      if (/^story:[a-z0-9_]+$/.test(ref)) {
+        const id = ref.slice(6);
+        return `<a href="story.html?id=${id}">${escape(JSON.parse(read("stories/" + id + ".json")).title)}</a>`;
+      }
       if (Object.hasOwn(sourcesByName, ref)) {
         const [url, label] = sourcesByName[ref];
         return `<a href="${url}">${escape(label)}</a>`;
@@ -193,6 +227,20 @@ function withBookQuestions(story) {
 
 export const seerahLibrary = () => storyLibrary(seerah, "the Seerah");
 export const companionLibrary = () => storyLibrary(companions, "the Companions");
+
+export const eventCount = eras.reduce((n, group) => n + group.stories.length, 0);
+
+export function eventLibrary() {
+  const shared = new Map([["adam", adam], ["nuh", accounts.nuh],
+    ...seerah.flatMap(group => group.stories.map(story => [story.id, story]))]);
+  const timeline = eras.map(group => ({
+    ...group, stories: group.stories.map(event => {
+      if (event.shared && !shared.has(event.shared)) throw Error("Missing event " + event.shared);
+      return {...shared.get(event.shared), ...event, aliases: event.period};
+    })
+  }));
+  return storyLibrary(timeline, "Islamic history");
+}
 
 function storyLibrary(groups, label) {
   const all = groups.flatMap(group => group.stories);
