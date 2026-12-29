@@ -384,7 +384,7 @@ export const accounts = {
       ["Who was spared the fate of those who rejected him?", "Sincere servants of Allah", "Everyone in the town", "Those who owned land", "The passage makes an exception for sincere servants."],
       ["How was Ilyas remembered in later generations?", "With peace and praise", "As a royal adviser", "Through a list of his possessions", "Allah preserved a good name for him."],
       ["Who continued his work according to later accounts?", "Al-Yasa", "Talut", "Harun", "The traditional account links Al-Yasa with Ilyas."],
-      ["Who is named with Al-Yasa in Surah Sad?", "Ismail and Dhul-Kifl", "Yunus and Lut", "Musa and Harun", "Surah Sad praises Ismail, Al-Yasa and Dhul-Kifl together."],
+      ["Which two names appear alongside Al-Yasa and Ismail in Surah Al-Anam?", "Yunus and Lut", "Musa and Harun", "Dawud and Sulayman", "Qur’an 6:86 groups Ismail, Al-Yasa, Yunus and Lut together. Surah Sad mentions Al-Yasa in a different list."],
       ["What is missing from the two Qur’anic mentions of Al-Yasa?", "A detailed conversation with his people", "His name", "Praise for him", "His name and honour are recorded without a dialogue."],
     ],
   },

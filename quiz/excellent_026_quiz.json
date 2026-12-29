@@ -15,7 +15,8 @@
     "storyId": "excellent_026",
     "sourceIds": [
       "text-1",
-      "book"
+      "book",
+      "also"
     ]
   },
   {
@@ -34,7 +35,8 @@
     "storyId": "excellent_026",
     "sourceIds": [
       "text-1",
-      "book"
+      "book",
+      "also"
     ]
   },
   {
@@ -52,7 +54,8 @@
     "storyId": "excellent_026",
     "sourceIds": [
       "text-1",
-      "book"
+      "book",
+      "also"
     ]
   },
   {
@@ -142,25 +145,27 @@
     "storyId": "excellent_026",
     "sourceIds": [
       "text-1",
-      "book"
+      "book",
+      "also"
     ]
   },
   {
-    "question": "Which word did the author use here? Aisha was halfway through her bread when she remembered she had ____ to mention Allah’s name before eating.",
+    "question": "Which words in the reminder refer to the end of the meal?",
     "options": [
-      "folded",
-      "forgotten",
-      "blessed"
+      "Wa ākhirihi",
+      "Fī awwalihi",
+      "Bismillāhi"
     ],
-    "answer": "forgotten",
-    "explanation": "Aisha was halfway through her bread when she remembered she had forgotten to mention Allah’s name before eating.",
+    "answer": "Wa ākhirihi",
+    "explanation": "The opening invokes Allah’s name. Awwalihi refers to the beginning and ākhirihi to the end.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_026",
     "sourceIds": [
       "text-1",
-      "book"
+      "book",
+      "also"
     ]
   },
   {
@@ -178,7 +183,8 @@
     "storyId": "excellent_026",
     "sourceIds": [
       "text-1",
-      "book"
+      "book",
+      "also"
     ]
   }
 ]

@@ -158,7 +158,7 @@ function workbookActivity(activity) {
   return panel;
 }
 
-async function load(){if(!/^[a-z0-9_]+$/.test(storyId))throw Error("Choose a valid story.");const response=await fetch("stories/"+storyId+".json?v=10q");if(!response.ok)throw Error("This story is not available.");const story=await response.json();
+async function load(){if(!/^[a-z0-9_]+$/.test(storyId))throw Error("Choose a valid story.");const response=await fetch("stories/"+storyId+".json?v=11r");if(!response.ok)throw Error("This story is not available.");const story=await response.json();
 const entry=STORIES.find(item=>item.id===story.id);
 if(!entry)throw Error("The quiz for this story is unavailable.");
 const shell=node("div","story-shell"),crumb=node("p","story-crumb"),home=node("a","","Home"),islamic=node("a","","Islamic Studies");home.href="index.html";islamic.href="islamic-history.html";crumb.append(home," / ",islamic," / ",story.title);const hero=node("section","story-hero"),kicker=node("span","story-kicker","Explore · Read · Check sources"),h1=node("h1","",story.title),subtitle=node("p","",story.subtitle),actions=node("div","story-actions"),quiz=node("a","story-button","Take the "+entry.questionCount+"-question quiz"),back=node("a","story-button secondary","Back to Islamic Studies");quiz.href="quiz.html?subject="+encodeURIComponent(story.subjectId)+"&topic="+encodeURIComponent(story.topicId)+"&story="+encodeURIComponent(story.id)+"&mode=practice&group=all&difficulty=all";back.href="islamic-history.html";if (route) {

@@ -1,0 +1,35 @@
+# Islamic Studies question review
+
+This is a screening record for the 847 dashboard stories on 30 December 2026. The [item register](islamic-studies.csv) lists all 8,470 prompts by group, story and question number. Each row records the main comparison, what changed and what kind of further review applies. It is a snapshot of this revision.
+
+**Scope of assurance** — Automated checks and targeted source reading were completed. An independent Islamic scholar has not reviewed and signed off on all 8,470 items. A source attached to a story can support one detail without supporting every sentence. Similarity scores, valid links and successful quiz submissions cannot establish theological accuracy.
+
+## What changed
+
+- Replaced 74 questions to reduce repeated tests of the same fact, including overlaps between the Seerah and historical timeline.
+- Revised feedback for another 211 items, including explanations that repeated the answer and short matching labels.
+- Aligned Abu Hurayrah’s arrival at Khaybar with the [TDV biography](https://islamansiklopedisi.org.tr/ebu-hureyre) and the [Khaybar entry](https://islamansiklopedisi.org.tr/hayber), using 7 AH and approximately 628 CE.
+- Added references, including [Sahih al-Bukhari 680](https://sunnah.com/bukhari:680) for the final illness, [Jamiʿ at-Tirmidhi 998](https://sunnah.com/tirmidhi:998) for the bereaved household, [Sunan Abi Dawud 3767](https://sunnah.com/abudawud:3767) for remembering Allah’s name during a meal and [Qur’an 31:16](https://quran.com/31/16) for the mustard seed.
+- Added a dashboard check to `npm test` for repeated prompts, insufficient questions, duplicate choices, explanations that simply restate the answer, literal quotations and sentence order.
+
+## How to read the register
+
+The dashboard uses the first answer after each prompt as the key and the last field as feedback. The intervening alternatives are shuffled for learners. An item number in the register follows the original order in a story. In the seven topic bundles, find the story ID under `assets/topics-<group>.json`. For inline accounts, find its `data-life` value in `islamic-history.html`. The source lists and the original lesson links are under Reading.
+
+| Main comparison | Items | What was checked |
+|---|---:|---|
+| Reading text | 2,686 | Reconstructed missing words, named subjects, quoted lines and the order of passages against the reading. |
+| Workbook pairing | 207 | Matched the key to the activity’s clue pairs and examined short feedback. |
+| Reading takeaway | 682 | Checked the answer against the recorded teaching points. |
+| Vocabulary in context | 606 | Located the example sentence in the reading and screened word senses. |
+| Content screening | 4,289 | Compared the prompt, key and explanation with reading passages and candidate external material. Historical dates, attributions and similar prompts received targeted follow-up. |
+
+The comparison began with the published material at commit `fe4e47c7b4fc01f1d73fc8a69385f8cb7825f3cd`. English and multilingual sentence matching ranked passages from referenced works against each question, answer and explanation. A separate inference model screened selected explanation and passage pairs for possible conflicts. These methods can miss an error or flag a valid paraphrase. Editorial decisions were made from the readings and source evidence. The register does not treat a model score as a religious ruling.
+
+## Sources and remaining work
+
+- Qur’anic references were checked using [Quran.com](https://quran.com/) translation data and the [Al Quran Cloud](https://alquran.cloud/) English text. English renderings are aids to interpretation.
+- Hadith screening used searchable English collection texts from the [Hadith API](https://github.com/fawazahmed0/hadith-api), with selected reports checked directly on [Sunnah.com](https://sunnah.com/). Collection numbering, parallel narrations and grading can vary. Chain authentication and every individual grading remain outside this automated review.
+- Biography and history checks used [TDV İslâm Ansiklopedisi](https://islamansiklopedisi.org.tr/) and the linked historical records. For modern events the relevant authority may be a public archive or [United Nations record](https://www.un.org/en/node/231496).
+- Printed lessons were compared with the cited editions, including the 111-page English volume of [Discourses on Islamic Way of Life](https://islamicdatabase.org/sites/default/files/English-IslahiKhutbat-DiscoursesOnIslamicWayOfLife-V1-MuftiTaqiUsmaniDB.pdf) and the 75-page [Wisdom of Hakim Luqman](https://archive.org/details/learnislampdfenglishbookthewisdomofhakimluqmansheikhyusufkathaarmuhammad). Optical character recognition can misread scanned pages. Statements attributed to Luqman in a later compilation require individual assessment. Only the corresponding Qur’anic material can be cited as scripture.
+- The register distinguishes appropriate follow-up for commentary, historical context, attribution, classroom application and source interpretation. Fictional examples and exercises should be checked as teaching material. A reviewer should consult the underlying Arabic and recognised commentary for disputed interpretations and distinguish school-specific rulings. Shared subject matter can remain even where prompt wording is unique.

@@ -204,7 +204,7 @@ export const seerah = [
         id: "seerah-badr",
         title: "Badr and the prayer for help",
         period: "Ramadan · 2 AH",
-        references: ["3/123-126", "8/5-12", "8/41-44", "8/67-71", "bukhari:3957", "bukhari:4418", "muslim:1763", "battles"],
+        references: ["3/123-126", "8/1", "8/5-12", "8/41-44", "8/67-71", "bukhari:3957", "bukhari:4418", "muslim:1763", "battles"],
         note: "The accounts give slightly different totals for the forces at Badr. The story uses approximate numbers. AH means years counted from the Hijrah.",
         paragraphs: [
           "In Ramadan of the second year after the Hijrah, the Prophet Muhammad, peace and blessings be upon him, left Madinah with a little over three hundred companions. They had heard of a trading caravan belonging to Quraysh on its way back from Syria. Many people remained in Madinah because they did not expect a major battle.",
@@ -407,7 +407,7 @@ export const seerah = [
           ["What made the necklace sent by Zaynab especially meaningful?", "It had been a wedding gift from Khadijah", "It had belonged to a ruler in Abyssinia", "It was the first gift from Madinah", "The necklace brought back the memory of Khadijah and her daughter."],
           ["Why did Zaynab send property to Madinah?", "To secure the release of Abu al-As", "To pay for a journey to Abyssinia", "To buy a home near the mosque", "Her husband had been taken prisoner at Badr."],
           ["Who was Umamah in relation to the Prophet?", "His granddaughter", "His foster mother", "His sister", "Umamah was Zaynab’s daughter."],
-          ["Why did Uthman remain in Madinah during Badr?", "To care for Ruqayyah", "To prepare for a journey to Syria", "To build a new mosque", "The Prophet told him to look after his sick wife."],
+          ["How was Uthman’s absence from Badr treated when he stayed to care for Ruqayyah?", "He was promised the reward of a participant", "He was asked to make a second journey to Badr", "He was required to leave Madinah immediately", "The Prophet ﷺ had asked Uthman to care for Ruqayyah during her illness and assured him of the reward and share of a participant."],
           ["Which sister married Uthman after Ruqayyah died?", "Umm Kulthum", "Zaynab", "Fatimah", "The two marriages explain Uthman’s title of the possessor of two lights."],
           ["Who helped Fatimah care for the Prophet at Uhud?", "Ali", "Abu al-As", "Uthman", "Fatimah washed the wounds while Ali brought water."],
           ["Which household task left marks on Fatimah’s hands?", "Grinding grain", "Drawing up an agreement", "Preparing a necklace", "The work of turning a hand mill was exhausting."],

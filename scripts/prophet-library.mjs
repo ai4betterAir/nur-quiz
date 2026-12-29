@@ -81,9 +81,9 @@ function lesson(path, account = path.id === "adam" ? adam : accounts[path.id]) {
       if (/^\d+\/\d+(-\d+)?$/.test(ref)) {
         return `<a href="https://quran.com/${ref}">Qur’an ${ref.replace("/", ":").replace("-", "–")}</a>`;
       }
-      if (!/^(muslim|bukhari|abudawud|nasai|ibnmajah):\d+[a-z]?$/.test(ref)) throw Error("Check reference " + ref);
+      if (!/^(muslim|bukhari|abudawud|nasai|ibnmajah|tirmidhi):\d+[a-z]?$/.test(ref)) throw Error("Check reference " + ref);
       const [book, number] = ref.split(":");
-      return `<a href="https://sunnah.com/${ref}">${book === "nasai" ? "Sunan an-Nasa’i" : book === "ibnmajah" ? "Sunan Ibn Majah" : book === "abudawud" ? "Sunan Abi Dawud" : book === "muslim" ? "Sahih Muslim" : "Sahih al-Bukhari"} ${number}</a>`;
+      return `<a href="https://sunnah.com/${ref}">${book === "tirmidhi" ? "Jamiʿ at-Tirmidhi" : book === "nasai" ? "Sunan an-Nasa’i" : book === "ibnmajah" ? "Sunan Ibn Majah" : book === "abudawud" ? "Sunan Abi Dawud" : book === "muslim" ? "Sahih Muslim" : "Sahih al-Bukhari"} ${number}</a>`;
     }).join(" · ") + "</p>"
   ].filter(Boolean).join("\n      ");
   return lessonMarkup(id, title, prose, sources, escape(JSON.stringify(quiz)));

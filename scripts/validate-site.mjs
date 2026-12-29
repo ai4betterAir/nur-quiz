@@ -82,6 +82,64 @@ for (const subject of CATALOG) {
   }
 }
 
+// The dashboard mixes embedded accounts with seven lazy-loaded topic files.
+// Check the rows delivered to readers, including their final feedback field.
+const dashboard = read("islamic-history.html");
+const prompts = new Map();
+const lessons = new Set();
+const clean = text => text.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+const decode = text => text.replaceAll("&quot;", '"').replaceAll("&lt;", "<")
+  .replaceAll("&gt;", ">").replaceAll("&amp;", "&");
+
+function checkLesson(id, quiz, paragraphs) {
+  if (lessons.has(id)) errors.push("Repeated lesson " + id);
+  lessons.add(id);
+  if (!Array.isArray(quiz) || quiz.length < 10) {
+    errors.push(id + " needs at least ten questions");
+    return;
+  }
+  const passage = paragraphs && clean(paragraphs.join(" "));
+  for (const [i, row] of quiz.entries()) {
+    const at = id + " question " + (i + 1);
+    if (!Array.isArray(row) || row.length < 4 || row.some(x => typeof x !== "string" || !x.trim())) {
+      errors.push(at + " has missing text");
+      continue;
+    }
+    const [question, answer] = row;
+    const key = clean(question);
+    if (prompts.has(key)) errors.push(at + " repeats " + prompts.get(key));
+    prompts.set(key, at);
+    const choices = row.slice(1, -1).map(x => x.trim().normalize("NFKC").toLowerCase());
+    if (new Set(choices).size !== choices.length) errors.push(at + " repeats a choice");
+    if (clean(row.at(-1)) === clean(answer)) errors.push(at + " needs an explanation beyond the answer");
+    if (!passage) continue;
+    if (/^Which (sentence appears word for word|line is quoted|sentence is taken directly)/.test(question)) {
+      const inText = row.slice(1, -1).filter(choice => passage.includes(clean(choice)));
+      if (inText.length !== 1 || inText[0] !== answer) errors.push(at + " has no unique quotation");
+    }
+    if (question.startsWith("Which sentence comes immediately ")) {
+      const quote = question.split("? “").at(-1);
+      const pair = question.startsWith("Which sentence comes immediately before") ?
+        answer + quote : quote + answer;
+      if (!passage.includes(clean(pair))) errors.push(at + " no longer matches the sentence order");
+    }
+  }
+}
+
+for (const [, id, data] of dashboard.matchAll(/data-life="([^"]+)" data-test="([^"]+)"/g)) {
+  checkLesson(id, JSON.parse(decode(data)));
+}
+for (const [, file] of dashboard.matchAll(/data-collection="(assets\/topics-[\w-]+\.json)\?v=[^"]+"/g)) {
+  for (const [id, lesson] of Object.entries(JSON.parse(read(file)))) {
+    checkLesson(id, lesson.quiz, lesson.paragraphs);
+  }
+}
+for (const [, id] of dashboard.matchAll(/data-story="([^"]+)"/g)) {
+  if (!lessons.has(id)) errors.push("Missing topic quiz " + id);
+}
+if (!lessons.size) errors.push("No dashboard lessons detected");
+console.log("Checked " + lessons.size + " dashboard stories and " + prompts.size + " distinct prompts.");
+
 const activeQuestions = [...activeBanks].reduce((count, file) => count + JSON.parse(read(file)).length, 0);
 if (errors.length) {
   console.error(`Validation failed with ${errors.length} issue(s):\n- ${errors.join("\n- ")}`);
