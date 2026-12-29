@@ -74,5 +74,113 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “Tomorrow in Pencil”?",
+    "options": [
+      "A prediction based on evidence is still different from knowledge of the unseen.",
+      "A writer’s phrase about the present refers to the time when that writer lived.",
+      "A journey offers opportunities to remember Allah and care for those at home."
+    ],
+    "answer": "A prediction based on evidence is still different from knowledge of the unseen.",
+    "explanation": "A prediction based on evidence is still different from knowledge of the unseen. This year the club has more plants, a different location and a forecast of rain.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_forecast",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “garden” mean in this sentence? “The school garden club plans to open its first flower stall on Saturday.”",
+    "options": [
+      "An area where plants are grown",
+      "Land rising high above its surroundings",
+      "Water flowing along a natural channel"
+    ],
+    "answer": "An area where plants are grown",
+    "explanation": "Here “garden” means “an area where plants are grown”. The school garden club plans to open its first flower stall on Saturday.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_forecast",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Tomorrow in Pencil”? “The group prepares a shelter and asks Allah for a good day.”",
+    "options": [
+      "He puts the target on one line and leaves a space for actual sales below it.",
+      "The school garden club plans to open its first flower stall on Saturday.",
+      "Last year the flowers sold quickly."
+    ],
+    "answer": "He puts the target on one line and leaves a space for actual sales below it.",
+    "explanation": "He puts the target on one line and leaves a space for actual sales below it. The group prepares a shelter and asks Allah for a good day.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_forecast",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Tomorrow in Pencil”?",
+    "options": [
+      "On the last she draws herself making space in the shade for a younger child.",
+      "And if a person could find nothing to give, there was still a good word to say.",
+      "Rayan can make an estimate, but he cannot see what tomorrow will bring."
+    ],
+    "answer": "Rayan can make an estimate, but he cannot see what tomorrow will bring.",
+    "explanation": "In “Tomorrow in Pencil” we read, “Rayan can make an estimate, but he cannot see what tomorrow will bring.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_forecast",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? This year the club has more plants, a different ____ and a forecast of rain.",
+    "options": [
+      "location",
+      "difference",
+      "month"
+    ],
+    "answer": "location",
+    "explanation": "This year the club has more plants, a different location and a forecast of rain.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_forecast",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? His ____ asks where the sales figures came from.",
+    "options": [
+      "friend",
+      "partner",
+      "scholar"
+    ],
+    "answer": "friend",
+    "explanation": "His friend asks where the sales figures came from.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_forecast",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

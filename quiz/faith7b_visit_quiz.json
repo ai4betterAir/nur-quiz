@@ -74,5 +74,113 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “A Name at the Mosque Door”?",
+    "options": [
+      "The congregation at Qubāʾ learned of the change the following morning.",
+      "Preventing a misunderstanding is different from answering an accusation.",
+      "His father supplied a family connection the boy could not tell by watching."
+    ],
+    "answer": "Preventing a misunderstanding is different from answering an accusation.",
+    "explanation": "Preventing a misunderstanding is different from answering an accusation. The report gives her no accusation to put in the men’s mouths.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_visit",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “account” mean in this sentence? “Huda checks the account of Ṣafiyyah’s visit and crosses out the accusation.”",
+    "options": [
+      "A description of what happened",
+      "A request to come or take part",
+      "An exchange of spoken ideas"
+    ],
+    "answer": "A description of what happened",
+    "explanation": "Here “account” means “a description of what happened”. Huda checks the account of Ṣafiyyah’s visit and crosses out the accusation.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_visit",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Name at the Mosque Door”? “He explained his concern that an evil thought might enter their hearts.”",
+    "options": [
+      "The Prophet ﷺ identified Ṣafiyyah to them.",
+      "Huda keeps the clarification in her script.",
+      "In the school radio script, two passers-by accuse a couple of wrongdoing."
+    ],
+    "answer": "The Prophet ﷺ identified Ṣafiyyah to them.",
+    "explanation": "The Prophet ﷺ identified Ṣafiyyah to them. He explained his concern that an evil thought might enter their hearts.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_visit",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who keeps the clarification in her script?",
+    "options": [
+      "Kareem",
+      "Huda",
+      "Hasan"
+    ],
+    "answer": "Huda",
+    "explanation": "Huda keeps the clarification in her script.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_visit",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “A Name at the Mosque Door”?",
+    "options": [
+      "One tells about the prayer in the mosque.",
+      "The teacher gave her a copy of the script.",
+      "When she rose to leave, he went with her."
+    ],
+    "answer": "When she rose to leave, he went with her.",
+    "explanation": "In “A Name at the Mosque Door” we read, “When she rose to leave, he went with her.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_visit",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? In the school radio script, two ____-by accuse a couple of wrongdoing.",
+    "options": [
+      "values",
+      "passers",
+      "animals"
+    ],
+    "answer": "passers",
+    "explanation": "In the school radio script, two passers-by accuse a couple of wrongdoing.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_visit",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

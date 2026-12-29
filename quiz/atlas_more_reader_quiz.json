@@ -93,5 +93,105 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “A Teacher and Two Dates”?",
+    "options": [
+      "The second set addressed the teacher’s doubt about prior preparation.",
+      "The calendar table helps test a date even when the exact row is missing.",
+      "Check the intended scope of a passage before drawing a general conclusion."
+    ],
+    "answer": "The calendar table helps test a date even when the exact row is missing.",
+    "explanation": "The calendar table helps test a date even when the exact row is missing. This helps us spot a problem, but the table cannot establish the exact appointment date.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_reader",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “teacher” mean in this sentence? “A teacher from a village near Mosul became a church leader.”",
+    "options": [
+      "A person studying with a teacher",
+      "Someone who has come to see a person or place",
+      "Someone who helps others learn"
+    ],
+    "answer": "Someone who helps others learn",
+    "explanation": "Here “teacher” means “someone who helps others learn”. A teacher from a village near Mosul became a church leader.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_reader",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Teacher and Two Dates”? “The atlas then describes his appointment as patriarch, a senior church leader, at al-Madā’in, also known as Ctesiphon.”",
+    "options": [
+      "We can identify who reported the correspondence while leaving its authenticity open.",
+      "Reading his story brings up two questions for a historian.",
+      "He taught in Balad and later became a bishop."
+    ],
+    "answer": "He taught in Balad and later became a bishop.",
+    "explanation": "He taught in Balad and later became a bishop. The atlas then describes his appointment as patriarch, a senior church leader, at al-Madā’in, also known as Ctesiphon.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_reader",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A Teacher and Two Dates”?",
+    "options": [
+      "Reading his story brings up two questions for a historian.",
+      "A former prisoner came back to Yūsuf after years had passed.",
+      "The editors had both handwritten and printed copies to compare."
+    ],
+    "answer": "Reading his story brings up two questions for a historian.",
+    "explanation": "In “A Teacher and Two Dates” we read, “Reading his story brings up two questions for a historian.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_reader",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Both passages print 5 AH for the ____, but one pairs it with 627 CE and the other with 672 CE.",
+    "options": [
+      "appointment",
+      "note",
+      "sequence"
+    ],
+    "answer": "appointment",
+    "explanation": "Both passages print 5 AH for the appointment, but one pairs it with 627 CE and the other with 672 CE.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_reader",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “A Grandfather’s Bedtime Habit”?",
+    "options": [
+      "Compare how different people responded to a similar challenge.",
+      "Gratitude and concern for other people can grow together.",
+      "The grandfather recalled particular blessings one at a time."
+    ],
+    "answer": "The grandfather recalled particular blessings one at a time.",
+    "explanation": "The grandfather recalled particular blessings one at a time. His grandfather explained that he was going back over the blessings he had enjoyed that day.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_thanks",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “simple” mean in this sentence? “Usmani mentions simple comforts such as a secure home, food and bedding.”",
+    "options": [
+      "Usual or everyday",
+      "Different from the usual in an important way",
+      "Easy to follow"
+    ],
+    "answer": "Easy to follow",
+    "explanation": "Here “simple” means “easy to follow”. Usmani mentions simple comforts such as a secure home, food and bedding.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_thanks",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Grandfather’s Bedtime Habit”? “He asked what lay behind the repetition.”",
+    "options": [
+      "Remembering those moments gives the child something specific to give thanks for.",
+      "On a visit to his maternal grandfather, Dr Abdul Hayy noticed him quietly repeating words of thanks before sleep.",
+      "Usmani mentions simple comforts such as a secure home, food and bedding."
+    ],
+    "answer": "On a visit to his maternal grandfather, Dr Abdul Hayy noticed him quietly repeating words of thanks before sleep.",
+    "explanation": "On a visit to his maternal grandfather, Dr Abdul Hayy noticed him quietly repeating words of thanks before sleep. He asked what lay behind the repetition.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_thanks",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A Grandfather’s Bedtime Habit”?",
+    "options": [
+      "Kabshah bint Thābit remembered the Prophet entering her home and drinking from a waterskin that hung there.",
+      "Imagine a child recalling a dry place to sleep after a rainy afternoon and a warm meal shared with family.",
+      "Grandpa tells him about a hadith on two blessings people often lose the benefit of, health and free time."
+    ],
+    "answer": "Imagine a child recalling a dry place to sleep after a rainy afternoon and a warm meal shared with family.",
+    "explanation": "In “A Grandfather’s Bedtime Habit” we read, “Imagine a child recalling a dry place to sleep after a rainy afternoon and a warm meal shared with family.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_thanks",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Remembering those ____ gives the child something specific to give thanks for.",
+    "options": [
+      "prophets",
+      "parents",
+      "moments"
+    ],
+    "answer": "moments",
+    "explanation": "Remembering those moments gives the child something specific to give thanks for.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_thanks",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

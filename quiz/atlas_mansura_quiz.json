@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “When the Indus Changed Course”?",
+    "options": [
+      "A river changing course can affect nearby settlements.",
+      "Hājar travelled between Ṣafā and Marwah seven times.",
+      "A shared landmark can help people describe an address."
+    ],
+    "answer": "A river changing course can affect nearby settlements.",
+    "explanation": "A river changing course can affect nearby settlements. The atlas describes a change in the river’s course that left less water available there.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mansura",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “account” mean in this sentence? “In the atlas account of Sindh, that change had consequences for a city and its neighbours.”",
+    "options": [
+      "A description of what happened",
+      "A request to come or take part",
+      "The story of someone’s life"
+    ],
+    "answer": "A description of what happened",
+    "explanation": "Here “account” means “a description of what happened”. In the atlas account of Sindh, that change had consequences for a city and its neighbours.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mansura",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “When the Indus Changed Course”? “These are the attributions used by this edition.”",
+    "options": [
+      "The same note names people associated with Mansura.",
+      "It also reports that Ibrahim ibn Habib al-Fazari translated two works by the Indian scholar Brahmagupta.",
+      "Picture an old channel with less and less water running through it."
+    ],
+    "answer": "It also reports that Ibrahim ibn Habib al-Fazari translated two works by the Indian scholar Brahmagupta.",
+    "explanation": "It also reports that Ibrahim ibn Habib al-Fazari translated two works by the Indian scholar Brahmagupta. These are the attributions used by this edition.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mansura",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “When the Indus Changed Course”?",
+    "options": [
+      "One atlas note takes us back to a river to explain the Spanish name.",
+      "Picture an old channel with less and less water running through it.",
+      "The author identifies it with Maqām Ibrāhīm, the standing place of Ibrāhīm."
+    ],
+    "answer": "Picture an old channel with less and less water running through it.",
+    "explanation": "In “When the Indus Changed Course” we read, “Picture an old channel with less and less water running through it.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mansura",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? It then describes the building of Mansura a few miles west of the older ____ in Sindh.",
+    "options": [
+      "settlement",
+      "pupil",
+      "postcard"
+    ],
+    "answer": "settlement",
+    "explanation": "It then describes the building of Mansura a few miles west of the older settlement in Sindh.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mansura",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

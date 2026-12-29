@@ -60,6 +60,63 @@
     "sourceNote": "Quran.com Surah list and verse counts"
   },
   {
+    "question": "Which surah follows Al-Fatihah in the contents list?",
+    "options": [
+      "An-Nas",
+      "Al-Ikhlas",
+      "Al-Baqarah"
+    ],
+    "answer": "Al-Baqarah",
+    "explanation": "Al-Fatihah opens the Qur’an. Al-Baqarah comes next, with 286 verses, more than any other surah. Keep following the list to its final entry, An-Nas, and the count reaches 114.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_quran",
+    "sourceIds": [
+      "ref-1"
+    ],
+    "guideSection": 1,
+    "sourceNote": "Quran.com Surah list and verse counts"
+  },
+  {
+    "question": "How many verses are in Al-Baqarah?",
+    "options": [
+      "286",
+      "112",
+      "114"
+    ],
+    "answer": "286",
+    "explanation": "Al-Fatihah opens the Qur’an. Al-Baqarah comes next, with 286 verses, more than any other surah. Keep following the list to its final entry, An-Nas, and the count reaches 114.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_quran",
+    "sourceIds": [
+      "ref-1"
+    ],
+    "guideSection": 1,
+    "sourceNote": "Quran.com Surah list and verse counts"
+  },
+  {
+    "question": "Where would you stop if you read the contents list to its very end?",
+    "options": [
+      "An-Nas",
+      "Al-Ikhlas",
+      "Yusuf"
+    ],
+    "answer": "An-Nas",
+    "explanation": "Al-Fatihah opens the Qur’an. Al-Baqarah comes next, with 286 verses, more than any other surah. Keep following the list to its final entry, An-Nas, and the count reaches 114.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_quran",
+    "sourceIds": [
+      "ref-1"
+    ],
+    "guideSection": 1,
+    "sourceNote": "Quran.com Surah list and verse counts"
+  },
+  {
     "question": "Which prophet tells his father about a dream at the beginning of Surah Yusuf?",
     "options": [
       "Yusuf (AS)",
@@ -99,5 +156,47 @@
       "ref-4"
     ],
     "sourceNote": "Qur’an 112:1"
+  },
+  {
+    "question": "What does the 4 in the reference 12:4 identify?",
+    "options": [
+      "The verse within the surah",
+      "The page number",
+      "The number of stars"
+    ],
+    "answer": "The verse within the surah",
+    "explanation": "In 12:4, Yusuf tells his father about eleven stars, the sun and the moon. The first number takes us to Surah Yusuf. The second takes us to the verse. Try the same method with 112:1 to find the opening declaration of Allah’s oneness in Al-Ikhlas.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_quran",
+    "sourceIds": [
+      "ref-2",
+      "ref-3",
+      "ref-4"
+    ],
+    "guideSection": 2,
+    "sourceNote": "Qur’an 12:4 · Early Days PDF p. 297 · Qur’an 112:1"
+  },
+  {
+    "question": "In addition to the sun and moon, what did Yusuf see in the dream?",
+    "options": [
+      "Twelve stars",
+      "Eleven stars",
+      "Four stars"
+    ],
+    "answer": "Eleven stars",
+    "explanation": "In 12:4, Yusuf tells his father about eleven stars, the sun and the moon. The first number takes us to Surah Yusuf. The second takes us to the verse. Try the same method with 112:1 to find the opening declaration of Allah’s oneness in Al-Ikhlas.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_quran",
+    "sourceIds": [
+      "ref-2",
+      "ref-3",
+      "ref-4"
+    ],
+    "guideSection": 2,
+    "sourceNote": "Qur’an 12:4 · Early Days PDF p. 297 · Qur’an 112:1"
   }
 ]

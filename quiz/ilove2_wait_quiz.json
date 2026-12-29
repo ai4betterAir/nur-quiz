@@ -74,5 +74,113 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “A Little Rider”?",
+    "options": [
+      "After welcoming her, the Prophet ﷺ let her decide where she wished to stay.",
+      "Waiting for an explanation helps me avoid mistaking a guess for a fact.",
+      "The young shepherd made his responsibility clear to the travellers."
+    ],
+    "answer": "Waiting for an explanation helps me avoid mistaking a guess for a fact.",
+    "explanation": "Waiting for an explanation helps me avoid mistaking a guess for a fact.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_wait",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Little Rider”? “When he went into prostration, he stayed there for a long time.”",
+    "options": [
+      "One worshipper lifted his head and saw the child on the Prophet’s back.",
+      "When the prayer ended, the people asked about the delay.",
+      "The Prophet put the child down and began the prayer."
+    ],
+    "answer": "The Prophet put the child down and began the prayer.",
+    "explanation": "The Prophet put the child down and began the prayer. When he went into prostration, he stayed there for a long time.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_wait",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A Little Rider”?",
+    "options": [
+      "Others wondered whether something had happened or whether revelation was coming.",
+      "A child hears a comparison about a person losing family and wealth and looks worried.",
+      "After morning prayer, people went out to wait near the edge of the lava plain."
+    ],
+    "answer": "Others wondered whether something had happened or whether revelation was coming.",
+    "explanation": "In “A Little Rider” we read, “Others wondered whether something had happened or whether revelation was coming.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_wait",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? When the prayer ended, the people asked about the ____.",
+    "options": [
+      "delay",
+      "toy",
+      "cloth"
+    ],
+    "answer": "delay",
+    "explanation": "When the prayer ended, the people asked about the delay.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_wait",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Ilyas writes two headings in his ____, “What someone saw” and “What we learnt afterwards”.",
+    "options": [
+      "notebook",
+      "picture",
+      "list"
+    ],
+    "answer": "notebook",
+    "explanation": "Ilyas writes two headings in his notebook, “What someone saw” and “What we learnt afterwards”.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_wait",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? One ____ lifted his head and saw the child on the Prophet’s back.",
+    "options": [
+      "toy",
+      "cup",
+      "worshipper"
+    ],
+    "answer": "worshipper",
+    "explanation": "One worshipper lifted his head and saw the child on the Prophet’s back.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_wait",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

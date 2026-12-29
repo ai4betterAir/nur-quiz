@@ -93,5 +93,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Can You Describe Whom You Saw?”?",
+    "options": [
+      "The edition mentions both weakness and support for the report.",
+      "Notice the speaker and the source before passing on a teaching.",
+      "Anas gave examples from his own life when recalling the prayer."
+    ],
+    "answer": "Notice the speaker and the source before passing on a teaching.",
+    "explanation": "Notice the speaker and the source before passing on a teaching. The speaker here is a scholar giving counsel.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_dream",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “carefully” mean in this sentence? “We can follow this conversation and notice how carefully the men attended to details without trying to interpret anyone else’s dream.”",
+    "options": [
+      "With close attention",
+      "Without delay",
+      "With very little noise"
+    ],
+    "answer": "With close attention",
+    "explanation": "Here “carefully” means “with close attention”. We can follow this conversation and notice how carefully the men attended to details without trying to interpret anyone else’s dream.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_dream",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Can You Describe Whom You Saw?”? “A reader who has spent the book following the names of narrators can see why the compiler might close on this point.”",
+    "options": [
+      "Ibn ʿAbbās asked him to describe the person he had seen.",
+      "The speaker here is a scholar giving counsel.",
+      "The book began with people describing the Prophet ﷺ."
+    ],
+    "answer": "The speaker here is a scholar giving counsel.",
+    "explanation": "The speaker here is a scholar giving counsel. A reader who has spent the book following the names of narrators can see why the compiler might close on this point.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_dream",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Can You Describe Whom You Saw?”?",
+    "options": [
+      "Later, in the account of brotherhood between Muslims in Madinah, the book links al-Arqam with ʿAbd Allāh ibn Unays.",
+      "The Prophet ﷺ also spoke of someone searching for a person willing to receive a handful of gold and silver as charity.",
+      "At the close of the collection, Ibn Sīrīn urges learners to consider whom they take their religious knowledge from."
+    ],
+    "answer": "At the close of the collection, Ibn Sīrīn urges learners to consider whom they take their religious knowledge from.",
+    "explanation": "In “Can You Describe Whom You Saw?” we read, “At the close of the collection, Ibn Sīrīn urges learners to consider whom they take their religious knowledge from.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_dream",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Near its close, the ____ hears another description.",
+    "options": [
+      "reader",
+      "listener",
+      "visitor"
+    ],
+    "answer": "reader",
+    "explanation": "Near its close, the reader hears another description.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_dream",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

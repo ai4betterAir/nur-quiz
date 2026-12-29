@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “The Name Beside the Mosque”?",
+    "options": [
+      "The new pulpit helped the gathering hear the sermon.",
+      "The atlas links the city’s name to a Persian word.",
+      "First identify the date that stays fixed in a table."
+    ],
+    "answer": "The atlas links the city’s name to a Persian word.",
+    "explanation": "The atlas links the city’s name to a Persian word. The atlas links the name to the Persian word kārvān, associated with a camp or caravan.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_kairouan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “carry” mean in this sentence? “A building can carry the memory of a city’s beginnings through many changes.”",
+    "options": [
+      "Bring together",
+      "Take something from one place to another",
+      "Be given something"
+    ],
+    "answer": "Take something from one place to another",
+    "explanation": "Here “carry” means “take something from one place to another”. A building can carry the memory of a city’s beginnings through many changes.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_kairouan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “The Name Beside the Mosque”? “It describes the Aghlabid period as a time of great prosperity for Kairouan.”",
+    "options": [
+      "The atlas associates major building work there with Ziyādat Allāh I, a later Aghlabid ruler.",
+      "The atlas links the name to the Persian word kārvān, associated with a camp or caravan.",
+      "A visitor sees the name Sidi ʿUqbah at the Great Mosque of Kairouan."
+    ],
+    "answer": "The atlas associates major building work there with Ziyādat Allāh I, a later Aghlabid ruler.",
+    "explanation": "The atlas associates major building work there with Ziyādat Allāh I, a later Aghlabid ruler. It describes the Aghlabid period as a time of great prosperity for Kairouan.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_kairouan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “The Name Beside the Mosque”?",
+    "options": [
+      "The name ʿĀnah appears in a different place on each one.",
+      "Here even a small change in spelling is worth a second look.",
+      "A few lines into the atlas entry, a second name appears."
+    ],
+    "answer": "A few lines into the atlas entry, a second name appears.",
+    "explanation": "In “The Name Beside the Mosque” we read, “A few lines into the atlas entry, a second name appears.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_kairouan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Why does the ____ of one mosque involve both men?",
+    "options": [
+      "history",
+      "reader",
+      "poet"
+    ],
+    "answer": "history",
+    "explanation": "Why does the history of one mosque involve both men?",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_kairouan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “Who Took the Cushion?”?",
+    "options": [
+      "Abū Bakr’s care for the Prophet ﷺ helped the crowd recognise him.",
+      "The Prophet ﷺ made time for a woman who needed his attention.",
+      "The translation preserves two descriptions of Ḥassān’s role."
+    ],
+    "answer": "The Prophet ﷺ made time for a woman who needed his attention.",
+    "explanation": "The Prophet ﷺ made time for a woman who needed his attention. The Prophet ﷺ spent considerable time listening to what she needed.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_cushion",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “guest” mean in this sentence? “At home the Prophet ﷺ offered his guest a leather cushion filled with palm leaves.”",
+    "options": [
+      "Someone who spends time with another",
+      "Someone being welcomed by a host",
+      "The person something belongs to"
+    ],
+    "answer": "Someone being welcomed by a host",
+    "explanation": "Here “guest” means “someone being welcomed by a host”. At home the Prophet ﷺ offered his guest a leather cushion filled with palm leaves.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_cushion",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Who Took the Cushion?”? “On his way from the mosque to a house in Madinah, he began to form an opinion.”",
+    "options": [
+      "An elderly woman stopped them.",
+      "The Prophet ﷺ insisted that his guest use it and sat on the ground himself.",
+      "The Prophet ﷺ welcomed ʿAdī and set out with him."
+    ],
+    "answer": "The Prophet ﷺ welcomed ʿAdī and set out with him.",
+    "explanation": "On his way from the mosque to a house in Madinah, he began to form an opinion. The Prophet ﷺ welcomed ʿAdī and set out with him.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_cushion",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Who Took the Cushion?”?",
+    "options": [
+      "The visitors’ people had honoured his Companions when they needed a welcome in Abyssinia.",
+      "Someone who knows the guest well may remember a preference that showed up again and again.",
+      "For ʿAdī, the welcome in the house confirmed the impression he had formed in the street."
+    ],
+    "answer": "For ʿAdī, the welcome in the house confirmed the impression he had formed in the street.",
+    "explanation": "In “Who Took the Cushion?” we read, “For ʿAdī, the welcome in the house confirmed the impression he had formed in the street.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_cushion",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The Prophet ﷺ insisted that his ____ use it and sat on the ground himself.",
+    "options": [
+      "child",
+      "visitor",
+      "guest"
+    ],
+    "answer": "guest",
+    "explanation": "The Prophet ﷺ insisted that his guest use it and sat on the ground himself.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_cushion",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

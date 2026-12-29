@@ -78,5 +78,119 @@
       "text-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “A Door with Two Labels”?",
+    "options": [
+      "Location and historical order answer different questions about the mosques.",
+      "I can arrive calmly and notice whether the congregation has already started.",
+      "I can tell the word for a place from the words for objects and people there."
+    ],
+    "answer": "I can tell the word for a place from the words for objects and people there.",
+    "explanation": "I can tell the word for a place from the words for objects and people there. Layla finds another pair of words.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_door",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Door with Two Labels”? “Her brother checks the glossary and finds that kutub means books.”",
+    "options": [
+      "Layla finds another pair of words.",
+      "The children hear the adhān.",
+      "She puts the pen down and closes the book."
+    ],
+    "answer": "The children hear the adhān.",
+    "explanation": "Her brother checks the glossary and finds that kutub means books. The children hear the adhān.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_door",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who finds another pair of words?",
+    "options": [
+      "Amir",
+      "Layla",
+      "Mariam"
+    ],
+    "answer": "Layla",
+    "explanation": "Layla finds another pair of words.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_door",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A Door with Two Labels”?",
+    "options": [
+      "A teacher puts two jars of seeds on a table and covers the labels.",
+      "Layla puts bāb on the door and masjid on a drawing of the building.",
+      "Iʿtikāf means spending dedicated time in the mosque for worship."
+    ],
+    "answer": "Layla puts bāb on the door and masjid on a drawing of the building.",
+    "explanation": "In “A Door with Two Labels” we read, “Layla puts bāb on the door and masjid on a drawing of the building.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_door",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? At the mosque ____, Layla helps make labels in Arabic and English.",
+    "options": [
+      "room",
+      "market",
+      "library"
+    ],
+    "answer": "library",
+    "explanation": "At the mosque library, Layla helps make labels in Arabic and English.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_door",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Both could go near the ____.",
+    "options": [
+      "entrance",
+      "centre",
+      "end"
+    ],
+    "answer": "entrance",
+    "explanation": "Both could go near the entrance.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_door",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
   }
 ]

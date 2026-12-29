@@ -71,5 +71,113 @@
     "sourceIds": [
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “The Bench at the Far End”?",
+    "options": [
+      "A greeting can include people beyond the friend we recognise first.",
+      "Hospitality includes noticing whether a guest feels able to join in.",
+      "The words of the prayer respond to what the household actually had."
+    ],
+    "answer": "A greeting can include people beyond the friend we recognise first.",
+    "explanation": "A greeting can include people beyond the friend we recognise first. Maryam sees a friend at the near end.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_bench",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “teacher” mean in this sentence? “Their teacher reminds them of Qur’an 4:86, which asks for a greeting at least as good as the one received.”",
+    "options": [
+      "Someone who has come to see a person or place",
+      "Someone who helps others learn",
+      "A person studying with a teacher"
+    ],
+    "answer": "Someone who helps others learn",
+    "explanation": "Here “teacher” means “someone who helps others learn”. Their teacher reminds them of Qur’an 4:86, which asks for a greeting at least as good as the one received.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_bench",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “The Bench at the Far End”? “She begins to greet her, then notices everyone else.”",
+    "options": [
+      "Maryam sees a friend at the near end.",
+      "Two young cousins walk towards six older children seated on a long bench.",
+      "Here all three clues point to the cousins."
+    ],
+    "answer": "Maryam sees a friend at the near end.",
+    "explanation": "Maryam sees a friend at the near end. She begins to greet her, then notices everyone else.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_bench",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “The Bench at the Far End”?",
+    "options": [
+      "Even when important leaders visited, he called the child to sit close to him.",
+      "The teacher invites everyone to think of words that could help the friend.",
+      "Two young cousins walk towards six older children seated on a long bench."
+    ],
+    "answer": "Two young cousins walk towards six older children seated on a long bench.",
+    "explanation": "In “The Bench at the Far End” we read, “Two young cousins walk towards six older children seated on a long bench.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_bench",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? The cousins remember the ____ about a smaller group greeting a larger one, a passer-by greeting people seated, and the young greeting the older.",
+    "options": [
+      "kindness",
+      "guidance",
+      "forgiveness"
+    ],
+    "answer": "guidance",
+    "explanation": "The cousins remember the guidance about a smaller group greeting a larger one, a passer-by greeting people seated, and the young greeting the older.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_bench",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Maryam turns so even the child at the far end can hear her ____.",
+    "options": [
+      "salām",
+      "adhān",
+      "rakʿah"
+    ],
+    "answer": "salām",
+    "explanation": "Maryam turns so even the child at the far end can hear her salām.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_bench",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

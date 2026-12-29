@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Who Made the Table?”?",
+    "options": [
+      "One specific action is easier to review than a vague intention.",
+      "The table is present, while the work of making it happened earlier.",
+      "I can match each revealed book with the messenger who received it."
+    ],
+    "answer": "The table is present, while the work of making it happened earlier.",
+    "explanation": "The table is present, while the work of making it happened earlier. A table stands in front of the speaker.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_table",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “question” mean in this sentence? “In his account of Islamic belief, divine revelation provides guidance where human reasoning alone cannot settle a question.”",
+    "options": [
+      "Something asked to find out more",
+      "An answer to someone",
+      "A message about possible danger"
+    ],
+    "answer": "Something asked to find out more",
+    "explanation": "Here “question” means “something asked to find out more”. In his account of Islamic belief, divine revelation provides guidance where human reasoning alone cannot settle a question.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_table",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Who Made the Table?”? “Nobody in the room has just watched it being built.”",
+    "options": [
+      "A table stands in front of the speaker.",
+      "By touching it he notices the hardness of the wood beneath its smooth covering.",
+      "The careful finish suggests the work of a skilled carpenter."
+    ],
+    "answer": "A table stands in front of the speaker.",
+    "explanation": "A table stands in front of the speaker. Nobody in the room has just watched it being built.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_table",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Who Made the Table?”?",
+    "options": [
+      "Al-Khwārizmī drew on this earlier work to list 2,402 locations.",
+      "Usmani asks listeners to think about their own limited lifetime.",
+      "Both observations concern the finished object in front of him."
+    ],
+    "answer": "Both observations concern the finished object in front of him.",
+    "explanation": "In “Who Made the Table?” we read, “Both observations concern the finished object in front of him.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_table",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Usmani calls the ability to draw such a conclusion the ____.",
+    "options": [
+      "intellect",
+      "machine",
+      "evidence"
+    ],
+    "answer": "intellect",
+    "explanation": "Usmani calls the ability to draw such a conclusion the intellect.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_table",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

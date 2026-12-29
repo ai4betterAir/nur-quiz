@@ -70,5 +70,107 @@
     "sourceIds": [
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “The Loose Wheel”?",
+    "options": [
+      "A respectful correction can include the learner in checking a claim.",
+      "The biography connects a name people used with conduct they witnessed.",
+      "The order of the lunar months stays the same as their seasons change."
+    ],
+    "answer": "The order of the lunar months stays the same as their seasons change.",
+    "explanation": "The order of the lunar months stays the same as their seasons change. A lunar month lasts 29 or 30 days.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_wheel",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What does “different” mean in this sentence? “A date on his Hijri wheel can therefore fall in different seasons over the years.”",
+    "options": [
+      "Already known or recognised",
+      "Unlike something else",
+      "Kept apart"
+    ],
+    "answer": "Unlike something else",
+    "explanation": "Here “different” means “unlike something else”. A date on his Hijri wheel can therefore fall in different seasons over the years.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_wheel",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Loose Wheel”? “After that last month the wheel turns back to Muḥarram.”",
+    "options": [
+      "Nabil compares two calendars.",
+      "Shaʿbān comes between Rajab and Ramadan.",
+      "Three labels have fallen off."
+    ],
+    "answer": "Nabil compares two calendars.",
+    "explanation": "After that last month the wheel turns back to Muḥarram. Nabil compares two calendars.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_wheel",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “The Loose Wheel”?",
+    "options": [
+      "A lunar month lasts 29 or 30 days.",
+      "Ramaḍān and Muḥarram were both discussed.",
+      "Bilal reads the two lines again."
+    ],
+    "answer": "A lunar month lasts 29 or 30 days.",
+    "explanation": "In “The Loose Wheel” we read, “A lunar month lasts 29 or 30 days.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_wheel",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? His ____ reads from the book.",
+    "options": [
+      "aunt",
+      "sister",
+      "cousin"
+    ],
+    "answer": "sister",
+    "explanation": "His sister reads from the book.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_wheel",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Nabil’s calendar wheel has twelve ____.",
+    "options": [
+      "spaces",
+      "readers",
+      "months"
+    ],
+    "answer": "spaces",
+    "explanation": "Nabil’s calendar wheel has twelve spaces.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_wheel",
+    "sourceIds": [
+      "book"
+    ]
   }
 ]

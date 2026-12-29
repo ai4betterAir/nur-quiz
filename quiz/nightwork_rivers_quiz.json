@@ -74,5 +74,113 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Four Branches on a Diagram”?",
+    "options": [
+      "A community can contain sharply different responses to the same message.",
+      "A diagram can organise details of a report without mapping the unseen.",
+      "The passage sets a shared source of water beside variety in the harvest."
+    ],
+    "answer": "A diagram can organise details of a report without mapping the unseen.",
+    "explanation": "A diagram can organise details of a report without mapping the unseen.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_rivers",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “account” mean in this sentence? “The account in Bukhārī describes four rivers at the root of the tree.”",
+    "options": [
+      "An exchange of spoken ideas",
+      "A description of what happened",
+      "A request to come or take part"
+    ],
+    "answer": "A description of what happened",
+    "explanation": "Here “account” means “a description of what happened”. The account in Bukhārī describes four rivers at the root of the tree.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_rivers",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which answer matches the clue “Hidden pair” in “Four Branches on a Diagram”?",
+    "options": [
+      "Nile and Euphrates",
+      "All the rivers mentioned",
+      "Rivers in Paradise"
+    ],
+    "answer": "Rivers in Paradise",
+    "explanation": "Jibrīl identified the hidden pair as rivers in Paradise and named the visible pair as the Nile and the Euphrates.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_rivers",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Four Branches on a Diagram”? “A friend asks whether the picture is meant to be a map of the world.”",
+    "options": [
+      "Sana reads about the Lote Tree and draws four thin lines from one point.",
+      "The lines help her remember how the account groups the rivers.",
+      "They give no directions for walking to the tree."
+    ],
+    "answer": "Sana reads about the Lote Tree and draws four thin lines from one point.",
+    "explanation": "Sana reads about the Lote Tree and draws four thin lines from one point. A friend asks whether the picture is meant to be a map of the world.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_rivers",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “Four Branches on a Diagram”?",
+    "options": [
+      "A speech bubble floated above each page.",
+      "Sana draws a bracket around each pair.",
+      "Bilal draws a tiny circle around the word me."
+    ],
+    "answer": "Sana draws a bracket around each pair.",
+    "explanation": "In “Four Branches on a Diagram” we read, “Sana draws a bracket around each pair.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_rivers",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? They give no ____ for walking to the tree.",
+    "options": [
+      "directions",
+      "instructions",
+      "words"
+    ],
+    "answer": "directions",
+    "explanation": "They give no directions for walking to the tree.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_rivers",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

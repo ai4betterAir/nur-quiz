@@ -94,5 +94,105 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “The Map and the Book”?",
+    "options": [
+      "Messengers came to many communities with the same central call.",
+      "Compare how different people responded to a similar challenge.",
+      "A description can survive even when the object itself is lost."
+    ],
+    "answer": "A description can survive even when the object itself is lost.",
+    "explanation": "A description can survive even when the object itself is lost. The great silver map has been lost.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_silver",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reader” mean in this sentence? “Which could a reader still study through its surviving text?”",
+    "options": [
+      "The person who wrote a work",
+      "Someone looking at written words",
+      "Someone saying something aloud"
+    ],
+    "answer": "Someone looking at written words",
+    "explanation": "Here “reader” means “someone looking at written words”. Which could a reader still study through its surviving text?",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_silver",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “The Map and the Book”? “There was a further, shorter work on geography written in the reign of Roger’s successor, William I.”",
+    "options": [
+      "The note places Palermo, the island’s capital, among centres of learning that included Baghdad and Alexandria.",
+      "The Book of Roger, a geographical work, survives.",
+      "If an artist drew the silver map from a description, the label would need to tell visitors that the drawing was a reconstruction."
+    ],
+    "answer": "The Book of Roger, a geographical work, survives.",
+    "explanation": "The Book of Roger, a geographical work, survives. There was a further, shorter work on geography written in the reign of Roger’s successor, William I.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_silver",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “The Map and the Book”?",
+    "options": [
+      "Someone else may be honest and willing, yet need help with the work.",
+      "Our museum could display a page reproduced from the surviving book.",
+      "A short note near the end of the book helps explain who would benefit."
+    ],
+    "answer": "Our museum could display a page reproduced from the surviving book.",
+    "explanation": "In “The Map and the Book” we read, “Our museum could display a page reproduced from the surviving book.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_silver",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? King Roger II invited the ____ to Sicily.",
+    "options": [
+      "line",
+      "direction",
+      "geographer"
+    ],
+    "answer": "geographer",
+    "explanation": "King Roger II invited the geographer to Sicily.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_silver",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

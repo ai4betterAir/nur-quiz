@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “A Family Separated”?",
+    "options": [
+      "Her report identifies a specific action at a specific gathering.",
+      "The words introducing Salmā mark the beginning of a new biography.",
+      "A relative who noticed Umm Salamah’s distress spoke up for her."
+    ],
+    "answer": "A relative who noticed Umm Salamah’s distress spoke up for her.",
+    "explanation": "A relative who noticed Umm Salamah’s distress spoke up for her. One day a relative from her uncle’s family saw her distress.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_family",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “valley” mean in this sentence? “Umm Salamah recalled going to the valley each morning to grieve.”",
+    "options": [
+      "Low land between hills",
+      "Water flowing along a natural channel",
+      "Land rising high above its surroundings"
+    ],
+    "answer": "Low land between hills",
+    "explanation": "Here “valley” means “low land between hills”. Umm Salamah recalled going to the valley each morning to grieve.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_family",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Family Separated”? “Abū Salamah continued to Madinah, while mother and child were kept apart in Makkah.”",
+    "options": [
+      "Her husband’s relatives then took their son Salamah.",
+      "Then relatives stepped into their path.",
+      "Umm Salamah recalled going to the valley each morning to grieve."
+    ],
+    "answer": "Her husband’s relatives then took their son Salamah.",
+    "explanation": "Her husband’s relatives then took their son Salamah. Abū Salamah continued to Madinah, while mother and child were kept apart in Makkah.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_family",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A Family Separated”?",
+    "options": [
+      "Umm Salamah had her little son on her lap and her husband was leading them towards Madinah.",
+      "In the report he cites, the Prophet ﷺ spoke openly of the sadness of parting with his child.",
+      "Asked whether the Prophet dyed his hair, Anas recalled seeing only a little grey at the temples."
+    ],
+    "answer": "Umm Salamah had her little son on her lap and her husband was leading them towards Madinah.",
+    "explanation": "In “A Family Separated” we read, “Umm Salamah had her little son on her lap and her husband was leading them towards Madinah.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_family",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The ____ was ready.",
+    "options": [
+      "anyone",
+      "stop",
+      "camel"
+    ],
+    "answer": "camel",
+    "explanation": "The camel was ready.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_family",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

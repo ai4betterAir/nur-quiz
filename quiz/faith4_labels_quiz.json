@@ -71,5 +71,113 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “The Trouble with Two Red Labels”?",
+    "options": [
+      "A weekday and a named year can be known even when the exact day of the month is disputed.",
+      "A glossary helps us understand terms. Ask a knowledgeable teacher about an unfamiliar case.",
+      "The speaker applies a teaching about an interrupted routine to a person responsible for care."
+    ],
+    "answer": "A glossary helps us understand terms. Ask a knowledgeable teacher about an unfamiliar case.",
+    "explanation": "A glossary helps us understand terms. Ask a knowledgeable teacher about an unfamiliar case. In this glossary, ḥarām means forbidden.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_labels",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “separate” mean in this sentence? “Lina writes a separate explanation for each.”",
+    "options": [
+      "Distinct from something else",
+      "Already known or recognised",
+      "Unlike something else"
+    ],
+    "answer": "Distinct from something else",
+    "explanation": "Here “separate” means “distinct from something else”. Lina writes a separate explanation for each.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_labels",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Trouble with Two Red Labels”? “She is unsure, so she leaves a space for the teacher.”",
+    "options": [
+      "Across the page she writes farḍ for a required duty and nafl for a voluntary act.",
+      "Qur’an 16:116 warns people against falsely declaring things lawful or unlawful.",
+      "Lina writes a separate explanation for each."
+    ],
+    "answer": "Qur’an 16:116 warns people against falsely declaring things lawful or unlawful.",
+    "explanation": "She is unsure, so she leaves a space for the teacher. Qur’an 16:116 warns people against falsely declaring things lawful or unlawful.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_labels",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who makes a glossary for her fiqh group?",
+    "options": [
+      "Samir",
+      "Rami",
+      "Lina"
+    ],
+    "answer": "Lina",
+    "explanation": "Lina makes a glossary for her fiqh group.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_labels",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “The Trouble with Two Red Labels”?",
+    "options": [
+      "Lina draws the pear and asks how the new garden is growing.",
+      "Makrūh describes something disliked that should be avoided.",
+      "The wilderness story describes daily needs in concrete terms."
+    ],
+    "answer": "Makrūh describes something disliked that should be avoided.",
+    "explanation": "In “The Trouble with Two Red Labels” we read, “Makrūh describes something disliked that should be avoided.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_labels",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Her ____ reads the book and asks her to look at the second label again.",
+    "options": [
+      "companion",
+      "partner",
+      "traveller"
+    ],
+    "answer": "partner",
+    "explanation": "Her partner reads the book and asks her to look at the second label again.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_labels",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

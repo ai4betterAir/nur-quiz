@@ -1,8 +1,188 @@
 [
- {"question":"How does the Qur’an identify the two people in this account?","options":["As two sons of Adam","As two kings","As two angels","As two sons of Nūḥ"],"answer":"As two sons of Adam","explanation":"Qur’an 5:27 calls them the two sons of Adam. Their personal names are not stated in these verses.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"qabil_and_habil","sourceIds":["quran-two-sons","early-days-two-sons"]},
- {"question":"What happened when the two brothers offered sacrifices?","options":["One was accepted and one was not","Both were rejected","Both were accepted","Neither completed an offering"],"answer":"One was accepted and one was not","explanation":"Qur’an 5:27 says one offering was accepted while the other was not.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"qabil_and_habil","sourceIds":["quran-two-sons","early-days-two-sons"]},
- {"question":"What reason did the accepted brother give for Allah accepting an offering?","options":["Mindfulness of Allah","The size of the gift","A person’s wealth","Being the older brother"],"answer":"Mindfulness of Allah","explanation":"He said that Allah accepts from those who are mindful of Him.","learningGroup":"junior","difficulty":"medium","classification":"source-reviewed-v1","storyId":"qabil_and_habil","sourceIds":["quran-two-sons","early-days-two-sons"]},
- {"question":"How did the threatened brother respond to the threat of murder?","options":["He refused to stretch out his hand to kill","He planned a surprise attack","He demanded the offering back","He left the Earth"],"answer":"He refused to stretch out his hand to kill","explanation":"He said he would not stretch out his hand to kill because he feared Allah, Lord of the worlds.","learningGroup":"young","difficulty":"medium","classification":"source-reviewed-v1","storyId":"qabil_and_habil","sourceIds":["quran-two-sons","early-days-two-sons"]},
- {"question":"What did Allah send to show the murderer how to cover his brother’s body?","options":["A crow scratching the ground","An angel carrying a shroud","A strong wind","A flowing river"],"answer":"A crow scratching the ground","explanation":"Qur’an 5:31 describes a crow scratching the ground to demonstrate how to cover the body.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"qabil_and_habil","sourceIds":["quran-two-sons","early-days-two-sons"]},
- {"question":"Which detail is not stated in Qur’an 5:27–31?","options":["The brothers’ names were Qābīl and Hābīl","One brother threatened the other","A murder occurred","A crow scratched the ground"],"answer":"The brothers’ names were Qābīl and Hābīl","explanation":"Those are their traditional names in the book; the Qur’anic passage itself calls them two sons of Adam.","learningGroup":"senior","difficulty":"medium","classification":"source-reviewed-v1","storyId":"qabil_and_habil","sourceIds":["quran-two-sons","early-days-two-sons"]}
+  {
+    "question": "How does the Qur’an identify the two people in this account?",
+    "options": [
+      "As two sons of Adam",
+      "As two kings",
+      "As two angels",
+      "As two sons of Nūḥ"
+    ],
+    "answer": "As two sons of Adam",
+    "explanation": "Qur’an 5:27 calls them the two sons of Adam. Their personal names are not stated in these verses.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "qabil_and_habil",
+    "sourceIds": [
+      "quran-two-sons",
+      "early-days-two-sons"
+    ]
+  },
+  {
+    "question": "What happened when the two brothers offered sacrifices?",
+    "options": [
+      "One was accepted and one was not",
+      "Both were rejected",
+      "Both were accepted",
+      "Neither completed an offering"
+    ],
+    "answer": "One was accepted and one was not",
+    "explanation": "Qur’an 5:27 says one offering was accepted while the other was not.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "qabil_and_habil",
+    "sourceIds": [
+      "quran-two-sons",
+      "early-days-two-sons"
+    ]
+  },
+  {
+    "question": "What reason did the accepted brother give for Allah accepting an offering?",
+    "options": [
+      "Mindfulness of Allah",
+      "The size of the gift",
+      "A person’s wealth",
+      "Being the older brother"
+    ],
+    "answer": "Mindfulness of Allah",
+    "explanation": "He said that Allah accepts from those who are mindful of Him.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "qabil_and_habil",
+    "sourceIds": [
+      "quran-two-sons",
+      "early-days-two-sons"
+    ]
+  },
+  {
+    "question": "How did the threatened brother respond to the threat of murder?",
+    "options": [
+      "He refused to stretch out his hand to kill",
+      "He planned a surprise attack",
+      "He demanded the offering back",
+      "He left the Earth"
+    ],
+    "answer": "He refused to stretch out his hand to kill",
+    "explanation": "He said he would not stretch out his hand to kill because he feared Allah, Lord of the worlds.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "qabil_and_habil",
+    "sourceIds": [
+      "quran-two-sons",
+      "early-days-two-sons"
+    ]
+  },
+  {
+    "question": "What did Allah send to show the murderer how to cover his brother’s body?",
+    "options": [
+      "A crow scratching the ground",
+      "An angel carrying a shroud",
+      "A strong wind",
+      "A flowing river"
+    ],
+    "answer": "A crow scratching the ground",
+    "explanation": "Qur’an 5:31 describes a crow scratching the ground to demonstrate how to cover the body.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "qabil_and_habil",
+    "sourceIds": [
+      "quran-two-sons",
+      "early-days-two-sons"
+    ]
+  },
+  {
+    "question": "Which detail is not stated in Qur’an 5:27–31?",
+    "options": [
+      "The brothers’ names were Qābīl and Hābīl",
+      "One brother threatened the other",
+      "A murder occurred",
+      "A crow scratched the ground"
+    ],
+    "answer": "The brothers’ names were Qābīl and Hābīl",
+    "explanation": "Those are their traditional names in the book; the Qur’anic passage itself calls them two sons of Adam.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "qabil_and_habil",
+    "sourceIds": [
+      "quran-two-sons",
+      "early-days-two-sons"
+    ]
+  },
+  {
+    "question": "Which lesson best fits “The Two Sons of Adam”?",
+    "options": [
+      "Jibrīl’s explanation connects Ādam’s joy and sorrow with his descendants.",
+      "The threatened brother refused to answer intended murder with murder.",
+      "The collection uses familiar sensations to describe less visible experiences."
+    ],
+    "answer": "The threatened brother refused to answer intended murder with murder.",
+    "explanation": "The threatened brother refused to answer intended murder with murder. The rejected brother threatened to kill the other, who refused to answer violence with violence because he feared Allah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "qabil_and_habil",
+    "sourceIds": [
+      "quran-two-sons",
+      "early-days-two-sons"
+    ]
+  },
+  {
+    "question": "What does “fear” mean in this sentence? “Ibn Kathīr highlights this as good character and fear of Allah.”",
+    "options": [
+      "Looking forward to something good",
+      "A strong feeling of displeasure",
+      "Reverent concern about displeasing Allah"
+    ],
+    "answer": "Reverent concern about displeasing Allah",
+    "explanation": "Here “fear” means “reverent concern about displeasing Allah”. Ibn Kathīr highlights this as good character and fear of Allah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "qabil_and_habil",
+    "sourceIds": [
+      "quran-two-sons",
+      "early-days-two-sons"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Two Sons of Adam”? “He also cautions that the verse does not mean every sin of a murdered person automatically passes to the killer.”",
+    "options": [
+      "The murderer’s own soul enticed him to kill his brother.",
+      "The brother whose offering was rejected threatened to kill the other.",
+      "The Qur’an does not specify the type of either offering."
+    ],
+    "answer": "The murderer’s own soul enticed him to kill his brother.",
+    "explanation": "He also cautions that the verse does not mean every sin of a murdered person automatically passes to the killer. The murderer’s own soul enticed him to kill his brother.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "qabil_and_habil",
+    "sourceIds": [
+      "quran-two-sons",
+      "early-days-two-sons"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “The Two Sons of Adam”?",
+    "options": [
+      "A hadith quoted by Ibn Kathīr says that the first son of Adam who introduced murder bears a share of the sin whenever a soul is murdered unjustly.",
+      "In his own preface Ibn Kathīr explains what he does when an older account supplies a name or detail missing from a shorter account.",
+      "The following verse says that Allah set forth examples for each of those peoples and brought each to utter ruin because of rejection and wrongdoing."
+    ],
+    "answer": "A hadith quoted by Ibn Kathīr says that the first son of Adam who introduced murder bears a share of the sin whenever a soul is murdered unjustly.",
+    "explanation": "In “The Two Sons of Adam” we read, “A hadith quoted by Ibn Kathīr says that the first son of Adam who introduced murder bears a share of the sin whenever a soul is murdered unjustly.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "qabil_and_habil",
+    "sourceIds": [
+      "quran-two-sons",
+      "early-days-two-sons"
+    ]
+  }
 ]

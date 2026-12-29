@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “How Wide Is the Maghrib?”?",
+    "options": [
+      "Al-Ashajj prepared himself before approaching the Prophet ﷺ.",
+      "They are placed among communities that denied messengers.",
+      "Historic regions and modern borders need careful comparison."
+    ],
+    "answer": "Historic regions and modern borders need careful comparison.",
+    "explanation": "Historic regions and modern borders need careful comparison. The modern names serve as guides to the older regions.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_maghrib",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “different” mean in this sentence? “A passage mentioning several countries offers a different clue from an address giving the name of just one country.”",
+    "options": [
+      "One specific thing among several",
+      "Unlike something else",
+      "Already known or recognised"
+    ],
+    "answer": "Unlike something else",
+    "explanation": "Here “different” means “unlike something else”. A passage mentioning several countries offers a different clue from an address giving the name of just one country.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_maghrib",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “How Wide Is the Maghrib?”? “The modern names serve as guides to the older regions.”",
+    "options": [
+      "The central Maghrib, al-Maghrib al-Awsat, corresponds broadly to Algeria.",
+      "The atlas also describes a wider grouping that includes Mauritania.",
+      "The word Maghrib may lead one reader to Morocco and another to several countries in North Africa."
+    ],
+    "answer": "The atlas also describes a wider grouping that includes Mauritania.",
+    "explanation": "The modern names serve as guides to the older regions. The atlas also describes a wider grouping that includes Mauritania.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_maghrib",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “How Wide Is the Maghrib?”?",
+    "options": [
+      "The older city of Nineveh survives in ruins nearby.",
+      "The other describes the view from the beach.",
+      "A footnote explains why both reach for a map."
+    ],
+    "answer": "A footnote explains why both reach for a map.",
+    "explanation": "In “How Wide Is the Maghrib?” we read, “A footnote explains why both reach for a map.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_maghrib",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The word Maghrib may lead one ____ to Morocco and another to several countries in North Africa.",
+    "options": [
+      "friend",
+      "traveller",
+      "reader"
+    ],
+    "answer": "reader",
+    "explanation": "The word Maghrib may lead one reader to Morocco and another to several countries in North Africa.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_maghrib",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

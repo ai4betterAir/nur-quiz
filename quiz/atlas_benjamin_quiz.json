@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “A Letter for Benjamin”?",
+    "options": [
+      "The heading tells you what is being measured.",
+      "Caravans connected markets across a wide region.",
+      "Benjamin chose religious service early in life."
+    ],
+    "answer": "Benjamin chose religious service early in life.",
+    "explanation": "Benjamin chose religious service early in life. The son of wealthy parents, he chose a monastic life.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_benjamin",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “community” mean in this sentence? “He later became patriarch, a leader of Egypt’s Coptic Christian community.”",
+    "options": [
+      "People linked by a place or shared life",
+      "A group of relatives",
+      "People who live in the same home"
+    ],
+    "answer": "People linked by a place or shared life",
+    "explanation": "Here “community” means “people linked by a place or shared life”. He later became patriarch, a leader of Egypt’s Coptic Christian community.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_benjamin",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Letter for Benjamin”? “The son of wealthy parents, he chose a monastic life.”",
+    "options": [
+      "Benjamin came from Barshit in the western Nile delta.",
+      "Benjamin received a joyful welcome in Alexandria.",
+      "A period of religious conflict led him to go into hiding."
+    ],
+    "answer": "Benjamin came from Barshit in the western Nile delta.",
+    "explanation": "Benjamin came from Barshit in the western Nile delta. The son of wealthy parents, he chose a monastic life.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_benjamin",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A Letter for Benjamin”?",
+    "options": [
+      "Another remembers what he offered when a girl’s life was at risk.",
+      "The next day he opens the Grade 4 account of the Prophet’s birth.",
+      "The atlas ends its biographies with a Christian leader in Egypt."
+    ],
+    "answer": "The atlas ends its biographies with a Christian leader in Egypt.",
+    "explanation": "In “A Letter for Benjamin” we read, “The atlas ends its biographies with a Christian leader in Egypt.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_benjamin",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? The atlas relates that ʿAmr wrote to the ____ of Egypt promising Benjamin protection so he could return to care for his community.",
+    "options": [
+      "guests",
+      "others",
+      "officials"
+    ],
+    "answer": "officials",
+    "explanation": "The atlas relates that ʿAmr wrote to the officials of Egypt promising Benjamin protection so he could return to care for his community.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_benjamin",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

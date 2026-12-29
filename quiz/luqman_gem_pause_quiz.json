@@ -112,5 +112,85 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “The Comment Left Unsent”?",
+    "options": [
+      "Mūsā distinguishes the group from those who acted foolishly.",
+      "A question can leave room for facts that an accusation ignores.",
+      "The passage links seeking provision with worship and gratitude."
+    ],
+    "answer": "A question can leave room for facts that an accusation ignores.",
+    "explanation": "A question can leave room for facts that an accusation ignores. He deletes the accusation and asks his classmate what happened.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_pause",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “invitation” mean in this sentence? “The invitation to turn back to Allah gives the speaker something useful to do in that moment.”",
+    "options": [
+      "A request to come or take part",
+      "An exchange of spoken ideas",
+      "A description of what happened"
+    ],
+    "answer": "A request to come or take part",
+    "explanation": "Here “invitation” means “a request to come or take part”. The invitation to turn back to Allah gives the speaker something useful to do in that moment.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_pause",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “The Comment Left Unsent”? “A photograph shows a torn cover, and he types an angry accusation.”",
+    "options": [
+      "Idris lent a classmate a sketchbook.",
+      "The invitation to turn back to Allah gives the speaker something useful to do in that moment.",
+      "It also warns that careless speech can leave regret behind."
+    ],
+    "answer": "Idris lent a classmate a sketchbook.",
+    "explanation": "Idris lent a classmate a sketchbook. A photograph shows a torn cover, and he types an angry accusation.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_pause",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “The Comment Left Unsent”?",
+    "options": [
+      "Another values good company at home and among friends.",
+      "The following entry asks what a gathering brings to mind.",
+      "One angel mentions the person who came on another errand."
+    ],
+    "answer": "Another values good company at home and among friends.",
+    "explanation": "In “The Comment Left Unsent” we read, “Another values good company at home and among friends.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_gem_pause",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

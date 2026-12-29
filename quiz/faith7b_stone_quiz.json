@@ -82,5 +82,125 @@
       "corpus",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “What a Label on a Rock Can Tell Us”?",
+    "options": [
+      "The welcome for the king’s representatives recalled an earlier kindness in Abyssinia.",
+      "The comparisons give us a sense of wonder while leaving the tree’s full beauty beyond our drawings.",
+      "A script label, the identity of a writer and a description of architecture are different kinds of evidence."
+    ],
+    "answer": "A script label, the identity of a writer and a description of architecture are different kinds of evidence.",
+    "explanation": "A script label, the identity of a writer and a description of architecture are different kinds of evidence. He records what the label says and leaves the writer unidentified.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_stone",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "corpus",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “particular” mean in this sentence? “Establishing who carved a particular inscription needs its own evidence.”",
+    "options": [
+      "Kept apart",
+      "One specific thing among several",
+      "Unlike something else"
+    ],
+    "answer": "One specific thing among several",
+    "explanation": "Here “particular” means “one specific thing among several”. Establishing who carved a particular inscription needs its own evidence.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_stone",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "corpus",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “What a Label on a Rock Can Tell Us”? “His partner asks what evidence supports that extra sentence.”",
+    "options": [
+      "He starts a caption saying he knows exactly which tribe the writer belonged to.",
+      "Establishing who carved a particular inscription needs its own evidence.",
+      "Qur’an 26:149 describes homes carved in mountains."
+    ],
+    "answer": "He starts a caption saying he knows exactly which tribe the writer belonged to.",
+    "explanation": "He starts a caption saying he knows exactly which tribe the writer belonged to. His partner asks what evidence supports that extra sentence.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_stone",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "corpus",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “What a Label on a Rock Can Tell Us”?",
+    "options": [
+      "If an artist drew the silver map from a description, the label would need to tell visitors that the drawing was a reconstruction.",
+      "The Online Corpus of the Inscriptions of Ancient North Arabia explains that Thamudic has been used for several groups of inscriptions.",
+      "The editor also asks readers to take care with one entry in the list, as-Sijill, because the evidence for including it is disputed."
+    ],
+    "answer": "The Online Corpus of the Inscriptions of Ancient North Arabia explains that Thamudic has been used for several groups of inscriptions.",
+    "explanation": "In “What a Label on a Rock Can Tell Us” we read, “The Online Corpus of the Inscriptions of Ancient North Arabia explains that Thamudic has been used for several groups of inscriptions.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_stone",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "corpus",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? That tells Nabil about a skill mentioned in the ____.",
+    "options": [
+      "passage",
+      "story",
+      "account"
+    ],
+    "answer": "passage",
+    "explanation": "That tells Nabil about a skill mentioned in the passage.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_stone",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "corpus",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? At a museum ____, Nabil sees the label “Thamudic” beside a photograph of writing on stone.",
+    "options": [
+      "reward",
+      "workshop",
+      "basis"
+    ],
+    "answer": "workshop",
+    "explanation": "At a museum workshop, Nabil sees the label “Thamudic” beside a photograph of writing on stone.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_stone",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "corpus",
+      "book"
+    ]
   }
 ]

@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Below Mount Qasiyun”?",
+    "options": [
+      "Yūsuf remembered earlier hardship while naming the kindness he had received.",
+      "Yūsuf’s advice looks ahead from planting to shortage and then to relief.",
+      "The date of a discovery can be much later than the evidence discovered."
+    ],
+    "answer": "The date of a discovery can be much later than the evidence discovered.",
+    "explanation": "The date of a discovery can be much later than the evidence discovered. The atlas cites their work as evidence that people lived in the area thousands of years ago.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_damascus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “visitor” mean in this sentence? “A mountain helps a visitor find Damascus.”",
+    "options": [
+      "A person studying with a teacher",
+      "Someone who helps others learn",
+      "Someone who has come to see a person or place"
+    ],
+    "answer": "Someone who has come to see a person or place",
+    "explanation": "Here “visitor” means “someone who has come to see a person or place”. A mountain helps a visitor find Damascus.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_damascus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Below Mount Qasiyun”? “To learn how long people have lived there, the atlas turns to a different kind of evidence beneath the ground.”",
+    "options": [
+      "The Syrian capital lies by Mount Qasiyun.",
+      "To the east and northeast stretches the Syrian Desert.",
+      "The year of the dig and the age of the settlement answer two different questions."
+    ],
+    "answer": "The Syrian capital lies by Mount Qasiyun.",
+    "explanation": "To learn how long people have lived there, the atlas turns to a different kind of evidence beneath the ground. The Syrian capital lies by Mount Qasiyun.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_damascus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Below Mount Qasiyun”?",
+    "options": [
+      "The atlas says that much of the silk used by the royal household came from Bursa.",
+      "Sami sees the word mountain twice as he follows the story of Nūḥ in Sūrat Hūd.",
+      "The year of the dig and the age of the settlement answer two different questions."
+    ],
+    "answer": "The year of the dig and the age of the settlement answer two different questions.",
+    "explanation": "In “Below Mount Qasiyun” we read, “The year of the dig and the age of the settlement answer two different questions.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_damascus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? The atlas cites their work as evidence that people lived in the area ____ of years ago.",
+    "options": [
+      "foundations",
+      "photographs",
+      "thousands"
+    ],
+    "answer": "thousands",
+    "explanation": "The atlas cites their work as evidence that people lived in the area thousands of years ago.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_damascus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

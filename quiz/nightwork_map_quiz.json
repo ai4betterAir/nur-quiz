@@ -78,5 +78,119 @@
       "text-2",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “Three Postcards and a Map Key”?",
+    "options": [
+      "Tell a story of help in a way that also honours the person who received it.",
+      "Location and historical order answer different questions about the mosques.",
+      "Abū Bakr’s private farewell expressed his affection for the Prophet ﷺ."
+    ],
+    "answer": "Location and historical order answer different questions about the mosques.",
+    "explanation": "Location and historical order answer different questions about the mosques. The answer named al-Ḥarām first and al-Aqṣā next.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_map",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “together” mean in this sentence? “All three appear together in a hadith about travel to mosques.”",
+    "options": [
+      "Without anyone else",
+      "Two times",
+      "With one another"
+    ],
+    "answer": "With one another",
+    "explanation": "Here “together” means “with one another”. All three appear together in a hadith about travel to mosques.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_map",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which answer matches the clue “Masjid al-Aqṣā” in “Three Postcards and a Map Key”?",
+    "options": [
+      "Jerusalem",
+      "Makkah",
+      "Madinah"
+    ],
+    "answer": "Jerusalem",
+    "explanation": "Masjid al-Aqṣā is in Jerusalem.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_map",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Three Postcards and a Map Key”? “In another report, Abū Dharr asked which mosque was established first on earth and which came next.”",
+    "options": [
+      "The answer named al-Ḥarām first and al-Aqṣā next.",
+      "Layla must match each mosque to a city before her class can use the map.",
+      "Her map key still uses city names."
+    ],
+    "answer": "The answer named al-Ḥarām first and al-Aqṣā next.",
+    "explanation": "In another report, Abū Dharr asked which mosque was established first on earth and which came next. The answer named al-Ḥarām first and al-Aqṣā next.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_map",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who must match each mosque to a city before her class can use the map?",
+    "options": [
+      "Layla",
+      "Amina",
+      "Sara"
+    ],
+    "answer": "Layla",
+    "explanation": "Layla must match each mosque to a city before her class can use the map.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_map",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Three Postcards and a Map Key”?",
+    "options": [
+      "Safiya stretches a ribbon across her class display.",
+      "Three postcard labels have slipped off a display.",
+      "A local person asked them a different question."
+    ],
+    "answer": "Three postcard labels have slipped off a display.",
+    "explanation": "In “Three Postcards and a Map Key” we read, “Three postcard labels have slipped off a display.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_map",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
   }
 ]

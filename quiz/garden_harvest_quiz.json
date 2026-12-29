@@ -93,5 +93,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “The Garden Owners and the Early Harvest”?",
+    "options": [
+      "The guests were messengers from Allah.",
+      "Even a tiny good deed matters.",
+      "The owners agreed to go early."
+    ],
+    "answer": "The owners agreed to go early.",
+    "explanation": "The owners agreed to go early. The owners resolved to pick the fruit early.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "garden_harvest",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “garden” mean in this sentence? “The owners of a garden planned to gather its produce before anyone in need could reach them.”",
+    "options": [
+      "Low land between hills",
+      "Land rising high above its surroundings",
+      "An area where plants are grown"
+    ],
+    "answer": "An area where plants are grown",
+    "explanation": "Here “garden” means “an area where plants are grown”. The owners of a garden planned to gather its produce before anyone in need could reach them.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "garden_harvest",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Garden Owners and the Early Harvest”? “One reminded them that they should have glorified Allah.”",
+    "options": [
+      "The owners of a garden planned to gather its produce before anyone in need could reach them.",
+      "They set out the next morning whispering that no poor person should enter that day.",
+      "After blaming one another, they admitted their wrong and placed their hope in their Lord."
+    ],
+    "answer": "After blaming one another, they admitted their wrong and placed their hope in their Lord.",
+    "explanation": "One reminded them that they should have glorified Allah. After blaming one another, they admitted their wrong and placed their hope in their Lord.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "garden_harvest",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “The Garden Owners and the Early Harvest”?",
+    "options": [
+      "Hope in Allah, yet take wrongdoing seriously.",
+      "The next pupil will need it in five minutes.",
+      "At first they thought they had lost their way."
+    ],
+    "answer": "At first they thought they had lost their way.",
+    "explanation": "In “The Garden Owners and the Early Harvest” we read, “At first they thought they had lost their way.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "garden_harvest",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? They set out the next morning ____ that no poor person should enter that day.",
+    "options": [
+      "drawing",
+      "teaching",
+      "whispering"
+    ],
+    "answer": "whispering",
+    "explanation": "They set out the next morning whispering that no poor person should enter that day.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "garden_harvest",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

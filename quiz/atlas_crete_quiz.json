@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “From Cyprus to Candia”?",
+    "options": [
+      "In the account of the emirate, Candia names the capital on Crete.",
+      "The Strait of Kerch connects the Sea of Azov and the Black Sea.",
+      "The coastal edge of the Nile delta is wider than its inland end."
+    ],
+    "answer": "In the account of the emirate, Candia names the capital on Crete.",
+    "explanation": "In the account of the emirate, Candia names the capital on Crete. On the map it appears to the east of Crete.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_crete",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reader” mean in this sentence? “The smaller notes help a reader work out which names refer to islands and which belong to towns.”",
+    "options": [
+      "Someone saying something aloud",
+      "Someone looking at written words",
+      "The person who wrote a work"
+    ],
+    "answer": "Someone looking at written words",
+    "explanation": "Here “reader” means “someone looking at written words”. The smaller notes help a reader work out which names refer to islands and which belong to towns.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_crete",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “From Cyprus to Candia”? “In this passage a label for a town sits inside a much larger island story.”",
+    "options": [
+      "The opening map places Cyprus and Crete in the eastern Mediterranean.",
+      "It identifies its capital as al-Khandaq and gives Candia as another name for the town.",
+      "Cyprus, called Kypros in Greek, lies south of the Turkish coast."
+    ],
+    "answer": "It identifies its capital as al-Khandaq and gives Candia as another name for the town.",
+    "explanation": "It identifies its capital as al-Khandaq and gives Candia as another name for the town. In this passage a label for a town sits inside a much larger island story.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_crete",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “From Cyprus to Candia”?",
+    "options": [
+      "A second name has added no extra island.",
+      "A name can help you share what you know.",
+      "Idris draws each group inside a larger one."
+    ],
+    "answer": "A second name has added no extra island.",
+    "explanation": "In “From Cyprus to Candia” we read, “A second name has added no extra island.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_crete",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? The ____ on Crete describes a Muslim emirate on the island.",
+    "options": [
+      "history",
+      "stretch",
+      "note"
+    ],
+    "answer": "note",
+    "explanation": "The note on Crete describes a Muslim emirate on the island.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_crete",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

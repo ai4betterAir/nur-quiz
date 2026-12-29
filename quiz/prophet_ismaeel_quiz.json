@@ -1,9 +1,188 @@
 [
- {"question":"How does Qur’an 19:54 describe Ismāʿīl’s religious office?","options":["A messenger and a prophet","A king and a judge","A scribe only","A tribal chief only"],"answer":"A messenger and a prophet","explanation":"The verse calls Ismāʿīl a messenger and a prophet.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"prophet_ismaeel","sourceIds":["quran-ismaeel-profile","early-days-ismaeel"]},
- {"question":"Which quality does Qur’an 19:54 especially praise in Ismāʿīl?","options":["He was true to his promise","He possessed great wealth","He built a palace","He led a large army"],"answer":"He was true to his promise","explanation":"The Qur’an specifically remembers Ismāʿīl as true to what he promised.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"prophet_ismaeel","sourceIds":["quran-ismaeel-profile","early-days-ismaeel"]},
- {"question":"What two acts did Ismāʿīl urge his household to observe?","options":["Prayer and zakāh","Trade and travel","Farming and building","Fasting and pilgrimage only"],"answer":"Prayer and zakāh","explanation":"Qur’an 19:55 says that he enjoined prayer and zakāh upon his household.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"prophet_ismaeel","sourceIds":["quran-ismaeel-profile","early-days-ismaeel"]},
- {"question":"What does Qur’an 19:55 say about Ismāʿīl’s standing with his Lord?","options":["His Lord was pleased with him","He was unknown to his people","He was promised a kingdom","He was exempt from worship"],"answer":"His Lord was pleased with him","explanation":"The verse closes by saying that Ismāʿīl was pleasing to his Lord.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"prophet_ismaeel","sourceIds":["quran-ismaeel-profile","early-days-ismaeel"]},
- {"question":"With whom is Ismāʿīl named among the patient in Qur’an 21:85?","options":["Idrīs and Dhul-Kifl","Hūd and Ṣāliḥ","Mūsā and Hārūn","Dāwūd and Sulaymān"],"answer":"Idrīs and Dhul-Kifl","explanation":"Qur’an 21:85 names Ismāʿīl, Idrīs and Dhul-Kifl among those who were patient.","learningGroup":"young","difficulty":"medium","classification":"source-reviewed-v1","storyId":"prophet_ismaeel","sourceIds":["quran-ismaeel-profile","early-days-ismaeel"]},
- {"question":"What did Allah say He granted the patient prophets named in Qur’an 21:85–86?","options":["Admission into His mercy","Rule over every nation","Freedom from all tests","Treasures beneath the earth"],"answer":"Admission into His mercy","explanation":"Allah says that He admitted them into His mercy and that they were among the righteous.","learningGroup":"young","difficulty":"medium","classification":"source-reviewed-v1","storyId":"prophet_ismaeel","sourceIds":["quran-ismaeel-profile","early-days-ismaeel"]},
- {"question":"How should the later details about Ismāʿīl’s marriages and age at death in this chapter be presented?","options":["As biographical reports, not direct Qur’anic statements","As verses from Sūrah Maryam","As facts required for worship","As details found in Qur’an 21:85"],"answer":"As biographical reports, not direct Qur’anic statements","explanation":"The supplied book records these after its Qur’anic discussion, but the cited Qur’anic verses do not state them.","learningGroup":"senior","difficulty":"medium","classification":"source-reviewed-v1","storyId":"prophet_ismaeel","sourceIds":["early-days-ismaeel"]}
+  {
+    "question": "How does Qur’an 19:54 describe Ismāʿīl’s religious office?",
+    "options": [
+      "A messenger and a prophet",
+      "A king and a judge",
+      "A scribe only",
+      "A tribal chief only"
+    ],
+    "answer": "A messenger and a prophet",
+    "explanation": "The verse calls Ismāʿīl a messenger and a prophet.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ismaeel",
+    "sourceIds": [
+      "quran-ismaeel-profile",
+      "early-days-ismaeel"
+    ]
+  },
+  {
+    "question": "Which quality does Qur’an 19:54 especially praise in Ismāʿīl?",
+    "options": [
+      "He was true to his promise",
+      "He possessed great wealth",
+      "He built a palace",
+      "He led a large army"
+    ],
+    "answer": "He was true to his promise",
+    "explanation": "The Qur’an specifically remembers Ismāʿīl as true to what he promised.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ismaeel",
+    "sourceIds": [
+      "quran-ismaeel-profile",
+      "early-days-ismaeel"
+    ]
+  },
+  {
+    "question": "What two acts did Ismāʿīl urge his household to observe?",
+    "options": [
+      "Prayer and zakāh",
+      "Trade and travel",
+      "Farming and building",
+      "Fasting and pilgrimage only"
+    ],
+    "answer": "Prayer and zakāh",
+    "explanation": "Qur’an 19:55 says that he enjoined prayer and zakāh upon his household.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ismaeel",
+    "sourceIds": [
+      "quran-ismaeel-profile",
+      "early-days-ismaeel"
+    ]
+  },
+  {
+    "question": "What does Qur’an 19:55 say about Ismāʿīl’s standing with his Lord?",
+    "options": [
+      "His Lord was pleased with him",
+      "He was unknown to his people",
+      "He was promised a kingdom",
+      "He was exempt from worship"
+    ],
+    "answer": "His Lord was pleased with him",
+    "explanation": "The verse closes by saying that Ismāʿīl was pleasing to his Lord.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ismaeel",
+    "sourceIds": [
+      "quran-ismaeel-profile",
+      "early-days-ismaeel"
+    ]
+  },
+  {
+    "question": "With whom is Ismāʿīl named among the patient in Qur’an 21:85?",
+    "options": [
+      "Idrīs and Dhul-Kifl",
+      "Hūd and Ṣāliḥ",
+      "Mūsā and Hārūn",
+      "Dāwūd and Sulaymān"
+    ],
+    "answer": "Idrīs and Dhul-Kifl",
+    "explanation": "Qur’an 21:85 names Ismāʿīl, Idrīs and Dhul-Kifl among those who were patient.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ismaeel",
+    "sourceIds": [
+      "quran-ismaeel-profile",
+      "early-days-ismaeel"
+    ]
+  },
+  {
+    "question": "What did Allah say He granted the patient prophets named in Qur’an 21:85–86?",
+    "options": [
+      "Admission into His mercy",
+      "Rule over every nation",
+      "Freedom from all tests",
+      "Treasures beneath the earth"
+    ],
+    "answer": "Admission into His mercy",
+    "explanation": "Allah says that He admitted them into His mercy and that they were among the righteous.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ismaeel",
+    "sourceIds": [
+      "quran-ismaeel-profile",
+      "early-days-ismaeel"
+    ]
+  },
+  {
+    "question": "How should the later details about Ismāʿīl’s marriages and age at death in this chapter be presented?",
+    "options": [
+      "As biographical reports, not direct Qur’anic statements",
+      "As verses from Sūrah Maryam",
+      "As facts required for worship",
+      "As details found in Qur’an 21:85"
+    ],
+    "answer": "As biographical reports, not direct Qur’anic statements",
+    "explanation": "The supplied book records these after its Qur’anic discussion, but the cited Qur’anic verses do not state them.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ismaeel",
+    "sourceIds": [
+      "early-days-ismaeel"
+    ]
+  },
+  {
+    "question": "Which lesson best fits “Prophet Ismāʿīl: True to His Promise”?",
+    "options": [
+      "Take a question to someone with knowledge and integrity.",
+      "I can make time for relatives even when they live far away.",
+      "He urged his household to establish prayer and give zakāh."
+    ],
+    "answer": "He urged his household to establish prayer and give zakāh.",
+    "explanation": "He urged his household to establish prayer and give zakāh. He urged his household to establish prayer and give zakāh, and his Lord was pleased with him.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_ismaeel",
+    "sourceIds": [
+      "quran-ismaeel-profile",
+      "early-days-ismaeel"
+    ]
+  },
+  {
+    "question": "What does “guidance” mean in this sentence? “This joins personal worship with responsibility: he did not keep guidance to himself but encouraged those in his care to worship Allah.”",
+    "options": [
+      "A direction about what to do",
+      "Words that help make something clear",
+      "Help in finding the right way"
+    ],
+    "answer": "Help in finding the right way",
+    "explanation": "Here “guidance” means “help in finding the right way”. This joins personal worship with responsibility: he did not keep guidance to himself but encouraged those in his care to worship Allah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_ismaeel",
+    "sourceIds": [
+      "quran-ismaeel-profile",
+      "early-days-ismaeel"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Prophet Ismāʿīl: True to His Promise”? “This unit therefore does not turn them into core creed or unqualified historical fact.”",
+    "options": [
+      "Qur’an 19:54 identifies Ismāʿīl as one who was true to his promise and as both a messenger and a prophet.",
+      "He urged his household to establish prayer and give zakāh, and his Lord was pleased with him.",
+      "These details are useful as reported biography, but they are not stated in the Qur’anic verses cited in this chapter."
+    ],
+    "answer": "These details are useful as reported biography, but they are not stated in the Qur’anic verses cited in this chapter.",
+    "explanation": "These details are useful as reported biography, but they are not stated in the Qur’anic verses cited in this chapter. This unit therefore does not turn them into core creed or unqualified historical fact.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_ismaeel",
+    "sourceIds": [
+      "quran-ismaeel-profile",
+      "early-days-ismaeel"
+    ]
+  }
 ]

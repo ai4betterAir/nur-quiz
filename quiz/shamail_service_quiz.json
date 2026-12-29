@@ -93,5 +93,105 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “A Pen, a Letter and a Call”?",
+    "options": [
+      "Ibn Masʿūd combined everyday service with scholarship.",
+      "Keep doing your own part while you check a missing fact.",
+      "An envoy carried a message on behalf of someone else."
+    ],
+    "answer": "An envoy carried a message on behalf of someone else.",
+    "explanation": "An envoy carried a message on behalf of someone else. A message may need someone to write it, someone to carry it or someone to call out so that others can hear.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_service",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “neighbour” mean in this sentence? “Zayd ibn Thābit, whom we met in the account of a neighbour writing down revelation, appears again.”",
+    "options": [
+      "Someone who helps others learn",
+      "Someone who has come to see a person or place",
+      "Someone living nearby"
+    ],
+    "answer": "Someone living nearby",
+    "explanation": "Here “neighbour” means “someone living nearby”. Zayd ibn Thābit, whom we met in the account of a neighbour writing down revelation, appears again.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_service",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Pen, a Letter and a Call”? “A message may need someone to write it, someone to carry it or someone to call out so that others can hear.”",
+    "options": [
+      "The first appendix introduces us to people remembered for each of these tasks.",
+      "The names make more sense in pairs, the envoy and the person he was sent to reach.",
+      "Diḥyah ibn Khalīfah was sent to Heraclius."
+    ],
+    "answer": "The first appendix introduces us to people remembered for each of these tasks.",
+    "explanation": "A message may need someone to write it, someone to carry it or someone to call out so that others can hear. The first appendix introduces us to people remembered for each of these tasks.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_service",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “A Pen, a Letter and a Call”?",
+    "options": [
+      "At first, people in Madinah came together at prayer times without a regular summons.",
+      "The names make more sense in pairs, the envoy and the person he was sent to reach.",
+      "To follow her story from one page to another, it helps to know the names of her two sons."
+    ],
+    "answer": "The names make more sense in pairs, the envoy and the person he was sent to reach.",
+    "explanation": "In “A Pen, a Letter and a Call” we read, “The names make more sense in pairs, the envoy and the person he was sent to reach.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_service",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? The next list connects ____ to the people they were sent to meet.",
+    "options": [
+      "travellers",
+      "scholars",
+      "pupils"
+    ],
+    "answer": "travellers",
+    "explanation": "The next list connects travellers to the people they were sent to meet.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_service",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

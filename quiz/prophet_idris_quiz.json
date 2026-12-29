@@ -1,7 +1,185 @@
 [
- {"question":"How does the Qur’an describe Idrīs in Sūrah Maryam?","options":["Truthful and a prophet","A king and judge","A sailor and builder","A warrior and ruler"],"answer":"Truthful and a prophet","explanation":"Qur’an 19:56 describes Idrīs as a man of truth and a prophet.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"prophet_idris","sourceIds":["quran-idris","early-days-idris"]},
- {"question":"What does Qur’an 19:57 say Allah did for Idrīs?","options":["Raised him to a high station","Gave him an ark","Sent him to Pharaoh","Made him king of Egypt"],"answer":"Raised him to a high station","explanation":"The verse says that Allah raised Idrīs to a high station.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"prophet_idris","sourceIds":["quran-idris","early-days-idris"]},
- {"question":"According to the authentic Night Journey report cited by Ibn Kathīr, where did the Prophet Muḥammad meet Idrīs?","options":["In the fourth heaven","On Mount Jūdī","Beside the Red Sea","In the cave of Ḥirāʾ"],"answer":"In the fourth heaven","explanation":"The report in al-Bukhārī and Muslim places the meeting with Idrīs in the fourth heaven.","learningGroup":"young","difficulty":"medium","classification":"source-reviewed-v1","storyId":"prophet_idris","sourceIds":["early-days-idris"]},
- {"question":"Which statement about Idrīs is attributed to Ibn Isḥāq rather than stated in Qur’an 19:56–57?","options":["He was the first person to write with a pen","He was a prophet","He was truthful","Allah raised him to a high station"],"answer":"He was the first person to write with a pen","explanation":"The pen claim is presented by the book as Ibn Isḥāq’s report, while the other details occur in the Qur’anic verses.","learningGroup":"senior","difficulty":"medium","classification":"source-reviewed-v1","storyId":"prophet_idris","sourceIds":["quran-idris","early-days-idris"]},
- {"question":"Why does this NURYN unit avoid a long biography of Idrīs?","options":["The supplied section has few certain details","Idrīs is not mentioned in the Qur’an","The PDF pages are missing","No Muslim scholar discussed him"],"answer":"The supplied section has few certain details","explanation":"The chapter is brief, and several biographical claims are reports rather than direct Qur’anic statements.","learningGroup":"senior","difficulty":"medium","classification":"source-reviewed-v1","storyId":"prophet_idris","sourceIds":["early-days-idris"]}
+  {
+    "question": "How does the Qur’an describe Idrīs in Sūrah Maryam?",
+    "options": [
+      "Truthful and a prophet",
+      "A king and judge",
+      "A sailor and builder",
+      "A warrior and ruler"
+    ],
+    "answer": "Truthful and a prophet",
+    "explanation": "Qur’an 19:56 describes Idrīs as a man of truth and a prophet.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_idris",
+    "sourceIds": [
+      "quran-idris",
+      "early-days-idris"
+    ]
+  },
+  {
+    "question": "What does Qur’an 19:57 say Allah did for Idrīs?",
+    "options": [
+      "Raised him to a high station",
+      "Gave him an ark",
+      "Sent him to Pharaoh",
+      "Made him king of Egypt"
+    ],
+    "answer": "Raised him to a high station",
+    "explanation": "The verse says that Allah raised Idrīs to a high station.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_idris",
+    "sourceIds": [
+      "quran-idris",
+      "early-days-idris"
+    ]
+  },
+  {
+    "question": "According to the authentic Night Journey report cited by Ibn Kathīr, where did the Prophet Muḥammad meet Idrīs?",
+    "options": [
+      "In the fourth heaven",
+      "On Mount Jūdī",
+      "Beside the Red Sea",
+      "In the cave of Ḥirāʾ"
+    ],
+    "answer": "In the fourth heaven",
+    "explanation": "The report in al-Bukhārī and Muslim places the meeting with Idrīs in the fourth heaven.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_idris",
+    "sourceIds": [
+      "early-days-idris"
+    ]
+  },
+  {
+    "question": "Which statement about Idrīs is attributed to Ibn Isḥāq rather than stated in Qur’an 19:56–57?",
+    "options": [
+      "He was the first person to write with a pen",
+      "He was a prophet",
+      "He was truthful",
+      "Allah raised him to a high station"
+    ],
+    "answer": "He was the first person to write with a pen",
+    "explanation": "The pen claim is presented by the book as Ibn Isḥāq’s report, while the other details occur in the Qur’anic verses.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_idris",
+    "sourceIds": [
+      "quran-idris",
+      "early-days-idris"
+    ]
+  },
+  {
+    "question": "Why does this NURYN unit avoid a long biography of Idrīs?",
+    "options": [
+      "The supplied section has few certain details",
+      "Idrīs is not mentioned in the Qur’an",
+      "The PDF pages are missing",
+      "No Muslim scholar discussed him"
+    ],
+    "answer": "The supplied section has few certain details",
+    "explanation": "The chapter is brief, and several biographical claims are reports rather than direct Qur’anic statements.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_idris",
+    "sourceIds": [
+      "early-days-idris"
+    ]
+  },
+  {
+    "question": "What is a key point of “Prophet Idrīs”?",
+    "options": [
+      "Looking for the source of a mess can help us care for our clothes and shared spaces.",
+      "Returning a greeting and expressing respect for a prophet have different uses.",
+      "An authentic Night Journey report places the meeting with Idrīs in the fourth heaven."
+    ],
+    "answer": "An authentic Night Journey report places the meeting with Idrīs in the fourth heaven.",
+    "explanation": "An authentic Night Journey report places the meeting with Idrīs in the fourth heaven. Ibn Kathīr connects this with the authentic report of the Prophet Muḥammad meeting Idrīs in the fourth heaven during the Night Journey.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_idris",
+    "sourceIds": [
+      "quran-idris",
+      "early-days-idris"
+    ]
+  },
+  {
+    "question": "What does “reader” mean in this sentence? “Sūrah Maryam tells the reader to mention Idrīs in the Book.”",
+    "options": [
+      "Someone paying attention to sounds or speech",
+      "The person who wrote a work",
+      "Someone looking at written words"
+    ],
+    "answer": "Someone looking at written words",
+    "explanation": "Here “reader” means “someone looking at written words”. Sūrah Maryam tells the reader to mention Idrīs in the Book.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_idris",
+    "sourceIds": [
+      "quran-idris",
+      "early-days-idris"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Prophet Idrīs”? “The chapter also records genealogical views about his place among Adam’s descendants.”",
+    "options": [
+      "The Qur’an describes Idrīs as a man of truth and a prophet and says that Allah raised him to a high station.",
+      "Other biographical details in the chapter are transmitted reports and are not presented with the same certainty.",
+      "Ibn Isḥāq is quoted as saying that Idrīs was the first person to write with a pen."
+    ],
+    "answer": "Ibn Isḥāq is quoted as saying that Idrīs was the first person to write with a pen.",
+    "explanation": "Ibn Isḥāq is quoted as saying that Idrīs was the first person to write with a pen. The chapter also records genealogical views about his place among Adam’s descendants.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_idris",
+    "sourceIds": [
+      "quran-idris",
+      "early-days-idris"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Prophet Idrīs”?",
+    "options": [
+      "If you mention only the first voice you hear, a reader might imagine that everyone was saying the same thing.",
+      "In another report, Abū Hurayrah describes the angels of the night and the angels of the day gathering at Fajr.",
+      "Other biographical details in the chapter are transmitted reports and are not presented with the same certainty."
+    ],
+    "answer": "Other biographical details in the chapter are transmitted reports and are not presented with the same certainty.",
+    "explanation": "In “Prophet Idrīs” we read, “Other biographical details in the chapter are transmitted reports and are not presented with the same certainty.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_idris",
+    "sourceIds": [
+      "quran-idris",
+      "early-days-idris"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Because these details are attributed reports rather than ____ in Qur’an 19:56–57, NURYN labels them separately and does not make them the foundation of the story.",
+    "options": [
+      "cards",
+      "statements",
+      "grandparents"
+    ],
+    "answer": "statements",
+    "explanation": "Because these details are attributed reports rather than statements in Qur’an 19:56–57, NURYN labels them separately and does not make them the foundation of the story.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_idris",
+    "sourceIds": [
+      "quran-idris",
+      "early-days-idris"
+    ]
+  }
 ]

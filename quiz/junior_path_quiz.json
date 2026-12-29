@@ -78,5 +78,119 @@
       "text-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “A Path for Two Homes”?",
+    "options": [
+      "A visitor identifies themselves and waits for permission to enter.",
+      "I can help at home while considering how my actions affect a neighbour.",
+      "The visitors hoped Allah would unite people divided by long disagreements."
+    ],
+    "answer": "I can help at home while considering how my actions affect a neighbour.",
+    "explanation": "I can help at home while considering how my actions affect a neighbour. Mum needs help getting groceries indoors.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_path",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “kindness” mean in this sentence? “Qur’an 4:36 teaches kindness to parents and to neighbours, both near and farther away.”",
+    "options": [
+      "Acting bravely despite fear",
+      "Fair treatment",
+      "Caring about others through words or actions"
+    ],
+    "answer": "Caring about others through words or actions",
+    "explanation": "Here “kindness” means “caring about others through words or actions”. Qur’an 4:36 teaches kindness to parents and to neighbours, both near and farther away.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_path",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Path for Two Homes”? “Next door, Mrs Khan opens her gate and tries to wheel out a pram.”",
+    "options": [
+      "Amal remembers a verse her family read together.",
+      "Later Dad tells her how often Jibrīl reminded the Prophet ﷺ to care for neighbours.",
+      "Mum suggests the porch."
+    ],
+    "answer": "Amal remembers a verse her family read together.",
+    "explanation": "Next door, Mrs Khan opens her gate and tries to wheel out a pram. Amal remembers a verse her family read together.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_path",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A Path for Two Homes”?",
+    "options": [
+      "Qur’an 17:23 calls for honouring parents and speaking respectfully to them.",
+      "The next time they go shopping, Amal has a plan before they reach the gate.",
+      "The Grade 3 book asks readers to think about a neighbour’s sunlight and air."
+    ],
+    "answer": "The next time they go shopping, Amal has a plan before they reach the gate.",
+    "explanation": "In “A Path for Two Homes” we read, “The next time they go shopping, Amal has a plan before they reach the gate.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_path",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Amal puts three ____ on the shared path, ready to carry them one at a time.",
+    "options": [
+      "bags",
+      "books",
+      "knees"
+    ],
+    "answer": "bags",
+    "explanation": "Amal puts three bags on the shared path, ready to carry them one at a time.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_path",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Mum needs help getting groceries ____.",
+    "options": [
+      "points",
+      "indoors",
+      "knees"
+    ],
+    "answer": "indoors",
+    "explanation": "Mum needs help getting groceries indoors.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_path",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
   }
 ]

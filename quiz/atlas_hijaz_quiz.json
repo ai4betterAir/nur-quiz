@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “A Name for a Barrier”?",
+    "options": [
+      "A map key explains what each band of colour means.",
+      "The Farah Rud is a clue to the village in Sistan.",
+      "Look for the Morava to locate the area of Smederevo."
+    ],
+    "answer": "A map key explains what each band of colour means.",
+    "explanation": "A map key explains what each band of colour means. The explanation for that band of colour begins with the mountains.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_hijaz",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “separate” mean in this sentence? “The key gives Tihāmah, Hijaz and Najd separate colours.”",
+    "options": [
+      "Distinct from something else",
+      "Already known or recognised",
+      "Unlike something else"
+    ],
+    "answer": "Distinct from something else",
+    "explanation": "Here “separate” means “distinct from something else”. The key gives Tihāmah, Hijaz and Najd separate colours.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_hijaz",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Name for a Barrier”? “The atlas describes the As-Sarāt range stretching between Syria and Yemen.”",
+    "options": [
+      "The explanation for that band of colour begins with the mountains.",
+      "The mountains divide the low country of Tihāmah from the interior called Najd.",
+      "The key gives Tihāmah, Hijaz and Najd separate colours."
+    ],
+    "answer": "The mountains divide the low country of Tihāmah from the interior called Najd.",
+    "explanation": "The atlas describes the As-Sarāt range stretching between Syria and Yemen. The mountains divide the low country of Tihāmah from the interior called Najd.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_hijaz",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A Name for a Barrier”?",
+    "options": [
+      "The atlas gives a second clue in the form of a family connection.",
+      "The explanation for that band of colour begins with the mountains.",
+      "Two travellers were making their way from Makkah towards Madinah."
+    ],
+    "answer": "The explanation for that band of colour begins with the mountains.",
+    "explanation": "In “A Name for a Barrier” we read, “The explanation for that band of colour begins with the mountains.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_hijaz",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? From the western coast towards the interior, a finger crosses those three ____ in turn.",
+    "options": [
+      "children",
+      "bands",
+      "animals"
+    ],
+    "answer": "bands",
+    "explanation": "From the western coast towards the interior, a finger crosses those three bands in turn.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_hijaz",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

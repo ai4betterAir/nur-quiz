@@ -95,5 +95,105 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “A Journey in Arabic Miles”?",
+    "options": [
+      "If two passages appear to disagree, preserve both references for review.",
+      "Patience in difficulty and gratitude in ease each call for a response.",
+      "Use the atlas definition of an Arabic mile when comparing its distances."
+    ],
+    "answer": "Use the atlas definition of an Arabic mile when comparing its distances.",
+    "explanation": "Use the atlas definition of an Arabic mile when comparing its distances. In this table an Arabic mile is 1,848 metres.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_units",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reader” mean in this sentence? “A reader copying just the first number would lose part of the information.”",
+    "options": [
+      "The person who wrote a work",
+      "Someone saying something aloud",
+      "Someone looking at written words"
+    ],
+    "answer": "Someone looking at written words",
+    "explanation": "Here “reader” means “someone looking at written words”. A reader copying just the first number would lose part of the information.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_units",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Journey in Arabic Miles”? “A reader turns to the atlas tables to decide whether the accounts could describe the same journey.”",
+    "options": [
+      "The descriptions agree at the upper end of the range.",
+      "Three Arabic miles make one farsakh.",
+      "Another gives the distance in Arabic miles."
+    ],
+    "answer": "Another gives the distance in Arabic miles.",
+    "explanation": "Another gives the distance in Arabic miles. A reader turns to the atlas tables to decide whether the accounts could describe the same journey.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_units",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A Journey in Arabic Miles”?",
+    "options": [
+      "One immediately writes a number of years.",
+      "One account measures a road in farsakhs.",
+      "Four children lean across the table."
+    ],
+    "answer": "One account measures a road in farsakhs.",
+    "explanation": "In “A Journey in Arabic Miles” we read, “One account measures a road in farsakhs.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_units",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? These are the ____ used by this edition.",
+    "options": [
+      "units",
+      "areas",
+      "equivalents"
+    ],
+    "answer": "equivalents",
+    "explanation": "These are the equivalents used by this edition.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_units",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

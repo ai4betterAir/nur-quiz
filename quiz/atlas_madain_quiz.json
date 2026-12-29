@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “Seven Cities Under One Name”?",
+    "options": [
+      "One map label can stand for a group of cities.",
+      "The owner was asked whether he wanted payment.",
+      "The two moments frame sleep with remembrance."
+    ],
+    "answer": "One map label can stand for a group of cities.",
+    "explanation": "One map label can stand for a group of cities. A single place label can hide a whole group of settlements.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_madain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “river” mean in this sentence? “A reader who recognises Seleucia and Ctesiphon can now place them in the same group while keeping them on different sides of the river.”",
+    "options": [
+      "An area where plants are grown",
+      "Land rising high above its surroundings",
+      "Water flowing along a natural channel"
+    ],
+    "answer": "Water flowing along a natural channel",
+    "explanation": "Here “river” means “water flowing along a natural channel”. A reader who recognises Seleucia and Ctesiphon can now place them in the same group while keeping them on different sides of the river.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_madain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Seven Cities Under One Name”? “A single place label can hide a whole group of settlements.”",
+    "options": [
+      "The atlas takes the name al-Madā’in apart, one riverbank at a time.",
+      "The account groups seven neighbouring cities under the name al-Madā’in.",
+      "On the western bank the author lists Bahrasher, Balashabad, Seleucia and Sabat."
+    ],
+    "answer": "The atlas takes the name al-Madā’in apart, one riverbank at a time.",
+    "explanation": "A single place label can hide a whole group of settlements. The atlas takes the name al-Madā’in apart, one riverbank at a time.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_madain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Seven Cities Under One Name”?",
+    "options": [
+      "A reader drawing a timeline needs to decide which source supports each label.",
+      "On the western bank the author lists Bahrasher, Balashabad, Seleucia and Sabat.",
+      "In this account the word for the tent, fustat, became the name of the settlement."
+    ],
+    "answer": "On the western bank the author lists Bahrasher, Balashabad, Seleucia and Sabat.",
+    "explanation": "In “Seven Cities Under One Name” we read, “On the western bank the author lists Bahrasher, Balashabad, Seleucia and Sabat.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_madain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The account groups seven ____ cities under the name al-Madā’in.",
+    "options": [
+      "neighbouring",
+      "meeting",
+      "building"
+    ],
+    "answer": "neighbouring",
+    "explanation": "The account groups seven neighbouring cities under the name al-Madā’in.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_madain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

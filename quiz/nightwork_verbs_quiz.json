@@ -82,5 +82,125 @@
       "text-3",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “Three Arrows on a Folded Map”?",
+    "options": [
+      "The meaning of each symbol depends on the part of the journey it represents.",
+      "We can explain what a report says while being honest about uncertainty.",
+      "Read the verse itself before deciding which details to attribute to it."
+    ],
+    "answer": "The meaning of each symbol depends on the part of the journey it represents.",
+    "explanation": "The meaning of each symbol depends on the part of the journey it represents. Idris uses one arrow for every journey in his notebook.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_verbs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “account” mean in this sentence? “The account of questions from Quraysh belongs after the return to Makkah.”",
+    "options": [
+      "A description of what happened",
+      "The story of someone’s life",
+      "A request to come or take part"
+    ],
+    "answer": "A description of what happened",
+    "explanation": "Here “account” means “a description of what happened”. The account of questions from Quraysh belongs after the return to Makkah.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_verbs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which answer matches the clue “Al-Isrāʾ” in “Three Arrows on a Folded Map”?",
+    "options": [
+      "Up to the heavens",
+      "Across to Jerusalem",
+      "Back in Makkah"
+    ],
+    "answer": "Across to Jerusalem",
+    "explanation": "He labels the night journey from the Sacred Mosque to the Farthest Mosque al-Isrāʾ.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_verbs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Three Arrows on a Folded Map”? “A reader can now tell the outward journey, the ascent and the later conversation apart.”",
+    "options": [
+      "Idris puts a speech bubble beside his starting point.",
+      "Now he has three labels and only one road.",
+      "The account of questions from Quraysh belongs after the return to Makkah."
+    ],
+    "answer": "Idris puts a speech bubble beside his starting point.",
+    "explanation": "Idris puts a speech bubble beside his starting point. A reader can now tell the outward journey, the ascent and the later conversation apart.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_verbs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “Three Arrows on a Folded Map”?",
+    "options": [
+      "Zaki’s class reads about the Prophet’s return to Makkah.",
+      "Idris uses one arrow for every journey in his notebook.",
+      "Adam wonders why she marks a second date on the calendar."
+    ],
+    "answer": "Idris uses one arrow for every journey in his notebook.",
+    "explanation": "In “Three Arrows on a Folded Map” we read, “Idris uses one arrow for every journey in his notebook.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_verbs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? He marks it as a symbol because a street map cannot show the ____.",
+    "options": [
+      "heavens",
+      "verses",
+      "signs"
+    ],
+    "answer": "heavens",
+    "explanation": "He marks it as a symbol because a street map cannot show the heavens.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "nightwork_verbs",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "book"
+    ]
   }
 ]

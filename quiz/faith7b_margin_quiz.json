@@ -74,5 +74,113 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Whose Words Are in the Margin?”?",
+    "options": [
+      "An absence from a group tells us little about what someone needed to do elsewhere.",
+      "A verse, a jurist’s explanation and a learner’s example have different authorship.",
+      "The answer confirmed both readings in this incident and warned against quarrelling."
+    ],
+    "answer": "A verse, a jurist’s explanation and a learner’s example have different authorship.",
+    "explanation": "A verse, a jurist’s explanation and a learner’s example have different authorship. A worksheet prints a verse, a summary of a scholar’s explanation and a student’s example in the same type.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_margin",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “already” mean in this sentence? “A translation can already reflect an interpretation.”",
+    "options": [
+      "After a particular time",
+      "Not far away",
+      "Before the time being discussed"
+    ],
+    "answer": "Before the time being discussed",
+    "explanation": "Here “already” means “before the time being discussed”. A translation can already reflect an interpretation.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_margin",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Whose Words Are in the Margin?”? “Nadia draws a box around each before anyone quotes the page.”",
+    "options": [
+      "A worksheet prints a verse, a summary of a scholar’s explanation and a student’s example in the same type.",
+      "The supplement discusses an expression in the purification passage at 4:43.",
+      "Scholars have considered whether the expression about touching is literal or refers indirectly to intimate relations."
+    ],
+    "answer": "A worksheet prints a verse, a summary of a scholar’s explanation and a student’s example in the same type.",
+    "explanation": "A worksheet prints a verse, a summary of a scholar’s explanation and a student’s example in the same type. Nadia draws a box around each before anyone quotes the page.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_margin",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who labels the boxes verse, scholarly reasoning and classroom example?",
+    "options": [
+      "Nura",
+      "Mariam",
+      "Nadia"
+    ],
+    "answer": "Nadia",
+    "explanation": "Nadia labels the boxes verse, scholarly reasoning and classroom example.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_margin",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Whose Words Are in the Margin?”?",
+    "options": [
+      "A class returns to the first page of this book and chooses one example of kindness to practise.",
+      "Nura thinks of the words about purification in Qur’an 9:103 and how giving can loosen a person’s grip on possessions.",
+      "Scholars have considered whether the expression about touching is literal or refers indirectly to intimate relations."
+    ],
+    "answer": "Scholars have considered whether the expression about touching is literal or refers indirectly to intimate relations.",
+    "explanation": "In “Whose Words Are in the Margin?” we read, “Scholars have considered whether the expression about touching is literal or refers indirectly to intimate relations.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_margin",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? The textbook describes how al-Jaṣṣāṣ argues for a Hanafi ____ in Aḥkām al-Qurʾān.",
+    "options": [
+      "praise",
+      "interpretation",
+      "worshipper"
+    ],
+    "answer": "interpretation",
+    "explanation": "The textbook describes how al-Jaṣṣāṣ argues for a Hanafi interpretation in Aḥkām al-Qurʾān.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith7b_margin",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

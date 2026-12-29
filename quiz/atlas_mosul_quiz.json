@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “A Ruin and a Summer Capital”?",
+    "options": [
+      "Nishapur was one of several cultural centres in Khorasan.",
+      "A shared task can bring people together in remembrance.",
+      "Nineveh can refer to an ancient city or a modern governorate."
+    ],
+    "answer": "Nineveh can refer to an ancient city or a modern governorate.",
+    "explanation": "Nineveh can refer to an ancient city or a modern governorate. In northern Iraq, Mosul is the capital of Nineveh Governorate.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mosul",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “twice” mean in this sentence? “A reader can meet the name Nineveh twice, once on a map of districts and once beside an archaeological site.”",
+    "options": [
+      "In place of another option",
+      "Two times",
+      "Without anyone else"
+    ],
+    "answer": "Two times",
+    "explanation": "Here “twice” means “two times”. A reader can meet the name Nineveh twice, once on a map of districts and once beside an archaeological site.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mosul",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Ruin and a Summer Capital”? “A modern district name in Iraq and a historical nickname in Syria each preserve a piece of a city’s past.”",
+    "options": [
+      "It tells how the caliph Hārūn al-Rashīd used the city as a summer capital.",
+      "The name Madīnat al-Rashīd recalls that connection with the caliph.",
+      "In northern Iraq, Mosul is the capital of Nineveh Governorate."
+    ],
+    "answer": "In northern Iraq, Mosul is the capital of Nineveh Governorate.",
+    "explanation": "A modern district name in Iraq and a historical nickname in Syria each preserve a piece of a city’s past. In northern Iraq, Mosul is the capital of Nineveh Governorate.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mosul",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A Ruin and a Summer Capital”?",
+    "options": [
+      "The atlas places it north of Tyre and south of Beirut.",
+      "The older city of Nineveh survives in ruins nearby.",
+      "The river offers a clue to the city’s familiar name."
+    ],
+    "answer": "The older city of Nineveh survives in ruins nearby.",
+    "explanation": "In “A Ruin and a Summer Capital” we read, “The older city of Nineveh survives in ruins nearby.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mosul",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? The name Madīnat al-Rashīd recalls that ____ with the caliph.",
+    "options": [
+      "detail",
+      "punishment",
+      "connection"
+    ],
+    "answer": "connection",
+    "explanation": "The name Madīnat al-Rashīd recalls that connection with the caliph.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_mosul",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

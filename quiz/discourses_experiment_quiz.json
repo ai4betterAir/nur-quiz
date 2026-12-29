@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “What Can We Test?”?",
+    "options": [
+      "The envelope reminds its owner to finish the act of giving.",
+      "Promptness means acting when there is an opportunity.",
+      "Usmani gives investigation a place in technical learning."
+    ],
+    "answer": "Usmani gives investigation a place in technical learning.",
+    "explanation": "Usmani gives investigation a place in technical learning. Asked why scripture does not supply technical formulas, Usmani points to the work people can do through research and experiment.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_experiment",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “careful” mean in this sentence? “He treats careful investigation as a valuable use of human reason.”",
+    "options": [
+      "Truthful and fair",
+      "Taking steps to avoid mistakes",
+      "Able to wait or endure without giving up"
+    ],
+    "answer": "Taking steps to avoid mistakes",
+    "explanation": "Here “careful” means “taking steps to avoid mistakes”. He treats careful investigation as a valuable use of human reason.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_experiment",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “What Can We Test?”? “A student looks for instructions to build a machine in a book of spiritual guidance.”",
+    "options": [
+      "Usmani asks what sort of question the student is really trying to answer.",
+      "The second also asks them to consider their responsibilities to others.",
+      "He describes the Qur’an’s purpose in terms of guidance."
+    ],
+    "answer": "Usmani asks what sort of question the student is really trying to answer.",
+    "explanation": "A student looks for instructions to build a machine in a book of spiritual guidance. Usmani asks what sort of question the student is really trying to answer.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_experiment",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “What Can We Test?”?",
+    "options": [
+      "Usmani describes the Miʿrāj as a great honour Allah gave the Prophet ﷺ.",
+      "One student remembers a teaching about learning and teaching the Qur’an.",
+      "The second also asks them to consider their responsibilities to others."
+    ],
+    "answer": "The second also asks them to consider their responsibilities to others.",
+    "explanation": "In “What Can We Test?” we read, “The second also asks them to consider their responsibilities to others.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_experiment",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? He describes the Qur’an’s purpose in terms of ____.",
+    "options": [
+      "patience",
+      "kindness",
+      "guidance"
+    ],
+    "answer": "guidance",
+    "explanation": "He describes the Qur’an’s purpose in terms of guidance.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "discourses_experiment",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

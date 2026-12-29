@@ -1,8 +1,188 @@
 [
- {"question":"How did Ibrāhīm’s honoured guests greet him?","options":["With peace","With a demand for food","With silence","With a royal decree"],"answer":"With peace","explanation":"The Qur’anic accounts begin with the guests saying ‘Peace,’ and Ibrāhīm returning the greeting.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"glad_tidings_ishaq","sourceIds":["quran-ishaq-tidings","early-days-ishaq"]},
- {"question":"What food did Ibrāhīm offer his guests?","options":["A roasted calf","Dates only","Fish","Bread without anything else"],"answer":"A roasted calf","explanation":"Qur’an 11:69 and 51:26 describe the calf he brought for them.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"glad_tidings_ishaq","sourceIds":["quran-ishaq-tidings","early-days-ishaq"]},
- {"question":"Why did Ibrāhīm become afraid of the guests?","options":["They did not reach for the food","They arrived after sunset","They spoke another language","They carried weapons"],"answer":"They did not reach for the food","explanation":"When their hands did not reach toward the meal, Ibrāhīm felt mistrust and fear.","learningGroup":"young","difficulty":"medium","classification":"source-reviewed-v1","storyId":"glad_tidings_ishaq","sourceIds":["quran-ishaq-tidings","early-days-ishaq"]},
- {"question":"What did the guests tell Ibrāhīm when they noticed his fear?","options":["Do not fear","Leave your home","Prepare another meal","Call your people"],"answer":"Do not fear","explanation":"They reassured him and explained their mission.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"glad_tidings_ishaq","sourceIds":["quran-ishaq-tidings","early-days-ishaq"]},
- {"question":"Why was Sarah amazed by the birth announcement?","options":["She was old and had been barren","She had never met the guests","She expected a daughter","She lived far from Makkah"],"answer":"She was old and had been barren","explanation":"Qur’an 11:72 and 51:29 record her amazement at receiving the news in that condition.","learningGroup":"young","difficulty":"medium","classification":"source-reviewed-v1","storyId":"glad_tidings_ishaq","sourceIds":["quran-ishaq-tidings","early-days-ishaq"]},
- {"question":"Whose births were announced to Sarah in Qur’an 11:71?","options":["Isḥāq and, after him, Yaʿqūb","Ismāʿīl and Muḥammad","Mūsā and Hārūn","Yūsuf and Binyāmīn"],"answer":"Isḥāq and, after him, Yaʿqūb","explanation":"The verse gives glad tidings of her son Isḥāq and then her grandson Yaʿqūb.","learningGroup":"junior","difficulty":"medium","classification":"source-reviewed-v1","storyId":"glad_tidings_ishaq","sourceIds":["quran-ishaq-tidings","early-days-ishaq"]}
+  {
+    "question": "How did Ibrāhīm’s honoured guests greet him?",
+    "options": [
+      "With peace",
+      "With a demand for food",
+      "With silence",
+      "With a royal decree"
+    ],
+    "answer": "With peace",
+    "explanation": "The Qur’anic accounts begin with the guests saying ‘Peace,’ and Ibrāhīm returning the greeting.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "glad_tidings_ishaq",
+    "sourceIds": [
+      "quran-ishaq-tidings",
+      "early-days-ishaq"
+    ]
+  },
+  {
+    "question": "What food did Ibrāhīm offer his guests?",
+    "options": [
+      "A roasted calf",
+      "Dates only",
+      "Fish",
+      "Bread without anything else"
+    ],
+    "answer": "A roasted calf",
+    "explanation": "Qur’an 11:69 and 51:26 describe the calf he brought for them.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "glad_tidings_ishaq",
+    "sourceIds": [
+      "quran-ishaq-tidings",
+      "early-days-ishaq"
+    ]
+  },
+  {
+    "question": "Why did Ibrāhīm become afraid of the guests?",
+    "options": [
+      "They did not reach for the food",
+      "They arrived after sunset",
+      "They spoke another language",
+      "They carried weapons"
+    ],
+    "answer": "They did not reach for the food",
+    "explanation": "When their hands did not reach toward the meal, Ibrāhīm felt mistrust and fear.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "glad_tidings_ishaq",
+    "sourceIds": [
+      "quran-ishaq-tidings",
+      "early-days-ishaq"
+    ]
+  },
+  {
+    "question": "What did the guests tell Ibrāhīm when they noticed his fear?",
+    "options": [
+      "Do not fear",
+      "Leave your home",
+      "Prepare another meal",
+      "Call your people"
+    ],
+    "answer": "Do not fear",
+    "explanation": "They reassured him and explained their mission.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "glad_tidings_ishaq",
+    "sourceIds": [
+      "quran-ishaq-tidings",
+      "early-days-ishaq"
+    ]
+  },
+  {
+    "question": "Why was Sarah amazed by the birth announcement?",
+    "options": [
+      "She was old and had been barren",
+      "She had never met the guests",
+      "She expected a daughter",
+      "She lived far from Makkah"
+    ],
+    "answer": "She was old and had been barren",
+    "explanation": "Qur’an 11:72 and 51:29 record her amazement at receiving the news in that condition.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "glad_tidings_ishaq",
+    "sourceIds": [
+      "quran-ishaq-tidings",
+      "early-days-ishaq"
+    ]
+  },
+  {
+    "question": "Whose births were announced to Sarah in Qur’an 11:71?",
+    "options": [
+      "Isḥāq and, after him, Yaʿqūb",
+      "Ismāʿīl and Muḥammad",
+      "Mūsā and Hārūn",
+      "Yūsuf and Binyāmīn"
+    ],
+    "answer": "Isḥāq and, after him, Yaʿqūb",
+    "explanation": "The verse gives glad tidings of her son Isḥāq and then her grandson Yaʿqūb.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "glad_tidings_ishaq",
+    "sourceIds": [
+      "quran-ishaq-tidings",
+      "early-days-ishaq"
+    ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “The Glad Tidings of Isḥāq”?",
+    "options": [
+      "The invitation to eat was an extra kindness.",
+      "The glad tidings named Isḥāq and then Yaʿqūb.",
+      "The son was ransomed with a great sacrifice."
+    ],
+    "answer": "The glad tidings named Isḥāq and then Yaʿqūb.",
+    "explanation": "The glad tidings named Isḥāq and then Yaʿqūb. The glad tidings named Isḥāq and, after him, Yaʿqūb.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "glad_tidings_ishaq",
+    "sourceIds": [
+      "quran-ishaq-tidings",
+      "early-days-ishaq"
+    ]
+  },
+  {
+    "question": "What does “quietly” mean in this sentence? “He returned the greeting and, not recognizing them, went quietly to his household.”",
+    "options": [
+      "With very little noise",
+      "Without delay",
+      "At the end"
+    ],
+    "answer": "With very little noise",
+    "explanation": "Here “quietly” means “with very little noise”. He returned the greeting and, not recognizing them, went quietly to his household.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "glad_tidings_ishaq",
+    "sourceIds": [
+      "quran-ishaq-tidings",
+      "early-days-ishaq"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Glad Tidings of Isḥāq”? “They answered that this was what her Lord had decreed and reminded the household of Allah’s mercy and blessings.”",
+    "options": [
+      "Qur’an 11:71 names the promised son as Isḥāq and also gives glad tidings of Yaʿqūb after him.",
+      "The visitors announced a knowledgeable son.",
+      "When Ibrāhīm saw that their hands did not reach for the food, he felt mistrust and fear."
+    ],
+    "answer": "Qur’an 11:71 names the promised son as Isḥāq and also gives glad tidings of Yaʿqūb after him.",
+    "explanation": "They answered that this was what her Lord had decreed and reminded the household of Allah’s mercy and blessings. Qur’an 11:71 names the promised son as Isḥāq and also gives glad tidings of Yaʿqūb after him.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "glad_tidings_ishaq",
+    "sourceIds": [
+      "quran-ishaq-tidings",
+      "early-days-ishaq"
+    ]
+  },
+  {
+    "question": "Who reacted in amazement because she was an old woman and had been barren, while Ibrāhīm was also old?",
+    "options": [
+      "Kareem",
+      "Samira",
+      "Sarah"
+    ],
+    "answer": "Sarah",
+    "explanation": "Sarah reacted in amazement because she was an old woman and had been barren, while Ibrāhīm was also old.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "glad_tidings_ishaq",
+    "sourceIds": [
+      "quran-ishaq-tidings",
+      "early-days-ishaq"
+    ]
+  }
 ]

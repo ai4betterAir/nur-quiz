@@ -93,5 +93,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Which Sea Did the Writer Mean?”?",
+    "options": [
+      "Islands and coastal places help a reader work out the extent of a name.",
+      "The thirsty drinker illustrates a desire that grows each time it is fed.",
+      "The entry links the scholarly family with the district near Nishapur."
+    ],
+    "answer": "Islands and coastal places help a reader work out the extent of a name.",
+    "explanation": "Islands and coastal places help a reader work out the extent of a name. These neighbouring islands give the reader a starting point.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_sea",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “search” mean in this sentence? “Three island names narrow the search to one part of a much larger sea.”",
+    "options": [
+      "Make something different",
+      "Look for something",
+      "Finish a task"
+    ],
+    "answer": "Look for something",
+    "explanation": "Here “search” means “look for something”. Three island names narrow the search to one part of a much larger sea.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_sea",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Which Sea Did the Writer Mean?”? “Across the water to the south are Tunis and the Algerian coast.”",
+    "options": [
+      "Three island names narrow the search to one part of a much larger sea.",
+      "That part of the Mediterranean is the sea our reader was looking for.",
+      "Picture Sicily, Sardinia and the Balearic Islands along the northern side of a stretch of water."
+    ],
+    "answer": "That part of the Mediterranean is the sea our reader was looking for.",
+    "explanation": "Across the water to the south are Tunis and the Algerian coast. That part of the Mediterranean is the sea our reader was looking for.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_sea",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Which Sea Did the Writer Mean?”?",
+    "options": [
+      "A reference offers a starting point for checking a report.",
+      "The next note explains an older Arabic name, Baḥr Ifrīqiyyah.",
+      "The note moves from the water to the farms that surround it."
+    ],
+    "answer": "The next note explains an older Arabic name, Baḥr Ifrīqiyyah.",
+    "explanation": "In “Which Sea Did the Writer Mean?” we read, “The next note explains an older Arabic name, Baḥr Ifrīqiyyah.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_sea",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? A reader finds the ____ “African Sea” in a historical account.",
+    "options": [
+      "details",
+      "verses",
+      "words"
+    ],
+    "answer": "words",
+    "explanation": "A reader finds the words “African Sea” in a historical account.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_sea",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

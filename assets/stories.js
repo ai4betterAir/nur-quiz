@@ -6,7 +6,7 @@ const STORIES = [
     "subtitle": "Sūrah al-Fīl and the traditional historical setting",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "year_of_elephant"
   },
   {
@@ -15,7 +15,7 @@ const STORIES = [
     "subtitle": "Knowledge, obedience, repentance and guidance",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 9,
+    "questionCount": 10,
     "bankId": "adam_story"
   },
   {
@@ -24,7 +24,7 @@ const STORIES = [
     "subtitle": "Sacrifice, restraint, murder and remorse",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "qabil_habil"
   },
   {
@@ -33,7 +33,7 @@ const STORIES = [
     "subtitle": "A truthful prophet raised to a high station",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "prophet_idris"
   },
   {
@@ -51,7 +51,7 @@ const STORIES = [
     "subtitle": "Strength, arrogance and trust in Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "prophet_hud"
   },
   {
@@ -60,7 +60,7 @@ const STORIES = [
     "subtitle": "A clear sign, a covenant broken and a warning fulfilled",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "prophet_salih"
   },
   {
@@ -78,7 +78,7 @@ const STORIES = [
     "subtitle": "Trust in Allah in the uncultivated valley",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "hajar_zamzam"
   },
   {
@@ -87,7 +87,7 @@ const STORIES = [
     "subtitle": "Service, prayer and an appeal for acceptance",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "building_kaaba"
   },
   {
@@ -96,7 +96,7 @@ const STORIES = [
     "subtitle": "Submission, patience and a great ransom",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "ibrahim_sacrifice"
   },
   {
@@ -105,7 +105,7 @@ const STORIES = [
     "subtitle": "Honoured guests and a promise beyond expectation",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "glad_tidings_ishaq"
   },
   {
@@ -114,7 +114,7 @@ const STORIES = [
     "subtitle": "Warning, protection of guests and rescue by night",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "prophet_lut"
   },
   {
@@ -123,7 +123,7 @@ const STORIES = [
     "subtitle": "Worship, fair trade, reform and trust",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "prophet_shuayb"
   },
   {
@@ -132,7 +132,7 @@ const STORIES = [
     "subtitle": "Patience, prayer and care for his household",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 7,
+    "questionCount": 10,
     "bankId": "prophet_ismaeel"
   },
   {
@@ -141,7 +141,7 @@ const STORIES = [
     "subtitle": "A righteous prophet in Ibrāhīm’s family",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "prophet_ishaq_legacy"
   },
   {
@@ -195,7 +195,7 @@ const STORIES = [
     "subtitle": "Prayer, relief and returning continually to Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "prophet_ayyoob"
   },
   {
@@ -204,7 +204,7 @@ const STORIES = [
     "subtitle": "A concise Qur’anic profile with an uncertain biography",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "dhul_kifl_profile"
   },
   {
@@ -213,7 +213,7 @@ const STORIES = [
     "subtitle": "A brief Qur’anic warning with an uncertain historical identity",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "people_al_rass"
   },
   {
@@ -294,7 +294,7 @@ const STORIES = [
     "subtitle": "What would change if they were free?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "musa_patience"
   },
   {
@@ -303,7 +303,7 @@ const STORIES = [
     "subtitle": "Who received the credit when the harvest was good?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "musa_signs_egypt"
   },
   {
@@ -312,7 +312,7 @@ const STORIES = [
     "subtitle": "Rivers, gold and the question of authority",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "pharaoh_boast"
   },
   {
@@ -321,7 +321,7 @@ const STORIES = [
     "subtitle": "A frightened group sees its pursuers",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "musa_night_departure"
   },
   {
@@ -330,7 +330,7 @@ const STORIES = [
     "subtitle": "What the people saw on the far shore",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "musa_after_crossing"
   },
   {
@@ -339,7 +339,7 @@ const STORIES = [
     "subtitle": "Each group knew where to drink",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "musa_provision"
   },
   {
@@ -348,7 +348,7 @@ const STORIES = [
     "subtitle": "An appointment, a request and the tablets",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "musa_mountain"
   },
   {
@@ -357,7 +357,7 @@ const STORIES = [
     "subtitle": "Why a sound was no proof of guidance",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "musa_calf"
   },
   {
@@ -366,7 +366,7 @@ const STORIES = [
     "subtitle": "How each request for detail narrowed the choice",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "musa_cow"
   },
   {
@@ -375,7 +375,7 @@ const STORIES = [
     "subtitle": "A lost fish, a damaged boat and a repaired wall",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "musa_khidr"
   },
   {
@@ -384,7 +384,7 @@ const STORIES = [
     "subtitle": "What made the onlookers change their minds?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "qarun_wealth"
   },
   {
@@ -393,7 +393,7 @@ const STORIES = [
     "subtitle": "A traveller’s call and a final request",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musa_pilgrimage"
   },
   {
@@ -402,7 +402,7 @@ const STORIES = [
     "subtitle": "A word of humility",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "entering_the_gate"
   },
   {
@@ -411,7 +411,7 @@ const STORIES = [
     "subtitle": "What the verses tell us about two messengers",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilyas_al_yasa"
   },
   {
@@ -420,7 +420,7 @@ const STORIES = [
     "subtitle": "What makes a leader fit to lead?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "talut_river"
   },
   {
@@ -429,7 +429,7 @@ const STORIES = [
     "subtitle": "Ninety-nine sheep and a single ewe",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "dawud_justice"
   },
   {
@@ -438,7 +438,7 @@ const STORIES = [
     "subtitle": "A warning from a small voice",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sulayman_ant"
   },
   {
@@ -447,7 +447,7 @@ const STORIES = [
     "subtitle": "How a report became a letter",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sulayman_hoopoe"
   },
   {
@@ -456,7 +456,7 @@ const STORIES = [
     "subtitle": "Two surprises at the court of Sulaymān",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sulayman_throne"
   },
   {
@@ -465,7 +465,7 @@ const STORIES = [
     "subtitle": "What was understood and what remained hidden",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "sulayman_unseen"
   },
   {
@@ -474,7 +474,7 @@ const STORIES = [
     "subtitle": "A day, part of a day or a century?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ruined_town"
   },
   {
@@ -483,7 +483,7 @@ const STORIES = [
     "subtitle": "Two decisions about dates",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hijri_calendar"
   },
   {
@@ -492,7 +492,7 @@ const STORIES = [
     "subtitle": "What would you like to be first to do?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "competing_in_good"
   },
   {
@@ -501,7 +501,7 @@ const STORIES = [
     "subtitle": "Visitors from many communities",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "year_of_delegations"
   },
   {
@@ -510,7 +510,7 @@ const STORIES = [
     "subtitle": "Reading two reports from Anas carefully",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "water_at_zawra"
   },
   {
@@ -519,7 +519,7 @@ const STORIES = [
     "subtitle": "How can the same two things be best and worst?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "luqman_heart_tongue"
   },
   {
@@ -528,7 +528,7 @@ const STORIES = [
     "subtitle": "What listeners remembered about the Prophet",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "prophet_speech_smile"
   },
   {
@@ -537,7 +537,7 @@ const STORIES = [
     "subtitle": "Coasts, grazing land and caravan journeys",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "arabian_geography"
   },
   {
@@ -546,7 +546,7 @@ const STORIES = [
     "subtitle": "A lesson in asking permission",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "learning_from_musa"
   },
   {
@@ -555,7 +555,7 @@ const STORIES = [
     "subtitle": "Finding a way across land and water",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "sea_and_stars"
   },
   {
@@ -564,7 +564,7 @@ const STORIES = [
     "subtitle": "Two responsibilities described in the Qur’an",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "angels_prayer_record"
   },
   {
@@ -573,7 +573,7 @@ const STORIES = [
     "subtitle": "A group describes what it heard",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "jinn_listen"
   },
   {
@@ -582,7 +582,7 @@ const STORIES = [
     "subtitle": "Faith and a request for reassurance",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "ibrahim_migration_birds"
   },
   {
@@ -591,7 +591,7 @@ const STORIES = [
     "subtitle": "A private request and a child given wisdom",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "zakariyya_yahya"
   },
   {
@@ -600,7 +600,7 @@ const STORIES = [
     "subtitle": "A question about unexpected provision",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "maryam_sanctuary"
   },
   {
@@ -609,7 +609,7 @@ const STORIES = [
     "subtitle": "Comfort, silence and a child’s words",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "maryam_palm"
   },
   {
@@ -618,7 +618,7 @@ const STORIES = [
     "subtitle": "Signs, scripture and the source of power",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "isa_signs"
   },
   {
@@ -627,7 +627,7 @@ const STORIES = [
     "subtitle": "A request for reassurance and a responsibility",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isa_table"
   },
   {
@@ -636,7 +636,7 @@ const STORIES = [
     "subtitle": "When a community offered payment, its visitor asked for help",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "dhul_qarnayn"
   },
   {
@@ -645,7 +645,7 @@ const STORIES = [
     "subtitle": "A silver coin and a question about time",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "companions_cave"
   },
   {
@@ -654,7 +654,7 @@ const STORIES = [
     "subtitle": "A conversation between friends about what lasts",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "two_vineyards"
   },
   {
@@ -663,7 +663,7 @@ const STORIES = [
     "subtitle": "A whispered plan to exclude the poor",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "garden_harvest"
   },
   {
@@ -672,7 +672,7 @@ const STORIES = [
     "subtitle": "Why speak up when others might not listen?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "sabbath_town"
   },
   {
@@ -681,7 +681,7 @@ const STORIES = [
     "subtitle": "A mustard seed, a steady walk and a quieter voice",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "luqman_advice"
   },
   {
@@ -690,7 +690,7 @@ const STORIES = [
     "subtitle": "What the opening of Sūrah al-Burūj asks us to notice",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "people_ditch"
   },
   {
@@ -699,7 +699,7 @@ const STORIES = [
     "subtitle": "Three memories and a way out",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "travellers_blocked_cave"
   },
   {
@@ -708,7 +708,7 @@ const STORIES = [
     "subtitle": "How a second visit revealed gratitude",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "three_gratitude"
   },
   {
@@ -717,7 +717,7 @@ const STORIES = [
     "subtitle": "A promise, a piece of wood and an unexpected delivery",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "loan_thousand_dinars"
   },
   {
@@ -726,7 +726,7 @@ const STORIES = [
     "subtitle": "A dispute in which both people wanted to give something away",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "jar_of_gold"
   },
   {
@@ -735,7 +735,7 @@ const STORIES = [
     "subtitle": "How to read an extra detail in a story",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "reading_reports"
   },
   {
@@ -744,7 +744,7 @@ const STORIES = [
     "subtitle": "What links the accounts of different communities?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "messengers_common_call"
   },
   {
@@ -753,7 +753,7 @@ const STORIES = [
     "subtitle": "Gardens and well-spaced towns",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "saba_gardens"
   },
   {
@@ -762,7 +762,7 @@ const STORIES = [
     "subtitle": "A well reopened for pilgrims",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "zamzam_rediscovered"
   },
   {
@@ -771,7 +771,7 @@ const STORIES = [
     "subtitle": "What Anas remembered about a shared task",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "building_madinah_mosque"
   },
   {
@@ -780,7 +780,7 @@ const STORIES = [
     "subtitle": "When does helping a friend become unfair?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "recommending_fairly"
   },
   {
@@ -789,7 +789,7 @@ const STORIES = [
     "subtitle": "Why the discourse discusses both eating and abstaining",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "fasting_meals"
   },
   {
@@ -798,7 +798,7 @@ const STORIES = [
     "subtitle": "The conversation of Abū Sufyān and the emperor",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "merchant_questions"
   },
   {
@@ -807,7 +807,7 @@ const STORIES = [
     "subtitle": "Why the second request was different",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "rain_two_fridays"
   },
   {
@@ -816,7 +816,7 @@ const STORIES = [
     "subtitle": "Reading an observation without adding a rule",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "zamzam_drinking_reports"
   },
   {
@@ -825,7 +825,7 @@ const STORIES = [
     "subtitle": "How the companions of the cave shared responsibility",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "cave_shared_errand"
   },
   {
@@ -834,7 +834,7 @@ const STORIES = [
     "subtitle": "Where did these lessons come from?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_reading"
   },
   {
@@ -843,7 +843,7 @@ const STORIES = [
     "subtitle": "What to say when we do not know",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_adam"
   },
   {
@@ -852,7 +852,7 @@ const STORIES = [
     "subtitle": "Whose opinion counts?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_nuh"
   },
   {
@@ -861,7 +861,7 @@ const STORIES = [
     "subtitle": "Why a familiar example can change a conversation",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_hud"
   },
   {
@@ -870,7 +870,7 @@ const STORIES = [
     "subtitle": "Is an old custom proof?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_salih"
   },
   {
@@ -879,7 +879,7 @@ const STORIES = [
     "subtitle": "Looking beyond the work in front of you",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_ibrahim"
   },
   {
@@ -888,7 +888,7 @@ const STORIES = [
     "subtitle": "Small details of a generous welcome",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_guest"
   },
   {
@@ -897,7 +897,7 @@ const STORIES = [
     "subtitle": "What makes a bystander helpful?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_lut"
   },
   {
@@ -906,7 +906,7 @@ const STORIES = [
     "subtitle": "When advice reaches the weighing scale",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_market"
   },
   {
@@ -915,7 +915,7 @@ const STORIES = [
     "subtitle": "How trust shaped a family’s next step",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_river"
   },
   {
@@ -924,7 +924,7 @@ const STORIES = [
     "subtitle": "A kindness at the well leads to a conversation about trust",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_work"
   },
   {
@@ -933,7 +933,7 @@ const STORIES = [
     "subtitle": "How Mūsā made room for Hārūn",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_brothers"
   },
   {
@@ -942,7 +942,7 @@ const STORIES = [
     "subtitle": "A prayer with a history",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_yunus"
   },
   {
@@ -951,7 +951,7 @@ const STORIES = [
     "subtitle": "Listening fairly after a difficult interruption",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_dawud"
   },
   {
@@ -960,7 +960,7 @@ const STORIES = [
     "subtitle": "How much can a leader learn from a reply?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_sulayman"
   },
   {
@@ -969,7 +969,7 @@ const STORIES = [
     "subtitle": "Can a patient person ask for relief?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_ayyub"
   },
   {
@@ -978,7 +978,7 @@ const STORIES = [
     "subtitle": "What small details reveal on the journey of Mūsā",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_khidr"
   },
   {
@@ -987,7 +987,7 @@ const STORIES = [
     "subtitle": "How care passes from one person to another",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_maryam"
   },
   {
@@ -996,7 +996,7 @@ const STORIES = [
     "subtitle": "Why Yaʿqūb chose his words carefully",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_confidence"
   },
   {
@@ -1005,7 +1005,7 @@ const STORIES = [
     "subtitle": "A forgotten favour and a generous answer",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_counsel"
   },
   {
@@ -1014,7 +1014,7 @@ const STORIES = [
     "subtitle": "A family finds words for grief and gratitude",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_reunion"
   },
   {
@@ -1023,7 +1023,7 @@ const STORIES = [
     "subtitle": "Choosing the question that matters",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_cave"
   },
   {
@@ -1032,7 +1032,7 @@ const STORIES = [
     "subtitle": "A closing review of the book",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_review"
   },
   {
@@ -1041,7 +1041,7 @@ const STORIES = [
     "subtitle": "Finding more than one lesson in a single saying",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_opening"
   },
   {
@@ -1050,7 +1050,7 @@ const STORIES = [
     "subtitle": "How a familiar face led to a question about character",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_visitor"
   },
   {
@@ -1059,7 +1059,7 @@ const STORIES = [
     "subtitle": "The opening words of Luqmān’s counsel",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_thanks"
   },
   {
@@ -1068,7 +1068,7 @@ const STORIES = [
     "subtitle": "What can good company bring to life?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_rain"
   },
   {
@@ -1077,7 +1077,7 @@ const STORIES = [
     "subtitle": "What a crossing can teach about priorities",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_crossing"
   },
   {
@@ -1086,7 +1086,7 @@ const STORIES = [
     "subtitle": "A rooster, an early start and a question about motives",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_dawn"
   },
   {
@@ -1095,7 +1095,7 @@ const STORIES = [
     "subtitle": "A moment to ask for forgiveness and reconsider",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_pause"
   },
   {
@@ -1104,7 +1104,7 @@ const STORIES = [
     "subtitle": "Choosing a reliable messenger and keeping old friendships",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_messenger"
   },
   {
@@ -1113,7 +1113,7 @@ const STORIES = [
     "subtitle": "Why an experienced person’s answer can be a gift",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_experience"
   },
   {
@@ -1122,7 +1122,7 @@ const STORIES = [
     "subtitle": "Two versions of a picture about faith and trust",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_boat"
   },
   {
@@ -1131,7 +1131,7 @@ const STORIES = [
     "subtitle": "What to think when someone has not arrived",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_benefit"
   },
   {
@@ -1140,7 +1140,7 @@ const STORIES = [
     "subtitle": "A short explanation, a fair decision and a moment to stop",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_silver"
   },
   {
@@ -1149,7 +1149,7 @@ const STORIES = [
     "subtitle": "A surprising answer to a hurtful remark",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_fire"
   },
   {
@@ -1158,7 +1158,7 @@ const STORIES = [
     "subtitle": "A son asks about hope and fear",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_hope"
   },
   {
@@ -1167,7 +1167,7 @@ const STORIES = [
     "subtitle": "What a newcomer can learn before speaking",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_gathering"
   },
   {
@@ -1176,7 +1176,7 @@ const STORIES = [
     "subtitle": "How an ordinary choice can affect trust",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_small"
   },
   {
@@ -1185,7 +1185,7 @@ const STORIES = [
     "subtitle": "What happens when a long journey ends?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_travel"
   },
   {
@@ -1194,7 +1194,7 @@ const STORIES = [
     "subtitle": "How to tell uncertainty from confidence",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_road"
   },
   {
@@ -1203,7 +1203,7 @@ const STORIES = [
     "subtitle": "What can we learn from behaviour we dislike?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_manners"
   },
   {
@@ -1212,7 +1212,7 @@ const STORIES = [
     "subtitle": "The difference between an appearance and a character",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_measure"
   },
   {
@@ -1221,7 +1221,7 @@ const STORIES = [
     "subtitle": "Why collecting more lessons can wait",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_firewood"
   },
   {
@@ -1230,7 +1230,7 @@ const STORIES = [
     "subtitle": "How a sentence can keep growing after a conversation ends",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_fields"
   },
   {
@@ -1239,7 +1239,7 @@ const STORIES = [
     "subtitle": "The last numbered saying asks why we learn",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_limits"
   },
   {
@@ -1248,7 +1248,7 @@ const STORIES = [
     "subtitle": "From a father’s affection to a choice of our own",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_gem_close"
   },
   {
@@ -1257,7 +1257,7 @@ const STORIES = [
     "subtitle": "A meeting on the road to Makkah",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_pages"
   },
   {
@@ -1266,7 +1266,7 @@ const STORIES = [
     "subtitle": "Two memories of the Prophet’s appearance",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_moon"
   },
   {
@@ -1275,7 +1275,7 @@ const STORIES = [
     "subtitle": "Reading descriptions side by side",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_hair"
   },
   {
@@ -1284,7 +1284,7 @@ const STORIES = [
     "subtitle": "Noticing the conversation inside a description",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_father"
   },
   {
@@ -1293,7 +1293,7 @@ const STORIES = [
     "subtitle": "What a shirt and a piece of linen brought to mind",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_garment"
   },
   {
@@ -1302,7 +1302,7 @@ const STORIES = [
     "subtitle": "Three witnesses and the details they remembered",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_sandals"
   },
   {
@@ -1311,7 +1311,7 @@ const STORIES = [
     "subtitle": "How a ring became part of a correspondence",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_letters"
   },
   {
@@ -1320,7 +1320,7 @@ const STORIES = [
     "subtitle": "What a crowd saw and what a household kept",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_pace"
   },
   {
@@ -1329,7 +1329,7 @@ const STORIES = [
     "subtitle": "A change of posture that listeners remembered",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_posture"
   },
   {
@@ -1338,7 +1338,7 @@ const STORIES = [
     "subtitle": "A question about flour leads to a kitchen without sieves",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_barley"
   },
   {
@@ -1347,7 +1347,7 @@ const STORIES = [
     "subtitle": "How Anas came to love an ingredient",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_gourd"
   },
   {
@@ -1356,7 +1356,7 @@ const STORIES = [
     "subtitle": "Learning the manners of a meal through a welcome",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_invitation"
   },
   {
@@ -1365,7 +1365,7 @@ const STORIES = [
     "subtitle": "A cup, fresh dates and a gift for a child",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_harvest"
   },
   {
@@ -1374,7 +1374,7 @@ const STORIES = [
     "subtitle": "Three memories of drinks, a visit and perfume",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_fragrance"
   },
   {
@@ -1383,7 +1383,7 @@ const STORIES = [
     "subtitle": "How a playful answer could still be true",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_laughter"
   },
   {
@@ -1392,7 +1392,7 @@ const STORIES = [
     "subtitle": "Listening to poems on a journey and stories at home",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_listening"
   },
   {
@@ -1401,7 +1401,7 @@ const STORIES = [
     "subtitle": "What the bedtime prayers bring to mind",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_bedtime"
   },
   {
@@ -1410,7 +1410,7 @@ const STORIES = [
     "subtitle": "What Ibn ʿAbbās noticed when the house grew quiet",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_night"
   },
   {
@@ -1419,7 +1419,7 @@ const STORIES = [
     "subtitle": "What Umm Hāniʾ noticed about pace and completeness",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_morning"
   },
   {
@@ -1428,7 +1428,7 @@ const STORIES = [
     "subtitle": "How a pattern looks from different distances",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_fasts"
   },
   {
@@ -1437,7 +1437,7 @@ const STORIES = [
     "subtitle": "What three listeners tell us about recitation",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_recitation"
   },
   {
@@ -1446,7 +1446,7 @@ const STORIES = [
     "subtitle": "Ibn Masʿūd discovers how much a listener can feel",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_tears"
   },
   {
@@ -1455,7 +1455,7 @@ const STORIES = [
     "subtitle": "A mattress, a request in Madinah and work at home",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_home"
   },
   {
@@ -1464,7 +1464,7 @@ const STORIES = [
     "subtitle": "How Zayd and Abū Saʿīd recognised character",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_neighbour"
   },
   {
@@ -1473,7 +1473,7 @@ const STORIES = [
     "subtitle": "Listening for what each question asks",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_names"
   },
   {
@@ -1482,7 +1482,7 @@ const STORIES = [
     "subtitle": "A visit to Abū al-Haytham’s garden",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_dates"
   },
   {
@@ -1491,7 +1491,7 @@ const STORIES = [
     "subtitle": "A timeline and the final glimpse that Anas remembered",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_curtain"
   },
   {
@@ -1500,7 +1500,7 @@ const STORIES = [
     "subtitle": "Three ways of describing what was left behind",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_legacy"
   },
   {
@@ -1509,7 +1509,7 @@ const STORIES = [
     "subtitle": "A question near the end of al-Shamāʾil",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_dream"
   },
   {
@@ -1518,7 +1518,7 @@ const STORIES = [
     "subtitle": "How al-Nawawī brings family memories and dates together",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_family"
   },
   {
@@ -1527,7 +1527,7 @@ const STORIES = [
     "subtitle": "People who served the community in different ways",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_service"
   },
   {
@@ -1536,7 +1536,7 @@ const STORIES = [
     "subtitle": "Reading the final appendix with its notes",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_scope"
   },
   {
@@ -1545,7 +1545,7 @@ const STORIES = [
     "subtitle": "How editors show where one account ends and another begins",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_editors"
   },
   {
@@ -1554,7 +1554,7 @@ const STORIES = [
     "subtitle": "Ibn Kathīr’s early teachers and the choices he made as a historian",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_author"
   },
   {
@@ -1563,7 +1563,7 @@ const STORIES = [
     "subtitle": "Reading three passages about Allah’s care",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_care"
   },
   {
@@ -1572,7 +1572,7 @@ const STORIES = [
     "subtitle": "The visitors who came with a question about beginnings",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_yemen"
   },
   {
@@ -1581,7 +1581,7 @@ const STORIES = [
     "subtitle": "A small boundary in a much larger chapter",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_land"
   },
   {
@@ -1590,7 +1590,7 @@ const STORIES = [
     "subtitle": "Three moments in a voyage",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_ships"
   },
   {
@@ -1599,7 +1599,7 @@ const STORIES = [
     "subtitle": "What grows in neighbouring plots",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_garden"
   },
   {
@@ -1608,7 +1608,7 @@ const STORIES = [
     "subtitle": "An invitation to search the sky twice",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_look"
   },
   {
@@ -1617,7 +1617,7 @@ const STORIES = [
     "subtitle": "Following a question from one reader to another",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_clouds"
   },
   {
@@ -1626,7 +1626,7 @@ const STORIES = [
     "subtitle": "A question the companions asked before prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_rows"
   },
   {
@@ -1635,7 +1635,7 @@ const STORIES = [
     "subtitle": "The hope the Prophet ﷺ held for another generation",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_hope"
   },
   {
@@ -1644,7 +1644,7 @@ const STORIES = [
     "subtitle": "Two moments remembered by Abū Hurayrah",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_gates"
   },
   {
@@ -1653,7 +1653,7 @@ const STORIES = [
     "subtitle": "An unexpected guest in a gathering of remembrance",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_circle"
   },
   {
@@ -1662,7 +1662,7 @@ const STORIES = [
     "subtitle": "How the listeners in Sūrah al-Jinn reconsidered an assumption",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_listeners"
   },
   {
@@ -1671,7 +1671,7 @@ const STORIES = [
     "subtitle": "What to remember when fear gets in the way of generosity",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_refuge"
   },
   {
@@ -1680,7 +1680,7 @@ const STORIES = [
     "subtitle": "Two early exchanges about mercy",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_greeting"
   },
   {
@@ -1689,7 +1689,7 @@ const STORIES = [
     "subtitle": "What Nūḥ wanted his people to hear",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_forgiveness"
   },
   {
@@ -1698,7 +1698,7 @@ const STORIES = [
     "subtitle": "Following the Ark from boarding to disembarkation",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_waves"
   },
   {
@@ -1707,7 +1707,7 @@ const STORIES = [
     "subtitle": "A question after Nūḥ’s advice to his son",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_counsel"
   },
   {
@@ -1716,7 +1716,7 @@ const STORIES = [
     "subtitle": "A warning from Hūd and a memory of changing skies",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_rain"
   },
   {
@@ -1725,7 +1725,7 @@ const STORIES = [
     "subtitle": "A stop near the former dwellings of Thamūd",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_valley"
   },
   {
@@ -1734,7 +1734,7 @@ const STORIES = [
     "subtitle": "Ibrāhīm asks his people to think about everyday needs",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_provider"
   },
   {
@@ -1743,7 +1743,7 @@ const STORIES = [
     "subtitle": "The visitor who asked about meat and water",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_door"
   },
   {
@@ -1752,7 +1752,7 @@ const STORIES = [
     "subtitle": "Leadership, example and gratitude in Ibrāhīm’s life",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_example"
   },
   {
@@ -1761,7 +1761,7 @@ const STORIES = [
     "subtitle": "Why Ibrāhīm kept speaking to his guests",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_plea"
   },
   {
@@ -1770,7 +1770,7 @@ const STORIES = [
     "subtitle": "Two questions from the people of Madyan",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_reply"
   },
   {
@@ -1779,7 +1779,7 @@ const STORIES = [
     "subtitle": "How the brothers tried to make their account verifiable",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_caravan"
   },
   {
@@ -1788,7 +1788,7 @@ const STORIES = [
     "subtitle": "How a moment in the mosque led back to Yūnus",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_reminder"
   },
   {
@@ -1797,7 +1797,7 @@ const STORIES = [
     "subtitle": "Why the envoys wanted a quick answer",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_refuge"
   },
   {
@@ -1806,7 +1806,7 @@ const STORIES = [
     "subtitle": "Jaʿfar speaks for the travellers",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_recital"
   },
   {
@@ -1815,7 +1815,7 @@ const STORIES = [
     "subtitle": "How news reached the waiting families",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_nile"
   },
   {
@@ -1824,7 +1824,7 @@ const STORIES = [
     "subtitle": "One report of ʿUmar’s change of heart",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_page"
   },
   {
@@ -1833,7 +1833,7 @@ const STORIES = [
     "subtitle": "A family tie during the boycott",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_wheat"
   },
   {
@@ -1842,7 +1842,7 @@ const STORIES = [
     "subtitle": "Abū Bakr’s recitation in Makkah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_courtyard"
   },
   {
@@ -1851,7 +1851,7 @@ const STORIES = [
     "subtitle": "The concern behind repeated journeys",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_ease"
   },
   {
@@ -1860,7 +1860,7 @@ const STORIES = [
     "subtitle": "How ʿĀʾishah came to know about Khadījah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_friends"
   },
   {
@@ -1869,7 +1869,7 @@ const STORIES = [
     "subtitle": "A conversation about Nineveh",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_grapes"
   },
   {
@@ -1878,7 +1878,7 @@ const STORIES = [
     "subtitle": "Two readings at pilgrimage time",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_wisdom"
   },
   {
@@ -1887,7 +1887,7 @@ const STORIES = [
     "subtitle": "The visitors from Khazraj",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_unity"
   },
   {
@@ -1896,7 +1896,7 @@ const STORIES = [
     "subtitle": "What ʿUbādah remembered",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_pledge"
   },
   {
@@ -1905,7 +1905,7 @@ const STORIES = [
     "subtitle": "A Friday memory of Asʿad",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_friday"
   },
   {
@@ -1914,7 +1914,7 @@ const STORIES = [
     "subtitle": "How Muṣʿab answered an objection",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_listen"
   },
   {
@@ -1923,7 +1923,7 @@ const STORIES = [
     "subtitle": "Representatives at the second pledge",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_leaders"
   },
   {
@@ -1932,7 +1932,7 @@ const STORIES = [
     "subtitle": "Umm Salamah remembers leaving Makkah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_family"
   },
   {
@@ -1941,7 +1941,7 @@ const STORIES = [
     "subtitle": "The courtesy of ʿUthmān ibn Ṭalḥah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_escort"
   },
   {
@@ -1950,7 +1950,7 @@ const STORIES = [
     "subtitle": "Asmāʾ finds a use for her waistband",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_bag"
   },
   {
@@ -1959,7 +1959,7 @@ const STORIES = [
     "subtitle": "The people behind a journey",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_guide"
   },
   {
@@ -1968,7 +1968,7 @@ const STORIES = [
     "subtitle": "Abū Bakr remembers a rest on the road",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_shade"
   },
   {
@@ -1977,7 +1977,7 @@ const STORIES = [
     "subtitle": "A visit to Umm Maʿbad’s tent",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_tent"
   },
   {
@@ -1986,7 +1986,7 @@ const STORIES = [
     "subtitle": "Recognising the Prophet ﷺ on arrival",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_cloak"
   },
   {
@@ -1995,7 +1995,7 @@ const STORIES = [
     "subtitle": "How Abū Ayyūb and his wife cared for a guest",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_jug"
   },
   {
@@ -2004,7 +2004,7 @@ const STORIES = [
     "subtitle": "Missing Makkah in a new city",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_valley"
   },
   {
@@ -2013,7 +2013,7 @@ const STORIES = [
     "subtitle": "An early address in Madinah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_word"
   },
   {
@@ -2022,7 +2022,7 @@ const STORIES = [
     "subtitle": "Reading the agreement in Madinah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_neighbours"
   },
   {
@@ -2031,7 +2031,7 @@ const STORIES = [
     "subtitle": "A new livelihood for ʿAbd al-Raḥmān",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_market"
   },
   {
@@ -2040,7 +2040,7 @@ const STORIES = [
     "subtitle": "What the Helpers offered in Madinah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_palms"
   },
   {
@@ -2049,7 +2049,7 @@ const STORIES = [
     "subtitle": "Asmāʾ remembers the end of her journey",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_birth"
   },
   {
@@ -2058,7 +2058,7 @@ const STORIES = [
     "subtitle": "ʿAbd Allāh ibn Zayd’s dream",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_voice"
   },
   {
@@ -2067,7 +2067,7 @@ const STORIES = [
     "subtitle": "How a change reached Qubāʾ",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_turn"
   },
   {
@@ -2076,7 +2076,7 @@ const STORIES = [
     "subtitle": "From ʿĀshūrāʾ to the account of Ramaḍān",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_fast"
   },
   {
@@ -2085,7 +2085,7 @@ const STORIES = [
     "subtitle": "Sharing the walking on the way to Badr",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_turns"
   },
   {
@@ -2094,7 +2094,7 @@ const STORIES = [
     "subtitle": "A wedding gift remembered after Badr",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_necklace"
   },
   {
@@ -2103,7 +2103,7 @@ const STORIES = [
     "subtitle": "Finding a name among the accounts of Badr",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_names"
   },
   {
@@ -2112,7 +2112,7 @@ const STORIES = [
     "subtitle": "Ruqayyah and ʿUthmān in the closing account of 2 AH",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_care"
   },
   {
@@ -2121,7 +2121,7 @@ const STORIES = [
     "subtitle": "The revision team explains its choices",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_edition"
   },
   {
@@ -2130,7 +2130,7 @@ const STORIES = [
     "subtitle": "A letter read before Heraclius",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_invitation"
   },
   {
@@ -2139,7 +2139,7 @@ const STORIES = [
     "subtitle": "A route through Bahrain and a welcome in Alexandria",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_envoys"
   },
   {
@@ -2148,7 +2148,7 @@ const STORIES = [
     "subtitle": "A trust returned in Makkah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_key"
   },
   {
@@ -2157,7 +2157,7 @@ const STORIES = [
     "subtitle": "What Ibn ʿUmar learned from Bilāl",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_pillars"
   },
   {
@@ -2166,7 +2166,7 @@ const STORIES = [
     "subtitle": "Listening closely to an address in Makkah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_sanctuary"
   },
   {
@@ -2175,7 +2175,7 @@ const STORIES = [
     "subtitle": "A difficult choice for Hawāzin",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_consent"
   },
   {
@@ -2184,7 +2184,7 @@ const STORIES = [
     "subtitle": "A conversation with the Anṣār",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_helpers"
   },
   {
@@ -2193,7 +2193,7 @@ const STORIES = [
     "subtitle": "The visit of al-Shaymāʾ",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_sister"
   },
   {
@@ -2202,7 +2202,7 @@ const STORIES = [
     "subtitle": "An account of people who lacked a way to travel",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_tears"
   },
   {
@@ -2211,7 +2211,7 @@ const STORIES = [
     "subtitle": "Sharing the food that remained",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_food"
   },
   {
@@ -2220,7 +2220,7 @@ const STORIES = [
     "subtitle": "Reading the document for Aylah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_aylah"
   },
   {
@@ -2229,7 +2229,7 @@ const STORIES = [
     "subtitle": "Telling the truth after Tabūk",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_truth"
   },
   {
@@ -2238,7 +2238,7 @@ const STORIES = [
     "subtitle": "A young visitor from Thaqīf",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_learner"
   },
   {
@@ -2247,7 +2247,7 @@ const STORIES = [
     "subtitle": "Three roles at the pilgrimage of 9 AH",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_announcers"
   },
   {
@@ -2256,7 +2256,7 @@ const STORIES = [
     "subtitle": "Al-Ashajj arrives with ʿAbd al-Qays",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_patience"
   },
   {
@@ -2265,7 +2265,7 @@ const STORIES = [
     "subtitle": "A request from Najrān",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_trust"
   },
   {
@@ -2274,7 +2274,7 @@ const STORIES = [
     "subtitle": "Ḍimām asks for confirmation",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_questions"
   },
   {
@@ -2283,7 +2283,7 @@ const STORIES = [
     "subtitle": "Two moments that stayed with ʿAdī ibn Ḥātim",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_cushion"
   },
   {
@@ -2292,7 +2292,7 @@ const STORIES = [
     "subtitle": "Jarīr hears about the words that preceded him",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_jarir"
   },
   {
@@ -2301,7 +2301,7 @@ const STORIES = [
     "subtitle": "The bargain remembered by Ṭāriq’s travelling party",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_dates"
   },
   {
@@ -2310,7 +2310,7 @@ const STORIES = [
     "subtitle": "A report about Banū Murrah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_rain"
   },
   {
@@ -2319,7 +2319,7 @@ const STORIES = [
     "subtitle": "Two colleagues in Yemen",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_colleagues"
   },
   {
@@ -2328,7 +2328,7 @@ const STORIES = [
     "subtitle": "Instructions entrusted to Muʿādh",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_giving"
   },
   {
@@ -2337,7 +2337,7 @@ const STORIES = [
     "subtitle": "The meaning of the Talbiyah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_talbiyah"
   },
   {
@@ -2346,7 +2346,7 @@ const STORIES = [
     "subtitle": "Learning in a moving crowd",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_crowd"
   },
   {
@@ -2355,7 +2355,7 @@ const STORIES = [
     "subtitle": "The order Jābir remembered at Ṣafā and Marwah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_hills"
   },
   {
@@ -2364,7 +2364,7 @@ const STORIES = [
     "subtitle": "A question in the address at ʿArafah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_witness"
   },
   {
@@ -2373,7 +2373,7 @@ const STORIES = [
     "subtitle": "Umm al-Faḍl at ʿArafah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_milk"
   },
   {
@@ -2382,7 +2382,7 @@ const STORIES = [
     "subtitle": "Usāmah remembers leaving ʿArafah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_pace"
   },
   {
@@ -2391,7 +2391,7 @@ const STORIES = [
     "subtitle": "Ibn ʿAbbās answers a visitor",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_drink"
   },
   {
@@ -2400,7 +2400,7 @@ const STORIES = [
     "subtitle": "A question during the Farewell Pilgrimage",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_responsibility"
   },
   {
@@ -2409,7 +2409,7 @@ const STORIES = [
     "subtitle": "Umm Salamah’s account of ṭawāf",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_rider"
   },
   {
@@ -2418,7 +2418,7 @@ const STORIES = [
     "subtitle": "What ʿĀʾishah saw and what Fāṭimah later explained",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_confidence"
   },
   {
@@ -2427,7 +2427,7 @@ const STORIES = [
     "subtitle": "How two accounts identify the people at prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_waiting"
   },
   {
@@ -2436,7 +2436,7 @@ const STORIES = [
     "subtitle": "Abū Bakr speaks in a moment of grief",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_farewell"
   },
   {
@@ -2445,7 +2445,7 @@ const STORIES = [
     "subtitle": "Anas remembers the day after the Prophet’s passing",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_pledge"
   },
   {
@@ -2454,7 +2454,7 @@ const STORIES = [
     "subtitle": "How ʿĀʾishah clarified a detail",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_cloth"
   },
   {
@@ -2463,7 +2463,7 @@ const STORIES = [
     "subtitle": "A visit remembered by Anas",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_visit"
   },
   {
@@ -2472,7 +2472,7 @@ const STORIES = [
     "subtitle": "What Anas noticed in a smoky house",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_son"
   },
   {
@@ -2481,7 +2481,7 @@ const STORIES = [
     "subtitle": "How Safīnah explained his name",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_ship"
   },
   {
@@ -2490,7 +2490,7 @@ const STORIES = [
     "subtitle": "Two ways of seeing Ibn Masʿūd",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_knowledge"
   },
   {
@@ -2499,7 +2499,7 @@ const STORIES = [
     "subtitle": "Why Zayd learned to read a community’s letters",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_letters"
   },
   {
@@ -2508,7 +2508,7 @@ const STORIES = [
     "subtitle": "What two observers remembered about a repair",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_cup"
   },
   {
@@ -2517,7 +2517,7 @@ const STORIES = [
     "subtitle": "Jābir ibn Samurah remembers a touch and a scent",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_cheeks"
   },
   {
@@ -2526,7 +2526,7 @@ const STORIES = [
     "subtitle": "How the Prophet ﷺ reminded Anas",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_errand"
   },
   {
@@ -2535,7 +2535,7 @@ const STORIES = [
     "subtitle": "The message a visitor carried home",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_sheep"
   },
   {
@@ -2544,7 +2544,7 @@ const STORIES = [
     "subtitle": "Three questions about life at home",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_home"
   },
   {
@@ -2553,7 +2553,7 @@ const STORIES = [
     "subtitle": "Ibn Masʿūd offers to make a bed more comfortable",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_traveller"
   },
   {
@@ -2562,7 +2562,7 @@ const STORIES = [
     "subtitle": "Abū Dharr recalls a night of prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_verse"
   },
   {
@@ -2571,7 +2571,7 @@ const STORIES = [
     "subtitle": "What was known and what was uncertain",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_date"
   },
   {
@@ -2580,7 +2580,7 @@ const STORIES = [
     "subtitle": "How Ibn Kathīr introduces the Qur’an as a sign",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_challenge"
   },
   {
@@ -2589,7 +2589,7 @@ const STORIES = [
     "subtitle": "How Ibn Kathīr checks a storyteller’s extra detail",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_moon"
   },
   {
@@ -2598,7 +2598,7 @@ const STORIES = [
     "subtitle": "What the travellers gave in return",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_bags"
   },
   {
@@ -2607,7 +2607,7 @@ const STORIES = [
     "subtitle": "Muʿādh remembers the spring at Tabūk",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_spring"
   },
   {
@@ -2616,7 +2616,7 @@ const STORIES = [
     "subtitle": "The bread Anas carried to the mosque",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_bread"
   },
   {
@@ -2625,7 +2625,7 @@ const STORIES = [
     "subtitle": "Jābir seeks help for his father’s obligations",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_debt"
   },
   {
@@ -2634,7 +2634,7 @@ const STORIES = [
     "subtitle": "A change in the mosque on Friday",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_trunk"
   },
   {
@@ -2643,7 +2643,7 @@ const STORIES = [
     "subtitle": "Two chicks on a journey",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_bird"
   },
   {
@@ -2652,7 +2652,7 @@ const STORIES = [
     "subtitle": "A surprising end to Jābir’s sale",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_camel"
   },
   {
@@ -2661,7 +2661,7 @@ const STORIES = [
     "subtitle": "A question about right and wrong",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_conscience"
   },
   {
@@ -2670,7 +2670,7 @@ const STORIES = [
     "subtitle": "A question about returning to Makkah",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_timing"
   },
   {
@@ -2679,7 +2679,7 @@ const STORIES = [
     "subtitle": "A remembered dream about migration",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_palms"
   },
   {
@@ -2688,7 +2688,7 @@ const STORIES = [
     "subtitle": "What ʿAdī had heard and what he later saw",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_road"
   },
   {
@@ -2697,7 +2697,7 @@ const STORIES = [
     "subtitle": "Abū Mūsā spends a day at the well of Arīs",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_well"
   },
   {
@@ -2706,7 +2706,7 @@ const STORIES = [
     "subtitle": "Al-Ḥasan ibn ʿAlī and the work of reconciliation",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_peace"
   },
   {
@@ -2715,7 +2715,7 @@ const STORIES = [
     "subtitle": "A dream told by ʿAbdullāh ibn Salām",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_garden"
   },
   {
@@ -2724,7 +2724,7 @@ const STORIES = [
     "subtitle": "Reading Ibn ʿUmar and Jābir together",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_century"
   },
   {
@@ -2733,7 +2733,7 @@ const STORIES = [
     "subtitle": "Ṭalḥah remembers arriving in Madinah",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_suffah"
   },
   {
@@ -2742,7 +2742,7 @@ const STORIES = [
     "subtitle": "Ṭufayl’s concern for the people of Daws",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_daws"
   },
   {
@@ -2751,7 +2751,7 @@ const STORIES = [
     "subtitle": "Two companions walk home in the dark",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_lamps"
   },
   {
@@ -2760,7 +2760,7 @@ const STORIES = [
     "subtitle": "Reading the closing comparison with care",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_meal"
   },
   {
@@ -2769,7 +2769,7 @@ const STORIES = [
     "subtitle": "Choosing the right sense for a question",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_senses"
   },
   {
@@ -2778,7 +2778,7 @@ const STORIES = [
     "subtitle": "From a visible surface to an unseen maker",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_table"
   },
   {
@@ -2787,7 +2787,7 @@ const STORIES = [
     "subtitle": "A question about science and revelation",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_experiment"
   },
   {
@@ -2796,7 +2796,7 @@ const STORIES = [
     "subtitle": "How the speaker distinguishes different kinds of questions",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_judgement"
   },
   {
@@ -2805,7 +2805,7 @@ const STORIES = [
     "subtitle": "What a supplication asks for",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_moon"
   },
   {
@@ -2814,7 +2814,7 @@ const STORIES = [
     "subtitle": "What the accounts say about the Miʿrāj",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_calendar"
   },
   {
@@ -2823,7 +2823,7 @@ const STORIES = [
     "subtitle": "Separating an action from a claim about its reward",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_fast"
   },
   {
@@ -2832,7 +2832,7 @@ const STORIES = [
     "subtitle": "The closing advice of the Rajab talk",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_kindness"
   },
   {
@@ -2841,7 +2841,7 @@ const STORIES = [
     "subtitle": "A picture of a passing intention",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_guest"
   },
   {
@@ -2850,7 +2850,7 @@ const STORIES = [
     "subtitle": "Ibn al-Mubārak and the habit of comparison",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_company"
   },
   {
@@ -2859,7 +2859,7 @@ const STORIES = [
     "subtitle": "A conversation with a mill owner",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_mills"
   },
   {
@@ -2868,7 +2868,7 @@ const STORIES = [
     "subtitle": "A family habit of giving",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_envelope"
   },
   {
@@ -2877,7 +2877,7 @@ const STORIES = [
     "subtitle": "Can an unsuccessful recommendation still help teach something?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_letter"
   },
   {
@@ -2886,7 +2886,7 @@ const STORIES = [
     "subtitle": "Why a public collection worried the speaker",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_pressure"
   },
   {
@@ -2895,7 +2895,7 @@ const STORIES = [
     "subtitle": "How to make room for an honest decision",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_conditions"
   },
   {
@@ -2904,7 +2904,7 @@ const STORIES = [
     "subtitle": "The question Barīrah asked before deciding",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_choice"
   },
   {
@@ -2913,7 +2913,7 @@ const STORIES = [
     "subtitle": "What does it mean to welcome Ramadan?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_welcome"
   },
   {
@@ -2922,7 +2922,7 @@ const STORIES = [
     "subtitle": "What a private choice reveals about taqwā",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_fridge"
   },
   {
@@ -2931,7 +2931,7 @@ const STORIES = [
     "subtitle": "A month of practice with eyes, ears and speech",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_habits"
   },
   {
@@ -2940,7 +2940,7 @@ const STORIES = [
     "subtitle": "A reminder about speech while fasting",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_anger"
   },
   {
@@ -2949,7 +2949,7 @@ const STORIES = [
     "subtitle": "Looking at the same task in two places",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_work"
   },
   {
@@ -2958,7 +2958,7 @@ const STORIES = [
     "subtitle": "Why the owner could not buy a drink",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_treasure"
   },
   {
@@ -2967,7 +2967,7 @@ const STORIES = [
     "subtitle": "A discussion of attention and affection",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_care"
   },
   {
@@ -2976,7 +2976,7 @@ const STORIES = [
     "subtitle": "What the host said and what the account leaves open",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_invitation"
   },
   {
@@ -2985,7 +2985,7 @@ const STORIES = [
     "subtitle": "What Usmani learns from a father’s grief",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_grief"
   },
   {
@@ -2994,7 +2994,7 @@ const STORIES = [
     "subtitle": "A pilgrim’s change of priorities",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_mina"
   },
   {
@@ -3003,7 +3003,7 @@ const STORIES = [
     "subtitle": "How a visitor interrupted a carefully planned day",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_visitor"
   },
   {
@@ -3012,7 +3012,7 @@ const STORIES = [
     "subtitle": "How a small routine travelled across generations",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_thanks"
   },
   {
@@ -3021,7 +3021,7 @@ const STORIES = [
     "subtitle": "A practical response to bereavement",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_food"
   },
   {
@@ -3030,7 +3030,7 @@ const STORIES = [
     "subtitle": "Two meanings of the word innovation",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_tools"
   },
   {
@@ -3039,7 +3039,7 @@ const STORIES = [
     "subtitle": "Distinguishing a chosen method from a claim of superiority",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_book"
   },
   {
@@ -3048,7 +3048,7 @@ const STORIES = [
     "subtitle": "What do the people exchanging a greeting believe about it?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_eid"
   },
   {
@@ -3057,7 +3057,7 @@ const STORIES = [
     "subtitle": "The small details the editors added for readers",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_editors"
   },
   {
@@ -3066,7 +3066,7 @@ const STORIES = [
     "subtitle": "Two instructions at the sea",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_path"
   },
   {
@@ -3075,7 +3075,7 @@ const STORIES = [
     "subtitle": "What the text says about Pharaoh’s end",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_shore"
   },
   {
@@ -3084,7 +3084,7 @@ const STORIES = [
     "subtitle": "A prayer in a moment of fear",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_seventy"
   },
   {
@@ -3093,7 +3093,7 @@ const STORIES = [
     "subtitle": "Following the change of speaker in Sūrah al-Aʿrāf",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_mercy"
   },
   {
@@ -3102,7 +3102,7 @@ const STORIES = [
     "subtitle": "Questions about judgement and learning",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_fairness"
   },
   {
@@ -3111,7 +3111,7 @@ const STORIES = [
     "subtitle": "What a bird’s beak could hold",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_sparrow"
   },
   {
@@ -3120,7 +3120,7 @@ const STORIES = [
     "subtitle": "How Ibn Kathīr identifies Mūsā’s young companion",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_companion"
   },
   {
@@ -3129,7 +3129,7 @@ const STORIES = [
     "subtitle": "A name, a report and a verse",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_green"
   },
   {
@@ -3138,7 +3138,7 @@ const STORIES = [
     "subtitle": "Reading a brief verse alongside a longer account",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_thousands"
   },
   {
@@ -3147,7 +3147,7 @@ const STORIES = [
     "subtitle": "The chest and what it carried",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_chest"
   },
   {
@@ -3156,7 +3156,7 @@ const STORIES = [
     "subtitle": "Two ways the chapter speaks of hands",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_hands"
   },
   {
@@ -3165,7 +3165,7 @@ const STORIES = [
     "subtitle": "How a report describes rest, prayer and fasting",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_night"
   },
   {
@@ -3174,7 +3174,7 @@ const STORIES = [
     "subtitle": "A prayer before a remarkable gift",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_wind"
   },
   {
@@ -3183,7 +3183,7 @@ const STORIES = [
     "subtitle": "An account of rebuilding Jerusalem",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_return"
   },
   {
@@ -3192,7 +3192,7 @@ const STORIES = [
     "subtitle": "A comparison inside Sūrah Maryam",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_peace"
   },
   {
@@ -3201,7 +3201,7 @@ const STORIES = [
     "subtitle": "Maryam asks for protection and receives news",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_screen"
   },
   {
@@ -3210,7 +3210,7 @@ const STORIES = [
     "subtitle": "How one account helps explain another",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_dust"
   },
   {
@@ -3219,7 +3219,7 @@ const STORIES = [
     "subtitle": "Reading a report beside a verse about Ramadan",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_scriptures"
   },
   {
@@ -3228,7 +3228,7 @@ const STORIES = [
     "subtitle": "How Ibn Kathīr explains a family comparison",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_brothers"
   },
   {
@@ -3237,7 +3237,7 @@ const STORIES = [
     "subtitle": "What Dhul-Qarnayn saw from the shore",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_sunset"
   },
   {
@@ -3246,7 +3246,7 @@ const STORIES = [
     "subtitle": "Remembering Allah when making plans",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_tomorrow"
   },
   {
@@ -3255,7 +3255,7 @@ const STORIES = [
     "subtitle": "What the people learnt from the cave",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_discovery"
   },
   {
@@ -3264,7 +3264,7 @@ const STORIES = [
     "subtitle": "A boy explains where healing comes from",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_gifts"
   },
   {
@@ -3273,7 +3273,7 @@ const STORIES = [
     "subtitle": "An accusation, an unexpected witness and an apology",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_jurayj"
   },
   {
@@ -3282,7 +3282,7 @@ const STORIES = [
     "subtitle": "A journey begun in repentance",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_village"
   },
   {
@@ -3291,7 +3291,7 @@ const STORIES = [
     "subtitle": "Two reports about caring for animals",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_animals"
   },
   {
@@ -3300,7 +3300,7 @@ const STORIES = [
     "subtitle": "Why another ruler came looking for him",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_kings"
   },
   {
@@ -3309,7 +3309,7 @@ const STORIES = [
     "subtitle": "A shared word in two different passages",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_submission"
   },
   {
@@ -3318,7 +3318,7 @@ const STORIES = [
     "subtitle": "A ruler of Yemen changes his plans",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_tubba"
   },
   {
@@ -3327,7 +3327,7 @@ const STORIES = [
     "subtitle": "Two ways of remembering an event",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_elephant"
   },
   {
@@ -3336,7 +3336,7 @@ const STORIES = [
     "subtitle": "How Makkah’s meeting house was used",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_council"
   },
   {
@@ -3345,7 +3345,7 @@ const STORIES = [
     "subtitle": "How a city provided for its visitors",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_basins"
   },
   {
@@ -3354,7 +3354,7 @@ const STORIES = [
     "subtitle": "Reading a poem about hospitality",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_guest"
   },
   {
@@ -3363,7 +3363,7 @@ const STORIES = [
     "subtitle": "How a listener encouraged a reciter",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_verses"
   },
   {
@@ -3372,7 +3372,7 @@ const STORIES = [
     "subtitle": "Two reports about Zayd ibn ʿAmr",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_zayd"
   },
   {
@@ -3381,7 +3381,7 @@ const STORIES = [
     "subtitle": "Why the contents give maps a column of their own",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_contents"
   },
   {
@@ -3390,7 +3390,7 @@ const STORIES = [
     "subtitle": "What a survey, a line and an edition note can tell us",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_contours"
   },
   {
@@ -3399,7 +3399,7 @@ const STORIES = [
     "subtitle": "A mountain range between two regions of Arabia",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_hijaz"
   },
   {
@@ -3408,7 +3408,7 @@ const STORIES = [
     "subtitle": "Why a place name can move across a map",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_bahrain"
   },
   {
@@ -3417,7 +3417,7 @@ const STORIES = [
     "subtitle": "How two rivers gave a region its name",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_jazirah"
   },
   {
@@ -3426,7 +3426,7 @@ const STORIES = [
     "subtitle": "Reading both banks of the Tigris",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_madain"
   },
   {
@@ -3435,7 +3435,7 @@ const STORIES = [
     "subtitle": "Finding traces of two earlier cities",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_mosul"
   },
   {
@@ -3444,7 +3444,7 @@ const STORIES = [
     "subtitle": "A city of learning in historical Khorasan",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_nishapur"
   },
   {
@@ -3453,7 +3453,7 @@ const STORIES = [
     "subtitle": "The towns and fields of eastern Anatolia",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_van"
   },
   {
@@ -3462,7 +3462,7 @@ const STORIES = [
     "subtitle": "Reading old and new labels in Central Asia",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_oxus"
   },
   {
@@ -3471,7 +3471,7 @@ const STORIES = [
     "subtitle": "Kabul’s river, roads and older spelling",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_kabul"
   },
   {
@@ -3480,7 +3480,7 @@ const STORIES = [
     "subtitle": "How travellers left their mark near Bukhara",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_bukhara"
   },
   {
@@ -3489,7 +3489,7 @@ const STORIES = [
     "subtitle": "Looking for evidence of early life in Damascus",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_damascus"
   },
   {
@@ -3498,7 +3498,7 @@ const STORIES = [
     "subtitle": "Following the Jordan and al-ʿAsi through low ground",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_jordan"
   },
   {
@@ -3507,7 +3507,7 @@ const STORIES = [
     "subtitle": "Following the Lebanese coast through the atlas notes",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_byblos"
   },
   {
@@ -3516,7 +3516,7 @@ const STORIES = [
     "subtitle": "Clues to a town on the coast of Sinai",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_arish"
   },
   {
@@ -3525,7 +3525,7 @@ const STORIES = [
     "subtitle": "How the shape of a river became a geographical word",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_delta"
   },
   {
@@ -3534,7 +3534,7 @@ const STORIES = [
     "subtitle": "How a local landmark became a city name",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_fustat"
   },
   {
@@ -3543,7 +3543,7 @@ const STORIES = [
     "subtitle": "A city by the sea and a spring in the Sahara",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_fezzan"
   },
   {
@@ -3552,7 +3552,7 @@ const STORIES = [
     "subtitle": "Three regional labels and a narrower use of one name",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_maghrib"
   },
   {
@@ -3561,7 +3561,7 @@ const STORIES = [
     "subtitle": "Following a name from land to water",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_gibraltar"
   },
   {
@@ -3570,7 +3570,7 @@ const STORIES = [
     "subtitle": "How a poet pictured the Great Mosque of Córdoba",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_cordoba"
   },
   {
@@ -3579,7 +3579,7 @@ const STORIES = [
     "subtitle": "What two cities called Guadalajara have in common",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_stones"
   },
   {
@@ -3588,7 +3588,7 @@ const STORIES = [
     "subtitle": "Reading the story of a city through its water and books",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_mansura"
   },
   {
@@ -3597,7 +3597,7 @@ const STORIES = [
     "subtitle": "Two eastern islands and a capital with two names",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_crete"
   },
   {
@@ -3606,7 +3606,7 @@ const STORIES = [
     "subtitle": "An island remembered from the deck of a ship",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_palermo"
   },
   {
@@ -3615,7 +3615,7 @@ const STORIES = [
     "subtitle": "How to tell Malta from the Balearic Islands",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_malta"
   },
   {
@@ -3624,7 +3624,7 @@ const STORIES = [
     "subtitle": "Learning to read al-Idrisi’s world",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_idrisi"
   },
   {
@@ -3633,7 +3633,7 @@ const STORIES = [
     "subtitle": "Two towns near the Sea of Marmara",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_bursa"
   },
   {
@@ -3642,7 +3642,7 @@ const STORIES = [
     "subtitle": "How three seas connect near Istanbul",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_bosphorus"
   },
   {
@@ -3651,7 +3651,7 @@ const STORIES = [
     "subtitle": "Following Edirne and Plovdiv through old maps",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_edirne"
   },
   {
@@ -3660,7 +3660,7 @@ const STORIES = [
     "subtitle": "Fitting a delta, a peninsula and a strait together",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_azov"
   },
   {
@@ -3669,7 +3669,7 @@ const STORIES = [
     "subtitle": "How to follow a person through a change of reign",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_vizier"
   },
   {
@@ -3678,7 +3678,7 @@ const STORIES = [
     "subtitle": "Two African places on one page of the atlas",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_bornu"
   },
   {
@@ -3687,7 +3687,7 @@ const STORIES = [
     "subtitle": "How historians check dates when accounts disagree",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_chronicle"
   },
   {
@@ -3696,7 +3696,7 @@ const STORIES = [
     "subtitle": "Checking the columns and spotting a date that needs review",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_columns"
   },
   {
@@ -3705,7 +3705,7 @@ const STORIES = [
     "subtitle": "A small note opens a window onto life near Madinah",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_aqiq"
   },
   {
@@ -3714,7 +3714,7 @@ const STORIES = [
     "subtitle": "How a promise reached a community in Egypt",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_benjamin"
   },
   {
@@ -3723,7 +3723,7 @@ const STORIES = [
     "subtitle": "Two tables that start from different dates",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_calendars"
   },
   {
@@ -3732,7 +3732,7 @@ const STORIES = [
     "subtitle": "Choosing the right reference table at the end of the atlas",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_measures"
   },
   {
@@ -3742,7 +3742,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
     "topicGuide": true,
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "islam_quran"
   },
   {
@@ -3752,7 +3752,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
     "topicGuide": true,
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "islam_hadith"
   },
   {
@@ -3772,7 +3772,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
     "topicGuide": true,
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "seerah"
   },
   {
@@ -3782,7 +3782,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
     "topicGuide": true,
-    "questionCount": 9,
+    "questionCount": 10,
     "bankId": "prophet_battles"
   },
   {
@@ -3792,7 +3792,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
     "topicGuide": true,
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "islam_fiqh"
   },
   {
@@ -3802,7 +3802,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_history",
     "topicGuide": true,
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "companions"
   },
   {
@@ -3822,7 +3822,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_history",
     "topicGuide": true,
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "islamic_history"
   },
   {
@@ -3832,7 +3832,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
     "topicGuide": true,
-    "questionCount": 8,
+    "questionCount": 10,
     "bankId": "prophets"
   },
   {
@@ -3842,7 +3842,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
     "topicGuide": true,
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "iblis_rebellion"
   },
   {
@@ -3862,7 +3862,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
     "topicGuide": true,
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "idris_ibrahim"
   },
   {
@@ -3882,7 +3882,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
     "topicGuide": true,
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "musa"
   },
   {
@@ -3902,7 +3902,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
     "topicGuide": true,
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "islam_worship"
   },
   {
@@ -3912,7 +3912,7 @@ const STORIES = [
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
     "topicGuide": true,
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "islam_manners"
   },
   {
@@ -3921,7 +3921,7 @@ const STORIES = [
     "subtitle": "What to do when the words on a page surprise you",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_more_pencils"
   },
   {
@@ -3930,7 +3930,7 @@ const STORIES = [
     "subtitle": "A promise, a favour and a clock that keeps ticking",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_more_labels"
   },
   {
@@ -3939,7 +3939,7 @@ const STORIES = [
     "subtitle": "What can we learn about a job we did not choose?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_more_sound"
   },
   {
@@ -3948,7 +3948,7 @@ const STORIES = [
     "subtitle": "Can a kind gift change what a witness saw?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_more_scorecard"
   },
   {
@@ -3957,7 +3957,7 @@ const STORIES = [
     "subtitle": "Gratitude, family ties and an honest answer",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_more_register"
   },
   {
@@ -3966,7 +3966,7 @@ const STORIES = [
     "subtitle": "What can a storyteller put in a speech bubble?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_more_caption"
   },
   {
@@ -3975,7 +3975,7 @@ const STORIES = [
     "subtitle": "How trust in Allah can guide what we do after a setback",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_more_kites"
   },
   {
@@ -3984,7 +3984,7 @@ const STORIES = [
     "subtitle": "How a grown-up can join a game and still help at home",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "luqman_more_train"
   },
   {
@@ -3993,7 +3993,7 @@ const STORIES = [
     "subtitle": "The family behind the name Umm Ayman",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_barakah"
   },
   {
@@ -4002,7 +4002,7 @@ const STORIES = [
     "subtitle": "How a few letters help a reader tell two people apart",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_salma"
   },
   {
@@ -4011,7 +4011,7 @@ const STORIES = [
     "subtitle": "A family’s memories and the way Anas prayed",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_vineyard"
   },
   {
@@ -4020,7 +4020,7 @@ const STORIES = [
     "subtitle": "A familiar voice and a quieter duty",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_bilal"
   },
   {
@@ -4029,7 +4029,7 @@ const STORIES = [
     "subtitle": "A statement about being first needs a place",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_reciter"
   },
   {
@@ -4038,7 +4038,7 @@ const STORIES = [
     "subtitle": "How a place can link two biographies",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_house"
   },
   {
@@ -4047,7 +4047,7 @@ const STORIES = [
     "subtitle": "What visitors could carry home after a meeting",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_notes"
   },
   {
@@ -4056,7 +4056,7 @@ const STORIES = [
     "subtitle": "Muʿayqīb and the objects entrusted to him",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_keeper"
   },
   {
@@ -4065,7 +4065,7 @@ const STORIES = [
     "subtitle": "How much needs to be said?",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_courtesy"
   },
   {
@@ -4074,7 +4074,7 @@ const STORIES = [
     "subtitle": "Ibn ʿAbbās remembers Ramadan",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_wind"
   },
   {
@@ -4083,7 +4083,7 @@ const STORIES = [
     "subtitle": "A gift in the mosque and an estimate on the page",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_bundle"
   },
   {
@@ -4092,7 +4092,7 @@ const STORIES = [
     "subtitle": "What two angels ask Allah each morning",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_morning"
   },
   {
@@ -4101,7 +4101,7 @@ const STORIES = [
     "subtitle": "Abū Hurayrah serves the guests before taking a drink",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_laban"
   },
   {
@@ -4110,7 +4110,7 @@ const STORIES = [
     "subtitle": "Ibn Masʿūd remembers a trust and a question",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_flock"
   },
   {
@@ -4119,7 +4119,7 @@ const STORIES = [
     "subtitle": "Why Umm Sulaym went to check a delivery",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_peg"
   },
   {
@@ -4128,7 +4128,7 @@ const STORIES = [
     "subtitle": "Reading two passages from Jābir side by side",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_measures"
   },
   {
@@ -4137,7 +4137,7 @@ const STORIES = [
     "subtitle": "Two descriptions of food that lasted",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_bowl"
   },
   {
@@ -4146,7 +4146,7 @@ const STORIES = [
     "subtitle": "How the people who missed a serving were remembered",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_portion"
   },
   {
@@ -4155,7 +4155,7 @@ const STORIES = [
     "subtitle": "Abū Hurayrah’s travelling provisions",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_sack"
   },
   {
@@ -4164,7 +4164,7 @@ const STORIES = [
     "subtitle": "What a visitor saw from near the end of the line",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "miracles_more_key"
   },
   {
@@ -4173,7 +4173,7 @@ const STORIES = [
     "subtitle": "The morning al-Mughīrah had the camels",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_tent"
   },
   {
@@ -4182,7 +4182,7 @@ const STORIES = [
     "subtitle": "Why a familiar exchange appears under two headings",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_news"
   },
   {
@@ -4191,7 +4191,7 @@ const STORIES = [
     "subtitle": "Two proposals about the riders of Banū Tamīm",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_voices"
   },
   {
@@ -4200,7 +4200,7 @@ const STORIES = [
     "subtitle": "A request from ʿAbd al-Qays",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_lesson"
   },
   {
@@ -4209,7 +4209,7 @@ const STORIES = [
     "subtitle": "What Jābir recalled when the money arrived",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_promise"
   },
   {
@@ -4218,7 +4218,7 @@ const STORIES = [
     "subtitle": "A visitor from a family of rulers",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_seat"
   },
   {
@@ -4227,7 +4227,7 @@ const STORIES = [
     "subtitle": "A community describes a problem that returned every summer",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_well"
   },
   {
@@ -4236,7 +4236,7 @@ const STORIES = [
     "subtitle": "A visitor remembers walking in and walking out",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_doorway"
   },
   {
@@ -4245,7 +4245,7 @@ const STORIES = [
     "subtitle": "Bilāl’s part in two visits",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_visitors"
   },
   {
@@ -4254,7 +4254,7 @@ const STORIES = [
     "subtitle": "A meeting between Jabbār and Kaʿb",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_friend"
   },
   {
@@ -4263,7 +4263,7 @@ const STORIES = [
     "subtitle": "A son’s care and a sister’s help",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_family"
   },
   {
@@ -4272,7 +4272,7 @@ const STORIES = [
     "subtitle": "What Qays told Banū Sulaym",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_speech"
   },
   {
@@ -4281,7 +4281,7 @@ const STORIES = [
     "subtitle": "A moment during an address",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_greeting"
   },
   {
@@ -4290,7 +4290,7 @@ const STORIES = [
     "subtitle": "The next chapter for Banū al-Ḥārith ibn Kaʿb",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_teacher"
   },
   {
@@ -4299,7 +4299,7 @@ const STORIES = [
     "subtitle": "What al-Barāʾ saw when ʿAlī met Hamdān",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_letters"
   },
   {
@@ -4308,7 +4308,7 @@ const STORIES = [
     "subtitle": "A pack saddle, leather bags and rope reins",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_luggage"
   },
   {
@@ -4317,7 +4317,7 @@ const STORIES = [
     "subtitle": "How Sālim remembered stops along a journey",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_landmarks"
   },
   {
@@ -4326,7 +4326,7 @@ const STORIES = [
     "subtitle": "Two explanations from ʿUmar during ṭawāf",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_stone"
   },
   {
@@ -4335,7 +4335,7 @@ const STORIES = [
     "subtitle": "Ibn ʿAbbās explains a moment between Ṣafā and Marwah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_view"
   },
   {
@@ -4344,7 +4344,7 @@ const STORIES = [
     "subtitle": "Anas remembers a journey with the Prophet ﷺ",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_road"
   },
   {
@@ -4353,7 +4353,7 @@ const STORIES = [
     "subtitle": "Two recollections from Muzdalifah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_night"
   },
   {
@@ -4362,7 +4362,7 @@ const STORIES = [
     "subtitle": "A pause in the address on the Day of Sacrifice",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_listeners"
   },
   {
@@ -4371,7 +4371,7 @@ const STORIES = [
     "subtitle": "Two ways of helping the people who served pilgrims",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_water"
   },
   {
@@ -4380,7 +4380,7 @@ const STORIES = [
     "subtitle": "Different explanations for the stop after Minā",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "hearts_more_camp"
   },
   {
@@ -4389,7 +4389,7 @@ const STORIES = [
     "subtitle": "A name, a title and a gathering for prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_king"
   },
   {
@@ -4398,7 +4398,7 @@ const STORIES = [
     "subtitle": "The day the Prophet ﷺ wished to serve his guests himself",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_honour"
   },
   {
@@ -4407,7 +4407,7 @@ const STORIES = [
     "subtitle": "Umm ʿAbd Allāh remembers an unexpected exchange",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_goodbye"
   },
   {
@@ -4416,7 +4416,7 @@ const STORIES = [
     "subtitle": "An image from a poem attributed to al-Aʿshā",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_cargo"
   },
   {
@@ -4425,7 +4425,7 @@ const STORIES = [
     "subtitle": "Two descriptions of a choice on the Night Journey",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_cups"
   },
   {
@@ -4434,7 +4434,7 @@ const STORIES = [
     "subtitle": "Two moments remembered in the story of Khadījah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_sisters"
   },
   {
@@ -4443,7 +4443,7 @@ const STORIES = [
     "subtitle": "Two speakers at the camps of Minā",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_camps"
   },
   {
@@ -4452,7 +4452,7 @@ const STORIES = [
     "subtitle": "A conversation with Iyās ibn Muʿādh",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_visitor"
   },
   {
@@ -4461,7 +4461,7 @@ const STORIES = [
     "subtitle": "An introduction that Kaʿb ibn Mālik never forgot",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_poet"
   },
   {
@@ -4470,7 +4470,7 @@ const STORIES = [
     "subtitle": "Two ways of naming each participant at al-ʿAqabah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_namesakes"
   },
   {
@@ -4479,7 +4479,7 @@ const STORIES = [
     "subtitle": "How Hishām came to see himself in a passage",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_letter"
   },
   {
@@ -4488,7 +4488,7 @@ const STORIES = [
     "subtitle": "What Ṣuhayb was willing to leave behind",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_profit"
   },
   {
@@ -4497,7 +4497,7 @@ const STORIES = [
     "subtitle": "What Asmāʾ learnt from a travelling song",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_tents"
   },
   {
@@ -4506,7 +4506,7 @@ const STORIES = [
     "subtitle": "Saʿd’s story about a meeting on the road",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_guides"
   },
   {
@@ -4515,7 +4515,7 @@ const STORIES = [
     "subtitle": "Lodging, visiting and a late arrival in Qubāʾ",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_houses"
   },
   {
@@ -4524,7 +4524,7 @@ const STORIES = [
     "subtitle": "A greeting from the girls of Banū al-Najjār",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_girls"
   },
   {
@@ -4533,7 +4533,7 @@ const STORIES = [
     "subtitle": "ʿAbdullāh ibn Salām hears of the Prophet’s arrival",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_tree"
   },
   {
@@ -4542,7 +4542,7 @@ const STORIES = [
     "subtitle": "Listening to a chant at the building site",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_work"
   },
   {
@@ -4551,7 +4551,7 @@ const STORIES = [
     "subtitle": "A community asks for a new leader",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_asad"
   },
   {
@@ -4560,7 +4560,7 @@ const STORIES = [
     "subtitle": "A neighbour remembers Bilāl’s morning routine",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_roof"
   },
   {
@@ -4569,7 +4569,7 @@ const STORIES = [
     "subtitle": "How Ibn Kathīr reads two verses about the qiblah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_earlier"
   },
   {
@@ -4578,7 +4578,7 @@ const STORIES = [
     "subtitle": "A notice about the end of Ramadan in 2 AH",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_feast"
   },
   {
@@ -4587,7 +4587,7 @@ const STORIES = [
     "subtitle": "Jaʿfar notices a change in the king’s appearance",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_carpet"
   },
   {
@@ -4596,7 +4596,7 @@ const STORIES = [
     "subtitle": "How ʿAlī planned to pay for a celebration",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "sirah_more_reception"
   },
   {
@@ -4605,7 +4605,7 @@ const STORIES = [
     "subtitle": "A comparison Usmani borrows from Ibn Khaldūn",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_scale"
   },
   {
@@ -4614,7 +4614,7 @@ const STORIES = [
     "subtitle": "A computer, a library and a question about knowledge",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_record"
   },
   {
@@ -4623,7 +4623,7 @@ const STORIES = [
     "subtitle": "Two questions about the Miʿrāj",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_honour"
   },
   {
@@ -4632,7 +4632,7 @@ const STORIES = [
     "subtitle": "How an invitation can turn into a test of belonging",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_custom"
   },
   {
@@ -4641,7 +4641,7 @@ const STORIES = [
     "subtitle": "The traveller who thought he had planned enough",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_hotel"
   },
   {
@@ -4650,7 +4650,7 @@ const STORIES = [
     "subtitle": "A question a teacher put to himself after Fajr",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_prize"
   },
   {
@@ -4659,7 +4659,7 @@ const STORIES = [
     "subtitle": "Two donors and a question the display cannot answer",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_gifts"
   },
   {
@@ -4668,7 +4668,7 @@ const STORIES = [
     "subtitle": "What the person who speaks up can hope for",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_favour"
   },
   {
@@ -4677,7 +4677,7 @@ const STORIES = [
     "subtitle": "Why Usmani asks both people to be present",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_hearing"
   },
   {
@@ -4686,7 +4686,7 @@ const STORIES = [
     "subtitle": "Usmani’s air conditioner example",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_window"
   },
   {
@@ -4695,7 +4695,7 @@ const STORIES = [
     "subtitle": "A question about fair dealing in Ramadan",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_market"
   },
   {
@@ -4704,7 +4704,7 @@ const STORIES = [
     "subtitle": "Finding time for voluntary worship in Ramadan",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_morning"
   },
   {
@@ -4713,7 +4713,7 @@ const STORIES = [
     "subtitle": "The work behind an ordinary family meal",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_home"
   },
   {
@@ -4722,7 +4722,7 @@ const STORIES = [
     "subtitle": "Advice Usmani remembered from his father",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_circle"
   },
   {
@@ -4731,7 +4731,7 @@ const STORIES = [
     "subtitle": "Choosing between two good ways to do a job",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_ease"
   },
   {
@@ -4740,7 +4740,7 @@ const STORIES = [
     "subtitle": "When someone needs care at the usual time for recitation",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_bedside"
   },
   {
@@ -4749,7 +4749,7 @@ const STORIES = [
     "subtitle": "A teacher’s advice about noticing a blessing",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_water"
   },
   {
@@ -4758,7 +4758,7 @@ const STORIES = [
     "subtitle": "A small space and a large question about time",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_gesture"
   },
   {
@@ -4767,7 +4767,7 @@ const STORIES = [
     "subtitle": "What listeners notice when the talk is over",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_example"
   },
   {
@@ -4776,7 +4776,7 @@ const STORIES = [
     "subtitle": "A regular study circle and a change of room",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "discourses_more_meeting"
   },
   {
@@ -4785,7 +4785,7 @@ const STORIES = [
     "subtitle": "How much can we tell from a colour?",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_cloth"
   },
   {
@@ -4794,7 +4794,7 @@ const STORIES = [
     "subtitle": "A small detail changes the question",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_cushion"
   },
   {
@@ -4803,7 +4803,7 @@ const STORIES = [
     "subtitle": "A guest asks what there is to eat",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_bread"
   },
   {
@@ -4812,7 +4812,7 @@ const STORIES = [
     "subtitle": "Abū Mūsā noticed a movement at the table",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_guest"
   },
   {
@@ -4821,7 +4821,7 @@ const STORIES = [
     "subtitle": "Two exchanges that ʿĀʾishah remembered",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_breakfast"
   },
   {
@@ -4830,7 +4830,7 @@ const STORIES = [
     "subtitle": "What if someone remembers after the first bite?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_remember"
   },
   {
@@ -4839,7 +4839,7 @@ const STORIES = [
     "subtitle": "A choice at Maymūnah’s home",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_milk"
   },
   {
@@ -4848,7 +4848,7 @@ const STORIES = [
     "subtitle": "Two companions teach through ordinary actions",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_jug"
   },
   {
@@ -4857,7 +4857,7 @@ const STORIES = [
     "subtitle": "A question ʿAlī had once asked himself",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_ride"
   },
   {
@@ -4866,7 +4866,7 @@ const STORIES = [
     "subtitle": "How a joke ended with reassurance for Zāhir",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_market"
   },
   {
@@ -4875,7 +4875,7 @@ const STORIES = [
     "subtitle": "Two ways that verse entered a conversation",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_poet"
   },
   {
@@ -4884,7 +4884,7 @@ const STORIES = [
     "subtitle": "What Zayd noticed from close by",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_watch"
   },
   {
@@ -4893,7 +4893,7 @@ const STORIES = [
     "subtitle": "What two listeners remembered about recitation in prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_seated"
   },
   {
@@ -4902,7 +4902,7 @@ const STORIES = [
     "subtitle": "How a companion made room for someone else’s memory",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_dawn"
   },
   {
@@ -4911,7 +4911,7 @@ const STORIES = [
     "subtitle": "What the follow-up question uncovered",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_month"
   },
   {
@@ -4920,7 +4920,7 @@ const STORIES = [
     "subtitle": "What two listeners remembered of the recitation",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_voice"
   },
   {
@@ -4929,7 +4929,7 @@ const STORIES = [
     "subtitle": "Anas explains a greeting that visitors might misunderstand",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_welcome"
   },
   {
@@ -4938,7 +4938,7 @@ const STORIES = [
     "subtitle": "What Anas remembered about mistakes and unfinished tasks",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_service"
   },
   {
@@ -4947,7 +4947,7 @@ const STORIES = [
     "subtitle": "ʿĀʾishah notices a change in tone",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_door"
   },
   {
@@ -4956,7 +4956,7 @@ const STORIES = [
     "subtitle": "A visitor remembers a gift going both ways",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "shamail_more_tray"
   },
   {
@@ -4965,7 +4965,7 @@ const STORIES = [
     "subtitle": "Two prefaces tell the story of a shorter history",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_edition"
   },
   {
@@ -4974,7 +4974,7 @@ const STORIES = [
     "subtitle": "Prayers mark the pauses in two memories",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_sermon"
   },
   {
@@ -4983,7 +4983,7 @@ const STORIES = [
     "subtitle": "Following the water through two passages",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_pasture"
   },
   {
@@ -4992,7 +4992,7 @@ const STORIES = [
     "subtitle": "A writer stops describing maps and starts counting gifts",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_rivers"
   },
   {
@@ -5001,7 +5001,7 @@ const STORIES = [
     "subtitle": "A sermon about what people see in the sky",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_eclipse"
   },
   {
@@ -5010,7 +5010,7 @@ const STORIES = [
     "subtitle": "What Masrūq learned from someone who had asked before",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_horizon"
   },
   {
@@ -5019,7 +5019,7 @@ const STORIES = [
     "subtitle": "What happens on the way to learning",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_help"
   },
   {
@@ -5028,7 +5028,7 @@ const STORIES = [
     "subtitle": "A witness remembers a quarrel and a moment to pause",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_anger"
   },
   {
@@ -5037,7 +5037,7 @@ const STORIES = [
     "subtitle": "Small moments of remembrance around the house",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_home"
   },
   {
@@ -5046,7 +5046,7 @@ const STORIES = [
     "subtitle": "A conversation followed by several explanations",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_debate"
   },
   {
@@ -5055,7 +5055,7 @@ const STORIES = [
     "subtitle": "An old man speaking in Madinah and a search long ago",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_fruit"
   },
   {
@@ -5064,7 +5064,7 @@ const STORIES = [
     "subtitle": "The word that changes a calculation",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_word"
   },
   {
@@ -5073,7 +5073,7 @@ const STORIES = [
     "subtitle": "How Nūḥ answered a judgement about his followers",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_worth"
   },
   {
@@ -5082,7 +5082,7 @@ const STORIES = [
     "subtitle": "Why a poet appears in the chapter about Nūḥ",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_thanks"
   },
   {
@@ -5091,7 +5091,7 @@ const STORIES = [
     "subtitle": "Hūd asks why a building is there",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_heights"
   },
   {
@@ -5100,7 +5100,7 @@ const STORIES = [
     "subtitle": "Ṣāliḥ asks how secure a good harvest can make a town",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_orchard"
   },
   {
@@ -5109,7 +5109,7 @@ const STORIES = [
     "subtitle": "An object that mattered to builders and worshippers",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_stone"
   },
   {
@@ -5118,7 +5118,7 @@ const STORIES = [
     "subtitle": "Why ʿĀʾishah wondered about rebuilding the Kaʿbah",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_design"
   },
   {
@@ -5127,7 +5127,7 @@ const STORIES = [
     "subtitle": "One question about honour receives three answers",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_honour"
   },
   {
@@ -5136,7 +5136,7 @@ const STORIES = [
     "subtitle": "Shuʿayb brings an earlier community close to his listeners",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_near"
   },
   {
@@ -5145,7 +5145,7 @@ const STORIES = [
     "subtitle": "A story, a piece of clothing and a father’s doubts",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_shirt"
   },
   {
@@ -5154,7 +5154,7 @@ const STORIES = [
     "subtitle": "Yaʿqūb notices something before the news reaches him",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_scent"
   },
   {
@@ -5163,7 +5163,7 @@ const STORIES = [
     "subtitle": "A question one friend asked another",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_visitors"
   },
   {
@@ -5172,7 +5172,7 @@ const STORIES = [
     "subtitle": "The settings on either side of Yūnus’s prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "early_more_darkness"
   },
   {
@@ -5181,7 +5181,7 @@ const STORIES = [
     "subtitle": "A question travels from al-Ḥīrah to Ibn ʿAbbās",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_answer"
   },
   {
@@ -5190,7 +5190,7 @@ const STORIES = [
     "subtitle": "A place where everyone could see",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_meeting"
   },
   {
@@ -5199,7 +5199,7 @@ const STORIES = [
     "subtitle": "Two questions about what a person possesses",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_rich"
   },
   {
@@ -5208,7 +5208,7 @@ const STORIES = [
     "subtitle": "A speaker becomes a student",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_learn"
   },
   {
@@ -5217,7 +5217,7 @@ const STORIES = [
     "subtitle": "Following the evidence about al-Khiḍr",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_names"
   },
   {
@@ -5226,7 +5226,7 @@ const STORIES = [
     "subtitle": "What changed after Ṭālūt’s people crossed?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_prayer"
   },
   {
@@ -5235,7 +5235,7 @@ const STORIES = [
     "subtitle": "Two memories of the gift of recitation",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_voice"
   },
   {
@@ -5244,7 +5244,7 @@ const STORIES = [
     "subtitle": "What size is a bowl that looks like a pool?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_basin"
   },
   {
@@ -5253,7 +5253,7 @@ const STORIES = [
     "subtitle": "Grey hair, morning light and a dry branch",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_age"
   },
   {
@@ -5262,7 +5262,7 @@ const STORIES = [
     "subtitle": "Why an old name puzzled a group of listeners",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_name"
   },
   {
@@ -5271,7 +5271,7 @@ const STORIES = [
     "subtitle": "Three pictures of wanting more",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_waves"
   },
   {
@@ -5280,7 +5280,7 @@ const STORIES = [
     "subtitle": "A teacher has two decisions to make",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_teach"
   },
   {
@@ -5289,7 +5289,7 @@ const STORIES = [
     "subtitle": "The order of two promises",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_kind"
   },
   {
@@ -5298,7 +5298,7 @@ const STORIES = [
     "subtitle": "Tracing the sunlight across the cave",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_threshold"
   },
   {
@@ -5307,7 +5307,7 @@ const STORIES = [
     "subtitle": "A conversation between two companions",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_garden"
   },
   {
@@ -5316,7 +5316,7 @@ const STORIES = [
     "subtitle": "What the garden owners said to one another",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_orchard"
   },
   {
@@ -5325,7 +5325,7 @@ const STORIES = [
     "subtitle": "When a familiar verse sounds different",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_readers"
   },
   {
@@ -5334,7 +5334,7 @@ const STORIES = [
     "subtitle": "Finding a signal the community would recognise",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_call"
   },
   {
@@ -5343,7 +5343,7 @@ const STORIES = [
     "subtitle": "A question about Sabaʾ opens a discussion about rulers",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_titles"
   },
   {
@@ -5352,7 +5352,7 @@ const STORIES = [
     "subtitle": "Looking closely at what grew in Sabaʾ",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_trees"
   },
   {
@@ -5361,7 +5361,7 @@ const STORIES = [
     "subtitle": "A visitor sits down with Abrahah",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_camels"
   },
   {
@@ -5370,7 +5370,7 @@ const STORIES = [
     "subtitle": "A father’s decision and a later agreement",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_duties"
   },
   {
@@ -5379,7 +5379,7 @@ const STORIES = [
     "subtitle": "What happens to money when you give it away?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_poets"
   },
   {
@@ -5388,7 +5388,7 @@ const STORIES = [
     "subtitle": "How a poem changed a host’s menu",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "times_more_table"
   },
   {
@@ -5397,7 +5397,7 @@ const STORIES = [
     "subtitle": "What draws a person towards a wrong choice?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_turn"
   },
   {
@@ -5406,7 +5406,7 @@ const STORIES = [
     "subtitle": "How Nūḥ made room for different listeners",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_voice"
   },
   {
@@ -5415,7 +5415,7 @@ const STORIES = [
     "subtitle": "Hūd’s people had more than impressive buildings",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_gifts"
   },
   {
@@ -5424,7 +5424,7 @@ const STORIES = [
     "subtitle": "A delay in the story of Ṣāliḥ",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_time"
   },
   {
@@ -5433,7 +5433,7 @@ const STORIES = [
     "subtitle": "How a prayer reaches across generations",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_family"
   },
   {
@@ -5442,7 +5442,7 @@ const STORIES = [
     "subtitle": "Why a chapter about Lūṭ pauses at Ibrāhīm’s home",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_guests"
   },
   {
@@ -5451,7 +5451,7 @@ const STORIES = [
     "subtitle": "Shuʿayb’s advice after a sale",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_profit"
   },
   {
@@ -5460,7 +5460,7 @@ const STORIES = [
     "subtitle": "A traveller’s prayer and a student’s question",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_road"
   },
   {
@@ -5469,7 +5469,7 @@ const STORIES = [
     "subtitle": "Two things to check before handing over a task",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_hire"
   },
   {
@@ -5478,7 +5478,7 @@ const STORIES = [
     "subtitle": "How the account of Yūnus opens out",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_cry"
   },
   {
@@ -5487,7 +5487,7 @@ const STORIES = [
     "subtitle": "A name to remember when hurtful words are spoken",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_strength"
   },
   {
@@ -5496,7 +5496,7 @@ const STORIES = [
     "subtitle": "What to do when something enjoyable takes over",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_return"
   },
   {
@@ -5505,7 +5505,7 @@ const STORIES = [
     "subtitle": "What can a story offer someone who is waiting?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_comfort"
   },
   {
@@ -5514,7 +5514,7 @@ const STORIES = [
     "subtitle": "What a travelling companion needs to know",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_journey"
   },
   {
@@ -5523,7 +5523,7 @@ const STORIES = [
     "subtitle": "Why it can be hard to wait for an explanation",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_wait"
   },
   {
@@ -5532,7 +5532,7 @@ const STORIES = [
     "subtitle": "Looking beyond the unusual events",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_steadfast"
   },
   {
@@ -5541,7 +5541,7 @@ const STORIES = [
     "subtitle": "Why the lights in Yūsuf’s dream differ in size",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_light"
   },
   {
@@ -5550,7 +5550,7 @@ const STORIES = [
     "subtitle": "Two questions at the storehouses of Egypt",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_load"
   },
   {
@@ -5559,7 +5559,7 @@ const STORIES = [
     "subtitle": "What Yūsuf chose to remember at the reunion",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_thanks"
   },
   {
@@ -5568,7 +5568,7 @@ const STORIES = [
     "subtitle": "What changed outside the cave?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 6,
+    "questionCount": 10,
     "bankId": "saadi_more_refuge"
   },
   {
@@ -5577,7 +5577,7 @@ const STORIES = [
     "subtitle": "How al-Khwārizmī put thousands of places on a map",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_coordinates"
   },
   {
@@ -5586,7 +5586,7 @@ const STORIES = [
     "subtitle": "What a caravan carried and what neighbours shared",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_market"
   },
   {
@@ -5595,7 +5595,7 @@ const STORIES = [
     "subtitle": "Drawing an īwān from a translator’s description",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_hall"
   },
   {
@@ -5604,7 +5604,7 @@ const STORIES = [
     "subtitle": "A rug, a river and two towns a letter apart",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_hari"
   },
   {
@@ -5613,7 +5613,7 @@ const STORIES = [
     "subtitle": "How to choose between a district and a village",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_scholars"
   },
   {
@@ -5622,7 +5622,7 @@ const STORIES = [
     "subtitle": "How the name Bust leads to a hadith scholar",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_helmand"
   },
   {
@@ -5631,7 +5631,7 @@ const STORIES = [
     "subtitle": "Two journeys beginning in Damascus",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_oasis"
   },
   {
@@ -5640,7 +5640,7 @@ const STORIES = [
     "subtitle": "What a new lake can explain about an old name",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_move"
   },
   {
@@ -5649,7 +5649,7 @@ const STORIES = [
     "subtitle": "Following a branch of the Nile downhill",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_canal"
   },
   {
@@ -5658,7 +5658,7 @@ const STORIES = [
     "subtitle": "A founder’s name and a later building project",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_kairouan"
   },
   {
@@ -5667,7 +5667,7 @@ const STORIES = [
     "subtitle": "Why a muezzin might climb a tower on horseback",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_tower"
   },
   {
@@ -5676,7 +5676,7 @@ const STORIES = [
     "subtitle": "Reading a caption beside a traveller’s account",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_makran"
   },
   {
@@ -5685,7 +5685,7 @@ const STORIES = [
     "subtitle": "Drawing the edges of Baḥr Ifrīqiyyah",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_sea"
   },
   {
@@ -5694,7 +5694,7 @@ const STORIES = [
     "subtitle": "What remains of al-Idrīsī’s work in Sicily",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_silver"
   },
   {
@@ -5703,7 +5703,7 @@ const STORIES = [
     "subtitle": "Finding a city when only the rivers are labelled",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_rivers"
   },
   {
@@ -5712,7 +5712,7 @@ const STORIES = [
     "subtitle": "The year that belongs beside a population figure",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_ports"
   },
   {
@@ -5721,7 +5721,7 @@ const STORIES = [
     "subtitle": "How Budin, Buda and Pest fit on a map",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_banks"
   },
   {
@@ -5730,7 +5730,7 @@ const STORIES = [
     "subtitle": "Following one family through a page of dates",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_rulers"
   },
   {
@@ -5739,7 +5739,7 @@ const STORIES = [
     "subtitle": "Checking a biography against a calendar table",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_reader"
   },
   {
@@ -5748,7 +5748,7 @@ const STORIES = [
     "subtitle": "A traveller compares two descriptions of a road",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "atlas_more_units"
   },
   {
@@ -5757,7 +5757,7 @@ const STORIES = [
     "subtitle": "What the first two verses invite us to notice",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "duha_morning"
   },
   {
@@ -5766,7 +5766,7 @@ const STORIES = [
     "subtitle": "What verses 3 to 5 say to the Prophet ﷺ",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "duha_promise"
   },
   {
@@ -5775,7 +5775,7 @@ const STORIES = [
     "subtitle": "Shelter, guidance and provision in three short verses",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "duha_gifts"
   },
   {
@@ -5784,7 +5784,7 @@ const STORIES = [
     "subtitle": "What a class captain learns from verses 6 and 9",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "duha_shelter"
   },
   {
@@ -5793,7 +5793,7 @@ const STORIES = [
     "subtitle": "What to say when someone asks for help",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "duha_asking"
   },
   {
@@ -5802,7 +5802,7 @@ const STORIES = [
     "subtitle": "How to talk about a gift without boasting",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "duha_thanks"
   },
   {
@@ -5811,7 +5811,7 @@ const STORIES = [
     "subtitle": "A timeline, a question and the meaning of Al-Awwal",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_first"
   },
   {
@@ -5820,7 +5820,7 @@ const STORIES = [
     "subtitle": "Al-Bāṭin and the truth about a broken bowl",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_hidden"
   },
   {
@@ -5829,7 +5829,7 @@ const STORIES = [
     "subtitle": "At-Tawwāb and the chance to change what happens next",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_return"
   },
   {
@@ -5838,7 +5838,7 @@ const STORIES = [
     "subtitle": "Al-Wārith and a conversation that continues over lunch",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_inherit"
   },
   {
@@ -5847,7 +5847,7 @@ const STORIES = [
     "subtitle": "Al-Jāmiʿ and a family remembering someone they love",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_gather"
   },
   {
@@ -5856,7 +5856,7 @@ const STORIES = [
     "subtitle": "Al-Ḥakīm and the day someone else was chosen",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_wise"
   },
   {
@@ -5865,7 +5865,7 @@ const STORIES = [
     "subtitle": "Al-Khāliq and a visit to the museum",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_create"
   },
   {
@@ -5874,7 +5874,7 @@ const STORIES = [
     "subtitle": "A grandmother explains the Day of Judgement",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_account"
   },
   {
@@ -5883,7 +5883,7 @@ const STORIES = [
     "subtitle": "A question about majesty and honour",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_honour"
   },
   {
@@ -5892,7 +5892,7 @@ const STORIES = [
     "subtitle": "Ar-Raḥmān and the care a child notices",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_mercy"
   },
   {
@@ -5901,7 +5901,7 @@ const STORIES = [
     "subtitle": "Al-ʿAzīz and the courage to ask for help",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_might"
   },
   {
@@ -5910,7 +5910,7 @@ const STORIES = [
     "subtitle": "As-Samīʿ and a prayer in the park",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_hear"
   },
   {
@@ -5919,7 +5919,7 @@ const STORIES = [
     "subtitle": "Ash-Shakūr and the gifts we forget to count",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_thanks"
   },
   {
@@ -5928,7 +5928,7 @@ const STORIES = [
     "subtitle": "Aṣ-Ṣamad and the people we turn to",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_need"
   },
   {
@@ -5937,7 +5937,7 @@ const STORIES = [
     "subtitle": "A prayer for benefit and a family game",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "names_rain"
   },
   {
@@ -5946,7 +5946,7 @@ const STORIES = [
     "subtitle": "A greeting on each side of the table",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_welcome"
   },
   {
@@ -5955,7 +5955,7 @@ const STORIES = [
     "subtitle": "How a second answer can sound",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_map"
   },
   {
@@ -5964,7 +5964,7 @@ const STORIES = [
     "subtitle": "What a clean towel revealed",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_clay"
   },
   {
@@ -5973,7 +5973,7 @@ const STORIES = [
     "subtitle": "A clean shirt for tomorrow",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_sleeve"
   },
   {
@@ -5982,7 +5982,7 @@ const STORIES = [
     "subtitle": "Choosing what to wear to the mosque",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_patch"
   },
   {
@@ -5991,7 +5991,7 @@ const STORIES = [
     "subtitle": "A pause in the middle of a project",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_bell"
   },
   {
@@ -6000,7 +6000,7 @@ const STORIES = [
     "subtitle": "Finding blessings behind a slice of bread",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_bread"
   },
   {
@@ -6009,7 +6009,7 @@ const STORIES = [
     "subtitle": "Finding an agreement both children can accept",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_kite"
   },
   {
@@ -6018,7 +6018,7 @@ const STORIES = [
     "subtitle": "Making room for a friend’s idea",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_bridge"
   },
   {
@@ -6027,7 +6027,7 @@ const STORIES = [
     "subtitle": "When a friend is out of the room",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_pocket"
   },
   {
@@ -6036,7 +6036,7 @@ const STORIES = [
     "subtitle": "A small first serving at the picnic",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_melon"
   },
   {
@@ -6045,7 +6045,7 @@ const STORIES = [
     "subtitle": "Who is the joke about?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "lessons_show"
   },
   {
@@ -6054,7 +6054,7 @@ const STORIES = [
     "subtitle": "A prayer for help, anger, envy, resentment and modesty",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_tower"
   },
   {
@@ -6063,7 +6063,7 @@ const STORIES = [
     "subtitle": "Character, intention, prayer, kindness and honest description",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_stall"
   },
   {
@@ -6072,7 +6072,7 @@ const STORIES = [
     "subtitle": "Love, speaking up, injustice, awareness of Allah and manners",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_list"
   },
   {
@@ -6081,7 +6081,7 @@ const STORIES = [
     "subtitle": "Eating, gentleness, small gifts, example and comfort in prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_dates"
   },
   {
@@ -6090,7 +6090,7 @@ const STORIES = [
     "subtitle": "Welcome, kinship, blessings, the Sunnah and zakāh",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_call"
   },
   {
@@ -6099,7 +6099,7 @@ const STORIES = [
     "subtitle": "Patience, giving, pride, character and thanks",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_vase"
   },
   {
@@ -6108,7 +6108,7 @@ const STORIES = [
     "subtitle": "Doubt, insults, mothers, worship and generosity",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_pens"
   },
   {
@@ -6117,7 +6117,7 @@ const STORIES = [
     "subtitle": "Mercy, teaching, study, directing others to good and peace",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_circle"
   },
   {
@@ -6126,7 +6126,7 @@ const STORIES = [
     "subtitle": "Encouragement, humility, justice, fairness and privacy",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_garden"
   },
   {
@@ -6135,7 +6135,7 @@ const STORIES = [
     "subtitle": "Help, prayer, sneezing, religious claims and hospitality",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_visit"
   },
   {
@@ -6144,7 +6144,7 @@ const STORIES = [
     "subtitle": "Public benefit, ʿAṣr, speech, understanding and respect",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_path"
   },
   {
@@ -6153,7 +6153,7 @@ const STORIES = [
     "subtitle": "Praise, trust, dignity, timely prayer and sincerity",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "golden_clock"
   },
   {
@@ -6162,7 +6162,7 @@ const STORIES = [
     "subtitle": "Is anything too small to ask for?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_lace"
   },
   {
@@ -6171,7 +6171,7 @@ const STORIES = [
     "subtitle": "Finding a quiet place to ask for guidance",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_tent"
   },
   {
@@ -6180,7 +6180,7 @@ const STORIES = [
     "subtitle": "Recognising the meaning behind familiar words",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_beads"
   },
   {
@@ -6189,7 +6189,7 @@ const STORIES = [
     "subtitle": "Remembering what comes before and after",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_doors"
   },
   {
@@ -6198,7 +6198,7 @@ const STORIES = [
     "subtitle": "One verse and four surahs at bedtime",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_night"
   },
   {
@@ -6207,7 +6207,7 @@ const STORIES = [
     "subtitle": "From the first fold of the blanket to the morning light",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_pillow"
   },
   {
@@ -6216,7 +6216,7 @@ const STORIES = [
     "subtitle": "A gift and a mistake can both be named",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_page"
   },
   {
@@ -6225,7 +6225,7 @@ const STORIES = [
     "subtitle": "How wide can a prayer for well-being reach?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_window"
   },
   {
@@ -6234,7 +6234,7 @@ const STORIES = [
     "subtitle": "Listening carefully from the first words to the mosque door",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_call"
   },
   {
@@ -6243,7 +6243,7 @@ const STORIES = [
     "subtitle": "What is a coat for?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_coat"
   },
   {
@@ -6252,7 +6252,7 @@ const STORIES = [
     "subtitle": "Three moments on one trip",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_bus"
   },
   {
@@ -6261,7 +6261,7 @@ const STORIES = [
     "subtitle": "What changed between the first and last drawings?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_cloud"
   },
   {
@@ -6270,7 +6270,7 @@ const STORIES = [
     "subtitle": "Words to share when someone is ill",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_note"
   },
   {
@@ -6279,7 +6279,7 @@ const STORIES = [
     "subtitle": "What we see today and what we plan for tomorrow",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_garden"
   },
   {
@@ -6288,7 +6288,7 @@ const STORIES = [
     "subtitle": "A sad moment, a happy moment and a lasting reminder",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "adhkaar_frame"
   },
   {
@@ -6297,7 +6297,7 @@ const STORIES = [
     "subtitle": "How can you thank someone when you have nothing to give back?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "duas_kite"
   },
   {
@@ -6306,7 +6306,7 @@ const STORIES = [
     "subtitle": "What can you ask for when a question puzzles you?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "duas_shadow"
   },
   {
@@ -6315,7 +6315,7 @@ const STORIES = [
     "subtitle": "What does a tiny shirt bring back to mind?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "duas_button"
   },
   {
@@ -6324,7 +6324,7 @@ const STORIES = [
     "subtitle": "What can a mirror tell you about your character?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 5,
+    "questionCount": 10,
     "bankId": "duas_mirror"
   },
   {
@@ -6333,7 +6333,7 @@ const STORIES = [
     "subtitle": "What belongs beside a toothbrush?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_dawn"
   },
   {
@@ -6342,7 +6342,7 @@ const STORIES = [
     "subtitle": "How many ways can you say thank you?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_shade"
   },
   {
@@ -6351,7 +6351,7 @@ const STORIES = [
     "subtitle": "Can one tool do every job?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_hands"
   },
   {
@@ -6360,7 +6360,7 @@ const STORIES = [
     "subtitle": "Where should a pencil go?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_path"
   },
   {
@@ -6369,7 +6369,7 @@ const STORIES = [
     "subtitle": "Who will use the room next?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_tap"
   },
   {
@@ -6378,7 +6378,7 @@ const STORIES = [
     "subtitle": "What does a coat do besides keeping you warm?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_coat"
   },
   {
@@ -6387,7 +6387,7 @@ const STORIES = [
     "subtitle": "Is a knock the same as permission?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_knock"
   },
   {
@@ -6396,7 +6396,7 @@ const STORIES = [
     "subtitle": "Can the shortest route be the wrong one?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_row"
   },
   {
@@ -6405,7 +6405,7 @@ const STORIES = [
     "subtitle": "Why does one building have a gold star?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_map"
   },
   {
@@ -6414,7 +6414,7 @@ const STORIES = [
     "subtitle": "What can a bead help you remember?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_thread"
   },
   {
@@ -6423,7 +6423,7 @@ const STORIES = [
     "subtitle": "What makes a hollow tree a home?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_bee"
   },
   {
@@ -6432,7 +6432,7 @@ const STORIES = [
     "subtitle": "What can you do before asking for a snack?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_hall"
   },
   {
@@ -6441,7 +6441,7 @@ const STORIES = [
     "subtitle": "Can a greeting change a game?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_circle"
   },
   {
@@ -6450,7 +6450,7 @@ const STORIES = [
     "subtitle": "Who would enjoy a little company?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_chair"
   },
   {
@@ -6459,7 +6459,7 @@ const STORIES = [
     "subtitle": "How can you offer a place without taking over?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_seat"
   },
   {
@@ -6468,7 +6468,7 @@ const STORIES = [
     "subtitle": "Why did a quiet camel still need help?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_camel"
   },
   {
@@ -6477,7 +6477,7 @@ const STORIES = [
     "subtitle": "What belongs in a real apology?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_letter"
   },
   {
@@ -6486,7 +6486,7 @@ const STORIES = [
     "subtitle": "Can you dislike a dish and still respect the cook?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_stew"
   },
   {
@@ -6495,7 +6495,7 @@ const STORIES = [
     "subtitle": "How far back can you trace a drink?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_milk"
   },
   {
@@ -6504,7 +6504,7 @@ const STORIES = [
     "subtitle": "Why does a lamp appear in a lesson on sharing?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_lamp"
   },
   {
@@ -6513,7 +6513,7 @@ const STORIES = [
     "subtitle": "Who speaks twice in a three-part exchange?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_sneeze"
   },
   {
@@ -6522,7 +6522,7 @@ const STORIES = [
     "subtitle": "What does listening look like on a crowded bench?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_bench"
   },
   {
@@ -6531,7 +6531,7 @@ const STORIES = [
     "subtitle": "What if a mistake puts your team ahead?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_chalk"
   },
   {
@@ -6540,7 +6540,7 @@ const STORIES = [
     "subtitle": "Can a good friend say no?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_team"
   },
   {
@@ -6549,7 +6549,7 @@ const STORIES = [
     "subtitle": "Does every thought belong on a microphone?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_voice"
   },
   {
@@ -6558,7 +6558,7 @@ const STORIES = [
     "subtitle": "What should you do when a page is unfinished?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_page"
   },
   {
@@ -6567,7 +6567,7 @@ const STORIES = [
     "subtitle": "How far does kindness travel?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_gate"
   },
   {
@@ -6576,7 +6576,7 @@ const STORIES = [
     "subtitle": "When does helping become taking over?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_wheel"
   },
   {
@@ -6585,7 +6585,7 @@ const STORIES = [
     "subtitle": "What happens when everyone thinks someone else will do it?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_well"
   },
   {
@@ -6594,7 +6594,7 @@ const STORIES = [
     "subtitle": "What would you like to remember tomorrow?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "akhlaq_night"
   },
   {
@@ -6603,7 +6603,7 @@ const STORIES = [
     "subtitle": "What does a visitor notice first?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_badge"
   },
   {
@@ -6612,7 +6612,7 @@ const STORIES = [
     "subtitle": "Can a spotless vase hide cloudy water?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_vase"
   },
   {
@@ -6621,7 +6621,7 @@ const STORIES = [
     "subtitle": "How can you be present for two people at once?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_knitting"
   },
   {
@@ -6630,7 +6630,7 @@ const STORIES = [
     "subtitle": "What could a host miss after offering a drink?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_visit"
   },
   {
@@ -6639,7 +6639,7 @@ const STORIES = [
     "subtitle": "What can a friendship cost when the group is watching?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_drum"
   },
   {
@@ -6648,7 +6648,7 @@ const STORIES = [
     "subtitle": "How can someone start again after letting a group down?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_bridge"
   },
   {
@@ -6657,7 +6657,7 @@ const STORIES = [
     "subtitle": "What belongs to an artist after the picture is returned?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_print"
   },
   {
@@ -6666,7 +6666,7 @@ const STORIES = [
     "subtitle": "How could telling the truth help both sides of a dispute?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_list"
   },
   {
@@ -6675,7 +6675,7 @@ const STORIES = [
     "subtitle": "How does a missing banner turn into a rumour?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_chat"
   },
   {
@@ -6684,7 +6684,7 @@ const STORIES = [
     "subtitle": "Can a true sentence give a false impression?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_clock"
   },
   {
@@ -6693,7 +6693,7 @@ const STORIES = [
     "subtitle": "If a friend shares something with you, who else can hear it?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_tune"
   },
   {
@@ -6702,7 +6702,7 @@ const STORIES = [
     "subtitle": "When can a generous act become hurtful?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_ticket"
   },
   {
@@ -6711,7 +6711,7 @@ const STORIES = [
     "subtitle": "What can a good learner say when the answer runs out?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_ink"
   },
   {
@@ -6720,7 +6720,7 @@ const STORIES = [
     "subtitle": "Is being busy always the same as doing the job?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_pot"
   },
   {
@@ -6729,7 +6729,7 @@ const STORIES = [
     "subtitle": "What happens when “just once” becomes the usual excuse?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_stamp"
   },
   {
@@ -6738,7 +6738,7 @@ const STORIES = [
     "subtitle": "Can a child ask Allah for help in words they understand?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_voice"
   },
   {
@@ -6747,7 +6747,7 @@ const STORIES = [
     "subtitle": "What else needs to happen after asking forgiveness?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_box"
   },
   {
@@ -6756,7 +6756,7 @@ const STORIES = [
     "subtitle": "Why might good news also be a test?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_gift"
   },
   {
@@ -6765,7 +6765,7 @@ const STORIES = [
     "subtitle": "What can you learn about a leader after the votes are counted?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "akhlaq4_captain"
   },
   {
@@ -6774,7 +6774,7 @@ const STORIES = [
     "subtitle": "Where did the picture come from?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_kite"
   },
   {
@@ -6783,7 +6783,7 @@ const STORIES = [
     "subtitle": "How many feet made that trail?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_tracks"
   },
   {
@@ -6792,7 +6792,7 @@ const STORIES = [
     "subtitle": "Can a curtain hide a quiet request?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_quiet"
   },
   {
@@ -6801,7 +6801,7 @@ const STORIES = [
     "subtitle": "Can I ask my uncle for help?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_ladder"
   },
   {
@@ -6810,7 +6810,7 @@ const STORIES = [
     "subtitle": "Does an empty case tell the whole story?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_case"
   },
   {
@@ -6819,7 +6819,7 @@ const STORIES = [
     "subtitle": "Why ask if you already know?",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_visitor"
   },
   {
@@ -6828,7 +6828,7 @@ const STORIES = [
     "subtitle": "Who goes beside each title?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_spines"
   },
   {
@@ -6837,7 +6837,7 @@ const STORIES = [
     "subtitle": "Can a tiny mark matter?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_grain"
   },
   {
@@ -6846,7 +6846,7 @@ const STORIES = [
     "subtitle": "Who am I trying to please?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_mirror"
   },
   {
@@ -6855,7 +6855,7 @@ const STORIES = [
     "subtitle": "Can two sources teach a similar lesson?",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_ribbon"
   },
   {
@@ -6864,7 +6864,7 @@ const STORIES = [
     "subtitle": "Where should the water reach?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_sleeve"
   },
   {
@@ -6873,7 +6873,7 @@ const STORIES = [
     "subtitle": "What if we forgot the prayer mats?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_camp"
   },
   {
@@ -6882,7 +6882,7 @@ const STORIES = [
     "subtitle": "Which words start the prayer?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_opening"
   },
   {
@@ -6891,7 +6891,7 @@ const STORIES = [
     "subtitle": "What belongs between two dots?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_pause"
   },
   {
@@ -6900,7 +6900,7 @@ const STORIES = [
     "subtitle": "Does the second bow mean we have finished?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_ending"
   },
   {
@@ -6909,7 +6909,7 @@ const STORIES = [
     "subtitle": "Who is speaking in the prayer?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_pair"
   },
   {
@@ -6918,7 +6918,7 @@ const STORIES = [
     "subtitle": "What helped after a frightening moment?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_blanket"
   },
   {
@@ -6927,7 +6927,7 @@ const STORIES = [
     "subtitle": "Why does the route turn west?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_ship"
   },
   {
@@ -6936,7 +6936,7 @@ const STORIES = [
     "subtitle": "Can someone have two labels?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_branches"
   },
   {
@@ -6945,7 +6945,7 @@ const STORIES = [
     "subtitle": "Did the printer repeat a name?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_names"
   },
   {
@@ -6954,7 +6954,7 @@ const STORIES = [
     "subtitle": "Who should I watch when the prayer begins?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_hall"
   },
   {
@@ -6963,7 +6963,7 @@ const STORIES = [
     "subtitle": "Where can the shopping bags go?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_path"
   },
   {
@@ -6972,7 +6972,7 @@ const STORIES = [
     "subtitle": "Does it matter if the story is true?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_whisper"
   },
   {
@@ -6981,7 +6981,7 @@ const STORIES = [
     "subtitle": "Where should I pause for a breath?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_soup"
   },
   {
@@ -6990,7 +6990,7 @@ const STORIES = [
     "subtitle": "Why are there two circles on the calendar?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_moon"
   },
   {
@@ -6999,7 +6999,7 @@ const STORIES = [
     "subtitle": "Can words weigh anything?",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_scales"
   },
   {
@@ -7008,7 +7008,7 @@ const STORIES = [
     "subtitle": "What could a mountain have in common with wool?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_wool"
   },
   {
@@ -7017,7 +7017,7 @@ const STORIES = [
     "subtitle": "Can a little help feed a whole queue?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_ladle"
   },
   {
@@ -7026,7 +7026,7 @@ const STORIES = [
     "subtitle": "Can the sea alone solve the puzzle?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_clues"
   },
   {
@@ -7035,7 +7035,7 @@ const STORIES = [
     "subtitle": "Which word belongs above the entrance?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "junior_door"
   },
   {
@@ -7044,7 +7044,7 @@ const STORIES = [
     "subtitle": "Must a prayer start with a list of things we need?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_lantern"
   },
   {
@@ -7053,7 +7053,7 @@ const STORIES = [
     "subtitle": "What can we really tell from a seat away?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_lunch"
   },
   {
@@ -7062,7 +7062,7 @@ const STORIES = [
     "subtitle": "Should we run if the prayer has started?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_steps"
   },
   {
@@ -7071,7 +7071,7 @@ const STORIES = [
     "subtitle": "What can a pencil help us do tomorrow?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_pen"
   },
   {
@@ -7080,7 +7080,7 @@ const STORIES = [
     "subtitle": "Would you ask a question in a crowded room?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_voices"
   },
   {
@@ -7089,7 +7089,7 @@ const STORIES = [
     "subtitle": "Which reminder belongs near the window?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_dawn"
   },
   {
@@ -7098,7 +7098,7 @@ const STORIES = [
     "subtitle": "Why are there more name slips than spaces?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_album"
   },
   {
@@ -7107,7 +7107,7 @@ const STORIES = [
     "subtitle": "Why do we hear two calls for one prayer?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_signal"
   },
   {
@@ -7116,7 +7116,7 @@ const STORIES = [
     "subtitle": "Can a picture remind us how to behave?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_fig"
   },
   {
@@ -7125,7 +7125,7 @@ const STORIES = [
     "subtitle": "Can I say this in tomorrow’s talk?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_notes"
   },
   {
@@ -7134,7 +7134,7 @@ const STORIES = [
     "subtitle": "Does trusting Allah mean leaving the banners in the rain?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_rope"
   },
   {
@@ -7143,7 +7143,7 @@ const STORIES = [
     "subtitle": "How could several groups share one honour?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_cloth"
   },
   {
@@ -7152,7 +7152,7 @@ const STORIES = [
     "subtitle": "Who hears a call when the field looks empty?",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_field"
   },
   {
@@ -7161,7 +7161,7 @@ const STORIES = [
     "subtitle": "Is there room for ease while something is still hard?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_knot"
   },
   {
@@ -7170,7 +7170,7 @@ const STORIES = [
     "subtitle": "Can the same gift help again tomorrow?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_bucket"
   },
   {
@@ -7179,7 +7179,7 @@ const STORIES = [
     "subtitle": "Do I have to make a bargain before I give?",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_promise"
   },
   {
@@ -7188,7 +7188,7 @@ const STORIES = [
     "subtitle": "Which happened more than once at Ḥirāʾ?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_satchel"
   },
   {
@@ -7197,7 +7197,7 @@ const STORIES = [
     "subtitle": "Which two families are connected by a prayer?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_shelter"
   },
   {
@@ -7206,7 +7206,7 @@ const STORIES = [
     "subtitle": "What if someone walks more slowly than I do?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_walk"
   },
   {
@@ -7215,7 +7215,7 @@ const STORIES = [
     "subtitle": "What can a child do when a visitor is brushed aside?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_counter"
   },
   {
@@ -7224,7 +7224,7 @@ const STORIES = [
     "subtitle": "What can a paper ticket actually do?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_ticket"
   },
   {
@@ -7233,7 +7233,7 @@ const STORIES = [
     "subtitle": "Who listened after the first revelation?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_cousin"
   },
   {
@@ -7242,7 +7242,7 @@ const STORIES = [
     "subtitle": "Where has the seventeenth tile gone?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_tiles"
   },
   {
@@ -7251,7 +7251,7 @@ const STORIES = [
     "subtitle": "Why did a man hurry across town?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_runner"
   },
   {
@@ -7260,7 +7260,7 @@ const STORIES = [
     "subtitle": "What should I do with a prize that belongs to someone else?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "tarbiyah3_prize"
   },
   {
@@ -7269,7 +7269,7 @@ const STORIES = [
     "subtitle": "Would you still help if nobody knew?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_brush"
   },
   {
@@ -7278,7 +7278,7 @@ const STORIES = [
     "subtitle": "How much of the garden was open to them?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_garden"
   },
   {
@@ -7287,7 +7287,7 @@ const STORIES = [
     "subtitle": "What could a bird teach a person?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_crow"
   },
   {
@@ -7296,7 +7296,7 @@ const STORIES = [
     "subtitle": "Why does a mountain appear twice?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_peak"
   },
   {
@@ -7305,7 +7305,7 @@ const STORIES = [
     "subtitle": "Who filled the picnic basket?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_table"
   },
   {
@@ -7314,7 +7314,7 @@ const STORIES = [
     "subtitle": "Would you take the extra turn?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_ticket"
   },
   {
@@ -7323,7 +7323,7 @@ const STORIES = [
     "subtitle": "Why are there camels on the next page?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_seasons"
   },
   {
@@ -7332,7 +7332,7 @@ const STORIES = [
     "subtitle": "Do we need another page in the album?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_names"
   },
   {
@@ -7341,7 +7341,7 @@ const STORIES = [
     "subtitle": "Why did Grandfather make room on the mat?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_mat"
   },
   {
@@ -7350,7 +7350,7 @@ const STORIES = [
     "subtitle": "Can a buyer help make a sale honest?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_stall"
   },
   {
@@ -7359,7 +7359,7 @@ const STORIES = [
     "subtitle": "What mattered more than a profitable trip?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_partners"
   },
   {
@@ -7368,7 +7368,7 @@ const STORIES = [
     "subtitle": "Why was this prostration taking so long?",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_wait"
   },
   {
@@ -7377,7 +7377,7 @@ const STORIES = [
     "subtitle": "Where did all that water go?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_tap"
   },
   {
@@ -7386,7 +7386,7 @@ const STORIES = [
     "subtitle": "Why did a zigzag keep coming to mind?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_pattern"
   },
   {
@@ -7395,7 +7395,7 @@ const STORIES = [
     "subtitle": "What changed when the learner asked for help?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_coach"
   },
   {
@@ -7404,7 +7404,7 @@ const STORIES = [
     "subtitle": "What if you remember a moment too late?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_sip"
   },
   {
@@ -7413,7 +7413,7 @@ const STORIES = [
     "subtitle": "How can two arrows point different ways and both be right?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_arrows"
   },
   {
@@ -7422,7 +7422,7 @@ const STORIES = [
     "subtitle": "Why is one town getting two stickers?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_home"
   },
   {
@@ -7431,7 +7431,7 @@ const STORIES = [
     "subtitle": "Why does one map need only two pins?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_route"
   },
   {
@@ -7440,7 +7440,7 @@ const STORIES = [
     "subtitle": "What did the hero do before leaving home?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_hero"
   },
   {
@@ -7449,7 +7449,7 @@ const STORIES = [
     "subtitle": "Why leave a tiny detail off the notice?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_pouch"
   },
   {
@@ -7458,7 +7458,7 @@ const STORIES = [
     "subtitle": "Whose turn is it to write?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_post"
   },
   {
@@ -7467,7 +7467,7 @@ const STORIES = [
     "subtitle": "Can a friend give permission for the whole group?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_group"
   },
   {
@@ -7476,7 +7476,7 @@ const STORIES = [
     "subtitle": "What can you learn on the way to a ride?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_turn"
   },
   {
@@ -7485,7 +7485,7 @@ const STORIES = [
     "subtitle": "Where did the floor go?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "ilove2_room"
   },
   {
@@ -7494,7 +7494,7 @@ const STORIES = [
     "subtitle": "Who needs the water?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_need"
   },
   {
@@ -7503,7 +7503,7 @@ const STORIES = [
     "subtitle": "Can the same rain feed different fruits?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_orchard"
   },
   {
@@ -7512,7 +7512,7 @@ const STORIES = [
     "subtitle": "Does another peg mean another pillar?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_tent"
   },
   {
@@ -7521,7 +7521,7 @@ const STORIES = [
     "subtitle": "Can a quiet person still miss the words?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_volume"
   },
   {
@@ -7530,7 +7530,7 @@ const STORIES = [
     "subtitle": "Which word belongs on the weather chart?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_voices"
   },
   {
@@ -7539,7 +7539,7 @@ const STORIES = [
     "subtitle": "Why climb down again?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_shade"
   },
   {
@@ -7548,7 +7548,7 @@ const STORIES = [
     "subtitle": "Can a tidy desk hide a problem?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_three"
   },
   {
@@ -7557,7 +7557,7 @@ const STORIES = [
     "subtitle": "What belongs between these two pictures?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_soap"
   },
   {
@@ -7566,7 +7566,7 @@ const STORIES = [
     "subtitle": "Which side of a drawing is the right hand?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_cloth"
   },
   {
@@ -7575,7 +7575,7 @@ const STORIES = [
     "subtitle": "Why keep both bookmarks?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_start"
   },
   {
@@ -7584,7 +7584,7 @@ const STORIES = [
     "subtitle": "Which label belongs above both lines?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_words"
   },
   {
@@ -7593,7 +7593,7 @@ const STORIES = [
     "subtitle": "How can a whole lesson fit on a little card?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_fold"
   },
   {
@@ -7602,7 +7602,7 @@ const STORIES = [
     "subtitle": "How can Yusuf say no to another bowl?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_sour"
   },
   {
@@ -7611,7 +7611,7 @@ const STORIES = [
     "subtitle": "Which half of the page needs a sunrise?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_quilt"
   },
   {
@@ -7620,7 +7620,7 @@ const STORIES = [
     "subtitle": "Should the greeting stop at the first friend?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_bench"
   },
   {
@@ -7629,7 +7629,7 @@ const STORIES = [
     "subtitle": "Can a mirror help with a sneeze?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_echo"
   },
   {
@@ -7638,7 +7638,7 @@ const STORIES = [
     "subtitle": "Why is a river on the toilet etiquette page?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_outside"
   },
   {
@@ -7647,7 +7647,7 @@ const STORIES = [
     "subtitle": "What will happen to the next pair of socks?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_puddle"
   },
   {
@@ -7656,7 +7656,7 @@ const STORIES = [
     "subtitle": "Can you return a kindness without buying anything?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_zip"
   },
   {
@@ -7665,7 +7665,7 @@ const STORIES = [
     "subtitle": "Where does the last month lead?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_wheel"
   },
   {
@@ -7674,7 +7674,7 @@ const STORIES = [
     "subtitle": "What can Maryam promise about the weather?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_tomorrow"
   },
   {
@@ -7683,7 +7683,7 @@ const STORIES = [
     "subtitle": "What can a window show about the beginning?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_sky"
   },
   {
@@ -7692,7 +7692,7 @@ const STORIES = [
     "subtitle": "What can you say when you do not know a word?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_names"
   },
   {
@@ -7701,7 +7701,7 @@ const STORIES = [
     "subtitle": "Why does one line on the family tree go up twice?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_family"
   },
   {
@@ -7710,7 +7710,7 @@ const STORIES = [
     "subtitle": "Which journey needs a bundle of goods?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_road"
   },
   {
@@ -7719,7 +7719,7 @@ const STORIES = [
     "subtitle": "How can a memory help someone who is afraid?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_comfort"
   },
   {
@@ -7728,7 +7728,7 @@ const STORIES = [
     "subtitle": "Why does a question appear in two places?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_brave"
   },
   {
@@ -7737,7 +7737,7 @@ const STORIES = [
     "subtitle": "When can a story change slots?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith1_ask"
   },
   {
@@ -7746,7 +7746,7 @@ const STORIES = [
     "subtitle": "Can a sealed letter hide a feeling?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_envelope"
   },
   {
@@ -7755,7 +7755,7 @@ const STORIES = [
     "subtitle": "Who saw the last piece go up?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_line"
   },
   {
@@ -7764,7 +7764,7 @@ const STORIES = [
     "subtitle": "Why do two lists of beliefs look different?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_seeds"
   },
   {
@@ -7773,7 +7773,7 @@ const STORIES = [
     "subtitle": "Is a quarter of an hour enough to learn something?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_minutes"
   },
   {
@@ -7782,7 +7782,7 @@ const STORIES = [
     "subtitle": "What can a child do when a basket is too heavy?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_basket"
   },
   {
@@ -7791,7 +7791,7 @@ const STORIES = [
     "subtitle": "Should the school map stop at the fence?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_boundary"
   },
   {
@@ -7800,7 +7800,7 @@ const STORIES = [
     "subtitle": "Can water reach the top and still miss a patch?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_drop"
   },
   {
@@ -7809,7 +7809,7 @@ const STORIES = [
     "subtitle": "If the clock is right, why do we need a caller?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_tower"
   },
   {
@@ -7818,7 +7818,7 @@ const STORIES = [
     "subtitle": "Where should the afternoon window go?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_light"
   },
   {
@@ -7827,7 +7827,7 @@ const STORIES = [
     "subtitle": "Why are there two different notes on the fridge?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_parcel"
   },
   {
@@ -7836,7 +7836,7 @@ const STORIES = [
     "subtitle": "Does “It’s me” tell Auntie enough?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_knock"
   },
   {
@@ -7845,7 +7845,7 @@ const STORIES = [
     "subtitle": "Which repair will show in a mirror?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_pin"
   },
   {
@@ -7854,7 +7854,7 @@ const STORIES = [
     "subtitle": "Why take three stories and read only one?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_visit"
   },
   {
@@ -7863,7 +7863,7 @@ const STORIES = [
     "subtitle": "Why are there three stops on a very short walk?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_rack"
   },
   {
@@ -7872,7 +7872,7 @@ const STORIES = [
     "subtitle": "How can everyone reach the dates at sunset?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_tray"
   },
   {
@@ -7881,7 +7881,7 @@ const STORIES = [
     "subtitle": "Which tile fits just before Friday?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_days"
   },
   {
@@ -7890,7 +7890,7 @@ const STORIES = [
     "subtitle": "Who is the last good wish for?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_friend"
   },
   {
@@ -7899,7 +7899,7 @@ const STORIES = [
     "subtitle": "Why ask about land while still aboard?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_landing"
   },
   {
@@ -7908,7 +7908,7 @@ const STORIES = [
     "subtitle": "How far can a prayer reach?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_valley"
   },
   {
@@ -7917,7 +7917,7 @@ const STORIES = [
     "subtitle": "Can someone be brave and still feel hurt?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_hurt"
   },
   {
@@ -7926,7 +7926,7 @@ const STORIES = [
     "subtitle": "Why are a ring and a gate on the same page?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_ring"
   },
   {
@@ -7935,7 +7935,7 @@ const STORIES = [
     "subtitle": "What difference does one little word make?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_steps"
   },
   {
@@ -7944,7 +7944,7 @@ const STORIES = [
     "subtitle": "Did everyone have to reach one house?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_safety"
   },
   {
@@ -7953,7 +7953,7 @@ const STORIES = [
     "subtitle": "Why did the children keep waiting for supper?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_pot"
   },
   {
@@ -7962,7 +7962,7 @@ const STORIES = [
     "subtitle": "Why is one counter left over?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith2_mill"
   },
   {
@@ -7971,7 +7971,7 @@ const STORIES = [
     "subtitle": "Can you follow both sides of a conversation?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_voices"
   },
   {
@@ -7980,7 +7980,7 @@ const STORIES = [
     "subtitle": "Why would a horse pause in the middle of a step?",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_hoof"
   },
   {
@@ -7989,7 +7989,7 @@ const STORIES = [
     "subtitle": "What holds three classes together?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_thread"
   },
   {
@@ -7998,7 +7998,7 @@ const STORIES = [
     "subtitle": "What if the teacher and the notice say different things?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_date"
   },
   {
@@ -8007,7 +8007,7 @@ const STORIES = [
     "subtitle": "How can a screen help one family and trouble another?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_sun"
   },
   {
@@ -8016,7 +8016,7 @@ const STORIES = [
     "subtitle": "Can a generous host leave food on the plate?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_plate"
   },
   {
@@ -8025,7 +8025,7 @@ const STORIES = [
     "subtitle": "Would more dust make the demonstration better?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_dust"
   },
   {
@@ -8034,7 +8034,7 @@ const STORIES = [
     "subtitle": "What does one fortieth look like?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_tokens"
   },
   {
@@ -8043,7 +8043,7 @@ const STORIES = [
     "subtitle": "Can a message matter during a fast?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_tongue"
   },
   {
@@ -8052,7 +8052,7 @@ const STORIES = [
     "subtitle": "Can a pilgrim pack patience?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_bag"
   },
   {
@@ -8061,7 +8061,7 @@ const STORIES = [
     "subtitle": "Why is there a little house beside the tap?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_space"
   },
   {
@@ -8070,7 +8070,7 @@ const STORIES = [
     "subtitle": "Who is meant by “them” after a meal?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_jug"
   },
   {
@@ -8079,7 +8079,7 @@ const STORIES = [
     "subtitle": "Can one scoop mean two different amounts?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_list"
   },
   {
@@ -8088,7 +8088,7 @@ const STORIES = [
     "subtitle": "Can the same hill have two different reminders?",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_slope"
   },
   {
@@ -8097,7 +8097,7 @@ const STORIES = [
     "subtitle": "What can you do when one parcel arrives and another goes missing?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_box"
   },
   {
@@ -8106,7 +8106,7 @@ const STORIES = [
     "subtitle": "Can you read the labels on the date tray?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_count"
   },
   {
@@ -8115,7 +8115,7 @@ const STORIES = [
     "subtitle": "How can two messages both be right for the same friend?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_reply"
   },
   {
@@ -8124,7 +8124,7 @@ const STORIES = [
     "subtitle": "Can two people share a task without one disappearing?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_helper"
   },
   {
@@ -8133,7 +8133,7 @@ const STORIES = [
     "subtitle": "Does everyone asking for a meal have the same reason?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_table"
   },
   {
@@ -8142,7 +8142,7 @@ const STORIES = [
     "subtitle": "What might a mother wonder about on the journey home?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_village"
   },
   {
@@ -8151,7 +8151,7 @@ const STORIES = [
     "subtitle": "Why put a sheep beside a bundle of goods?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_sheep"
   },
   {
@@ -8160,7 +8160,7 @@ const STORIES = [
     "subtitle": "Did the account begin at the entrance to Ḥirāʾ?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_dawn"
   },
   {
@@ -8169,7 +8169,7 @@ const STORIES = [
     "subtitle": "Why did the people on the hillside talk about riders?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_hillside"
   },
   {
@@ -8178,7 +8178,7 @@ const STORIES = [
     "subtitle": "Why are there two names on the second step?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_welcome"
   },
   {
@@ -8187,7 +8187,7 @@ const STORIES = [
     "subtitle": "How did a chase end with a written promise?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_wait"
   },
   {
@@ -8196,7 +8196,7 @@ const STORIES = [
     "subtitle": "Why invite a younger person to a gathering of elders?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_chapter"
   },
   {
@@ -8205,7 +8205,7 @@ const STORIES = [
     "subtitle": "Who could offer more than every trader in town?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_caravan"
   },
   {
@@ -8214,7 +8214,7 @@ const STORIES = [
     "subtitle": "Would you invite the same guests a second time?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith3_meal"
   },
   {
@@ -8223,7 +8223,7 @@ const STORIES = [
     "subtitle": "What did the gardener need?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_sprout"
   },
   {
@@ -8232,7 +8232,7 @@ const STORIES = [
     "subtitle": "Does a quiet comment count?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_whisper"
   },
   {
@@ -8241,7 +8241,7 @@ const STORIES = [
     "subtitle": "Why did the teacher ask for a longer strip of paper?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_scroll"
   },
   {
@@ -8250,7 +8250,7 @@ const STORIES = [
     "subtitle": "Who should move the extra chairs?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_chairs"
   },
   {
@@ -8259,7 +8259,7 @@ const STORIES = [
     "subtitle": "Can a good plan change when a child cries?",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_cry"
   },
   {
@@ -8268,7 +8268,7 @@ const STORIES = [
     "subtitle": "Does joining a family mean sharing everything?",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_drawer"
   },
   {
@@ -8277,7 +8277,7 @@ const STORIES = [
     "subtitle": "How could reading less help Maryam hear more?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_pace"
   },
   {
@@ -8286,7 +8286,7 @@ const STORIES = [
     "subtitle": "How did the mark get past a clean doormat?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_tracks"
   },
   {
@@ -8295,7 +8295,7 @@ const STORIES = [
     "subtitle": "What is missing from the picnic map?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_shade"
   },
   {
@@ -8304,7 +8304,7 @@ const STORIES = [
     "subtitle": "Should two different words get the same warning label?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_labels"
   },
   {
@@ -8313,7 +8313,7 @@ const STORIES = [
     "subtitle": "Did one of the readers lose a line?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_once"
   },
   {
@@ -8322,7 +8322,7 @@ const STORIES = [
     "subtitle": "Can a prayer begin without asking for anything?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_opening"
   },
   {
@@ -8331,7 +8331,7 @@ const STORIES = [
     "subtitle": "Can the same idea appear in two different phrases?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_rise"
   },
   {
@@ -8340,7 +8340,7 @@ const STORIES = [
     "subtitle": "How many names will fit on a page?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_circle"
   },
   {
@@ -8349,7 +8349,7 @@ const STORIES = [
     "subtitle": "Why did Kaʿb call a lesson a present?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_families"
   },
   {
@@ -8358,7 +8358,7 @@ const STORIES = [
     "subtitle": "Who does “I” mean when a new person says the prayer?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_pardon"
   },
   {
@@ -8367,7 +8367,7 @@ const STORIES = [
     "subtitle": "Which side of the closing greeting does this go on?",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_peace"
   },
   {
@@ -8376,7 +8376,7 @@ const STORIES = [
     "subtitle": "Can a paper wheel help you read two Arabic words?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_year"
   },
   {
@@ -8385,7 +8385,7 @@ const STORIES = [
     "subtitle": "Does north move when you turn a map?",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_map"
   },
   {
@@ -8394,7 +8394,7 @@ const STORIES = [
     "subtitle": "Is a big group the same as a good plan?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_promise"
   },
   {
@@ -8403,7 +8403,7 @@ const STORIES = [
     "subtitle": "Can a handful of coins tell you what a person is worth?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_silver"
   },
   {
@@ -8412,7 +8412,7 @@ const STORIES = [
     "subtitle": "What did the class miss when everyone drew cows?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_grain"
   },
   {
@@ -8421,7 +8421,7 @@ const STORIES = [
     "subtitle": "Can an announcement tell you who took something?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_cup"
   },
   {
@@ -8430,7 +8430,7 @@ const STORIES = [
     "subtitle": "Which news arrived before the messenger?",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_wind"
   },
   {
@@ -8439,7 +8439,7 @@ const STORIES = [
     "subtitle": "Why did a name make the neighbours curious?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_name"
   },
   {
@@ -8448,7 +8448,7 @@ const STORIES = [
     "subtitle": "What did the village offer besides fresh food?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_words"
   },
   {
@@ -8457,7 +8457,7 @@ const STORIES = [
     "subtitle": "Would there still be room when the visitors arrived?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_seat"
   },
   {
@@ -8466,7 +8466,7 @@ const STORIES = [
     "subtitle": "What could a travelling companion tell Khadījah that figures could not?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_report"
   },
   {
@@ -8475,7 +8475,7 @@ const STORIES = [
     "subtitle": "Why did Waraqah speak about being young again?",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_support"
   },
   {
@@ -8484,7 +8484,7 @@ const STORIES = [
     "subtitle": "What would the promised home sound like?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_quiet"
   },
   {
@@ -8493,7 +8493,7 @@ const STORIES = [
     "subtitle": "Why did ʿUmar use the same title for two people?",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith4_honour"
   },
   {
@@ -8502,7 +8502,7 @@ const STORIES = [
     "subtitle": "Belief in messengers",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_arrows"
   },
   {
@@ -8511,7 +8511,7 @@ const STORIES = [
     "subtitle": "The Last Day",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_speck"
   },
   {
@@ -8520,7 +8520,7 @@ const STORIES = [
     "subtitle": "Divine decree and effort",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_wind"
   },
   {
@@ -8529,7 +8529,7 @@ const STORIES = [
     "subtitle": "The Hereafter",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_shelf"
   },
   {
@@ -8538,7 +8538,7 @@ const STORIES = [
     "subtitle": "Truthfulness",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_score"
   },
   {
@@ -8547,7 +8547,7 @@ const STORIES = [
     "subtitle": "Keeping promises",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_keys"
   },
   {
@@ -8556,7 +8556,7 @@ const STORIES = [
     "subtitle": "Trustworthiness",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_lens"
   },
   {
@@ -8565,7 +8565,7 @@ const STORIES = [
     "subtitle": "Justice",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_line"
   },
   {
@@ -8574,7 +8574,7 @@ const STORIES = [
     "subtitle": "Compassion and forgiveness",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_bridge"
   },
   {
@@ -8583,7 +8583,7 @@ const STORIES = [
     "subtitle": "Generosity",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_pencils"
   },
   {
@@ -8592,7 +8592,7 @@ const STORIES = [
     "subtitle": "Preparing for prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_clock"
   },
   {
@@ -8601,7 +8601,7 @@ const STORIES = [
     "subtitle": "Parts of prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_cards"
   },
   {
@@ -8610,7 +8610,7 @@ const STORIES = [
     "subtitle": "Practising the closing greeting",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_turns"
   },
   {
@@ -8619,7 +8619,7 @@ const STORIES = [
     "subtitle": "Actions that interrupt prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_greeting"
   },
   {
@@ -8628,7 +8628,7 @@ const STORIES = [
     "subtitle": "Counting units of prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_row"
   },
   {
@@ -8637,7 +8637,7 @@ const STORIES = [
     "subtitle": "Reading a prayer sequence",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_fold"
   },
   {
@@ -8646,7 +8646,7 @@ const STORIES = [
     "subtitle": "Witr prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_odd"
   },
   {
@@ -8655,7 +8655,7 @@ const STORIES = [
     "subtitle": "Prostrations of forgetfulness",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_bookmark"
   },
   {
@@ -8664,7 +8664,7 @@ const STORIES = [
     "subtitle": "Who fasts in Ramadan?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_journey"
   },
   {
@@ -8673,7 +8673,7 @@ const STORIES = [
     "subtitle": "The parts of a fast",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_dawn"
   },
   {
@@ -8682,7 +8682,7 @@ const STORIES = [
     "subtitle": "What breaks a fast?",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_sip"
   },
   {
@@ -8691,7 +8691,7 @@ const STORIES = [
     "subtitle": "Adhān and iqāmah",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_calls"
   },
   {
@@ -8700,7 +8700,7 @@ const STORIES = [
     "subtitle": "Understanding qunūt",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_verbs"
   },
   {
@@ -8709,7 +8709,7 @@ const STORIES = [
     "subtitle": "Model supplications",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_circles"
   },
   {
@@ -8718,7 +8718,7 @@ const STORIES = [
     "subtitle": "The crescent and an eclipse",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_moon"
   },
   {
@@ -8727,7 +8727,7 @@ const STORIES = [
     "subtitle": "Drought, rain and storms",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_rain"
   },
   {
@@ -8736,7 +8736,7 @@ const STORIES = [
     "subtitle": "First fruit of the season",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_fig"
   },
   {
@@ -8745,7 +8745,7 @@ const STORIES = [
     "subtitle": "Difficulty and loss",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_box"
   },
   {
@@ -8754,7 +8754,7 @@ const STORIES = [
     "subtitle": "Arabic colours and shapes",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith5_tiles"
   },
   {
@@ -8763,7 +8763,7 @@ const STORIES = [
     "subtitle": "Signs of the Hour",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_hour"
   },
   {
@@ -8772,7 +8772,7 @@ const STORIES = [
     "subtitle": "Minor signs and lost trust",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_roster"
   },
   {
@@ -8781,7 +8781,7 @@ const STORIES = [
     "subtitle": "The trial of the Dajjāl",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_opening"
   },
   {
@@ -8790,7 +8790,7 @@ const STORIES = [
     "subtitle": "Dhul-Qarnayn and Yaʾjūj and Maʾjūj",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_iron"
   },
   {
@@ -8799,7 +8799,7 @@ const STORIES = [
     "subtitle": "A final sign and repentance",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_apology"
   },
   {
@@ -8808,7 +8808,7 @@ const STORIES = [
     "subtitle": "Taqlīd and the four Sunni schools",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_shelves"
   },
   {
@@ -8817,7 +8817,7 @@ const STORIES = [
     "subtitle": "Ijtihād and scholarly judgement",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_judge"
   },
   {
@@ -8826,7 +8826,7 @@ const STORIES = [
     "subtitle": "Kalām and theological reasoning",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_questions"
   },
   {
@@ -8835,7 +8835,7 @@ const STORIES = [
     "subtitle": "Taṣawwuf and self-purification",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_mirror"
   },
   {
@@ -8844,7 +8844,7 @@ const STORIES = [
     "subtitle": "Sincerity in a public deed",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_photo"
   },
   {
@@ -8853,7 +8853,7 @@ const STORIES = [
     "subtitle": "Hope and practical effort",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_search"
   },
   {
@@ -8862,7 +8862,7 @@ const STORIES = [
     "subtitle": "Gentleness and clear feedback",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_chalk"
   },
   {
@@ -8871,7 +8871,7 @@ const STORIES = [
     "subtitle": "Hospitality and the guest’s choice",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_tray"
   },
   {
@@ -8880,7 +8880,7 @@ const STORIES = [
     "subtitle": "Courage and self-control",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_whistle"
   },
   {
@@ -8889,7 +8889,7 @@ const STORIES = [
     "subtitle": "Bulūgh, responsibility and privacy",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_knock"
   },
   {
@@ -8898,7 +8898,7 @@ const STORIES = [
     "subtitle": "Nikāḥ and free agreement",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_invitation"
   },
   {
@@ -8907,7 +8907,7 @@ const STORIES = [
     "subtitle": "Nafaqah and everyday support",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_basket"
   },
   {
@@ -8916,7 +8916,7 @@ const STORIES = [
     "subtitle": "Ṭalāq and honourable conduct",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_lastline"
   },
   {
@@ -8925,7 +8925,7 @@ const STORIES = [
     "subtitle": "Understanding ʿiddah",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_calendar"
   },
   {
@@ -8934,7 +8934,7 @@ const STORIES = [
     "subtitle": "Ḥaḍānah and everyday care",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_backpack"
   },
   {
@@ -8943,7 +8943,7 @@ const STORIES = [
     "subtitle": "Welcoming a newborn",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_name"
   },
   {
@@ -8952,7 +8952,7 @@ const STORIES = [
     "subtitle": "Revision of supplications",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_steady"
   },
   {
@@ -8961,7 +8961,7 @@ const STORIES = [
     "subtitle": "After a death and care for the bereaved",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_quiet"
   },
   {
@@ -8970,7 +8970,7 @@ const STORIES = [
     "subtitle": "The funeral prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_rows"
   },
   {
@@ -8979,7 +8979,7 @@ const STORIES = [
     "subtitle": "Burial, remembrance and visits",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_path"
   },
   {
@@ -8988,7 +8988,7 @@ const STORIES = [
     "subtitle": "Inheritance and conditions",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_condition"
   },
   {
@@ -8997,7 +8997,7 @@ const STORIES = [
     "subtitle": "Inheritance arithmetic and a balance check",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7a_ledger"
   },
   {
@@ -9006,7 +9006,7 @@ const STORIES = [
     "subtitle": "Yūnus and the people of Nineveh",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_city"
   },
   {
@@ -9015,7 +9015,7 @@ const STORIES = [
     "subtitle": "Yūnus at sea",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_deck"
   },
   {
@@ -9024,7 +9024,7 @@ const STORIES = [
     "subtitle": "Ṣāliḥ and the she-camel",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_turn"
   },
   {
@@ -9033,7 +9033,7 @@ const STORIES = [
     "subtitle": "Ṣāliḥ and the voices of Thamūd",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_voices"
   },
   {
@@ -9042,7 +9042,7 @@ const STORIES = [
     "subtitle": "The Thamudic script supplement",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_stone"
   },
   {
@@ -9051,7 +9051,7 @@ const STORIES = [
     "subtitle": "Khaybar and cultivation",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_orchard"
   },
   {
@@ -9060,7 +9060,7 @@ const STORIES = [
     "subtitle": "The entry into Makkah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_echo"
   },
   {
@@ -9069,7 +9069,7 @@ const STORIES = [
     "subtitle": "Kaʿb’s account of Tabūk",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_tomorrow"
   },
   {
@@ -9078,7 +9078,7 @@ const STORIES = [
     "subtitle": "The Farewell Pilgrimage",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_absent"
   },
   {
@@ -9087,7 +9087,7 @@ const STORIES = [
     "subtitle": "The death of the Prophet ﷺ",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_familiar"
   },
   {
@@ -9096,7 +9096,7 @@ const STORIES = [
     "subtitle": "Khadījah in ʿĀʾishah’s account",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_memory"
   },
   {
@@ -9105,7 +9105,7 @@ const STORIES = [
     "subtitle": "Ḥafṣah and the written collection",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_sheets"
   },
   {
@@ -9114,7 +9114,7 @@ const STORIES = [
     "subtitle": "Zaynab bint Jaḥsh and charity",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_hands"
   },
   {
@@ -9123,7 +9123,7 @@ const STORIES = [
     "subtitle": "Ṣafiyyah’s visit in Ramadan",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_visit"
   },
   {
@@ -9132,7 +9132,7 @@ const STORIES = [
     "subtitle": "Khālid ibn al-Walīd at Muʾtah",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_banner"
   },
   {
@@ -9141,7 +9141,7 @@ const STORIES = [
     "subtitle": "Preservation of the Qur’an",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_collect"
   },
   {
@@ -9150,7 +9150,7 @@ const STORIES = [
     "subtitle": "Explaining a verse with another passage",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_link"
   },
   {
@@ -9159,7 +9159,7 @@ const STORIES = [
     "subtitle": "General wording and exceptions",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_except"
   },
   {
@@ -9168,7 +9168,7 @@ const STORIES = [
     "subtitle": "Different strengths of tafsīr works",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_desk"
   },
   {
@@ -9177,7 +9177,7 @@ const STORIES = [
     "subtitle": "Al-Jaṣṣāṣ and legal interpretation",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_margin"
   },
   {
@@ -9186,7 +9186,7 @@ const STORIES = [
     "subtitle": "Learning and passing on reports",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_neighbours"
   },
   {
@@ -9195,7 +9195,7 @@ const STORIES = [
     "subtitle": "Isnād and matn",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_chain"
   },
   {
@@ -9204,7 +9204,7 @@ const STORIES = [
     "subtitle": "Checking routes of transmission",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_routes"
   },
   {
@@ -9213,7 +9213,7 @@ const STORIES = [
     "subtitle": "How hadith collections are organised",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_index"
   },
   {
@@ -9222,7 +9222,7 @@ const STORIES = [
     "subtitle": "Integrity",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_roll"
   },
   {
@@ -9231,7 +9231,7 @@ const STORIES = [
     "subtitle": "Piety and suspicion",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_screen"
   },
   {
@@ -9240,7 +9240,7 @@ const STORIES = [
     "subtitle": "Life and doing good",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_light"
   },
   {
@@ -9249,7 +9249,7 @@ const STORIES = [
     "subtitle": "Love of Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_stars"
   },
   {
@@ -9258,7 +9258,7 @@ const STORIES = [
     "subtitle": "Worship and gentle teaching",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_practice"
   },
   {
@@ -9267,7 +9267,7 @@ const STORIES = [
     "subtitle": "Sincerity",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_pause"
   },
   {
@@ -9276,7 +9276,7 @@ const STORIES = [
     "subtitle": "Pride",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_knot"
   },
   {
@@ -9285,7 +9285,7 @@ const STORIES = [
     "subtitle": "Generosity",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_peaches"
   },
   {
@@ -9294,7 +9294,7 @@ const STORIES = [
     "subtitle": "Destiny and the unseen",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_forecast"
   },
   {
@@ -9303,7 +9303,7 @@ const STORIES = [
     "subtitle": "Fortitude and gratitude",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_badges"
   },
   {
@@ -9312,7 +9312,7 @@ const STORIES = [
     "subtitle": "Reform",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_cups"
   },
   {
@@ -9321,7 +9321,7 @@ const STORIES = [
     "subtitle": "Truth and fair dealing",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_receipt"
   },
   {
@@ -9330,7 +9330,7 @@ const STORIES = [
     "subtitle": "Faith, hope and fear",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_window"
   },
   {
@@ -9339,7 +9339,7 @@ const STORIES = [
     "subtitle": "Knowledge",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_bench"
   },
   {
@@ -9348,7 +9348,7 @@ const STORIES = [
     "subtitle": "Trust in Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_detour"
   },
   {
@@ -9357,7 +9357,7 @@ const STORIES = [
     "subtitle": "Devotion",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_aprons"
   },
   {
@@ -9366,7 +9366,7 @@ const STORIES = [
     "subtitle": "Happiness and contentment",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_cup"
   },
   {
@@ -9375,7 +9375,7 @@ const STORIES = [
     "subtitle": "Wit and wise discussion",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_clock"
   },
   {
@@ -9384,7 +9384,7 @@ const STORIES = [
     "subtitle": "Foolishness and preparation",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_packing"
   },
   {
@@ -9393,7 +9393,7 @@ const STORIES = [
     "subtitle": "Wisdom and lasting benefit",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith7b_shade"
   },
   {
@@ -9402,7 +9402,7 @@ const STORIES = [
     "subtitle": "What the journey was for",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_signs"
   },
   {
@@ -9411,7 +9411,7 @@ const STORIES = [
     "subtitle": "Preparing for the journey",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_zamzam"
   },
   {
@@ -9420,7 +9420,7 @@ const STORIES = [
     "subtitle": "The description of al-Burāq",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_stride"
   },
   {
@@ -9429,7 +9429,7 @@ const STORIES = [
     "subtitle": "Prayer among the prophets",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_gathering"
   },
   {
@@ -9438,7 +9438,7 @@ const STORIES = [
     "subtitle": "Ādam and his descendants",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_adam"
   },
   {
@@ -9447,7 +9447,7 @@ const STORIES = [
     "subtitle": "ʿĪsā and Yaḥyā",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_cousins"
   },
   {
@@ -9456,7 +9456,7 @@ const STORIES = [
     "subtitle": "The welcomes of Yūsuf and Idrīs",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_welcome"
   },
   {
@@ -9465,7 +9465,7 @@ const STORIES = [
     "subtitle": "Hārūn and Mūsā",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_brothers"
   },
   {
@@ -9474,7 +9474,7 @@ const STORIES = [
     "subtitle": "The seventh heaven",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_house"
   },
   {
@@ -9483,7 +9483,7 @@ const STORIES = [
     "subtitle": "Angels at al-Bayt al-Maʿmūr",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_visitors"
   },
   {
@@ -9492,7 +9492,7 @@ const STORIES = [
     "subtitle": "Sidrat al-Muntahā",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_tree"
   },
   {
@@ -9501,7 +9501,7 @@ const STORIES = [
     "subtitle": "The gift of daily prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_prayers"
   },
   {
@@ -9510,7 +9510,7 @@ const STORIES = [
     "subtitle": "Intending to do good",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_intention"
   },
   {
@@ -9519,7 +9519,7 @@ const STORIES = [
     "subtitle": "A glimpse of Paradise",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_pearls"
   },
   {
@@ -9528,7 +9528,7 @@ const STORIES = [
     "subtitle": "Questions from Quraysh",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_questions"
   },
   {
@@ -9537,7 +9537,7 @@ const STORIES = [
     "subtitle": "Remembering the signs",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isra_closing"
   },
   {
@@ -9546,7 +9546,7 @@ const STORIES = [
     "subtitle": "Asking for knowledge",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_learn"
   },
   {
@@ -9555,7 +9555,7 @@ const STORIES = [
     "subtitle": "Support in difficult times",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_comfort"
   },
   {
@@ -9564,7 +9564,7 @@ const STORIES = [
     "subtitle": "The journey, ascent and return",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_verbs"
   },
   {
@@ -9573,7 +9573,7 @@ const STORIES = [
     "subtitle": "Hearing, reading and imagining",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_pens"
   },
   {
@@ -9582,7 +9582,7 @@ const STORIES = [
     "subtitle": "Mosques and their cities",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_map"
   },
   {
@@ -9591,7 +9591,7 @@ const STORIES = [
     "subtitle": "Building the Kaʿbah and calling people to Hajj",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_stones"
   },
   {
@@ -9600,7 +9600,7 @@ const STORIES = [
     "subtitle": "Qiblah and the direction of prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_compass"
   },
   {
@@ -9609,7 +9609,7 @@ const STORIES = [
     "subtitle": "A narrator, a response and a lesson",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_cups"
   },
   {
@@ -9618,7 +9618,7 @@ const STORIES = [
     "subtitle": "Checking a sequence",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_doors"
   },
   {
@@ -9627,7 +9627,7 @@ const STORIES = [
     "subtitle": "ʿĪsā and the signs Allah granted him",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_permission"
   },
   {
@@ -9636,7 +9636,7 @@ const STORIES = [
     "subtitle": "Yūsuf’s plan for hard years",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_seasons"
   },
   {
@@ -9645,7 +9645,7 @@ const STORIES = [
     "subtitle": "Respect in speech and writing",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_reply"
   },
   {
@@ -9654,7 +9654,7 @@ const STORIES = [
     "subtitle": "Mūsā and Hārūn before Pharaoh",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_gentle"
   },
   {
@@ -9663,7 +9663,7 @@ const STORIES = [
     "subtitle": "Ibrāhīm’s argument about worship",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_sky"
   },
   {
@@ -9672,7 +9672,7 @@ const STORIES = [
     "subtitle": "The rivers in the journey report",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_rivers"
   },
   {
@@ -9681,7 +9681,7 @@ const STORIES = [
     "subtitle": "Sorting actions and repairing harm",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_words"
   },
   {
@@ -9690,7 +9690,7 @@ const STORIES = [
     "subtitle": "Prayer, revelation and forgiveness",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_gifts"
   },
   {
@@ -9699,7 +9699,7 @@ const STORIES = [
     "subtitle": "Planning a prayer routine",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_chart"
   },
   {
@@ -9708,7 +9708,7 @@ const STORIES = [
     "subtitle": "The return and Abū Bakr’s support",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_trust"
   },
   {
@@ -9717,7 +9717,7 @@ const STORIES = [
     "subtitle": "The Prophet’s mission",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "nightwork_message"
   },
   {
@@ -9726,7 +9726,7 @@ const STORIES = [
     "subtitle": "Tracing the paternal line",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_branches"
   },
   {
@@ -9735,7 +9735,7 @@ const STORIES = [
     "subtitle": "Cousins and in-laws",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_cousins"
   },
   {
@@ -9744,7 +9744,7 @@ const STORIES = [
     "subtitle": "Daughters and grandchildren",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_aunts"
   },
   {
@@ -9753,7 +9753,7 @@ const STORIES = [
     "subtitle": "Lineage and respect",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_circles"
   },
   {
@@ -9762,7 +9762,7 @@ const STORIES = [
     "subtitle": "Serving visitors in Makkah",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_council"
   },
   {
@@ -9771,7 +9771,7 @@ const STORIES = [
     "subtitle": "Reading Sūrat Quraysh with a map",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_routes"
   },
   {
@@ -9780,7 +9780,7 @@ const STORIES = [
     "subtitle": "Shaybah and his uncle",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_shaybah"
   },
   {
@@ -9789,7 +9789,7 @@ const STORIES = [
     "subtitle": "Zamzam over time",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_well"
   },
   {
@@ -9798,7 +9798,7 @@ const STORIES = [
     "subtitle": "The Prophet’s parents",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_parents"
   },
   {
@@ -9807,7 +9807,7 @@ const STORIES = [
     "subtitle": "Reports about the Prophet’s birth",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_birth"
   },
   {
@@ -9816,7 +9816,7 @@ const STORIES = [
     "subtitle": "The order of the verses",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_fil"
   },
   {
@@ -9825,7 +9825,7 @@ const STORIES = [
     "subtitle": "Muḥammad and Aḥmad",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_names"
   },
   {
@@ -9834,7 +9834,7 @@ const STORIES = [
     "subtitle": "Nursing and foster care",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_care"
   },
   {
@@ -9843,7 +9843,7 @@ const STORIES = [
     "subtitle": "A report from Anas",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_play"
   },
   {
@@ -9852,7 +9852,7 @@ const STORIES = [
     "subtitle": "Loss and guardianship",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_shelter"
   },
   {
@@ -9861,7 +9861,7 @@ const STORIES = [
     "subtitle": "Checking a historical account",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "moon_caravan"
   },
   {
@@ -9870,7 +9870,7 @@ const STORIES = [
     "subtitle": "Ibrāhīm’s hopes for Makkah",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_valley"
   },
   {
@@ -9879,7 +9879,7 @@ const STORIES = [
     "subtitle": "Checking a clue at Zamzam",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_wings"
   },
   {
@@ -9888,7 +9888,7 @@ const STORIES = [
     "subtitle": "Remembering care and giving it",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_kindness"
   },
   {
@@ -9897,7 +9897,7 @@ const STORIES = [
     "subtitle": "Humility in everyday work",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_flock"
   },
   {
@@ -9906,7 +9906,7 @@ const STORIES = [
     "subtitle": "Care and family identity",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_zayd"
   },
   {
@@ -9915,7 +9915,7 @@ const STORIES = [
     "subtitle": "The opening of Sūrat al-ʿAlaq",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_read"
   },
   {
@@ -9924,7 +9924,7 @@ const STORIES = [
     "subtitle": "Reassurance after Ḥirāʾ",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_comfort"
   },
   {
@@ -9933,7 +9933,7 @@ const STORIES = [
     "subtitle": "Bilāl and Abū Bakr",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_bilal"
   },
   {
@@ -9942,7 +9942,7 @@ const STORIES = [
     "subtitle": "Migration to Abyssinia",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_boat"
   },
   {
@@ -9951,7 +9951,7 @@ const STORIES = [
     "subtitle": "Remembering Khadījah",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_greeting"
   },
   {
@@ -9960,7 +9960,7 @@ const STORIES = [
     "subtitle": "Hope after Ṭāʾif",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_hope"
   },
   {
@@ -9969,7 +9969,7 @@ const STORIES = [
     "subtitle": "Asmāʾ prepares provisions",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_belt"
   },
   {
@@ -9978,7 +9978,7 @@ const STORIES = [
     "subtitle": "A gift on the way to Madinah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_caravan"
   },
   {
@@ -9987,7 +9987,7 @@ const STORIES = [
     "subtitle": "Brotherhood in Madinah",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_market"
   },
   {
@@ -9996,7 +9996,7 @@ const STORIES = [
     "subtitle": "A change of qiblah at Qubāʾ",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_turn"
   },
   {
@@ -10005,7 +10005,7 @@ const STORIES = [
     "subtitle": "The guests of the Ṣuffah",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_milk"
   },
   {
@@ -10014,7 +10014,7 @@ const STORIES = [
     "subtitle": "Dignity after Badr",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_shirt"
   },
   {
@@ -10023,7 +10023,7 @@ const STORIES = [
     "subtitle": "Responsibility after Uḥud",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_post"
   },
   {
@@ -10032,7 +10032,7 @@ const STORIES = [
     "subtitle": "Umāmah and her grandfather",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_umamah"
   },
   {
@@ -10041,7 +10041,7 @@ const STORIES = [
     "subtitle": "Leading by example at Ḥudaybiyah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_counsel"
   },
   {
@@ -10050,7 +10050,7 @@ const STORIES = [
     "subtitle": "Keeping the agreement for ʿUmrah",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_days"
   },
   {
@@ -10059,7 +10059,7 @@ const STORIES = [
     "subtitle": "A question about forgiveness",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_hand"
   },
   {
@@ -10068,7 +10068,7 @@ const STORIES = [
     "subtitle": "Reassurance for the Anṣār",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_home"
   },
   {
@@ -10077,7 +10077,7 @@ const STORIES = [
     "subtitle": "Mercy and the loss of Ibrāhīm",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_tears"
   },
   {
@@ -10086,7 +10086,7 @@ const STORIES = [
     "subtitle": "The last Ramadan",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_review"
   },
   {
@@ -10095,7 +10095,7 @@ const STORIES = [
     "subtitle": "Calm on the day of ʿArafah",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_pace"
   },
   {
@@ -10104,7 +10104,7 @@ const STORIES = [
     "subtitle": "Passing on a teaching accurately",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_message"
   },
   {
@@ -10113,7 +10113,7 @@ const STORIES = [
     "subtitle": "Abū Bakr steadies the community",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "exemplar_steady"
   },
   {
@@ -10122,7 +10122,7 @@ const STORIES = [
     "subtitle": "Family and care in Makkah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "lifekids_ribbon"
   },
   {
@@ -10131,7 +10131,7 @@ const STORIES = [
     "subtitle": "Ḥalīmah’s household",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "lifekids_bowl"
   },
   {
@@ -10140,7 +10140,7 @@ const STORIES = [
     "subtitle": "The childhood account from Anas",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "lifekids_basin"
   },
   {
@@ -10149,7 +10149,7 @@ const STORIES = [
     "subtitle": "Truthfulness at al-Ṣafā",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "lifekids_hill"
   },
   {
@@ -10158,7 +10158,7 @@ const STORIES = [
     "subtitle": "Truthfulness and keeping a trust",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "lifekids_key"
   },
   {
@@ -10167,7 +10167,7 @@ const STORIES = [
     "subtitle": "Gentleness when treated roughly",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "lifekids_cloak"
   },
   {
@@ -10176,7 +10176,7 @@ const STORIES = [
     "subtitle": "Believers who came later",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "lifekids_brothers"
   },
   {
@@ -10185,7 +10185,7 @@ const STORIES = [
     "subtitle": "Concern for the ummah",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "lifekids_prayer"
   },
   {
@@ -10194,7 +10194,7 @@ const STORIES = [
     "subtitle": "Noticing a need without embarrassing anyone",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "lifekids_quiet"
   },
   {
@@ -10203,7 +10203,7 @@ const STORIES = [
     "subtitle": "Trusting Allah and making an effort",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "lifekids_tomorrow"
   },
   {
@@ -10212,7 +10212,7 @@ const STORIES = [
     "subtitle": "The beginning of creation",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_begin"
   },
   {
@@ -10221,7 +10221,7 @@ const STORIES = [
     "subtitle": "Ādam and the angels",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_names"
   },
   {
@@ -10230,7 +10230,7 @@ const STORIES = [
     "subtitle": "The pride of Iblīs",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_pride"
   },
   {
@@ -10239,7 +10239,7 @@ const STORIES = [
     "subtitle": "Water and the gifts around us",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_river"
   },
   {
@@ -10248,7 +10248,7 @@ const STORIES = [
     "subtitle": "The bee in Sūrat al-Naḥl",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_bee"
   },
   {
@@ -10257,7 +10257,7 @@ const STORIES = [
     "subtitle": "Ādam and his wife seek forgiveness",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_return"
   },
   {
@@ -10266,7 +10266,7 @@ const STORIES = [
     "subtitle": "The two sons of Ādam",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_ground"
   },
   {
@@ -10275,7 +10275,7 @@ const STORIES = [
     "subtitle": "Nūḥ builds the Ark",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_ark"
   },
   {
@@ -10284,7 +10284,7 @@ const STORIES = [
     "subtitle": "Hūd warns ʿĀd",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_cloud"
   },
   {
@@ -10293,7 +10293,7 @@ const STORIES = [
     "subtitle": "Ṣāliḥ and the she-camel",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_turns"
   },
   {
@@ -10302,7 +10302,7 @@ const STORIES = [
     "subtitle": "Ibrāhīm and the idols",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_silent"
   },
   {
@@ -10311,7 +10311,7 @@ const STORIES = [
     "subtitle": "Ibrāhīm considers the sky",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_setting"
   },
   {
@@ -10320,7 +10320,7 @@ const STORIES = [
     "subtitle": "Hājar, Ismāʿīl and Zamzam",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_water"
   },
   {
@@ -10329,7 +10329,7 @@ const STORIES = [
     "subtitle": "Ibrāhīm and the great test",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_test"
   },
   {
@@ -10338,7 +10338,7 @@ const STORIES = [
     "subtitle": "Ibrāhīm welcomes visitors",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_meal"
   },
   {
@@ -10347,7 +10347,7 @@ const STORIES = [
     "subtitle": "Ibrāhīm and Ismāʿīl at the Kaʿbah",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_walls"
   },
   {
@@ -10356,7 +10356,7 @@ const STORIES = [
     "subtitle": "Ibrāhīm and the call to Hajj",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_roads"
   },
   {
@@ -10365,7 +10365,7 @@ const STORIES = [
     "subtitle": "Yūsuf and the caravan",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_bucket"
   },
   {
@@ -10374,7 +10374,7 @@ const STORIES = [
     "subtitle": "Yūsuf explains the king’s dream",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_grain"
   },
   {
@@ -10383,7 +10383,7 @@ const STORIES = [
     "subtitle": "Shuʿayb and fair measures",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_measure"
   },
   {
@@ -10392,7 +10392,7 @@ const STORIES = [
     "subtitle": "Ayyūb asks Allah for mercy",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_spring"
   },
   {
@@ -10401,7 +10401,7 @@ const STORIES = [
     "subtitle": "Yūnus and the great fish",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_shore"
   },
   {
@@ -10410,7 +10410,7 @@ const STORIES = [
     "subtitle": "Qārūn and the watching crowd",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_keys"
   },
   {
@@ -10419,7 +10419,7 @@ const STORIES = [
     "subtitle": "The traveller and the ruined town",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_years"
   },
   {
@@ -10428,7 +10428,7 @@ const STORIES = [
     "subtitle": "Luqmān’s advice to his son",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_seed"
   },
   {
@@ -10437,7 +10437,7 @@ const STORIES = [
     "subtitle": "The young believers in the cave",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_coin"
   },
   {
@@ -10446,7 +10446,7 @@ const STORIES = [
     "subtitle": "Zakariyyā, Maryam and the news of Yaḥyā",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_sanctuary"
   },
   {
@@ -10455,7 +10455,7 @@ const STORIES = [
     "subtitle": "Maryam and the infant ʿĪsā",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_dates"
   },
   {
@@ -10464,7 +10464,7 @@ const STORIES = [
     "subtitle": "ʿĪsā and his disciples",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_table"
   },
   {
@@ -10473,7 +10473,7 @@ const STORIES = [
     "subtitle": "The companions and the two vineyards",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_gardens"
   },
   {
@@ -10482,7 +10482,7 @@ const STORIES = [
     "subtitle": "Baby Mūsā and Pharaoh’s wife",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_sister"
   },
   {
@@ -10491,7 +10491,7 @@ const STORIES = [
     "subtitle": "Mūsā at the water of Madyan",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_shade"
   },
   {
@@ -10500,7 +10500,7 @@ const STORIES = [
     "subtitle": "Mūsā in the valley of Ṭuwā",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_stick"
   },
   {
@@ -10509,7 +10509,7 @@ const STORIES = [
     "subtitle": "Mūsā and the magicians",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_ropes"
   },
   {
@@ -10518,7 +10518,7 @@ const STORIES = [
     "subtitle": "Mūsā and the sea crossing",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_crossing"
   },
   {
@@ -10527,7 +10527,7 @@ const STORIES = [
     "subtitle": "Mūsā and the mountain",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_mountain"
   },
   {
@@ -10536,7 +10536,7 @@ const STORIES = [
     "subtitle": "Hārūn warns the people while Mūsā is away",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_calf"
   },
   {
@@ -10545,7 +10545,7 @@ const STORIES = [
     "subtitle": "Ṭālūt, Dāwūd and Jālūt",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_handful"
   },
   {
@@ -10554,7 +10554,7 @@ const STORIES = [
     "subtitle": "Sulaymān in the valley of ants",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_ant"
   },
   {
@@ -10563,7 +10563,7 @@ const STORIES = [
     "subtitle": "Sulaymān, the hoopoe and the Queen of Sabaʾ",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_letter"
   },
   {
@@ -10572,7 +10572,7 @@ const STORIES = [
     "subtitle": "Sulaymān and the knowledge of the jinn",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_staff"
   },
   {
@@ -10581,7 +10581,7 @@ const STORIES = [
     "subtitle": "Dhul-Qarnayn and the barrier",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "firstquran_barrier"
   },
   {
@@ -10590,7 +10590,7 @@ const STORIES = [
     "subtitle": "ʿĪsā and the messengers",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_begin"
   },
   {
@@ -10599,7 +10599,7 @@ const STORIES = [
     "subtitle": "Maryam and her guardian Zakariyyā",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_provision"
   },
   {
@@ -10608,7 +10608,7 @@ const STORIES = [
     "subtitle": "A fruit basket and gratitude",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_basket"
   },
   {
@@ -10617,7 +10617,7 @@ const STORIES = [
     "subtitle": "The angel’s message to Maryam",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_news"
   },
   {
@@ -10626,7 +10626,7 @@ const STORIES = [
     "subtitle": "Maryam beside the date palm",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_palm"
   },
   {
@@ -10635,7 +10635,7 @@ const STORIES = [
     "subtitle": "The birth of ʿĪsā and Maryam’s return",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_home"
   },
   {
@@ -10644,7 +10644,7 @@ const STORIES = [
     "subtitle": "Duʿā and patience",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_waiting"
   },
   {
@@ -10653,7 +10653,7 @@ const STORIES = [
     "subtitle": "Bismillāh and gratitude at meals",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_meal"
   },
   {
@@ -10662,7 +10662,7 @@ const STORIES = [
     "subtitle": "What ʿĪsā said in the cradle",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_cradle"
   },
   {
@@ -10671,7 +10671,7 @@ const STORIES = [
     "subtitle": "The signs given to ʿĪsā",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_clay"
   },
   {
@@ -10680,7 +10680,7 @@ const STORIES = [
     "subtitle": "Tawḥīd and the news of Aḥmad",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_names"
   },
   {
@@ -10689,7 +10689,7 @@ const STORIES = [
     "subtitle": "Allah raised ʿĪsā and he will return",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "isakids_return"
   },
   {
@@ -10698,7 +10698,7 @@ const STORIES = [
     "subtitle": "Mūsā’s mother and a powerful ruler",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_begin"
   },
   {
@@ -10707,7 +10707,7 @@ const STORIES = [
     "subtitle": "Baby Mūsā and Āsiyah",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_shore"
   },
   {
@@ -10716,7 +10716,7 @@ const STORIES = [
     "subtitle": "Mūsā’s sister and the reunion",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_watch"
   },
   {
@@ -10725,7 +10725,7 @@ const STORIES = [
     "subtitle": "Pharaoh’s wife and her prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_house"
   },
   {
@@ -10734,7 +10734,7 @@ const STORIES = [
     "subtitle": "Mūsā takes responsibility",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_fight"
   },
   {
@@ -10743,7 +10743,7 @@ const STORIES = [
     "subtitle": "Mūsā on the road to Madyan",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_well"
   },
   {
@@ -10752,7 +10752,7 @@ const STORIES = [
     "subtitle": "An agreement in Madyan",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_agreement"
   },
   {
@@ -10761,7 +10761,7 @@ const STORIES = [
     "subtitle": "The fire near Mount Ṭūr",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_fire"
   },
   {
@@ -10770,7 +10770,7 @@ const STORIES = [
     "subtitle": "Mūsā asks for Hārūn’s help",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_voice"
   },
   {
@@ -10779,7 +10779,7 @@ const STORIES = [
     "subtitle": "Mūsā and Hārūn approach Pharaoh",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_gentle"
   },
   {
@@ -10788,7 +10788,7 @@ const STORIES = [
     "subtitle": "Two signs given to Mūsā",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_signs"
   },
   {
@@ -10797,7 +10797,7 @@ const STORIES = [
     "subtitle": "Pharaoh’s people break a promise",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_promise"
   },
   {
@@ -10806,7 +10806,7 @@ const STORIES = [
     "subtitle": "Mūsā leads the night journey across the sea",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_passage"
   },
   {
@@ -10815,7 +10815,7 @@ const STORIES = [
     "subtitle": "Mūsā and the twelve springs",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_springs"
   },
   {
@@ -10824,7 +10824,7 @@ const STORIES = [
     "subtitle": "Shade, manna and quails for the Children of Israel",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "musaisa_shade"
   },
   {
@@ -10833,7 +10833,7 @@ const STORIES = [
     "subtitle": "Compassion",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_001"
   },
   {
@@ -10842,7 +10842,7 @@ const STORIES = [
     "subtitle": "Pride",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_002"
   },
   {
@@ -10851,7 +10851,7 @@ const STORIES = [
     "subtitle": "Gratitude",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_003"
   },
   {
@@ -10860,7 +10860,7 @@ const STORIES = [
     "subtitle": "Dignity",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_004"
   },
   {
@@ -10869,7 +10869,7 @@ const STORIES = [
     "subtitle": "Guests",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_005"
   },
   {
@@ -10878,7 +10878,7 @@ const STORIES = [
     "subtitle": "Parents",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_006"
   },
   {
@@ -10887,7 +10887,7 @@ const STORIES = [
     "subtitle": "Neighbours",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_007"
   },
   {
@@ -10896,7 +10896,7 @@ const STORIES = [
     "subtitle": "Repentance",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_008"
   },
   {
@@ -10905,7 +10905,7 @@ const STORIES = [
     "subtitle": "Mūsā",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_009"
   },
   {
@@ -10914,7 +10914,7 @@ const STORIES = [
     "subtitle": "ʿĪsā",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_010"
   },
   {
@@ -10923,7 +10923,7 @@ const STORIES = [
     "subtitle": "Zamzam",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_011"
   },
   {
@@ -10932,7 +10932,7 @@ const STORIES = [
     "subtitle": "The Prophet’s family",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_012"
   },
   {
@@ -10941,7 +10941,7 @@ const STORIES = [
     "subtitle": "Caring for parents",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_013"
   },
   {
@@ -10950,7 +10950,7 @@ const STORIES = [
     "subtitle": "Seeing and thinking",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_014"
   },
   {
@@ -10959,7 +10959,7 @@ const STORIES = [
     "subtitle": "Intention",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_015"
   },
   {
@@ -10968,7 +10968,7 @@ const STORIES = [
     "subtitle": "Responsibility",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_016"
   },
   {
@@ -10977,7 +10977,7 @@ const STORIES = [
     "subtitle": "Friday prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_017"
   },
   {
@@ -10986,7 +10986,7 @@ const STORIES = [
     "subtitle": "Checking evidence",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_018"
   },
   {
@@ -10995,7 +10995,7 @@ const STORIES = [
     "subtitle": "Care at home",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_019"
   },
   {
@@ -11004,7 +11004,7 @@ const STORIES = [
     "subtitle": "Teamwork",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_020"
   },
   {
@@ -11013,7 +11013,7 @@ const STORIES = [
     "subtitle": "Sūrat al-Fīl",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_021"
   },
   {
@@ -11022,7 +11022,7 @@ const STORIES = [
     "subtitle": "Trust during the Hijrah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_022"
   },
   {
@@ -11031,7 +11031,7 @@ const STORIES = [
     "subtitle": "Giving now",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_023"
   },
   {
@@ -11040,7 +11040,7 @@ const STORIES = [
     "subtitle": "Respecting possessions",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_024"
   },
   {
@@ -11049,7 +11049,7 @@ const STORIES = [
     "subtitle": "Hope in mercy",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_025"
   },
   {
@@ -11058,7 +11058,7 @@ const STORIES = [
     "subtitle": "Bismillah",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_026"
   },
   {
@@ -11067,7 +11067,7 @@ const STORIES = [
     "subtitle": "Trust and planning",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_027"
   },
   {
@@ -11076,7 +11076,7 @@ const STORIES = [
     "subtitle": "Daily remembrance",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_028"
   },
   {
@@ -11085,7 +11085,7 @@ const STORIES = [
     "subtitle": "In shā’ Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_029"
   },
   {
@@ -11094,7 +11094,7 @@ const STORIES = [
     "subtitle": "Effort and hope",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_030"
   },
   {
@@ -11103,7 +11103,7 @@ const STORIES = [
     "subtitle": "Gratitude",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_031"
   },
   {
@@ -11112,7 +11112,7 @@ const STORIES = [
     "subtitle": "Signs in creation",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_032"
   },
   {
@@ -11121,7 +11121,7 @@ const STORIES = [
     "subtitle": "Reflection",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_033"
   },
   {
@@ -11130,7 +11130,7 @@ const STORIES = [
     "subtitle": "Oneness of Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_034"
   },
   {
@@ -11139,7 +11139,7 @@ const STORIES = [
     "subtitle": "Allah’s knowledge",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_035"
   },
   {
@@ -11148,7 +11148,7 @@ const STORIES = [
     "subtitle": "Provision",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_036"
   },
   {
@@ -11157,7 +11157,7 @@ const STORIES = [
     "subtitle": "Trust in provision",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_037"
   },
   {
@@ -11166,7 +11166,7 @@ const STORIES = [
     "subtitle": "Doing what we can",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_038"
   },
   {
@@ -11175,7 +11175,7 @@ const STORIES = [
     "subtitle": "Returning salām",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_039"
   },
   {
@@ -11184,7 +11184,7 @@ const STORIES = [
     "subtitle": "Small good deeds",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_040"
   },
   {
@@ -11193,7 +11193,7 @@ const STORIES = [
     "subtitle": "Ibrāhīm",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_041"
   },
   {
@@ -11202,7 +11202,7 @@ const STORIES = [
     "subtitle": "Pharaoh",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_042"
   },
   {
@@ -11211,7 +11211,7 @@ const STORIES = [
     "subtitle": "Recognising gifts",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_043"
   },
   {
@@ -11220,7 +11220,7 @@ const STORIES = [
     "subtitle": "Love for parents",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_044"
   },
   {
@@ -11229,7 +11229,7 @@ const STORIES = [
     "subtitle": "Attention in prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_045"
   },
   {
@@ -11238,7 +11238,7 @@ const STORIES = [
     "subtitle": "A fresh start",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_046"
   },
   {
@@ -11247,7 +11247,7 @@ const STORIES = [
     "subtitle": "Admitting a mistake",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_047"
   },
   {
@@ -11256,7 +11256,7 @@ const STORIES = [
     "subtitle": "Duʿā and care",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_048"
   },
   {
@@ -11265,7 +11265,7 @@ const STORIES = [
     "subtitle": "Sincere giving",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_049"
   },
   {
@@ -11274,7 +11274,7 @@ const STORIES = [
     "subtitle": "Ādam and his wife",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_050"
   },
   {
@@ -11283,7 +11283,7 @@ const STORIES = [
     "subtitle": "Wanting more",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_051"
   },
   {
@@ -11292,7 +11292,7 @@ const STORIES = [
     "subtitle": "Showing off",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_052"
   },
   {
@@ -11301,7 +11301,7 @@ const STORIES = [
     "subtitle": "Intention",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_053"
   },
   {
@@ -11310,7 +11310,7 @@ const STORIES = [
     "subtitle": "Honest testimony",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_054"
   },
   {
@@ -11319,7 +11319,7 @@ const STORIES = [
     "subtitle": "Sincere repentance",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_055"
   },
   {
@@ -11328,7 +11328,7 @@ const STORIES = [
     "subtitle": "Valuing effort",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_056"
   },
   {
@@ -11337,7 +11337,7 @@ const STORIES = [
     "subtitle": "Words and deeds",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_057"
   },
   {
@@ -11346,7 +11346,7 @@ const STORIES = [
     "subtitle": "Checking news",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_058"
   },
   {
@@ -11355,7 +11355,7 @@ const STORIES = [
     "subtitle": "Seeking knowledge",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_059"
   },
   {
@@ -11364,7 +11364,7 @@ const STORIES = [
     "subtitle": "Practical kindness",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_060"
   },
   {
@@ -11373,7 +11373,7 @@ const STORIES = [
     "subtitle": "Self-control",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_061"
   },
   {
@@ -11382,7 +11382,7 @@ const STORIES = [
     "subtitle": "Asking for help",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_062"
   },
   {
@@ -11391,7 +11391,7 @@ const STORIES = [
     "subtitle": "Balance in worship",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_063"
   },
   {
@@ -11400,7 +11400,7 @@ const STORIES = [
     "subtitle": "Making peace",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_064"
   },
   {
@@ -11409,7 +11409,7 @@ const STORIES = [
     "subtitle": "Purpose",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_065"
   },
   {
@@ -11418,7 +11418,7 @@ const STORIES = [
     "subtitle": "Helping within reach",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_066"
   },
   {
@@ -11427,7 +11427,7 @@ const STORIES = [
     "subtitle": "Tawḥīd",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_067"
   },
   {
@@ -11436,7 +11436,7 @@ const STORIES = [
     "subtitle": "Letting go",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_068"
   },
   {
@@ -11445,7 +11445,7 @@ const STORIES = [
     "subtitle": "Self-examination",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_069"
   },
   {
@@ -11454,7 +11454,7 @@ const STORIES = [
     "subtitle": "Making duʿā",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_070"
   },
   {
@@ -11463,7 +11463,7 @@ const STORIES = [
     "subtitle": "Living for Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_071"
   },
   {
@@ -11472,7 +11472,7 @@ const STORIES = [
     "subtitle": "Care for creatures",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_072"
   },
   {
@@ -11481,7 +11481,7 @@ const STORIES = [
     "subtitle": "Sūrat Yā Sīn",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_073"
   },
   {
@@ -11490,7 +11490,7 @@ const STORIES = [
     "subtitle": "Returning to Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_074"
   },
   {
@@ -11499,7 +11499,7 @@ const STORIES = [
     "subtitle": "Justice under pressure",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_075"
   },
   {
@@ -11508,7 +11508,7 @@ const STORIES = [
     "subtitle": "Wisdom and anger",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_076"
   },
   {
@@ -11517,7 +11517,7 @@ const STORIES = [
     "subtitle": "Cooperation",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_077"
   },
   {
@@ -11526,7 +11526,7 @@ const STORIES = [
     "subtitle": "Prayer for others",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_078"
   },
   {
@@ -11535,7 +11535,7 @@ const STORIES = [
     "subtitle": "Fairness at home",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_079"
   },
   {
@@ -11544,7 +11544,7 @@ const STORIES = [
     "subtitle": "Companionship",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_080"
   },
   {
@@ -11553,7 +11553,7 @@ const STORIES = [
     "subtitle": "Equal respect",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_081"
   },
   {
@@ -11562,7 +11562,7 @@ const STORIES = [
     "subtitle": "Restraint and forgiveness",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_082"
   },
   {
@@ -11571,7 +11571,7 @@ const STORIES = [
     "subtitle": "Patience in loss",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_083"
   },
   {
@@ -11580,7 +11580,7 @@ const STORIES = [
     "subtitle": "Pride",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_084"
   },
   {
@@ -11589,7 +11589,7 @@ const STORIES = [
     "subtitle": "Examining our habits",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 2,
+    "questionCount": 10,
     "bankId": "excellent_085"
   },
   {
@@ -11598,7 +11598,7 @@ const STORIES = [
     "subtitle": "Abū Bakr al-Ṣiddīq · Preparing for the Hijrah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_001"
   },
   {
@@ -11607,7 +11607,7 @@ const STORIES = [
     "subtitle": "Abū Bakr al-Ṣiddīq · Reassurance",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_002"
   },
   {
@@ -11616,7 +11616,7 @@ const STORIES = [
     "subtitle": "ʿUmar ibn al-Khaṭṭāb · Embracing Islam",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_003"
   },
   {
@@ -11625,7 +11625,7 @@ const STORIES = [
     "subtitle": "ʿUmar ibn al-Khaṭṭāb · Caring for families",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_004"
   },
   {
@@ -11634,7 +11634,7 @@ const STORIES = [
     "subtitle": "ʿUthmān ibn ʿAffān · Giving water",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_005"
   },
   {
@@ -11643,7 +11643,7 @@ const STORIES = [
     "subtitle": "ʿUthmān ibn ʿAffān · Preserving the Qur’an",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_006"
   },
   {
@@ -11652,7 +11652,7 @@ const STORIES = [
     "subtitle": "ʿAlī ibn Abī Ṭālib · Guidance at Khaybar",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_007"
   },
   {
@@ -11661,7 +11661,7 @@ const STORIES = [
     "subtitle": "ʿAlī ibn Abī Ṭālib · Serving Madinah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_008"
   },
   {
@@ -11670,7 +11670,7 @@ const STORIES = [
     "subtitle": "Ṭalḥah ibn ʿUbaydullāh · Protection at Uḥud",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_009"
   },
   {
@@ -11679,7 +11679,7 @@ const STORIES = [
     "subtitle": "Ṭalḥah ibn ʿUbaydullāh · Generosity",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_010"
   },
   {
@@ -11688,7 +11688,7 @@ const STORIES = [
     "subtitle": "Al-Zubayr ibn al-ʿAwwām · A trusted messenger",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_011"
   },
   {
@@ -11697,7 +11697,7 @@ const STORIES = [
     "subtitle": "Al-Zubayr ibn al-ʿAwwām · Repaying debts",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_012"
   },
   {
@@ -11706,7 +11706,7 @@ const STORIES = [
     "subtitle": "ʿAbd al-Raḥmān ibn ʿAwf · Brotherhood in Madinah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_013"
   },
   {
@@ -11715,7 +11715,7 @@ const STORIES = [
     "subtitle": "ʿAbd al-Raḥmān ibn ʿAwf · Sharing wedding joy",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_014"
   },
   {
@@ -11724,7 +11724,7 @@ const STORIES = [
     "subtitle": "Saʿd ibn Abī Waqqāṣ · Kindness to parents",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_015"
   },
   {
@@ -11733,7 +11733,7 @@ const STORIES = [
     "subtitle": "Saʿd ibn Abī Waqqāṣ · Encouragement at Uḥud",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_016"
   },
   {
@@ -11742,7 +11742,7 @@ const STORIES = [
     "subtitle": "Saʿīd ibn Zayd · Steadfastness",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_017"
   },
   {
@@ -11751,7 +11751,7 @@ const STORIES = [
     "subtitle": "Saʿīd ibn Zayd · Respecting boundaries",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_018"
   },
   {
@@ -11760,7 +11760,7 @@ const STORIES = [
     "subtitle": "Abū ʿUbaydah ibn al-Jarrāḥ · Trustworthiness",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_019"
   },
   {
@@ -11769,7 +11769,7 @@ const STORIES = [
     "subtitle": "Abū ʿUbaydah ibn al-Jarrāḥ · Sharing scarce food",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_020"
   },
   {
@@ -11778,7 +11778,7 @@ const STORIES = [
     "subtitle": "Muʿādh ibn Jabal · Duʿā after prayer",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_021"
   },
   {
@@ -11787,7 +11787,7 @@ const STORIES = [
     "subtitle": "Muʿādh ibn Jabal · Teaching in Yemen",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_022"
   },
   {
@@ -11796,7 +11796,7 @@ const STORIES = [
     "subtitle": "Ḥudhayfah ibn al-Yamān · Forgiveness and grief",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_023"
   },
   {
@@ -11805,7 +11805,7 @@ const STORIES = [
     "subtitle": "Ḥudhayfah ibn al-Yamān · Recognising harm",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_024"
   },
   {
@@ -11814,7 +11814,7 @@ const STORIES = [
     "subtitle": "ʿAbdullāh ibn Rawāḥah · Words of encouragement",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_025"
   },
   {
@@ -11823,7 +11823,7 @@ const STORIES = [
     "subtitle": "ʿAbdullāh ibn Rawāḥah · Responsibility at Muʾtah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_026"
   },
   {
@@ -11832,7 +11832,7 @@ const STORIES = [
     "subtitle": "Muṣʿab ibn ʿUmayr · Teaching the Qur’an",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_027"
   },
   {
@@ -11841,7 +11841,7 @@ const STORIES = [
     "subtitle": "Muṣʿab ibn ʿUmayr · Remembering a teacher",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_028"
   },
   {
@@ -11850,7 +11850,7 @@ const STORIES = [
     "subtitle": "Jaʿfar ibn Abī Ṭālib · Hospitality",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_029"
   },
   {
@@ -11859,7 +11859,7 @@ const STORIES = [
     "subtitle": "Jaʿfar ibn Abī Ṭālib · Migration to Abyssinia",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_030"
   },
   {
@@ -11868,7 +11868,7 @@ const STORIES = [
     "subtitle": "Bilāl ibn Rabāḥ · Faith and freedom",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_031"
   },
   {
@@ -11877,7 +11877,7 @@ const STORIES = [
     "subtitle": "Bilāl ibn Rabāḥ · The adhān",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_032"
   },
   {
@@ -11886,7 +11886,7 @@ const STORIES = [
     "subtitle": "ʿAmr ibn al-Jamūḥ · Thinking about worship",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_033"
   },
   {
@@ -11895,7 +11895,7 @@ const STORIES = [
     "subtitle": "ʿAmr ibn al-Jamūḥ · Dignity and disability",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_034"
   },
   {
@@ -11904,7 +11904,7 @@ const STORIES = [
     "subtitle": "ʿIkrimah ibn Abī Jahl · A change of direction",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_035"
   },
   {
@@ -11913,7 +11913,7 @@ const STORIES = [
     "subtitle": "ʿIkrimah ibn Abī Jahl · Personal responsibility",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_036"
   },
   {
@@ -11922,7 +11922,7 @@ const STORIES = [
     "subtitle": "Abū Ṭalḥah Zayd ibn Sahl · A choice of faith",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_037"
   },
   {
@@ -11931,7 +11931,7 @@ const STORIES = [
     "subtitle": "Abū Ṭalḥah Zayd ibn Sahl · Giving what we cherish",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_038"
   },
   {
@@ -11940,7 +11940,7 @@ const STORIES = [
     "subtitle": "Ubayy ibn Kaʿb · Listening to the Qur’an",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_039"
   },
   {
@@ -11949,7 +11949,7 @@ const STORIES = [
     "subtitle": "Ubayy ibn Kaʿb · Āyat al-Kursī",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "sahaba_040"
   },
   {
@@ -11958,7 +11958,7 @@ const STORIES = [
     "subtitle": "Makkah and the Hijrah · Humility",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_001"
   },
   {
@@ -11967,7 +11967,7 @@ const STORIES = [
     "subtitle": "Makkah and the Hijrah · Life as a trader",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_002"
   },
   {
@@ -11976,7 +11976,7 @@ const STORIES = [
     "subtitle": "Makkah and the Hijrah · Planning the Hijrah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_003"
   },
   {
@@ -11985,7 +11985,7 @@ const STORIES = [
     "subtitle": "Makkah and the Hijrah · Care during disagreement",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_004"
   },
   {
@@ -11994,7 +11994,7 @@ const STORIES = [
     "subtitle": "Revelation and giving · Remembering revelation",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_005"
   },
   {
@@ -12003,7 +12003,7 @@ const STORIES = [
     "subtitle": "Revelation and giving · Learning from a parable",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_006"
   },
   {
@@ -12012,7 +12012,7 @@ const STORIES = [
     "subtitle": "Revelation and giving · Giving freely",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_007"
   },
   {
@@ -12021,7 +12021,7 @@ const STORIES = [
     "subtitle": "Revelation and giving · An endowment",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_008"
   },
   {
@@ -12030,7 +12030,7 @@ const STORIES = [
     "subtitle": "Learning from the Prophet ﷺ and the Companions · Encouraging learners",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_009"
   },
   {
@@ -12039,7 +12039,7 @@ const STORIES = [
     "subtitle": "Learning from the Prophet ﷺ and the Companions · A dream about knowledge",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_010"
   },
   {
@@ -12048,7 +12048,7 @@ const STORIES = [
     "subtitle": "Learning from the Prophet ﷺ and the Companions · A dream about service",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_011"
   },
   {
@@ -12057,7 +12057,7 @@ const STORIES = [
     "subtitle": "Learning from the Prophet ﷺ and the Companions · Consulting the community",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_012"
   },
   {
@@ -12066,7 +12066,7 @@ const STORIES = [
     "subtitle": "Becoming caliph · Choosing a successor",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_013"
   },
   {
@@ -12075,7 +12075,7 @@ const STORIES = [
     "subtitle": "Becoming caliph · The public treasury",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_014"
   },
   {
@@ -12084,7 +12084,7 @@ const STORIES = [
     "subtitle": "Becoming caliph · Dating a document",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_015"
   },
   {
@@ -12093,7 +12093,7 @@ const STORIES = [
     "subtitle": "Becoming caliph · Amīr al-Muʾminīn",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_016"
   },
   {
@@ -12102,7 +12102,7 @@ const STORIES = [
     "subtitle": "A leader’s daily choices · Restraint",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_017"
   },
   {
@@ -12111,7 +12111,7 @@ const STORIES = [
     "subtitle": "A leader’s daily choices · Avoiding special treatment",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_018"
   },
   {
@@ -12120,7 +12120,7 @@ const STORIES = [
     "subtitle": "A leader’s daily choices · Public and private money",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_019"
   },
   {
@@ -12129,7 +12129,7 @@ const STORIES = [
     "subtitle": "A leader’s daily choices · Listening in the marketplace",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_020"
   },
   {
@@ -12138,7 +12138,7 @@ const STORIES = [
     "subtitle": "Families and the marketplace · Learning fair trade",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_021"
   },
   {
@@ -12147,7 +12147,7 @@ const STORIES = [
     "subtitle": "Families and the marketplace · Honesty in private",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_022"
   },
   {
@@ -12156,7 +12156,7 @@ const STORIES = [
     "subtitle": "Families and the marketplace · Listening to families",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_023"
   },
   {
@@ -12165,7 +12165,7 @@ const STORIES = [
     "subtitle": "Families and the marketplace · Kindness to animals",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_024"
   },
   {
@@ -12174,7 +12174,7 @@ const STORIES = [
     "subtitle": "Listening and learning · Asking permission",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_025"
   },
   {
@@ -12183,7 +12183,7 @@ const STORIES = [
     "subtitle": "Listening and learning · Actions and intentions",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_026"
   },
   {
@@ -12192,7 +12192,7 @@ const STORIES = [
     "subtitle": "Listening and learning · Sharing knowledge",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_027"
   },
   {
@@ -12201,7 +12201,7 @@ const STORIES = [
     "subtitle": "Listening and learning · Clear speech",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_028"
   },
   {
@@ -12210,7 +12210,7 @@ const STORIES = [
     "subtitle": "Roads, water and food · Help for travellers",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_029"
   },
   {
@@ -12219,7 +12219,7 @@ const STORIES = [
     "subtitle": "Roads, water and food · Restoring a waterway",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_030"
   },
   {
@@ -12228,7 +12228,7 @@ const STORIES = [
     "subtitle": "Roads, water and food · Sharing hardship",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_031"
   },
   {
@@ -12237,7 +12237,7 @@ const STORIES = [
     "subtitle": "Roads, water and food · Practical help",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_032"
   },
   {
@@ -12246,7 +12246,7 @@ const STORIES = [
     "subtitle": "Relief, prayer and consultation · Organising relief",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_033"
   },
   {
@@ -12255,7 +12255,7 @@ const STORIES = [
     "subtitle": "Relief, prayer and consultation · Prayer in a drought",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_034"
   },
   {
@@ -12264,7 +12264,7 @@ const STORIES = [
     "subtitle": "Relief, prayer and consultation · Seeking advice",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_035"
   },
   {
@@ -12273,7 +12273,7 @@ const STORIES = [
     "subtitle": "Relief, prayer and consultation · Trust and choice",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_036"
   },
   {
@@ -12282,7 +12282,7 @@ const STORIES = [
     "subtitle": "Land, records and justice · Measuring land fairly",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_037"
   },
   {
@@ -12291,7 +12291,7 @@ const STORIES = [
     "subtitle": "Land, records and justice · Keeping public records",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_038"
   },
   {
@@ -12300,7 +12300,7 @@ const STORIES = [
     "subtitle": "Land, records and justice · Advice to judges",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_039"
   },
   {
@@ -12309,7 +12309,7 @@ const STORIES = [
     "subtitle": "Land, records and justice · A choice in a sale",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 3,
+    "questionCount": 10,
     "bankId": "umar_040"
   },
   {
@@ -12318,7 +12318,7 @@ const STORIES = [
     "subtitle": "The Companions",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_bridge"
   },
   {
@@ -12327,7 +12327,7 @@ const STORIES = [
     "subtitle": "The friends of Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_friends"
   },
   {
@@ -12336,7 +12336,7 @@ const STORIES = [
     "subtitle": "Belief, disbelief and fairness",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_neighbour"
   },
   {
@@ -12345,7 +12345,7 @@ const STORIES = [
     "subtitle": "Major sins and repentance",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_ledger"
   },
   {
@@ -12354,7 +12354,7 @@ const STORIES = [
     "subtitle": "Jinn and the unseen",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_voice"
   },
   {
@@ -12363,7 +12363,7 @@ const STORIES = [
     "subtitle": "Sihr, protection and suspicion",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_knot"
   },
   {
@@ -12372,7 +12372,7 @@ const STORIES = [
     "subtitle": "Humility",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_podium"
   },
   {
@@ -12381,7 +12381,7 @@ const STORIES = [
     "subtitle": "Self-control",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_whistle"
   },
   {
@@ -12390,7 +12390,7 @@ const STORIES = [
     "subtitle": "Contentment",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_lens"
   },
   {
@@ -12399,7 +12399,7 @@ const STORIES = [
     "subtitle": "Modesty and privacy",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_curtain"
   },
   {
@@ -12408,7 +12408,7 @@ const STORIES = [
     "subtitle": "Zakat and its recipients",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_fund"
   },
   {
@@ -12417,7 +12417,7 @@ const STORIES = [
     "subtitle": "Calculating zakat on savings",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_forty"
   },
   {
@@ -12426,7 +12426,7 @@ const STORIES = [
     "subtitle": "Voluntary charity",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_ramp"
   },
   {
@@ -12435,7 +12435,7 @@ const STORIES = [
     "subtitle": "The meaning of Hajj",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_ability"
   },
   {
@@ -12444,7 +12444,7 @@ const STORIES = [
     "subtitle": "Essential rites of Hajj",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_plain"
   },
   {
@@ -12453,7 +12453,7 @@ const STORIES = [
     "subtitle": "Following the Hajj journey",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_route"
   },
   {
@@ -12462,7 +12462,7 @@ const STORIES = [
     "subtitle": "Umrah",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_seven"
   },
   {
@@ -12471,7 +12471,7 @@ const STORIES = [
     "subtitle": "Ifrad, Qiran and Tamattu",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_three"
   },
   {
@@ -12480,7 +12480,7 @@ const STORIES = [
     "subtitle": "Hady and sharing food",
     "subjectId": "islamic-history",
     "topicId": "islam_fiqh",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_gift"
   },
   {
@@ -12489,7 +12489,7 @@ const STORIES = [
     "subtitle": "Ziyarah and visiting Madinah",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_visit"
   },
   {
@@ -12498,7 +12498,7 @@ const STORIES = [
     "subtitle": "Remembering Allah at an aqiqah",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_birth"
   },
   {
@@ -12507,7 +12507,7 @@ const STORIES = [
     "subtitle": "Farewell and travel prayers",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_ferry"
   },
   {
@@ -12516,7 +12516,7 @@ const STORIES = [
     "subtitle": "Entering a town and seeking safety",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_town"
   },
   {
@@ -12525,7 +12525,7 @@ const STORIES = [
     "subtitle": "Dua in difficulty and loss",
     "subjectId": "islamic-history",
     "topicId": "islam_worship",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_keys"
   },
   {
@@ -12534,7 +12534,7 @@ const STORIES = [
     "subtitle": "Arabic prepositions, ordinals and fractions",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_tent"
   },
   {
@@ -12543,7 +12543,7 @@ const STORIES = [
     "subtitle": "Hud and the people of Ad",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_columns"
   },
   {
@@ -12552,7 +12552,7 @@ const STORIES = [
     "subtitle": "The warning to Ad",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_cloud"
   },
   {
@@ -12561,7 +12561,7 @@ const STORIES = [
     "subtitle": "Ayyub and patience",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_margin"
   },
   {
@@ -12570,7 +12570,7 @@ const STORIES = [
     "subtitle": "Allah’s mercy to Ayyub",
     "subjectId": "islamic-history",
     "topicId": "islam_prophets",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_spring"
   },
   {
@@ -12579,7 +12579,7 @@ const STORIES = [
     "subtitle": "Madinah and the Battle of Badr",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_badr"
   },
   {
@@ -12588,7 +12588,7 @@ const STORIES = [
     "subtitle": "The Battle of Uhud",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_hill"
   },
   {
@@ -12597,7 +12597,7 @@ const STORIES = [
     "subtitle": "The Battle of the Trench",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_trench"
   },
   {
@@ -12606,7 +12606,7 @@ const STORIES = [
     "subtitle": "The Treaty of Hudaybiyyah",
     "subjectId": "islamic-history",
     "topicId": "islam_seerah",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_treaty"
   },
   {
@@ -12615,7 +12615,7 @@ const STORIES = [
     "subtitle": "Sa’d ibn Abi Waqqas",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_third"
   },
   {
@@ -12624,7 +12624,7 @@ const STORIES = [
     "subtitle": "Abdullah ibn Masud",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_reciter"
   },
   {
@@ -12633,7 +12633,7 @@ const STORIES = [
     "subtitle": "Barakah, known as Umm Ayman",
     "subjectId": "islamic-history",
     "topicId": "islam_history",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_visitor"
   },
   {
@@ -12642,7 +12642,7 @@ const STORIES = [
     "subtitle": "Surah an-Nasr",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_victory"
   },
   {
@@ -12651,7 +12651,7 @@ const STORIES = [
     "subtitle": "Surah al-Kafirun",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_boundary"
   },
   {
@@ -12660,7 +12660,7 @@ const STORIES = [
     "subtitle": "Surah al-Kawthar",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_abundance"
   },
   {
@@ -12669,7 +12669,7 @@ const STORIES = [
     "subtitle": "Surah al-Ma’un",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_loan"
   },
   {
@@ -12678,7 +12678,7 @@ const STORIES = [
     "subtitle": "Surah Quraysh",
     "subjectId": "islamic-history",
     "topicId": "islam_quran",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_caravan"
   },
   {
@@ -12687,7 +12687,7 @@ const STORIES = [
     "subtitle": "Tawbah and making amends",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_return"
   },
   {
@@ -12696,7 +12696,7 @@ const STORIES = [
     "subtitle": "Strength and restraint",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_mat"
   },
   {
@@ -12705,7 +12705,7 @@ const STORIES = [
     "subtitle": "Ulfah and warmth between people",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_greeting"
   },
   {
@@ -12714,7 +12714,7 @@ const STORIES = [
     "subtitle": "Honesty in trade",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_wheel"
   },
   {
@@ -12723,7 +12723,7 @@ const STORIES = [
     "subtitle": "Recognising hypocrisy in conduct",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_signs"
   },
   {
@@ -12732,7 +12732,7 @@ const STORIES = [
     "subtitle": "Hubb and wanting good for others",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_desk"
   },
   {
@@ -12741,7 +12741,7 @@ const STORIES = [
     "subtitle": "Keeping others safe from words and actions",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_hands"
   },
   {
@@ -12750,7 +12750,7 @@ const STORIES = [
     "subtitle": "Takaful and mutual care",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_body"
   },
   {
@@ -12759,7 +12759,7 @@ const STORIES = [
     "subtitle": "Ilm and seeking knowledge",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_path"
   },
   {
@@ -12768,7 +12768,7 @@ const STORIES = [
     "subtitle": "Learning and teaching the Qur’an",
     "subjectId": "islamic-history",
     "topicId": "islam_hadith",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_pair"
   },
   {
@@ -12777,7 +12777,7 @@ const STORIES = [
     "subtitle": "Conviction under pressure",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_pledge"
   },
   {
@@ -12786,7 +12786,7 @@ const STORIES = [
     "subtitle": "Wit and careful questions",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_wit"
   },
   {
@@ -12795,7 +12795,7 @@ const STORIES = [
     "subtitle": "Virtue and kindness to animals",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_shade"
   },
   {
@@ -12804,7 +12804,7 @@ const STORIES = [
     "subtitle": "Devotion through quiet service",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_wings"
   },
   {
@@ -12813,7 +12813,7 @@ const STORIES = [
     "subtitle": "Accepting loss and returning a trust",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_jewel"
   },
   {
@@ -12822,7 +12822,7 @@ const STORIES = [
     "subtitle": "Passing knowledge on",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_legacy"
   },
   {
@@ -12831,7 +12831,7 @@ const STORIES = [
     "subtitle": "Dignity and avoiding ridicule",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_honour"
   },
   {
@@ -12840,7 +12840,7 @@ const STORIES = [
     "subtitle": "Integrity when repaying a debt",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_debt"
   },
   {
@@ -12849,7 +12849,7 @@ const STORIES = [
     "subtitle": "Wisdom and practical knowledge",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_tools"
   },
   {
@@ -12858,7 +12858,7 @@ const STORIES = [
     "subtitle": "Faith, effort and reliance on Allah",
     "subjectId": "islamic-history",
     "topicId": "islam_manners",
-    "questionCount": 4,
+    "questionCount": 10,
     "bankId": "faith6_widow"
   }
 ];

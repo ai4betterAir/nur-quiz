@@ -106,5 +106,73 @@
     "sourceIds": [
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Two Pencils and a Missing Difference”?",
+    "options": [
+      "Keeping others safe from harm includes considering what we share online.",
+      "An opportunity to correct a mistake can come before anyone else discovers it.",
+      "A phrase introducing another telling can explain why two readers have different words."
+    ],
+    "answer": "A phrase introducing another telling can explain why two readers have different words.",
+    "explanation": "A phrase introducing another telling can explain why two readers have different words. Then the text signals another telling, which describes people as wise.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_pencils",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What does “anger” mean in this sentence? “The first description is of people who show forbearance, meaning they can hold back from reacting in anger.”",
+    "options": [
+      "Feeling threatened by danger",
+      "Comfort when a worry eases",
+      "A strong feeling of displeasure"
+    ],
+    "answer": "A strong feeling of displeasure",
+    "explanation": "Here “anger” means “a strong feeling of displeasure”. The first description is of people who show forbearance, meaning they can hold back from reacting in anger.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_pencils",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Two Pencils and a Missing Difference”? “They kept the printed words in their notes and wrote a question for their teacher.”",
+    "options": [
+      "Sami pointed to the same page.",
+      "He rubbed it out.",
+      "Then the text signals another telling, which describes people as wise."
+    ],
+    "answer": "He rubbed it out.",
+    "explanation": "He rubbed it out. They kept the printed words in their notes and wrote a question for their teacher.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_pencils",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Who draws a blue line under the words that introduce the other telling?",
+    "options": [
+      "Layla",
+      "Hasan",
+      "Hana"
+    ],
+    "answer": "Hana",
+    "explanation": "Hana draws a blue line under the words that introduce the other telling.",
+    "learningGroup": "young",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "luqman_more_pencils",
+    "sourceIds": [
+      "book"
+    ]
   }
 ]

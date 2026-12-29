@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “A Companion on the Road”?",
+    "options": [
+      "Her report identifies a specific action at a specific gathering.",
+      "ʿUthmān ibn Ṭalḥah offered practical help on the road to Qubāʾ.",
+      "Ask for different views even when you already have an opinion."
+    ],
+    "answer": "ʿUthmān ibn Ṭalḥah offered practical help on the road to Qubāʾ.",
+    "explanation": "ʿUthmān ibn Ṭalḥah offered practical help on the road to Qubāʾ. Umm Salamah was travelling with her son when she met ʿUthmān ibn Ṭalḥah at al-Tanʿīm.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_escort",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Companion on the Road”? “He asked where they were going and whether anyone else was with them.”",
+    "options": [
+      "Umm Salamah was travelling with her son when she met ʿUthmān ibn Ṭalḥah at al-Tanʿīm.",
+      "Before setting off again he prepared the camel and stood back until she was settled.",
+      "He then returned to Makkah."
+    ],
+    "answer": "Umm Salamah was travelling with her son when she met ʿUthmān ibn Ṭalḥah at al-Tanʿīm.",
+    "explanation": "Umm Salamah was travelling with her son when she met ʿUthmān ibn Ṭalḥah at al-Tanʿīm. He asked where they were going and whether anyone else was with them.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_escort",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “A Companion on the Road”?",
+    "options": [
+      "At the Prophet’s instruction, her husband ʿUthmān ibn ʿAffān stayed in Madinah to care for her.",
+      "In one version the animal then went ahead of the other camels, and Jābir had difficulty slowing it down.",
+      "On hearing that she meant to join her husband in Madinah, ʿUthmān took the camel’s halter and accompanied them."
+    ],
+    "answer": "On hearing that she meant to join her husband in Madinah, ʿUthmān took the camel’s halter and accompanied them.",
+    "explanation": "In “A Companion on the Road” we read, “On hearing that she meant to join her husband in Madinah, ʿUthmān took the camel’s halter and accompanied them.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_escort",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? He tended the ____ and rested separately under a tree.",
+    "options": [
+      "animal",
+      "valley",
+      "mother"
+    ],
+    "answer": "animal",
+    "explanation": "He tended the animal and rested separately under a tree.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_escort",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Before setting off again he prepared the ____ and stood back until she was settled.",
+    "options": [
+      "camel",
+      "distress",
+      "ṭawāf"
+    ],
+    "answer": "camel",
+    "explanation": "Before setting off again he prepared the camel and stood back until she was settled.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_escort",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

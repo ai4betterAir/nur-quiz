@@ -93,5 +93,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “A Thousand Dinars Across the Sea”?",
+    "options": [
+      "The borrower kept trying to repay his debt.",
+      "The name recalls carrying provisions for others.",
+      "A fixed unit makes the arithmetic simple."
+    ],
+    "answer": "The borrower kept trying to repay his debt.",
+    "explanation": "The borrower kept trying to repay his debt. A borrower wanted to repay a debt on time but could find no ship.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "loan_thousand_dinars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Thousand Dinars Across the Sea”? “The report follows both men as they try to honour the same agreement.”",
+    "options": [
+      "A borrower wanted to repay a debt on time but could find no ship.",
+      "A man borrowed one thousand dinars for an agreed period.",
+      "Inside he discovered the payment."
+    ],
+    "answer": "A man borrowed one thousand dinars for an agreed period.",
+    "explanation": "The report follows both men as they try to honour the same agreement. A man borrowed one thousand dinars for an agreed period.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "loan_thousand_dinars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A Thousand Dinars Across the Sea”?",
+    "options": [
+      "The lender found the wood and took it home for fuel.",
+      "Al-Mughīrah agreed and turned back to the visitors.",
+      "At home, her brother reads the copy she kept."
+    ],
+    "answer": "The lender found the wood and took it home for fuel.",
+    "explanation": "In “A Thousand Dinars Across the Sea” we read, “The lender found the wood and took it home for fuel.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "loan_thousand_dinars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Inside he discovered the ____.",
+    "options": [
+      "payment",
+      "migration",
+      "fish"
+    ],
+    "answer": "payment",
+    "explanation": "Inside he discovered the payment.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "loan_thousand_dinars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Unable to find a ship back in time, he sealed the ____ and a letter inside a piece of wood.",
+    "options": [
+      "food",
+      "money",
+      "property"
+    ],
+    "answer": "money",
+    "explanation": "Unable to find a ship back in time, he sealed the money and a letter inside a piece of wood.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "loan_thousand_dinars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

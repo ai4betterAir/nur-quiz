@@ -72,5 +72,113 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “When the Paints Arrived”?",
+    "options": [
+      "Gratitude can lead to sharing. Patience can include taking a useful next step.",
+      "The same child can link two accounts without making the two carers the same person.",
+      "The position of Dāwūd’s story helps explain why it would bring reassurance."
+    ],
+    "answer": "Gratitude can lead to sharing. Patience can include taking a useful next step.",
+    "explanation": "Gratitude can lead to sharing. Patience can include taking a useful next step. In a happy time there is gratitude.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_box",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “different” mean in this sentence? “Their aunt explains a hadith about a believer finding good in different circumstances.”",
+    "options": [
+      "Unlike something else",
+      "One specific thing among several",
+      "Already known or recognised"
+    ],
+    "answer": "Unlike something else",
+    "explanation": "Here “different” means “unlike something else”. Their aunt explains a hadith about a believer finding good in different circumstances.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_box",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “When the Paints Arrived”? “Salma is disappointed, but she checks the delivery note with an adult and starts her sketch while they wait.”",
+    "options": [
+      "Their aunt explains a hadith about a believer finding good in different circumstances.",
+      "She asks which colours Salma needs first.",
+      "Salma’s parcel is still missing."
+    ],
+    "answer": "She asks which colours Salma needs first.",
+    "explanation": "She asks which colours Salma needs first. Salma is disappointed, but she checks the delivery note with an adult and starts her sketch while they wait.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_box",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “When the Paints Arrived”?",
+    "options": [
+      "When Zain returns, his note is still folded.",
+      "Twin cousins order paints for a community exhibition.",
+      "A little paper flower would make each parcel look lovely."
+    ],
+    "answer": "Twin cousins order paints for a community exhibition.",
+    "explanation": "In “When the Paints Arrived” we read, “Twin cousins order paints for a community exhibition.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_box",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Both ____ are due on Friday.",
+    "options": [
+      "names",
+      "pictures",
+      "guests"
+    ],
+    "answer": "pictures",
+    "explanation": "Both pictures are due on Friday.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_box",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Salma’s ____ is still missing.",
+    "options": [
+      "meal",
+      "seat",
+      "parcel"
+    ],
+    "answer": "parcel",
+    "explanation": "Salma’s parcel is still missing.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_box",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

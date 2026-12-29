@@ -55,5 +55,131 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “A Gold Star on the Map”?",
+    "options": [
+      "An outfit can be old, mended and well cared for.",
+      "A masjid is a place for worship and learning.",
+      "I can speak up without promising an outcome."
+    ],
+    "answer": "A masjid is a place for worship and learning.",
+    "explanation": "A masjid is a place for worship and learning. The star marks why this place matters to him.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_map",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “lesson” mean in this sentence? “His sister adds a bench for the lesson.”",
+    "options": [
+      "A piece of work to do",
+      "Something taught or learnt",
+      "An occasion when people come together"
+    ],
+    "answer": "Something taught or learnt",
+    "explanation": "Here “lesson” means “something taught or learnt”. His sister adds a bench for the lesson.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_map",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Gold Star on the Map”? “His sister asks whether that means it is the tallest building.”",
+    "options": [
+      "Bilal explains that the Prophet ﷺ described mosques as the places on earth dearest to Allah.",
+      "Beside the masjid he draws a gold star.",
+      "The library gets a book."
+    ],
+    "answer": "Beside the masjid he draws a gold star.",
+    "explanation": "Beside the masjid he draws a gold star. His sister asks whether that means it is the tallest building.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_map",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who explains that the Prophet ﷺ described mosques as the places on earth dearest to Allah?",
+    "options": [
+      "Salma",
+      "Bilal",
+      "Aisha"
+    ],
+    "answer": "Bilal",
+    "explanation": "Bilal explains that the Prophet ﷺ described mosques as the places on earth dearest to Allah.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_map",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “A Gold Star on the Map”?",
+    "options": [
+      "Yusuf places the prayer beside the block.",
+      "The teacher asks the class to make space.",
+      "The flats on the corner are much taller."
+    ],
+    "answer": "The flats on the corner are much taller.",
+    "explanation": "In “A Gold Star on the Map” we read, “The flats on the corner are much taller.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_map",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? The ____ gets a book.",
+    "options": [
+      "hall",
+      "room",
+      "library"
+    ],
+    "answer": "library",
+    "explanation": "The library gets a book.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_map",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Bilal draws a map of his ____.",
+    "options": [
+      "neighbourhood",
+      "month",
+      "pressure"
+    ],
+    "answer": "neighbourhood",
+    "explanation": "Bilal draws a map of his neighbourhood.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_map",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Sunset at the Water’s Edge”?",
+    "options": [
+      "The Qur’an gives no detailed biography in the cited verses.",
+      "The report about food concerns the value of personal effort.",
+      "The commentator uses a familiar sight to explain the wording."
+    ],
+    "answer": "The commentator uses a familiar sight to explain the wording.",
+    "explanation": "The commentator uses a familiar sight to explain the wording. Ibn Kathīr uses that familiar sight to explain a traveller’s words.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_sunset",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “attention” mean in this sentence? “He draws attention to the words describing what the traveller found and explains them as an account of how the scene looked.”",
+    "options": [
+      "Thankfulness for something received",
+      "Steadiness when facing difficulty",
+      "Careful focus"
+    ],
+    "answer": "Careful focus",
+    "explanation": "Here “attention” means “careful focus”. He draws attention to the words describing what the traveller found and explains them as an account of how the scene looked.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_sunset",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Sunset at the Water’s Edge”? “Watching the sun sink towards the sea, you might say that it dipped into the water.”",
+    "options": [
+      "Ibn Kathīr uses that familiar sight to explain a traveller’s words.",
+      "From that position the sun appears to enter the sea.",
+      "The description connects the setting sun with a spring."
+    ],
+    "answer": "Ibn Kathīr uses that familiar sight to explain a traveller’s words.",
+    "explanation": "Watching the sun sink towards the sea, you might say that it dipped into the water. Ibn Kathīr uses that familiar sight to explain a traveller’s words.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_sunset",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Sunset at the Water’s Edge”?",
+    "options": [
+      "Each breath carries the traveller towards the Hereafter.",
+      "Near its close, the reader hears another description.",
+      "From that position the sun appears to enter the sea."
+    ],
+    "answer": "From that position the sun appears to enter the sea.",
+    "explanation": "In “Sunset at the Water’s Edge” we read, “From that position the sun appears to enter the sea.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_sunset",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? The verse presents the scene through what the ____ found there.",
+    "options": [
+      "traveller",
+      "leader",
+      "neighbour"
+    ],
+    "answer": "traveller",
+    "explanation": "The verse presents the scene through what the traveller found there.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_sunset",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

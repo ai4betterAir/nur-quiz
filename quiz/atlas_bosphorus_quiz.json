@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “A Sea Between Two Straits”?",
+    "options": [
+      "The Sea of Marmara lies between the Bosphorus and the Dardanelles.",
+      "An author and a translator contribute to a book in different ways.",
+      "The Giralda’s ramps help explain how a muezzin could reach the top."
+    ],
+    "answer": "The Sea of Marmara lies between the Bosphorus and the Dardanelles.",
+    "explanation": "The Sea of Marmara lies between the Bosphorus and the Dardanelles. At the other end of the Sea of Marmara the Dardanelles lead to the Aegean.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bosphorus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Sea Between Two Straits”? “The atlas places the European part of Turkey on one shore and the Asian part, Anatolia, on the other.”",
+    "options": [
+      "Write Black Sea, Sea of Marmara and Aegean Sea on three cards.",
+      "The Bosphorus, also called the Istanbul Strait, links the Black Sea to the Sea of Marmara.",
+      "The Sea of Marmara is the card that needs a strait on each side."
+    ],
+    "answer": "The Bosphorus, also called the Istanbul Strait, links the Black Sea to the Sea of Marmara.",
+    "explanation": "The Bosphorus, also called the Istanbul Strait, links the Black Sea to the Sea of Marmara. The atlas places the European part of Turkey on one shore and the Asian part, Anatolia, on the other.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bosphorus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A Sea Between Two Straits”?",
+    "options": [
+      "Bilal clips the boy’s two names together and leaves his uncle’s card separate.",
+      "The atlas provides two more names to fit in the spaces between the cards.",
+      "Southeast of Belgrade lies Smederevo, also called Semendria in Greek."
+    ],
+    "answer": "The atlas provides two more names to fit in the spaces between the cards.",
+    "explanation": "In “A Sea Between Two Straits” we read, “The atlas provides two more names to fit in the spaces between the cards.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bosphorus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The Sea of Marmara is the card that needs a strait on each ____.",
+    "options": [
+      "entrance",
+      "side",
+      "corner"
+    ],
+    "answer": "side",
+    "explanation": "The Sea of Marmara is the card that needs a strait on each side.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bosphorus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The atlas places the European part of Turkey on one ____ and the Asian part, Anatolia, on the other.",
+    "options": [
+      "shore",
+      "west",
+      "city"
+    ],
+    "answer": "shore",
+    "explanation": "The atlas places the European part of Turkey on one shore and the Asian part, Anatolia, on the other.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bosphorus",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

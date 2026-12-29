@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “A Little Shade at Midday”?",
+    "options": [
+      "He took time to prepare a place and offer a cool drink before moving on.",
+      "Al-Mughīrah met the visitors while doing his share of an everyday task.",
+      "Zayd contributed to an earlier collection and a later copying project."
+    ],
+    "answer": "He took time to prepare a place and offer a cool drink before moving on.",
+    "explanation": "He took time to prepare a place and offer a cool drink before moving on. Abū Bakr cooled the milk and took it to the Prophet ﷺ, who was awake.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_shade",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “companion” mean in this sentence? “After a long stretch of travel, Abū Bakr spotted a place where his companion could rest.”",
+    "options": [
+      "Someone being welcomed by a host",
+      "Someone who spends time with another",
+      "The person something belongs to"
+    ],
+    "answer": "Someone who spends time with another",
+    "explanation": "Here “companion” means “someone who spends time with another”. After a long stretch of travel, Abū Bakr spotted a place where his companion could rest.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_shade",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Little Shade at Midday”? “He asked about the flock and whether he could have some milk.”",
+    "options": [
+      "The herdsman agreed.",
+      "Nearby, Abū Bakr met a herdsman.",
+      "After he had drunk, Abū Bakr asked whether they should set out again."
+    ],
+    "answer": "The herdsman agreed.",
+    "explanation": "He asked about the flock and whether he could have some milk. The herdsman agreed.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_shade",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A Little Shade at Midday”?",
+    "options": [
+      "Abū Bakr searched the landscape for shade, found some beside a rock and smoothed the ground.",
+      "When just the two of them remained, the Prophet ﷺ smiled and invited Abū Hurayrah to sit and drink.",
+      "When they asked about milk, the boy explained that the animals had been placed in his care."
+    ],
+    "answer": "Abū Bakr searched the landscape for shade, found some beside a rock and smoothed the ground.",
+    "explanation": "In “A Little Shade at Midday” we read, “Abū Bakr searched the landscape for shade, found some beside a rock and smoothed the ground.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_shade",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? A patch of ____ beside a rock was enough.",
+    "options": [
+      "recitation",
+      "prayer",
+      "shadow"
+    ],
+    "answer": "shadow",
+    "explanation": "A patch of shadow beside a rock was enough.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_shade",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

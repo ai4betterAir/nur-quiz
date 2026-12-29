@@ -74,5 +74,113 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “The Unanswered Postcard”?",
+    "options": [
+      "I can show care for my family without making each kindness depend on a return favour.",
+      "A list and its notes can give different levels of confidence about individual entries.",
+      "Hearing the whole announcement matters because the first assurance was only one of three."
+    ],
+    "answer": "I can show care for my family without making each kindness depend on a return favour.",
+    "explanation": "I can show care for my family without making each kindness depend on a return favour. A person who keeps those ties does more than return a kindness.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_post",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “message” mean in this sentence? “She leaves room for Gran to add a message.”",
+    "options": [
+      "Information passed to someone",
+      "A small part of a larger picture",
+      "A look at how things are alike or different"
+    ],
+    "answer": "Information passed to someone",
+    "explanation": "Here “message” means “information passed to someone”. She leaves room for Gran to add a message.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_post",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “The Unanswered Postcard”? “A person who keeps those ties does more than return a kindness.”",
+    "options": [
+      "There is no demand for a reply.",
+      "Gran shares a teaching about family ties.",
+      "When the tree finally grew its first pear, Lina wanted to tell him."
+    ],
+    "answer": "Gran shares a teaching about family ties.",
+    "explanation": "Gran shares a teaching about family ties. A person who keeps those ties does more than return a kindness.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_post",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who sent a postcard with a drawing of their favourite climbing tree?",
+    "options": [
+      "Amir",
+      "Samira",
+      "Lina"
+    ],
+    "answer": "Lina",
+    "explanation": "Lina sent a postcard with a drawing of their favourite climbing tree.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_post",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “The Unanswered Postcard”?",
+    "options": [
+      "Weeks passed without an answer.",
+      "Sana’s class draws a family tree.",
+      "Lina places each label beside a basket."
+    ],
+    "answer": "Weeks passed without an answer.",
+    "explanation": "In “The Unanswered Postcard” we read, “Weeks passed without an answer.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_post",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Lina draws the pear and asks how the new ____ is growing.",
+    "options": [
+      "garden",
+      "station",
+      "library"
+    ],
+    "answer": "garden",
+    "explanation": "Lina draws the pear and asks how the new garden is growing.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "ilove2_post",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

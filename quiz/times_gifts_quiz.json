@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “An Offer from the King’s Court”?",
+    "options": [
+      "A story can reach a writer through more than one chain of people.",
+      "The courtier carried that understanding back into the royal court.",
+      "I can remember my dependence on Allah even when a task seems easy."
+    ],
+    "answer": "The courtier carried that understanding back into the royal court.",
+    "explanation": "The courtier carried that understanding back into the royal court. A man from a royal court came to a boy carrying gifts.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_gifts",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “account” mean in this sentence? “In the account related by Ṣuhayb, a courtier who had lost his sight heard about a boy who had helped people.”",
+    "options": [
+      "An exchange of spoken ideas",
+      "A description of what happened",
+      "The story of someone’s life"
+    ],
+    "answer": "A description of what happened",
+    "explanation": "Here “account” means “a description of what happened”. In the account related by Ṣuhayb, a courtier who had lost his sight heard about a boy who had helped people.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_gifts",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “An Offer from the King’s Court”? “When he sat again in his usual place, the king wanted to know who had restored it.”",
+    "options": [
+      "In the account related by Ṣuhayb, a courtier who had lost his sight heard about a boy who had helped people.",
+      "The account describes his sight returning.",
+      "The courtier explained that he meant Allah, Lord of both himself and the king."
+    ],
+    "answer": "The account describes his sight returning.",
+    "explanation": "The account describes his sight returning. When he sat again in his usual place, the king wanted to know who had restored it.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_gifts",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “An Offer from the King’s Court”?",
+    "options": [
+      "As the Prophet ﷺ rose to attend to them, his Companions offered to take his place.",
+      "The conversation that followed changed how the man answered a question from his king.",
+      "In this account the Prophet ﷺ prayed sitting beside Abū Bakr, who was standing."
+    ],
+    "answer": "The conversation that followed changed how the man answered a question from his king.",
+    "explanation": "In “An Offer from the King’s Court” we read, “The conversation that followed changed how the man answered a question from his king.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_gifts",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? A man from a royal court came to a boy carrying ____.",
+    "options": [
+      "newcomers",
+      "gifts",
+      "journeys"
+    ],
+    "answer": "gifts",
+    "explanation": "A man from a royal court came to a boy carrying gifts.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_gifts",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

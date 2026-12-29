@@ -78,5 +78,119 @@
       "text-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “The Empty Seat at Lunch”?",
+    "options": [
+      "A report about one person’s motive gives me no licence to guess someone else’s.",
+      "The builders asked for acceptance and pilgrims were called to come from afar.",
+      "Character shows in what we do when feelings or power make fairness difficult."
+    ],
+    "answer": "A report about one person’s motive gives me no licence to guess someone else’s.",
+    "explanation": "A report about one person’s motive gives me no licence to guess someone else’s. Yusuf remembers a report in Ṣaḥīḥ Muslim.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_lunch",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “empty” mean in this sentence? “Yusuf pulls out the empty seat beside him.”",
+    "options": [
+      "Making little noise",
+      "Having great value or meaning",
+      "Containing nothing"
+    ],
+    "answer": "Containing nothing",
+    "explanation": "Here “empty” means “containing nothing”. Yusuf pulls out the empty seat beside him.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_lunch",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Empty Seat at Lunch”? “He recalls how the Prophet repeatedly advised a man to hold his anger in check.”",
+    "options": [
+      "Yusuf pulls out the empty seat beside him.",
+      "Yusuf knows nothing about how much Mariam can move her wrist.",
+      "He takes a breath and asks Mariam whether she would like help opening her lunchbox."
+    ],
+    "answer": "He takes a breath and asks Mariam whether she would like help opening her lunchbox.",
+    "explanation": "He recalls how the Prophet repeatedly advised a man to hold his anger in check. He takes a breath and asks Mariam whether she would like help opening her lunchbox.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_lunch",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who remembers a report in Ṣaḥīḥ Muslim?",
+    "options": [
+      "Layla",
+      "Amir",
+      "Yusuf"
+    ],
+    "answer": "Yusuf",
+    "explanation": "Yusuf remembers a report in Ṣaḥīḥ Muslim.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_lunch",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “The Empty Seat at Lunch”?",
+    "options": [
+      "Yusuf looked at the list and then at the empty bin by the gate.",
+      "A boy notices which hand she is using and starts to scold her.",
+      "Sam marks the right hand, right arm and right foot on his drawing."
+    ],
+    "answer": "A boy notices which hand she is using and starts to scold her.",
+    "explanation": "In “The Empty Seat at Lunch” we read, “A boy notices which hand she is using and starts to scold her.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_lunch",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Mariam joins the lunch ____.",
+    "options": [
+      "table",
+      "explanation",
+      "companion"
+    ],
+    "answer": "table",
+    "explanation": "Mariam joins the lunch table.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "tarbiyah3_lunch",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
   }
 ]

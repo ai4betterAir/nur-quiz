@@ -150,5 +150,43 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "What does “command” mean in this sentence? “A command to leave came at night.”",
+    "options": [
+      "A suggestion about what to do",
+      "An order to do something",
+      "Something someone asks for"
+    ],
+    "answer": "An order to do something",
+    "explanation": "Here “command” means “an order to do something”. A command to leave came at night.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "musa_night_departure",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Night Departure and a Path Through the Sea”? “Pharaoh’s forces followed at sunrise.”",
+    "options": [
+      "A command to leave came at night.",
+      "When the groups saw one another, Mūsā’s companions feared capture.",
+      "The companions of Mūsā saw no way forward, but he was certain that Allah would guide him."
+    ],
+    "answer": "When the groups saw one another, Mūsā’s companions feared capture.",
+    "explanation": "Pharaoh’s forces followed at sunrise. When the groups saw one another, Mūsā’s companions feared capture.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "musa_night_departure",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

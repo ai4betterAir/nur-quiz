@@ -94,5 +94,105 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “A Morning in the Market”?",
+    "options": [
+      "Caravans connected markets across a wide region.",
+      "The name delta recalls a triangular Greek letter.",
+      "Ibn Kathīr explains the reach of the comparison."
+    ],
+    "answer": "Caravans connected markets across a wide region.",
+    "explanation": "Caravans connected markets across a wide region. The atlas describes caravans linking markets in Arabia with Yemen, Syria, al-Ḥīrah and Egypt.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_market",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “attention” mean in this sentence? “The author also draws attention to generosity and helping people in need.”",
+    "options": [
+      "Careful focus",
+      "Steadiness when facing difficulty",
+      "Thankfulness for something received"
+    ],
+    "answer": "Careful focus",
+    "explanation": "Here “attention” means “careful focus”. The author also draws attention to generosity and helping people in need.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_market",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Morning in the Market”? “It lists dates, milk, camel meat and grains among everyday foods.”",
+    "options": [
+      "The atlas describes caravans linking markets in Arabia with Yemen, Syria, al-Ḥīrah and Egypt.",
+      "He holds out the basket so she can fill the bowl herself.",
+      "A brief note names two of the grains, barley and wheat."
+    ],
+    "answer": "A brief note names two of the grains, barley and wheat.",
+    "explanation": "It lists dates, milk, camel meat and grains among everyday foods. A brief note names two of the grains, barley and wheat.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_market",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “A Morning in the Market”?",
+    "options": [
+      "The answer was a small sack of dates.",
+      "Bilal liked helping his brother.",
+      "A merchant opens a sack of grain."
+    ],
+    "answer": "A merchant opens a sack of grain.",
+    "explanation": "In “A Morning in the Market” we read, “A merchant opens a sack of grain.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_market",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? He holds out the ____ so she can fill the bowl herself.",
+    "options": [
+      "basket",
+      "book",
+      "coat"
+    ],
+    "answer": "basket",
+    "explanation": "He holds out the basket so she can fill the bowl herself.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_market",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

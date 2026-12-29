@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “Two Ways into a Book”?",
+    "options": [
+      "A single term in office can overlap several reigns.",
+      "Maps carry much of the story in an atlas.",
+      "Qurtubah is an Arabic name for Córdoba."
+    ],
+    "answer": "Maps carry much of the story in an atlas.",
+    "explanation": "Maps carry much of the story in an atlas. Two classmates open the atlas.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contents",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reader” mean in this sentence? “Each book can help a reader use the other.”",
+    "options": [
+      "Someone paying attention to sounds or speech",
+      "The person who wrote a work",
+      "Someone looking at written words"
+    ],
+    "answer": "Someone looking at written words",
+    "explanation": "Here “reader” means “someone looking at written words”. Each book can help a reader use the other.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contents",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Two Ways into a Book”? “Imagine the two kinds of books Ahmad Adil Kamal describes sitting side by side.”",
+    "options": [
+      "In the history book, maps help explain the writing.",
+      "Both classmates can turn straight to what they need.",
+      "The Byzantine Empire appears in the footnotes column for printed page 51."
+    ],
+    "answer": "In the history book, maps help explain the writing.",
+    "explanation": "Imagine the two kinds of books Ahmad Adil Kamal describes sitting side by side. In the history book, maps help explain the writing.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contents",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Two Ways into a Book”?",
+    "options": [
+      "A heading tells us which question is being explored.",
+      "Imagine that two prepared labels carry the wrong titles.",
+      "Both classmates can turn straight to what they need."
+    ],
+    "answer": "Both classmates can turn straight to what they need.",
+    "explanation": "In “Two Ways into a Book” we read, “Both classmates can turn straight to what they need.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contents",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The contents give ____, maps and footnotes separate columns.",
+    "options": [
+      "headings",
+      "places",
+      "forms"
+    ],
+    "answer": "headings",
+    "explanation": "The contents give headings, maps and footnotes separate columns.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contents",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

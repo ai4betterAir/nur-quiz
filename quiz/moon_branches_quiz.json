@@ -78,5 +78,119 @@
       "text-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Six Names on a Paper Ladder”?",
+    "options": [
+      "The Prophet ﷺ made room for a listener in a crowd.",
+      "Each line on this ladder represents one generation.",
+      "The rediscovery took place long after the story of Hājar."
+    ],
+    "answer": "Each line on this ladder represents one generation.",
+    "explanation": "Each line on this ladder represents one generation. Each step down goes from a father to his son.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which answer matches the clue “Father of Muḥammad ﷺ” in “Six Names on a Paper Ladder”?",
+    "options": [
+      "ʿAbdullāh",
+      "ʿAbd Manāf",
+      "ʿAbd al-Muṭṭalib"
+    ],
+    "answer": "ʿAbdullāh",
+    "explanation": "The last two cards are ʿAbdullāh and his son, the Prophet Muḥammad ﷺ.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Six Names on a Paper Ladder”? “A gust of wind scatters six name cards across the classroom.”",
+    "options": [
+      "One step up takes him to his father.",
+      "Zayd finds a strip of paper with a rule on it.",
+      "Three take him to Hāshim, his great-grandfather."
+    ],
+    "answer": "Zayd finds a strip of paper with a rule on it.",
+    "explanation": "A gust of wind scatters six name cards across the classroom. Zayd finds a strip of paper with a rule on it.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Six Names on a Paper Ladder”?",
+    "options": [
+      "One step up takes him to his father.",
+      "Three lines suit Maryam this morning.",
+      "Nura traces the line back down."
+    ],
+    "answer": "One step up takes him to his father.",
+    "explanation": "In “Six Names on a Paper Ladder” we read, “One step up takes him to his father.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Two take him to his ____.",
+    "options": [
+      "nephew",
+      "grandfather",
+      "father"
+    ],
+    "answer": "grandfather",
+    "explanation": "Two take him to his grandfather.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Six cards need only five ____ to join them.",
+    "options": [
+      "names",
+      "lines",
+      "examples"
+    ],
+    "answer": "lines",
+    "explanation": "Six cards need only five lines to join them.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "moon_branches",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
   }
 ]

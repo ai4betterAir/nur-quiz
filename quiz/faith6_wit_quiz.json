@@ -70,5 +70,113 @@
       "ref-1",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “A Riddle in the Rain”?",
+    "options": [
+      "A useful question tests a possible explanation against evidence.",
+      "An author can record several opinions without endorsing every one.",
+      "A calendar can suggest more precision than the source gives."
+    ],
+    "answer": "A useful question tests a possible explanation against evidence.",
+    "explanation": "A useful question tests a possible explanation against evidence. His third question was who worked above the books.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith6_wit",
+    "sourceIds": [
+      "ref-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Riddle in the Rain”? “The bookseller said it started after the flower stall opened.”",
+    "options": [
+      "His third question was who worked above the books.",
+      "He asked when the dripping began.",
+      "Three stallholders blamed the same leaking roof."
+    ],
+    "answer": "He asked when the dripping began.",
+    "explanation": "He asked when the dripping began. The bookseller said it started after the flower stall opened.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith6_wit",
+    "sourceIds": [
+      "ref-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A Riddle in the Rain”?",
+    "options": [
+      "A third follows the meal until the mat was taken away.",
+      "Each time, the Prophet ﷺ asked the same question.",
+      "A florist watered hanging baskets on the balcony."
+    ],
+    "answer": "A florist watered hanging baskets on the balcony.",
+    "explanation": "In “A Riddle in the Rain” we read, “A florist watered hanging baskets on the balcony.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith6_wit",
+    "sourceIds": [
+      "ref-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? I asked a question that yesterday’s ____ could answer.",
+    "options": [
+      "sunshine",
+      "house",
+      "teacher"
+    ],
+    "answer": "sunshine",
+    "explanation": "“I asked a question that yesterday’s sunshine could answer.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith6_wit",
+    "sourceIds": [
+      "ref-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Three ____ blamed the same leaking roof.",
+    "options": [
+      "underlines",
+      "choices",
+      "stallholders"
+    ],
+    "answer": "stallholders",
+    "explanation": "Three stallholders blamed the same leaking roof.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith6_wit",
+    "sourceIds": [
+      "ref-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Had it happened ____?",
+    "options": [
+      "yesterday",
+      "today",
+      "tonight"
+    ],
+    "answer": "yesterday",
+    "explanation": "Had it happened yesterday?",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith6_wit",
+    "sourceIds": [
+      "ref-1",
+      "book"
+    ]
   }
 ]

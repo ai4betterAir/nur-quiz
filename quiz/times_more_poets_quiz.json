@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Two Poets and a Purse”?",
+    "options": [
+      "A journey at sea can benefit people far from the ship.",
+      "A familiar sound can remind us of an intention.",
+      "Al-Mutalammis worries about the danger of waste."
+    ],
+    "answer": "Al-Mutalammis worries about the danger of waste.",
+    "explanation": "Al-Mutalammis worries about the danger of waste. Picture two purses as you listen to al-Mutalammis.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_poets",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reason” mean in this sentence? “Ḥātim feared that listeners might use such advice as a reason to be miserly.”",
+    "options": [
+      "Why something happens",
+      "A decision between possibilities",
+      "What someone intends to achieve"
+    ],
+    "answer": "Why something happens",
+    "explanation": "Here “reason” means “why something happens”. Ḥātim feared that listeners might use such advice as a reason to be miserly.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_poets",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Two Poets and a Purse”? “The poet favours keeping something in reserve.”",
+    "options": [
+      "Ḥātim heard something in it that worried him, and he answered in verse.",
+      "A much larger one can disappear through waste.",
+      "Al-Qāḍī Abū al-Faraj singles out a thought he admired."
+    ],
+    "answer": "A much larger one can disappear through waste.",
+    "explanation": "A much larger one can disappear through waste. The poet favours keeping something in reserve.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_poets",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Two Poets and a Purse”?",
+    "options": [
+      "The fuller account lets us picture what happened between the first handful and the last.",
+      "In his answering lines he argues that holding tightly to money cannot make it grow.",
+      "The money was still in the traveller’s pocket when the time for the meal had passed."
+    ],
+    "answer": "In his answering lines he argues that holding tightly to money cannot make it grow.",
+    "explanation": "In “Two Poets and a Purse” we read, “In his answering lines he argues that holding tightly to money cannot make it grow.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_poets",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? He wants his ____ to be generous and remember that provision comes anew.",
+    "options": [
+      "parents",
+      "traders",
+      "listeners"
+    ],
+    "answer": "listeners",
+    "explanation": "He wants his listeners to be generous and remember that provision comes anew.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_poets",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

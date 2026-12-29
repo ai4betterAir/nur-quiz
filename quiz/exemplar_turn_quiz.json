@@ -78,5 +78,119 @@
       "text-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “The Rows at Dawn”?",
+    "options": [
+      "Ibn Kathīr places the Ashʿarīs’ arrival earlier than the visit described by ʿImrān.",
+      "The Qur’an gives the direction and the report describes a community responding to it.",
+      "Attributing a number to a particular account makes it possible to compare variants."
+    ],
+    "answer": "The Qur’an gives the direction and the report describes a community responding to it.",
+    "explanation": "The Qur’an gives the direction and the report describes a community responding to it. Qur’an 2:144 gives the instruction to turn towards the Sacred Mosque.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_turn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “command” mean in this sentence? “A command and a story about acting on it answer different questions.”",
+    "options": [
+      "A suggestion about what to do",
+      "Something someone asks for",
+      "An order to do something"
+    ],
+    "answer": "An order to do something",
+    "explanation": "Here “command” means “an order to do something”. A command and a story about acting on it answer different questions.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_turn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which answer matches the clue “Place of prayer” in “The Rows at Dawn”?",
+    "options": [
+      "Fajr",
+      "Qubāʾ",
+      "The Kaʿbah"
+    ],
+    "answer": "Qubāʾ",
+    "explanation": "It was time for Fajr at Qubāʾ.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_turn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “The Rows at Dawn”? “Qur’an 2:144 gives the instruction to turn towards the Sacred Mosque.”",
+    "options": [
+      "The word qiblah means the direction faced in prayer.",
+      "The people turned towards it during the prayer.",
+      "It was time for Fajr at Qubāʾ."
+    ],
+    "answer": "The word qiblah means the direction faced in prayer.",
+    "explanation": "The word qiblah means the direction faced in prayer. Qur’an 2:144 gives the instruction to turn towards the Sacred Mosque.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_turn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “The Rows at Dawn”?",
+    "options": [
+      "Each time a visitor arrived, Abū Mūsā asked him to wait and sought permission.",
+      "Verse 96 describes the shirt being laid over Yaʿqūb’s face and his sight returning.",
+      "The messenger reported that the Prophet ﷺ had been directed to face the Kaʿbah."
+    ],
+    "answer": "The messenger reported that the Prophet ﷺ had been directed to face the Kaʿbah.",
+    "explanation": "In “The Rows at Dawn” we read, “The messenger reported that the Prophet ﷺ had been directed to face the Kaʿbah.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_turn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Ibn ʿUmar’s report in Bukhārī 403 lets us see how news of that ____ reached one congregation.",
+    "options": [
+      "discussion",
+      "instruction",
+      "account"
+    ],
+    "answer": "instruction",
+    "explanation": "Ibn ʿUmar’s report in Bukhārī 403 lets us see how news of that instruction reached one congregation.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "exemplar_turn",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
   }
 ]

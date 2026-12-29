@@ -93,5 +93,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “A Map Made from a List”?",
+    "options": [
+      "More than one change can appear under the same year in a chronology.",
+      "First-hand observations can help later scholars improve an earlier work.",
+      "Check the intended scope of a passage before drawing a general conclusion."
+    ],
+    "answer": "First-hand observations can help later scholars improve an earlier work.",
+    "explanation": "First-hand observations can help later scholars improve an earlier work. Al-Khwārizmī drew on this earlier work to list 2,402 locations.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_coordinates",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “position” mean in this sentence? “A reader could look up the position of an island as well as a city.”",
+    "options": [
+      "The path taken on a journey",
+      "How far apart things are",
+      "Where something is located"
+    ],
+    "answer": "Where something is located",
+    "explanation": "Here “position” means “where something is located”. A reader could look up the position of an island as well as a city.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_coordinates",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Map Made from a List”? “A voyage might end at a harbour, but news of the coast could travel much further.”",
+    "options": [
+      "Ptolemy’s Geography became available in Arabic in the ninth century CE.",
+      "It also describes how Muslim mapmakers combined sailors’ observations with mathematics and the study of the stars.",
+      "He gave each a pair of coordinates, its latitude and longitude."
+    ],
+    "answer": "It also describes how Muslim mapmakers combined sailors’ observations with mathematics and the study of the stars.",
+    "explanation": "It also describes how Muslim mapmakers combined sailors’ observations with mathematics and the study of the stars. A voyage might end at a harbour, but news of the coast could travel much further.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_coordinates",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A Map Made from a List”?",
+    "options": [
+      "Tomorrow she will explain how a person can turn to Allah in trouble and also at the quiet end of an ordinary day.",
+      "The note points out that al-Khwārizmī could improve earlier descriptions where he had detailed local information.",
+      "The atlas connects ancient Hispalis, Arabic Ishbīliyah and Spanish Sevilla with the same city on the Guadalquivir."
+    ],
+    "answer": "The note points out that al-Khwārizmī could improve earlier descriptions where he had detailed local information.",
+    "explanation": "In “A Map Made from a List” we read, “The note points out that al-Khwārizmī could improve earlier descriptions where he had detailed local information.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_coordinates",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? He gave each a pair of ____, its latitude and longitude.",
+    "options": [
+      "writers",
+      "views",
+      "coordinates"
+    ],
+    "answer": "coordinates",
+    "explanation": "He gave each a pair of coordinates, its latitude and longitude.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_coordinates",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

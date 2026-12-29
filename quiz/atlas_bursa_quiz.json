@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “Silk from the Mountain Slopes”?",
+    "options": [
+      "Historical districts may cross present borders.",
+      "The first instruction concerns the crossing.",
+      "İznik and Nicaea are two names for one town."
+    ],
+    "answer": "İznik and Nicaea are two names for one town.",
+    "explanation": "İznik and Nicaea are two names for one town. An old label saying Nicaea and a new label saying İznik could belong to ceramics from the same town.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bursa",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Silk from the Mountain Slopes”? “The notes on the same page take us into the workshops of two Ottoman towns.”",
+    "options": [
+      "Bursa lies on the slopes of Mount Uludağ in northwestern Turkey, near the Sea of Marmara.",
+      "The city served as an early Ottoman capital.",
+      "A photograph of a mosque stands beside a view of Bursa."
+    ],
+    "answer": "A photograph of a mosque stands beside a view of Bursa.",
+    "explanation": "A photograph of a mosque stands beside a view of Bursa. The notes on the same page take us into the workshops of two Ottoman towns.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bursa",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Silk from the Mountain Slopes”?",
+    "options": [
+      "The names and descriptions belong together, so the pupil gives Sukhumi a separate card.",
+      "Bursa lies on the slopes of Mount Uludağ in northwestern Turkey, near the Sea of Marmara.",
+      "Centuries later Edirne served as an Ottoman capital before Constantinople took that role."
+    ],
+    "answer": "Bursa lies on the slopes of Mount Uludağ in northwestern Turkey, near the Sea of Marmara.",
+    "explanation": "In “Silk from the Mountain Slopes” we read, “Bursa lies on the slopes of Mount Uludağ in northwestern Turkey, near the Sea of Marmara.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bursa",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The note on this town mentions its ceramic ____.",
+    "options": [
+      "industry",
+      "sequence",
+      "reader"
+    ],
+    "answer": "industry",
+    "explanation": "The note on this town mentions its ceramic industry.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bursa",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Another caption on the page identifies the Green Mosque of Nicaea and gives the name İznik in ____.",
+    "options": [
+      "ways",
+      "brackets",
+      "periods"
+    ],
+    "answer": "brackets",
+    "explanation": "Another caption on the page identifies the Green Mosque of Nicaea and gives the name İznik in brackets.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_bursa",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

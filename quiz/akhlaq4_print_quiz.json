@@ -74,5 +74,113 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “The Name Below the Picture”?",
+    "options": [
+      "Writing can pass knowledge from one learner to another.",
+      "Returning an object may leave a second wrong to repair.",
+      "I can think about what people need as conditions change."
+    ],
+    "answer": "Returning an object may leave a second wrong to repair.",
+    "explanation": "Returning an object may leave a second wrong to repair. Families who saw only the printed issue still have the wrong information.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_print",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “important” mean in this sentence? “A person can lose something important even when nothing physical is missing.”",
+    "options": [
+      "Containing nothing",
+      "Having great value or meaning",
+      "Not meant for everyone to see or hear"
+    ],
+    "answer": "Having great value or meaning",
+    "explanation": "Here “important” means “having great value or meaning”. A person can lose something important even when nothing physical is missing.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_print",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Name Below the Picture”? “Qur’an 4:58 links returning trusts to their rightful owners with judging fairly.”",
+    "options": [
+      "The next issue carries a correction.",
+      "Yara lends her drawing of the old town to the newsletter team for one issue.",
+      "The editor checks Yara’s original, apologises and corrects the online caption."
+    ],
+    "answer": "The editor checks Yara’s original, apologises and corrects the online caption.",
+    "explanation": "Qur’an 4:58 links returning trusts to their rightful owners with judging fairly. The editor checks Yara’s original, apologises and corrects the online caption.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_print",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “The Name Below the Picture”?",
+    "options": [
+      "The textbook asks how to help someone who is treating another person unfairly.",
+      "Families who saw only the printed issue still have the wrong information.",
+      "The class also remembers the value of wise and kind words in Qur’an 16:125."
+    ],
+    "answer": "Families who saw only the printed issue still have the wrong information.",
+    "explanation": "In “The Name Below the Picture” we read, “Families who saw only the printed issue still have the wrong information.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_print",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Yara lends her ____ of the old town to the newsletter team for one issue.",
+    "options": [
+      "textbook",
+      "recording",
+      "drawing"
+    ],
+    "answer": "drawing",
+    "explanation": "Yara lends her drawing of the old town to the newsletter team for one issue.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_print",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Her drawing is there, but the caption gives someone else the ____.",
+    "options": [
+      "credit",
+      "diagram",
+      "trial"
+    ],
+    "answer": "credit",
+    "explanation": "Her drawing is there, but the caption gives someone else the credit.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_print",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

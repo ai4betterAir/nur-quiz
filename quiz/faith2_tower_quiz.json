@@ -72,5 +72,113 @@
     "sourceIds": [
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “The Clock Without a Voice”?",
+    "options": [
+      "The adhān is a spoken invitation to prayer that also praises Allah.",
+      "A short request for forgiveness can be part of an ordinary day.",
+      "I can remember my dependence on Allah even when a task seems easy."
+    ],
+    "answer": "The adhān is a spoken invitation to prayer that also praises Allah.",
+    "explanation": "The adhān is a spoken invitation to prayer that also praises Allah. The call also praises Allah.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_tower",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “together” mean in this sentence? “The voice reaches beyond the room and invites people to pray together.”",
+    "options": [
+      "Without anyone else",
+      "Two times",
+      "With one another"
+    ],
+    "answer": "With one another",
+    "explanation": "Here “together” means “with one another”. The voice reaches beyond the room and invites people to pray together.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_tower",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Clock Without a Voice”? “Yahya draws a clock beside a tower.”",
+    "options": [
+      "His little brother is outside in the courtyard and cannot see it.",
+      "They discussed a bell and a horn.",
+      "A clock helps him check the time."
+    ],
+    "answer": "A clock helps him check the time.",
+    "explanation": "Yahya draws a clock beside a tower. A clock helps him check the time.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_tower",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “The Clock Without a Voice”?",
+    "options": [
+      "Maghrib begins at sunset.",
+      "The prayer looks forward too.",
+      "The call also praises Allah."
+    ],
+    "answer": "The call also praises Allah.",
+    "explanation": "In “The Clock Without a Voice” we read, “The call also praises Allah.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_tower",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Yahya can read the prayer ____ by the door.",
+    "options": [
+      "timetable",
+      "term",
+      "teacher"
+    ],
+    "answer": "timetable",
+    "explanation": "Yahya can read the prayer timetable by the door.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_tower",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? His little ____ is outside in the courtyard and cannot see it.",
+    "options": [
+      "son",
+      "brother",
+      "father"
+    ],
+    "answer": "brother",
+    "explanation": "His little brother is outside in the courtyard and cannot see it.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_tower",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

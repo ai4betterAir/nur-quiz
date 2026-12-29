@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Two Photographs of Libya”?",
+    "options": [
+      "Libya includes coastal and inland desert regions.",
+      "The name delta recalls a triangular Greek letter.",
+      "Caravans linked markets and created work for guides."
+    ],
+    "answer": "Libya includes coastal and inland desert regions.",
+    "explanation": "Libya includes coastal and inland desert regions. One view belongs to an inland spring and the other to a coastal city.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fezzan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “alone” mean in this sentence? “The captions tell us something the colour of the water alone cannot tell us.”",
+    "options": [
+      "With one another",
+      "By itself, without anything else",
+      "Two times"
+    ],
+    "answer": "By itself, without anything else",
+    "explanation": "Here “alone” means “by itself, without anything else”. The captions tell us something the colour of the water alone cannot tell us.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fezzan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Two Photographs of Libya”? “In one, palms lean over a pool.”",
+    "options": [
+      "The pictures sit side by side.",
+      "In the other, buildings follow a curve of blue water.",
+      "One view belongs to an inland spring and the other to a coastal city."
+    ],
+    "answer": "The pictures sit side by side.",
+    "explanation": "The pictures sit side by side. In one, palms lean over a pool.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fezzan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Two Photographs of Libya”?",
+    "options": [
+      "The atlas places the European part of Turkey on one shore and the Asian part, Anatolia, on the other.",
+      "Much of Fezzan is part of the Sahara, yet the atlas names towns there, including Sabha and Murzuq.",
+      "The towns stay beside the same neighbours, but the direction you look for north on the page changes."
+    ],
+    "answer": "Much of Fezzan is part of the Sahara, yet the atlas names towns there, including Sabha and Murzuq.",
+    "explanation": "In “Two Photographs of Libya” we read, “Much of Fezzan is part of the Sahara, yet the atlas names towns there, including Sabha and Murzuq.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fezzan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? In the other, ____ follow a curve of blue water.",
+    "options": [
+      "rivers",
+      "listeners",
+      "buildings"
+    ],
+    "answer": "buildings",
+    "explanation": "In the other, buildings follow a curve of blue water.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_fezzan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

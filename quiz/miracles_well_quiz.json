@@ -99,5 +99,105 @@
       "book",
       "book2"
     ]
+  },
+  {
+    "question": "What is a key point of “The Volunteer at the Gate”?",
+    "options": [
+      "Twenty-one is the number of dates at the first count.",
+      "Someone can own a useful tool and still be in need.",
+      "He sought permission before admitting each visitor."
+    ],
+    "answer": "He sought permission before admitting each visitor.",
+    "explanation": "He sought permission before admitting each visitor. Each time a visitor arrived, Abū Mūsā asked him to wait and sought permission.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_well",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "What does “garden” mean in this sentence? “A series of questions led him from the mosque to a garden and a task he chose for himself.”",
+    "options": [
+      "Water flowing along a natural channel",
+      "An area where plants are grown",
+      "Land rising high above its surroundings"
+    ],
+    "answer": "An area where plants are grown",
+    "explanation": "Here “garden” means “an area where plants are grown”. A series of questions led him from the mosque to a garden and a task he chose for himself.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_well",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “The Volunteer at the Gate”? “Each received glad news of Paradise.”",
+    "options": [
+      "A series of questions led him from the mosque to a garden and a task he chose for himself.",
+      "Each time a visitor arrived, Abū Mūsā asked him to wait and sought permission.",
+      "By the time ʿUthmān arrived the space there was full, so he sat opposite."
+    ],
+    "answer": "By the time ʿUthmān arrived the space there was full, so he sat opposite.",
+    "explanation": "By the time ʿUthmān arrived the space there was full, so he sat opposite. Each received glad news of Paradise.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_well",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “The Volunteer at the Gate”?",
+    "options": [
+      "The companions pointed Abū Mūsā in the right direction.",
+      "Mūsā asked for ease and for his words to be understood.",
+      "Saʿd ibn Abī Waqqāṣ greeted ʿUthmān and saw him look up."
+    ],
+    "answer": "The companions pointed Abū Mūsā in the right direction.",
+    "explanation": "In “The Volunteer at the Gate” we read, “The companions pointed Abū Mūsā in the right direction.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_well",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book",
+      "book2"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? After greeting him, Abū Mūsā went back to the garden gate and decided to be the ____ that day.",
+    "options": [
+      "crowd",
+      "garment",
+      "doorkeeper"
+    ],
+    "answer": "doorkeeper",
+    "explanation": "After greeting him, Abū Mūsā went back to the garden gate and decided to be the doorkeeper that day.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "miracles_well",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book",
+      "book2"
+    ]
   }
 ]

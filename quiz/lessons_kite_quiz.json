@@ -96,5 +96,105 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “Two Turns with One Kite”?",
+    "options": [
+      "I can check whether both people agree to the plan.",
+      "A wish to belong can influence what seems right.",
+      "Hope gives me a reason to return and repair harm."
+    ],
+    "answer": "I can check whether both people agree to the plan.",
+    "explanation": "I can check whether both people agree to the plan. Both children agree to try it.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_kite",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “difficulty” mean in this sentence? “The verse itself discusses a wife and husband facing a difficulty in their marriage.”",
+    "options": [
+      "A problem that takes effort to overcome",
+      "A way in which two things are unlike",
+      "A possibility of harm"
+    ],
+    "answer": "A problem that takes effort to overcome",
+    "explanation": "Here “difficulty” means “a problem that takes effort to overcome”. The verse itself discusses a wife and husband facing a difficulty in their marriage.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_kite",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Two Turns with One Kite”? “A friend can help both children explain what happened.”",
+    "options": [
+      "He held the reel for ten minutes earlier, but the kite lay on the grass the whole time.",
+      "Sara wants a turn too.",
+      "Their friend asks what each of them means by a turn."
+    ],
+    "answer": "Sara wants a turn too.",
+    "explanation": "A friend can help both children explain what happened. Sara wants a turn too.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_kite",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “Two Turns with One Kite”?",
+    "options": [
+      "The booklet picks out a lesson about reaching an agreement.",
+      "The teacher asks what a line through the pool might suggest.",
+      "Sara underlines what happened to this particular child."
+    ],
+    "answer": "The booklet picks out a lesson about reaching an agreement.",
+    "explanation": "In “Two Turns with One Kite” we read, “The booklet picks out a lesson about reaching an agreement.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_kite",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The next lesson in the booklet points to the ____ between believers.",
+    "options": [
+      "home",
+      "class",
+      "bond"
+    ],
+    "answer": "bond",
+    "explanation": "The next lesson in the booklet points to the bond between believers.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_kite",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

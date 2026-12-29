@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Two Maps Side by Side”?",
+    "options": [
+      "A map can turn in our hands while the directions between places stay the same.",
+      "Malta and the Balearic Islands appear in different parts of the Mediterranean.",
+      "A diagram can organise details of a report without mapping the unseen."
+    ],
+    "answer": "Malta and the Balearic Islands appear in different parts of the Mediterranean.",
+    "explanation": "Malta and the Balearic Islands appear in different parts of the Mediterranean. Across the water from Valencia lie the Balearic Islands.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_malta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “alone” mean in this sentence? “Bringing water to fields is part of Malta’s history that a coastline alone cannot show.”",
+    "options": [
+      "By itself, without anything else",
+      "Two times",
+      "With one another"
+    ],
+    "answer": "By itself, without anything else",
+    "explanation": "Here “alone” means “by itself, without anything else”. Bringing water to fields is part of Malta’s history that a coastline alone cannot show.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_malta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Two Maps Side by Side”? “The map on the right has Spain’s eastern coast along one edge.”",
+    "options": [
+      "Across the water from Valencia lie the Balearic Islands.",
+      "On the left map Malta appears south of Sicily.",
+      "Valletta is its capital."
+    ],
+    "answer": "Across the water from Valencia lie the Balearic Islands.",
+    "explanation": "The map on the right has Spain’s eastern coast along one edge. Across the water from Valencia lie the Balearic Islands.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_malta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “Two Maps Side by Side”?",
+    "options": [
+      "The atlas describes broad groves of date palms, blue water and white sand.",
+      "Start with a familiar shore on each map and the small dots begin to make sense.",
+      "Sidon, called Saida in Arabic, stands on Lebanon’s Mediterranean coast."
+    ],
+    "answer": "Start with a familiar shore on each map and the small dots begin to make sense.",
+    "explanation": "In “Two Maps Side by Side” we read, “Start with a familiar shore on each map and the small dots begin to make sense.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_malta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The accompanying ____ describes a new system of irrigation during Muslim rule.",
+    "options": [
+      "invitation",
+      "account",
+      "passage"
+    ],
+    "answer": "account",
+    "explanation": "The accompanying account describes a new system of irrigation during Muslim rule.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_malta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

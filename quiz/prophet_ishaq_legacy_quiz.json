@@ -1,8 +1,190 @@
 [
- {"question":"How does Qur’an 37:112 describe Isḥāq?","options":["A prophet among the righteous","A ruler without prophethood","A merchant from Egypt","A commander of an army"],"answer":"A prophet among the righteous","explanation":"The verse gives glad tidings of Isḥāq and explicitly calls him a prophet among the righteous.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"prophet_ishaq_legacy","sourceIds":["quran-ishaq-legacy","early-days-ishaq-legacy"]},
- {"question":"Whom does Qur’an 37:113 say Allah blessed?","options":["Ibrāhīm and Isḥāq","Isḥāq and Pharaoh","Yaʿqūb and the king","Yūsuf and his brothers only"],"answer":"Ibrāhīm and Isḥāq","explanation":"Allah states that He blessed Ibrāhīm and Isḥāq.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"prophet_ishaq_legacy","sourceIds":["quran-ishaq-legacy","early-days-ishaq-legacy"]},
- {"question":"What does Qur’an 37:113 teach about the descendants of Ibrāhīm and Isḥāq?","options":["Some would do right and some would plainly wrong themselves","Every descendant would be a prophet","None would ever be tested","All would live in the same land"],"answer":"Some would do right and some would plainly wrong themselves","explanation":"The verse combines blessing with personal moral responsibility among later descendants.","learningGroup":"young","difficulty":"medium","classification":"source-reviewed-v1","storyId":"prophet_ishaq_legacy","sourceIds":["quran-ishaq-legacy","early-days-ishaq-legacy"]},
- {"question":"Which prophetic family line is recalled in the hadith cited in Isḥāq’s chapter?","options":["Yūsuf, son of Yaʿqūb, son of Isḥāq, son of Ibrāhīm","Mūsā, son of Hārūn, son of Dāwūd","Sulaymān, son of Yūsuf, son of Nūḥ","Ismāʿīl, son of Yaʿqūb, son of Lūṭ"],"answer":"Yūsuf, son of Yaʿqūb, son of Isḥāq, son of Ibrāhīm","explanation":"The cited hadith highlights this succession of prophets in an honoured family line.","learningGroup":"young","difficulty":"medium","classification":"source-reviewed-v1","storyId":"prophet_ishaq_legacy","sourceIds":["hadith-noble-line","early-days-ishaq-legacy"]},
- {"question":"How does the supplied chapter introduce its details about Isḥāq’s marriage and twin sons?","options":["As reports from the People of the Scripture","As part of Qur’an 37:112","As the author’s eyewitness account","As a commandment of worship"],"answer":"As reports from the People of the Scripture","explanation":"The chapter explicitly says, ‘The People of the Scripture said,’ before giving those family details.","learningGroup":"senior","difficulty":"medium","classification":"source-reviewed-v1","storyId":"prophet_ishaq_legacy","sourceIds":["early-days-ishaq-legacy"]},
- {"question":"In that reported family background, which son is identified as Israel?","options":["Yaʿqūb","ʿĪsū","Yūsuf","Ismāʿīl"],"answer":"Yaʿqūb","explanation":"The book’s reported background says Yaʿqūb is also known as Israel; this is presented with its reported provenance.","learningGroup":"young","difficulty":"medium","classification":"source-reviewed-v1","storyId":"prophet_ishaq_legacy","sourceIds":["early-days-ishaq-legacy"]}
+  {
+    "question": "How does Qur’an 37:112 describe Isḥāq?",
+    "options": [
+      "A prophet among the righteous",
+      "A ruler without prophethood",
+      "A merchant from Egypt",
+      "A commander of an army"
+    ],
+    "answer": "A prophet among the righteous",
+    "explanation": "The verse gives glad tidings of Isḥāq and explicitly calls him a prophet among the righteous.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ishaq_legacy",
+    "sourceIds": [
+      "quran-ishaq-legacy",
+      "early-days-ishaq-legacy"
+    ]
+  },
+  {
+    "question": "Whom does Qur’an 37:113 say Allah blessed?",
+    "options": [
+      "Ibrāhīm and Isḥāq",
+      "Isḥāq and Pharaoh",
+      "Yaʿqūb and the king",
+      "Yūsuf and his brothers only"
+    ],
+    "answer": "Ibrāhīm and Isḥāq",
+    "explanation": "Allah states that He blessed Ibrāhīm and Isḥāq.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ishaq_legacy",
+    "sourceIds": [
+      "quran-ishaq-legacy",
+      "early-days-ishaq-legacy"
+    ]
+  },
+  {
+    "question": "What does Qur’an 37:113 teach about the descendants of Ibrāhīm and Isḥāq?",
+    "options": [
+      "Some would do right and some would plainly wrong themselves",
+      "Every descendant would be a prophet",
+      "None would ever be tested",
+      "All would live in the same land"
+    ],
+    "answer": "Some would do right and some would plainly wrong themselves",
+    "explanation": "The verse combines blessing with personal moral responsibility among later descendants.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ishaq_legacy",
+    "sourceIds": [
+      "quran-ishaq-legacy",
+      "early-days-ishaq-legacy"
+    ]
+  },
+  {
+    "question": "Which prophetic family line is recalled in the hadith cited in Isḥāq’s chapter?",
+    "options": [
+      "Yūsuf, son of Yaʿqūb, son of Isḥāq, son of Ibrāhīm",
+      "Mūsā, son of Hārūn, son of Dāwūd",
+      "Sulaymān, son of Yūsuf, son of Nūḥ",
+      "Ismāʿīl, son of Yaʿqūb, son of Lūṭ"
+    ],
+    "answer": "Yūsuf, son of Yaʿqūb, son of Isḥāq, son of Ibrāhīm",
+    "explanation": "The cited hadith highlights this succession of prophets in an honoured family line.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ishaq_legacy",
+    "sourceIds": [
+      "hadith-noble-line",
+      "early-days-ishaq-legacy"
+    ]
+  },
+  {
+    "question": "How does the supplied chapter introduce its details about Isḥāq’s marriage and twin sons?",
+    "options": [
+      "As reports from the People of the Scripture",
+      "As part of Qur’an 37:112",
+      "As the author’s eyewitness account",
+      "As a commandment of worship"
+    ],
+    "answer": "As reports from the People of the Scripture",
+    "explanation": "The chapter explicitly says, ‘The People of the Scripture said,’ before giving those family details.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ishaq_legacy",
+    "sourceIds": [
+      "early-days-ishaq-legacy"
+    ]
+  },
+  {
+    "question": "In that reported family background, which son is identified as Israel?",
+    "options": [
+      "Yaʿqūb",
+      "ʿĪsū",
+      "Yūsuf",
+      "Ismāʿīl"
+    ],
+    "answer": "Yaʿqūb",
+    "explanation": "The book’s reported background says Yaʿqūb is also known as Israel; this is presented with its reported provenance.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "prophet_ishaq_legacy",
+    "sourceIds": [
+      "early-days-ishaq-legacy"
+    ]
+  },
+  {
+    "question": "Which lesson best fits “Prophet Isḥāq: Blessing and Legacy”?",
+    "options": [
+      "He urged his household to establish prayer and give zakāh.",
+      "The commentary preserves a suggestion about an untorn shirt.",
+      "The prophetic line runs through Isḥāq and Yaʿqūb to Yūsuf."
+    ],
+    "answer": "The prophetic line runs through Isḥāq and Yaʿqūb to Yūsuf.",
+    "explanation": "The prophetic line runs through Isḥāq and Yaʿqūb to Yūsuf. Isḥāq stands in the honoured prophetic line leading through Yaʿqūb to Yūsuf.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_ishaq_legacy",
+    "sourceIds": [
+      "quran-ishaq-legacy",
+      "hadith-noble-line",
+      "early-days-ishaq-legacy"
+    ]
+  },
+  {
+    "question": "What does “reader” mean in this sentence? “This lineage prepares the reader for the following accounts of Yaʿqūb and Yūsuf.”",
+    "options": [
+      "Someone paying attention to sounds or speech",
+      "Someone looking at written words",
+      "The person who wrote a work"
+    ],
+    "answer": "Someone looking at written words",
+    "explanation": "Here “reader” means “someone looking at written words”. This lineage prepares the reader for the following accounts of Yaʿqūb and Yūsuf.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_ishaq_legacy",
+    "sourceIds": [
+      "quran-ishaq-legacy",
+      "hadith-noble-line",
+      "early-days-ishaq-legacy"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Prophet Isḥāq: Blessing and Legacy”? “The verse prevents a careless claim that noble ancestry guarantees personal righteousness.”",
+    "options": [
+      "Each person remains morally responsible.",
+      "Qur’an 37:112 gives Ibrāhīm glad tidings of Isḥāq and explicitly calls Isḥāq a prophet among the righteous.",
+      "The same passage immediately notes that among their descendants some would do right while others would clearly wrong themselves."
+    ],
+    "answer": "Each person remains morally responsible.",
+    "explanation": "The verse prevents a careless claim that noble ancestry guarantees personal righteousness. Each person remains morally responsible.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_ishaq_legacy",
+    "sourceIds": [
+      "quran-ishaq-legacy",
+      "hadith-noble-line",
+      "early-days-ishaq-legacy"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “Prophet Isḥāq: Blessing and Legacy”?",
+    "options": [
+      "The opening of the chapter on Yūsuf calls it one of the finest, tracing changes from fear to safety, captivity to freedom and division to reunion.",
+      "Because the chapter itself signals this provenance, these details are preserved here as reported background and not presented as wording from Qur’an 37:112–113.",
+      "The Qur’an tells the Prophet Muḥammad to follow the way of Ibrāhīm, who devoted himself to Allah and turned away from associating partners with Him."
+    ],
+    "answer": "Because the chapter itself signals this provenance, these details are preserved here as reported background and not presented as wording from Qur’an 37:112–113.",
+    "explanation": "In “Prophet Isḥāq: Blessing and Legacy” we read, “Because the chapter itself signals this provenance, these details are preserved here as reported background and not presented as wording from Qur’an 37:112–113.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "prophet_ishaq_legacy",
+    "sourceIds": [
+      "quran-ishaq-legacy",
+      "hadith-noble-line",
+      "early-days-ishaq-legacy"
+    ]
+  }
 ]

@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Two Calendars, One Row”?",
+    "options": [
+      "Use the atlas definition of an Arabic mile when comparing its distances.",
+      "If two passages appear to disagree, preserve both references for review.",
+      "First-hand observations can help later scholars improve an earlier work."
+    ],
+    "answer": "If two passages appear to disagree, preserve both references for review.",
+    "explanation": "If two passages appear to disagree, preserve both references for review. Keep both page references and check another historical source before settling on a date.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_columns",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “careful” mean in this sentence? “A careful reader follows a place name across both calendars and then checks a second passage.”",
+    "options": [
+      "Able to wait or endure without giving up",
+      "Feeling thankful",
+      "Taking steps to avoid mistakes"
+    ],
+    "answer": "Taking steps to avoid mistakes",
+    "explanation": "Here “careful” means “taking steps to avoid mistakes”. A careful reader follows a place name across both calendars and then checks a second passage.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_columns",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Two Calendars, One Row”? “The chronicle places a Hijri date beside a date in the Common Era, followed by an event.”",
+    "options": [
+      "The city note starts Bursa’s time as an Ottoman capital in 1326.",
+      "In the entries about Constantinople, also called Istanbul, the year 857 AH sits beside 1453 CE.",
+      "A careful reader follows a place name across both calendars and then checks a second passage."
+    ],
+    "answer": "In the entries about Constantinople, also called Istanbul, the year 857 AH sits beside 1453 CE.",
+    "explanation": "The chronicle places a Hijri date beside a date in the Common Era, followed by an event. In the entries about Constantinople, also called Istanbul, the year 857 AH sits beside 1453 CE.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_columns",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Two Calendars, One Row”?",
+    "options": [
+      "Turn the page and the same river appears in a note on Hungary.",
+      "Musa’s teacher asks him to read the date and then says he is right.",
+      "The city note starts Bursa’s time as an Ottoman capital in 1326."
+    ],
+    "answer": "The city note starts Bursa’s time as an Ottoman capital in 1326.",
+    "explanation": "In “Two Calendars, One Row” we read, “The city note starts Bursa’s time as an Ottoman capital in 1326.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_columns",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? The ____ lists the taking of Brusa, another spelling of Bursa, in 1327.",
+    "options": [
+      "chronicle",
+      "edition",
+      "entry"
+    ],
+    "answer": "chronicle",
+    "explanation": "The chronicle lists the taking of Brusa, another spelling of Bursa, in 1327.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_columns",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

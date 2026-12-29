@@ -70,5 +70,107 @@
     "sourceIds": [
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “The Tile With Two Labels”?",
+    "options": [
+      "The word chosen for the unit determines how precise a timeline can be.",
+      "The isnād traces transmission and the matn contains the reported text.",
+      "An Arabic colour label and a shape label can describe the same tile."
+    ],
+    "answer": "An Arabic colour label and a shape label can describe the same tile.",
+    "explanation": "An Arabic colour label and a shape label can describe the same tile. The first sort used colour.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_tiles",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What does “different” mean in this sentence? “The class reads a verse about different colours in creation.”",
+    "options": [
+      "One specific thing among several",
+      "Already known or recognised",
+      "Unlike something else"
+    ],
+    "answer": "Unlike something else",
+    "explanation": "Here “different” means “unlike something else”. The class reads a verse about different colours in creation.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_tiles",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Tile With Two Labels”? “Her partner points to the headings.”",
+    "options": [
+      "The first sort used colour.",
+      "At the craft table, Lina sorts tiles for a mosaic.",
+      "She learns four Arabic labels."
+    ],
+    "answer": "The first sort used colour.",
+    "explanation": "Her partner points to the headings. The first sort used colour.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_tiles",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Who chooses a red triangle next?",
+    "options": [
+      "Maya",
+      "Lina",
+      "Nadia"
+    ],
+    "answer": "Lina",
+    "explanation": "Lina chooses a red triangle next.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_tiles",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “The Tile With Two Labels”?",
+    "options": [
+      "The Arabic words for the game come from the textbook chart.",
+      "A visitor could describe exactly what she carried on her tray.",
+      "Next come ath-Thulāthāʾ, Tuesday, and al-Arbiʿāʾ, Wednesday."
+    ],
+    "answer": "The Arabic words for the game come from the textbook chart.",
+    "explanation": "In “The Tile With Two Labels” we read, “The Arabic words for the game come from the textbook chart.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_tiles",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? At the craft ____, Lina sorts tiles for a mosaic.",
+    "options": [
+      "explanation",
+      "table",
+      "teacher"
+    ],
+    "answer": "table",
+    "explanation": "At the craft table, Lina sorts tiles for a mosaic.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_tiles",
+    "sourceIds": [
+      "book"
+    ]
   }
 ]

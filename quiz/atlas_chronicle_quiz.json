@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “The Letter That Arrived Too Soon”?",
+    "options": [
+      "An undated account may still contain clues to time.",
+      "Pharaoh asked for a meeting both sides would attend.",
+      "The palms are the remembered feature of the land."
+    ],
+    "answer": "An undated account may still contain clues to time.",
+    "explanation": "An undated account may still contain clues to time. The other allows enough time for delivery.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_chronicle",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reader” mean in this sentence? “To confirm the later one, you would still look for another clue, perhaps a festival mentioned by the reader.”",
+    "options": [
+      "Someone saying something aloud",
+      "Someone looking at written words",
+      "The person who wrote a work"
+    ],
+    "answer": "Someone looking at written words",
+    "explanation": "Here “reader” means “someone looking at written words”. To confirm the later one, you would still look for another clue, perhaps a festival mentioned by the reader.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_chronicle",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Letter That Arrived Too Soon”? “The introduction to the atlas chronology describes several clues an editor can compare.”",
+    "options": [
+      "The other allows enough time for delivery.",
+      "The atlas describes weighing the accounts and checking clues such as the season, a festival or a day of the week.",
+      "Some narrators supplied a date, some left it out and others gave conflicting dates."
+    ],
+    "answer": "Some narrators supplied a date, some left it out and others gave conflicting dates.",
+    "explanation": "The introduction to the atlas chronology describes several clues an editor can compare. Some narrators supplied a date, some left it out and others gave conflicting dates.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_chronicle",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “The Letter That Arrived Too Soon”?",
+    "options": [
+      "The other condition left the reader free to consider whether the request suited their principles and circumstances.",
+      "The atlas describes weighing the accounts and checking clues such as the season, a festival or a day of the week.",
+      "In his discussion of Ṣāliḥ’s people, the author describes wrongdoing that grew more serious over time."
+    ],
+    "answer": "The atlas describes weighing the accounts and checking clues such as the season, a festival or a day of the week.",
+    "explanation": "In “The Letter That Arrived Too Soon” we read, “The atlas describes weighing the accounts and checking clues such as the season, a festival or a day of the week.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_chronicle",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? One comes before the ____ wrote it.",
+    "options": [
+      "peninsula",
+      "sender",
+      "town"
+    ],
+    "answer": "sender",
+    "explanation": "One comes before the sender wrote it.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_chronicle",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

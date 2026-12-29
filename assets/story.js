@@ -83,9 +83,9 @@ function addGuidePart(card, story, section, number, quiz) {
   card.append(actions);
 }
 
-function addGuideActions(quiz, actions, story) {
-  quiz.textContent = route ? "Practise this reading" : "Practise across the guide";
-  const test = node("a", "story-button secondary", "Take a test");
+function addQuizActions(quiz, actions, story) {
+  quiz.textContent = route || !story.topicGuide ? "Practise this reading" : "Practise across the guide";
+  const test = node("a", "story-button secondary", "Test Yourself");
   test.href = quiz.href.replace("mode=practice", "mode=test");
   actions.insertBefore(test, quiz.nextSibling);
 }
@@ -158,7 +158,7 @@ function workbookActivity(activity) {
   return panel;
 }
 
-async function load(){if(!/^[a-z0-9_]+$/.test(storyId))throw Error("Choose a valid story.");const response=await fetch("stories/"+storyId+".json");if(!response.ok)throw Error("This story is not available.");const story=await response.json();
+async function load(){if(!/^[a-z0-9_]+$/.test(storyId))throw Error("Choose a valid story.");const response=await fetch("stories/"+storyId+".json?v=10q");if(!response.ok)throw Error("This story is not available.");const story=await response.json();
 const entry=STORIES.find(item=>item.id===story.id);
 if(!entry)throw Error("The quiz for this story is unavailable.");
 const shell=node("div","story-shell"),crumb=node("p","story-crumb"),home=node("a","","Home"),islamic=node("a","","Islamic Studies");home.href="index.html";islamic.href="islamic-history.html";crumb.append(home," / ",islamic," / ",story.title);const hero=node("section","story-hero"),kicker=node("span","story-kicker","Explore · Read · Check sources"),h1=node("h1","",story.title),subtitle=node("p","",story.subtitle),actions=node("div","story-actions"),quiz=node("a","story-button","Take the "+entry.questionCount+"-question quiz"),back=node("a","story-button secondary","Back to Islamic Studies");quiz.href="quiz.html?subject="+encodeURIComponent(story.subjectId)+"&topic="+encodeURIComponent(story.topicId)+"&story="+encodeURIComponent(story.id)+"&mode=practice&group=all&difficulty=all";back.href="islamic-history.html";if (route) {
@@ -173,7 +173,7 @@ const shell=node("div","story-shell"),crumb=node("p","story-crumb"),home=node("a
   }
 }
 actions.append(quiz,back);
-if(story.topicGuide || route) addGuideActions(quiz,actions,story);
+addQuizActions(quiz,actions,story);
 if (route && !route.part) quiz.textContent = "Practice · " + entry.questionCount + " questions";
 hero.dataset.story=story.id;hero.append(kicker,h1,subtitle,actions);const disclosure=node("aside","story-disclosure",story.editorialNote),summary=node("section","story-summary");summary.append(node("h2","",story.topicGuide?"In this guide":"Story overview"),node("p","",story.summary));shell.append(crumb,hero,disclosure,summary);for(const [i,section] of story.sections.entries()){if (route?.part && i+1 !== Number(route.part)) continue;const card=node("section","story-section");card.dataset.certainty=section.certainty;card.append(node("span","story-label",section.label),node("h2","",section.heading));section.paragraphs.forEach(text=>card.append(node("p","",text)));if (story.topicGuide) addGuidePart(card,story,section,i+1,quiz);shell.append(card)}
 if (story.workbookActivity) shell.append(workbookActivity(story.workbookActivity));

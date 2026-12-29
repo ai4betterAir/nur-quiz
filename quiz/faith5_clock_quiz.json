@@ -74,5 +74,119 @@
       "text-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “The Clock in the Quiet Room”?",
+    "options": [
+      "I can show a buyer what I would want to see.",
+      "A fair draw has a limited purpose when claims are equal.",
+      "Being ready for prayer includes checking its time."
+    ],
+    "answer": "Being ready for prayer includes checking its time.",
+    "explanation": "Being ready for prayer includes checking its time. The room is ready too.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_clock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “teacher” mean in this sentence? “Her teacher points at the clock.”",
+    "options": [
+      "Someone living nearby",
+      "A person studying with a teacher",
+      "Someone who helps others learn"
+    ],
+    "answer": "Someone who helps others learn",
+    "explanation": "Here “teacher” means “someone who helps others learn”. Her teacher points at the clock.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_clock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “The Clock in the Quiet Room”? “Nura adds a clock symbol beside the water and direction symbols on her list.”",
+    "options": [
+      "Nura has made wuḍūʾ, the washing for prayer.",
+      "She is ready to put a tick beside every item on her list.",
+      "The Qur’an describes prayer at prescribed times."
+    ],
+    "answer": "The Qur’an describes prayer at prescribed times.",
+    "explanation": "The Qur’an describes prayer at prescribed times. Nura adds a clock symbol beside the water and direction symbols on her list.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_clock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who has made wuḍūʾ, the washing for prayer?",
+    "options": [
+      "Nura",
+      "Amir",
+      "Zayd"
+    ],
+    "answer": "Nura",
+    "explanation": "Nura has made wuḍūʾ, the washing for prayer.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_clock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “The Clock in the Quiet Room”?",
+    "options": [
+      "At Fajr, Faris hears the words about prayer being better than sleep.",
+      "The passage describes the wind moving gently at Sulaymān’s direction.",
+      "The class explores a nearby display and returns when the time begins."
+    ],
+    "answer": "The class explores a nearby display and returns when the time begins.",
+    "explanation": "In “The Clock in the Quiet Room” we read, “The class explores a nearby display and returns when the time begins.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_clock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? She is ready to put a tick beside every item on her ____.",
+    "options": [
+      "list",
+      "notebook",
+      "map"
+    ],
+    "answer": "list",
+    "explanation": "She is ready to put a tick beside every item on her list.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith5_clock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
   }
 ]

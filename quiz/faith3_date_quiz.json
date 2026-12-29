@@ -71,5 +71,113 @@
     "sourceIds": [
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “A Question About Thursday”?",
+    "options": [
+      "Al-Fātiḥah directs us to Allah as Master of the Day of Judgement.",
+      "A respectful question can help a teacher and the whole class.",
+      "A preference can be expressed without finding fault with food."
+    ],
+    "answer": "A respectful question can help a teacher and the whole class.",
+    "explanation": "A respectful question can help a teacher and the whole class. Thursday belongs to the other class.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_date",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “already” mean in this sentence? “Two friends have already started writing Thursday in their diaries.”",
+    "options": [
+      "Before a particular time",
+      "After a particular time",
+      "Before the time being discussed"
+    ],
+    "answer": "Before the time being discussed",
+    "explanation": "Here “already” means “before the time being discussed”. Two friends have already started writing Thursday in their diaries.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_date",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Question About Thursday”? “Their lesson on teachers includes offering a correction respectfully.”",
+    "options": [
+      "The class also remembers the value of wise and kind words in Qur’an 16:125.",
+      "He corrects the board before the bell.",
+      "Mr Karim tells the class that the library visit is on Thursday."
+    ],
+    "answer": "He corrects the board before the bell.",
+    "explanation": "He corrects the board before the bell. Their lesson on teachers includes offering a correction respectfully.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_date",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who looks at the class number on the notice?",
+    "options": [
+      "Hana",
+      "Nadia",
+      "Dawud"
+    ],
+    "answer": "Hana",
+    "explanation": "Hana looks at the class number on the notice.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_date",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “A Question About Thursday”?",
+    "options": [
+      "On the way home, Maryam tells Dad she learnt about a kite in the Qur’an.",
+      "The teacher asks the class to find three ways to practise ṭahārah, or purity.",
+      "The class also remembers the value of wise and kind words in Qur’an 16:125."
+    ],
+    "answer": "The class also remembers the value of wise and kind words in Qur’an 16:125.",
+    "explanation": "In “A Question About Thursday” we read, “The class also remembers the value of wise and kind words in Qur’an 16:125.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_date",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Mr Karim tells the class that the library ____ is on Thursday.",
+    "options": [
+      "visit",
+      "clock",
+      "stack"
+    ],
+    "answer": "visit",
+    "explanation": "Mr Karim tells the class that the library visit is on Thursday.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_date",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

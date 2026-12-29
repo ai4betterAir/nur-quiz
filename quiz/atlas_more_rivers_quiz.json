@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “Two Meetings on the Danube”?",
+    "options": [
+      "Standing side by side can make a demonstration easier to follow.",
+      "Belgrade stands at the confluence of the Sava and the Danube.",
+      "Bilāl’s verses express how much he missed familiar places."
+    ],
+    "answer": "Belgrade stands at the confluence of the Sava and the Danube.",
+    "explanation": "Belgrade stands at the confluence of the Sava and the Danube. Belgrade, Serbia’s capital, stands at the meeting of the Sava and the Danube.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_rivers",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “different” mean in this sentence? “The two missing labels now have different clues.”",
+    "options": [
+      "One specific thing among several",
+      "Unlike something else",
+      "Kept apart"
+    ],
+    "answer": "Unlike something else",
+    "explanation": "Here “different” means “unlike something else”. The two missing labels now have different clues.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_rivers",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Two Meetings on the Danube”? “Both cities stand by the Danube.”",
+    "options": [
+      "The two missing labels now have different clues.",
+      "Two city labels have faded on a map.",
+      "Southeast of Belgrade lies Smederevo, also called Semendria in Greek."
+    ],
+    "answer": "Two city labels have faded on a map.",
+    "explanation": "Two city labels have faded on a map. Both cities stand by the Danube.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_rivers",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Two Meetings on the Danube”?",
+    "options": [
+      "Another caption on the page identifies the Green Mosque of Nicaea and gives the name İznik in brackets.",
+      "The atlas puts it on the right bank of the Danube, near the point where the Morava joins the larger river.",
+      "Further along, two town names look so similar that a reader might wonder if the printer made a mistake."
+    ],
+    "answer": "The atlas puts it on the right bank of the Danube, near the point where the Morava joins the larger river.",
+    "explanation": "In “Two Meetings on the Danube” we read, “The atlas puts it on the right bank of the Danube, near the point where the Morava joins the larger river.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_rivers",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Can we replace the labels using the ____ of the smaller rivers that join it?",
+    "options": [
+      "details",
+      "points",
+      "names"
+    ],
+    "answer": "names",
+    "explanation": "Can we replace the labels using the names of the smaller rivers that join it?",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_rivers",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

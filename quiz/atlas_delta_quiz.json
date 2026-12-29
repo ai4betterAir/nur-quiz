@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “A Letter at the Mouth of the Nile”?",
+    "options": [
+      "Bursa’s story includes a court and a silk industry.",
+      "The name delta recalls a triangular Greek letter.",
+      "Position and height answer different questions."
+    ],
+    "answer": "The name delta recalls a triangular Greek letter.",
+    "explanation": "The name delta recalls a triangular Greek letter. Together they outline a shape like the Greek capital letter delta, Δ.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_delta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “river” mean in this sentence? “The atlas explains how geographers came to use this name for similar land at other river mouths.”",
+    "options": [
+      "Low land between hills",
+      "Water flowing along a natural channel",
+      "Land rising high above its surroundings"
+    ],
+    "answer": "Water flowing along a natural channel",
+    "explanation": "Here “river” means “water flowing along a natural channel”. The atlas explains how geographers came to use this name for similar land at other river mouths.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_delta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Letter at the Mouth of the Nile”? “Trace the channels inland and the wide shape narrows.”",
+    "options": [
+      "As the Nile approaches the Mediterranean Sea it divides into channels.",
+      "The map labels Rosetta, also written Rashid, towards the west and Damietta, also written Dimyat, towards the east.",
+      "One blue line gives way to several."
+    ],
+    "answer": "The map labels Rosetta, also written Rashid, towards the west and Damietta, also written Dimyat, towards the east.",
+    "explanation": "The map labels Rosetta, also written Rashid, towards the west and Damietta, also written Dimyat, towards the east. Trace the channels inland and the wide shape narrows.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_delta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A Letter at the Mouth of the Nile”?",
+    "options": [
+      "The river continues south on the page as one main line.",
+      "The atlas gives two forms of its name, ʿĀnah and ʿĀnat.",
+      "Noura drew a blue line beyond the edge of the first box."
+    ],
+    "answer": "The river continues south on the page as one main line.",
+    "explanation": "In “A Letter at the Mouth of the Nile” we read, “The river continues south on the page as one main line.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_delta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Between them a shape ____ out like a fan.",
+    "options": [
+      "opens",
+      "places",
+      "stands"
+    ],
+    "answer": "opens",
+    "explanation": "Between them a shape opens out like a fan.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_delta",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

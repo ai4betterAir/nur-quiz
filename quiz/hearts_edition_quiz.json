@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Why Keep a Weak Report?”?",
+    "options": [
+      "The preface explains how the editors compared copies.",
+      "The space between two fingers illustrates nearness.",
+      "The cited explanation of strength concerns devotion."
+    ],
+    "answer": "The preface explains how the editors compared copies.",
+    "explanation": "The preface explains how the editors compared copies. If the editors had doubts, why did they leave it in?",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_edition",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “understand” mean in this sentence? “They wanted to keep the details a reader needed to understand an event.”",
+    "options": [
+      "Talk about something with others",
+      "Grasp the meaning of something",
+      "Share the same view"
+    ],
+    "answer": "Grasp the meaning of something",
+    "explanation": "Here “understand” means “grasp the meaning of something”. They wanted to keep the details a reader needed to understand an event.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_edition",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Why Keep a Weak Report?”? “Seeing a story in the volume is only the beginning of checking its status.”",
+    "options": [
+      "The idea of shortening the history came up when the general manager of Darussalam visited an office in Damascus.",
+      "The team explains why it could be useful to keep such an example with a clear warning.",
+      "The preface offers a reason worth remembering."
+    ],
+    "answer": "The team explains why it could be useful to keep such an example with a clear warning.",
+    "explanation": "The team explains why it could be useful to keep such an example with a clear warning. Seeing a story in the volume is only the beginning of checking its status.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_edition",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Why Keep a Weak Report?”?",
+    "options": [
+      "A team including Zayd ibn Thābit prepared copies.",
+      "The preface offers a reason worth remembering.",
+      "The twelve sheep are an example to think through."
+    ],
+    "answer": "The preface offers a reason worth remembering.",
+    "explanation": "In “Why Keep a Weak Report?” we read, “The preface offers a reason worth remembering.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_edition",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Comparing the copies helped the team address gaps and ____ before shortening the work.",
+    "options": [
+      "lives",
+      "events",
+      "disagreements"
+    ],
+    "answer": "disagreements",
+    "explanation": "Comparing the copies helped the team address gaps and disagreements before shortening the work.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_edition",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

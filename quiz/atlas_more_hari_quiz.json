@@ -93,5 +93,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Following the Hari Rud”?",
+    "options": [
+      "Abū Sufyān described what it was like to be in the court.",
+      "The verse describes the servant through mercy and knowledge.",
+      "A road connects Sarakhs in Iran to Serakhs in Turkmenistan."
+    ],
+    "answer": "A road connects Sarakhs in Iran to Serakhs in Turkmenistan.",
+    "explanation": "A road connects Sarakhs in Iran to Serakhs in Turkmenistan. A road connects the two towns.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_hari",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “change” mean in this sentence? “Here even a small change in spelling is worth a second look.”",
+    "options": [
+      "Finish a task",
+      "A difference from how things were before",
+      "Look for something"
+    ],
+    "answer": "A difference from how things were before",
+    "explanation": "Here “change” means “a difference from how things were before”. Here even a small change in spelling is worth a second look.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_hari",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Following the Hari Rud”? “Further along, two town names look so similar that a reader might wonder if the printer made a mistake.”",
+    "options": [
+      "Here even a small change in spelling is worth a second look.",
+      "Herat is easy to spot in the atlas once you find the right river.",
+      "The Hari Rud runs past Herat in Afghanistan."
+    ],
+    "answer": "Herat is easy to spot in the atlas once you find the right river.",
+    "explanation": "Herat is easy to spot in the atlas once you find the right river. Further along, two town names look so similar that a reader might wonder if the printer made a mistake.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_hari",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Following the Hari Rud”?",
+    "options": [
+      "A traveller kept looking for particular places along the road.",
+      "A similar exchange followed about the month and then the town.",
+      "A short entry names some things for which the city was known."
+    ],
+    "answer": "A short entry names some things for which the city was known.",
+    "explanation": "In “Following the Hari Rud” we read, “A short entry names some things for which the city was known.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_hari",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? The same river ____ includes Sarakhs in Iran.",
+    "options": [
+      "expression",
+      "postcard",
+      "basin"
+    ],
+    "answer": "basin",
+    "explanation": "The same river basin includes Sarakhs in Iran.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_hari",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

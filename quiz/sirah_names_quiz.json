@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “Two Ways to Read a List”?",
+    "options": [
+      "The welcome for the king’s representatives recalled an earlier kindness in Abyssinia.",
+      "The arrangement of names affects how easily readers can answer different questions.",
+      "A careful messenger preserves the lesson for someone who could not be there."
+    ],
+    "answer": "The arrangement of names affects how easily readers can answer different questions.",
+    "explanation": "The arrangement of names affects how easily readers can answer different questions. Look at how the names are arranged, though, and the page can answer a historian’s question.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_names",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “mention” mean in this sentence? “Some entries mention different forms of a name or note that another writer did not include it.”",
+    "options": [
+      "Look for similarities and differences",
+      "Give details about",
+      "Refer to something briefly"
+    ],
+    "answer": "Refer to something briefly",
+    "explanation": "Here “mention” means “refer to something briefly”. Some entries mention different forms of a name or note that another writer did not include it.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_names",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Two Ways to Read a List”? “Look at how the names are arranged, though, and the page can answer a historian’s question.”",
+    "options": [
+      "The volume then offers an alphabetical list after naming the Prophet ﷺ.",
+      "A long list can look like a page to skip.",
+      "A name in the total by itself cannot tell us where someone stood that day."
+    ],
+    "answer": "A long list can look like a page to skip.",
+    "explanation": "A long list can look like a page to skip. Look at how the names are arranged, though, and the page can answer a historian’s question.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_names",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Two Ways to Read a List”?",
+    "options": [
+      "The passage also records a question about why the direction had changed.",
+      "A name in the total by itself cannot tell us where someone stood that day.",
+      "Ibn Isḥāq’s account describes the Emigrants and the Helpers busy together."
+    ],
+    "answer": "A name in the total by itself cannot tell us where someone stood that day.",
+    "explanation": "In “Two Ways to Read a List” we read, “A name in the total by itself cannot tell us where someone stood that day.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_names",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? These small notes help readers compare ____ before treating two spellings as two people.",
+    "options": [
+      "records",
+      "families",
+      "callers"
+    ],
+    "answer": "records",
+    "explanation": "These small notes help readers compare records before treating two spellings as two people.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_names",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

@@ -95,5 +95,105 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “A Capital on Two Banks”?",
+    "options": [
+      "The Danube appears in the atlas entries for both Vienna and Budapest.",
+      "Āsiyah used her voice to protect a child who could not speak for himself.",
+      "Two similar names belong to different people and different moments."
+    ],
+    "answer": "The Danube appears in the atlas entries for both Vienna and Budapest.",
+    "explanation": "The Danube appears in the atlas entries for both Vienna and Budapest. A traveller’s map shows Budapest.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_banks",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “river” mean in this sentence? “She writes Budin beside Buda on the western side of the river.”",
+    "options": [
+      "Water flowing along a natural channel",
+      "Land rising high above its surroundings",
+      "Low land between hills"
+    ],
+    "answer": "Water flowing along a natural channel",
+    "explanation": "Here “river” means “water flowing along a natural channel”. She writes Budin beside Buda on the western side of the river.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_banks",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Capital on Two Banks”? “Turn the page and the same river appears in a note on Hungary.”",
+    "options": [
+      "An old account mentions Budin.",
+      "A traveller’s map shows Budapest.",
+      "A reader following the water can move from one capital to the other."
+    ],
+    "answer": "A reader following the water can move from one capital to the other.",
+    "explanation": "Turn the page and the same river appears in a note on Hungary. A reader following the water can move from one capital to the other.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_banks",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A Capital on Two Banks”?",
+    "options": [
+      "Picture Sicily, Sardinia and the Balearic Islands along the northern side of a stretch of water.",
+      "Reading the short note on Buda gives us a way to find the older name inside the modern city.",
+      "In the atlas account of Sindh, that change had consequences for a city and its neighbours."
+    ],
+    "answer": "Reading the short note on Buda gives us a way to find the older name inside the modern city.",
+    "explanation": "In “A Capital on Two Banks” we read, “Reading the short note on Buda gives us a way to find the older name inside the modern city.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_banks",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? On a larger street map there is room for another ____.",
+    "options": [
+      "period",
+      "label",
+      "trade"
+    ],
+    "answer": "label",
+    "explanation": "On a larger street map there is room for another label.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_banks",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

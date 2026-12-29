@@ -78,5 +78,119 @@
       "text-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “A Mark Smaller Than a Seed”?",
+    "options": [
+      "Planning ahead can help a community through a hard moment.",
+      "Small acts of kindness and small acts of harm both matter.",
+      "Sharing a city with a school does not establish attendance."
+    ],
+    "answer": "Small acts of kindness and small acts of harm both matter.",
+    "explanation": "Small acts of kindness and small acts of harm both matter.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_grain",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “empty” mean in this sentence? “Zayd looks at the empty space.”",
+    "options": [
+      "Having great value or meaning",
+      "Making little noise",
+      "Containing nothing"
+    ],
+    "answer": "Containing nothing",
+    "explanation": "Here “empty” means “containing nothing”. Zayd looks at the empty space.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_grain",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Mark Smaller Than a Seed”? “At the library, Zayd rubs out one dot on a sign-up sheet.”",
+    "options": [
+      "His friend has gone to the back of the line.",
+      "Now his friend appears to have missed a turn.",
+      "Zayd tells the librarian what happened."
+    ],
+    "answer": "Now his friend appears to have missed a turn.",
+    "explanation": "At the library, Zayd rubs out one dot on a sign-up sheet. Now his friend appears to have missed a turn.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_grain",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Who tells the librarian what happened?",
+    "options": [
+      "Zain",
+      "Zaynab",
+      "Zayd"
+    ],
+    "answer": "Zayd",
+    "explanation": "Zayd tells the librarian what happened.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_grain",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “A Mark Smaller Than a Seed”?",
+    "options": [
+      "The verses describe seeing even the tiniest weight of good or evil on the Last Day.",
+      "The last verse of Surah Ad-Duha asks the Prophet ﷺ to speak of his Lord’s favour.",
+      "Mariam tells a friend in confidence that she is entering a recitation event."
+    ],
+    "answer": "The verses describe seeing even the tiniest weight of good or evil on the Last Day.",
+    "explanation": "In “A Mark Smaller Than a Seed” we read, “The verses describe seeing even the tiniest weight of good or evil on the Last Day.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_grain",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? He remembers that the verse about tiny good ____ comes first.",
+    "options": [
+      "commitments",
+      "months",
+      "deeds"
+    ],
+    "answer": "deeds",
+    "explanation": "He remembers that the verse about tiny good deeds comes first.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "junior_grain",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
   }
 ]

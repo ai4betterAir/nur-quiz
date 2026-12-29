@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “A Broken Jug Upstairs”?",
+    "options": [
+      "Abū Ayyūb and his wife acted quickly to keep water from reaching the room below.",
+      "Moving into the courtyard made Abū Bakr’s recitation visible to his neighbours.",
+      "Abū Hurayrah’s memory follows the same sack from the shared meal to a much later loss."
+    ],
+    "answer": "Abū Ayyūb and his wife acted quickly to keep water from reaching the room below.",
+    "explanation": "Abū Ayyūb and his wife acted quickly to keep water from reaching the room below. Abū Ayyūb and his wife feared that water would drip through to the room below.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_jug",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “difficulty” mean in this sentence? “Abū Ayyūb’s household discovered an unexpected difficulty with their arrangement.”",
+    "options": [
+      "A way in which two things are unlike",
+      "A problem that takes effort to overcome",
+      "Something done incorrectly"
+    ],
+    "answer": "A problem that takes effort to overcome",
+    "explanation": "Here “difficulty” means “a problem that takes effort to overcome”. Abū Ayyūb’s household discovered an unexpected difficulty with their arrangement.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_jug",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Broken Jug Upstairs”? “That left the couple directly above the room occupied by their guest.”",
+    "options": [
+      "One day a large water jug broke upstairs.",
+      "The garment mattered less to them than keeping their guest dry.",
+      "Abū Ayyūb and his wife feared that water would drip through to the room below."
+    ],
+    "answer": "One day a large water jug broke upstairs.",
+    "explanation": "That left the couple directly above the room occupied by their guest. One day a large water jug broke upstairs.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_jug",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A Broken Jug Upstairs”?",
+    "options": [
+      "The Prophet ﷺ used to go into it and drink its good water.",
+      "The garment mattered less to them than keeping their guest dry.",
+      "The visitors from Najrān had a particular request before they left."
+    ],
+    "answer": "The garment mattered less to them than keeping their guest dry.",
+    "explanation": "In “A Broken Jug Upstairs” we read, “The garment mattered less to them than keeping their guest dry.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_jug",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Which ____ of a house would be best for a guest who often received visitors?",
+    "options": [
+      "accusation",
+      "classmate",
+      "floor"
+    ],
+    "answer": "floor",
+    "explanation": "Which floor of a house would be best for a guest who often received visitors?",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_jug",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

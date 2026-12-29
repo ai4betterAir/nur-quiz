@@ -71,5 +71,113 @@
     "sourceIds": [
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “Four Leaves on a Wheel”?",
+    "options": [
+      "Comparing the two accounts helps us see which details the messenger carried accurately.",
+      "The four Arabic names help us recognise the seasons even when a passage names only two.",
+      "A careful reader can distinguish a direct instruction from an insight drawn from it."
+    ],
+    "answer": "The four Arabic names help us recognise the seasons even when a passage names only two.",
+    "explanation": "The four Arabic names help us recognise the seasons even when a passage names only two. Sana cuts a circle into four coloured sections.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_year",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “garden” mean in this sentence? “Her cousin’s garden stays green in winter.”",
+    "options": [
+      "An area where plants are grown",
+      "Low land between hills",
+      "Land rising high above its surroundings"
+    ],
+    "answer": "An area where plants are grown",
+    "explanation": "Here “garden” means “an area where plants are grown”. Her cousin’s garden stays green in winter.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_year",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Four Leaves on a Wheel”? “In Sūrah Quraysh, verse 2, Sana finds the winter journey mentioned before the summer one.”",
+    "options": [
+      "Her cousin’s garden stays green in winter.",
+      "She puts her finger on winter and moves it straight across to summer.",
+      "They agree to use the pictures as memory clues for this wheel."
+    ],
+    "answer": "They agree to use the pictures as memory clues for this wheel.",
+    "explanation": "They agree to use the pictures as memory clues for this wheel. In Sūrah Quraysh, verse 2, Sana finds the winter journey mentioned before the summer one.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_year",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “Four Leaves on a Wheel”?",
+    "options": [
+      "Adam rubs out the straight line and draws a boat.",
+      "Sana cuts a circle into four coloured sections.",
+      "Beside the empty bowl she writes Alḥamdulillāh."
+    ],
+    "answer": "Sana cuts a circle into four coloured sections.",
+    "explanation": "In “Four Leaves on a Wheel” we read, “Sana cuts a circle into four coloured sections.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_year",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? For winter she draws a fallen leaf and writes الشتاء (ash- ____).",
+    "options": [
+      "ṣayf",
+      "janūb",
+      "shitāʾ"
+    ],
+    "answer": "shitāʾ",
+    "explanation": "For winter she draws a fallen leaf and writes الشتاء (ash-shitāʾ).",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_year",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? For ____ she draws a new leaf and writes الربيع (ar-rabīʿ).",
+    "options": [
+      "teaching",
+      "spring",
+      "writing"
+    ],
+    "answer": "spring",
+    "explanation": "For spring she draws a new leaf and writes الربيع (ar-rabīʿ).",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_year",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

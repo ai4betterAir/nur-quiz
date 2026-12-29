@@ -93,5 +93,105 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “The Tailor’s Bowl of Broth”?",
+    "options": [
+      "The exchange moved from confirming a message to committing to it.",
+      "A patient question can reveal the worry behind an unexpected pause.",
+      "Someone else’s enjoyment can change how we look at familiar food."
+    ],
+    "answer": "Someone else’s enjoyment can change how we look at familiar food.",
+    "explanation": "Someone else’s enjoyment can change how we look at familiar food. The Prophet explained that it helped increase the amount of food.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_gourd",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “visitor” mean in this sentence? “The visitor learned something about preparing a meal that a guest might never think to ask.”",
+    "options": [
+      "Someone who has come to see a person or place",
+      "Someone who helps others learn",
+      "Someone living nearby"
+    ],
+    "answer": "Someone who has come to see a person or place",
+    "explanation": "Here “visitor” means “someone who has come to see a person or place”. The visitor learned something about preparing a meal that a guest might never think to ask.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_gourd",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Tailor’s Bowl of Broth”? “Of all the things he could have remembered about that invitation, one vegetable stayed with him.”",
+    "options": [
+      "Their host served barley bread and broth with dried meat and pieces of gourd.",
+      "A visitor in another account saw gourd cut into pieces and asked about it.",
+      "The report leaves the occasion open, so we can appreciate the gesture without assuming this was the tailor’s meal."
+    ],
+    "answer": "Their host served barley bread and broth with dried meat and pieces of gourd.",
+    "explanation": "Of all the things he could have remembered about that invitation, one vegetable stayed with him. Their host served barley bread and broth with dried meat and pieces of gourd.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_gourd",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “The Tailor’s Bowl of Broth”?",
+    "options": [
+      "The report leaves the occasion open, so we can appreciate the gesture without assuming this was the tailor’s meal.",
+      "Anas ibn Mālik recalled the Prophet’s arrival, the courtyard where he stopped and the work of building a mosque.",
+      "Two accounts of that moment help us understand both the guest’s hesitation and the invitation he received."
+    ],
+    "answer": "The report leaves the occasion open, so we can appreciate the gesture without assuming this was the tailor’s meal.",
+    "explanation": "In “The Tailor’s Bowl of Broth” we read, “The report leaves the occasion open, so we can appreciate the gesture without assuming this was the tailor’s meal.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_gourd",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? A visitor in another ____ saw gourd cut into pieces and asked about it.",
+    "options": [
+      "account",
+      "invitation",
+      "discussion"
+    ],
+    "answer": "account",
+    "explanation": "A visitor in another account saw gourd cut into pieces and asked about it.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_gourd",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

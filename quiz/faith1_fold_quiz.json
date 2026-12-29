@@ -71,5 +71,113 @@
     "sourceIds": [
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “The Foldout Card”?",
+    "options": [
+      "The short and detailed statements help learners describe the same faith.",
+      "Tell the part you witnessed and be clear about what you do not know.",
+      "A photograph can show a deed. It cannot settle the question of sincerity."
+    ],
+    "answer": "The short and detailed statements help learners describe the same faith.",
+    "explanation": "The short and detailed statements help learners describe the same faith. The class reads the book’s short statement, Īmān Mujmal.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_fold",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “together” mean in this sentence? “Lina circles the four that she also finds together in Qur’an 2:285, from Allah to His messengers.”",
+    "options": [
+      "With one another",
+      "Two times",
+      "In place of another option"
+    ],
+    "answer": "With one another",
+    "explanation": "Here “together” means “with one another”. Lina circles the four that she also finds together in Qur’an 2:285, from Allah to His messengers.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_fold",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Foldout Card”? “It speaks about belief in Allah, His names and qualities, and accepting His commands.”",
+    "options": [
+      "Lina copies a few words to remind her of the meaning.",
+      "On the front it says īmān, or belief.",
+      "Out comes a longer strip for Īmān Mufaṣṣal."
+    ],
+    "answer": "Lina copies a few words to remind her of the meaning.",
+    "explanation": "It speaks about belief in Allah, His names and qualities, and accepting His commands. Lina copies a few words to remind her of the meaning.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_fold",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “The Foldout Card”?",
+    "options": [
+      "Soon his brother has a question about a missing library card.",
+      "Reading the verses together keeps those qualities in view.",
+      "Lina’s brother gives her a card small enough for her pocket."
+    ],
+    "answer": "Lina’s brother gives her a card small enough for her pocket.",
+    "explanation": "In “The Foldout Card” we read, “Lina’s brother gives her a card small enough for her pocket.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_fold",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? It lists belief in Allah, His angels, His books, His messengers, the Last Day and divine ____.",
+    "options": [
+      "task",
+      "decree",
+      "idea"
+    ],
+    "answer": "decree",
+    "explanation": "It lists belief in Allah, His angels, His books, His messengers, the Last Day and divine decree.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_fold",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Out comes a longer ____ for Īmān Mufaṣṣal.",
+    "options": [
+      "strip",
+      "faith",
+      "task"
+    ],
+    "answer": "strip",
+    "explanation": "Out comes a longer strip for Īmān Mufaṣṣal.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_fold",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

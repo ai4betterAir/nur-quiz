@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Palm Trees Made of Stone”?",
+    "options": [
+      "Qurtubah is an Arabic name for Córdoba.",
+      "I can prepare suitable clothes for worship.",
+      "Read calendar equivalents across a row."
+    ],
+    "answer": "Qurtubah is an Arabic name for Córdoba.",
+    "explanation": "Qurtubah is an Arabic name for Córdoba. The atlas gives Qurtubah as its Arabic name and Cordova as an English form.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_cordoba",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reader” mean in this sentence? “The poem invites the reader to picture the rhythm of the building through something that grows outdoors.”",
+    "options": [
+      "The person who wrote a work",
+      "Someone looking at written words",
+      "Someone paying attention to sounds or speech"
+    ],
+    "answer": "Someone looking at written words",
+    "explanation": "Here “reader” means “someone looking at written words”. The poem invites the reader to picture the rhythm of the building through something that grows outdoors.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_cordoba",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Palm Trees Made of Stone”? “Look along a row of pillars and imagine it stretching into a grove of trees.”",
+    "options": [
+      "That is the image the poet Muhammad Iqbal chose for a mosque in Spain.",
+      "The same city can appear under all three names in books about its history.",
+      "The poem invites the reader to picture the rhythm of the building through something that grows outdoors."
+    ],
+    "answer": "That is the image the poet Muhammad Iqbal chose for a mosque in Spain.",
+    "explanation": "Look along a row of pillars and imagine it stretching into a grove of trees. That is the image the poet Muhammad Iqbal chose for a mosque in Spain.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_cordoba",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “Palm Trees Made of Stone”?",
+    "options": [
+      "A reader can put the three towns in coastal order without needing a scale.",
+      "A lake photograph and a note about an island city appear on the same page.",
+      "The atlas gives Qurtubah as its Arabic name and Cordova as an English form."
+    ],
+    "answer": "The atlas gives Qurtubah as its Arabic name and Cordova as an English form.",
+    "explanation": "In “Palm Trees Made of Stone” we read, “The atlas gives Qurtubah as its Arabic name and Cordova as an English form.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_cordoba",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Think of the upright ____ in a grove, one row visible through the next.",
+    "options": [
+      "relatives",
+      "trunks",
+      "reins"
+    ],
+    "answer": "trunks",
+    "explanation": "Think of the upright trunks in a grove, one row visible through the next.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_cordoba",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

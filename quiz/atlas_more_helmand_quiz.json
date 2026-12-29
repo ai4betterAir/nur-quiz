@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “A River and a Scholar’s Home”?",
+    "options": [
+      "A decision, the work that follows and a move can happen at different times.",
+      "The coastal edge of the Nile delta is wider than its inland end.",
+      "The name Hindmand can help a reader follow the Helmand in older accounts."
+    ],
+    "answer": "The name Hindmand can help a reader follow the Helmand in older accounts.",
+    "explanation": "The name Hindmand can help a reader follow the Helmand in older accounts. The atlas uses Hindmand and Helmand for the same river.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_helmand",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “river” mean in this sentence? “On one page, Bust is a place a river passes.”",
+    "options": [
+      "Land rising high above its surroundings",
+      "Water flowing along a natural channel",
+      "Low land between hills"
+    ],
+    "answer": "Water flowing along a natural channel",
+    "explanation": "Here “river” means “water flowing along a natural channel”. On one page, Bust is a place a river passes.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_helmand",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A River and a Scholar’s Home”? “The note on Zaranj places that town beside a salty lake in this region.”",
+    "options": [
+      "The atlas uses Hindmand and Helmand for the same river.",
+      "Ibn Ḥibbān, a scholar of hadith, was born in Bust and grew up there.",
+      "It rises in the Hindu Kush and flows generally southwest, passing Bust on the way to the wetlands of Hāmūn Helmand."
+    ],
+    "answer": "It rises in the Hindu Kush and flows generally southwest, passing Bust on the way to the wetlands of Hāmūn Helmand.",
+    "explanation": "It rises in the Hindu Kush and flows generally southwest, passing Bust on the way to the wetlands of Hāmūn Helmand. The note on Zaranj places that town beside a salty lake in this region.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_helmand",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A River and a Scholar’s Home”?",
+    "options": [
+      "The entry names two of its scholars, ʿAbdullāh ibn Yūsuf and his son ʿAbd al-Malik al-Juwaynī.",
+      "The atlas places the ruins of the city on the Helmand near the road between Kandahar and Herat.",
+      "In explaining a description by Ibn Khaldun, the note points to land between Lake Chad and Dikwa."
+    ],
+    "answer": "The atlas places the ruins of the city on the Helmand near the road between Kandahar and Herat.",
+    "explanation": "In “A River and a Scholar’s Home” we read, “The atlas places the ruins of the city on the Helmand near the road between Kandahar and Herat.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_helmand",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Twelve pages later, a few lines about the same place take us back to the ____ of Ibn Ḥibbān.",
+    "options": [
+      "mistake",
+      "postcard",
+      "childhood"
+    ],
+    "answer": "childhood",
+    "explanation": "Twelve pages later, a few lines about the same place take us back to the childhood of Ibn Ḥibbān.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_helmand",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

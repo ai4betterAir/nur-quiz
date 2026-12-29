@@ -94,5 +94,105 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “When a Town Moves”?",
+    "options": [
+      "A claim of special religious rank needs a separate basis.",
+      "A restored canal helped carry food to another region.",
+      "Different forms of a name may refer to the same place."
+    ],
+    "answer": "Different forms of a name may refer to the same place.",
+    "explanation": "Different forms of a name may refer to the same place. The name ʿĀnah appears in a different place on each one.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_move",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reason” mean in this sentence? “So far, there is no reason to draw two towns.”",
+    "options": [
+      "What someone intends to achieve",
+      "Why something happens",
+      "A decision between possibilities"
+    ],
+    "answer": "Why something happens",
+    "explanation": "Here “reason” means “why something happens”. So far, there is no reason to draw two towns.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_move",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “When a Town Moves”? “Lay two maps of northwestern Iraq side by side.”",
+    "options": [
+      "The atlas places ʿĀnah al-Jadīdah, or New ʿĀnah, west of the lake that formed behind the dam.",
+      "The name ʿĀnah appears in a different place on each one.",
+      "Then the note describes a decision by the Iraqi government in 1970 to build the Qadisiyyah Dam."
+    ],
+    "answer": "The name ʿĀnah appears in a different place on each one.",
+    "explanation": "Lay two maps of northwestern Iraq side by side. The name ʿĀnah appears in a different place on each one.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_move",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “When a Town Moves”?",
+    "options": [
+      "The note on Zaranj places that town beside a salty lake in this region.",
+      "Before correcting either map, look for a change in the water nearby.",
+      "Travellers from Jurhum knew the valley as a place without water."
+    ],
+    "answer": "Before correcting either map, look for a change in the water nearby.",
+    "explanation": "In “When a Town Moves” we read, “Before correcting either map, look for a change in the water nearby.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_move",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? They change the ____ to give the year of the decision and leave the moving date open.",
+    "options": [
+      "label",
+      "caption",
+      "island"
+    ],
+    "answer": "caption",
+    "explanation": "They change the caption to give the year of the decision and leave the moving date open.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_move",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

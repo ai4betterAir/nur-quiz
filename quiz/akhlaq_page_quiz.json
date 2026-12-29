@@ -55,5 +55,131 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “The Folded Page”?",
+    "options": [
+      "The buyer distinguished the land from the buried gold.",
+      "Kaʿb remembered being recognised through his poetry.",
+      "Showing where I am stuck lets others help me honestly."
+    ],
+    "answer": "Showing where I am stuck lets others help me honestly.",
+    "explanation": "Showing where I am stuck lets others help me honestly.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_page",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “partner” mean in this sentence? “His partner explains using a different example.”",
+    "options": [
+      "A member of the family",
+      "Someone who serves another",
+      "Someone working with another person"
+    ],
+    "answer": "Someone working with another person",
+    "explanation": "Here “partner” means “someone working with another person”. His partner explains using a different example.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_page",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Folded Page”? “The report warns against deception.”",
+    "options": [
+      "Omar unfolds the page.",
+      "Now all the boxes anyone can see have an answer.",
+      "Their teacher had told them about a seller whose heap of food was wet inside."
+    ],
+    "answer": "Omar unfolds the page.",
+    "explanation": "The report warns against deception. Omar unfolds the page.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_page",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “The Folded Page”?",
+    "options": [
+      "Omar drew three boxes in his notebook during a hadith lesson.",
+      "Nadia draws a box around each before anyone quotes the page.",
+      "Omar folds the bottom of his worksheet under the top half."
+    ],
+    "answer": "Omar folds the bottom of his worksheet under the top half.",
+    "explanation": "In “The Folded Page” we read, “Omar folds the bottom of his worksheet under the top half.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_page",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? His ____ leans over.",
+    "options": [
+      "partner",
+      "companion",
+      "scholar"
+    ],
+    "answer": "partner",
+    "explanation": "His partner leans over.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_page",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Now all the boxes ____ can see have an answer.",
+    "options": [
+      "someone",
+      "everyone",
+      "anyone"
+    ],
+    "answer": "anyone",
+    "explanation": "Now all the boxes anyone can see have an answer.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_page",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Their ____ had told them about a seller whose heap of food was wet inside.",
+    "options": [
+      "visitor",
+      "teacher",
+      "neighbour"
+    ],
+    "answer": "teacher",
+    "explanation": "Their teacher had told them about a seller whose heap of food was wet inside.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_page",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

@@ -95,5 +95,105 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “The Star on the Pocket”?",
+    "options": [
+      "The procession reached the home of Abū Ayyūb.",
+      "I can prepare suitable clothes for worship.",
+      "I can speak up without promising an outcome."
+    ],
+    "answer": "I can prepare suitable clothes for worship.",
+    "explanation": "I can prepare suitable clothes for worship. Her outfit is clean, suitable for prayer and easy to move in.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_patch",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “arrive” mean in this sentence? “The booklet encourages children to arrive neat and tidy for prayer and Qur’an class.”",
+    "options": [
+      "Make something part of a group",
+      "Reach a destination",
+      "Pick from available possibilities"
+    ],
+    "answer": "Reach a destination",
+    "explanation": "Here “arrive” means “reach a destination”. The booklet encourages children to arrive neat and tidy for prayer and Qur’an class.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_patch",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Star on the Pocket”? “Choose one thing you can lay out ahead of time.”",
+    "options": [
+      "A family member might help you check your choice.",
+      "Imagine that you have five minutes to leave for the mosque.",
+      "Her outfit is clean, suitable for prayer and easy to move in."
+    ],
+    "answer": "A family member might help you check your choice.",
+    "explanation": "Choose one thing you can lay out ahead of time. A family member might help you check your choice.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_patch",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “The Star on the Pocket”?",
+    "options": [
+      "Dad explains that the adhān announces the time for prayer.",
+      "At the gates of a mosque on Friday, people arrive one by one.",
+      "Imagine that you have five minutes to leave for the mosque."
+    ],
+    "answer": "Imagine that you have five minutes to leave for the mosque.",
+    "explanation": "In “The Star on the Pocket” we read, “Imagine that you have five minutes to leave for the mosque.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_patch",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? She hesitates at the ____.",
+    "options": [
+      "request",
+      "door",
+      "purpose"
+    ],
+    "answer": "door",
+    "explanation": "She hesitates at the door.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_patch",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

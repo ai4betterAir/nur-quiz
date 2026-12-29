@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “A River of Stones”?",
+    "options": [
+      "Even someone with empty hands can offer a kind word.",
+      "The atlas links the Spanish city’s name with a river.",
+      "Coordinates help a mapmaker place a feature on a map."
+    ],
+    "answer": "The atlas links the Spanish city’s name with a river.",
+    "explanation": "The atlas links the Spanish city’s name with a river. One atlas note takes us back to a river to explain the Spanish name.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_stones",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reader” mean in this sentence? “A full address would tell a reader which city was meant.”",
+    "options": [
+      "Someone saying something aloud",
+      "Someone looking at written words",
+      "Someone paying attention to sounds or speech"
+    ],
+    "answer": "Someone looking at written words",
+    "explanation": "Here “reader” means “someone looking at written words”. A full address would tell a reader which city was meant.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_stones",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A River of Stones”? “Among the local monuments from the Muslim period it mentions a bridge over the river.”",
+    "options": [
+      "It explains the expression as a river of stones.",
+      "One atlas note takes us back to a river to explain the Spanish name.",
+      "The Spanish city is also the capital of a province called Guadalajara."
+    ],
+    "answer": "It explains the expression as a river of stones.",
+    "explanation": "It explains the expression as a river of stones. Among the local monuments from the Muslim period it mentions a bridge over the river.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_stones",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A River of Stones”?",
+    "options": [
+      "The name travelled much farther than the river.",
+      "Later, a river tested the followers themselves.",
+      "The city served as an early Ottoman capital."
+    ],
+    "answer": "The name travelled much farther than the river.",
+    "explanation": "In “A River of Stones” we read, “The name travelled much farther than the river.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_stones",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? The Spanish city is also the ____ of a province called Guadalajara.",
+    "options": [
+      "town",
+      "capital",
+      "move"
+    ],
+    "answer": "capital",
+    "explanation": "The Spanish city is also the capital of a province called Guadalajara.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_stones",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

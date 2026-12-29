@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “The View from the Entrance”?",
+    "options": [
+      "Notice the speaker and the source before passing on a teaching.",
+      "The compass direction is an inference in the commentary.",
+      "Take a question to someone with knowledge and integrity."
+    ],
+    "answer": "The compass direction is an inference in the commentary.",
+    "explanation": "The compass direction is an inference in the commentary. If we add a compass to our drawing, that direction comes from his interpretation.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_threshold",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “detail” mean in this sentence? “One detail about the direction of the entrance takes an extra step of reasoning.”",
+    "options": [
+      "Information passed to someone",
+      "A small part of a larger picture",
+      "A case that illustrates an idea"
+    ],
+    "answer": "A small part of a larger picture",
+    "explanation": "Here “detail” means “a small part of a larger picture”. One detail about the direction of the entrance takes an extra step of reasoning.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_threshold",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The View from the Entrance”? “He sees little benefit in settling those details.”",
+    "options": [
+      "Ibn Kathīr works from the description of the sun to picture a north-facing entrance.",
+      "The description of the animal at the entrance is enough to place it in the scene.",
+      "One detail about the direction of the entrance takes an extra step of reasoning."
+    ],
+    "answer": "The description of the animal at the entrance is enough to place it in the scene.",
+    "explanation": "He sees little benefit in settling those details. The description of the animal at the entrance is enough to place it in the scene.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_threshold",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “The View from the Entrance”?",
+    "options": [
+      "Ibn Kathīr slows down over two descriptions of place.",
+      "The young people lay in an open space inside.",
+      "Imagine telling the story using only those details."
+    ],
+    "answer": "The young people lay in an open space inside.",
+    "explanation": "In “The View from the Entrance” we read, “The young people lay in an open space inside.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_threshold",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? If we add a compass to our drawing, that direction comes from his ____.",
+    "options": [
+      "interpretation",
+      "resurrection",
+      "guidance"
+    ],
+    "answer": "interpretation",
+    "explanation": "If we add a compass to our drawing, that direction comes from his interpretation.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_threshold",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “A Clue Beside a Poem”?",
+    "options": [
+      "The volunteers first check that the easier option meets the need.",
+      "A poet can describe a building through a comparison from nature.",
+      "Vowel marks help with reading and a metre describes a poem’s rhythm."
+    ],
+    "answer": "Vowel marks help with reading and a metre describes a poem’s rhythm.",
+    "explanation": "Vowel marks help with reading and a metre describes a poem’s rhythm. Beside a poem they put its metre, the pattern of its rhythm, in parentheses.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_editors",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “different” mean in this sentence? “The editors explain why different parts of the book have different reading aids.”",
+    "options": [
+      "Unlike something else",
+      "Already known or recognised",
+      "One specific thing among several"
+    ],
+    "answer": "Unlike something else",
+    "explanation": "Here “different” means “unlike something else”. The editors explain why different parts of the book have different reading aids.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_editors",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “A Clue Beside a Poem”? “When the team came across a difficult word, they consulted dictionaries and books explaining unusual language in narrations.”",
+    "options": [
+      "Beside a poem they put its metre, the pattern of its rhythm, in parentheses.",
+      "A reader looking for a story may be surprised to see a note about rhythm beside a poem.",
+      "They also prepared a short biography for readers who wanted to know about Ibn Kathīr himself."
+    ],
+    "answer": "They also prepared a short biography for readers who wanted to know about Ibn Kathīr himself.",
+    "explanation": "When the team came across a difficult word, they consulted dictionaries and books explaining unusual language in narrations. They also prepared a short biography for readers who wanted to know about Ibn Kathīr himself.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_editors",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A Clue Beside a Poem”?",
+    "options": [
+      "Some entries mention different forms of a name or note that another writer did not include it.",
+      "A reader looking for a story may be surprised to see a note about rhythm beside a poem.",
+      "Ibn Kathīr pauses over a small word in the account and asks whom the discovery helped."
+    ],
+    "answer": "A reader looking for a story may be surprised to see a note about rhythm beside a poem.",
+    "explanation": "In “A Clue Beside a Poem” we read, “A reader looking for a story may be surprised to see a note about rhythm beside a poem.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_editors",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? They also added vowel marks to many reports and to ____ where possible.",
+    "options": [
+      "idea",
+      "history",
+      "poetry"
+    ],
+    "answer": "poetry",
+    "explanation": "They also added vowel marks to many reports and to poetry where possible.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_editors",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

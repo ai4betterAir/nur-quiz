@@ -74,5 +74,113 @@
       "text-1",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “The Clock in the Photograph”?",
+    "options": [
+      "Understanding what a task is for can make waiting easier.",
+      "A person with knowledge can still learn from other people.",
+      "Honest speech answers the question someone actually asked."
+    ],
+    "answer": "Honest speech answers the question someone actually asked.",
+    "explanation": "Honest speech answers the question someone actually asked.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “teacher” mean in this sentence? “The teacher asks what caused the delay.”",
+    "options": [
+      "Someone living nearby",
+      "Someone who helps others learn",
+      "A person studying with a teacher"
+    ],
+    "answer": "Someone who helps others learn",
+    "explanation": "Here “teacher” means “someone who helps others learn”. The teacher asks what caused the delay.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Clock in the Photograph”? “Qur’an 33:70 calls believers to speak rightly.”",
+    "options": [
+      "Sami explains that the shelves were ready at 3:55 and the display was complete at 4:20.",
+      "Every word is true.",
+      "Sami takes a photo of the empty shelves at 3:55."
+    ],
+    "answer": "Sami explains that the shelves were ready at 3:55 and the display was complete at 4:20.",
+    "explanation": "Qur’an 33:70 calls believers to speak rightly. Sami explains that the shelves were ready at 3:55 and the display was complete at 4:20.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “The Clock in the Photograph”?",
+    "options": [
+      "The class reads Qur’an 2:31–33.",
+      "Another group comes the next day.",
+      "The books finally go up at 4:20."
+    ],
+    "answer": "The books finally go up at 4:20.",
+    "explanation": "In “The Clock in the Photograph” we read, “The books finally go up at 4:20.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? He puts the earlier ____ underneath the words “Our display at 3:55.”",
+    "options": [
+      "list",
+      "picture",
+      "recording"
+    ],
+    "answer": "picture",
+    "explanation": "He puts the earlier picture underneath the words “Our display at 3:55.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? His ____ looks at him.",
+    "options": [
+      "scholar",
+      "partner",
+      "leader"
+    ],
+    "answer": "partner",
+    "explanation": "His partner looks at him.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq4_clock",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

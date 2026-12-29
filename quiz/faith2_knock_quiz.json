@@ -74,5 +74,131 @@
       "text-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “A Name at the Door”?",
+    "options": [
+      "The possible link between the bowls comes from the author’s comment.",
+      "A visitor identifies themselves and waits for permission to enter.",
+      "For wudu I pay attention to which parts I wash and which I wipe."
+    ],
+    "answer": "A visitor identifies themselves and waits for permission to enter.",
+    "explanation": "A visitor identifies themselves and waits for permission to enter. It cannot give permission.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_knock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reply” mean in this sentence? “He remembers the report about Jābir giving a similar reply.”",
+    "options": [
+      "A message about possible danger",
+      "Something asked to find out more",
+      "An answer to someone"
+    ],
+    "answer": "An answer to someone",
+    "explanation": "Here “reply” means “an answer to someone”. He remembers the report about Jābir giving a similar reply.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_knock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Name at the Door”? “At Auntie’s house the front door stands slightly open.”",
+    "options": [
+      "An open door lets in air, Dad points out.",
+      "He remembers the report about Jābir giving a similar reply.",
+      "As Zain leaves home with Dad he remembers the prayer about putting his trust in Allah."
+    ],
+    "answer": "As Zain leaves home with Dad he remembers the prayer about putting his trust in Allah.",
+    "explanation": "As Zain leaves home with Dad he remembers the prayer about putting his trust in Allah. At Auntie’s house the front door stands slightly open.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_knock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A Name at the Door”?",
+    "options": [
+      "The next verse answers that very claim.",
+      "An open door lets in air, Dad points out.",
+      "When it was time for prayer, he went out to pray."
+    ],
+    "answer": "An open door lets in air, Dad points out.",
+    "explanation": "In “A Name at the Door” we read, “An open door lets in air, Dad points out.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_knock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Zain stays to one ____, gives salām and asks to come in.",
+    "options": [
+      "edge",
+      "entrance",
+      "side"
+    ],
+    "answer": "side",
+    "explanation": "Zain stays to one side, gives salām and asks to come in.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_knock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? The next time they visit, they ask permission three times with ____.",
+    "options": [
+      "sticks",
+      "riders",
+      "pauses"
+    ],
+    "answer": "pauses",
+    "explanation": "The next time they visit, they ask permission three times with pauses.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith2_knock",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "text-3",
+      "text-4",
+      "book"
+    ]
   }
 ]

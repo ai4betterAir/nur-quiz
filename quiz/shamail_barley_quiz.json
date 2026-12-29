@@ -93,5 +93,105 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “How Did You Make the Bread?”?",
+    "options": [
+      "The Prophet ﷺ returned the greeting and the conversation continued.",
+      "Follow-up questions turn a general memory into a description of a process.",
+      "A comparison can help someone hear an event in their imagination."
+    ],
+    "answer": "Follow-up questions turn a general memory into a description of a process.",
+    "explanation": "Follow-up questions turn a general memory into a description of a process. His description follows the movement to the end of the meal, when the Prophet cleaned those fingers.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_barley",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “familiar” mean in this sentence? “Qatādah pointed to a familiar alternative, the leather mats used to spread out food.”",
+    "options": [
+      "Already known or recognised",
+      "Unlike something else",
+      "Kept apart"
+    ],
+    "answer": "Already known or recognised",
+    "explanation": "Here “familiar” means “already known or recognised”. Qatādah pointed to a familiar alternative, the leather mats used to spread out food.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_barley",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “How Did You Make the Bread?”? “Anas remembered meals without a raised table.”",
+    "options": [
+      "They blew across it so that the loose husks flew away, then kneaded the dough.",
+      "Others kept asking questions until they could picture the preparation of the bread.",
+      "One person noticed a hand movement."
+    ],
+    "answer": "They blew across it so that the loose husks flew away, then kneaded the dough.",
+    "explanation": "They blew across it so that the loose husks flew away, then kneaded the dough. Anas remembered meals without a raised table.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_barley",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “How Did You Make the Bread?”?",
+    "options": [
+      "In his reply, the Prophet ﷺ asked Khālid to come with representatives of the community.",
+      "Anas ibn Mālik said that nobody was dearer to the companions than the Prophet ﷺ.",
+      "Someone asked Sahl ibn Saʿd about very fine white flour in the Prophet’s lifetime."
+    ],
+    "answer": "Someone asked Sahl ibn Saʿd about very fine white flour in the Prophet’s lifetime.",
+    "explanation": "In “How Did You Make the Bread?” we read, “Someone asked Sahl ibn Saʿd about very fine white flour in the Prophet’s lifetime.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_barley",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Others kept asking questions until they could picture the ____ of the bread.",
+    "options": [
+      "moment",
+      "ablution",
+      "preparation"
+    ],
+    "answer": "preparation",
+    "explanation": "Others kept asking questions until they could picture the preparation of the bread.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_barley",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

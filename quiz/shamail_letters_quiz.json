@@ -93,5 +93,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “The Letters That Needed a Seal”?",
+    "options": [
+      "The community looked for a recognisable way to gather.",
+      "Read the editor’s note alongside the detail it concerns.",
+      "The purpose of the ring helps explain its inscription."
+    ],
+    "answer": "The purpose of the ring helps explain its inscription.",
+    "explanation": "The purpose of the ring helps explain its inscription. A silver signet ring was made.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_letters",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “separate” mean in this sentence? “In one account Anas even recalls the three words of the Arabic inscription occupying separate lines.”",
+    "options": [
+      "Distinct from something else",
+      "One specific thing among several",
+      "Already known or recognised"
+    ],
+    "answer": "Distinct from something else",
+    "explanation": "Here “separate” means “distinct from something else”. In one account Anas even recalls the three words of the Arabic inscription occupying separate lines.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_letters",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “The Letters That Needed a Seal”? “The inscription identified Muḥammad as Allah’s Messenger.”",
+    "options": [
+      "A silver signet ring was made.",
+      "Before the letters went out, he was told something about the way those rulers received official messages.",
+      "A different report from Anas recalls seeing the Prophet wear a ring on his right hand."
+    ],
+    "answer": "A silver signet ring was made.",
+    "explanation": "A silver signet ring was made. The inscription identified Muḥammad as Allah’s Messenger.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_letters",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “The Letters That Needed a Seal”?",
+    "options": [
+      "Even when a friend suggested that Abū Bakr knew better, he still wanted to hear that friend’s view.",
+      "Before the letters went out, he was told something about the way those rulers received official messages.",
+      "In his later years, during a time of turmoil, he stayed apart from the disputes at his home in al-ʿAqiq."
+    ],
+    "answer": "Before the letters went out, he was told something about the way those rulers received official messages.",
+    "explanation": "In “The Letters That Needed a Seal” we read, “Before the letters went out, he was told something about the way those rulers received official messages.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_letters",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Ibn ʿUmar traced the ring’s later ____ through Abū Bakr, ʿUmar and ʿUthmān.",
+    "options": [
+      "history",
+      "mark",
+      "biography"
+    ],
+    "answer": "history",
+    "explanation": "Ibn ʿUmar traced the ring’s later history through Abū Bakr, ʿUmar and ʿUthmān.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_letters",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

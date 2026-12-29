@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “One Minister, Three Sultans”?",
+    "options": [
+      "A single term in office can overlap several reigns.",
+      "Bursa’s story includes a court and a silk industry.",
+      "A shared task can help friends start talking again."
+    ],
+    "answer": "A single term in office can overlap several reigns.",
+    "explanation": "A single term in office can overlap several reigns. Draw one line for the minister’s term and three shorter pieces above it for the parts of those reigns he served.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_vizier",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “One Minister, Three Sultans”? “Turn the same page in the career of a minister and the name beside the job may stay the same.”",
+    "options": [
+      "The note gives his years as grand vizier as 1565 to 1579.",
+      "His appointments included governor-general of Rumelia, third vizier and second vizier.",
+      "The atlas traces the career of Sokollu Muhammad Pasha from Bosnia through a series of Ottoman offices."
+    ],
+    "answer": "The atlas traces the career of Sokollu Muhammad Pasha from Bosnia through a series of Ottoman offices.",
+    "explanation": "Turn the same page in the career of a minister and the name beside the job may stay the same. The atlas traces the career of Sokollu Muhammad Pasha from Bosnia through a series of Ottoman offices.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_vizier",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “One Minister, Three Sultans”?",
+    "options": [
+      "The idea of shortening the history came up when the general manager of Darussalam visited an office in Damascus.",
+      "Draw one line for the minister’s term and three shorter pieces above it for the parts of those reigns he served.",
+      "The atlas connects ancient Hispalis, Arabic Ishbīliyah and Spanish Sevilla with the same city on the Guadalquivir."
+    ],
+    "answer": "Draw one line for the minister’s term and three shorter pieces above it for the parts of those reigns he served.",
+    "explanation": "In “One Minister, Three Sultans” we read, “Draw one line for the minister’s term and three shorter pieces above it for the parts of those reigns he served.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_vizier",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? His ____ included governor-general of Rumelia, third vizier and second vizier.",
+    "options": [
+      "appointments",
+      "stories",
+      "visitors"
+    ],
+    "answer": "appointments",
+    "explanation": "His appointments included governor-general of Rumelia, third vizier and second vizier.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_vizier",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Turn a page in a list of rulers and a new ____ may begin.",
+    "options": [
+      "sense",
+      "top",
+      "reign"
+    ],
+    "answer": "reign",
+    "explanation": "Turn a page in a list of rulers and a new reign may begin.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_vizier",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

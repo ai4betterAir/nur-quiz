@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “When South Is at the Top”?",
+    "options": [
+      "Check a map’s direction labels before deciding which way is north.",
+      "The second set addressed the teacher’s doubt about prior preparation.",
+      "Names and landscape descriptions offer different clues to a place."
+    ],
+    "answer": "Check a map’s direction labels before deciding which way is north.",
+    "explanation": "Check a map’s direction labels before deciding which way is north. Before turning the book, look closely at the direction labels.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_idrisi",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “together” mean in this sentence? “King Roger II invited him to Sicily, where his work as a geographer brought distant places together on a map.”",
+    "options": [
+      "In place of another option",
+      "Two times",
+      "With one another"
+    ],
+    "answer": "With one another",
+    "explanation": "Here “together” means “with one another”. King Roger II invited him to Sicily, where his work as a geographer brought distant places together on a map.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_idrisi",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “When South Is at the Top”? “A reader opens a world map and thinks the page is upside down.”",
+    "options": [
+      "King Roger II invited him to Sicily, where his work as a geographer brought distant places together on a map.",
+      "The atlas describes his education in Córdoba and Marrakesh.",
+      "Before turning the book, look closely at the direction labels."
+    ],
+    "answer": "Before turning the book, look closely at the direction labels.",
+    "explanation": "A reader opens a world map and thinks the page is upside down. Before turning the book, look closely at the direction labels.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_idrisi",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “When South Is at the Top”?",
+    "options": [
+      "The word Maghrib may lead one reader to Morocco and another to several countries in North Africa.",
+      "The towns stay beside the same neighbours, but the direction you look for north on the page changes.",
+      "The atlas describes Iqbal passing Sicily on a voyage and introduces his Urdu poem about the island."
+    ],
+    "answer": "The towns stay beside the same neighbours, but the direction you look for north on the page changes.",
+    "explanation": "In “When South Is at the Top” we read, “The towns stay beside the same neighbours, but the direction you look for north on the page changes.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_idrisi",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? On the map reproduced in the ____, south appears at the top and north at the bottom.",
+    "options": [
+      "notebook",
+      "atlas",
+      "textbook"
+    ],
+    "answer": "atlas",
+    "explanation": "On the map reproduced in the atlas, south appears at the top and north at the bottom.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_idrisi",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

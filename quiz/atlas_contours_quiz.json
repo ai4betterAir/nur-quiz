@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “Making Hills Appear on Paper”?",
+    "options": [
+      "The atlas links the Spanish city’s name with a river.",
+      "A note can tell you which figure fits your edition.",
+      "An everyday gift can lead us to notice many others."
+    ],
+    "answer": "A note can tell you which figure fits your edition.",
+    "explanation": "A note can tell you which figure fits your edition. The introduction gives a figure of 134.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contours",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reader” mean in this sentence? “On a relief map, contour lines join points at the same height, so a reader can follow the shape of the land.”",
+    "options": [
+      "Someone paying attention to sounds or speech",
+      "Someone saying something aloud",
+      "Someone looking at written words"
+    ],
+    "answer": "Someone looking at written words",
+    "explanation": "Here “reader” means “someone looking at written words”. On a relief map, contour lines join points at the same height, so a reader can follow the shape of the land.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contours",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Making Hills Appear on Paper”? “A page feels flat under your fingers.”",
+    "options": [
+      "A reader checking a copy in English has a reason to read right down to the foot of the page.",
+      "They use latitude and longitude to locate places.",
+      "A hill on that page can still be recognisable."
+    ],
+    "answer": "A hill on that page can still be recognisable.",
+    "explanation": "A page feels flat under your fingers. A hill on that page can still be recognisable.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contours",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “Making Hills Appear on Paper”?",
+    "options": [
+      "A reader checking a copy in English has a reason to read right down to the foot of the page.",
+      "When a younger boy asks for directions a second time, Rayyan points down the corridor.",
+      "Another wants to know which legal questions scholars have discussed around the same verse."
+    ],
+    "answer": "A reader checking a copy in English has a reason to read right down to the foot of the page.",
+    "explanation": "In “Making Hills Appear on Paper” we read, “A reader checking a copy in English has a reason to read right down to the foot of the page.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contours",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Kamal describes ____ taken from the air and by satellites.",
+    "options": [
+      "divisions",
+      "photographs",
+      "numbers"
+    ],
+    "answer": "photographs",
+    "explanation": "Kamal describes photographs taken from the air and by satellites.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_contours",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

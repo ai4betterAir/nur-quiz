@@ -70,5 +70,107 @@
     "sourceIds": [
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Two Journeys on One String”?",
+    "options": [
+      "The biography connects a name people used with conduct they witnessed.",
+      "Trust in work and kindness at home both show in how we treat people.",
+      "Matching each journey with its purpose helps us keep events in order."
+    ],
+    "answer": "Matching each journey with its purpose helps us keep events in order.",
+    "explanation": "Matching each journey with its purpose helps us keep events in order. She died on the return journey.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_road",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Two Journeys on One String”? “The other shows goods tied up for sale.”",
+    "options": [
+      "Khalid is putting the childhood journeys from his textbook in order.",
+      "One shows a family doorway.",
+      "Two picture cards hang on a string."
+    ],
+    "answer": "One shows a family doorway.",
+    "explanation": "One shows a family doorway. The other shows goods tied up for sale.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_road",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Who is putting the childhood journeys from his textbook in order?",
+    "options": [
+      "Khalid",
+      "Sarah",
+      "Omar"
+    ],
+    "answer": "Khalid",
+    "explanation": "Khalid is putting the childhood journeys from his textbook in order.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_road",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Two Journeys on One String”?",
+    "options": [
+      "Later, his uncle Abū Ṭālib cared for him.",
+      "The travellers hid Yūsuf as goods to sell.",
+      "The verse names no amount and sets no date."
+    ],
+    "answer": "Later, his uncle Abū Ṭālib cared for him.",
+    "explanation": "In “Two Journeys on One String” we read, “Later, his uncle Abū Ṭālib cared for him.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_road",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? His ____ took him into his care.",
+    "options": [
+      "grandfather",
+      "nephew",
+      "uncle"
+    ],
+    "answer": "grandfather",
+    "explanation": "His grandfather took him into his care.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_road",
+    "sourceIds": [
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? He remembers the verse about Allah providing ____ in childhood.",
+    "options": [
+      "direction",
+      "shelter",
+      "ribbon"
+    ],
+    "answer": "shelter",
+    "explanation": "He remembers the verse about Allah providing shelter in childhood.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_road",
+    "sourceIds": [
+      "book"
+    ]
   }
 ]

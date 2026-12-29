@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “What Happened Back Home?”?",
+    "options": [
+      "The answer to a question about a kingdom looked ahead to the community’s needs.",
+      "The report distinguishes the day of rain from the day the visitors learned about it.",
+      "The strength of one chain and the presence of other evidence are separate questions."
+    ],
+    "answer": "The report distinguishes the day of rain from the day the visitors learned about it.",
+    "explanation": "The report distinguishes the day of rain from the day the visitors learned about it. The report gives a timing but no measurement.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_rain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “account” mean in this sentence? “The account says the Prophet ﷺ prayed for their land and that on returning home the visitors found rain had fallen on the day he prayed.”",
+    "options": [
+      "A description of what happened",
+      "An exchange of spoken ideas",
+      "The story of someone’s life"
+    ],
+    "answer": "A description of what happened",
+    "explanation": "Here “account” means “a description of what happened”. The account says the Prophet ﷺ prayed for their land and that on returning home the visitors found rain had fallen on the day he prayed.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_rain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “What Happened Back Home?”? “It is a historical narration, and these details are presented as its author relates them.”",
+    "options": [
+      "They described how barren their land had become and asked the Prophet ﷺ to pray for rain for them.",
+      "The report gives a timing but no measurement.",
+      "Ibn Kathīr includes a report attributed to al-Wāqidī about three visitors from Banū Murrah."
+    ],
+    "answer": "The report gives a timing but no measurement.",
+    "explanation": "The report gives a timing but no measurement. It is a historical narration, and these details are presented as its author relates them.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_rain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “What Happened Back Home?”?",
+    "options": [
+      "Anas reported that in times of drought ʿUmar would ask al-ʿAbbās, the uncle of the Prophet ﷺ, to pray to Allah for rain.",
+      "In the account in Muslim, he describes how distressed he felt when asked for details about Jerusalem that he had not kept in mind.",
+      "A delegation could take a request to Madinah and still have to wait until the journey home to hear what happened in its own country."
+    ],
+    "answer": "A delegation could take a request to Madinah and still have to wait until the journey home to hear what happened in its own country.",
+    "explanation": "In “What Happened Back Home?” we read, “A delegation could take a request to Madinah and still have to wait until the journey home to hear what happened in its own country.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_rain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? They described how barren their ____ had become and asked the Prophet ﷺ to pray for rain for them.",
+    "options": [
+      "river",
+      "land",
+      "earth"
+    ],
+    "answer": "land",
+    "explanation": "They described how barren their land had become and asked the Prophet ﷺ to pray for rain for them.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_rain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

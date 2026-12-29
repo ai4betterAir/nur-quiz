@@ -93,5 +93,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Two Books of Blank Pages”?",
+    "options": [
+      "Al-Tirmidhī studied with al-Bukhārī and other teachers.",
+      "Al-Awwal means the First and Al-Ākhir means the Last.",
+      "Al-Shaymāʾ recalled carrying the Prophet ﷺ in childhood."
+    ],
+    "answer": "Al-Tirmidhī studied with al-Bukhārī and other teachers.",
+    "explanation": "Al-Tirmidhī studied with al-Bukhārī and other teachers. The introduction describes Muḥammad ibn ʿĪsā al-Tirmidhī travelling to hear reports from teachers.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_pages",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “important” mean in this sentence? “It names al-Bukhārī as an especially important teacher.”",
+    "options": [
+      "Not meant for everyone to see or hear",
+      "Containing nothing",
+      "Having great value or meaning"
+    ],
+    "answer": "Having great value or meaning",
+    "explanation": "Here “important” means “having great value or meaning”. It names al-Bukhārī as an especially important teacher.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_pages",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Two Books of Blank Pages”? “When he opened the books, he discovered he had brought the wrong ones.”",
+    "options": [
+      "It names al-Bukhārī as an especially important teacher.",
+      "On the road to Makkah, al-Tirmidhī recognised a teacher whose reports he wanted to hear.",
+      "The introduction describes Muḥammad ibn ʿĪsā al-Tirmidhī travelling to hear reports from teachers."
+    ],
+    "answer": "The introduction describes Muḥammad ibn ʿĪsā al-Tirmidhī travelling to hear reports from teachers.",
+    "explanation": "When he opened the books, he discovered he had brought the wrong ones. The introduction describes Muḥammad ibn ʿĪsā al-Tirmidhī travelling to hear reports from teachers.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_pages",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Two Books of Blank Pages”?",
+    "options": [
+      "The teacher asks where the pupil heard this and suggests reading the source together.",
+      "On the road to Makkah, al-Tirmidhī recognised a teacher whose reports he wanted to hear.",
+      "In reports cited from al-Bukhārī, ʿUmar spoke directly to the Black Stone at the Kaʿbah."
+    ],
+    "answer": "On the road to Makkah, al-Tirmidhī recognised a teacher whose reports he wanted to hear.",
+    "explanation": "In “Two Books of Blank Pages” we read, “On the road to Makkah, al-Tirmidhī recognised a teacher whose reports he wanted to hear.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_pages",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Among the works listed are his Sunan and the collection of ____ and memories known as al-Shamāʾil.",
+    "options": [
+      "notes",
+      "descriptions",
+      "questions"
+    ],
+    "answer": "descriptions",
+    "explanation": "Among the works listed are his Sunan and the collection of descriptions and memories known as al-Shamāʾil.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "shamail_pages",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

@@ -94,5 +94,105 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Clay Under the Nails”?",
+    "options": [
+      "On the Last Day, even very small deeds matter.",
+      "I can enjoy messy play and clean up afterwards.",
+      "I can return a kindness when I have the chance."
+    ],
+    "answer": "I can enjoy messy play and clean up afterwards.",
+    "explanation": "I can enjoy messy play and clean up afterwards. Use the drawing as a reminder after your next messy project.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_clay",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “reminder” mean in this sentence? “Use the drawing as a reminder after your next messy project.”",
+    "options": [
+      "Words used when meeting someone",
+      "A conversation about a subject",
+      "Something that helps us remember"
+    ],
+    "answer": "Something that helps us remember",
+    "explanation": "Here “reminder” means “something that helps us remember”. Use the drawing as a reminder after your next messy project.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_clay",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Clay Under the Nails”? “The booklet invites children to practise everyday cleanliness.”",
+    "options": [
+      "Sami looks at his palms.",
+      "It praises people there who love to purify themselves and tells us that Allah loves those who purify themselves.",
+      "At the pottery table, Sami makes a tiny turtle."
+    ],
+    "answer": "It praises people there who love to purify themselves and tells us that Allah loves those who purify themselves.",
+    "explanation": "It praises people there who love to purify themselves and tells us that Allah loves those who purify themselves. The booklet invites children to practise everyday cleanliness.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_clay",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Clay Under the Nails”?",
+    "options": [
+      "The next morning Ismail picks up a tea towel.",
+      "At the pottery table, Sami makes a tiny turtle.",
+      "Mariam puts ten little dots inside each circle."
+    ],
+    "answer": "At the pottery table, Sami makes a tiny turtle.",
+    "explanation": "In “Clay Under the Nails” we read, “At the pottery table, Sami makes a tiny turtle.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_clay",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Five little brown ____ appear on it.",
+    "options": [
+      "surroundings",
+      "crescents",
+      "laughs"
+    ],
+    "answer": "crescents",
+    "explanation": "Five little brown crescents appear on it.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "lessons_clay",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

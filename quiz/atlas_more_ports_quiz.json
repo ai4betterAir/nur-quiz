@@ -94,5 +94,100 @@
       "passage-1",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Two Cities on the Black Sea”?",
+    "options": [
+      "Bukhara became a market on the Silk Road.",
+      "Libya includes coastal and inland desert regions.",
+      "Population figures need a date to be useful."
+    ],
+    "answer": "Population figures need a date to be useful.",
+    "explanation": "Population figures need a date to be useful. Beside its population figure of 121,806 the atlas prints the year 2002.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_ports",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “together” mean in this sentence? “The names and descriptions belong together, so the pupil gives Sukhumi a separate card.”",
+    "options": [
+      "With one another",
+      "Two times",
+      "Without anyone else"
+    ],
+    "answer": "With one another",
+    "explanation": "Here “together” means “with one another”. The names and descriptions belong together, so the pupil gives Sukhumi a separate card.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_ports",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Two Cities on the Black Sea”? “The pupil adds the year to the card.”",
+    "options": [
+      "The names and descriptions belong together, so the pupil gives Sukhumi a separate card.",
+      "Further along the same coast the atlas describes Sukhumi, also written Sokhumi.",
+      "Batum and Batumi are names for the capital of Adjara in southwestern Georgia."
+    ],
+    "answer": "Further along the same coast the atlas describes Sukhumi, also written Sokhumi.",
+    "explanation": "The pupil adds the year to the card. Further along the same coast the atlas describes Sukhumi, also written Sokhumi.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_ports",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “Two Cities on the Black Sea”?",
+    "options": [
+      "The next reader asks a simple question.",
+      "Both names belong on a map of Afghanistan.",
+      "One source describes a place and an action."
+    ],
+    "answer": "The next reader asks a simple question.",
+    "explanation": "In “Two Cities on the Black Sea” we read, “The next reader asks a simple question.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_ports",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? A pupil copies the ____ 121,806 onto a card about Batumi.",
+    "options": [
+      "evidence",
+      "admiration",
+      "number"
+    ],
+    "answer": "number",
+    "explanation": "A pupil copies the number 121,806 onto a card about Batumi.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_more_ports",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

@@ -79,7 +79,7 @@ function account(id, metadata) {
         q.options.length < 2 || !q.question || !q.explanation) throw Error("Invalid quiz " + id);
     return [q.question, q.answer, ...q.options.filter(x => x !== q.answer), q.explanation];
   });
-  if (story.id !== id || quiz.length !== metadata.questionCount || !quiz.length ||
+  if (story.id !== id || quiz.length !== metadata.questionCount || quiz.length < 10 ||
       paragraphs.length < 2 || paragraphs.some(p => !p?.trim())) throw Error("Incomplete topic " + id);
   return { paragraphs, quiz, note: story.editorialNote };
 }

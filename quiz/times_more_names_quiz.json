@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “How Many Names Can One Man Have?”?",
+    "options": [
+      "Helping a person can mean stopping harm without taking their side in a fight.",
+      "Al-Barāʾ describes the Prophet ﷺ facing the Kaʿbah at the afternoon prayer.",
+      "Look for the evidence an author gives when arguing for a particular view."
+    ],
+    "answer": "Look for the evidence an author gives when arguing for a particular view.",
+    "explanation": "Look for the evidence an author gives when arguing for a particular view. One account gives the name Balyā.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_names",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “command” mean in this sentence? “Al-Khiḍr said that his actions had come from a command beyond himself.”",
+    "options": [
+      "Being allowed to do something",
+      "An order to do something",
+      "Something someone asks for"
+    ],
+    "answer": "An order to do something",
+    "explanation": "Here “command” means “an order to do something”. Al-Khiḍr said that his actions had come from a command beyond himself.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_names",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “How Many Names Can One Man Have?”? “Another gives Īlyā and a long family line.”",
+    "options": [
+      "One account gives the name Balyā.",
+      "Ibn Kathīr opens this discussion by telling us that scholars have disagreed over the name and ancestry of al-Khiḍr.",
+      "The author also asks whether al-Khiḍr was a prophet."
+    ],
+    "answer": "One account gives the name Balyā.",
+    "explanation": "One account gives the name Balyā. Another gives Īlyā and a long family line.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_names",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “How Many Names Can One Man Have?”?",
+    "options": [
+      "On one page, Ibn Kathīr collects several possible names for the man Mūsā met.",
+      "Ibn Kathīr describes the route by which this account was handed down as unusual.",
+      "The final pages of the volume look back at the family of the Prophet Muḥammad."
+    ],
+    "answer": "On one page, Ibn Kathīr collects several possible names for the man Mūsā met.",
+    "explanation": "In “How Many Names Can One Man Have?” we read, “On one page, Ibn Kathīr collects several possible names for the man Mūsā met.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_names",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Ibn Kathīr opens this ____ by telling us that scholars have disagreed over the name and ancestry of al-Khiḍr.",
+    "options": [
+      "discussion",
+      "statement",
+      "warning"
+    ],
+    "answer": "discussion",
+    "explanation": "Ibn Kathīr opens this discussion by telling us that scholars have disagreed over the name and ancestry of al-Khiḍr.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_more_names",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

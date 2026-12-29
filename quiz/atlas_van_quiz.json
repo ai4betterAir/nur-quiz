@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “Orchards Beside a Salty Lake”?",
+    "options": [
+      "Ismāʿīl learned Arabic among Jurhum.",
+      "A direction needs a starting point.",
+      "A town and a lake can share a name."
+    ],
+    "answer": "A town and a lake can share a name.",
+    "explanation": "A town and a lake can share a name. Van is also the name of one of the towns on the lake.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_van",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “twice” mean in this sentence? “Imagine a page with the word Van printed twice.”",
+    "options": [
+      "With one another",
+      "In place of another option",
+      "Two times"
+    ],
+    "answer": "Two times",
+    "explanation": "Here “twice” means “two times”. Imagine a page with the word Van printed twice.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_van",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “Orchards Beside a Salty Lake”? “Tatvan and Ahlat share its shores.”",
+    "options": [
+      "The note moves from the water to the farms that surround it.",
+      "People grow fruit and grain there.",
+      "The atlas describes its water as saline, meaning salty."
+    ],
+    "answer": "The note moves from the water to the farms that surround it.",
+    "explanation": "Tatvan and Ahlat share its shores. The note moves from the water to the farms that surround it.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_van",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “Orchards Beside a Salty Lake”?",
+    "options": [
+      "The atlas also names rivers that feed the lake, including the Deli.",
+      "At the foot of the page a place name takes us outside his house.",
+      "In this account the word refers to an infusion of dates in water."
+    ],
+    "answer": "The atlas also names rivers that feed the lake, including the Deli.",
+    "explanation": "In “Orchards Beside a Salty Lake” we read, “The atlas also names rivers that feed the lake, including the Deli.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_van",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? The other sits on the ____.",
+    "options": [
+      "shore",
+      "reader",
+      "sea"
+    ],
+    "answer": "shore",
+    "explanation": "The other sits on the shore.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_van",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

@@ -72,5 +72,113 @@
     "sourceIds": [
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “The Lemon in the Soup”?",
+    "options": [
+      "A single place can appear in accounts from very different times.",
+      "A remembered promise shaped the eldest brother’s decision to stay.",
+      "A person can have a preference and still speak kindly about a meal."
+    ],
+    "answer": "A person can have a preference and still speak kindly about a meal.",
+    "explanation": "A person can have a preference and still speak kindly about a meal.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “The Lemon in the Soup”? “He ate food he liked and left what he did not want without criticising it.”",
+    "options": [
+      "Across the table his cousin asks for more.",
+      "There is much more lemon than he likes.",
+      "He remembers a report about the Prophet ﷺ."
+    ],
+    "answer": "He remembers a report about the Prophet ﷺ.",
+    "explanation": "He remembers a report about the Prophet ﷺ. He ate food he liked and left what he did not want without criticising it.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Who takes a spoonful of soup?",
+    "options": [
+      "Yusuf",
+      "Tariq",
+      "Amina"
+    ],
+    "answer": "Yusuf",
+    "explanation": "Yusuf takes a spoonful of soup.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “The Lemon in the Soup”?",
+    "options": [
+      "At dinner her little brother asks why she is smiling.",
+      "The meal had ended, yet there was still something to say.",
+      "Yusuf nearly announces that the whole pot is awful."
+    ],
+    "answer": "Yusuf nearly announces that the whole pot is awful.",
+    "explanation": "In “The Lemon in the Soup” we read, “Yusuf nearly announces that the whole pot is awful.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? His ____ pull in.",
+    "options": [
+      "guests",
+      "cheeks",
+      "goods"
+    ],
+    "answer": "cheeks",
+    "explanation": "His cheeks pull in.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? “Thank you, I’ve had enough soup,” Yusuf says when the ____ comes round.",
+    "options": [
+      "reply",
+      "bowl",
+      "truth"
+    ],
+    "answer": "bowl",
+    "explanation": "“Thank you, I’ve had enough soup,” Yusuf says when the bowl comes round.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith1_sour",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ]
   }
 ]

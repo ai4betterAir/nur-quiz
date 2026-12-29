@@ -112,5 +112,81 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Forty Nights at the Mountain”?",
+    "options": [
+      "A poor harvest was a warning to reflect.",
+      "Thirty nights were completed by ten more.",
+      "Taking a practical step can express trust."
+    ],
+    "answer": "Thirty nights were completed by ten more.",
+    "explanation": "Thirty nights were completed by ten more. Ten more completed forty.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "musa_mountain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “guidance” mean in this sentence? “The tablets carried guidance that he was to hold firmly.”",
+    "options": [
+      "Words that help make something clear",
+      "Help in finding the right way",
+      "A direction about what to do"
+    ],
+    "answer": "Help in finding the right way",
+    "explanation": "Here “guidance” means “help in finding the right way”. The tablets carried guidance that he was to hold firmly.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "musa_mountain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Forty Nights at the Mountain”? “Mūsā asked Hārūn to take his place among the people, put things right and keep away from the path of those who cause harm.”",
+    "options": [
+      "Before his appointment with Allah, Mūsā entrusted his people to his brother.",
+      "Ten more completed forty.",
+      "When Mūsā asked to see Allah, he was directed to look at the mountain."
+    ],
+    "answer": "Ten more completed forty.",
+    "explanation": "Ten more completed forty. Mūsā asked Hārūn to take his place among the people, put things right and keep away from the path of those who cause harm.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "musa_mountain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Forty Nights at the Mountain”?",
+    "options": [
+      "At the mountain he asked to see his Lord and received guidance for his community.",
+      "When his anger subsided, he picked up the tablets with their guidance and mercy.",
+      "While Mūsā was away, some of his people gathered around a calf made by al-Sāmirī."
+    ],
+    "answer": "At the mountain he asked to see his Lord and received guidance for his community.",
+    "explanation": "In “Forty Nights at the Mountain” we read, “At the mountain he asked to see his Lord and received guidance for his community.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "musa_mountain",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

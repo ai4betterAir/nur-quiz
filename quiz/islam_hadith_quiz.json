@@ -61,6 +61,46 @@
     "sourceNote": "White Rose eTheses S. Altammami, §2.4, The Hadith, PDF p. 43"
   },
   {
+    "question": "A student asks who carried a report from one person to the next. Where should she look?",
+    "options": [
+      "The chapter heading",
+      "The matn",
+      "The isnad"
+    ],
+    "answer": "The isnad",
+    "explanation": "A hadith can tell us what the Prophet Muhammad (peace be upon him) said, did or approved. The isnad identifies the chain of people through whom the report came. Its matn is the text they transmitted. Knowing these terms is a first step in reading reports.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_hadith",
+    "sourceIds": [
+      "ref-1",
+      "ref-2"
+    ],
+    "guideSection": 1,
+    "sourceNote": "White Rose eTheses S. Altammami, §2.4, The Hadith, PDF p. 43 · Sahih al-Bukhari Hadith 1"
+  },
+  {
+    "question": "Which example could a hadith report besides words spoken by the Prophet ﷺ?",
+    "options": [
+      "A modern reader’s opinion",
+      "An action he approved",
+      "The book’s printing date"
+    ],
+    "answer": "An action he approved",
+    "explanation": "A hadith can tell us what the Prophet Muhammad (peace be upon him) said, did or approved. The isnad identifies the chain of people through whom the report came. Its matn is the text they transmitted. Knowing these terms is a first step in reading reports.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_hadith",
+    "sourceIds": [
+      "ref-1",
+      "ref-2"
+    ],
+    "guideSection": 1,
+    "sourceNote": "White Rose eTheses S. Altammami, §2.4, The Hadith, PDF p. 43 · Sahih al-Bukhari Hadith 1"
+  },
+  {
     "question": "What is emphasised by the hadith about actions and intentions?",
     "options": [
       "Intention matters",
@@ -99,5 +139,65 @@
       "ref-3"
     ],
     "sourceNote": "Sahih al-Bukhari Hadith 13"
+  },
+  {
+    "question": "Who narrated the teaching illustrated by the gifts and their different intentions?",
+    "options": [
+      "Umar",
+      "Yusuf",
+      "Anas"
+    ],
+    "answer": "Umar",
+    "explanation": "Umar narrated a teaching about the intention behind an action. Imagine two children giving the same gift, one to make a friend happy and one to win praise. A separate report from Anas invites us to wish for others the good we hope for ourselves.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_hadith",
+    "sourceIds": [
+      "ref-2",
+      "ref-3"
+    ],
+    "guideSection": 2,
+    "sourceNote": "Sahih al-Bukhari Hadith 1 · Sahih al-Bukhari Hadith 13"
+  },
+  {
+    "question": "Two identical gifts are given. What can you not tell just by looking at them?",
+    "options": [
+      "Why each person gave",
+      "How many gifts there are",
+      "Whether the gifts look alike"
+    ],
+    "answer": "Why each person gave",
+    "explanation": "The gifts look alike, but one child wants to make a friend happy and the other hopes for praise.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_hadith",
+    "sourceIds": [
+      "ref-2",
+      "ref-3"
+    ],
+    "guideSection": 2,
+    "sourceNote": "Sahih al-Bukhari Hadith 1 · Sahih al-Bukhari Hadith 13"
+  },
+  {
+    "question": "Who passed on the teaching about wishing good for others in this reading?",
+    "options": [
+      "Ibn Abbas",
+      "Anas",
+      "Umar"
+    ],
+    "answer": "Anas",
+    "explanation": "Umar narrated a teaching about the intention behind an action. Imagine two children giving the same gift, one to make a friend happy and one to win praise. A separate report from Anas invites us to wish for others the good we hope for ourselves.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "guide_islam_hadith",
+    "sourceIds": [
+      "ref-2",
+      "ref-3"
+    ],
+    "guideSection": 2,
+    "sourceNote": "Sahih al-Bukhari Hadith 1 · Sahih al-Bukhari Hadith 13"
   }
 ]

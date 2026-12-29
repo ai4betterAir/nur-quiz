@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Why Serve a Drink Made with Dates?”?",
+    "options": [
+      "Generosity can begin with something especially dear to us.",
+      "A visitor questioned why the family offered date water.",
+      "Bilāl’s strong voice helped carry the words to others."
+    ],
+    "answer": "A visitor questioned why the family offered date water.",
+    "explanation": "A visitor questioned why the family offered date water. A visitor noticed that one family offered honey and milk while another served water flavoured with dates.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_drink",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “different” mean in this sentence? “Ibn ʿAbbās had a different explanation.”",
+    "options": [
+      "Kept apart",
+      "Unlike something else",
+      "One specific thing among several"
+    ],
+    "answer": "Unlike something else",
+    "explanation": "Here “different” means “unlike something else”. Ibn ʿAbbās had a different explanation.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_drink",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Why Serve a Drink Made with Dates?”? “He wondered whether the second family could afford anything else.”",
+    "options": [
+      "Their reason for keeping the custom lay in the memory of that visit.",
+      "A visitor noticed that one family offered honey and milk while another served water flavoured with dates.",
+      "The book describes members of Banū ʿAbd al-Muṭṭalib drawing water at Zamzam for people who came to the House."
+    ],
+    "answer": "A visitor noticed that one family offered honey and milk while another served water flavoured with dates.",
+    "explanation": "A visitor noticed that one family offered honey and milk while another served water flavoured with dates. He wondered whether the second family could afford anything else.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_drink",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Why Serve a Drink Made with Dates?”?",
+    "options": [
+      "In a conversation recorded from Ibn ʿAbbās, a visitor asked about the family’s choice of nabīdh.",
+      "Ibn ʿAbbās wanted very much to drink what remained after the Prophet ﷺ, so he chose to keep his turn.",
+      "The textbook also gives words of praise after water and a prayer for blessing and more after milk."
+    ],
+    "answer": "In a conversation recorded from Ibn ʿAbbās, a visitor asked about the family’s choice of nabīdh.",
+    "explanation": "In “Why Serve a Drink Made with Dates?” we read, “In a conversation recorded from Ibn ʿAbbās, a visitor asked about the family’s choice of nabīdh.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_drink",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? Their reason for keeping the custom lay in the ____ of that visit.",
+    "options": [
+      "practice",
+      "belief",
+      "memory"
+    ],
+    "answer": "memory",
+    "explanation": "Their reason for keeping the custom lay in the memory of that visit.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "hearts_drink",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

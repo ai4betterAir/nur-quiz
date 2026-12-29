@@ -1,7 +1,186 @@
 [
- {"question":"With which peoples does Qur’an 25:38 name the people of al-Rass?","options":["ʿĀd and Thamūd","Only the people of Yūsuf","The Romans and Persians","The people of Madyan alone"],"answer":"ʿĀd and Thamūd","explanation":"The verse names ʿĀd, Thamūd, the people of al-Rass and many generations between them.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"people_of_al_rass","sourceIds":["quran-al-rass","early-days-al-rass"]},
- {"question":"What does Qur’an 50:12–14 say the listed communities did?","options":["They denied messengers","They all built arks","They migrated to Egypt","They accepted every warning"],"answer":"They denied messengers","explanation":"The passage concludes that each of the listed peoples denied messengers, so Allah’s warning took effect.","learningGroup":"junior","difficulty":"easy","classification":"source-reviewed-v1","storyId":"people_of_al_rass","sourceIds":["quran-al-rass","early-days-al-rass"]},
- {"question":"What does Qur’an 25:39 say Allah set forth for each earlier people?","options":["Examples and lessons","A royal treasury","The same language","A permanent worldly kingdom"],"answer":"Examples and lessons","explanation":"The verse says examples were presented to each before ruin came upon persistent rejecters.","learningGroup":"young","difficulty":"medium","classification":"source-reviewed-v1","storyId":"people_of_al_rass","sourceIds":["quran-al-rass","early-days-al-rass"]},
- {"question":"Which detail is not specified by the cited Qur’anic verses about al-Rass?","options":["Its precise modern location","That its people denied messengers","That it is named with earlier peoples","That Allah’s warning took effect"],"answer":"Its precise modern location","explanation":"The verses provide a warning but do not identify a modern location or detailed local history.","learningGroup":"young","difficulty":"medium","classification":"source-reviewed-v1","storyId":"people_of_al_rass","sourceIds":["quran-al-rass","early-days-al-rass"]},
- {"question":"How should the chapter’s conflicting identifications of al-Rass be treated?","options":["As reported possibilities, not one settled Qur’anic fact","As one unanimous historical account","As details explicitly stated in Qur’an 50:12","As irrelevant inventions that the book never mentions"],"answer":"As reported possibilities, not one settled Qur’anic fact","explanation":"The supplied book records several incompatible views and questions some of them, so the uncertainty must remain visible.","learningGroup":"senior","difficulty":"medium","classification":"source-reviewed-v1","storyId":"people_of_al_rass","sourceIds":["early-days-al-rass"]}
+  {
+    "question": "With which peoples does Qur’an 25:38 name the people of al-Rass?",
+    "options": [
+      "ʿĀd and Thamūd",
+      "Only the people of Yūsuf",
+      "The Romans and Persians",
+      "The people of Madyan alone"
+    ],
+    "answer": "ʿĀd and Thamūd",
+    "explanation": "The verse names ʿĀd, Thamūd, the people of al-Rass and many generations between them.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "people_of_al_rass",
+    "sourceIds": [
+      "quran-al-rass",
+      "early-days-al-rass"
+    ]
+  },
+  {
+    "question": "What does Qur’an 50:12–14 say the listed communities did?",
+    "options": [
+      "They denied messengers",
+      "They all built arks",
+      "They migrated to Egypt",
+      "They accepted every warning"
+    ],
+    "answer": "They denied messengers",
+    "explanation": "The passage concludes that each of the listed peoples denied messengers, so Allah’s warning took effect.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-reviewed-v1",
+    "storyId": "people_of_al_rass",
+    "sourceIds": [
+      "quran-al-rass",
+      "early-days-al-rass"
+    ]
+  },
+  {
+    "question": "What does Qur’an 25:39 say Allah set forth for each earlier people?",
+    "options": [
+      "Examples and lessons",
+      "A royal treasury",
+      "The same language",
+      "A permanent worldly kingdom"
+    ],
+    "answer": "Examples and lessons",
+    "explanation": "The verse says examples were presented to each before ruin came upon persistent rejecters.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "people_of_al_rass",
+    "sourceIds": [
+      "quran-al-rass",
+      "early-days-al-rass"
+    ]
+  },
+  {
+    "question": "Which detail is not specified by the cited Qur’anic verses about al-Rass?",
+    "options": [
+      "Its precise modern location",
+      "That its people denied messengers",
+      "That it is named with earlier peoples",
+      "That Allah’s warning took effect"
+    ],
+    "answer": "Its precise modern location",
+    "explanation": "The verses provide a warning but do not identify a modern location or detailed local history.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "people_of_al_rass",
+    "sourceIds": [
+      "quran-al-rass",
+      "early-days-al-rass"
+    ]
+  },
+  {
+    "question": "How should the chapter’s conflicting identifications of al-Rass be treated?",
+    "options": [
+      "As reported possibilities, not one settled Qur’anic fact",
+      "As one unanimous historical account",
+      "As details explicitly stated in Qur’an 50:12",
+      "As irrelevant inventions that the book never mentions"
+    ],
+    "answer": "As reported possibilities, not one settled Qur’anic fact",
+    "explanation": "The supplied book records several incompatible views and questions some of them, so the uncertainty must remain visible.",
+    "learningGroup": "senior",
+    "difficulty": "medium",
+    "classification": "source-reviewed-v1",
+    "storyId": "people_of_al_rass",
+    "sourceIds": [
+      "early-days-al-rass"
+    ]
+  },
+  {
+    "question": "What is a key point of “The People of al-Rass”?",
+    "options": [
+      "Good judgement can be shown by helping another person.",
+      "The supplied book records several conflicting identifications.",
+      "Compare how different people responded to a similar challenge."
+    ],
+    "answer": "The supplied book records several conflicting identifications.",
+    "explanation": "The supplied book records several conflicting identifications. The supplied book records several incompatible identifications, so a careful account stops where the revelation stops.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "people_of_al_rass",
+    "sourceIds": [
+      "quran-al-rass",
+      "early-days-al-rass"
+    ]
+  },
+  {
+    "question": "What does “detail” mean in this sentence? “This is the main lesson provided in Sūrah al-Furqān: earlier outcomes serve as warnings, even when every historical detail is not supplied.”",
+    "options": [
+      "Information passed to someone",
+      "A small part of a larger picture",
+      "A look at how things are alike or different"
+    ],
+    "answer": "A small part of a larger picture",
+    "explanation": "Here “detail” means “a small part of a larger picture”. This is the main lesson provided in Sūrah al-Furqān: earlier outcomes serve as warnings, even when every historical detail is not supplied.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "people_of_al_rass",
+    "sourceIds": [
+      "quran-al-rass",
+      "early-days-al-rass"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The People of al-Rass”? “Ibn Kathīr notes contradictions and weaknesses among these views.”",
+    "options": [
+      "The supplied book records several incompatible identifications, so a careful account stops where the revelation stops.",
+      "This unit therefore does not choose one as established history.",
+      "Sūrah Qāf again lists al-Rass among peoples who denied messengers and upon whom Allah’s warning took effect."
+    ],
+    "answer": "This unit therefore does not choose one as established history.",
+    "explanation": "Ibn Kathīr notes contradictions and weaknesses among these views. This unit therefore does not choose one as established history.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "people_of_al_rass",
+    "sourceIds": [
+      "quran-al-rass",
+      "early-days-al-rass"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “The People of al-Rass”?",
+    "options": [
+      "Ibn Kathīr relates how the changing relationship between Quraysh and the Muslim community influenced other tribes.",
+      "Shuʿayb urged his people to keep their opposition to him from leading them into the mistakes of earlier communities.",
+      "The supplied book records several incompatible identifications, so a careful account stops where the revelation stops."
+    ],
+    "answer": "The supplied book records several incompatible identifications, so a careful account stops where the revelation stops.",
+    "explanation": "In “The People of al-Rass” we read, “The supplied book records several incompatible identifications, so a careful account stops where the revelation stops.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "people_of_al_rass",
+    "sourceIds": [
+      "quran-al-rass",
+      "early-days-al-rass"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The short reference places them in a pattern of ____ receiving warnings and examples, but it does not narrate their full history.",
+    "options": [
+      "villages",
+      "communities",
+      "groups"
+    ],
+    "answer": "communities",
+    "explanation": "The short reference places them in a pattern of communities receiving warnings and examples, but it does not narrate their full history.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "people_of_al_rass",
+    "sourceIds": [
+      "quran-al-rass",
+      "early-days-al-rass"
+    ]
+  }
 ]

@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Which New Year Comes First?”?",
+    "options": [
+      "A single solar year can overlap two Hijri years.",
+      "The palms are the remembered feature of the land.",
+      "The concern involved fruit set aside for charity."
+    ],
+    "answer": "A single solar year can overlap two Hijri years.",
+    "explanation": "A single solar year can overlap two Hijri years. The solar month has changed.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_calendars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “together” mean in this sentence? “Read both tables together and you can see how January and March in 632 fall in different Hijri years.”",
+    "options": [
+      "With one another",
+      "In place of another option",
+      "Without anyone else"
+    ],
+    "answer": "With one another",
+    "explanation": "Here “together” means “with one another”. Read both tables together and you can see how January and March in 632 fall in different Hijri years.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_calendars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Which New Year Comes First?”? “They look almost alike until you notice which day repeats down each page.”",
+    "options": [
+      "The solar month has changed.",
+      "The first table holds the first day of Muharram steady and finds the corresponding date in the solar calendar.",
+      "The last pages of the atlas show two calendar tables."
+    ],
+    "answer": "The last pages of the atlas show two calendar tables.",
+    "explanation": "The last pages of the atlas show two calendar tables. They look almost alike until you notice which day repeats down each page.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_calendars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Which New Year Comes First?”?",
+    "options": [
+      "One entry can ask us to listen carefully, share what we have and look after someone else.",
+      "Keep both page references and check another historical source before settling on a date.",
+      "The next table starts each row on 1 January and looks up the corresponding Hijri date."
+    ],
+    "answer": "The next table starts each row on 1 January and looks up the corresponding Hijri date.",
+    "explanation": "In “Which New Year Comes First?” we read, “The next table starts each row on 1 January and looks up the corresponding Hijri date.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_calendars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? These ____ follow the printed tables.",
+    "options": [
+      "directions",
+      "words",
+      "examples"
+    ],
+    "answer": "examples",
+    "explanation": "These examples follow the printed tables.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_calendars",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

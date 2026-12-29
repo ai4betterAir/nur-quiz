@@ -113,5 +113,85 @@
       "passage-3",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “A Place Beside a Friend”?",
+    "options": [
+      "In the example, a classmate offers company without making a promise about the future.",
+      "Qur’an 31:15 keeps kindness to parents in place even when a particular demand must be refused.",
+      "The booklet applies the lesson to requests for practical help and for knowledge."
+    ],
+    "answer": "In the example, a classmate offers company without making a promise about the future.",
+    "explanation": "In the example, a classmate offers company without making a promise about the future. Someone in difficulty may need company long before an answer comes.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "saadi_more_comfort",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “difficulty” mean in this sentence? “Someone in difficulty may need company long before an answer comes.”",
+    "options": [
+      "A way in which two things are unlike",
+      "A problem that takes effort to overcome",
+      "A possibility of harm"
+    ],
+    "answer": "A problem that takes effort to overcome",
+    "explanation": "Here “difficulty” means “a problem that takes effort to overcome”. Someone in difficulty may need company long before an answer comes.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "saadi_more_comfort",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Place Beside a Friend”? “His classmates want to know when everything will be back to normal.”",
+    "options": [
+      "Throughout those changes, he kept turning to Allah.",
+      "Someone in difficulty may need company long before an answer comes.",
+      "Idris returns to school after a difficult time at home."
+    ],
+    "answer": "Idris returns to school after a difficult time at home.",
+    "explanation": "Idris returns to school after a difficult time at home. His classmates want to know when everything will be back to normal.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "saadi_more_comfort",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
+  },
+  {
+    "question": "Who has no answer to that question?",
+    "options": [
+      "Sara",
+      "Omar",
+      "Yusuf"
+    ],
+    "answer": "Yusuf",
+    "explanation": "Yusuf has no answer to that question.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "saadi_more_comfort",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "passage-3",
+      "book"
+    ]
   }
 ]

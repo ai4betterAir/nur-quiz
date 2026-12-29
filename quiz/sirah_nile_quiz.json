@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “A Shirt Waving by the Nile”?",
+    "options": [
+      "The second report brings remembrance into the work of closing up for the night.",
+      "The families’ safety depended on whether a ruler would respect their rights.",
+      "I can consider neighbours beyond the people I know best. Their preferences matter too."
+    ],
+    "answer": "The families’ safety depended on whether a ruler would respect their rights.",
+    "explanation": "The families’ safety depended on whether a ruler would respect their rights. Would a new ruler respect their rights?",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_nile",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “river” mean in this sentence? “They also wanted a trustworthy account of what was happening across the river.”",
+    "options": [
+      "Water flowing along a natural channel",
+      "An area where plants are grown",
+      "Land rising high above its surroundings"
+    ],
+    "answer": "Water flowing along a natural channel",
+    "explanation": "Here “river” means “water flowing along a natural channel”. They also wanted a trustworthy account of what was happening across the river.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_nile",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A Shirt Waving by the Nile”? “Umm Salamah remembered the group’s great relief.”",
+    "options": [
+      "They also wanted a trustworthy account of what was happening across the river.",
+      "On his return he waved his shirt and called out that the Negus had prevailed.",
+      "The families prayed for the king who had given them safety."
+    ],
+    "answer": "On his return he waved his shirt and called out that the Negus had prevailed.",
+    "explanation": "On his return he waved his shirt and called out that the Negus had prevailed. Umm Salamah remembered the group’s great relief.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_nile",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “A Shirt Waving by the Nile”?",
+    "options": [
+      "The note traces the canal back to a natural branch of the Nile.",
+      "On his return, al-Mughīrah took the question to the Prophet ﷺ.",
+      "Umm Salamah recalled that a challenger had risen against the Negus."
+    ],
+    "answer": "Umm Salamah recalled that a challenger had risen against the Negus.",
+    "explanation": "In “A Shirt Waving by the Nile” we read, “Umm Salamah recalled that a challenger had risen against the Negus.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_nile",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? His ____ helped him float with an inflated skin as he swam across the Nile.",
+    "options": [
+      "companions",
+      "friends",
+      "worshippers"
+    ],
+    "answer": "companions",
+    "explanation": "His companions helped him float with an inflated skin as he swam across the Nile.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "sirah_nile",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

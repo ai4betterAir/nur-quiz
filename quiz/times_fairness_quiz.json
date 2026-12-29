@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “Which Judge Is Wise?”?",
+    "options": [
+      "In the garden story, listening protects a child’s dignity.",
+      "A person with knowledge can still learn from other people.",
+      "The verses identify a travelling companion by his role."
+    ],
+    "answer": "A person with knowledge can still learn from other people.",
+    "explanation": "A person with knowledge can still learn from other people. It also describes the knowledgeable person as someone still eager to learn from others.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_fairness",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “decision” mean in this sentence? “The captain asks how the teacher handled that group’s work before requesting a decision about her own.”",
+    "options": [
+      "Something that helps us remember",
+      "A choice made after thinking",
+      "A conversation about a subject"
+    ],
+    "answer": "A choice made after thinking",
+    "explanation": "Here “decision” means “a choice made after thinking”. The captain asks how the teacher handled that group’s work before requesting a decision about her own.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_fairness",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Which Judge Is Wise?”? “Two answers invite us to watch what people do when their own interests are involved.”",
+    "options": [
+      "Another group had exactly the same problem.",
+      "It also describes the knowledgeable person as someone still eager to learn from others.",
+      "In a report cited by Ibn Kathīr, Mūsā asks how to recognise several good qualities."
+    ],
+    "answer": "In a report cited by Ibn Kathīr, Mūsā asks how to recognise several good qualities.",
+    "explanation": "In a report cited by Ibn Kathīr, Mūsā asks how to recognise several good qualities. Two answers invite us to watch what people do when their own interests are involved.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_fairness",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence appears word for word in “Which Judge Is Wise?”?",
+    "options": [
+      "On the school outing, a teacher takes charge of supervision and the pupils agree how to include the youngest child in the game.",
+      "The report describes a person of good judgement as someone who applies to other people the same standard they would apply to themselves.",
+      "Abū Mūsā recalled that when the Companions found a hadith hard to understand and asked her about it, they found knowledge with her."
+    ],
+    "answer": "The report describes a person of good judgement as someone who applies to other people the same standard they would apply to themselves.",
+    "explanation": "In “Which Judge Is Wise?” we read, “The report describes a person of good judgement as someone who applies to other people the same standard they would apply to themselves.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_fairness",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? A class ____ wants an extra day because the school printer stopped working.",
+    "options": [
+      "event",
+      "duʿā",
+      "captain"
+    ],
+    "answer": "captain",
+    "explanation": "A class captain wants an extra day because the school printer stopped working.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "times_fairness",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

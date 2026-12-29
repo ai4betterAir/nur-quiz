@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which reflection is most closely connected to “Two Rivers Going Different Ways”?",
+    "options": [
+      "Two interruptions frame the account of how a prayer was remembered.",
+      "Belgrade stands at the confluence of the Sava and the Danube.",
+      "Lake Tiberias and the Sea of Galilee are the same body of water."
+    ],
+    "answer": "Lake Tiberias and the Sea of Galilee are the same body of water.",
+    "explanation": "Lake Tiberias and the Sea of Galilee are the same body of water. The Jordan passes through Lake Tiberias, also known as the Sea of Galilee.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jordan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Two Rivers Going Different Ways”? “The two names for the first lake can easily make a list one stop too long.”",
+    "options": [
+      "The atlas describes a long stretch of low ground.",
+      "Both Lake Tiberias and the Dead Sea lie below sea level.",
+      "Farther south the Jordan reaches the Dead Sea."
+    ],
+    "answer": "Farther south the Jordan reaches the Dead Sea.",
+    "explanation": "Farther south the Jordan reaches the Dead Sea. The two names for the first lake can easily make a list one stop too long.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jordan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “Two Rivers Going Different Ways”?",
+    "options": [
+      "Turn a page in the atlas and two photographs appear, one of Lake Tiberias and one of the Dead Sea.",
+      "By summer the level fell so far that families set off in different directions to find other wells.",
+      "A reader moving from one page of the atlas to the next meets the Oxus, Jayhun and Amu Darya."
+    ],
+    "answer": "Turn a page in the atlas and two photographs appear, one of Lake Tiberias and one of the Dead Sea.",
+    "explanation": "In “Two Rivers Going Different Ways” we read, “Turn a page in the atlas and two photographs appear, one of Lake Tiberias and one of the Dead Sea.”",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jordan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? The atlas describes a long stretch of low ____.",
+    "options": [
+      "island",
+      "ground",
+      "fruit"
+    ],
+    "answer": "ground",
+    "explanation": "The atlas describes a long stretch of low ground.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jordan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word did the author use here? Both Lake Tiberias and the Dead Sea lie below sea ____.",
+    "options": [
+      "level",
+      "reader",
+      "grain"
+    ],
+    "answer": "level",
+    "explanation": "Both Lake Tiberias and the Dead Sea lie below sea level.",
+    "learningGroup": "young",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_jordan",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

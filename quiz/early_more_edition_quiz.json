@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "What is a key point of “The Book Before the Book”?",
+    "options": [
+      "The biography traces the beginnings of his education from home to Damascus.",
+      "The preface describes a larger history than the one volume in the reader’s hands.",
+      "The author distinguishes a delay in consequences from approval of the conduct."
+    ],
+    "answer": "The preface describes a larger history than the one volume in the reader’s hands.",
+    "explanation": "The preface describes a larger history than the one volume in the reader’s hands. This volume draws on the beginning of that larger work.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_more_edition",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “together” mean in this sentence? “Before Ibn Kathīr’s story of creation begins, two people explain how the English edition came together.”",
+    "options": [
+      "With one another",
+      "In place of another option",
+      "Two times"
+    ],
+    "answer": "With one another",
+    "explanation": "Here “together” means “with one another”. Before Ibn Kathīr’s story of creation begins, two people explain how the English edition came together.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_more_edition",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately after this one in “The Book Before the Book”? “The publisher, ʿAbdul Malik Mujahid, recalls proposing an abridgement to Yoosuf Al-Hajj, who assembled a team.”",
+    "options": [
+      "One way to shorten the text was to leave out lengthy poems.",
+      "Before Ibn Kathīr’s story of creation begins, two people explain how the English edition came together.",
+      "Ibn Kathīr’s larger history stretches from creation through the lives of the prophets and into the author’s own time."
+    ],
+    "answer": "One way to shorten the text was to leave out lengthy poems.",
+    "explanation": "The publisher, ʿAbdul Malik Mujahid, recalls proposing an abridgement to Yoosuf Al-Hajj, who assembled a team. One way to shorten the text was to leave out lengthy poems.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_more_edition",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which line is quoted from “The Book Before the Book”?",
+    "options": [
+      "The team agrees on a plan, asks Allah for help and phones ahead about the delay.",
+      "A note at the start of the chapter explains that the young people were not prophets.",
+      "Someone still had to check the translation for accuracy before the final editing."
+    ],
+    "answer": "Someone still had to check the translation for accuracy before the final editing.",
+    "explanation": "In “The Book Before the Book” we read, “Someone still had to check the translation for accuracy before the final editing.”",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_more_edition",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? Ibn Kathīr’s larger history ____ from creation through the lives of the prophets and into the author’s own time.",
+    "options": [
+      "stretches",
+      "details",
+      "editors"
+    ],
+    "answer": "stretches",
+    "explanation": "Ibn Kathīr’s larger history stretches from creation through the lives of the prophets and into the author’s own time.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "early_more_edition",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]

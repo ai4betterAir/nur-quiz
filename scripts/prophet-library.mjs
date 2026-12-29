@@ -225,7 +225,8 @@ function withBookQuestions(story) {
         references.add(new URL(source.url).pathname.slice(1));
       }
     }
-    return JSON.parse(read("quiz/" + id + "_quiz.json")).map(q => {
+    // Each paired lesson contributes its three original questions to the life story.
+    return JSON.parse(read("quiz/" + id + "_quiz.json")).slice(0, 3).map(q => {
       const wrong = q.options.filter(option => option !== q.answer);
       if (!q.options.includes(q.answer) || wrong.length < 2) throw Error("Invalid bank " + id);
       return [q.question, q.answer, wrong[0], wrong[1], q.explanation];

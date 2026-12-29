@@ -47,6 +47,13 @@ for(const entry of index){
   if(!Array.isArray(story.sources)||!story.sources.some(source=>source.kind==="primary"))errors.push(`${storyFile}: no primary source`);
   for(const section of story.sections||[])for(const sourceId of section.sourceIds||[])if(!sourceIds.has(sourceId))errors.push(`${storyFile}: section references unknown source ${sourceId}`);
   if(!Array.isArray(questions)||questions.length!==entry.questionCount)errors.push(`${bankFile}: expected ${entry.questionCount} questions, found ${questions.length}`);
+  const normalise = text => text.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+  if (questions.length < 10 || new Set(questions.map(q => normalise(q.question))).size !== questions.length) {
+    errors.push(bankFile + ": expected at least 10 questions with distinct prompts");
+  }
+  for (const q of questions) {
+    if (new Set(q.options.map(option => option.trim().toLowerCase().replace(/\s+/g, " "))).size !== q.options.length) errors.push(bankFile + ": repeated answer choice in " + q.question);
+  }
   if (story.topicGuide) checkGuide(story, questions, bankFile);
   for(const [number,question] of questions.entries()){
     if(question.storyId!==entry.id)errors.push(`${bankFile}[${number}]: storyId does not match`);

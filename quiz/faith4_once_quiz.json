@@ -74,5 +74,119 @@
       "text-2",
       "book"
     ]
+  },
+  {
+    "question": "Which idea would you highlight in a summary of “Two Accounts at the Basin”?",
+    "options": [
+      "The notices give different amounts of information about the two documents.",
+      "Read what each witness described before deciding two accounts disagree.",
+      "Anas relates the final glimpse from his own place among the worshippers."
+    ],
+    "answer": "Read what each witness described before deciding two accounts disagree.",
+    "explanation": "Read what each witness described before deciding two accounts disagree.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_once",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “teacher” mean in this sentence? “Their teacher also reminds them that wiping the head has its own instructions.”",
+    "options": [
+      "Someone who has come to see a person or place",
+      "Someone who helps others learn",
+      "Someone living nearby"
+    ],
+    "answer": "Someone who helps others learn",
+    "explanation": "Here “teacher” means “someone who helps others learn”. Their teacher also reminds them that wiping the head has its own instructions.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_once",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “Two Accounts at the Basin”? “Another account describes ʿUthmān demonstrating wuḍūʾ.”",
+    "options": [
+      "They open their books again before either of them reaches for an eraser.",
+      "The Grade 4 chapter separates what is required for washing the face from the practice of washing it three times.",
+      "Ibn ʿAbbās reported that the Prophet ﷺ washed the parts to be washed once."
+    ],
+    "answer": "Ibn ʿAbbās reported that the Prophet ﷺ washed the parts to be washed once.",
+    "explanation": "Ibn ʿAbbās reported that the Prophet ﷺ washed the parts to be washed once. Another account describes ʿUthmān demonstrating wuḍūʾ.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_once",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “Two Accounts at the Basin”?",
+    "options": [
+      "Hamza reads the washing instructions in Qur’an 5:6.",
+      "Both parts of that note matter when describing the account.",
+      "Haris and Afia add the names of the reports to their notes."
+    ],
+    "answer": "Haris and Afia add the names of the reports to their notes.",
+    "explanation": "In “Two Accounts at the Basin” we read, “Haris and Afia add the names of the reports to their notes.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_once",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? They open their ____ again before either of them reaches for an eraser.",
+    "options": [
+      "actions",
+      "books",
+      "wuḍūʾ"
+    ],
+    "answer": "books",
+    "explanation": "They open their books again before either of them reaches for an eraser.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_once",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which word completes this line as written? The Grade 4 chapter separates what is required for washing the face from the ____ of washing it three times.",
+    "options": [
+      "practice",
+      "faith",
+      "knowledge"
+    ],
+    "answer": "practice",
+    "explanation": "The Grade 4 chapter separates what is required for washing the face from the practice of washing it three times.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_once",
+    "sourceIds": [
+      "text-1",
+      "text-2",
+      "book"
+    ]
   }
 ]

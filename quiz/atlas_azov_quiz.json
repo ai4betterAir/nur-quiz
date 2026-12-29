@@ -94,5 +94,100 @@
       "passage-2",
       "book"
     ]
+  },
+  {
+    "question": "Which lesson best fits “A City and a Sea Called Azov”?",
+    "options": [
+      "The Strait of Kerch connects the Sea of Azov and the Black Sea.",
+      "Names and landscape descriptions offer different clues to a place.",
+      "Belgrade stands at the confluence of the Sava and the Danube."
+    ],
+    "answer": "The Strait of Kerch connects the Sea of Azov and the Black Sea.",
+    "explanation": "The Strait of Kerch connects the Sea of Azov and the Black Sea. The Strait of Kerch connects that sea with the Black Sea to the south.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_azov",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What does “author” mean in this sentence? “Look for the words that surround it to decide when the author means a city and when he means the sea.”",
+    "options": [
+      "The person who wrote a work",
+      "Someone looking at written words",
+      "Someone paying attention to sounds or speech"
+    ],
+    "answer": "The person who wrote a work",
+    "explanation": "Here “author” means “the person who wrote a work”. Look for the words that surround it to decide when the author means a city and when he means the sea.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_azov",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence comes immediately before this one in “A City and a Sea Called Azov”? “The note gives more than one explanation for the sea’s name, including a connection with the town.”",
+    "options": [
+      "The atlas places the river port of Azov in the delta of the Don.",
+      "Look for the words that surround it to decide when the author means a city and when he means the sea.",
+      "The Strait of Kerch connects that sea with the Black Sea to the south."
+    ],
+    "answer": "The Strait of Kerch connects that sea with the Black Sea to the south.",
+    "explanation": "The Strait of Kerch connects that sea with the Black Sea to the south. The note gives more than one explanation for the sea’s name, including a connection with the town.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_azov",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "Which sentence is taken directly from “A City and a Sea Called Azov”?",
+    "options": [
+      "The verse gives no modern location for the body.",
+      "The word Azov appears twice in a short passage.",
+      "Farther south the Jordan reaches the Dead Sea."
+    ],
+    "answer": "The word Azov appears twice in a short passage.",
+    "explanation": "In “A City and a Sea Called Azov” we read, “The word Azov appears twice in a short passage.”",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_azov",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
+  },
+  {
+    "question": "What word is missing from this line? The reference to a river port helps distinguish the town from the larger ____ of water.",
+    "options": [
+      "route",
+      "mountain",
+      "body"
+    ],
+    "answer": "body",
+    "explanation": "The reference to a river port helps distinguish the town from the larger body of water.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "atlas_azov",
+    "sourceIds": [
+      "passage-1",
+      "passage-2",
+      "book"
+    ]
   }
 ]
