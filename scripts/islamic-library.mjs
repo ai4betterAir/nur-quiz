@@ -1,4 +1,4 @@
-import { prophetLibrary, pathCount, seerahLibrary, seerahCount } from "./prophet-library.mjs";
+import { prophetLibrary, pathCount, seerahLibrary, seerahCount, companionLibrary, companionCount } from "./prophet-library.mjs";
 
 // Each collection has one primary home. The quiz catalogue keeps its own topic IDs.
 // Levels describe reading support, not a formal assessment or an age restriction.
@@ -48,7 +48,7 @@ export const groups = [
   },
   {
     id: "sahaba", title: "Sahaba & Khulafa-e-Rashideen", image: "nur-history",
-    description: "Meet the Companions, the Prophet’s family and the early caliphs.",
+    description: "Follow the lives of the caliphs, the Mothers of the Believers and other Companions.",
     sections: [
       section("The Companions (Sahaba)", book("sahaba", beginner), guide("companions", intermediate)),
       section("Mothers of the Believers", guide("ummahat_al_muminin", intermediate)),
@@ -153,10 +153,10 @@ export function renderLibrary(html, stories, readingBooks) {
   }
   const tiles = groups.map(g => `    <a class="group-link" href="#${g.id}">
       <img src="assets/${g.image}.webp" alt="">
-      <span><b>${escape(g.title)}</b><span>${escape(g.description)}</span><small>${g.id === "seerah" ? seerahCount + " stories" : (g.id === "prophets" ? pathCount : g.sections.length) + " subgroups"} <span aria-hidden="true">→</span></small></span>
+      <span><b>${escape(g.title)}</b><span>${escape(g.description)}</span><small>${g.id === "seerah" ? seerahCount + " stories" : g.id === "sahaba" ? companionCount + " stories" : (g.id === "prophets" ? pathCount : g.sections.length) + " subgroups"} <span aria-hidden="true">→</span></small></span>
     </a>`).join("\n");
   const panels = groups.map(g => {
-    const paths = g.id === "prophets" ? prophetLibrary(stories, readingBooks, groups) : g.id === "seerah" ? seerahLibrary() : "";
+    const paths = g.id === "prophets" ? prophetLibrary(stories, readingBooks, groups) : g.id === "seerah" ? seerahLibrary() : g.id === "sahaba" ? companionLibrary() : "";
     const sections = paths ? [section("Full books and study guides", ...g.sections.flatMap(s => s.items))] : g.sections;
     const content = sections.map(section => `    <details class="subgroup">
       <summary><b>${escape(section.title)}</b><span>${counts(section.items)}</span></summary>

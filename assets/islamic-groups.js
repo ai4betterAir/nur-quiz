@@ -35,7 +35,7 @@
   }
   const routes = [...library.querySelectorAll(".prophet-path")].map(panel => ({
     panel,
-    category: panel.closest(".seerah-block") ? searchable("Seerah Sirah Our Beloved Prophet Muhammad " +
+    category: panel.closest(".seerah-block") ? searchable((panel.closest("#sahaba") ? "Sahaba Sahabah Companions Khulafa e Rashideen " : "Seerah Sirah Our Beloved Prophet Muhammad ") +
       panel.closest(".seerah-block").dataset.keywords + " " + panel.closest(".seerah-block").querySelector("h3").textContent) : "prophets lives stories of the prophets",
     storyTerms: searchable(panel.querySelector(".life-prose")?.textContent || ""),
     name: searchable(panel.querySelector("summary b").textContent + " " + panel.dataset.aliases),
@@ -128,7 +128,7 @@
     const selected = target?.closest(".study-group");
     filterPaths("", target);
     const choices = legacy.get(hash);
-    heading.textContent = selected?.id === "prophets" ? "Choose a prophet or family" : selected?.id === "seerah" ? "Choose a story" : selected ? "Choose a subgroup" : "Choose a group";
+    heading.textContent = selected?.id === "prophets" ? "Choose a prophet or family" : selected?.id === "sahaba" ? "Choose a companion" : selected?.id === "seerah" ? "Choose a story" : selected ? "Choose a subgroup" : "Choose a group";
     menu.hidden = Boolean(selected);
     for (const link of menu.children) link.hidden = Boolean(choices && !choices.includes(link.hash.slice(1)));
     back.hidden = !selected && !choices;

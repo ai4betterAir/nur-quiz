@@ -1,5 +1,6 @@
 import * as adam from "./adam-and-eve.mjs";
 import { accounts } from "./prophet-accounts.mjs";
+import { companions } from "./companion-accounts.mjs";
 import { seerah } from "./seerah-accounts.mjs";
 import fs from "node:fs";
 import vm from "node:vm";
@@ -35,7 +36,10 @@ function lesson(path, account = path.id === "adam" ? adam : accounts[path.id]) {
   const prose = account.prose || account.paragraphs.map(p => `<p>${escape(p)}</p>`).join("\n      ");
   const sources = account.sources || [
     account.note && `<p>${escape(account.note)}</p>`,
-    "<p>" + account.references.map(ref => {
+    account.biography && `<p><a href="https://islamansiklopedisi.org.tr/${account.biography}">TDV İslâm Ansiklopedisi · ${title} (Turkish)</a></p>`,
+    account.lessons && "<p>" + account.lessons.map(id =>
+      `<a href="story.html?id=${id}">${escape(JSON.parse(read("stories/" + id + ".json")).title)}</a>`).join(" · ") + "</p>",
+    account.references.length && "<p>" + account.references.map(ref => {
       if (Object.hasOwn(sourcesByName, ref)) {
         const [url, label] = sourcesByName[ref];
         return `<a href="${url}">${escape(label)}</a>`;
@@ -43,9 +47,9 @@ function lesson(path, account = path.id === "adam" ? adam : accounts[path.id]) {
       if (/^\d+\/\d+(-\d+)?$/.test(ref)) {
         return `<a href="https://quran.com/${ref}">Qur’an ${ref.replace("/", ":").replace("-", "–")}</a>`;
       }
-      if (!/^(muslim|bukhari|abudawud):\d+[a-z]?$/.test(ref)) throw Error("Check reference " + ref);
+      if (!/^(muslim|bukhari|abudawud|nasai|ibnmajah):\d+[a-z]?$/.test(ref)) throw Error("Check reference " + ref);
       const [book, number] = ref.split(":");
-      return `<a href="https://sunnah.com/${ref}">${book === "abudawud" ? "Sunan Abi Dawud" : book === "muslim" ? "Sahih Muslim" : "Sahih al-Bukhari"} ${number}</a>`;
+      return `<a href="https://sunnah.com/${ref}">${book === "nasai" ? "Sunan an-Nasa’i" : book === "ibnmajah" ? "Sunan Ibn Majah" : book === "abudawud" ? "Sunan Abi Dawud" : book === "muslim" ? "Sahih Muslim" : "Sahih al-Bukhari"} ${number}</a>`;
     }).join(" · ") + "</p>"
   ].filter(Boolean).join("\n      ");
   return `<div class="life-lesson" data-life="${id}" data-test="${escape(JSON.stringify(quiz))}">
@@ -165,18 +169,43 @@ ${rendered.join("\n")}
 
 export const seerahCount = seerah.reduce((n, group) => n + group.stories.length, 0);
 
-export function seerahLibrary() {
-  const all = seerah.flatMap(group => group.stories);
-  const jumps = seerah.map(group =>
+export const companionCount = companions.reduce((n, group) => n + group.stories.length, 0);
+
+// Keep the two original lessons and their banks as the source for shared questions.
+function withBookQuestions(story) {
+  if (!story.lessons) return story;
+  const references = new Set(story.references);
+  const questions = story.lessons.flatMap(id => {
+    const lesson = JSON.parse(read("stories/" + id + ".json"));
+    for (const source of lesson.sources) {
+      if (source.url?.match(/^https:\/\/(quran|sunnah)\.com\//)) {
+        references.add(new URL(source.url).pathname.slice(1));
+      }
+    }
+    return JSON.parse(read("quiz/" + id + "_quiz.json")).map(q => {
+      const wrong = q.options.filter(option => option !== q.answer);
+      if (!q.options.includes(q.answer) || wrong.length < 2) throw Error("Invalid bank " + id);
+      return [q.question, q.answer, wrong[0], wrong[1], q.explanation];
+    });
+  });
+  return {...story, references: [...references], quiz: [...questions, ...story.quiz]};
+}
+
+export const seerahLibrary = () => storyLibrary(seerah, "the Seerah");
+export const companionLibrary = () => storyLibrary(companions, "the Companions");
+
+function storyLibrary(groups, label) {
+  const all = groups.flatMap(group => group.stories);
+  const jumps = groups.map(group =>
     `<a href="#${group.id}">${escape(group.title)}</a>`).join("\n");
-  const sections = seerah.map(group => {
+  const sections = groups.map(group => {
     const stories = group.stories.map(story => {
       const i = all.indexOf(story);
       const links = [[i-1, "← Previous"], [i+1, "Next →"]].map(([j, label]) =>
         all[j] ? `<a href="#${all[j].id}"><small>${label}</small>${escape(all[j].title)}</a>` : "").join("");
       return `<details class="prophet-path" id="${story.id}" data-aliases="${escape(story.aliases || "")}">
 <summary><span class="path-number">${String(i + 1).padStart(2,"0")}</span><b>${escape(story.title)}</b><small>${escape(story.period)}</small></summary>
-${lesson(story, story)}
+${lesson(story, withBookQuestions(story))}
 <nav class="seerah-turn" aria-label="Stories before and after ${escape(story.title)}">${links}</nav>
 </details>`;
     });
@@ -187,7 +216,7 @@ ${stories.join("\n")}
 </section>`;
   });
   return `<div class="prophet-library seerah-library">
-<nav class="seerah-jumps" aria-label="Browse the Seerah">${jumps}</nav>
+<nav class="seerah-jumps" aria-label="Browse ${label}">${jumps}</nav>
 ${sections.join("\n")}
 
 </div>`;
