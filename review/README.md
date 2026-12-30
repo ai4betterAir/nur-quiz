@@ -11,7 +11,7 @@ The [replacement register](exercise-replacements.csv) lists the old prompt, new 
 | Workbook pairing | 15 |
 | **Total** | **993** |
 
-Of these questions, 665 cite the Qur’an and 328 cite hadith. The hadith references include 245 from Sahih al-Bukhari, 71 from Sahih Muslim and 12 from other collections with supporting grades. All 993 now carry a direct reference under their explanation. The remaining 7,477 dashboard questions were unchanged.
+Of these questions, 665 cite the Qur’an and 328 cite hadith. The hadith references include 245 from Sahih al-Bukhari, 71 from Sahih Muslim and 12 from other collections with supporting grades. All 993 now carry a direct reference under their explanation. The other 7,477 prompts and answers were unchanged. Two earlier household safety exercises also received a more precise reference to Sahih al-Bukhari 5624, which explicitly mentions lamps and doors.
 
 The review combined topic matching, individually written questions, structured question patterns, checks of source identifiers and targeted reading of verses and reports. Some questions extend a lesson with another example from the same subject. A classroom situation illustrates a principle. It is not a quotation from scripture. Related grades may revisit the same teaching. The review does not certify each interpretation as independently approved by a scholar.
 
