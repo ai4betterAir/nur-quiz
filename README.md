@@ -46,3 +46,13 @@ For a book with parallel editions, list both filenames in the collection’s `so
 The second Luqmān selection, Early Days, volume II of the Seerah, Winning Hearts & Souls, Miracles & Merits, Discourses, Life and Times and the Atlas use the optional `newPrefix` in the collection configuration to mark the lessons added with each collection. The `?view=new` link filters the contents and carries that selection through story navigation and quiz feedback. With JavaScript disabled, the complete contents and lesson links remain available.
 
 When a lesson appears in two books, the first collection keeps the original link. Later collections add `book` to the shared lesson URL. Check [Luqmān’s advice in Life and Times](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_advice&book=messengers) and [the same reading in Luqman](https://ai4betterair.github.io/nur-quiz/story.html?id=luqman_advice). In each book, check the adjacent readings, quiz title and return link after answering a question.
+
+### Islamic Studies answer references
+
+The story review, practice feedback and test review share [the reference index](assets/answer-sources.js). Each story has one row per question in dashboard order. The first field identifies the exact prompt, correct answer and explanation, so randomising a quiz or its choices preserves the link. The second describes how the material relates to the answer.
+
+- Use `source` for evidence that directly supports the answer. For example, `2:31-33` opens the passage on Quran.com and `bukhari:6227` opens a specific report on Sunnah.com.
+- Use `context` for the underlying teaching behind an example, reflection or broader lesson. The accompanying reading supplies the story details.
+- Use `reading` without extra locators for questions based only on the reading, such as exact wording, text order or historical details without an applicable scriptural reference.
+
+After editing a question, run `npm test` to find the new reference key. Review the question, answer and explanation against the source, including the report variant and grading where relevant. Update the key and locators together. Validation checks coverage, duplicate entries, locator format and verse bounds. Verifying the meaning and selecting an appropriate source require editorial review.

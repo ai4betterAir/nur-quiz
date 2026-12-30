@@ -85,7 +85,16 @@ for (const subject of CATALOG) {
 // The dashboard mixes embedded accounts with seven lazy-loaded topic files.
 // Check the rows delivered to readers, including their final feedback field.
 const dashboard = read("islamic-history.html");
+const references = vm.runInNewContext(read("assets/answer-sources.js") + "\n" +
+  read("assets/answer-references.js") + "\nNurReferences");
 const prompts = new Map();
+const fingerprints = new Set();
+const coverage = {source: 0, context: 0, reading: 0};
+for (const page of [dashboard, read("quiz.html")]) {
+  for (const asset of ["answer-sources.js", "answer-references.js", "answer-references.css"]) {
+    if (!page.includes("assets/" + asset)) errors.push("Missing answer asset " + asset);
+  }
+}
 const lessons = new Set();
 const clean = text => text.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 const decode = text => text.replaceAll("&quot;", '"').replaceAll("&lt;", "<")
@@ -106,6 +115,19 @@ function checkLesson(id, quiz, paragraphs) {
       continue;
     }
     const [question, answer] = row;
+    const args = [question, answer, row.at(-1)];
+    const fingerprint = references.fingerprint(...args);
+    const entry = references.lookup(...args);
+    if (fingerprints.has(fingerprint)) errors.push(at + " has a duplicate reference key");
+    fingerprints.add(fingerprint);
+    if (!entry || entry.id !== id || !Object.hasOwn(coverage, entry.kind)) {
+      errors.push(at + " needs a source review for key " + fingerprint);
+    } else {
+      const {kind, codes} = entry;
+      coverage[kind]++;
+      if ((kind === "reading") !== (codes.length === 0) || new Set(codes).size !== codes.length ||
+          codes.some(code => !references.resolve(code))) errors.push(at + " has invalid citations");
+    }
     const key = clean(question);
     if (prompts.has(key)) errors.push(at + " repeats " + prompts.get(key));
     prompts.set(key, at);
@@ -137,6 +159,8 @@ for (const [, file] of dashboard.matchAll(/data-collection="(assets\/topics-[\w-
 for (const [, id] of dashboard.matchAll(/data-story="([^"]+)"/g)) {
   if (!lessons.has(id)) errors.push("Missing topic quiz " + id);
 }
+if (references.size !== prompts.size) errors.push("Answer source count does not match dashboard");
+console.log("Answer sources", coverage);
 if (!lessons.size) errors.push("No dashboard lessons detected");
 console.log("Checked " + lessons.size + " dashboard stories and " + prompts.size + " distinct prompts.");
 

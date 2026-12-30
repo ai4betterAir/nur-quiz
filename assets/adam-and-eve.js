@@ -374,6 +374,7 @@
         review.append(element("summary", (correct ? "Correct" : "Incorrect") + " · " + (i + 1) + ". " + row[0]));
         if (!correct) review.append(element("p", "You chose “" + row[answers[i]] + "”"));
         review.append(element("strong", row[1]), element("p", row[row.length - 1]));
+        globalThis.NurReferences?.append(review, row[0], row[1], row[row.length - 1], lesson);
         test.append(review);
       });
       title.focus();
