@@ -118,41 +118,44 @@
     ]
   },
   {
-    "question": "Who finds another pair of words?",
+    "question": "The verse connects mosque care with prayer and zakat. Which point about caring for mosques completes the picture?",
     "options": [
-      "Amir",
-      "Layla",
-      "Mariam"
+      "The Prophet ﷺ taught right-handed eating and drinking",
+      "Faith and worship belong with maintaining Allah’s houses",
+      "The Prophet ﷺ performed two prostrations of forgetfulness"
     ],
-    "answer": "Layla",
-    "explanation": "Layla finds another pair of words.",
+    "answer": "Faith and worship belong with maintaining Allah’s houses",
+    "explanation": "Faith and worship belong with maintaining Allah’s houses. The verse connects mosque care with prayer and zakat.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_door",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "9:18"
     ]
   },
   {
-    "question": "Which line is quoted from “A Door with Two Labels”?",
+    "question": "Which example would you use to explain the supplication on entering a mosque?",
     "options": [
-      "A teacher puts two jars of seeds on a table and covers the labels.",
-      "Layla puts bāb on the door and masjid on a drawing of the building.",
-      "Iʿtikāf means spending dedicated time in the mosque for worship."
+      "A worshipper remembers mercy at the entrance",
+      "A hurried worshipper was taught to slow down",
+      "A child moves the cup away to take a breath"
     ],
-    "answer": "Layla puts bāb on the door and masjid on a drawing of the building.",
-    "explanation": "In “A Door with Two Labels” we read, “Layla puts bāb on the door and masjid on a drawing of the building.”",
+    "answer": "A worshipper remembers mercy at the entrance",
+    "explanation": "Ask Allah to open the gates of mercy. A worshipper remembers mercy at the entrance.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_door",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:713a"
     ]
   },
   {
@@ -175,22 +178,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Both could go near the ____.",
+    "question": "Which statement best explains places beloved to Allah?",
     "options": [
-      "entrance",
-      "centre",
-      "end"
+      "Mosques have a special place of honour",
+      "Perform wudu and lie on the right side",
+      "Sit calmly before prostrating again"
     ],
-    "answer": "entrance",
-    "explanation": "Both could go near the entrance.",
+    "answer": "Mosques have a special place of honour",
+    "explanation": "Mosques have a special place of honour. A learner recognises why a mosque deserves care.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_door",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:671"
     ]
   }
 ]

@@ -1,20 +1,22 @@
 [
   {
-    "question": "What evidence settled the rehearsal date?",
+    "question": "Which principle is illustrated here? A teacher chooses an explanation the learner can understand.",
     "options": [
-      "The oldest poster",
-      "A vote in the hall",
-      "The hall booking confirmation",
-      "A teammate’s laugh"
+      "Use good advice when calling to Allah",
+      "Companions influence those around them",
+      "Stop the person from committing injustice"
     ],
-    "answer": "The hall booking confirmation",
-    "explanation": "The booking confirmed Saturday.",
+    "answer": "Use good advice when calling to Allah",
+    "explanation": "Use good advice when calling to Allah. A teacher chooses an explanation the learner can understand.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_chalk",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "16:125"
     ]
   },
   {
@@ -97,22 +99,23 @@
     ]
   },
   {
-    "question": "What does “consider” mean in this sentence? “They also consider how harshness can drive people away.”",
+    "question": "Which statement best explains choosing between permissible paths?",
     "options": [
-      "Talk about something with others",
-      "Grasp the meaning of something",
-      "Think carefully about something"
+      "The Prophet ﷺ preferred the easier option when free of sin",
+      "The Prophet ﷺ was reminded that Allah guided him",
+      "The Prophet ﷺ named the mother three times before the father"
     ],
-    "answer": "Think carefully about something",
-    "explanation": "Here “consider” means “think carefully about something”. They also consider how harshness can drive people away.",
+    "answer": "The Prophet ﷺ preferred the easier option when free of sin",
+    "explanation": "The Prophet ﷺ preferred the easier option when free of sin. Needless difficulty is no reason to reject a lawful shortcut.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_chalk",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:3560"
     ]
   },
   {
@@ -135,60 +138,65 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Correction in Blue Chalk”?",
+    "question": "Which topic is being discussed here? Gentleness beautifies whatever it accompanies. A calm correction helps a learner save face.",
     "options": [
-      "The new date is just as definite when spoken kindly, and someone who felt welcome enough to speak has spotted another error.",
-      "The closing verses teach us to treat an orphan well, speak gently to someone who asks and speak of our Lord’s blessings.",
-      "In class he reads about the sun rising from the west and wonders why a lesson about the distant future has made him think of yesterday’s message."
+      "Gratitude at mealtimes",
+      "Gentleness in conduct",
+      "Identifying lost property"
     ],
-    "answer": "The new date is just as definite when spoken kindly, and someone who felt welcome enough to speak has spotted another error.",
-    "explanation": "In “The Correction in Blue Chalk” we read, “The new date is just as definite when spoken kindly, and someone who felt welcome enough to speak has spotted another error.”",
+    "answer": "Gentleness in conduct",
+    "explanation": "Gentleness beautifies whatever it accompanies. A calm correction helps a learner save face.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_chalk",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2594a"
     ]
   },
   {
-    "question": "Which word completes this line as written? A teammate laughs and calls across the hall that ____ else knows the right date.",
+    "question": "Which detail is most closely connected with the effect of harsh leadership?",
     "options": [
-      "anyone",
-      "someone",
-      "everyone"
+      "An approachable leader keeps the group together",
+      "An agreement still matters when breaking it seems profitable",
+      "An early riser knocks before entering a parent's room"
     ],
-    "answer": "everyone",
-    "explanation": "A teammate laughs and calls across the hall that everyone else knows the right date.",
+    "answer": "An approachable leader keeps the group together",
+    "explanation": "Harshness would have driven people away. An approachable leader keeps the group together.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_chalk",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "3:159"
     ]
   },
   {
-    "question": "Which word completes this line as written? At a public ____ Nawal reads an old date from a poster.",
+    "question": "Make things easy and avoid driving people away. Which situation shows what this means?",
     "options": [
-      "edge",
-      "cloak",
-      "rehearsal"
+      "A volunteer helps a struggling family through a crisis",
+      "A tutor breaks a difficult lesson into manageable steps",
+      "A newcomer is welcomed with a greeting of peace"
     ],
-    "answer": "rehearsal",
-    "explanation": "At a public rehearsal Nawal reads an old date from a poster.",
+    "answer": "A tutor breaks a difficult lesson into manageable steps",
+    "explanation": "Make things easy and avoid driving people away. A tutor breaks a difficult lesson into manageable steps.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_chalk",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:69"
     ]
   }
 ]

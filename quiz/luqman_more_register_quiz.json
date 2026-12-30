@@ -1,20 +1,22 @@
 [
   {
-    "question": "Why was the square beside Ismail’s name still empty?",
+    "question": "Which situation best illustrates this point? Maintain ties even across religious differences.",
     "options": [
-      "He had finished the book early",
-      "He had forgotten to bring a pencil",
-      "He arrived after the reading circle ended",
-      "He was sitting next to Bilal"
+      "Asma was told to keep contact with her mother",
+      "A borrower repays even without a written demand",
+      "Encouragement keeps benefiting new learners"
     ],
-    "answer": "He arrived after the reading circle ended",
-    "explanation": "The sheet recorded who attended. Ismail had missed the session.",
+    "answer": "Asma was told to keep contact with her mother",
+    "explanation": "Maintain ties even across religious differences. Asma was told to keep contact with her mother.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_register",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:2620"
     ]
   },
   {
@@ -130,60 +132,66 @@
     ]
   },
   {
-    "question": "What does “reader” mean in this sentence? “A reader might wonder whether every request calls for agreement.”",
+    "question": "A child learns why the Qur’an mentions weakness upon weakness. Which teaching is most closely connected to this example?",
     "options": [
-      "Someone paying attention to sounds or speech",
-      "Someone looking at written words",
-      "Someone saying something aloud"
+      "Older children follow the adult rule for permission",
+      "A promise is a responsibility before Allah",
+      "Remember the hardship of pregnancy and nursing"
     ],
-    "answer": "Someone looking at written words",
-    "explanation": "Here “reader” means “someone looking at written words”. A reader might wonder whether every request calls for agreement.",
+    "answer": "Remember the hardship of pregnancy and nursing",
+    "explanation": "Remember the hardship of pregnancy and nursing. A child learns why the Qur’an mentions weakness upon weakness.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_register",
     "sourceIds": [
       "book",
-      "parents",
-      "kindness"
+      "parents"
+    ],
+    "references": [
+      "31:14"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Kind Way to Say No”? “After dinner he pulled up a second chair and opened the book between them.”",
+    "question": "Which example would you use to explain pressure to worship another besides Allah?",
     "options": [
-      "He left the square empty.",
-      "His older brother Ismail arrived just as the last pupil went home.",
-      "Bilal liked helping his brother."
+      "A witness avoids exaggerating the size of a mistake",
+      "A child maintains affection without joining in shirk",
+      "A finder makes a serious effort to locate the owner"
     ],
-    "answer": "He left the square empty.",
-    "explanation": "He left the square empty. After dinner he pulled up a second chair and opened the book between them.",
+    "answer": "A child maintains affection without joining in shirk",
+    "explanation": "Refuse that instruction while keeping kind company. A child maintains affection without joining in shirk.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_register",
     "sourceIds": [
       "book",
-      "parents",
       "kindness"
+    ],
+    "references": [
+      "31:15"
     ]
   },
   {
-    "question": "Who had spent hours teaching him to read?",
+    "question": "What does Islam teach about gratitude within the family?",
     "options": [
-      "Sami",
-      "Ismail",
-      "Maya"
+      "Every utterance is observed",
+      "Even part of a date can matter",
+      "Thank Allah and both parents"
     ],
-    "answer": "Ismail",
-    "explanation": "Ismail had spent hours teaching him to read.",
+    "answer": "Thank Allah and both parents",
+    "explanation": "Thank Allah and both parents. A pupil recognises the people who cared for her as she grew.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_register",
     "sourceIds": [
       "book",
-      "parents",
-      "kindness"
+      "parents"
+    ],
+    "references": [
+      "31:14"
     ]
   }
 ]

@@ -1,38 +1,43 @@
 [
   {
-    "question": "Where does Amal take the pouch for safekeeping?",
+    "question": "What does Islam teach about returning a trust?",
     "options": [
-      "Home in her schoolbag",
-      "To the playground shop",
-      "To a friend’s desk",
-      "To the librarian"
+      "The Prophet ﷺ took Umm Salamah’s counsel at Hudaybiyyah",
+      "Give entrusted things back to their rightful owners",
+      "Avoid making another person the target of jokes"
     ],
-    "answer": "To the librarian",
-    "explanation": "The librarian can look after the pouch and help find its owner.",
+    "answer": "Give entrusted things back to their rightful owners",
+    "explanation": "Give entrusted things back to their rightful owners. A borrowed key goes back to the person who lent it.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_pouch",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "4:58"
     ]
   },
   {
-    "question": "What was hidden inside the flap?",
+    "question": "Which situation best illustrates this point? Giving responsibility to unsuitable people is a sign of lost trust.",
     "options": [
-      "A stitched moon",
-      "A paper boat",
-      "A green feather",
-      "A brass bell"
+      "A leader considers competence when assigning duties",
+      "A child without a gift asks Allah to reward a helper",
+      "A donor removes food too poor to accept personally"
     ],
-    "answer": "A stitched moon",
-    "explanation": "The moon was a small detail that the owner could recognise.",
+    "answer": "A leader considers competence when assigning duties",
+    "explanation": "Giving responsibility to unsuitable people is a sign of lost trust. A leader considers competence when assigning duties.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_pouch",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:59"
     ]
   },
   {
@@ -95,98 +100,105 @@
     ]
   },
   {
-    "question": "What does “remember” mean in this sentence? “They read how the Prophet ﷺ taught a finder to remember a lost item’s container and tie.”",
+    "question": "Which principle is illustrated here? A finder makes a serious effort to locate the owner.",
     "options": [
-      "Fail to recall something",
-      "Form a picture in your mind",
-      "Keep something in mind"
+      "The report describes announcing it for a year",
+      "The smaller group should greet the larger one",
+      "The people of Paradise thank Allah for removing sorrow"
     ],
-    "answer": "Keep something in mind",
-    "explanation": "Here “remember” means “keep something in mind”. They read how the Prophet ﷺ taught a finder to remember a lost item’s container and tie.",
+    "answer": "The report describes announcing it for a year",
+    "explanation": "Finding valuable lost property — The report describes announcing it for a year. A finder makes a serious effort to locate the owner.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_pouch",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:2427"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Secret Inside the Pouch”? “The librarian suggests keeping that detail for the person who comes to claim it.”",
+    "question": "Which topic does this guidance most directly address? Remember its distinguishing features.",
     "options": [
-      "Amal wants to add a drawing of the moon.",
-      "She hands it to the librarian, who puts it somewhere safe.",
-      "On the library floor, Amal finds a blue pouch with a red cord."
+      "Dealing with provocation",
+      "Fairness in reconciliation",
+      "Identifying lost property"
     ],
-    "answer": "Amal wants to add a drawing of the moon.",
-    "explanation": "Amal wants to add a drawing of the moon. The librarian suggests keeping that detail for the person who comes to claim it.",
+    "answer": "Identifying lost property",
+    "explanation": "Remember its distinguishing features. The finder notes the container and fastening of a purse.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_pouch",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:2427"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Secret Inside the Pouch”?",
+    "question": "Which example helps explain accountability when returning property?",
     "options": [
-      "Amal finds the word ummah in her book.",
-      "The school has its own lost property desk.",
-      "A blue corner appears just in time."
+      "A guardian arranges a witnessed transfer",
+      "A teammate uses a friend's preferred name",
+      "A group changes a game that embarrasses a newcomer"
     ],
-    "answer": "The school has its own lost property desk.",
-    "explanation": "In “The Secret Inside the Pouch” we read, “The school has its own lost property desk.”",
+    "answer": "A guardian arranges a witnessed transfer",
+    "explanation": "Use witnesses when handing over an orphan’s wealth. A guardian arranges a witnessed transfer.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_pouch",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "4:6"
     ]
   },
   {
-    "question": "Which word completes this line as written? When a pupil describes the red cord and the moon without seeing the pouch, the librarian has useful clues for returning it to its ____.",
+    "question": "Breaking trust is a trait of hypocrisy. A person misuses money left for safekeeping. Which subject do these details help explain?",
     "options": [
-      "total",
-      "tomorrow",
-      "owner"
+      "Betrayal as a warning sign",
+      "Companions and travellers",
+      "Acknowledging a blessing"
     ],
-    "answer": "owner",
-    "explanation": "When a pupil describes the red cord and the moon without seeing the pouch, the librarian has useful clues for returning it to its owner.",
+    "answer": "Betrayal as a warning sign",
+    "explanation": "Breaking trust is a trait of hypocrisy. A person misuses money left for safekeeping.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_pouch",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:33"
     ]
   },
   {
-    "question": "Which word completes this line as written? On the library floor, Amal finds a blue pouch with a red ____.",
+    "question": "Which principle is illustrated here? A borrower repays even without a written demand.",
     "options": [
-      "club",
-      "cord",
-      "total"
+      "A true hurtful remark can still be backbiting",
+      "A trusted debtor must honour the trust",
+      "Uthman supported public access to water"
     ],
-    "answer": "cord",
-    "explanation": "On the library floor, Amal finds a blue pouch with a red cord.",
+    "answer": "A trusted debtor must honour the trust",
+    "explanation": "A trusted debtor must honour the trust. A borrower repays even without a written demand.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_pouch",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:283"
     ]
   }
 ]

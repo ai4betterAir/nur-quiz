@@ -1,38 +1,43 @@
 [
   {
-    "question": "Which picture moved to the Before heading?",
+    "question": "What does Islam teach about the head in wudu?",
     "options": [
-      "Prostrating",
-      "Washing",
-      "Standing",
-      "Bowing"
+      "The recitation at dawn is witnessed",
+      "Nuh mentioned Allah’s name",
+      "The head is wiped"
     ],
-    "answer": "Washing",
-    "explanation": "Musa moved the picture of wuḍūʾ.",
+    "answer": "The head is wiped",
+    "explanation": "The head is wiped. Wiping and washing are distinguished in the verse.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_cards",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "5:6"
     ]
   },
   {
-    "question": "Which word did Musa hear for bowing?",
+    "question": "A person must be aware of the words being said. Which situation shows what this means?",
     "options": [
-      "Wuḍūʾ",
-      "Sujūd",
-      "Adhān",
-      "Rukūʿ"
+      "The account describes Musa advising the Prophet ﷺ",
+      "The opening verses also mention teaching by the pen",
+      "The verse forbids approaching prayer while intoxicated"
     ],
-    "answer": "Rukūʿ",
-    "explanation": "His partner used rukūʿ for the bow.",
+    "answer": "The verse forbids approaching prayer while intoxicated",
+    "explanation": "A person must be aware of the words being said. The verse forbids approaching prayer while intoxicated.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_cards",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "4:43"
     ]
   },
   {
@@ -95,22 +100,24 @@
     ]
   },
   {
-    "question": "What does “partner” mean in this sentence? “His partner names the bow rukūʿ and the prostration sujūd.”",
+    "question": "Allah intends purification without undue hardship. The verse ends with a reminder of gratitude. Which topic best fits both details?",
     "options": [
-      "A member of the family",
-      "Someone governing a land or people",
-      "Someone working with another person"
+      "The purpose of lunar phases",
+      "The purpose of purification rules",
+      "The importance of using the siwak"
     ],
-    "answer": "Someone working with another person",
-    "explanation": "Here “partner” means “someone working with another person”. His partner names the bow rukūʿ and the prostration sujūd.",
+    "answer": "The purpose of purification rules",
+    "explanation": "Allah intends purification without undue hardship. The verse ends with a reminder of gratitude.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_cards",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "5:6"
     ]
   },
   {
@@ -133,22 +140,23 @@
     ]
   },
   {
-    "question": "Who moves washing to the new heading?",
+    "question": "Ibn Abbas narrated this practice. What does this show about washing once during wudu?",
     "options": [
-      "Harun",
-      "Zaynab",
-      "Musa"
+      "Dhul-Qadah, Dhul-Hijjah and Muharram come together",
+      "A report describes one washing of each washed part",
+      "A reported supplication asks Allah for forgiveness"
     ],
-    "answer": "Musa",
-    "explanation": "Musa moves washing to the new heading.",
+    "answer": "A report describes one washing of each washed part",
+    "explanation": "A report describes one washing of each washed part. Ibn Abbas narrated this practice.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_cards",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:157"
     ]
   },
   {

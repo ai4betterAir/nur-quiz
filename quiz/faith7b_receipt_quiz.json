@@ -94,32 +94,34 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Receipt Under the Till”? “He nearly tells her she must be mistaken.”",
+    "question": "Which situation best illustrates using influence for profit?",
     "options": [
-      "A customer returns to the school fair and says she paid for two notebooks but received one.",
-      "It shows payment for two.",
-      "Jamal remembers handing her a bag."
+      "A disputed ruling calls for evidence from revelation",
+      "A rumour could damage an innocent family's name",
+      "A business refuses to pay for an unjust ruling"
     ],
-    "answer": "Jamal remembers handing her a bag.",
-    "explanation": "Jamal remembers handing her a bag. He nearly tells her she must be mistaken.",
+    "answer": "A business refuses to pay for an unjust ruling",
+    "explanation": "Do not bribe authorities to seize another person's property. A business refuses to pay for an unjust ruling.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_receipt",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:188"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Receipt Under the Till”?",
+    "question": "Which situation best illustrates this point? Show ease when buying, selling and collecting payment.",
     "options": [
-      "In the book’s routine, washing both hands with soap and water follows personal cleaning.",
-      "The till shows a profit, but Adam cannot tell from the total whether anyone spoke kindly to a customer.",
-      "A customer returns to the school fair and says she paid for two notebooks but received one."
+      "A free moment becomes an opportunity for devotion",
+      "A pupil stops repeating an admitted fault",
+      "A trader asks politely for money owed"
     ],
-    "answer": "A customer returns to the school fair and says she paid for two notebooks but received one.",
-    "explanation": "In “A Receipt Under the Till” we read, “A customer returns to the school fair and says she paid for two notebooks but received one.”",
+    "answer": "A trader asks politely for money owed",
+    "explanation": "Show ease when buying, selling and collecting payment. A trader asks politely for money owed.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -127,60 +129,69 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2076"
     ]
   },
   {
-    "question": "Which word completes this line as written? He invites her to the side of the ____ and checks the receipt.",
+    "question": "What does Islam teach about lawful exchange?",
     "options": [
-      "speech",
-      "counter",
-      "profit"
+      "Acknowledge Allah’s will and power",
+      "Do not despair of Allah’s mercy",
+      "Trading requires mutual consent"
     ],
-    "answer": "counter",
-    "explanation": "He invites her to the side of the counter and checks the receipt.",
+    "answer": "Trading requires mutual consent",
+    "explanation": "Trading requires mutual consent. Both sides freely accept the price.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_receipt",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "4:29"
     ]
   },
   {
-    "question": "What word is missing from this line? Jamal ____ and hands it over.",
+    "question": "Allow time until repayment becomes possible. A lender extends the deadline for a struggling family. Which topic best fits both details?",
     "options": [
-      "figures",
-      "coins",
-      "apologises"
+      "A prayer for learning",
+      "A borrower in genuine hardship",
+      "Spending on family for Allah"
     ],
-    "answer": "apologises",
-    "explanation": "Jamal apologises and hands it over.",
+    "answer": "A borrower in genuine hardship",
+    "explanation": "Allow time until repayment becomes possible. A lender extends the deadline for a struggling family.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_receipt",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:280"
     ]
   },
   {
-    "question": "What word is missing from this line? Under the till sits a labelled notebook that ____ out during packing.",
+    "question": "Which principle is illustrated here? A trader replaces missing grain in a sack.",
     "options": [
-      "felt",
-      "had",
-      "slipped"
+      "Do good and associate no partner in worship",
+      "Do not deprive people of what belongs to them",
+      "Do not retain someone in order to cause harm"
     ],
-    "answer": "slipped",
-    "explanation": "Under the till sits a labelled notebook that slipped out during packing.",
+    "answer": "Do not deprive people of what belongs to them",
+    "explanation": "Do not deprive people of what belongs to them. A trader replaces missing grain in a sack.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_receipt",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "11:85"
     ]
   }
 ]

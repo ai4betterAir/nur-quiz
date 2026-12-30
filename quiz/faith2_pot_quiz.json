@@ -18,21 +18,23 @@
     ]
   },
   {
-    "question": "What does Sara put in the second picture to show how the meal changed?",
+    "question": "What should a Muslim remember about betrayal as a warning sign?",
     "options": [
-      "A list of prices",
-      "Stones, sand and leaves",
-      "A new empty pot",
-      "Dates, butter and flour"
+      "Strength includes self-control when angry",
+      "Mindfulness of Allah determines nobility",
+      "Breaking trust is a trait of hypocrisy"
     ],
-    "answer": "Dates, butter and flour",
-    "explanation": "The book describes these ingredients being used to make food for the children.",
+    "answer": "Breaking trust is a trait of hypocrisy",
+    "explanation": "Breaking trust is a trait of hypocrisy. A person misuses money left for safekeeping.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_pot",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:33"
     ]
   },
   {
@@ -91,32 +93,34 @@
     ]
   },
   {
-    "question": "What does “account” mean in this sentence? “In the book’s account, their mother tells him there is only water.”",
+    "question": "A leader considers competence when assigning duties. Which teaching is most closely connected to this example?",
     "options": [
-      "A description of what happened",
-      "An exchange of spoken ideas",
-      "A request to come or take part"
+      "Neither parent should be harmed because of the child",
+      "Ask Allah for help in appreciating favours to you and your parents",
+      "Giving responsibility to unsuitable people is a sign of lost trust"
     ],
-    "answer": "A description of what happened",
-    "explanation": "Here “account” means “a description of what happened”. In the book’s account, their mother tells him there is only water.",
+    "answer": "Giving responsibility to unsuitable people is a sign of lost trust",
+    "explanation": "Giving responsibility to unsuitable people is a sign of lost trust. A leader considers competence when assigning duties.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_pot",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:59"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Why Was the Pot Still on the Fire?”? “He hears children crying at night and wonders why their meal is taking so long.”",
+    "question": "Which example would you use to explain returning a trust?",
     "options": [
-      "Her class is reading a story from the Grade 2 book about ʿUmar, the second caliph.",
-      "She has no food to cook.",
-      "She thinks a leader should find out who needs help."
+      "A borrowed key goes back to the person who lent it",
+      "A host shares food the household also needs",
+      "A father is asked about gifts to his other children"
     ],
-    "answer": "Her class is reading a story from the Grade 2 book about ʿUmar, the second caliph.",
-    "explanation": "Her class is reading a story from the Grade 2 book about ʿUmar, the second caliph. He hears children crying at night and wonders why their meal is taking so long.",
+    "answer": "A borrowed key goes back to the person who lent it",
+    "explanation": "Give entrusted things back to their rightful owners. A borrowed key goes back to the person who lent it.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -124,6 +128,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "4:58"
     ]
   },
   {
@@ -145,39 +152,43 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Why Was the Pot Still on the Fire?”?",
+    "question": "Which situation best illustrates this point? A trusted debtor must honour the trust.",
     "options": [
-      "The people at the public treasury have not heard of the family’s need.",
-      "The account describes him cooling the food so the children could eat.",
-      "Qur’an 9:60 includes people in need among those eligible for zakah."
+      "A borrower repays even without a written demand",
+      "A tutor follows the honesty rule taught in class",
+      "A man follows his friend to express affection"
     ],
-    "answer": "The people at the public treasury have not heard of the family’s need.",
-    "explanation": "In “Why Was the Pot Still on the Fire?” we read, “The people at the public treasury have not heard of the family’s need.”",
+    "answer": "A borrower repays even without a written demand",
+    "explanation": "A trusted debtor must honour the trust. A borrower repays even without a written demand.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_pot",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:283"
     ]
   },
   {
-    "question": "What word is missing from this line? ʿUmar brings ____ and prepares food for the children.",
+    "question": "Faith rules out deliberate betrayal. A helper refuses to misuse a confidential list. Which subject do these details help explain?",
     "options": [
-      "materials",
-      "supplies",
-      "tools"
+      "Knowingly betraying trust",
+      "A parent of another faith",
+      "Remembering our Benefactor"
     ],
-    "answer": "supplies",
-    "explanation": "ʿUmar brings supplies and prepares food for the children.",
+    "answer": "Knowingly betraying trust",
+    "explanation": "Faith rules out deliberate betrayal. A helper refuses to misuse a confidential list.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_pot",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "8:27"
     ]
   }
 ]

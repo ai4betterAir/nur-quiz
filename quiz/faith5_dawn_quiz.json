@@ -1,38 +1,44 @@
 [
   {
-    "question": "Which line did Nadia use at first?",
+    "question": "Which situation best illustrates this point? Food and drink are allowed during the night.",
     "options": [
-      "Sunset",
-      "Noon",
-      "Midnight",
-      "Sunrise"
+      "The response includes la hawla wa la quwwata illa billah",
+      "The corrected sequence includes a distinct standing position",
+      "The daily fast does not require abstaining all night"
     ],
-    "answer": "Sunrise",
-    "explanation": "Her first draft started too late, at sunrise.",
+    "answer": "The daily fast does not require abstaining all night",
+    "explanation": "Food and drink are allowed during the night. The daily fast does not require abstaining all night.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_dawn",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "2:187"
     ]
   },
   {
-    "question": "Where did the shaded part end?",
+    "question": "What is important to understand about the start of the daily fast?",
     "options": [
-      "At midnight",
-      "At sunrise",
-      "At lunch",
-      "At sunset"
+      "Seek refuge in Allah from Shaytan",
+      "Eating and drinking end at true dawn",
+      "Avoid unnecessary speech during the sermon"
     ],
-    "answer": "At sunset",
-    "explanation": "She kept the ending at sunset.",
+    "answer": "Eating and drinking end at true dawn",
+    "explanation": "Eating and drinking end at true dawn. The verse distinguishes dawn light from night darkness.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_dawn",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "2:187"
     ]
   },
   {
@@ -95,41 +101,43 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two Lines Before Breakfast”? “For someone observing the fast, that interval includes going without food and drink.”",
+    "question": "Which detail is most closely connected with the end of the daily fast?",
     "options": [
-      "Nadia helps make a Ramadan timetable.",
-      "Her uncle asks what the timetable cannot show.",
-      "Nadia moves the shading up."
+      "News of the change reached them at dawn",
+      "Copies were sent to different regions",
+      "Night approaches as daylight retreats"
     ],
-    "answer": "Nadia moves the shading up.",
-    "explanation": "Nadia moves the shading up. For someone observing the fast, that interval includes going without food and drink.",
+    "answer": "Night approaches as daylight retreats",
+    "explanation": "Sunset marks the time to break the fast. Night approaches as daylight retreats.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_dawn",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1954"
     ]
   },
   {
-    "question": "Which line is quoted from “Two Lines Before Breakfast”?",
+    "question": "Missed fasts may be made up on other days. The concession illustrates Allah’s intention of ease. Which subject do these details help explain?",
     "options": [
-      "Two people may both miss lunch, yet only one may have intended to fast.",
-      "Auntie thanks Allah for His provision and asks Him to accept her fast.",
-      "In the poem, Ḥātim points to a cold visitor near the fire and food."
+      "Listening to the Friday sermon",
+      "The first command in Al-Alaq",
+      "Illness or travel in Ramadan"
     ],
-    "answer": "Two people may both miss lunch, yet only one may have intended to fast.",
-    "explanation": "In “Two Lines Before Breakfast” we read, “Two people may both miss lunch, yet only one may have intended to fast.”",
+    "answer": "Illness or travel in Ramadan",
+    "explanation": "Missed fasts may be made up on other days. The concession illustrates Allah’s intention of ease.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_dawn",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:185"
     ]
   },
   {
@@ -152,22 +160,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Her first ____ shades the time from sunrise to sunset.",
+    "question": "Delaying a meal after sunset is unnecessary. What lesson does this illustrate?",
     "options": [
-      "meal",
-      "draft",
-      "action"
+      "Hasten to break the fast once the time arrives",
+      "The angels descend by their Lord’s permission",
+      "People seated by the road must avoid causing harm"
     ],
-    "answer": "draft",
-    "explanation": "Her first draft shades the time from sunrise to sunset.",
+    "answer": "Hasten to break the fast once the time arrives",
+    "explanation": "Hasten to break the fast once the time arrives. Delaying a meal after sunset is unnecessary.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_dawn",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1957"
     ]
   },
   {

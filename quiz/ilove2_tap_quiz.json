@@ -95,22 +95,23 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “The teacher shows Yusuf how to turn the tap down and turn it off when he needs both hands to fix a cuff.”",
+    "question": "Which situation best illustrates this point? Ammar was shown how to use the hands.",
     "options": [
-      "A person studying with a teacher",
-      "Someone who helps others learn",
-      "Someone who has come to see a person or place"
+      "The supplication mentions the promised station of praise",
+      "The journey reminds travellers of their return to Allah",
+      "The demonstration corrected his earlier method"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. The teacher shows Yusuf how to turn the tap down and turn it off when he needs both hands to fix a cuff.",
+    "answer": "The demonstration corrected his earlier method",
+    "explanation": "Ammar was shown how to use the hands. The demonstration corrected his earlier method.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_tap",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:338"
     ]
   },
   {
@@ -133,60 +134,65 @@
     ]
   },
   {
-    "question": "Who wants to use less water?",
+    "question": "The verse also commands washing the face. Which other detail belongs with this account of washing the arms in wudu?",
     "options": [
-      "Dawud",
-      "Nura",
-      "Yusuf"
+      "The Qur’an was sent down in this month",
+      "The call to prayer interrupts business",
+      "The elbows are included in the washing"
     ],
-    "answer": "Yusuf",
-    "explanation": "Yusuf wants to use less water.",
+    "answer": "The elbows are included in the washing",
+    "explanation": "The elbows are included in the washing. The verse also commands washing the face.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_tap",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "5:6"
     ]
   },
   {
-    "question": "Which line is quoted from “The Jug Beside the Tap”?",
+    "question": "What should a Muslim remember about the amount of water for wudu?",
     "options": [
-      "When the lesson says that Allah is independent, it means He needs nothing at all.",
-      "During a lesson on wudu, Yusuf watches the tap run while he rolls up a sleeve.",
-      "On Friday she is away, but the backup sees the note and fills the jug in time."
+      "The Prophet ﷺ used a mudd of water",
+      "The Prophet ﷺ turned towards both sides",
+      "The best provision is God-consciousness"
     ],
-    "answer": "During a lesson on wudu, Yusuf watches the tap run while he rolls up a sleeve.",
-    "explanation": "In “The Jug Beside the Tap” we read, “During a lesson on wudu, Yusuf watches the tap run while he rolls up a sleeve.”",
+    "answer": "The Prophet ﷺ used a mudd of water",
+    "explanation": "The Prophet ﷺ used a mudd of water. A modest quantity was sufficient.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_tap",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:201"
     ]
   },
   {
-    "question": "Which word completes this line as written? His teacher puts a jug under the stream for a few ____.",
+    "question": "A report describes one washing of each washed part. Ibn Abbas narrated this practice. Which subject do these details help explain?",
     "options": [
-      "others",
-      "moments",
-      "pictures"
+      "Listening to the adhan",
+      "Protection before sleep",
+      "Washing once during wudu"
     ],
-    "answer": "moments",
-    "explanation": "His teacher puts a jug under the stream for a few moments.",
+    "answer": "Washing once during wudu",
+    "explanation": "A report describes one washing of each washed part. Ibn Abbas narrated this practice.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_tap",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:157"
     ]
   }
 ]

@@ -90,14 +90,14 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “She returned to the verse and practised with her teacher.”",
+    "question": "Learning and teaching it are both praised. A student helps another person master a passage. Which subject do these details help explain?",
     "options": [
-      "Someone living nearby",
-      "A person studying with a teacher",
-      "Someone who helps others learn"
+      "Excellence in Qur’an study",
+      "Fasting with sincere hope",
+      "Materials for useful goods"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. She returned to the verse and practised with her teacher.",
+    "answer": "Excellence in Qur’an study",
+    "explanation": "Learning and teaching it are both praised. A student helps another person master a passage.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -105,42 +105,49 @@
     "sourceIds": [
       "ref-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5027"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Pause in the Right Place”? “A correction that had once made her feel small had become something useful to share.”",
+    "question": "Which situation best illustrates this point? Recite the Qur’an in a measured way.",
     "options": [
-      "Her own teacher had just corrected a pause in a short surah.",
-      "This time Huda smiled.",
-      "Her teacher shared a hadith praising those who learn the Qur’an and teach it."
+      "A believer seeks mercy after receiving guidance",
+      "A worshipper gives the prayer undivided attention",
+      "A pupil takes care rather than rushing to finish"
     ],
-    "answer": "This time Huda smiled.",
-    "explanation": "This time Huda smiled. A correction that had once made her feel small had become something useful to share.",
+    "answer": "A pupil takes care rather than rushing to finish",
+    "explanation": "Recite the Qur’an in a measured way. A pupil takes care rather than rushing to finish.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_pair",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "73:4"
     ]
   },
   {
-    "question": "Which line is quoted from “A Pause in the Right Place”?",
+    "question": "The Qur’an confirms previous revelation. Which teaching is most closely connected to this example?",
     "options": [
-      "On the back of each card was a date and a small note about a sound someone had once found difficult.",
-      "Once the teacher had checked her recitation, Huda helped a younger reader follow the same line.",
-      "The verses speak of Allah teaching by the pen and teaching people what they did not know."
+      "Allah sent down the Torah and the Gospel",
+      "Fasting develops mindfulness of Allah",
+      "Stand fully upright before prostrating"
     ],
-    "answer": "Once the teacher had checked her recitation, Huda helped a younger reader follow the same line.",
-    "explanation": "In “A Pause in the Right Place” we read, “Once the teacher had checked her recitation, Huda helped a younger reader follow the same line.”",
+    "answer": "Allah sent down the Torah and the Gospel",
+    "explanation": "Allah sent down the Torah and the Gospel. The Qur’an confirms previous revelation.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_pair",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "3:3"
     ]
   },
   {

@@ -115,79 +115,83 @@
     ]
   },
   {
-    "question": "What does “comparison” mean in this sentence? “He considers the reports offered for that comparison too weak to establish it.”",
+    "question": "A correct judgement after striving brings two rewards. Which situation shows what this means?",
     "options": [
-      "A small part of a larger picture",
-      "Information passed to someone",
-      "A look at how things are alike or different"
+      "An honest error after that effort brings one",
+      "An agreed deadline helps prevent later disputes",
+      "A worshipper asks for bad traits to be turned away"
     ],
-    "answer": "A look at how things are alike or different",
-    "explanation": "Here “comparison” means “a look at how things are alike or different”. He considers the reports offered for that comparison too weak to establish it.",
+    "answer": "An honest error after that effort brings one",
+    "explanation": "A correct judgement after striving brings two rewards. An honest error after that effort brings one.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_fast",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "bukhari:7352"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “What Is Being Claimed About a Fast?”? “After reading the passage they revise the note to describe the claim and explain why the speaker questions it.”",
+    "question": "Avoid asserting what you do not know. A teacher checks evidence before promising a particular reward. Which teaching connects these two points?",
     "options": [
-      "They make no judgement about an individual’s decision to fast.",
-      "This is his assessment in the discourse.",
-      "A pupil writes that a particular reward is guaranteed on that date."
+      "Seeking mercy after wrongdoing",
+      "The garden owner's mistake",
+      "Claims about special rewards"
     ],
-    "answer": "They make no judgement about an individual’s decision to fast.",
-    "explanation": "After reading the passage they revise the note to describe the claim and explain why the speaker questions it. They make no judgement about an individual’s decision to fast.",
+    "answer": "Claims about special rewards",
+    "explanation": "Avoid asserting what you do not know. A teacher checks evidence before promising a particular reward.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_fast",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "17:36"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “What Is Being Claimed About a Fast?”?",
+    "question": "The verse provides for illness and travel. What else does the source tell us about ease in religious practice?",
     "options": [
-      "At sunset the people fasting can break their fast promptly.",
-      "Usmani asks what would support the second statement.",
-      "Usmani questions the basis for that extra claim."
+      "Women and men both have recognised shares",
+      "The condition of the heart affects the whole body",
+      "Allah intends ease in the rules of fasting"
     ],
-    "answer": "Usmani asks what would support the second statement.",
-    "explanation": "In “What Is Being Claimed About a Fast?” we read, “Usmani asks what would support the second statement.”",
+    "answer": "Allah intends ease in the rules of fasting",
+    "explanation": "Allah intends ease in the rules of fasting. The verse provides for illness and travel.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_fast",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "2:185"
     ]
   },
   {
-    "question": "What word is missing from this line? This is his ____ in the discourse.",
+    "question": "Which lesson is most relevant to introducing a religious practice?",
     "options": [
-      "sign",
-      "reader",
-      "assessment"
+      "Keep an accurate count of the prescribed period",
+      "An addition without basis in the religion is rejected",
+      "Seeking Allah’s pleasure brings a great reward"
     ],
-    "answer": "assessment",
-    "explanation": "This is his assessment in the discourse.",
+    "answer": "An addition without basis in the religion is rejected",
+    "explanation": "An addition without basis in the religion is rejected. A custom needs evidence before being treated as worship.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_fast",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "bukhari:2697"
     ]
   }
 ]

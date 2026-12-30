@@ -95,22 +95,23 @@
     ]
   },
   {
-    "question": "What does “account” mean in this sentence? “The account continues in another passage.”",
+    "question": "Which detail belongs to the account of the deception in the Garden?",
     "options": [
-      "The story of someone’s life",
-      "A request to come or take part",
-      "A description of what happened"
+      "The account describes projectiles of baked clay",
+      "An oath disguised an invitation to disobey",
+      "The dreams came true like the break of dawn"
     ],
-    "answer": "A description of what happened",
-    "explanation": "Here “account” means “a description of what happened”. The account continues in another passage.",
+    "answer": "An oath disguised an invitation to disobey",
+    "explanation": "Shaytan presented himself as a sincere adviser. An oath disguised an invitation to disobey.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_garden",
     "sourceIds": [
-      "text-1",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "7:20-21"
     ]
   },
   {
@@ -133,60 +134,64 @@
     ]
   },
   {
-    "question": "Which line is quoted from “The Garden Gate”?",
+    "question": "Allah taught Adam words and accepted his return. A mistake was followed by a path back to Allah. Which subject do these details help explain?",
     "options": [
-      "Allah told him he could not see Him and directed him to look at the mountain.",
-      "Now his drawing shows the wide choice they were given as well as the boundary.",
-      "Lina sent a postcard with a drawing of their favourite climbing tree."
+      "The means of stopping the army",
+      "The acceptance of repentance",
+      "The request for a table of food"
     ],
-    "answer": "Now his drawing shows the wide choice they were given as well as the boundary.",
-    "explanation": "In “The Garden Gate” we read, “Now his drawing shows the wide choice they were given as well as the boundary.”",
+    "answer": "The acceptance of repentance",
+    "explanation": "Allah taught Adam words and accepted his return. A mistake was followed by a path back to Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_garden",
     "sourceIds": [
-      "text-1",
       "text-3",
       "book"
+    ],
+    "references": [
+      "2:37"
     ]
   },
   {
-    "question": "What word is missing from this line? Satan deceived them and they tasted from the ____.",
+    "question": "Adam and his wife could enjoy its food except for one tree. Which point about the boundary in the Garden completes the picture?",
     "options": [
-      "knowledge",
-      "tree",
-      "wisdom"
+      "A single handful was allowed",
+      "A teacher adapts the explanation to the listener",
+      "A generous permission came with a clear limit"
     ],
-    "answer": "tree",
-    "explanation": "Satan deceived them and they tasted from the tree.",
+    "answer": "A generous permission came with a clear limit",
+    "explanation": "Adam and his wife could enjoy its food except for one tree. A generous permission came with a clear limit.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_garden",
     "sourceIds": [
-      "text-1",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "2:35"
     ]
   },
   {
-    "question": "What word is missing from this line? Naim turns over his ____.",
+    "question": "Which statement best explains guidance after leaving the Garden?",
     "options": [
-      "map",
-      "textbook",
-      "paper"
+      "Following divine guidance brings reassurance",
+      "Earlier messengers had passed away too",
+      "Salih announced a respite of three days"
     ],
-    "answer": "paper",
-    "explanation": "Naim turns over his paper.",
+    "answer": "Following divine guidance brings reassurance",
+    "explanation": "Following divine guidance brings reassurance. The promise addresses fear and grief.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_garden",
     "sourceIds": [
-      "text-1",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "2:38"
     ]
   }
 ]

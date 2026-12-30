@@ -1,38 +1,42 @@
 [
   {
-    "question": "What shape did Noor sketch first?",
+    "question": "What does Islam teach about seeing rain?",
     "options": [
-      "A star",
-      "A full disc",
-      "A thin crescent",
-      "A square"
+      "Allah creates by His command",
+      "Ask Allah to make the rain beneficial",
+      "Only Allah knows its precise time"
     ],
-    "answer": "A thin crescent",
-    "explanation": "Her first drawing showed the new crescent.",
+    "answer": "Ask Allah to make the rain beneficial",
+    "explanation": "Ask Allah to make the rain beneficial. A family welcomes a shower with supplication.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_moon",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:1032"
     ]
   },
   {
-    "question": "What did Noor see darken in the second entry?",
+    "question": "The Prophet ﷺ prayed for blessings in the produce. He gave fruit to a young child. Which topic best fits both details?",
     "options": [
-      "The Moon",
-      "A street lamp",
-      "A window",
-      "A candle"
+      "The measure of ultimate success",
+      "The place of death",
+      "The first fruits of the season"
     ],
-    "answer": "The Moon",
-    "explanation": "She observed a lunar eclipse.",
+    "answer": "The first fruits of the season",
+    "explanation": "The first fruits of the season — The Prophet ﷺ prayed for blessings in the produce. He gave fruit to a young child.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_moon",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "muslim:1373a"
     ]
   },
   {
@@ -92,21 +96,23 @@
     ]
   },
   {
-    "question": "What does “carefully” mean in this sentence? “Noor dates both drawings carefully.”",
+    "question": "Which situation best illustrates this point? Rain illustrates Allah’s power to give life.",
     "options": [
-      "With very little noise",
-      "With close attention",
-      "Without delay"
+      "Dead earth becoming green points towards resurrection",
+      "A gardener says ma sha Allah on seeing a healthy crop",
+      "The Qur’an asks who created the heavens and earth"
     ],
-    "answer": "With close attention",
-    "explanation": "Here “carefully” means “with close attention”. Noor dates both drawings carefully.",
+    "answer": "Dead earth becoming green points towards resurrection",
+    "explanation": "Rain illustrates Allah’s power to give life. Dead earth becoming green points towards resurrection.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_moon",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "30:50"
     ]
   },
   {
@@ -128,14 +134,14 @@
     ]
   },
   {
-    "question": "Which line is quoted from “Two Nights in the Sky Diary”?",
+    "question": "Which detail is most closely connected with an eclipse?",
     "options": [
-      "Noor’s mother helps her label the first drawing.",
-      "Muslims in Makkah were suffering because of their faith.",
-      "Noor opens her book at the prayer called Ṣalawāt Ibrāhīmiyyah."
+      "They do not occur because a person was born or died",
+      "A flock invites reflection on organised animal life",
+      "Human limitations cannot be applied to His attributes"
     ],
-    "answer": "Noor’s mother helps her label the first drawing.",
-    "explanation": "In “Two Nights in the Sky Diary” we read, “Noor’s mother helps her label the first drawing.”",
+    "answer": "They do not occur because a person was born or died",
+    "explanation": "Eclipses are signs of Allah. They do not occur because a person was born or died.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -143,42 +149,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1043"
     ]
   },
   {
-    "question": "Which word completes this line as written? A neighbour wonders if the eclipse was caused by ____ of a death.",
+    "question": "The Prophet ﷺ asked for rain around the community. Which topic does this teaching address?",
     "options": [
-      "worship",
-      "news",
-      "attention"
+      "Heavy rain causing harm",
+      "Personal responsibility",
+      "Provision for creatures"
     ],
-    "answer": "news",
-    "explanation": "A neighbour wonders if the eclipse was caused by news of a death.",
+    "answer": "Heavy rain causing harm",
+    "explanation": "The Prophet ﷺ asked for rain around the community. The prayer directed rain towards hills and valleys.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_moon",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1014"
     ]
   },
   {
-    "question": "Which word completes this line as written? Two ____ can share a date without one causing the other.",
+    "question": "The possibility of salty water calls attention to gratitude. Which teaching helps explain this?",
     "options": [
-      "prophets",
-      "events",
-      "teachers"
+      "Allah can provide from an unforeseen source",
+      "Allah is Master of that Day",
+      "Allah sends water down from clouds"
     ],
-    "answer": "events",
-    "explanation": "Two events can share a date without one causing the other.",
+    "answer": "Allah sends water down from clouds",
+    "explanation": "Allah sends water down from clouds. The possibility of salty water calls attention to gratitude.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_moon",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "56:68-70"
     ]
   }
 ]

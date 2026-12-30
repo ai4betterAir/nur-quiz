@@ -99,41 +99,44 @@
     ]
   },
   {
-    "question": "What does “scholar” mean in this sentence? “His notes include a story from the Grade 3 reader about Imam al-Shāfiʿī, a scholar who worked hard at learning and sought advice from a teacher.”",
+    "question": "What does Islam teach about the rank of knowledge?",
     "options": [
-      "Someone who has studied a subject deeply",
-      "Someone who guides a group",
-      "Someone who saw or heard what happened"
+      "Allah raises believers and people given knowledge in degrees",
+      "When the deceased leaves children each parent receives one sixth",
+      "The earth swallowed him and his home"
     ],
-    "answer": "Someone who has studied a subject deeply",
-    "explanation": "Here “scholar” means “someone who has studied a subject deeply”. His notes include a story from the Grade 3 reader about Imam al-Shāfiʿī, a scholar who worked hard at learning and sought advice from a teacher.",
+    "answer": "Allah raises believers and people given knowledge in degrees",
+    "explanation": "Allah raises believers and people given knowledge in degrees. Learning is honoured alongside faith.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_notes",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "58:11"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Note Worth Checking”? “Rayan has written that anyone who forgets a lesson must have done something wrong.”",
+    "question": "Which detail is most closely connected with a prayer for learning?",
     "options": [
-      "The verse challenges doubters to produce a surah like what has been revealed.",
-      "He crosses it out.",
-      "He corrects it before stepping up to the microphone."
+      "A helper gives to the poor without an audience",
+      "A trader asks politely for money owed",
+      "A student seeks divine help before studying"
     ],
-    "answer": "He crosses it out.",
-    "explanation": "Rayan has written that anyone who forgets a lesson must have done something wrong. He crosses it out.",
+    "answer": "A student seeks divine help before studying",
+    "explanation": "Ask Allah to increase you in knowledge. A student seeks divine help before studying.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_notes",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "20:114"
     ]
   },
   {
@@ -156,22 +159,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? He corrects it before stepping up to the ____.",
+    "question": "Writing helps preserve what people did not know. Which teaching is most closely connected to this example?",
     "options": [
-      "label",
-      "microphone",
-      "month"
+      "Use an honest balance",
+      "Allah taught by the pen",
+      "Allah considers hearts and actions"
     ],
-    "answer": "microphone",
-    "explanation": "He corrects it before stepping up to the microphone.",
+    "answer": "Allah taught by the pen",
+    "explanation": "Allah taught by the pen. Writing helps preserve what people did not know.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_notes",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "96:4-5"
     ]
   },
   {

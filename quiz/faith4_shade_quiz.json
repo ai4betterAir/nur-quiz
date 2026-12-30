@@ -1,38 +1,42 @@
 [
   {
-    "question": "What did Hamza’s brother need to find?",
+    "question": "People seated by the road must avoid causing harm. A group leaves a clear route for pedestrians. Which topic best fits both details?",
     "options": [
-      "A lunch table",
-      "A toilet",
-      "A bus stop",
-      "A drinking tap"
+      "The rights of a public path",
+      "The value of Laylat al-Qadr",
+      "The distinction of Ramadan"
     ],
-    "answer": "A toilet",
-    "explanation": "The first map showed a tap and a lunch stop but no toilet.",
+    "answer": "The rights of a public path",
+    "explanation": "People seated by the road must avoid causing harm. A group leaves a clear route for pedestrians.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_shade",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:2465"
     ]
   },
   {
-    "question": "Where was the second set of toilets marked?",
+    "question": "Assisting with a mount or luggage can be charity. Which topic does this teaching address?",
     "options": [
-      "Inside the classroom",
-      "Beside the playground",
-      "Under the lunch tree",
-      "On the walking path"
+      "Seeking well-being",
+      "Helping a traveller",
+      "A fast as protection"
     ],
-    "answer": "Beside the playground",
-    "explanation": "The park guide showed facilities at the entrance and by the playground.",
+    "answer": "Helping a traveller",
+    "explanation": "Assisting with a mount or luggage can be charity. A volunteer lifts a heavy bag for a passenger.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_shade",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "muslim:1009"
     ]
   },
   {
@@ -55,21 +59,23 @@
     ]
   },
   {
-    "question": "A new route has a tap but no toilet marked. What should the class check next?",
+    "question": "What does Islam teach about manners by the roadside?",
     "options": [
-      "Which tree makes the darkest shade",
-      "Where a private toilet with washing facilities is available",
-      "Whether the tap can fill a large bottle",
-      "How many picnic rugs they can carry"
+      "Return greetings and lower the gaze",
+      "Remember Allah at the Sacred Landmark",
+      "Allah fixed twelve months in the year"
     ],
-    "answer": "Where a private toilet with washing facilities is available",
-    "explanation": "The tap alone tells them nothing about privacy or where to use a toilet.",
+    "answer": "Return greetings and lower the gaze",
+    "explanation": "Return greetings and lower the gaze. People sitting outdoors respect passers-by.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_shade",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:2465"
     ]
   },
   {
@@ -91,14 +97,14 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “The teacher checks the park guide.”",
+    "question": "Which lesson is most relevant to protecting shared shade?",
     "options": [
-      "Someone living nearby",
-      "Someone who helps others learn",
-      "Someone who has come to see a person or place"
+      "The Prophet ﷺ liked beginning on the right",
+      "Do not relieve yourself where others rest",
+      "Turn to the Lord of mankind against whispering"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. The teacher checks the park guide.",
+    "answer": "Do not relieve yourself where others rest",
+    "explanation": "Do not relieve yourself where others rest. A traveller keeps a shaded stopping place clean.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -106,6 +112,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:269"
     ]
   },
   {
@@ -127,57 +136,63 @@
     ]
   },
   {
-    "question": "Which line is quoted from “The Stop by the Shady Tree”?",
+    "question": "Which example helps explain a practical branch of faith?",
     "options": [
-      "Al-Saʿdī explains that Mūsā did not know the path and that Allah guided him.",
-      "Salim checks a local timetable with a parent and asks a teacher about a suitable space.",
-      "The teacher explains that istinjāʾ means cleaning oneself after using the toilet."
+      "A person cleans their hands before using a shared water container",
+      "A believer safely removes a sharp stone from a walkway",
+      "A learner practises holding the cup in the right hand"
     ],
-    "answer": "The teacher explains that istinjāʾ means cleaning oneself after using the toilet.",
-    "explanation": "In “The Stop by the Shady Tree” we read, “The teacher explains that istinjāʾ means cleaning oneself after using the toilet.”",
+    "answer": "A believer safely removes a sharp stone from a walkway",
+    "explanation": "Clearing a harmful object is part of faith. A believer safely removes a sharp stone from a walkway.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_shade",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:35b"
     ]
   },
   {
-    "question": "Which word did the author use here? Now someone can ask for a stop early and have ____.",
+    "question": "A walker safely clears a fallen branch. What lesson does this illustrate?",
     "options": [
-      "privacy",
-      "routine",
-      "poster"
+      "A lunar month may have 29 or 30 days",
+      "Removing harm from a path counts as charity",
+      "Notice how rain and soil bring forth crops"
     ],
-    "answer": "privacy",
-    "explanation": "Now someone can ask for a stop early and have privacy.",
+    "answer": "Removing harm from a path counts as charity",
+    "explanation": "Removing harm from a path counts as charity. A walker safely clears a fallen branch.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_shade",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2989"
     ]
   },
   {
-    "question": "What word is missing from this line? Hamza’s ____ is planning a long walk.",
+    "question": "Which situation best illustrates this point? Allah appreciated a man for clearing a hazard.",
     "options": [
-      "team",
-      "crowd",
-      "class"
+      "The closing verses point to earlier scriptures",
+      "The journey began with a request for guidance",
+      "The man removed a thorny branch from the road"
     ],
-    "answer": "class",
-    "explanation": "Hamza’s class is planning a long walk.",
+    "answer": "The man removed a thorny branch from the road",
+    "explanation": "Allah appreciated a man for clearing a hazard. The man removed a thorny branch from the road.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_shade",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2472"
     ]
   }
 ]

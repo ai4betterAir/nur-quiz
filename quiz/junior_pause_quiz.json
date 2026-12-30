@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “explain” mean in this sentence? “He can now explain one unit of prayer, a rakʿah, without rushing his cousin.”",
+    "question": "Which statement best explains calmness in bowing?",
     "options": [
-      "Make something easier to understand",
-      "Give details about",
-      "Look for similarities and differences"
+      "Settle into the bow before rising",
+      "Do not relieve yourself where others rest",
+      "Mention Allah’s name before eating"
     ],
-    "answer": "Make something easier to understand",
-    "explanation": "Here “explain” means “make something easier to understand”. He can now explain one unit of prayer, a rakʿah, without rushing his cousin.",
+    "answer": "Settle into the bow before rising",
+    "explanation": "Settle into the bow before rising. A hurried worshipper was taught to slow down.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,17 +109,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Missing Pause”? “His cousin tries to follow the sketch.”",
+    "question": "Sit calmly before prostrating again. The sitting position should not be rushed. Which subject do these details help explain?",
     "options": [
-      "Haris draws a line for standing, a bend for bowing and two dots for two prostrations.",
-      "He can now explain one unit of prayer, a rakʿah, without rushing his cousin.",
-      "They read how the Prophet ﷺ taught a man to bow calmly and then stand upright again."
+      "Hearing Qur’an recited",
+      "The month of the Qur’an",
+      "Between two prostrations"
     ],
-    "answer": "Haris draws a line for standing, a bend for bowing and two dots for two prostrations.",
-    "explanation": "Haris draws a line for standing, a bend for bowing and two dots for two prostrations. His cousin tries to follow the sketch.",
+    "answer": "Between two prostrations",
+    "explanation": "Sit calmly before prostrating again. The sitting position should not be rushed.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -127,17 +130,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   },
   {
-    "question": "Which line is quoted from “The Missing Pause”?",
+    "question": "Which principle is illustrated here? The corrected sequence includes a distinct standing position.",
     "options": [
-      "Haris read the rate for the example as two and a half per cent.",
-      "A takbīr is different from a rakʿah, a complete unit of prayer.",
-      "Haris draws a second standing line after the bow, called rukūʿ."
+      "Stand fully upright before prostrating",
+      "Sunset marks the time to break the fast",
+      "A single final unit makes the total odd"
     ],
-    "answer": "Haris draws a second standing line after the bow, called rukūʿ.",
-    "explanation": "In “The Missing Pause” we read, “Haris draws a second standing line after the bow, called rukūʿ.”",
+    "answer": "Stand fully upright before prostrating",
+    "explanation": "Stand fully upright before prostrating. The corrected sequence includes a distinct standing position.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -145,42 +151,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   },
   {
-    "question": "Which word completes this line as written? After the first ____, or sajdah, there is a calm sitting before the second.",
+    "question": "Which example helps explain opening the prayer?",
     "options": [
-      "box",
-      "paper",
-      "prostration"
+      "A family rises to eat before dawn",
+      "He also pronounced takbir when bowing",
+      "A modest quantity was sufficient"
     ],
-    "answer": "prostration",
-    "explanation": "After the first prostration, or sajdah, there is a calm sitting before the second.",
+    "answer": "He also pronounced takbir when bowing",
+    "explanation": "The Prophet ﷺ began with takbir. He also pronounced takbir when bowing.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_pause",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:789"
     ]
   },
   {
-    "question": "What word is missing from this line? He leaves ____ for each position to settle.",
+    "question": "Which example fits this lesson? The Prophet ﷺ performed two prostrations of forgetfulness.",
     "options": [
-      "hall",
-      "library",
-      "room"
+      "The challenge concerns the origin of the Qur’an",
+      "In this report they came before the final salam",
+      "A worshipper approaching dawn finishes with Witr"
     ],
-    "answer": "room",
-    "explanation": "He leaves room for each position to settle.",
+    "answer": "In this report they came before the final salam",
+    "explanation": "The Prophet ﷺ performed two prostrations of forgetfulness. In this report they came before the final salam.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_pause",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1224"
     ]
   }
 ]

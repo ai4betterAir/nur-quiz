@@ -75,21 +75,23 @@
     ]
   },
   {
-    "question": "What does “quietly” mean in this sentence? “She spots an open aisle behind him and walks quietly around.”",
+    "question": "Which example helps explain places beloved to Allah?",
     "options": [
-      "With close attention",
-      "With very little noise",
-      "Without delay"
+      "A guest declines more without insulting the cook",
+      "A voluntary fast is different from this pillar",
+      "A learner recognises why a mosque deserves care"
     ],
-    "answer": "With very little noise",
-    "explanation": "Here “quietly” means “with very little noise”. She spots an open aisle behind him and walks quietly around.",
+    "answer": "A learner recognises why a mosque deserves care",
+    "explanation": "Mosques have a special place of honour. A learner recognises why a mosque deserves care.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_row",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:671"
     ]
   },
   {
@@ -111,32 +113,74 @@
     ]
   },
   {
-    "question": "Who leaves her bag on a shelf near the exit next time?",
+    "question": "Which example fits this lesson? Faith and worship belong with maintaining Allah’s houses.",
     "options": [
-      "Noor",
-      "Sami",
-      "Laila"
+      "The man removed a thorny branch from the road",
+      "The verse connects mosque care with prayer and zakat",
+      "The supplication includes family and possessions"
     ],
-    "answer": "Noor",
-    "explanation": "Noor leaves her bag on a shelf near the exit next time.",
+    "answer": "The verse connects mosque care with prayer and zakat",
+    "explanation": "Faith and worship belong with maintaining Allah’s houses. The verse connects mosque care with prayer and zakat.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_row",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "9:18"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Long Way Round”?",
+    "question": "What should a Muslim remember about joining a prayer already underway?",
     "options": [
-      "At the masjid, Noor spots her bag beside a pillar.",
-      "In the next, the worshipper offers praise directly.",
-      "The group walks quietly and follows the marked path."
+      "Complete Hajj and Umrah for Allah",
+      "Avoid abusive talk and fighting",
+      "Approach calmly without running"
     ],
-    "answer": "At the masjid, Noor spots her bag beside a pillar.",
-    "explanation": "In “The Long Way Round” we read, “At the masjid, Noor spots her bag beside a pillar.”",
+    "answer": "Approach calmly without running",
+    "explanation": "Approach calmly without running. A latecomer joins the congregation and completes what was missed.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_row",
+    "sourceIds": [
+      "book"
+    ],
+    "references": [
+      "bukhari:636"
+    ]
+  },
+  {
+    "question": "Which principle is illustrated here? The Sacred Mosque in Makkah is excepted from the comparison.",
+    "options": [
+      "It has a special reward compared with ordinary mosques",
+      "Believing women are instructed to guard their gaze too",
+      "The companions magnified Allah while ascending"
+    ],
+    "answer": "It has a special reward compared with ordinary mosques",
+    "explanation": "Prayer in the Prophet’s Mosque — It has a special reward compared with ordinary mosques. The Sacred Mosque in Makkah is excepted from the comparison.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_row",
+    "sourceIds": [
+      "book"
+    ],
+    "references": [
+      "bukhari:1190"
+    ]
+  },
+  {
+    "question": "Wait rather than crossing directly in front. A child chooses a longer route around a worshipper. Which topic best fits both details?",
+    "options": [
+      "Passing in front of someone praying",
+      "A small deed that earned forgiveness",
+      "Two phrases heavy on the scales"
+    ],
+    "answer": "Passing in front of someone praying",
+    "explanation": "Wait rather than crossing directly in front. A child chooses a longer route around a worshipper.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -144,42 +188,9 @@
     "sourceIds": [
       "text-1",
       "book"
-    ]
-  },
-  {
-    "question": "Which word completes this line as written? The quickest path would take her straight across the space where he will bow and ____.",
-    "options": [
-      "joke",
-      "prostrate",
-      "moment"
     ],
-    "answer": "prostrate",
-    "explanation": "The quickest path would take her straight across the space where he will bow and prostrate.",
-    "learningGroup": "little",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "akhlaq_row",
-    "sourceIds": [
-      "text-1",
-      "book"
-    ]
-  },
-  {
-    "question": "Which word completes this line as written? If the ____ had been blocked, they could have waited.",
-    "options": [
-      "aisle",
-      "joke",
-      "assembly"
-    ],
-    "answer": "aisle",
-    "explanation": "If the aisle had been blocked, they could have waited.",
-    "learningGroup": "little",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "akhlaq_row",
-    "sourceIds": [
-      "text-1",
-      "book"
+    "references": [
+      "bukhari:510"
     ]
   }
 ]

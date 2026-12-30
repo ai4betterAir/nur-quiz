@@ -99,22 +99,24 @@
     ]
   },
   {
-    "question": "What does “empty” mean in this sentence? “Zayd looks at the empty space.”",
+    "question": "Even a speck of evil will be seen. Which topic does this teaching address?",
     "options": [
-      "Having great value or meaning",
-      "Making little noise",
-      "Containing nothing"
+      "Human diversity",
+      "Small wrongs",
+      "Divine decree"
     ],
-    "answer": "Containing nothing",
-    "explanation": "Here “empty” means “containing nothing”. Zayd looks at the empty space.",
+    "answer": "Small wrongs",
+    "explanation": "Even a speck of evil will be seen. A child returns a tiny amount taken without permission.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_grain",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "99:8"
     ]
   },
   {

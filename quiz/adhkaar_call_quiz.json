@@ -117,87 +117,85 @@
     ]
   },
   {
-    "question": "What does “question” mean in this sentence? “She saves her question until the call ends.”",
+    "question": "Respond to the caller's words. Which situation shows what this means?",
     "options": [
-      "Something asked to find out more",
-      "A message about possible danger",
-      "An answer to someone"
+      "A listener repeats the declarations of Allah’s greatness",
+      "A diner mentions Allah’s name for the beginning and the end",
+      "A believer keeps remembrance connected to gratitude"
     ],
-    "answer": "Something asked to find out more",
-    "explanation": "Here “question” means “something asked to find out more”. She saves her question until the call ends.",
+    "answer": "A listener repeats the declarations of Allah’s greatness",
+    "explanation": "Respond to the caller's words. A listener repeats the declarations of Allah’s greatness.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "adhkaar_call",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "bukhari:611"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Call Across the Courtyard”? “The prayer reported by Jābir also asks Allah to raise the Prophet ﷺ to the praiseworthy station promised to him.”",
+    "question": "Which statement best explains the early dawn call?",
     "options": [
-      "As the adhān begins, Iman hears her father say the same words as the caller.",
-      "The listener sends blessings upon the Prophet ﷺ and asks Allah to grant him al-Wasīlah, a special rank in Paradise.",
-      "When the caller declares Allah’s greatness, the listener says Allāhu akbar too."
+      "The Prophet ﷺ began by washing his hands",
+      "Sit calmly before prostrating again",
+      "Bilal called before the break of dawn"
     ],
-    "answer": "The listener sends blessings upon the Prophet ﷺ and asks Allah to grant him al-Wasīlah, a special rank in Paradise.",
-    "explanation": "The listener sends blessings upon the Prophet ﷺ and asks Allah to grant him al-Wasīlah, a special rank in Paradise. The prayer reported by Jābir also asks Allah to raise the Prophet ﷺ to the praiseworthy station promised to him.",
+    "answer": "Bilal called before the break of dawn",
+    "explanation": "Bilal called before the break of dawn. The later call marked the time to stop eating before a fast.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "adhkaar_call",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "bukhari:617"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Call Across the Courtyard”?",
+    "question": "The supplication mentions the promised station of praise. Which teaching helps explain this?",
     "options": [
-      "The next verse pictures people who remember Allah when a troubling thought comes.",
-      "Later, as she comes out through the same door, she asks Allah for His favour.",
-      "The man offered a different idea and taught him words to call out instead."
+      "Ask Allah to open the gates of mercy",
+      "Ask Allah for righteousness and ease on the trip",
+      "Ask Allah to grant Muhammad ﷺ Al-Wasilah"
     ],
-    "answer": "Later, as she comes out through the same door, she asks Allah for His favour.",
-    "explanation": "In “The Call Across the Courtyard” we read, “Later, as she comes out through the same door, she asks Allah for His favour.”",
+    "answer": "Ask Allah to grant Muhammad ﷺ Al-Wasilah",
+    "explanation": "Ask Allah to grant Muhammad ﷺ Al-Wasilah. The supplication mentions the promised station of praise.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "adhkaar_call",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "bukhari:614"
     ]
   },
   {
-    "question": "Which word completes this line as written? As the adhān begins, Iman hears her father say the same words as the ____.",
+    "question": "Acknowledge that strength comes from Allah. The response includes la hawla wa la quwwata illa billah. Which teaching connects these two points?",
     "options": [
-      "peace",
-      "caller",
-      "sister"
+      "Hearing the invitation to prayer",
+      "The instructions to Muadh in Yemen",
+      "Preparing congregational rows"
     ],
-    "answer": "caller",
-    "explanation": "As the adhān begins, Iman hears her father say the same words as the caller.",
+    "answer": "Hearing the invitation to prayer",
+    "explanation": "Acknowledge that strength comes from Allah. The response includes la hawla wa la quwwata illa billah.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "adhkaar_call",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "muslim:385"
     ]
   }
 ]

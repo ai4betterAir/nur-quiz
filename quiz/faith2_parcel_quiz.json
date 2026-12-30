@@ -116,63 +116,64 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two Eid Parcels”? “The book mentions relatives, neighbours and people in need.”",
+    "question": "Which situation best illustrates debt and zakat?",
     "options": [
-      "Rafi writes the name of each Eid above its note.",
-      "Dad explains that the old note was for Eid al-Fiṭr at the end of Ramadan.",
-      "The new note is about sharing meat after the sacrifice."
+      "Eligibility extends beyond one type of need",
+      "Prayer is named alongside obligatory charity",
+      "A companion saw the side of his face as he turned"
     ],
-    "answer": "The new note is about sharing meat after the sacrifice.",
-    "explanation": "The new note is about sharing meat after the sacrifice. The book mentions relatives, neighbours and people in need.",
+    "answer": "Eligibility extends beyond one type of need",
+    "explanation": "People burdened by debt are a named category. Eligibility extends beyond one type of need.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_parcel",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "9:60"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Two Eid Parcels”?",
+    "question": "Which lesson is most relevant to purification through giving?",
     "options": [
-      "The report gives a timing but no measurement.",
-      "The note mentions springs and date orchards.",
-      "A report from Ibn ʿUmar explains that timing."
+      "Clearing a harmful object is part of faith",
+      "The best provision is God-consciousness",
+      "Charity can cleanse and purify the giver"
     ],
-    "answer": "A report from Ibn ʿUmar explains that timing.",
-    "explanation": "In “Two Eid Parcels” we read, “A report from Ibn ʿUmar explains that timing.”",
+    "answer": "Charity can cleanse and purify the giver",
+    "explanation": "Charity can cleanse and purify the giver. The verse also instructs the Prophet ﷺ to pray for them.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_parcel",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "9:103"
     ]
   },
   {
-    "question": "What word is missing from this line? Rafi sees an old ____ under a magnet.",
+    "question": "The report mentions a measure of dates or barley. Which point about the timing of Zakat al-Fitr completes the picture?",
     "options": [
-      "reminder",
-      "month",
-      "account"
+      "It was ordered before people went out to the Eid prayer",
+      "Praise, glorification, declaring oneness and magnifying Allah are beloved",
+      "A human voice was chosen to call people to prayer"
     ],
-    "answer": "reminder",
-    "explanation": "Rafi sees an old reminder under a magnet.",
+    "answer": "It was ordered before people went out to the Eid prayer",
+    "explanation": "The timing of Zakat al-Fitr — It was ordered before people went out to the Eid prayer. The report mentions a measure of dates or barley.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_parcel",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:1503"
     ]
   },
   {

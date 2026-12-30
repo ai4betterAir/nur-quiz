@@ -109,45 +109,44 @@
     ]
   },
   {
-    "question": "What does “prepare” mean in this sentence? “Yūsuf explained how to prepare.”",
+    "question": "Yusuf advised storing grain in its ears. What else does the source tell us about preparing for years of famine?",
     "options": [
-      "Agree to receive something",
-      "Make something available to someone",
-      "Get ready for something"
+      "Laying down arms was another way to be safe",
+      "Seven productive years would be followed by seven hard years",
+      "People of understanding are invited to take a lesson"
     ],
-    "answer": "Get ready for something",
-    "explanation": "Here “prepare” means “get ready for something”. Yūsuf explained how to prepare.",
+    "answer": "Seven productive years would be followed by seven hard years",
+    "explanation": "Yusuf advised storing grain in its ears. Seven productive years would be followed by seven hard years.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_grain",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "12:47-49"
     ]
   },
   {
-    "question": "Which answer matches the clue “In the dream” in “Grain for Tomorrow”?",
+    "question": "Which detail is reported about the king’s troubling dream?",
     "options": [
-      "Grain",
-      "Rain",
-      "Thin cows"
+      "He saw seven lean cows eating seven fat ones",
+      "He excluded Allah’s chosen servants",
+      "He asked Allah for good offspring"
     ],
-    "answer": "Thin cows",
-    "explanation": "The king dreamed of seven thin cows eating seven fat ones.",
+    "answer": "He saw seven lean cows eating seven fat ones",
+    "explanation": "He saw seven lean cows eating seven fat ones. He also saw green and dry ears of grain.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_grain",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "12:43"
     ]
   },
   {

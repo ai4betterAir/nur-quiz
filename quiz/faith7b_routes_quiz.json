@@ -99,22 +99,24 @@
     ]
   },
   {
-    "question": "What does “discuss” mean in this sentence? “The class uses his diagram to discuss why scholars examine where the routes of a report meet.”",
+    "question": "Hearing, sight and heart will be questioned. A pupil considers what was actually seen and heard. Which topic best fits both details?",
     "options": [
-      "Talk about something with others",
-      "Think carefully about something",
-      "Share the same view"
+      "The two productive gardens",
+      "Responsibility for information",
+      "Grief at the death of Ibrahim"
     ],
-    "answer": "Talk about something with others",
-    "explanation": "Here “discuss” means “talk about something with others”. The class uses his diagram to discuss why scholars examine where the routes of a report meet.",
+    "answer": "Responsibility for information",
+    "explanation": "Hearing, sight and heart will be questioned. A pupil considers what was actually seen and heard.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_routes",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "17:36"
     ]
   },
   {
@@ -137,60 +139,65 @@
     ]
   },
   {
-    "question": "Who draws a line from each message to the person who forwarded it?",
+    "question": "What does Islam teach about acting on doubtful news?",
     "options": [
-      "Sarah",
-      "Samir",
-      "Yusuf"
+      "Purifying the soul leads to success",
+      "Acknowledge Allah’s will and power",
+      "Verify information before acting"
     ],
-    "answer": "Yusuf",
-    "explanation": "Yusuf draws a line from each message to the person who forwarded it.",
+    "answer": "Verify information before acting",
+    "explanation": "Verify information before acting. A group checks a troubling report before accusing anyone.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_routes",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "49:6"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Five Copies of One Message”?",
+    "question": "Which principle is illustrated here? A witness distinguishes observation from guesswork.",
     "options": [
-      "Omar drew three boxes in his notebook during a hadith lesson.",
-      "Yusuf cleans his teeth, makes wuḍūʾ and gets ready for the dawn prayer.",
-      "The five copies give Yusuf one starting point to investigate."
+      "Do not claim more than you know",
+      "Record a debt payable at a future date",
+      "Ask the Lord of people to remove harm"
     ],
-    "answer": "The five copies give Yusuf one starting point to investigate.",
-    "explanation": "In “Five Copies of One Message” we read, “The five copies give Yusuf one starting point to investigate.”",
+    "answer": "Do not claim more than you know",
+    "explanation": "Do not claim more than you know. A witness distinguishes observation from guesswork.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_routes",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "17:36"
     ]
   },
   {
-    "question": "Which word completes this line as written? Five class ____ announce that tomorrow’s lesson has moved.",
+    "question": "Which example fits this lesson? Deliberately inventing a prophetic saying carries a severe warning.",
     "options": [
-      "details",
-      "responsibilities",
-      "chats"
+      "A speaker refuses to label a personal saying as hadith",
+      "A planned good deed may be recorded even when unfulfilled",
+      "A worshipper balances night prayer with sleep"
     ],
-    "answer": "chats",
-    "explanation": "Five class chats announce that tomorrow’s lesson has moved.",
+    "answer": "A speaker refuses to label a personal saying as hadith",
+    "explanation": "Deliberately inventing a prophetic saying carries a severe warning. A speaker refuses to label a personal saying as hadith.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_routes",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:109"
     ]
   }
 ]

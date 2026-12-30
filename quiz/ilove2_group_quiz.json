@@ -1,38 +1,43 @@
 [
   {
-    "question": "Where did Rafi want to go?",
+    "question": "A group asks for members’ views before choosing a plan. Which teaching helps explain this?",
     "options": [
-      "The planet room",
-      "The library",
-      "The café",
-      "The garden"
+      "Believers should honour agreements",
+      "Believers conduct their affairs through consultation",
+      "The Ansar preferred others despite their own need"
     ],
-    "answer": "The planet room",
-    "explanation": "He spotted the planet room while the class gathered by the lift.",
+    "answer": "Believers conduct their affairs through consultation",
+    "explanation": "Believers conduct their affairs through consultation. A group asks for members’ views before choosing a plan.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_group",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "42:38"
     ]
   },
   {
-    "question": "Who was responsible for checking the whole class on this trip?",
+    "question": "Seek permission before withdrawing. Which situation shows what this means?",
     "options": [
-      "The teacher with the list",
-      "The friend with the map",
-      "A pupil from another school",
-      "A visitor in the café"
+      "A grown child remembers care received in infancy",
+      "A helper tells the leader before leaving an important task",
+      "A believer takes commitments seriously even without witnesses"
     ],
-    "answer": "The teacher with the list",
-    "explanation": "The teacher had the class list and needed to account for everyone.",
+    "answer": "A helper tells the leader before leaving an important task",
+    "explanation": "Seek permission before withdrawing. A helper tells the leader before leaving an important task.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_group",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "24:62"
     ]
   },
   {
@@ -92,57 +97,63 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “One Name Missing”? “Rafi waits for his group and asks whether he can help check the floor number.”",
+    "question": "Which lesson is most relevant to after consultation?",
     "options": [
-      "Yesterday, the class read Qur’an 24:62.",
-      "She explains that the lift goes straight to the planet room.",
-      "Rafi imagines her counting the group and coming up one name short."
+      "Once a decision is made, trust Allah",
+      "Dislike must not lead to injustice",
+      "Protect others from being wronged"
     ],
-    "answer": "She explains that the lift goes straight to the planet room.",
-    "explanation": "She explains that the lift goes straight to the planet room. Rafi waits for his group and asks whether he can help check the floor number.",
+    "answer": "Once a decision is made, trust Allah",
+    "explanation": "Once a decision is made, trust Allah. A team acts after discussion instead of worrying endlessly.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_group",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "3:159"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “One Name Missing”?",
+    "question": "She sought advice from her council. She valued the presence of her advisers before deciding. Which topic best fits both details?",
     "options": [
-      "Rafi imagines her counting the group and coming up one name short.",
-      "A friend rushes to help and calls back an equally hurtful name.",
-      "Now he has something to tell the class about trying the example himself."
+      "The duty that follows the memory of shelter",
+      "The Queen of Saba’s response to a letter",
+      "The usual period of hospitality"
     ],
-    "answer": "Rafi imagines her counting the group and coming up one name short.",
-    "explanation": "In “One Name Missing” we read, “Rafi imagines her counting the group and coming up one name short.”",
+    "answer": "The Queen of Saba’s response to a letter",
+    "explanation": "The Queen of Saba’s response to a letter — She sought advice from her council. She valued the presence of her advisers before deciding.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_group",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "27:32"
     ]
   },
   {
-    "question": "Which word completes this line as written? His ____ puts the map away with a grin.",
+    "question": "Which situation best illustrates decisions on weaning?",
     "options": [
-      "traveller",
-      "friend",
-      "partner"
+      "A teenager asks to enter even outside the three special times",
+      "Both parents consider their child's needs before deciding",
+      "A parent teaches helpfulness by doing household tasks"
     ],
-    "answer": "friend",
-    "explanation": "His friend puts the map away with a grin.",
+    "answer": "Both parents consider their child's needs before deciding",
+    "explanation": "Parents should consult and agree together. Both parents consider their child's needs before deciding.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_group",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:233"
     ]
   },
   {
@@ -164,21 +175,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? At the ____, Rafi spots the planet room just as his class gathers by the lift.",
+    "question": "The Prophet ﷺ took Umm Salamah’s counsel at Hudaybiyyah. Which topic does this teaching address?",
     "options": [
-      "father",
-      "museum",
-      "supper"
+      "Ibrahim’s prayer for forgiveness",
+      "Listening to a practical suggestion",
+      "Seeking forgiveness and Paradise"
     ],
-    "answer": "museum",
-    "explanation": "At the museum, Rafi spots the planet room just as his class gathers by the lift.",
+    "answer": "Listening to a practical suggestion",
+    "explanation": "Listening to a practical suggestion — The Prophet ﷺ took Umm Salamah’s counsel at Hudaybiyyah. His example helped the companions act.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_group",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2731"
     ]
   }
 ]

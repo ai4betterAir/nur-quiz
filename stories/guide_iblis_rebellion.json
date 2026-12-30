@@ -15,11 +15,14 @@
       "label": "Reading 1 · Questions 1–4",
       "certainty": "editorial",
       "paragraphs": [
-        "Surah al-Kahf identifies Iblis as one of the jinn. Early Days also records two names, Azazeel and al-Harith, in reports attributed to Ibn Abbas. Those names come from the reports."
+        "Surah al-Kahf identifies Iblis as one of the jinn. Early Days also records two names, Azazeel and al-Harith, in reports attributed to Ibn Abbas. Those names come from the reports.",
+        "When Allah questioned him, Iblis claimed to be better than Adam because he was created from fire and Adam from clay. The comparison was his excuse for disobeying Allah."
       ],
       "sourceIds": [
         "ref-1",
-        "ref-2"
+        "ref-2",
+        "verse-2",
+        "verse-4"
       ],
       "questionCount": 4
     },
@@ -58,7 +61,7 @@
       "title": "Early Days",
       "locator": "PDF p. 128",
       "file": "nur_quizbooks/Early Days - Ibn Katheer.pdf",
-      "usage": "Questions 1, 2 in this guide."
+      "usage": "Background reports for the first reading."
     },
     {
       "id": "ref-3",
@@ -91,6 +94,22 @@
       "locator": "7:16–17",
       "url": "https://quran.com/7/16-17",
       "usage": "Question 5 in this guide."
+    },
+    {
+      "id": "verse-2",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "7:12",
+      "url": "https://quran.com/7/12",
+      "usage": "Iblis’s claim of superiority."
+    },
+    {
+      "id": "verse-4",
+      "kind": "primary",
+      "title": "Qur’an",
+      "locator": "38:75–76",
+      "url": "https://quran.com/38/75-76",
+      "usage": "Iblis’s claim of superiority."
     }
   ]
 }

@@ -99,22 +99,23 @@
     ]
   },
   {
-    "question": "What does “empty” mean in this sentence? “Yusuf pulls out the empty seat beside him.”",
+    "question": "Which example helps explain moderation at meals?",
     "options": [
-      "Making little noise",
-      "Having great value or meaning",
-      "Containing nothing"
+      "A person keeps asking even after a long wait",
+      "A learner pauses a conversation to listen",
+      "A guest takes only what can be eaten"
     ],
-    "answer": "Containing nothing",
-    "explanation": "Here “empty” means “containing nothing”. Yusuf pulls out the empty seat beside him.",
+    "answer": "A guest takes only what can be eaten",
+    "explanation": "Eat and drink without excess. A guest takes only what can be eaten.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_lunch",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "7:31"
     ]
   },
   {
@@ -156,41 +157,43 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Empty Seat at Lunch”?",
+    "question": "A learner practises holding the cup in the right hand. Which teaching helps explain this?",
     "options": [
-      "Yusuf looked at the list and then at the empty bin by the gate.",
-      "A boy notices which hand she is using and starts to scold her.",
-      "Sam marks the right hand, right arm and right foot on his drawing."
+      "The Prophet ﷺ was instructed to pray during part of the night",
+      "The Prophet ﷺ taught right-handed eating and drinking",
+      "The Prophet ﷺ performed two prostrations of forgetfulness"
     ],
-    "answer": "A boy notices which hand she is using and starts to scold her.",
-    "explanation": "In “The Empty Seat at Lunch” we read, “A boy notices which hand she is using and starts to scold her.”",
+    "answer": "The Prophet ﷺ taught right-handed eating and drinking",
+    "explanation": "The Prophet ﷺ taught right-handed eating and drinking. A learner practises holding the cup in the right hand.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_lunch",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2020a"
     ]
   },
   {
-    "question": "What word is missing from this line? Mariam joins the lunch ____.",
+    "question": "Avoid breathing into the vessel. Which situation shows what this means?",
     "options": [
-      "table",
-      "explanation",
-      "companion"
+      "A believer considers whether the pilgrimage is within reach",
+      "A child privately asks Allah to help a friend",
+      "A child moves the cup away to take a breath"
     ],
-    "answer": "table",
-    "explanation": "Mariam joins the lunch table.",
+    "answer": "A child moves the cup away to take a breath",
+    "explanation": "Avoid breathing into the vessel. A child moves the cup away to take a breath.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_lunch",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:5630"
     ]
   }
 ]

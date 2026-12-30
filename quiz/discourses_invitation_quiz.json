@@ -115,22 +115,23 @@
     ]
   },
   {
-    "question": "What does “account” mean in this sentence? “Usmani then points out that the account does not give the reason for the insistence.”",
+    "question": "Which situation best illustrates a companion at an invitation?",
     "options": [
-      "A request to come or take part",
-      "The story of someone’s life",
-      "A description of what happened"
+      "A reviewer discloses a family connection",
+      "A child leaves a hurtful comment unsent",
+      "He accepted when the host invited her too"
     ],
-    "answer": "A description of what happened",
-    "explanation": "Here “account” means “a description of what happened”. Usmani then points out that the account does not give the reason for the insistence.",
+    "answer": "He accepted when the host invited her too",
+    "explanation": "The Prophet ﷺ asked if Aishah was included. He accepted when the host invited her too.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_invitation",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "muslim:2037"
     ]
   },
   {
@@ -172,22 +173,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? He distinguishes what the report says from ____ offered by later readers.",
+    "question": "Avoid staying until a host faces hardship. Which situation shows what this means?",
     "options": [
-      "explanations",
-      "concerns",
-      "friends"
+      "A visitor notices the strain of a long stay",
+      "A visitor respects a family's need for quiet",
+      "A child owns up instead of blaming a sibling"
     ],
-    "answer": "explanations",
-    "explanation": "He distinguishes what the report says from explanations offered by later readers.",
+    "answer": "A visitor notices the strain of a long stay",
+    "explanation": "Avoid staying until a host faces hardship. A visitor notices the strain of a long stay.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_invitation",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "bukhari:6135"
     ]
   }
 ]

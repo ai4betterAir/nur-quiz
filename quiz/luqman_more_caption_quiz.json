@@ -18,21 +18,24 @@
     ]
   },
   {
-    "question": "Why did Amina replace the speech bubble above the first page?",
+    "question": "Gratitude was part of that wisdom. Which other detail belongs with this account of Luqman’s gift?",
     "options": [
-      "The account describes only the weather",
-      "The account describes wonder without giving Dāwūd’s exact thoughts",
-      "The book gives two different quotations of his thoughts",
-      "The report says Dāwūd had left before the reply"
+      "Allah granted him wisdom",
+      "Allah announced a clear victory",
+      "Allah sent wind and unseen forces"
     ],
-    "answer": "The account describes wonder without giving Dāwūd’s exact thoughts",
-    "explanation": "A description of reflection does not supply words that can be quoted as Dāwūd’s own.",
+    "answer": "Allah granted him wisdom",
+    "explanation": "Allah granted him wisdom. Gratitude was part of that wisdom.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_caption",
     "sourceIds": [
-      "book"
+      "book",
+      "wisdom"
+    ],
+    "references": [
+      "31:12"
     ]
   },
   {
@@ -131,60 +134,63 @@
     ]
   },
   {
-    "question": "What does “reply” mean in this sentence? “She wanted the first bubble to show what Dāwūd thought after hearing Luqmān’s reply to a question.”",
+    "question": "Lower your voice. A disagreement can be expressed without shouting. Which topic best fits both details?",
     "options": [
-      "An answer to someone",
-      "Something asked to find out more",
-      "A commitment to do something"
+      "The voice in Luqman’s advice",
+      "The strength of the barrier",
+      "The heart of Musa’s mother"
     ],
-    "answer": "An answer to someone",
-    "explanation": "Here “reply” means “an answer to someone”. She wanted the first bubble to show what Dāwūd thought after hearing Luqmān’s reply to a question.",
+    "answer": "The voice in Luqman’s advice",
+    "explanation": "Lower your voice. A disagreement can be expressed without shouting.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_caption",
     "sourceIds": [
-      "book",
-      "wisdom",
-      "tafsir"
+      "book"
+    ],
+    "references": [
+      "31:19"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Caption Under the Picture”? “Amina drew an open book for the class display.”",
+    "question": "What do we learn about family duties in Surah Luqman?",
     "options": [
-      "It gives no words for his thoughts.",
-      "Entry 134 attributes to Qatādah a report about Luqmān being offered a choice between wisdom and prophethood.",
-      "A speech bubble floated above each page."
+      "Give thanks to Allah and your parents",
+      "Those present should inform those absent",
+      "Abdullah ibn Rawahah was to follow Jafar"
     ],
-    "answer": "A speech bubble floated above each page.",
-    "explanation": "Amina drew an open book for the class display. A speech bubble floated above each page.",
+    "answer": "Give thanks to Allah and your parents",
+    "explanation": "Give thanks to Allah and your parents. The passage recalls the hardships of motherhood.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_caption",
     "sourceIds": [
-      "book",
-      "wisdom",
-      "tafsir"
+      "book"
+    ],
+    "references": [
+      "31:14"
     ]
   },
   {
-    "question": "Who replaced the empty bubble with a short description of his reaction?",
+    "question": "Do not treat people with arrogance. Which other detail belongs with this account of turning away in contempt?",
     "options": [
-      "Nadia",
-      "Amina",
-      "Hana"
+      "A once powerful force is compared to scattered remains",
+      "A pupil faces a less popular classmate respectfully",
+      "A creature eating through his staff revealed his death"
     ],
-    "answer": "Amina",
-    "explanation": "Amina replaced the empty bubble with a short description of his reaction.",
+    "answer": "A pupil faces a less popular classmate respectfully",
+    "explanation": "Do not treat people with arrogance. A pupil faces a less popular classmate respectfully.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_caption",
     "sourceIds": [
-      "book",
-      "wisdom",
-      "tafsir"
+      "book"
+    ],
+    "references": [
+      "31:18"
     ]
   }
 ]

@@ -75,14 +75,14 @@
     ]
   },
   {
-    "question": "What does “already” mean in this sentence? “The pencil is already where it belongs.”",
+    "question": "The morning prayer recalls the resurrection. Which teaching is most closely connected to this example?",
     "options": [
-      "After a particular time",
-      "Before the time being discussed",
-      "Before a particular time"
+      "Praise Allah for restoring life",
+      "Establish prayer and give zakat",
+      "Offer prayer at its proper time"
     ],
-    "answer": "Before the time being discussed",
-    "explanation": "Here “already” means “before the time being discussed”. The pencil is already where it belongs.",
+    "answer": "Praise Allah for restoring life",
+    "explanation": "Praise Allah for restoring life. The morning prayer recalls the resurrection.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -90,6 +90,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6324"
     ]
   },
   {
@@ -111,39 +114,43 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Two Thoughts Before Sleep”?",
+    "question": "Which lesson is most relevant to preparing for sleep?",
     "options": [
-      "Sara says the words quietly beside her.",
-      "Both memories follow him under the blanket.",
-      "The missing piece is under a cushion."
+      "Mosques have a special place of honour",
+      "Avoid unnecessary speech during the sermon",
+      "Perform wudu and lie on the right side"
     ],
-    "answer": "Both memories follow him under the blanket.",
-    "explanation": "In “Two Thoughts Before Sleep” we read, “Both memories follow him under the blanket.”",
+    "answer": "Perform wudu and lie on the right side",
+    "explanation": "Perform wudu and lie on the right side. Bedtime includes a prayer of trust.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_night",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6311"
     ]
   },
   {
-    "question": "What word is missing from this line? He helped his ____ find her missing page.",
+    "question": "Which example helps explain the Prophet’s bedtime recitation?",
     "options": [
-      "sister",
-      "daughter",
-      "grandmother"
+      "He wiped his hands over his body after recitation",
+      "A learner practises holding the cup in the right hand",
+      "A new coat becomes an occasion for supplication"
     ],
-    "answer": "sister",
-    "explanation": "He helped his sister find her missing page.",
+    "answer": "He wiped his hands over his body after recitation",
+    "explanation": "He recited Al-Ikhlas, Al-Falaq and An-Nas. He wiped his hands over his body after recitation.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_night",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5017"
     ]
   },
   {
@@ -165,21 +172,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? At ____, Ilyas remembers two things.",
+    "question": "Which situation best illustrates this point? Recite Ayat al-Kursi at bedtime.",
     "options": [
-      "account",
-      "bedtime",
-      "supplication"
+      "Abu Hurayrah learnt about protection through the night",
+      "A child learns the prayer for entering the toilet",
+      "A fasting person responds to provocation with restraint"
     ],
-    "answer": "bedtime",
-    "explanation": "At bedtime, Ilyas remembers two things.",
+    "answer": "Abu Hurayrah learnt about protection through the night",
+    "explanation": "Recite Ayat al-Kursi at bedtime. Abu Hurayrah learnt about protection through the night.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_night",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2311"
     ]
   }
 ]

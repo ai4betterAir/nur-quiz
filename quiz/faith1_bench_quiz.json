@@ -1,38 +1,43 @@
 [
   {
-    "question": "Where was Maryam’s friend sitting?",
+    "question": "Which detail is most closely connected with two groups meeting?",
     "options": [
-      "Under the bench",
-      "Behind the cousins",
-      "At the near end",
-      "Across the road"
+      "Two walkers offer salam to a gathering of six",
+      "Two classmates help friends settle a quarrel",
+      "A man follows his friend to express affection"
     ],
-    "answer": "At the near end",
-    "explanation": "Maryam first noticed the friend closest to her.",
+    "answer": "Two walkers offer salam to a gathering of six",
+    "explanation": "The smaller group should greet the larger one. Two walkers offer salam to a gathering of six.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_bench",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6231"
     ]
   },
   {
-    "question": "Who formed the smaller group?",
+    "question": "Ask Allah to have mercy on the sneezer. A companion responds with yarhamuk Allah. Which subject do these details help explain?",
     "options": [
-      "The whole class",
-      "The two cousins",
-      "All six seated children",
-      "The three teachers"
+      "Ibrahim’s prayer for forgiveness",
+      "Hearing praise after a sneeze",
+      "The walk of Allah’s servants"
     ],
-    "answer": "The two cousins",
-    "explanation": "There were two cousins and six children on the bench.",
+    "answer": "Hearing praise after a sneeze",
+    "explanation": "Ask Allah to have mercy on the sneezer. A companion responds with yarhamuk Allah.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_bench",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:6224"
     ]
   },
   {
@@ -55,21 +60,24 @@
     ]
   },
   {
-    "question": "How does Maryam apply the book’s advice about greeting a gathering?",
+    "question": "A child adds a prayer for mercy when returning salam. Which teaching is most closely connected to this example?",
     "options": [
-      "She waits for her friend to leave",
-      "She includes the child at the far end too",
-      "She asks everyone to move seats",
-      "She whispers only to her friend"
+      "Return it equally or with something better",
+      "An Ansari family gave the guest their meal",
+      "Discuss differences in the best manner"
     ],
-    "answer": "She includes the child at the far end too",
-    "explanation": "The class lesson encourages a greeting for everyone present.",
+    "answer": "Return it equally or with something better",
+    "explanation": "Return it equally or with something better. A child adds a prayer for mercy when returning salam.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_bench",
     "sourceIds": [
+      "text-2",
       "book"
+    ],
+    "references": [
+      "4:86"
     ]
   },
   {
@@ -127,39 +135,43 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Bench at the Far End”?",
+    "question": "What should a Muslim remember about Adam’s first greeting?",
     "options": [
-      "Even when important leaders visited, he called the child to sit close to him.",
-      "The teacher invites everyone to think of words that could help the friend.",
-      "Two young cousins walk towards six older children seated on a long bench."
+      "The angels added a prayer for Allah’s mercy",
+      "The righteous restrain their anger",
+      "The Prophet ﷺ served his family"
     ],
-    "answer": "Two young cousins walk towards six older children seated on a long bench.",
-    "explanation": "In “The Bench at the Far End” we read, “Two young cousins walk towards six older children seated on a long bench.”",
+    "answer": "The angels added a prayer for Allah’s mercy",
+    "explanation": "The angels added a prayer for Allah’s mercy. Adam listened to learn how his descendants should greet.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_bench",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6227"
     ]
   },
   {
-    "question": "Which word did the author use here? The cousins remember the ____ about a smaller group greeting a larger one, a passer-by greeting people seated, and the young greeting the older.",
+    "question": "Which situation best illustrates this point? Give a blessed greeting of peace on entering.",
     "options": [
-      "kindness",
-      "guidance",
-      "forgiveness"
+      "A believer acts while there is still time",
+      "A respected person has no need to strut",
+      "A child greets the family upon arrival"
     ],
-    "answer": "guidance",
-    "explanation": "The cousins remember the guidance about a smaller group greeting a larger one, a passer-by greeting people seated, and the young greeting the older.",
+    "answer": "A child greets the family upon arrival",
+    "explanation": "Give a blessed greeting of peace on entering. A child greets the family upon arrival.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_bench",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "24:61"
     ]
   },
   {

@@ -56,50 +56,74 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Shared” in “A Seat on the Mat”?",
+    "question": "Believers turn away from useless speech. Which topic does this teaching address?",
     "options": [
-      "Coin",
-      "Book",
-      "Jacket"
+      "Gifts to children",
+      "Idle talk",
+      "Suspicion"
     ],
-    "answer": "Book",
-    "explanation": "Sami apologised, put his jacket beside him and opened the book between them.",
+    "answer": "Idle talk",
+    "explanation": "Believers turn away from useless speech. A pupil leaves a pointless argument.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_004",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "23:3"
     ]
   },
   {
-    "question": "In “A Seat on the Mat”, which clue goes with “Coin”?",
+    "question": "A tense conversation is calmed by a respectful answer. Which teaching helps explain this?",
     "options": [
-      "Declined",
-      "Pulled away",
-      "Shared"
+      "Use the best words to avoid discord",
+      "Use witnesses when handing over an orphan’s wealth",
+      "Leave when asked to return another time"
     ],
-    "answer": "Declined",
-    "explanation": "Sami offered the boy a coin, but the boy shook his head. He had come to hear the story and wanted to share the book.",
+    "answer": "Use the best words to avoid discord",
+    "explanation": "Use the best words to avoid discord. A tense conversation is calmed by a respectful answer.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_004",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "17:53"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Seat on the Mat”? “The room suddenly felt very quiet.”",
+    "question": "Use kind words with others. A receptionist welcomes a confused visitor patiently. Which subject do these details help explain?",
     "options": [
-      "When a boy in patched trousers sat down, Sami pulled his clean jacket away.",
-      "Sami offered him a coin.",
-      "He had come to hear the story."
+      "After consultation",
+      "Reaching puberty",
+      "Speaking to people"
     ],
-    "answer": "Sami offered him a coin.",
-    "explanation": "The room suddenly felt very quiet. Sami offered him a coin.",
+    "answer": "Speaking to people",
+    "explanation": "Use kind words with others. A receptionist welcomes a confused visitor patiently.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_004",
+    "sourceIds": [
+      "book"
+    ],
+    "references": [
+      "2:83"
+    ]
+  },
+  {
+    "question": "Which situation best illustrates offensive nicknames?",
+    "options": [
+      "A passer-by looks away from an open bedroom",
+      "A believer makes time for relatives",
+      "A teammate uses a friend's preferred name"
+    ],
+    "answer": "A teammate uses a friend's preferred name",
+    "explanation": "Avoid names that insult people. A teammate uses a friend's preferred name.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -107,17 +131,40 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "49:11"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Seat on the Mat”?",
+    "question": "Which lesson is most relevant to the difference between backbiting and slander?",
     "options": [
-      "Sami apologised, put his jacket beside him and opened the book between them.",
-      "Think of one place where you can put clothes that are ready to wear.",
-      "After dinner he pulled up a second chair and opened the book between them."
+      "A true hurtful remark can still be backbiting",
+      "A continuing benefit can outlive the donor",
+      "A neighbour should be safe from your harm"
     ],
-    "answer": "Sami apologised, put his jacket beside him and opened the book between them.",
-    "explanation": "In “A Seat on the Mat” we read, “Sami apologised, put his jacket beside him and opened the book between them.”",
+    "answer": "A true hurtful remark can still be backbiting",
+    "explanation": "A true hurtful remark can still be backbiting. A speaker learns that accuracy alone does not excuse gossip.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_004",
+    "sourceIds": [
+      "book"
+    ],
+    "references": [
+      "muslim:2589"
+    ]
+  },
+  {
+    "question": "Those being mocked may be better than the mockers. Which detail helps illustrate ridicule?",
+    "options": [
+      "A pupil stops a joke about another child's accent",
+      "A host shares food the household also needs",
+      "A mediator avoids favouring the stronger side"
+    ],
+    "answer": "A pupil stops a joke about another child's accent",
+    "explanation": "Those being mocked may be better than the mockers. A pupil stops a joke about another child's accent.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -125,42 +172,9 @@
     "sourceIds": [
       "text-1",
       "book"
-    ]
-  },
-  {
-    "question": "Which word completes this line as written? When a boy in patched ____ sat down, Sami pulled his clean jacket away.",
-    "options": [
-      "repairs",
-      "trousers",
-      "rolls"
     ],
-    "answer": "trousers",
-    "explanation": "When a boy in patched trousers sat down, Sami pulled his clean jacket away.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "excellent_004",
-    "sourceIds": [
-      "text-1",
-      "book"
-    ]
-  },
-  {
-    "question": "Which word completes this line as written? He had come to ____ the story.",
-    "options": [
-      "hear",
-      "mention",
-      "hang"
-    ],
-    "answer": "hear",
-    "explanation": "He had come to hear the story.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "excellent_004",
-    "sourceIds": [
-      "text-1",
-      "book"
+    "references": [
+      "49:11"
     ]
   },
   {

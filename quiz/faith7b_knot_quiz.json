@@ -94,32 +94,34 @@
     ]
   },
   {
-    "question": "What does “twice” mean in this sentence? “Dan ties the knot twice.”",
+    "question": "Which situation best illustrates recognising arrogance?",
     "options": [
-      "Two times",
-      "Without anyone else",
-      "With one another"
+      "A household shares bread with a cousin who has lost his father",
+      "An expert refuses a correct answer because a beginner gave it",
+      "A parent meets the family's needs while planning donations"
     ],
-    "answer": "Two times",
-    "explanation": "Here “twice” means “two times”. Dan ties the knot twice.",
+    "answer": "An expert refuses a correct answer because a beginner gave it",
+    "explanation": "Pride involves rejecting truth and looking down on people. An expert refuses a correct answer because a beginner gave it.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_knot",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:91a"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Knot Beneath the Sail”? “Dan retrieves the model at the edge of the pond.”",
+    "question": "Which situation best illustrates this point? Do not turn away in contempt.",
     "options": [
-      "Yara shows him how to use the diagram to adjust the sail.",
-      "At the first trial the line slips and the sail hangs loose.",
-      "This time Yara asks him to slow down so she can copy the knot."
+      "A person refuses to endorse false qualifications",
+      "A student listens respectfully to a younger pupil",
+      "A son answers a repeated question without a sigh"
     ],
-    "answer": "At the first trial the line slips and the sail hangs loose.",
-    "explanation": "At the first trial the line slips and the sail hangs loose. Dan retrieves the model at the edge of the pond.",
+    "answer": "A student listens respectfully to a younger pupil",
+    "explanation": "Do not turn away in contempt. A student listens respectfully to a younger pupil.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -127,60 +129,69 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "31:18"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Knot Beneath the Sail”?",
+    "question": "Ancestry cannot establish spiritual superiority. Which teaching is most closely connected to this example?",
     "options": [
-      "Nobody noticed that she could not hold a ruler and draw a line at the same time.",
-      "Yasmin opens her copy at the right place and invites the pupil to read alongside her.",
-      "When Dan offers to show her a knot, she tells him she has already read the whole manual."
+      "Concealed help for the poor has special merit",
+      "Avoid unfounded assumptions about people",
+      "Mindfulness of Allah determines nobility"
     ],
-    "answer": "When Dan offers to show her a knot, she tells him she has already read the whole manual.",
-    "explanation": "In “The Knot Beneath the Sail” we read, “When Dan offers to show her a knot, she tells him she has already read the whole manual.”",
+    "answer": "Mindfulness of Allah determines nobility",
+    "explanation": "Mindfulness of Allah determines nobility. Ancestry cannot establish spiritual superiority.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_knot",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "49:13"
     ]
   },
   {
-    "question": "Which word completes this line as written? On the next run, both stay at the ____ to watch the line hold.",
+    "question": "Languages and colours are signs of Allah. An unfamiliar accent deserves respect. Which topic best fits both details?",
     "options": [
-      "information",
-      "team",
-      "bank"
+      "Jibril’s repeated advice",
+      "The source of blessings",
+      "Differences between peoples"
     ],
-    "answer": "bank",
-    "explanation": "On the next run, both stay at the bank to watch the line hold.",
+    "answer": "Differences between peoples",
+    "explanation": "Languages and colours are signs of Allah. An unfamiliar accent deserves respect.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_knot",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "30:22"
     ]
   },
   {
-    "question": "Which word completes this line as written? Yara can name every part of the model ____.",
+    "question": "Which statement best explains the walk of Allah’s servants?",
     "options": [
-      "issue",
-      "yacht",
-      "textbook"
+      "Faith rules out deliberate betrayal",
+      "They move about the earth humbly",
+      "Do not drive a petitioner away harshly"
     ],
-    "answer": "yacht",
-    "explanation": "Yara can name every part of the model yacht.",
+    "answer": "They move about the earth humbly",
+    "explanation": "They move about the earth humbly. A respected person has no need to strut.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_knot",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "25:63"
     ]
   }
 ]

@@ -94,21 +94,23 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “The teacher asks what caused the delay.”",
+    "question": "Shifting a fault onto an innocent person adds slander. Which situation shows what this means?",
     "options": [
-      "Someone living nearby",
-      "Someone who helps others learn",
-      "A person studying with a teacher"
+      "A newcomer is welcomed with a greeting of peace",
+      "A parent considers the welfare of everyone at home",
+      "A child owns up instead of blaming a sibling"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. The teacher asks what caused the delay.",
+    "answer": "A child owns up instead of blaming a sibling",
+    "explanation": "Shifting a fault onto an innocent person adds slander. A child owns up instead of blaming a sibling.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_clock",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "4:112"
     ]
   },
   {
@@ -130,57 +132,63 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Clock in the Photograph”?",
+    "question": "Truthfulness leads to righteousness. Habitual honesty leads towards Paradise. Which subject do these details help explain?",
     "options": [
-      "The class reads Qur’an 2:31–33.",
-      "Another group comes the next day.",
-      "The books finally go up at 4:20."
+      "The person who sneezes",
+      "The blessing of kinship",
+      "The path of truthfulness"
     ],
-    "answer": "The books finally go up at 4:20.",
-    "explanation": "In “The Clock in the Photograph” we read, “The books finally go up at 4:20.”",
+    "answer": "The path of truthfulness",
+    "explanation": "Truthfulness leads to righteousness. Habitual honesty leads towards Paradise.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_clock",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6094"
     ]
   },
   {
-    "question": "Which word did the author use here? He puts the earlier ____ underneath the words “Our display at 3:55.”",
+    "question": "Which statement best explains uncertainty about an action?",
     "options": [
-      "list",
-      "picture",
-      "recording"
+      "Leave what causes doubt for what reassures you",
+      "Seek Allah’s pleasure without demanding thanks",
+      "Make things easy and avoid driving people away"
     ],
-    "answer": "picture",
-    "explanation": "He puts the earlier picture underneath the words “Our display at 3:55.”",
+    "answer": "Leave what causes doubt for what reassures you",
+    "explanation": "Leave what causes doubt for what reassures you. A pupil chooses a clearly honest option over a doubtful shortcut.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_clock",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "tirmidhi:2518"
     ]
   },
   {
-    "question": "What word is missing from this line? His ____ looks at him.",
+    "question": "Careful words are part of putting conduct right. Which teaching helps explain this?",
     "options": [
-      "scholar",
-      "partner",
-      "leader"
+      "Upright speech is linked with improved deeds and forgiveness",
+      "Allah promises increase to those who are grateful",
+      "The Prophet ﷺ named the mother three times before the father"
     ],
-    "answer": "partner",
-    "explanation": "His partner looks at him.",
+    "answer": "Upright speech is linked with improved deeds and forgiveness",
+    "explanation": "Upright speech is linked with improved deeds and forgiveness. Careful words are part of putting conduct right.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_clock",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "33:70-71"
     ]
   }
 ]

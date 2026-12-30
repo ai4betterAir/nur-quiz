@@ -1,20 +1,23 @@
 [
   {
-    "question": "What showed that the brush had missed a spot?",
+    "question": "The elbows are included in the washing. The verse also commands washing the face. Which subject do these details help explain?",
     "options": [
-      "A dry patch in a fold",
-      "A hole in the desk",
-      "A broken pencil",
-      "A new leaf"
+      "Feelings in supplication",
+      "Washing the arms in wudu",
+      "The ascension and prayer"
     ],
-    "answer": "A dry patch in a fold",
-    "explanation": "Part of the folded paper stayed dry.",
+    "answer": "Washing the arms in wudu",
+    "explanation": "The elbows are included in the washing. The verse also commands washing the face.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_drop",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "5:6"
     ]
   },
   {
@@ -94,41 +97,45 @@
     ]
   },
   {
-    "question": "What does “lesson” mean in this sentence? “For a lesson on ghusl, Ms Noor holds up a sheet of blue paper cut into a large leaf.”",
+    "question": "Wiping and washing are distinguished in the verse. What does this show about the head in wudu?",
     "options": [
-      "Travel from one place to another",
-      "Something taught or learnt",
-      "An occasion when people come together"
+      "Prayer has prescribed times",
+      "The head is wiped",
+      "Nuh mentioned Allah’s name"
     ],
-    "answer": "Something taught or learnt",
-    "explanation": "Here “lesson” means “something taught or learnt”. For a lesson on ghusl, Ms Noor holds up a sheet of blue paper cut into a large leaf.",
+    "answer": "The head is wiped",
+    "explanation": "The head is wiped. Wiping and washing are distinguished in the verse.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_drop",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "5:6"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Patch That Stayed Dry”? “Nobody is asked to show or describe a private routine.”",
+    "question": "Which statement best explains purification without available water?",
     "options": [
-      "A pale patch stays dry in one fold.",
-      "The children talk about the paper.",
-      "For a lesson on ghusl, Ms Noor holds up a sheet of blue paper cut into a large leaf."
+      "Tayammum uses clean earth in the stated circumstances",
+      "The duty depends on ability to make the journey",
+      "Faith and worship belong with maintaining Allah’s houses"
     ],
-    "answer": "The children talk about the paper.",
-    "explanation": "The children talk about the paper. Nobody is asked to show or describe a private routine.",
+    "answer": "Tayammum uses clean earth in the stated circumstances",
+    "explanation": "Tayammum uses clean earth in the stated circumstances. The face and hands are wiped.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_drop",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "5:6"
     ]
   },
   {
@@ -151,41 +158,45 @@
     ]
   },
   {
-    "question": "Which word did the author use here? The wet leaf helps the class think about water reaching the whole ____.",
+    "question": "Which situation best illustrates the bath for major ritual impurity?",
     "options": [
-      "surface",
-      "tap",
-      "basin"
+      "The journey began with a request for guidance",
+      "He also performed ablution during the bath",
+      "The prayer also seeks protection from the Fire"
     ],
-    "answer": "surface",
-    "explanation": "The wet leaf helps the class think about water reaching the whole surface.",
+    "answer": "He also performed ablution during the bath",
+    "explanation": "The Prophet ﷺ began by washing his hands. He also performed ablution during the bath.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_drop",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:248"
     ]
   },
   {
-    "question": "Which word completes this line as written? She ____ it with water.",
+    "question": "Allah intends purification without undue hardship. Which example best illustrates this teaching?",
     "options": [
-      "finds",
-      "reaches",
-      "brushes"
+      "The verse ends with a reminder of gratitude",
+      "The morning prayer recalls the resurrection",
+      "The prayer includes protection from envy"
     ],
-    "answer": "brushes",
-    "explanation": "She brushes it with water.",
+    "answer": "The verse ends with a reminder of gratitude",
+    "explanation": "Allah intends purification without undue hardship. The verse ends with a reminder of gratitude.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_drop",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "5:6"
     ]
   }
 ]

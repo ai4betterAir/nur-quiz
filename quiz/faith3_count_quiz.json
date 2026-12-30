@@ -1,38 +1,43 @@
 [
   {
-    "question": "Which label belongs beside five dates?",
+    "question": "Which lesson is most relevant to conduct during Hajj?",
     "options": [
-      "تسعة",
-      "واحد",
-      "أربعة",
-      "خمسة"
+      "Avoid abusive talk and fighting",
+      "Seek Allah’s protection from evil",
+      "Avoid wrongdoing and quarrelling"
     ],
-    "answer": "خمسة",
-    "explanation": "Khamsah (خمسة) means five.",
+    "answer": "Avoid wrongdoing and quarrelling",
+    "explanation": "Avoid wrongdoing and quarrelling. A pilgrim patiently resolves a queue dispute.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_count",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "2:197"
     ]
   },
   {
-    "question": "Huda turns over the card marked ثمانية. Which English word belongs on the back?",
+    "question": "Which detail is most closely connected with completing the pilgrimage?",
     "options": [
-      "Nine",
-      "Seven",
-      "Six",
-      "Eight"
+      "Sincerity matters throughout both rites",
+      "News of the change reached them at dawn",
+      "Wiping and washing are distinguished in the verse"
     ],
-    "answer": "Eight",
-    "explanation": "Thamāniyah (ثمانية) means eight.",
+    "answer": "Sincerity matters throughout both rites",
+    "explanation": "Complete Hajj and Umrah for Allah. Sincerity matters throughout both rites.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_count",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "2:196"
     ]
   },
   {
@@ -128,57 +133,63 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Ten Dates for One Tray”?",
+    "question": "A believer considers whether the pilgrimage is within reach. Which teaching is most closely connected to this example?",
     "options": [
-      "Huda mixes the cards and tries again without looking at the English side.",
-      "The verse itself does not give the number of idols or the date of entry.",
-      "Next door, a metal tray lay on the floor and every window was whole."
+      "The recitation at dawn is witnessed",
+      "The Prophet ﷺ began by washing his hands",
+      "The duty depends on ability to make the journey"
     ],
-    "answer": "Huda mixes the cards and tries again without looking at the English side.",
-    "explanation": "In “Ten Dates for One Tray” we read, “Huda mixes the cards and tries again without looking at the English side.”",
+    "answer": "The duty depends on ability to make the journey",
+    "explanation": "The duty depends on ability to make the journey. A believer considers whether the pilgrimage is within reach.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_count",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "3:97"
     ]
   },
   {
-    "question": "Which word did the author use here? Next come sittah (ستة), six, sabʿah (سبعة), seven, ____ (ثمانية), eight, tisʿah (تسعة), nine, and ʿasharah (عشرة), ten.",
+    "question": "People come by different means from distant places. The verse describes travellers on foot and on mounts. Which subject do these details help explain?",
     "options": [
-      "thamāniyah",
-      "ithnān",
-      "wāḥid"
+      "The call to pilgrimage",
+      "The rights of a public path",
+      "The schedule of prayer"
     ],
-    "answer": "thamāniyah",
-    "explanation": "Next come sittah (ستة), six, sabʿah (سبعة), seven, thamāniyah (ثمانية), eight, tisʿah (تسعة), nine, and ʿasharah (عشرة), ten.",
+    "answer": "The call to pilgrimage",
+    "explanation": "People come by different means from distant places. The verse describes travellers on foot and on mounts.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_count",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "22:27"
     ]
   },
   {
-    "question": "Which word did the author use here? Her first row reads wāḥid (واحد), one, ____ (اثنان), two, thalāthah (ثلاثة), three, arbaʿah (أربعة), four, and khamsah (خمسة), five.",
+    "question": "Remember Allah during the appointed days. Which situation shows what this means?",
     "options": [
-      "ithnān",
-      "thalāthah",
-      "thamāniyah"
+      "The surah links this night with the sending down of the Qur’an",
+      "The verse allows departure after two days or a longer stay",
+      "The corrected sequence includes a distinct standing position"
     ],
-    "answer": "ithnān",
-    "explanation": "Her first row reads wāḥid (واحد), one, ithnān (اثنان), two, thalāthah (ثلاثة), three, arbaʿah (أربعة), four, and khamsah (خمسة), five.",
+    "answer": "The verse allows departure after two days or a longer stay",
+    "explanation": "Remember Allah during the appointed days. The verse allows departure after two days or a longer stay.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_count",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:203"
     ]
   }
 ]

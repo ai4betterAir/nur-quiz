@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “visitor” mean in this sentence? “He leaves a visitor’s claim about the greatest commander of all time out of the caption.”",
+    "question": "Which detail belongs to the account of the grief at Mutah?",
     "options": [
-      "A person studying with a teacher",
-      "Someone who helps others learn",
-      "Someone who has come to see a person or place"
+      "He announced the commanders’ deaths before news arrived",
+      "Grief did not end the search for the missing brothers",
+      "Allah made a gourd plant grow over him"
     ],
-    "answer": "Someone who has come to see a person or place",
-    "explanation": "Here “visitor” means “someone who has come to see a person or place”. He leaves a visitor’s claim about the greatest commander of all time out of the caption.",
+    "answer": "He announced the commanders’ deaths before news arrived",
+    "explanation": "The Prophet’s eyes filled with tears. He announced the commanders’ deaths before news arrived.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,6 +109,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4262"
     ]
   },
   {
@@ -130,32 +133,34 @@
     ]
   },
   {
-    "question": "Who gives the four names space in order?",
+    "question": "Jafar was designated to succeed him. What else does the source tell us about the order of command at Mutah?",
     "options": [
-      "Hasan",
-      "Bilal",
-      "Lina"
+      "Zayd was the first commander",
+      "Walk at a measured pace",
+      "Iblis belonged to the jinn"
     ],
-    "answer": "Bilal",
-    "explanation": "Bilal gives the four names space in order.",
+    "answer": "Zayd was the first commander",
+    "explanation": "Zayd was the first commander. Jafar was designated to succeed him.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_banner",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4261"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Four Names Beside One Banner”?",
+    "question": "The commanders took the flag in succession. Which point about the banner at Mutah completes the picture?",
     "options": [
-      "Anas remembered both the force of the tug and the gentleness of the reply.",
-      "Put the cards in order and the class can see three different kinds of help.",
-      "A museum caption gives Khālid the whole line beneath a picture of a banner."
+      "Luqman connected regular worship with upright conduct",
+      "Zayd, Jafar and Abdullah ibn Rawahah were all killed",
+      "The angels acknowledged the limits of their knowledge"
     ],
-    "answer": "A museum caption gives Khālid the whole line beneath a picture of a banner.",
-    "explanation": "In “Four Names Beside One Banner” we read, “A museum caption gives Khālid the whole line beneath a picture of a banner.”",
+    "answer": "Zayd, Jafar and Abdullah ibn Rawahah were all killed",
+    "explanation": "The commanders took the flag in succession. Zayd, Jafar and Abdullah ibn Rawahah were all killed.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -163,17 +168,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4262"
     ]
   },
   {
-    "question": "Which word did the author use here? That ____ is a separate opinion.",
+    "question": "Which detail is reported about the leader who took the banner after the three fell?",
     "options": [
-      "account",
-      "comparison",
-      "invitation"
+      "The Ark rested on Judi",
+      "Khalid took command",
+      "People would receive rain again"
     ],
-    "answer": "comparison",
-    "explanation": "That comparison is a separate opinion.",
+    "answer": "Khalid took command",
+    "explanation": "Khalid took command. The Prophet ﷺ described him as a sword among Allah’s swords.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -181,6 +189,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4262"
     ]
   }
 ]

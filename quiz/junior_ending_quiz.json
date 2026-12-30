@@ -94,50 +94,54 @@
     ]
   },
   {
-    "question": "What does “method” mean in this sentence? “At the end of the method they are learning, the worshipper turns to the right and then to the left with greetings of peace.”",
+    "question": "Which example would you use to explain following the imam?",
     "options": [
-      "A decision between possibilities",
-      "A way of doing something",
-      "Why something happens"
+      "The worshipper ends a sequence of pairs with Witr",
+      "The congregation follows rather than racing ahead",
+      "The changing crescent helps organise worship"
     ],
-    "answer": "A way of doing something",
-    "explanation": "Here “method” means “a way of doing something”. At the end of the method they are learning, the worshipper turns to the right and then to the left with greetings of peace.",
+    "answer": "The congregation follows rather than racing ahead",
+    "explanation": "Bow when the imam bows. The congregation follows rather than racing ahead.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_ending",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:722"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Where the Ribbon Ends”? “In their lesson, the second unit still has the return to standing and two prostrations with a sitting in between.”",
+    "question": "Which topic does this guidance most directly address? The Prophet ﷺ taught words of greeting and testimony.",
     "options": [
-      "Amina lays two lengths of ribbon on the table to show the two obligatory units of Fajr.",
-      "Then comes the final sitting.",
-      "He stops at the bow."
+      "The seated testimony",
+      "The early dawn call",
+      "The number of months"
     ],
-    "answer": "Then comes the final sitting.",
-    "explanation": "In their lesson, the second unit still has the return to standing and two prostrations with a sitting in between. Then comes the final sitting.",
+    "answer": "The seated testimony",
+    "explanation": "The Prophet ﷺ taught words of greeting and testimony. The prayer includes peace for Allah’s righteous servants.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_ending",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:831"
     ]
   },
   {
-    "question": "Who points to the ribbon still ahead?",
+    "question": "The Prophet ﷺ turned towards both sides. Which example best illustrates this teaching?",
     "options": [
-      "Zain",
-      "Amina",
-      "Idris"
+      "A child chooses a longer route around a worshipper",
+      "A person avoids displaying a long garment to boast",
+      "A companion saw the side of his face as he turned"
     ],
-    "answer": "Amina",
-    "explanation": "Amina points to the ribbon still ahead.",
+    "answer": "A companion saw the side of his face as he turned",
+    "explanation": "The Prophet ﷺ turned towards both sides. A companion saw the side of his face as he turned.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -145,42 +149,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:582"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Where the Ribbon Ends”?",
+    "question": "What should a Muslim remember about between two prostrations?",
     "options": [
-      "When he turns to his right, she copies him like a mirror.",
-      "Amina curls the ends of the ribbon in the two directions.",
-      "A visitor assumes the marks stand for four units of prayer."
+      "Complete Hajj and Umrah for Allah",
+      "Sit calmly before prostrating again",
+      "Hearts find rest in remembering Allah"
     ],
-    "answer": "Amina curls the ends of the ribbon in the two directions.",
-    "explanation": "In “Where the Ribbon Ends” we read, “Amina curls the ends of the ribbon in the two directions.”",
+    "answer": "Sit calmly before prostrating again",
+    "explanation": "Sit calmly before prostrating again. The sitting position should not be rushed.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_ending",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   },
   {
-    "question": "What word is missing from this line? Her little ____ follows the second ribbon with a finger.",
+    "question": "In this report they came before the final salam. What does this show about forgetting the first sitting?",
     "options": [
-      "grandson",
-      "brother",
-      "cousin"
+      "The Prophet ﷺ sought forgiveness three times",
+      "The Prophet ﷺ prayed towards Jerusalem in Madinah",
+      "The Prophet ﷺ performed two prostrations of forgetfulness"
     ],
-    "answer": "brother",
-    "explanation": "Her little brother follows the second ribbon with a finger.",
+    "answer": "The Prophet ﷺ performed two prostrations of forgetfulness",
+    "explanation": "The Prophet ﷺ performed two prostrations of forgetfulness. In this report they came before the final salam.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_ending",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1224"
     ]
   }
 ]

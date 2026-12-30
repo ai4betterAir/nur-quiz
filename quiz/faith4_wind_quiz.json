@@ -96,22 +96,23 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “Her teacher points higher up the page.”",
+    "question": "Yusuf instructed that it be placed on his father’s face. Which other detail belongs with this account of the shirt sent home?",
     "options": [
-      "Someone living nearby",
-      "Someone who helps others learn",
-      "A person studying with a teacher"
+      "Yaqub regained his sight",
+      "Isa asked Allah to make it a sign",
+      "A mosque was established there"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. Her teacher points higher up the page.",
+    "answer": "Yaqub regained his sight",
+    "explanation": "Yusuf instructed that it be placed on his father’s face. Yaqub regained his sight.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_wind",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "12:93-96"
     ]
   },
   {
@@ -172,22 +173,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Safiya can now retell the two moments in order, first the ____ and later the arrival.",
+    "question": "The bearer of good news later brought the shirt. Which point about Yaqub’s hope of reunion completes the picture?",
     "options": [
-      "scent",
-      "someone",
-      "vision"
+      "He recognised the messenger of revelation associated with Musa",
+      "He asked for practical help to build the barrier",
+      "He recognised Yusuf’s scent before the caravan arrived"
     ],
-    "answer": "scent",
-    "explanation": "Safiya can now retell the two moments in order, first the scent and later the arrival.",
+    "answer": "He recognised Yusuf’s scent before the caravan arrived",
+    "explanation": "Yaqub’s hope of reunion — He recognised Yusuf’s scent before the caravan arrived. The bearer of good news later brought the shirt.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_wind",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "12:94-96"
     ]
   }
 ]

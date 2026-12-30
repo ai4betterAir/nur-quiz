@@ -1,38 +1,43 @@
 [
   {
-    "question": "Where did Omar record the changes?",
+    "question": "Ask Allah to make the rain beneficial. Which situation shows what this means?",
     "options": [
-      "A recipe book",
-      "A shopping list",
-      "A school map",
-      "A weather journal"
+      "A learner corrects an earlier oversight",
+      "A cup of milk invites thought about its remarkable origin",
+      "A family welcomes a shower with supplication"
     ],
-    "answer": "A weather journal",
-    "explanation": "He made an entry for each change in the weather.",
+    "answer": "A family welcomes a shower with supplication",
+    "explanation": "Ask Allah to make the rain beneficial. A family welcomes a shower with supplication.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_rain",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1032"
     ]
   },
   {
-    "question": "What filled with water outside?",
+    "question": "Which topic does this guidance most directly address? Eclipses are signs of Allah.",
     "options": [
-      "A bird’s nest",
-      "A suitcase",
-      "A tank",
-      "A shoe box"
+      "Jibril’s role",
+      "An eclipse",
+      "Human dependence"
     ],
-    "answer": "A tank",
-    "explanation": "He watched the tank fill from indoors.",
+    "answer": "An eclipse",
+    "explanation": "An eclipse — Eclipses are signs of Allah. They do not occur because a person was born or died.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_rain",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:1043"
     ]
   },
   {
@@ -92,57 +97,63 @@
     ]
   },
   {
-    "question": "What does “different” mean in this sentence? “He has three different entries in his weather journal.”",
+    "question": "Allah sends water down from clouds. The possibility of salty water calls attention to gratitude. Which topic best fits both details?",
     "options": [
-      "Unlike something else",
-      "Already known or recognised",
-      "One specific thing among several"
+      "The source of drinking water",
+      "The upheaval of the Last Day",
+      "The rhythm of rest and work"
     ],
-    "answer": "Unlike something else",
-    "explanation": "Here “different” means “unlike something else”. He has three different entries in his weather journal.",
+    "answer": "The source of drinking water",
+    "explanation": "Allah sends water down from clouds. The possibility of salty water calls attention to gratitude.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_rain",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "56:68-70"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “What Makes Rain Beneficial?”? “For weeks the roof above Omar’s garden is silent.”",
+    "question": "He gave fruit to a young child. What else does the source tell us about the first fruits of the season?",
     "options": [
-      "Then he hears a soft patter.",
-      "In the dry weeks the family asks Allah for rain.",
-      "Omar sketches a full tank beside the word beneficial."
+      "The One who first created them can revive them",
+      "The Prophet ﷺ prayed for blessings in the produce",
+      "The alternation of night and day is a sign for people of understanding"
     ],
-    "answer": "Then he hears a soft patter.",
-    "explanation": "For weeks the roof above Omar’s garden is silent. Then he hears a soft patter.",
+    "answer": "The Prophet ﷺ prayed for blessings in the produce",
+    "explanation": "The first fruits of the season — The Prophet ﷺ prayed for blessings in the produce. He gave fruit to a young child.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_rain",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:1373a"
     ]
   },
   {
-    "question": "Who sketches a full tank beside the word beneficial?",
+    "question": "What is important to understand about heavy rain causing harm?",
     "options": [
-      "Omar",
-      "Zayd",
-      "Adam"
+      "Allah will bring people together on a Day without doubt",
+      "The Prophet ﷺ asked for rain around the community",
+      "Nobody knows with certainty what they will earn tomorrow"
     ],
-    "answer": "Omar",
-    "explanation": "Omar sketches a full tank beside the word beneficial.",
+    "answer": "The Prophet ﷺ asked for rain around the community",
+    "explanation": "The Prophet ﷺ asked for rain around the community. The prayer directed rain towards hills and valleys.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_rain",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1014"
     ]
   },
   {
@@ -164,21 +175,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? By evening the ____ rattle in a strong wind.",
+    "question": "Which detail is most closely connected with reviving dry land?",
     "options": [
-      "places",
-      "windows",
-      "times"
+      "Dead earth becoming green points towards resurrection",
+      "The observer looks again for flaws in the sky",
+      "A man was raised after a hundred years"
     ],
-    "answer": "windows",
-    "explanation": "By evening the windows rattle in a strong wind.",
+    "answer": "Dead earth becoming green points towards resurrection",
+    "explanation": "Rain illustrates Allah’s power to give life. Dead earth becoming green points towards resurrection.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_rain",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "30:50"
     ]
   }
 ]

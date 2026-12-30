@@ -145,14 +145,14 @@
     ]
   },
   {
-    "question": "What does “account” mean in this sentence? “In the traditional account told by Ibn Kathir, an army led by Abraha set out against the Kaaba in Makkah.”",
+    "question": "The attackers are remembered by an animal rather than a commander's name. Which point about the army in Al-Fil completes the picture?",
     "options": [
-      "A request to come or take part",
-      "An exchange of spoken ideas",
-      "A description of what happened"
+      "The cup was placed in a brother’s bag",
+      "The Qur’an identifies the force by its elephant",
+      "The commanders took the flag in succession"
     ],
-    "answer": "A description of what happened",
-    "explanation": "Here “account” means “a description of what happened”. In the traditional account told by Ibn Kathir, an army led by Abraha set out against the Kaaba in Makkah.",
+    "answer": "The Qur’an identifies the force by its elephant",
+    "explanation": "The Qur’an identifies the force by its elephant. The attackers are remembered by an animal rather than a commander's name.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -160,17 +160,20 @@
     "sourceIds": [
       "quran-105",
       "ibn-kathir-juz-amma"
+    ],
+    "references": [
+      "105:1"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The People of the Elephant”? “Think of a field after animals have fed there, with only scattered scraps left on the ground.”",
+    "question": "What do we learn about the means of stopping the army?",
     "options": [
-      "The attackers became like eaten straw.",
-      "The last verse leaves us with a picture.",
-      "Surah al-Fil, the 105th chapter of the Qur’an, asks us to consider what Allah did to the People of the Elephant."
+      "Birds in flocks struck them with stones",
+      "Call people with wisdom and good counsel",
+      "The angel instructed the Prophet ﷺ to read"
     ],
-    "answer": "The attackers became like eaten straw.",
-    "explanation": "The attackers became like eaten straw. Think of a field after animals have fed there, with only scattered scraps left on the ground.",
+    "answer": "Birds in flocks struck them with stones",
+    "explanation": "Birds in flocks struck them with stones. The account describes projectiles of baked clay.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -178,6 +181,9 @@
     "sourceIds": [
       "quran-105",
       "ibn-kathir-juz-amma"
+    ],
+    "references": [
+      "105:3-4"
     ]
   }
 ]

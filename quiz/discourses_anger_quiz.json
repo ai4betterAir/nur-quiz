@@ -115,22 +115,23 @@
     ]
   },
   {
-    "question": "What does “example” mean in this sentence? “The test in his example begins when somebody else speaks rudely.”",
+    "question": "Which topic is being discussed here? Avoid quarrelling and say that you are fasting. A fasting person ends an argument without trading abuse.",
     "options": [
-      "Information passed to someone",
-      "A look at how things are alike or different",
-      "A case that illustrates an idea"
+      "Insults during a fast",
+      "Visiting another home",
+      "A mother’s sacrifices"
     ],
-    "answer": "A case that illustrates an idea",
-    "explanation": "Here “example” means “a case that illustrates an idea”. The test in his example begins when somebody else speaks rudely.",
+    "answer": "Insults during a fast",
+    "explanation": "Avoid quarrelling and say that you are fasting. A fasting person ends an argument without trading abuse.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_anger",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1904"
     ]
   },
   {
@@ -172,22 +173,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? It gives the ____ somewhere to end without trading insults.",
+    "question": "Any response must remain proportionate. A single offence does not justify endless revenge. Which subject do these details help explain?",
     "options": [
-      "instruction",
-      "conversation",
-      "example"
+      "Limits on responding to harm",
+      "Leaving a shared undertaking",
+      "Expressing love to a friend"
     ],
-    "answer": "conversation",
-    "explanation": "It gives the conversation somewhere to end without trading insults.",
+    "answer": "Limits on responding to harm",
+    "explanation": "Any response must remain proportionate. A single offence does not justify endless revenge.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_anger",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "42:40"
     ]
   }
 ]

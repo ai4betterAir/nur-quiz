@@ -75,21 +75,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Bowl of Green Stew”? “He is about to tell everyone when his cousin reaches eagerly for the spoon.”",
+    "question": "What is important to understand about choosing food?",
     "options": [
-      "He does not enjoy their taste.",
-      "Karim writes down both ideas so Auntie can see what each person enjoys.",
-      "He ate what he liked and left what he did not like."
+      "Sunset marks the time to break the fast",
+      "Return greetings and lower the gaze",
+      "Seek what is lawful and wholesome"
     ],
-    "answer": "He does not enjoy their taste.",
-    "explanation": "He does not enjoy their taste. He is about to tell everyone when his cousin reaches eagerly for the spoon.",
+    "answer": "Seek what is lawful and wholesome",
+    "explanation": "Seek what is lawful and wholesome. A shopper considers permissibility as well as taste.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_stew",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:168"
     ]
   },
   {
@@ -111,32 +113,34 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Auntie hands Karim the little menu for ____.",
+    "question": "Notice how rain and soil bring forth crops. Which situation shows what this means?",
     "options": [
-      "tonight",
-      "yesterday",
-      "tomorrow"
+      "A fasting person responds to provocation with restraint",
+      "A worshipper approaching dawn finishes with Witr",
+      "A slice of bread prompts reflection on growing grain"
     ],
-    "answer": "tomorrow",
-    "explanation": "Auntie hands Karim the little menu for tomorrow.",
+    "answer": "A slice of bread prompts reflection on growing grain",
+    "explanation": "Notice how rain and soil bring forth crops. A slice of bread prompts reflection on growing grain.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_stew",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "80:24-32"
     ]
   },
   {
-    "question": "Which word completes this line as written? Karim writes down both ____ so Auntie can see what each person enjoys.",
+    "question": "A guest declines more without insulting the cook. Which teaching is most closely connected to this example?",
     "options": [
-      "ideas",
-      "questions",
-      "details"
+      "Those in doubt were challenged to produce a comparable surah",
+      "Do not abandon prayer because the answer seems delayed",
+      "Follow the Prophet’s example of leaving food without criticising it"
     ],
-    "answer": "ideas",
-    "explanation": "Karim writes down both ideas so Auntie can see what each person enjoys.",
+    "answer": "Follow the Prophet’s example of leaving food without criticising it",
+    "explanation": "Follow the Prophet’s example of leaving food without criticising it. A guest declines more without insulting the cook.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -144,6 +148,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5409"
     ]
   },
   {

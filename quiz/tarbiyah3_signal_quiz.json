@@ -118,22 +118,24 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Two Signals in the Hall”?",
+    "question": "The calls differ in the repetition of their phrases. Which detail helps illustrate adhan and iqamah?",
     "options": [
-      "Hiba draws two speech bubbles beside the verse.",
-      "When the adhān begins, both boys hear it.",
-      "A second call comes as the rows form."
+      "Someone alone in a room can turn directly to Allah",
+      "Bilal was instructed about the pattern of each call",
+      "A shopper considers permissibility as well as taste"
     ],
-    "answer": "A second call comes as the rows form.",
-    "explanation": "In “Two Signals in the Hall” we read, “A second call comes as the rows form.”",
+    "answer": "Bilal was instructed about the pattern of each call",
+    "explanation": "The calls differ in the repetition of their phrases. Bilal was instructed about the pattern of each call.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_signal",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:605"
     ]
   },
   {

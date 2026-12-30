@@ -18,21 +18,24 @@
     ]
   },
   {
-    "question": "Which pair shows both effort and expense in the book’s description of Hajj?",
+    "question": "The duty depends on ability to make the journey. Which situation shows what this means?",
     "options": [
-      "Reading two signs",
-      "Packing two pairs of socks",
-      "Waiting and standing",
-      "Walking and paying for travel"
+      "A believer considers whether the pilgrimage is within reach",
+      "A child learns that clothing serves both protection and beauty",
+      "A person cleans their hands before using a shared water container"
     ],
-    "answer": "Walking and paying for travel",
-    "explanation": "Walking takes physical effort. Paying for the journey uses resources.",
+    "answer": "A believer considers whether the pilgrimage is within reach",
+    "explanation": "The duty depends on ability to make the journey. A believer considers whether the pilgrimage is within reach.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_bag",
     "sourceIds": [
+      "text-2",
       "book"
+    ],
+    "references": [
+      "3:97"
     ]
   },
   {
@@ -93,22 +96,23 @@
     ]
   },
   {
-    "question": "What does “crowd” mean in this sentence? “When a crowd forms at the bus door, Auntie makes room and waits.”",
+    "question": "Which lesson is most relevant to Safa and Marwah?",
     "options": [
-      "A group of relatives",
-      "A gathering of many people",
-      "People who live in the same home"
+      "The recitation at dawn is witnessed",
+      "Allah fixed twelve months in the year",
+      "Both hills are among Allah’s symbols"
     ],
-    "answer": "A gathering of many people",
-    "explanation": "Here “crowd” means “a gathering of many people”. When a crowd forms at the bus door, Auntie makes room and waits.",
+    "answer": "Both hills are among Allah’s symbols",
+    "explanation": "Both hills are among Allah’s symbols. Pilgrims walk between them during Hajj or Umrah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_bag",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:158"
     ]
   },
   {
@@ -169,22 +173,24 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? She shows Sara her travel ____, walking shoes and water bottle.",
+    "question": "Packing supplies goes together with preparing the heart. What lesson does this illustrate?",
     "options": [
-      "ways",
-      "drinks",
-      "documents"
+      "The companions magnified Allah while ascending",
+      "The testimony of faith is a pillar",
+      "The best provision is God-consciousness"
     ],
-    "answer": "documents",
-    "explanation": "She shows Sara her travel documents, walking shoes and water bottle.",
+    "answer": "The best provision is God-consciousness",
+    "explanation": "The best provision is God-consciousness. Packing supplies goes together with preparing the heart.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_bag",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:197"
     ]
   }
 ]

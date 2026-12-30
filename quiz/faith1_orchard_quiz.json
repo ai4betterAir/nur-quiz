@@ -176,23 +176,24 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? He adds it to his ____ of the basket.",
+    "question": "Allah grows olives, dates and grapes with rain. One source of water nourishes different fruits. Which topic best fits both details?",
     "options": [
-      "date",
-      "brother",
-      "sketch"
+      "Crops mentioned in the Qur’an",
+      "Knowledge of hidden feelings",
+      "The measure of ultimate success"
     ],
-    "answer": "sketch",
-    "explanation": "He adds it to his sketch of the basket.",
+    "answer": "Crops mentioned in the Qur’an",
+    "explanation": "Allah grows olives, dates and grapes with rain. One source of water nourishes different fruits.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_orchard",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "16:11"
     ]
   }
 ]

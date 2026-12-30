@@ -75,21 +75,23 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “Their teacher reads from Sūrah At-Tawbah.”",
+    "question": "Wash the hands before dipping them into a vessel. A person cleans their hands before using a shared water container. Which teaching connects these two points?",
     "options": [
-      "Someone living nearby",
-      "A person studying with a teacher",
-      "Someone who helps others learn"
+      "Hand hygiene after waking",
+      "The distinction of Ramadan",
+      "Provisions for pilgrimage"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. Their teacher reads from Sūrah At-Tawbah.",
+    "answer": "Hand hygiene after waking",
+    "explanation": "Wash the hands before dipping them into a vessel. A person cleans their hands before using a shared water container.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_hands",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:278a"
     ]
   },
   {
@@ -111,32 +113,54 @@
     ]
   },
   {
-    "question": "Who looks at his long nails and laughs?",
+    "question": "Allah loves those who repent and those who purify themselves. Which detail helps illustrate inward and outward purification?",
     "options": [
-      "Samir",
-      "Bilal",
-      "Imran"
+      "A reader remembers the instruction before reciting",
+      "A believer considers whether the pilgrimage is within reach",
+      "A learner cares about a clean conscience as well as a clean body"
     ],
-    "answer": "Samir",
-    "explanation": "Samir looks at his long nails and laughs.",
+    "answer": "A learner cares about a clean conscience as well as a clean body",
+    "explanation": "Allah loves those who repent and those who purify themselves. A learner cares about a clean conscience as well as a clean body.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_hands",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:222"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “What the Comb Missed”?",
+    "question": "Which detail is most closely connected with the importance of using the siwak?",
     "options": [
-      "Samir washes his hands and takes the stained shirt to the laundry.",
-      "The class has to find the matching gift in Surah Ad-Duha.",
-      "Follow the different ways people help one another along the way."
+      "A worshipper prays quietly without seeking attention",
+      "A child learns self-restraint even in private",
+      "A recommended practice illustrates his care for the community"
     ],
-    "answer": "Samir washes his hands and takes the stained shirt to the laundry.",
-    "explanation": "In “What the Comb Missed” we read, “Samir washes his hands and takes the stained shirt to the laundry.”",
+    "answer": "A recommended practice illustrates his care for the community",
+    "explanation": "Concern about hardship kept the Prophet ﷺ from ordering it at every prayer. A recommended practice illustrates his care for the community.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_hands",
+    "sourceIds": [
+      "book"
+    ],
+    "references": [
+      "bukhari:887"
+    ]
+  },
+  {
+    "question": "Which statement best explains people praised for seeking purity?",
+    "options": [
+      "Listen attentively and remain quiet",
+      "Allah loves those who purify themselves",
+      "Allah mentions wool, fur and hair from livestock"
+    ],
+    "answer": "Allah loves those who purify themselves",
+    "explanation": "Allah loves those who purify themselves. A community values cleanliness in its place of prayer.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -144,42 +168,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "9:108"
     ]
   },
   {
-    "question": "What word is missing from this line? His sister holds up a nail ____.",
+    "question": "A pupil closes the tap between washes. Which teaching is most closely connected to this example?",
     "options": [
-      "prayer",
-      "clipper",
-      "distress"
+      "The poor and needy are among the named groups",
+      "The Prophet ﷺ used a small measure of water for wudu",
+      "The companions magnified Allah while ascending"
     ],
-    "answer": "clipper",
-    "explanation": "His sister holds up a nail clipper.",
+    "answer": "The Prophet ﷺ used a small measure of water for wudu",
+    "explanation": "The Prophet ﷺ used a small measure of water for wudu. A pupil closes the tap between washes.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_hands",
     "sourceIds": [
-      "text-1",
       "book"
-    ]
-  },
-  {
-    "question": "Which word completes this line as written? “My comb missed a few ____,” he jokes.",
-    "options": [
-      "palms",
-      "spots",
-      "children"
     ],
-    "answer": "spots",
-    "explanation": "“My comb missed a few spots,” he jokes.",
-    "learningGroup": "little",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "akhlaq_hands",
-    "sourceIds": [
-      "text-1",
-      "book"
+    "references": [
+      "bukhari:201"
     ]
   }
 ]

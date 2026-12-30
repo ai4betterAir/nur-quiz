@@ -99,22 +99,24 @@
     ]
   },
   {
-    "question": "What does “pilgrimage” mean in this sentence? “The duty of pilgrimage applies to people able to make the journey.”",
+    "question": "Which lesson is most relevant to the pilgrimage duty?",
     "options": [
-      "An act of turning to Allah in worship",
-      "A journey to a holy place for worship",
-      "Abstaining from food and drink for a set period"
+      "Wash the hands before dipping them into a vessel",
+      "Pray in pairs and conclude with an odd unit",
+      "Hajj is required of those able to undertake it"
     ],
-    "answer": "A journey to a holy place for worship",
-    "explanation": "Here “pilgrimage” means “a journey to a holy place for worship”. The duty of pilgrimage applies to people able to make the journey.",
+    "answer": "Hajj is required of those able to undertake it",
+    "explanation": "Hajj is required of those able to undertake it. Ability matters when assessing the journey.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_case",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "3:97"
     ]
   },
   {
@@ -137,22 +139,24 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Empty Suitcase”?",
+    "question": "Establishing salah is a pillar. Which example best illustrates this teaching?",
     "options": [
-      "Rafi folds his two-unit prayer chart to fit it into a pocket.",
-      "The Prophet ﷺ told him to begin with the testimony of faith.",
-      "Rafi’s class makes a poster about the five pillars of Islam."
+      "Worshippers align before following the imam",
+      "Prayer is named alongside obligatory charity",
+      "A hurried worshipper was taught to slow down"
     ],
-    "answer": "Rafi’s class makes a poster about the five pillars of Islam.",
-    "explanation": "In “The Empty Suitcase” we read, “Rafi’s class makes a poster about the five pillars of Islam.”",
+    "answer": "Prayer is named alongside obligatory charity",
+    "explanation": "Establishing salah is a pillar. Prayer is named alongside obligatory charity.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_case",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:8"
     ]
   },
   {

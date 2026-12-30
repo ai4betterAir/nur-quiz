@@ -1,20 +1,23 @@
 [
   {
-    "question": "What did Bilal put inside the smallest circle?",
+    "question": "Which situation best illustrates Ibrahim’s prayer for forgiveness?",
     "options": [
-      "My school",
-      "My team",
-      "Me",
-      "My street"
+      "The prayer looks ahead to the Day of Reckoning",
+      "The Prophet ﷺ illustrated support by interlocking his fingers",
+      "A newcomer is welcomed with a greeting of peace"
     ],
-    "answer": "Me",
-    "explanation": "The first circle represented the person praying.",
+    "answer": "The prayer looks ahead to the Day of Reckoning",
+    "explanation": "He included his parents and the believers. The prayer looks ahead to the Day of Reckoning.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_circles",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "14:41"
     ]
   },
   {
@@ -128,57 +131,63 @@
     ]
   },
   {
-    "question": "What word is missing from this line? His sister reads on and ____ to two more groups of people.",
+    "question": "The Prophet ﷺ named the mother three times before the father. A young adult makes time to sit with his mother. Which teaching connects these two points?",
     "options": [
-      "directions",
-      "points",
-      "details"
+      "The reward for a good deed",
+      "Accusing an innocent person",
+      "Priority in good companionship"
     ],
-    "answer": "points",
-    "explanation": "His sister reads on and points to two more groups of people.",
+    "answer": "Priority in good companionship",
+    "explanation": "The Prophet ﷺ named the mother three times before the father. A young adult makes time to sit with his mother.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_circles",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5971"
     ]
   },
   {
-    "question": "Which word did the author use here? His pencil pauses at the ____ of the page.",
+    "question": "What does Islam teach about the rank of kindness to parents?",
     "options": [
-      "corner",
-      "entrance",
-      "edge"
+      "Believers conduct their affairs through consultation",
+      "What lies ahead is better for the Prophet ﷺ than this life",
+      "It follows prayer at its proper time in a famous answer"
     ],
-    "answer": "edge",
-    "explanation": "His pencil pauses at the edge of the page.",
+    "answer": "It follows prayer at its proper time in a famous answer",
+    "explanation": "It follows prayer at its proper time in a famous answer. Ibn Masud learnt which deeds are most beloved to Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_circles",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:527"
     ]
   },
   {
-    "question": "Which word did the author use here? He leaves it open and draws an arrow beyond the ____.",
+    "question": "A daughter asks Allah to forgive her late father. What does this show about helping a parent after death?",
     "options": [
-      "textbook",
-      "drawing",
-      "paper"
+      "The Prophet ﷺ ordered water to be poured over the affected spot",
+      "A righteous child's prayer can continue to benefit the deceased",
+      "A good intercession brings a share in its good"
     ],
-    "answer": "paper",
-    "explanation": "He leaves it open and draws an arrow beyond the paper.",
+    "answer": "A righteous child's prayer can continue to benefit the deceased",
+    "explanation": "A righteous child's prayer can continue to benefit the deceased. A daughter asks Allah to forgive her late father.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_circles",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:1631"
     ]
   }
 ]

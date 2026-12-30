@@ -99,98 +99,105 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Two Circles on the Calendar”? “Ruqayyah’s aunt sends her a Hijri calendar with two gold circles.”",
+    "question": "Which situation best illustrates the purpose of lunar phases?",
     "options": [
-      "The other is on the tenth day of a different month.",
-      "The changing moon helps people mark time.",
-      "One is on the first day of a month."
+      "The changing crescent helps organise worship",
+      "The worshipper ends a sequence of pairs with Witr",
+      "The prayer also seeks protection from the Fire"
     ],
-    "answer": "One is on the first day of a month.",
-    "explanation": "Ruqayyah’s aunt sends her a Hijri calendar with two gold circles. One is on the first day of a month.",
+    "answer": "The changing crescent helps organise worship",
+    "explanation": "New moons mark times for people and Hajj. The changing crescent helps organise worship.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_moon",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "2:189"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Two Circles on the Calendar”?",
+    "question": "Ramadan is linked to revelation. The Qur’an is described as guidance and a criterion. Which topic best fits both details?",
     "options": [
-      "Aisha circles Sunday on her calendar.",
-      "The Hijri year has twelve months.",
-      "Another group comes the next day."
+      "The direction of prayer",
+      "The opening of Al-Kahf",
+      "The month of the Qur’an"
     ],
-    "answer": "The Hijri year has twelve months.",
-    "explanation": "In “Two Circles on the Calendar” we read, “The Hijri year has twelve months.”",
+    "answer": "The month of the Qur’an",
+    "explanation": "Ramadan is linked to revelation. The Qur’an is described as guidance and a criterion.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_moon",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:185"
     ]
   },
   {
-    "question": "Which word did the author use here? so her ____ can tell the month number from the day number.",
+    "question": "Rajab is the separate sacred month. Which teaching is most closely connected to this example?",
     "options": [
-      "grandson",
-      "uncle",
-      "brother"
+      "The poor and needy are among the named groups",
+      "Zayd ibn Thabit was entrusted with gathering the Qur’an",
+      "Dhul-Qadah, Dhul-Hijjah and Muharram come together"
     ],
-    "answer": "brother",
-    "explanation": "so her brother can tell the month number from the day number.",
+    "answer": "Dhul-Qadah, Dhul-Hijjah and Muharram come together",
+    "explanation": "Dhul-Qadah, Dhul-Hijjah and Muharram come together. Rajab is the separate sacred month.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_moon",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4662"
     ]
   },
   {
-    "question": "Which word completes this line as written? After Shawwāl comes Dhū al-Qaʿdah and then Dhū al-Ḥijjah, the ____ month.",
+    "question": "Allah fixed twelve months in the year. Which situation shows what this means?",
     "options": [
-      "public",
-      "twelfth",
-      "exact"
+      "A modest quantity was sufficient",
+      "A family uses wool for warmth",
+      "Four of them are sacred"
     ],
-    "answer": "twelfth",
-    "explanation": "After Shawwāl comes Dhū al-Qaʿdah and then Dhū al-Ḥijjah, the twelfth month.",
+    "answer": "Four of them are sacred",
+    "explanation": "Allah fixed twelve months in the year. Four of them are sacred.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_moon",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "9:36"
     ]
   },
   {
-    "question": "Which word did the author use here? Ruqayyah ____ the first circle green.",
+    "question": "Which statement best explains the length of a lunar month?",
     "options": [
-      "turns",
-      "compares",
-      "colours"
+      "A lunar month may have 29 or 30 days",
+      "Ask Allah to bless Muhammad and his family",
+      "Fast with faith and hope of reward"
     ],
-    "answer": "colours",
-    "explanation": "Ruqayyah colours the first circle green.",
+    "answer": "A lunar month may have 29 or 30 days",
+    "explanation": "A lunar month may have 29 or 30 days. Hijri months do not all have a fixed thirty days.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_moon",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1913"
     ]
   }
 ]

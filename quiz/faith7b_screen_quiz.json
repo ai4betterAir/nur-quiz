@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “finish” mean in this sentence? “Nobody needs to investigate a stranger to finish that job.”",
+    "question": "Which situation best illustrates this point? Avoid unfounded assumptions about people.",
     "options": [
-      "Carry on",
-      "Do or say something again",
-      "Bring something to an end"
+      "A pupil refuses to assume a missing coin was stolen",
+      "A guardian protects the child's share until maturity",
+      "A repentant visitor hears words of reassurance"
     ],
-    "answer": "Bring something to an end",
-    "explanation": "Here “finish” means “bring something to an end”. Nobody needs to investigate a stranger to finish that job.",
+    "answer": "A pupil refuses to assume a missing coin was stolen",
+    "explanation": "Avoid unfounded assumptions about people. A pupil refuses to assume a missing coin was stolen.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,6 +109,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "49:12"
     ]
   },
   {
@@ -130,32 +133,34 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Behind the Lunchroom Screen”?",
+    "question": "Which principle is illustrated here? A teenager asks to enter even outside the three special times.",
     "options": [
-      "The group came to the water and found Hājar, the mother of Ismāʿīl.",
-      "Lina suggests finishing the Eid cards they promised the younger class.",
-      "The daughter refused to follow one rule in public and another in private."
+      "Allah placed affection and mercy between spouses",
+      "Older children follow the adult rule for permission",
+      "Believers strengthen each other like parts of a building"
     ],
-    "answer": "Lina suggests finishing the Eid cards they promised the younger class.",
-    "explanation": "In “Behind the Lunchroom Screen” we read, “Lina suggests finishing the Eid cards they promised the younger class.”",
+    "answer": "Older children follow the adult rule for permission",
+    "explanation": "Older children follow the adult rule for permission. A teenager asks to enter even outside the three special times.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_screen",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "24:59"
     ]
   },
   {
-    "question": "What word is missing from this line? They know nothing about the student’s circumstances or private ____.",
+    "question": "Which situation best illustrates spying?",
     "options": [
-      "responsibilities",
-      "gifts",
-      "believers"
+      "A witness tells the truth about a cousin",
+      "A companion responds with yarhamuk Allah",
+      "A child leaves an unlocked diary closed"
     ],
-    "answer": "responsibilities",
-    "explanation": "They know nothing about the student’s circumstances or private responsibilities.",
+    "answer": "A child leaves an unlocked diary closed",
+    "explanation": "Do not search out private faults. A child leaves an unlocked diary closed.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -163,24 +168,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "49:12"
     ]
   },
   {
-    "question": "What word is missing from this line? The ____ stays on the table.",
+    "question": "Children should ask before entering at private times. An early riser knocks before entering a parent's room. Which topic best fits both details?",
     "options": [
-      "phone",
-      "breakfast",
-      "increase"
+      "Recognising charity",
+      "Privacy before Fajr",
+      "Two groups meeting"
     ],
-    "answer": "phone",
-    "explanation": "The phone stays on the table.",
+    "answer": "Privacy before Fajr",
+    "explanation": "Children should ask before entering at private times. An early riser knocks before entering a parent's room.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_screen",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "24:58"
     ]
   }
 ]

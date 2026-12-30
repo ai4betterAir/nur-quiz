@@ -91,57 +91,63 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “His teacher opens the chapter on the early work and marriage of Muḥammad ﷺ.”",
+    "question": "Which situation best illustrates this point? Musa and Harun were instructed to speak gently.",
     "options": [
-      "Someone living nearby",
-      "Someone who helps others learn",
-      "Someone who has come to see a person or place"
+      "Even Pharaoh was addressed with a chance to take heed",
+      "A parent considers the welfare of everyone at home",
+      "A student refuses to let someone else take the blame"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. His teacher opens the chapter on the early work and marriage of Muḥammad ﷺ.",
+    "answer": "Even Pharaoh was addressed with a chance to take heed",
+    "explanation": "Musa and Harun were instructed to speak gently. Even Pharaoh was addressed with a chance to take heed.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_report",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "20:44"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Part Missing from the Ledger”? “The book describes how his gentle speech impressed her.”",
+    "question": "What does Islam teach about the effect of harsh leadership?",
     "options": [
-      "Maysarah, who travelled with Muḥammad ﷺ, gave her a favourable report about his character.",
-      "Adam puts the report beside the figures.",
-      "He knows what he heard."
+      "The smaller group should greet the larger one",
+      "Stand with people who are truthful",
+      "Harshness would have driven people away"
     ],
-    "answer": "Adam puts the report beside the figures.",
-    "explanation": "The book describes how his gentle speech impressed her. Adam puts the report beside the figures.",
+    "answer": "Harshness would have driven people away",
+    "explanation": "Harshness would have driven people away. An approachable leader keeps the group together.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_report",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "3:159"
     ]
   },
   {
-    "question": "Which line is quoted from “The Part Missing from the Ledger”?",
+    "question": "A tutor breaks a difficult lesson into manageable steps. Which teaching helps explain this?",
     "options": [
-      "The book relates that the baby’s grandfather, ʿAbd al-Muṭṭalib, chose the name Muḥammad.",
-      "The till shows a profit, but Adam cannot tell from the total whether anyone spoke kindly to a customer.",
-      "A reader quoting Ādam’s reply from the first report would need to keep the later explanation separate."
+      "Make enough broth to include neighbours",
+      "Do not assist wrongdoing or aggression",
+      "Make things easy and avoid driving people away"
     ],
-    "answer": "The till shows a profit, but Adam cannot tell from the total whether anyone spoke kindly to a customer.",
-    "explanation": "In “The Part Missing from the Ledger” we read, “The till shows a profit, but Adam cannot tell from the total whether anyone spoke kindly to a customer.”",
+    "answer": "Make things easy and avoid driving people away",
+    "explanation": "Make things easy and avoid driving people away. A tutor breaks a difficult lesson into manageable steps.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_report",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:69"
     ]
   },
   {
@@ -163,21 +169,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? In the pretend ____, Adam changes “Every customer was delighted” to “I heard Sara explain the price twice when a customer asked.”",
+    "question": "Anas remembered years of service without harsh reproach. A young assistant received patient supervision. Which topic best fits both details?",
     "options": [
-      "shop",
-      "expression",
-      "joy"
+      "Returning a kindness",
+      "Treatment of a young helper",
+      "Sharing the duty of care"
     ],
-    "answer": "shop",
-    "explanation": "In the pretend shop, Adam changes “Every customer was delighted” to “I heard Sara explain the price twice when a customer asked.”",
+    "answer": "Treatment of a young helper",
+    "explanation": "Anas remembered years of service without harsh reproach. A young assistant received patient supervision.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_report",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6038"
     ]
   }
 ]

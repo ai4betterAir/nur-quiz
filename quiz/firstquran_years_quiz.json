@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Time that passed” in “How Long Was I Here?”?",
+    "question": "Which detail is most closely connected with the ruined town?",
     "options": [
-      "Food and drink",
-      "About a day",
-      "A hundred years"
+      "A man was raised after a hundred years",
+      "A learner corrects an earlier oversight",
+      "A seed in darkness is within His knowledge"
     ],
-    "answer": "A hundred years",
-    "explanation": "Allah caused the traveller to die and brought him back to life a hundred years later.",
+    "answer": "A man was raised after a hundred years",
+    "explanation": "Allah showed His power to restore life. A man was raised after a hundred years.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -109,6 +109,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "2:259"
     ]
   },
   {

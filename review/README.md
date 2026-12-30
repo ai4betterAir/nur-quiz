@@ -1,5 +1,24 @@
 # Islamic Studies question review
 
+## Knowledge review · 31 December 2026
+
+The [knowledge review](knowledge-review.csv) covers the 3,406 questions previously marked as reading only. Use the story ID and item number to compare each entry with the earlier register below. The new register records the revised question, answer, decision and any direct reference.
+
+| Decision | Questions |
+| --- | ---: |
+| Replace with a question grounded in the Qur’an | 1,698 |
+| Replace with a question grounded in a hadith | 980 |
+| Rewrite a history exercise as a direct question about a person or event | 132 |
+| Keep an existing question on history or subject knowledge | 596 |
+
+The new questions ask learners to identify a teaching, recall an event or apply a principle to an example. Related lessons and grades revisit some teachings in different formats. An everyday example illustrates the cited principle. The example itself may be fictional. Some questions extend beyond the wording of the lesson.
+
+The remaining 728 questions use the lesson and its historical or subject sources. A later date, place or biographical detail needs historical evidence. A verse about a related theme would not establish that detail.
+
+The review used automated screening, topic matching, structured question patterns and targeted source reading. Reference numbers were checked against Qur’an and hadith data, with grade screening for reports outside Bukhari and Muslim. These checks do not constitute independent scholarly approval. The other 5,064 questions were outside this review.
+
+## Earlier screening · 30 December 2026
+
 This is a screening record for the 847 dashboard stories on 30 December 2026. The [item register](islamic-studies.csv) lists all 8,470 prompts by group, story and question number. Each row records the main comparison, what changed and what kind of further review applies. It is a snapshot of this revision.
 
 **Scope of assurance** — Automated checks and targeted source reading were completed. An independent Islamic scholar has not reviewed and signed off on all 8,470 items. A source attached to a story can support one detail without supporting every sentence. Similarity scores, valid links and successful quiz submissions cannot establish theological accuracy.

@@ -109,24 +109,23 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “As the teacher ties the rope, Safiya remembers the words of al-Fātiḥah about seeking Allah’s help.”",
+    "question": "What is important to understand about decisions on weaning?",
     "options": [
-      "Someone living nearby",
-      "Someone who helps others learn",
-      "A person studying with a teacher"
+      "Parents should act fairly between their children",
+      "Companions influence those around them",
+      "Parents should consult and agree together"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. As the teacher ties the rope, Safiya remembers the words of al-Fātiḥah about seeking Allah’s help.",
+    "answer": "Parents should consult and agree together",
+    "explanation": "Parents should consult and agree together. Both parents consider their child's needs before deciding.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_rope",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "2:233"
     ]
   },
   {
@@ -172,45 +171,44 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Rainy Morning Plan”?",
+    "question": "Seek permission before withdrawing. A helper tells the leader before leaving an important task. Which topic best fits both details?",
     "options": [
-      "When Faris uses these words, he is asking for himself.",
-      "Bilāl used its roof for the early morning call to prayer.",
-      "The class has planned an outdoor display of cloth banners."
+      "Helping a parent after death",
+      "Leaving a shared undertaking",
+      "Testimony involving relatives"
     ],
-    "answer": "The class has planned an outdoor display of cloth banners.",
-    "explanation": "In “The Rainy Morning Plan” we read, “The class has planned an outdoor display of cloth banners.”",
+    "answer": "Leaving a shared undertaking",
+    "explanation": "Seek permission before withdrawing. A helper tells the leader before leaving an important task.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_rope",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "24:62"
     ]
   },
   {
-    "question": "Which word did the author use here? They can wait for ____ or hang the banners inside.",
+    "question": "A team acts after discussion instead of worrying endlessly. Which teaching helps explain this?",
     "options": [
-      "sunshine",
-      "need",
-      "paper"
+      "Once a decision is made, trust Allah",
+      "Remember Allah and be grateful to Him",
+      "Respect what others wish to keep private"
     ],
-    "answer": "sunshine",
-    "explanation": "They can wait for sunshine or hang the banners inside.",
+    "answer": "Once a decision is made, trust Allah",
+    "explanation": "Once a decision is made, trust Allah. A team acts after discussion instead of worrying endlessly.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_rope",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "3:159"
     ]
   }
 ]

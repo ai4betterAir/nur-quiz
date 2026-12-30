@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “question” mean in this sentence? “They add a question beneath both pictures.”",
+    "question": "What do we learn about the Prophet’s early work?",
     "options": [
-      "Something asked to find out more",
-      "A message about possible danger",
-      "An answer to someone"
+      "He was charged with prayer and charity",
+      "He wanted his family to establish prayer",
+      "He tended sheep for the people of Makkah"
     ],
-    "answer": "Something asked to find out more",
-    "explanation": "Here “question” means “something asked to find out more”. They add a question beneath both pictures.",
+    "answer": "He tended sheep for the people of Makkah",
+    "explanation": "He tended sheep for the people of Makkah. He earned a modest payment as a shepherd.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,6 +109,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2262"
     ]
   },
   {
@@ -166,21 +169,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? The textbook describes later work in ____.",
+    "question": "The Prophet ﷺ asked whether he had conveyed the message. What else does the source tell us about the concluding question to the gathering?",
     "options": [
-      "gift",
-      "animal",
-      "trade"
+      "The advice to act rightly is followed by perseverance",
+      "The construction prevented passage in two ways",
+      "The question reminded listeners of their responsibility"
     ],
-    "answer": "trade",
-    "explanation": "The textbook describes later work in trade.",
+    "answer": "The question reminded listeners of their responsibility",
+    "explanation": "The Prophet ﷺ asked whether he had conveyed the message. The question reminded listeners of their responsibility.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_sheep",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4406"
     ]
   }
 ]

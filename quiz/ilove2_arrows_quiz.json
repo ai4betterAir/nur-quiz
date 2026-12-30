@@ -99,22 +99,23 @@
     ]
   },
   {
-    "question": "What does “mistake” mean in this sentence? “Rida wonders whether someone made a mistake.”",
+    "question": "The Prophet ﷺ prayed towards Jerusalem in Madinah. The report mentions sixteen or seventeen months. Which topic best fits both details?",
     "options": [
-      "Something done incorrectly",
-      "A possibility of harm",
-      "A way in which two things are unlike"
+      "The purpose of purification rules",
+      "The earlier direction of prayer",
+      "The end of the daily fast"
     ],
-    "answer": "Something done incorrectly",
-    "explanation": "Here “mistake” means “something done incorrectly”. Rida wonders whether someone made a mistake.",
+    "answer": "The earlier direction of prayer",
+    "explanation": "The Prophet ﷺ prayed towards Jerusalem in Madinah. The report mentions sixteen or seventeen months.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_arrows",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:40"
     ]
   },
   {
@@ -137,60 +138,64 @@
     ]
   },
   {
-    "question": "Which line is quoted from “Arrows Across the World”?",
+    "question": "Which statement best explains the congregation at Quba?",
     "options": [
-      "A local person asked them a different question.",
-      "Rida realises that a window tells her about the room.",
-      "The Prophet’s Mosque, Masjid al-Nabawī, is in Madinah."
+      "Return greetings and lower the gaze",
+      "Dhul-Qadah, Dhul-Hijjah and Muharram come together",
+      "They turned towards the Kaaba during prayer"
     ],
-    "answer": "Rida realises that a window tells her about the room.",
-    "explanation": "In “Arrows Across the World” we read, “Rida realises that a window tells her about the room.”",
+    "answer": "They turned towards the Kaaba during prayer",
+    "explanation": "They turned towards the Kaaba during prayer. News of the change reached them at dawn.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_arrows",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:403"
     ]
   },
   {
-    "question": "What word is missing from this line? The thread approaches the dot from different ____.",
+    "question": "The instruction applies wherever the believers are. Which teaching helps explain this?",
     "options": [
-      "places",
-      "groups",
-      "numbers"
+      "The head is wiped",
+      "Five daily prayers were prescribed",
+      "Face the Sacred Mosque"
     ],
-    "answer": "places",
-    "explanation": "The thread approaches the dot from different places.",
+    "answer": "Face the Sacred Mosque",
+    "explanation": "Face the Sacred Mosque. The instruction applies wherever the believers are.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_arrows",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:144"
     ]
   },
   {
-    "question": "What word is missing from this line? Even two rooms in the same town might have windows on different ____.",
+    "question": "Which situation best illustrates this point? Allah would not let the believers’ faith go to waste.",
     "options": [
-      "names",
-      "walls",
-      "colours"
+      "The concession illustrates Allah’s intention of ease",
+      "The worshipper ends a sequence of pairs with Witr",
+      "The change tested who would follow the Messenger"
     ],
-    "answer": "walls",
-    "explanation": "Even two rooms in the same town might have windows on different walls.",
+    "answer": "The change tested who would follow the Messenger",
+    "explanation": "Allah would not let the believers’ faith go to waste. The change tested who would follow the Messenger.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_arrows",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:143"
     ]
   }
 ]

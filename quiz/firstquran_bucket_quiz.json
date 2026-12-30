@@ -114,47 +114,45 @@
     ]
   },
   {
-    "question": "What does “accept” mean in this sentence? “Their father did not accept the story they told.”",
+    "question": "One brother proposed leaving him in a well. What else does the source tell us about the alternative to killing Yusuf?",
     "options": [
-      "Agree to receive something",
-      "Get ready for something",
-      "Bring things together"
+      "Passing travellers might take him away",
+      "A student speaks up kindly against cheating",
+      "The sound subsided as it was comforted"
     ],
-    "answer": "Agree to receive something",
-    "explanation": "Here “accept” means “agree to receive something”. Their father did not accept the story they told.",
+    "answer": "Passing travellers might take him away",
+    "explanation": "One brother proposed leaving him in a well. Passing travellers might take him away.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_bucket",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
       "book"
+    ],
+    "references": [
+      "12:10"
     ]
   },
   {
-    "question": "Which answer matches the clue “False evidence” in “A Surprise in the Bucket”?",
+    "question": "Their father answered with patient endurance. Which point about the evidence presented to Yaqub completes the picture?",
     "options": [
-      "Caravan",
-      "Shirt",
-      "Bucket"
+      "The brothers brought a shirt with false blood",
+      "The Prophet ﷺ was told to warn his nearest family",
+      "The Prophet ﷺ embraced the crying trunk"
     ],
-    "answer": "Shirt",
-    "explanation": "They took his shirt to their father with false blood on it.",
+    "answer": "The brothers brought a shirt with false blood",
+    "explanation": "The brothers brought a shirt with false blood. Their father answered with patient endurance.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_bucket",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
-      "text-4",
-      "text-5",
       "book"
+    ],
+    "references": [
+      "12:18"
     ]
   },
   {

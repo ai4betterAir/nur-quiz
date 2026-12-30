@@ -1,38 +1,43 @@
 [
   {
-    "question": "What did Hana read to check the visit day?",
+    "question": "Call people with wisdom and good counsel. Which example best illustrates this teaching?",
     "options": [
-      "A lunch menu",
-      "A bus ticket",
-      "A school notice",
-      "A library receipt"
+      "A private invitation did not remove his responsibility",
+      "A teacher adapts the explanation to the listener",
+      "A student speaks up kindly against cheating"
     ],
-    "answer": "A school notice",
-    "explanation": "The school notice gave a different day from the one on the board.",
+    "answer": "A teacher adapts the explanation to the listener",
+    "explanation": "Call people with wisdom and good counsel. A teacher adapts the explanation to the listener.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_date",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "16:125"
     ]
   },
   {
-    "question": "Which detail helped Hana check that the notice was for her group?",
+    "question": "Which topic is being discussed here? Musa and Harun were to address him gently. The aim was that he might take heed.",
     "options": [
-      "The size of the letters",
-      "The teacher’s handwriting",
-      "The colour of the paper",
-      "The class number"
+      "Approaching Pharaoh",
+      "The archers at Uhud",
+      "The Prophet’s wives"
     ],
-    "answer": "The class number",
-    "explanation": "The class number matched her own.",
+    "answer": "Approaching Pharaoh",
+    "explanation": "Musa and Harun were to address him gently. The aim was that he might take heed.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_date",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "20:43-44"
     ]
   },
   {
@@ -55,21 +60,23 @@
     ]
   },
   {
-    "question": "What should Hana do if a newer notice turns out to confirm Thursday?",
+    "question": "What should a Muslim remember about beginning with relatives?",
     "options": [
-      "Hide the newer notice",
-      "Thank the teacher for checking and update her diary",
-      "Keep telling everyone the older date",
-      "Blame her friends for reading it"
+      "The women's father wanted to reward him",
+      "The Prophet ﷺ directed others to prepare food for Jafar’s family",
+      "The Prophet ﷺ was told to warn his nearest family"
     ],
-    "answer": "Thank the teacher for checking and update her diary",
-    "explanation": "Being open to a correction herself is part of the same respectful approach.",
+    "answer": "The Prophet ﷺ was told to warn his nearest family",
+    "explanation": "The Prophet ﷺ was told to warn his nearest family. The call included those closest to him.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_date",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "26:214"
     ]
   },
   {
@@ -91,39 +98,43 @@
     ]
   },
   {
-    "question": "What does “already” mean in this sentence? “Two friends have already started writing Thursday in their diaries.”",
+    "question": "Worship Allah and avoid false objects of worship. Different communities received the same core invitation. Which teaching connects these two points?",
     "options": [
-      "Before a particular time",
-      "After a particular time",
-      "Before the time being discussed"
+      "The voice in Luqman’s advice",
+      "The request for a table of food",
+      "The shared message of messengers"
     ],
-    "answer": "Before the time being discussed",
-    "explanation": "Here “already” means “before the time being discussed”. Two friends have already started writing Thursday in their diaries.",
+    "answer": "The shared message of messengers",
+    "explanation": "Worship Allah and avoid false objects of worship. Different communities received the same core invitation.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_date",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "16:36"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Question About Thursday”? “Their lesson on teachers includes offering a correction respectfully.”",
+    "question": "Which example helps explain the limits of a teacher’s role?",
     "options": [
-      "The class also remembers the value of wise and kind words in Qur’an 16:125.",
-      "He corrects the board before the bell.",
-      "Mr Karim tells the class that the library visit is on Thursday."
+      "A messenger cannot force even a loved one to believe",
+      "A creature eating through his staff revealed his death",
+      "A bird scratching the earth taught a human being"
     ],
-    "answer": "He corrects the board before the bell.",
-    "explanation": "He corrects the board before the bell. Their lesson on teachers includes offering a correction respectfully.",
+    "answer": "A messenger cannot force even a loved one to believe",
+    "explanation": "Allah ultimately grants guidance. A messenger cannot force even a loved one to believe.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_date",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "28:56"
     ]
   },
   {
@@ -163,21 +174,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Mr Karim tells the class that the library ____ is on Thursday.",
+    "question": "His people recognised his reputation for truth. What else does the source tell us about the public warning on Safa?",
     "options": [
-      "visit",
-      "clock",
-      "stack"
+      "The youths sent one person with silver money",
+      "The Prophet ﷺ first asked about his credibility",
+      "The brothers said he would enjoy himself and play"
     ],
-    "answer": "visit",
-    "explanation": "Mr Karim tells the class that the library visit is on Thursday.",
+    "answer": "The Prophet ﷺ first asked about his credibility",
+    "explanation": "The public warning on Safa — The Prophet ﷺ first asked about his credibility. His people recognised his reputation for truth.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_date",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4770"
     ]
   }
 ]

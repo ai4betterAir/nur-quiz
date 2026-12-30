@@ -1,38 +1,43 @@
 [
   {
-    "question": "What was Musa about to forward?",
+    "question": "Which topic does this guidance most directly address? Fast with faith and hope of reward.",
     "options": [
-      "A claim about missing footballs",
-      "A list of team scores",
-      "An invitation to dinner",
-      "A timetable for prayer"
+      "The rights of a public path",
+      "Fasting with sincere hope",
+      "Beginning Qur’an recitation"
     ],
-    "answer": "A claim about missing footballs",
-    "explanation": "The message blamed a neighbour for taking the club’s footballs.",
+    "answer": "Fasting with sincere hope",
+    "explanation": "Fast with faith and hope of reward. The report promises forgiveness of past sins.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_tongue",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:38"
     ]
   },
   {
-    "question": "Who had asked the neighbour to store the equipment?",
+    "question": "Fasting develops mindfulness of Allah. A child learns self-restraint even in private. Which topic best fits both details?",
     "options": [
-      "The coach",
-      "The team captain",
-      "A shopkeeper",
-      "Musa’s niece"
+      "The purpose of fasting",
+      "The Night Journey",
+      "The amount of water for wudu"
     ],
-    "answer": "The coach",
-    "explanation": "The coach had arranged storage during repairs.",
+    "answer": "The purpose of fasting",
+    "explanation": "Fasting develops mindfulness of Allah. A child learns self-restraint even in private.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_tongue",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "2:183"
     ]
   },
   {
@@ -93,22 +98,23 @@
     ]
   },
   {
-    "question": "What does “message” mean in this sentence? “Just before lunch, a message claims that a neighbour has taken the club’s footballs.”",
+    "question": "What is important to understand about eating forgetfully while fasting?",
     "options": [
-      "A case that illustrates an idea",
-      "A look at how things are alike or different",
-      "Information passed to someone"
+      "Complete the fast after remembering",
+      "Seek Allah’s protection from evil",
+      "Seek refuge in Allah from Shaytan"
     ],
-    "answer": "Information passed to someone",
-    "explanation": "Here “message” means “information passed to someone”. Just before lunch, a message claims that a neighbour has taken the club’s footballs.",
+    "answer": "Complete the fast after remembering",
+    "explanation": "Complete the fast after remembering. A person who forgot and drank water resumes fasting.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_tongue",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1933"
     ]
   },
   {
@@ -131,60 +137,64 @@
     ]
   },
   {
-    "question": "Who starts forwarding it to the team?",
+    "question": "Night approaches as daylight retreats. What lesson does this illustrate?",
     "options": [
-      "Omar",
-      "Umar",
-      "Musa"
+      "Allah loves those who purify themselves",
+      "Perform wudu and lie on the right side",
+      "Sunset marks the time to break the fast"
     ],
-    "answer": "Musa",
-    "explanation": "Musa starts forwarding it to the team.",
+    "answer": "Sunset marks the time to break the fast",
+    "explanation": "Sunset marks the time to break the fast. Night approaches as daylight retreats.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_tongue",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1954"
     ]
   },
   {
-    "question": "Which line is quoted from “The Message That Stayed Unsent”?",
+    "question": "Which example would you use to explain the nightly permission in Ramadan?",
     "options": [
-      "Al-Saʿdī asks how those words might have helped someone getting ready for a long journey.",
-      "Instead he sends a thank-you to the neighbour and tells the sender what he has checked.",
-      "A prophet who already knew a great deal asked another person for permission to learn."
+      "The prayer includes peace for Allah’s righteous servants",
+      "The daily fast does not require abstaining all night",
+      "The traveller asks for protection for the family left behind"
     ],
-    "answer": "Instead he sends a thank-you to the neighbour and tells the sender what he has checked.",
-    "explanation": "In “The Message That Stayed Unsent” we read, “Instead he sends a thank-you to the neighbour and tells the sender what he has checked.”",
+    "answer": "The daily fast does not require abstaining all night",
+    "explanation": "Food and drink are allowed during the night. The daily fast does not require abstaining all night.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_tongue",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:187"
     ]
   },
   {
-    "question": "Which word did the author use here? His niece asks whether ____ has spoken to the coach.",
+    "question": "Which example fits this lesson? Abstain from false speech and wrongdoing.",
     "options": [
-      "someone",
-      "anyone",
-      "everyone"
+      "Dawud is mentioned among recipients of revelation",
+      "Avoiding food alone misses a central moral lesson",
+      "The instruction applies wherever the believers are"
     ],
-    "answer": "anyone",
-    "explanation": "His niece asks whether anyone has spoken to the coach.",
+    "answer": "Avoiding food alone misses a central moral lesson",
+    "explanation": "Abstain from false speech and wrongdoing. Avoiding food alone misses a central moral lesson.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_tongue",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1903"
     ]
   }
 ]

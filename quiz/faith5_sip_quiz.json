@@ -1,38 +1,43 @@
 [
   {
-    "question": "Where had Maryam’s aunt been?",
+    "question": "Fast with faith and hope of reward. The report promises forgiveness of past sins. Which topic best fits both details?",
     "options": [
-      "In a classroom",
-      "In a library",
-      "In the garden",
-      "At a station"
+      "Seeking refuge in An-Nas",
+      "The Friday call to prayer",
+      "Fasting with sincere hope"
     ],
-    "answer": "In the garden",
-    "explanation": "She came inside from gardening.",
+    "answer": "Fasting with sincere hope",
+    "explanation": "Fast with faith and hope of reward. The report promises forgiveness of past sins.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_sip",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:38"
     ]
   },
   {
-    "question": "What did she do when she remembered?",
+    "question": "Complete the fast after remembering. Which example best illustrates this teaching?",
     "options": [
-      "Start lunch",
-      "Finish the whole glass",
-      "Fill another cup",
-      "Put the glass down"
+      "A person who forgot and drank water resumes fasting",
+      "A believer safely removes a sharp stone from a walkway",
+      "A worshipper gives the prayer undivided attention"
     ],
-    "answer": "Put the glass down",
-    "explanation": "She stopped drinking immediately.",
+    "answer": "A person who forgot and drank water resumes fasting",
+    "explanation": "Complete the fast after remembering. A person who forgot and drank water resumes fasting.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_sip",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1933"
     ]
   },
   {
@@ -92,21 +97,23 @@
     ]
   },
   {
-    "question": "What does “different” mean in this sentence? “A deliberate drink after remembering would be a different case.”",
+    "question": "A family rises to eat before dawn. What lesson does this illustrate?",
     "options": [
-      "Already known or recognised",
-      "One specific thing among several",
-      "Unlike something else"
+      "Pray with fear and hope",
+      "Establish prayer and give zakat",
+      "There is blessing in suhur"
     ],
-    "answer": "Unlike something else",
-    "explanation": "Here “different” means “unlike something else”. A deliberate drink after remembering would be a different case.",
+    "answer": "There is blessing in suhur",
+    "explanation": "There is blessing in suhur. A family rises to eat before dawn.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_sip",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1923"
     ]
   },
   {
@@ -146,21 +153,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? The family can ask a teacher about other ____.",
+    "question": "What is important to understand about the nightly permission in Ramadan?",
     "options": [
-      "situations",
-      "decisions",
-      "days"
+      "Mention Allah on entering and at mealtime",
+      "Food and drink are allowed during the night",
+      "Believers leave their beds to call upon Allah"
     ],
-    "answer": "situations",
-    "explanation": "The family can ask a teacher about other situations.",
+    "answer": "Food and drink are allowed during the night",
+    "explanation": "Food and drink are allowed during the night. The daily fast does not require abstaining all night.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_sip",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:187"
     ]
   },
   {

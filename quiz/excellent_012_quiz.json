@@ -56,32 +56,34 @@
     ]
   },
   {
-    "question": "What does “simple” mean in this sentence? “The report brings a family gathering to life through one simple object.”",
+    "question": "The advice came after a request for household help. Which teaching is most closely connected to this example?",
     "options": [
-      "Easy to follow",
-      "Different from the usual in an important way",
-      "Hard to do or understand"
+      "Thankfulness benefits the grateful person",
+      "Avoid making another person the target of jokes",
+      "Fatimah and Ali were taught bedtime remembrance"
     ],
-    "answer": "Easy to follow",
-    "explanation": "Here “simple” means “easy to follow”. The report brings a family gathering to life through one simple object.",
+    "answer": "Fatimah and Ali were taught bedtime remembrance",
+    "explanation": "Fatimah and Ali were taught bedtime remembrance. The advice came after a request for household help.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_012",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5361"
     ]
   },
   {
-    "question": "Which answer matches the clue “Garment” in “Under One Cloak”?",
+    "question": "Hasan and Husayn were gathered under the cloak. Which example best illustrates this teaching?",
     "options": [
-      "ʿĀ’ishah",
-      "Al-Ḥasan",
-      "Striped cloak"
+      "A donor expects no return invitation",
+      "Fatimah and Ali joined them",
+      "A player stays calm after a foul"
     ],
-    "answer": "Striped cloak",
-    "explanation": "The narrator describes what the Prophet ﷺ wore that morning. Members of his family then gathered under that striped cloak.",
+    "answer": "Fatimah and Ali joined them",
+    "explanation": "Hasan and Husayn were gathered under the cloak. Fatimah and Ali joined them.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -89,24 +91,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2424"
     ]
   },
   {
-    "question": "In “Under One Cloak”, which clue goes with “ʿĀ’ishah”?",
+    "question": "Which lesson is most relevant to advice and command?",
     "options": [
-      "Narrator",
-      "Garment",
-      "First to join"
+      "Barirah was free to decline a personal intercession",
+      "Pride involves rejecting truth and looking down on people",
+      "The Prophet ﷺ preferred the easier option when free of sin"
     ],
-    "answer": "Narrator",
-    "explanation": "ʿĀ’ishah describes what she saw that morning. She is the person relating the account of the cloak.",
+    "answer": "Barirah was free to decline a personal intercession",
+    "explanation": "Barirah was free to decline a personal intercession. She asked whether the Prophet ﷺ was ordering her to return.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_012",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5283"
     ]
   },
   {

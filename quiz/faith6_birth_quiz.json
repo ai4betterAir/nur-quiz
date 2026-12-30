@@ -100,63 +100,64 @@
     ]
   },
   {
-    "question": "What does “meaning” mean in this sentence? “Amina chose to include the meaning of that prayer on her card.”",
+    "question": "Which principle is illustrated here? A family checks how its meat was prepared.",
     "options": [
-      "Something that happened",
-      "Worth or importance",
-      "What words or signs express"
+      "The recitation at dawn is witnessed",
+      "Allah’s name matters at slaughter",
+      "The call to prayer interrupts business"
     ],
-    "answer": "What words or signs express",
-    "explanation": "Here “meaning” means “what words or signs express”. Amina chose to include the meaning of that prayer on her card.",
+    "answer": "Allah’s name matters at slaughter",
+    "explanation": "Allah’s name matters at slaughter. A family checks how its meat was prepared.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_birth",
     "sourceIds": [
       "ref-1",
-      "ref-2",
-      "ref-3",
       "book"
+    ],
+    "references": [
+      "6:118"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Card Beside the Cradle”? “She was to write a little card explaining why family and neighbours were sharing a meal.”",
+    "question": "Which lesson is most relevant to sharing a platter?",
     "options": [
-      "Amina attached a copy to the meal going to a neighbour who could not attend.",
-      "She began with the baby’s name.",
-      "Together they read about mentioning Allah’s name at the time of slaughter and asking Him to accept an offering."
+      "Allah fixed twelve months in the year",
+      "The Qur’an was sent down in this month",
+      "Eat from the part nearest you"
     ],
-    "answer": "She began with the baby’s name.",
-    "explanation": "She was to write a little card explaining why family and neighbours were sharing a meal. She began with the baby’s name.",
+    "answer": "Eat from the part nearest you",
+    "explanation": "Eat from the part nearest you. A diner avoids reaching across the dish.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_birth",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
-      "ref-3",
       "book"
+    ],
+    "references": [
+      "bukhari:5376"
     ]
   },
   {
-    "question": "Who attached a copy to the meal going to a neighbour who could not attend?",
+    "question": "Remember Him when you realise the omission. A diner mentions Allah’s name for the beginning and the end. Which teaching connects these two points?",
     "options": [
-      "Nabil",
-      "Amina",
-      "Sara"
+      "Ibn Abbas observing night worship",
+      "Forgetting Allah’s name at the start",
+      "People praised for seeking purity"
     ],
-    "answer": "Amina",
-    "explanation": "Amina attached a copy to the meal going to a neighbour who could not attend.",
+    "answer": "Forgetting Allah’s name at the start",
+    "explanation": "Remember Him when you realise the omission. A diner mentions Allah’s name for the beginning and the end.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_birth",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
-      "ref-3",
       "book"
+    ],
+    "references": [
+      "abudawud:3767"
     ]
   },
   {

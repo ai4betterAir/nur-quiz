@@ -115,41 +115,44 @@
     ]
   },
   {
-    "question": "What does “different” mean in this sentence? “The report explains why two requests that sound different can both show care for people and animals.”",
+    "question": "What does Islam teach about the source of drinking water?",
     "options": [
-      "Unlike something else",
-      "Kept apart",
-      "Already known or recognised"
+      "Allah sends water down from clouds",
+      "Allah feeds him and gives him drink",
+      "Allah weighs deeds with perfect justice"
     ],
-    "answer": "Unlike something else",
-    "explanation": "Here “different” means “unlike something else”. The report explains why two requests that sound different can both show care for people and animals.",
+    "answer": "Allah sends water down from clouds",
+    "explanation": "Allah sends water down from clouds. The possibility of salty water calls attention to gratitude.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "adhkaar_cloud",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "56:68-70"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Three Pages of Weather”? “She needs a different caption for each drawing.”",
+    "question": "Which principle is illustrated here? A family welcomes a shower with supplication.",
     "options": [
-      "Allāhumma ṣayyiban nāfiʿā is a request to Allah for beneficial rain.",
-      "The Prophet ﷺ raised his hands and asked Allah for rain three times.",
-      "In the account related by Anas, a man brought news of hardship."
+      "No soul bears the burden of another",
+      "Allah knows even what hearts conceal",
+      "Ask Allah to make the rain beneficial"
     ],
-    "answer": "In the account related by Anas, a man brought news of hardship.",
-    "explanation": "She needs a different caption for each drawing. In the account related by Anas, a man brought news of hardship.",
+    "answer": "Ask Allah to make the rain beneficial",
+    "explanation": "Ask Allah to make the rain beneficial. A family welcomes a shower with supplication.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "adhkaar_cloud",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1032"
     ]
   },
   {
@@ -172,22 +175,24 @@
     ]
   },
   {
-    "question": "Which line is quoted from “Three Pages of Weather”?",
+    "question": "Which situation best illustrates this point? The Prophet ﷺ asked for rain around the community.",
     "options": [
-      "In the report set at al-Zawrāʾ, the water in a cup was shallow.",
-      "On the last page the road has disappeared under water.",
-      "Beside the plate he writes a question about gratitude."
+      "The prayer directed rain towards hills and valleys",
+      "The same Lord sustains people",
+      "The Prophet ﷺ explained ihsan to his questioner"
     ],
-    "answer": "On the last page the road has disappeared under water.",
-    "explanation": "In “Three Pages of Weather” we read, “On the last page the road has disappeared under water.”",
+    "answer": "The prayer directed rain towards hills and valleys",
+    "explanation": "The Prophet ﷺ asked for rain around the community. The prayer directed rain towards hills and valleys.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "adhkaar_cloud",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1014"
     ]
   }
 ]

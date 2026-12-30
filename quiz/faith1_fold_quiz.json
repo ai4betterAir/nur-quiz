@@ -1,38 +1,43 @@
 [
   {
-    "question": "What did Lina pull to open the card?",
+    "question": "Which statement best explains Jibril’s role?",
     "options": [
-      "A tab",
-      "A loose page",
-      "A zip",
-      "A ribbon on her bag"
+      "Knowledge of its appointed time belongs to Allah",
+      "He brought revelation to the Prophet’s heart by Allah’s permission",
+      "Rain illustrates Allah’s power to give life"
     ],
-    "answer": "A tab",
-    "explanation": "The small tab opened the folded strip.",
+    "answer": "He brought revelation to the Prophet’s heart by Allah’s permission",
+    "explanation": "He brought revelation to the Prophet’s heart by Allah’s permission. The message confirmed earlier revelation.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_fold",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "2:97"
     ]
   },
   {
-    "question": "Which statement did Lina put on the short front of the card?",
+    "question": "Which detail is most closely connected with the pillars of faith?",
     "options": [
-      "A list of months",
-      "A list of meals",
-      "Īmān Mufaṣṣal",
-      "Īmān Mujmal"
+      "Dead earth becoming green points towards resurrection",
+      "Jibril asked about iman as well as Islam",
+      "An exact date cannot be inferred from signs"
     ],
-    "answer": "Īmān Mujmal",
-    "explanation": "The book calls the brief statement Īmān Mujmal.",
+    "answer": "Jibril asked about iman as well as Islam",
+    "explanation": "Belief includes angels and revealed books. Jibril asked about iman as well as Islam.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_fold",
     "sourceIds": [
+      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:8a"
     ]
   },
   {
@@ -55,21 +60,24 @@
     ]
   },
   {
-    "question": "What is the advantage of keeping the strip attached to the card?",
+    "question": "Accept all of Allah’s messengers. Which example best illustrates this teaching?",
     "options": [
-      "The details can open out from the shorter reminder",
-      "Each side is about a different faith",
-      "Only the hidden side matters",
-      "The short statement can replace all study"
+      "Believers do not reject some while accepting others",
+      "Allah knows where creatures live and rest",
+      "A gardener says ma sha Allah on seeing a healthy crop"
     ],
-    "answer": "The details can open out from the shorter reminder",
-    "explanation": "The longer statement expands on the subject introduced on the front.",
+    "answer": "Believers do not reject some while accepting others",
+    "explanation": "Accept all of Allah’s messengers. Believers do not reject some while accepting others.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_fold",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "2:285"
     ]
   },
   {
@@ -127,21 +135,23 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Foldout Card”?",
+    "question": "The Qur’an describes different paths among them. What does this show about differences among the jinn?",
     "options": [
-      "Soon his brother has a question about a missing library card.",
-      "Reading the verses together keeps those qualities in view.",
-      "Lina’s brother gives her a card small enough for her pocket."
+      "Allah can provide from an unforeseen source",
+      "Some jinn are righteous and others are not",
+      "Sleep provides rest and daylight supports earning"
     ],
-    "answer": "Lina’s brother gives her a card small enough for her pocket.",
-    "explanation": "In “The Foldout Card” we read, “Lina’s brother gives her a card small enough for her pocket.”",
+    "answer": "Some jinn are righteous and others are not",
+    "explanation": "Some jinn are righteous and others are not. The Qur’an describes different paths among them.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_fold",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "72:11"
     ]
   },
   {
@@ -163,21 +173,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Out comes a longer ____ for Īmān Mufaṣṣal.",
+    "question": "Allah created everything according to measure. Creation is governed by Allah’s decree. Which teaching connects these two points?",
     "options": [
-      "strip",
-      "faith",
-      "task"
+      "Divine decree",
+      "Divine uniqueness",
+      "Small wrongs"
     ],
-    "answer": "strip",
-    "explanation": "Out comes a longer strip for Īmān Mufaṣṣal.",
+    "answer": "Divine decree",
+    "explanation": "Allah created everything according to measure. Creation is governed by Allah’s decree.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_fold",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "54:49"
     ]
   }
 ]

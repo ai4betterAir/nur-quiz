@@ -1,20 +1,22 @@
 [
   {
-    "question": "Why did Yahya’s brother miss the timetable?",
+    "question": "Which lesson is most relevant to adhan and iqamah?",
     "options": [
-      "The timetable was blank",
-      "The clock covered it",
-      "He was outside in the courtyard",
-      "He had taken it home"
+      "The duty depends on ability to make the journey",
+      "The calls differ in the repetition of their phrases",
+      "The Prophet ﷺ was instructed to pray during part of the night"
     ],
-    "answer": "He was outside in the courtyard",
-    "explanation": "The timetable was by the door, out of his view.",
+    "answer": "The calls differ in the repetition of their phrases",
+    "explanation": "The calls differ in the repetition of their phrases. Bilal was instructed about the pattern of each call.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_tower",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:605"
     ]
   },
   {
@@ -92,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “together” mean in this sentence? “The voice reaches beyond the room and invites people to pray together.”",
+    "question": "Which example helps explain the beginnings of the adhan?",
     "options": [
-      "Without anyone else",
-      "Two times",
-      "With one another"
+      "Anas carried water for the Prophet ﷺ",
+      "Worship brings attention back to the Creator",
+      "Bilal was asked to make the call"
     ],
-    "answer": "With one another",
-    "explanation": "Here “together” means “with one another”. The voice reaches beyond the room and invites people to pray together.",
+    "answer": "Bilal was asked to make the call",
+    "explanation": "A human voice was chosen to call people to prayer. Bilal was asked to make the call.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -107,24 +109,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:604"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Clock Without a Voice”? “Yahya draws a clock beside a tower.”",
+    "question": "A listener repeats the declarations of Allah’s greatness. Which teaching is most closely connected to this example?",
     "options": [
-      "His little brother is outside in the courtyard and cannot see it.",
-      "They discussed a bell and a horn.",
-      "A clock helps him check the time."
+      "Al-Fatihah holds an essential place",
+      "Establish prayer and give zakat",
+      "Respond to the caller's words"
     ],
-    "answer": "A clock helps him check the time.",
-    "explanation": "Yahya draws a clock beside a tower. A clock helps him check the time.",
+    "answer": "Respond to the caller's words",
+    "explanation": "Respond to the caller's words. A listener repeats the declarations of Allah’s greatness.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_tower",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:611"
     ]
   },
   {
@@ -164,21 +171,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? His little ____ is outside in the courtyard and cannot see it.",
+    "question": "Bilal called before the break of dawn. Which situation shows what this means?",
     "options": [
-      "son",
-      "brother",
-      "father"
+      "The deaths of reciters at Yamamah prompted concern",
+      "The later call marked the time to stop eating before a fast",
+      "The daily fast does not require abstaining all night"
     ],
-    "answer": "brother",
-    "explanation": "His little brother is outside in the courtyard and cannot see it.",
+    "answer": "The later call marked the time to stop eating before a fast",
+    "explanation": "Bilal called before the break of dawn. The later call marked the time to stop eating before a fast.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_tower",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:617"
     ]
   }
 ]

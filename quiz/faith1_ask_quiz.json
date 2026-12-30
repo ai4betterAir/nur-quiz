@@ -1,38 +1,42 @@
 [
   {
-    "question": "Where does Noor first put the slip with no source?",
+    "question": "He named Aishah when asked whom he loved most. What else does the source tell us about the companions dearest to the Prophet ﷺ?",
     "options": [
-      "In the recycling bin",
-      "We checked",
-      "We need to ask",
-      "On the answer board"
+      "Among men he named her father Abu Bakr",
+      "The approaching wind carried punishment",
+      "The surah recalls two seasons of travel"
     ],
-    "answer": "We need to ask",
-    "explanation": "The class still needs to find where the report came from.",
+    "answer": "Among men he named her father Abu Bakr",
+    "explanation": "The companions dearest to the Prophet ﷺ — He named Aishah when asked whom he loved most. Among men he named her father Abu Bakr.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_ask",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:3662"
     ]
   },
   {
-    "question": "What does Noor write on the back of the slip?",
+    "question": "Which detail is reported about Zayd’s responsibility?",
     "options": [
-      "A class score",
-      "The reference",
-      "A new ending",
-      "The price of the box"
+      "He was trusted to gather written revelation",
+      "He watered the animals for two women",
+      "He called his people by day and night"
     ],
-    "answer": "The reference",
-    "explanation": "The reference helps another reader find the report.",
+    "answer": "He was trusted to gather written revelation",
+    "explanation": "He was trusted to gather written revelation. His experience writing for the Prophet ﷺ mattered.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_ask",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:4986"
     ]
   },
   {
@@ -92,14 +96,14 @@
     ]
   },
   {
-    "question": "What does “scholar” mean in this sentence? “The Grade 1 book introduces ʿĀʾishah as a scholar.”",
+    "question": "Abu Musa recalled her knowledge of hadith. Which other detail belongs with this account of Aishah’s scholarship?",
     "options": [
-      "Someone who has studied a subject deeply",
-      "Someone who saw or heard what happened",
-      "Someone sent to deliver a message"
+      "The youths sent one person with silver money",
+      "Companions consulted her about difficult reports",
+      "Acceptance is linked to God-consciousness"
     ],
-    "answer": "Someone who has studied a subject deeply",
-    "explanation": "Here “scholar” means “someone who has studied a subject deeply”. The Grade 1 book introduces ʿĀʾishah as a scholar.",
+    "answer": "Companions consulted her about difficult reports",
+    "explanation": "Companions consulted her about difficult reports. Abu Musa recalled her knowledge of hadith.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -107,6 +111,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "tirmidhi:3883"
     ]
   },
   {
@@ -164,21 +171,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Noor puts the ____ in “We need to ask”.",
+    "question": "What happened in the account of companions promised Paradise?",
     "options": [
-      "slip",
-      "orphan",
-      "card"
+      "The voyage began with reliance on Allah",
+      "The report also includes Uthman and Ali",
+      "The announcement included a guarantee"
     ],
-    "answer": "slip",
-    "explanation": "Noor puts the slip in “We need to ask”.",
+    "answer": "The report also includes Uthman and Ali",
+    "explanation": "Abu Bakr and Umar are among those named. The report also includes Uthman and Ali.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_ask",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "tirmidhi:3747"
     ]
   }
 ]

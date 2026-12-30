@@ -109,24 +109,23 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Those who asked” in “A Table from Heaven”?",
+    "question": "Which detail is reported about the request for a table of food?",
     "options": [
-      "Disciples",
-      "A table of food",
-      "Reassurance"
+      "The army became like eaten straw",
+      "The other bags were checked first",
+      "The disciples wanted reassurance"
     ],
-    "answer": "Disciples",
-    "explanation": "The disciples who followed ʿĪsā had an unusual request.",
+    "answer": "The disciples wanted reassurance",
+    "explanation": "The disciples wanted reassurance. Isa asked Allah to make it a sign.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_table",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "5:112-114"
     ]
   },
   {

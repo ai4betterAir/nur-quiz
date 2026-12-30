@@ -75,21 +75,23 @@
     ]
   },
   {
-    "question": "What does “visitor” mean in this sentence? “A visitor arrives just as the teacher opens her book.”",
+    "question": "Which detail is most closely connected with respecting another person's place?",
     "options": [
-      "Someone living nearby",
-      "Someone who helps others learn",
-      "Someone who has come to see a person or place"
+      "A mediator hears both sides before proposing terms",
+      "A newcomer looks for space instead of displacing someone",
+      "A finder makes a serious effort to locate the owner"
     ],
-    "answer": "Someone who has come to see a person or place",
-    "explanation": "Here “visitor” means “someone who has come to see a person or place”. A visitor arrives just as the teacher opens her book.",
+    "answer": "A newcomer looks for space instead of displacing someone",
+    "explanation": "Do not remove someone just to take their seat. A newcomer looks for space instead of displacing someone.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_bench",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6269"
     ]
   },
   {
@@ -111,14 +113,14 @@
     ]
   },
   {
-    "question": "Which line is quoted from “One More on the Bench”?",
+    "question": "What is important to understand about making space in gatherings?",
     "options": [
-      "The space between them looks small.",
-      "Each pupil moves along a little.",
-      "Kareem opens the book beside him."
+      "Seek a just settlement",
+      "Make room when asked",
+      "Hasten towards good deeds"
     ],
-    "answer": "Each pupil moves along a little.",
-    "explanation": "In “One More on the Bench” we read, “Each pupil moves along a little.”",
+    "answer": "Make room when asked",
+    "explanation": "Make room when asked. A pupil moves a bag so another child can sit.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -126,35 +128,40 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "58:11"
     ]
   },
   {
-    "question": "Which word did the author use here? He notices a little gap on either ____ of every pupil.",
+    "question": "Every good deed can be charity. Helping someone without spending money still has value. Which teaching connects these two points?",
     "options": [
-      "edge",
-      "side",
-      "centre"
+      "Being turned away",
+      "Recognising charity",
+      "Restoring brotherhood"
     ],
-    "answer": "side",
-    "explanation": "He notices a little gap on either side of every pupil.",
+    "answer": "Recognising charity",
+    "explanation": "Every good deed can be charity. Helping someone without spending money still has value.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_bench",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6021"
     ]
   },
   {
-    "question": "Which word did the author use here? There is no empty ____.",
+    "question": "Stand when asked to do so. Which example best illustrates this teaching?",
     "options": [
-      "seat",
-      "study",
-      "family"
+      "The group follows a reasonable request to move",
+      "The Prophet ﷺ kissed his grandson Hasan",
+      "The Prophet ﷺ received hope for the future"
     ],
-    "answer": "seat",
-    "explanation": "There is no empty seat.",
+    "answer": "The group follows a reasonable request to move",
+    "explanation": "Stand when asked to do so. The group follows a reasonable request to move.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -162,24 +169,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "58:11"
     ]
   },
   {
-    "question": "Which word completes this line as written? The teacher asks the class to make ____.",
+    "question": "A cheerful face can welcome someone. Which teaching helps explain this?",
     "options": [
-      "family",
-      "space",
-      "reach"
+      "Leave when asked to return another time",
+      "Never dismiss a good deed as too small",
+      "Uphold justice even at personal cost"
     ],
-    "answer": "space",
-    "explanation": "The teacher asks the class to make space.",
+    "answer": "Never dismiss a good deed as too small",
+    "explanation": "Never dismiss a good deed as too small. A cheerful face can welcome someone.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_bench",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2626"
     ]
   }
 ]

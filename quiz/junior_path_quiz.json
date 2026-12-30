@@ -137,60 +137,65 @@
     ]
   },
   {
-    "question": "Which line is quoted from “A Path for Two Homes”?",
+    "question": "Neighbours have a particularly strong claim to good treatment. Which situation shows what this means?",
     "options": [
-      "Qur’an 17:23 calls for honouring parents and speaking respectfully to them.",
-      "The next time they go shopping, Amal has a plan before they reach the gate.",
-      "The Grade 3 book asks readers to think about a neighbour’s sunlight and air."
+      "Even Pharaoh was addressed with a chance to take heed",
+      "Gratitude should shape how vulnerable children are treated",
+      "The Prophet ﷺ thought neighbours might be given inheritance rights"
     ],
-    "answer": "The next time they go shopping, Amal has a plan before they reach the gate.",
-    "explanation": "In “A Path for Two Homes” we read, “The next time they go shopping, Amal has a plan before they reach the gate.”",
+    "answer": "The Prophet ﷺ thought neighbours might be given inheritance rights",
+    "explanation": "Neighbours have a particularly strong claim to good treatment. The Prophet ﷺ thought neighbours might be given inheritance rights.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_path",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:6014"
     ]
   },
   {
-    "question": "What word is missing from this line? Amal puts three ____ on the shared path, ready to carry them one at a time.",
+    "question": "What is important to understand about the reach of neighbourly care?",
     "options": [
-      "bags",
-      "books",
-      "knees"
+      "Kindness extends to near and distant neighbours",
+      "Working quietly for reconciliation has value",
+      "The Prophet ﷺ was reminded that Allah guided him"
     ],
-    "answer": "bags",
-    "explanation": "Amal puts three bags on the shared path, ready to carry them one at a time.",
+    "answer": "Kindness extends to near and distant neighbours",
+    "explanation": "Kindness extends to near and distant neighbours. A family checks on someone outside its close circle.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_path",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "4:36"
     ]
   },
   {
-    "question": "What word is missing from this line? Mum needs help getting groceries ____.",
+    "question": "Make enough broth to include neighbours. A cook adds water and sends a portion next door. Which teaching connects these two points?",
     "options": [
-      "points",
-      "indoors",
-      "knees"
+      "Sharing soup",
+      "Walking with pride",
+      "Whom to greet"
     ],
-    "answer": "indoors",
-    "explanation": "Mum needs help getting groceries indoors.",
+    "answer": "Sharing soup",
+    "explanation": "Make enough broth to include neighbours. A cook adds water and sends a portion next door.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_path",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2625c"
     ]
   }
 ]

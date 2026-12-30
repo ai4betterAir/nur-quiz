@@ -1,20 +1,23 @@
 [
   {
-    "question": "What changed in Safa’s house at the start of the story?",
+    "question": "Allah creates by His command. Which detail helps illustrate bringing creation into existence?",
     "options": [
-      "A window broke",
-      "A door opened",
-      "The clock stopped at noon",
-      "The power went out"
+      "Crawling and walking animals share an origin",
+      "A man was raised after a hundred years",
+      "What He decrees comes into being"
     ],
-    "answer": "The power went out",
-    "explanation": "The dark room drew Safa’s attention to the sky.",
+    "answer": "What He decrees comes into being",
+    "explanation": "Allah creates by His command. What He decrees comes into being.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_sky",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "2:117"
     ]
   },
   {
@@ -171,22 +174,24 @@
     ]
   },
   {
-    "question": "Which word did the author use here? From the window, Safa can see the ____ and a patch of stars.",
+    "question": "Which situation best illustrates lights in the sky?",
     "options": [
-      "need",
-      "moon",
-      "sheet"
+      "Honey invites reflection on Allah’s signs",
+      "The moon is among the signs overhead",
+      "The Prophet ﷺ explained ihsan to his questioner"
     ],
-    "answer": "moon",
-    "explanation": "From the window, Safa can see the moon and a patch of stars.",
+    "answer": "The moon is among the signs overhead",
+    "explanation": "Allah placed a lamp and a shining moon in the heavens. The moon is among the signs overhead.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_sky",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "25:61"
     ]
   }
 ]

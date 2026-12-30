@@ -18,21 +18,23 @@
     ]
   },
   {
-    "question": "Why did the pencils stay still at first?",
+    "question": "Which situation best illustrates the pledge in Al-Fatihah?",
     "options": [
-      "The teacher had collected the books",
-      "The children were listening for a request",
-      "The page was blank",
-      "Everyone had finished writing"
+      "The surah named for the fig invites reflection on our design",
+      "The opening surah joins devotion with dependence",
+      "A camel's distress led to a warning to its owner"
     ],
-    "answer": "The children were listening for a request",
-    "explanation": "The group expected words asking for something and heard praise instead.",
+    "answer": "The opening surah joins devotion with dependence",
+    "explanation": "We worship Allah alone and seek His help. The opening surah joins devotion with dependence.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_opening",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "1:5"
     ]
   },
   {
@@ -92,21 +94,23 @@
     ]
   },
   {
-    "question": "What does “alone” mean in this sentence? “The worshipper glorifies Allah and praises Him, speaks of His blessed name and greatness, and affirms that He alone deserves worship.”",
+    "question": "What does Islam teach about Allah beyond time?",
     "options": [
-      "Two times",
-      "Only, to the exclusion of anyone else",
-      "In place of another option"
+      "Examine what you have sent ahead",
+      "He is the First and the Last",
+      "People did not create themselves"
     ],
-    "answer": "Only, to the exclusion of anyone else",
-    "explanation": "Here “alone” means “only, to the exclusion of anyone else”. The worshipper glorifies Allah and praises Him, speaks of His blessed name and greatness, and affirms that He alone deserves worship.",
+    "answer": "He is the First and the Last",
+    "explanation": "He is the First and the Last. His existence does not depend on creation.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_opening",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "57:3"
     ]
   },
   {
@@ -128,14 +132,14 @@
     ]
   },
   {
-    "question": "Which line is quoted from “Praise Before a Request”?",
+    "question": "He has no partner in dominion. What else does the source tell us about Allah’s sovereignty?",
     "options": [
-      "The class connects this with Qur’an 49:13, which speaks of people getting to know one another.",
-      "As the Prophet ﷺ rose from bowing, he said words meaning that Allah hears whoever praises Him.",
-      "Nadia’s reading group is looking for a request in the words of thanāʾ printed in their book."
+      "He needs no protector against weakness",
+      "Even an unspoken worry is known to Him",
+      "Mountains are pictured as fluffed wool"
     ],
-    "answer": "Nadia’s reading group is looking for a request in the words of thanāʾ printed in their book.",
-    "explanation": "In “Praise Before a Request” we read, “Nadia’s reading group is looking for a request in the words of thanāʾ printed in their book.”",
+    "answer": "He needs no protector against weakness",
+    "explanation": "Allah’s sovereignty — He has no partner in dominion. He needs no protector against weakness.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -143,42 +147,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "17:111"
     ]
   },
   {
-    "question": "What word is missing from this line? Can two ____ share an idea even when the words are different?",
+    "question": "Luqman warned his son against it. What does this show about the danger of shirk?",
     "options": [
-      "passages",
-      "clips",
-      "names"
+      "Giving Allah partners is a grave injustice",
+      "Rain produces fruits of different colours",
+      "Remember your Lord when you recall the omission"
     ],
-    "answer": "passages",
-    "explanation": "“Can two passages share an idea even when the words are different?”",
+    "answer": "Giving Allah partners is a grave injustice",
+    "explanation": "Giving Allah partners is a grave injustice. Luqman warned his son against it.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_opening",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "31:13"
     ]
   },
   {
-    "question": "Which word did the author use here? Nadia listens as her ____ explains the opening.",
+    "question": "He created all things. The One who creates deserves worship. Which teaching connects these two points?",
     "options": [
-      "teacher",
-      "companion",
-      "visitor"
+      "Allah as Creator",
+      "Lights in the sky",
+      "Animals and provision"
     ],
-    "answer": "teacher",
-    "explanation": "Nadia listens as her teacher explains the opening.",
+    "answer": "Allah as Creator",
+    "explanation": "Allah as Creator — He created all things. The One who creates deserves worship.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_opening",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "13:16"
     ]
   }
 ]

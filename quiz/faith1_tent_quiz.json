@@ -1,20 +1,23 @@
 [
   {
-    "question": "What rolled out after Omar finished his flags?",
+    "question": "What is important to understand about worship in the five pillars?",
     "options": [
-      "A spare peg",
-      "A toy wheel",
-      "A ball of string",
-      "A paper clip"
+      "Nuh mentioned Allah’s name",
+      "Establishing salah is a pillar",
+      "The Prophet ﷺ began with takbir"
     ],
-    "answer": "A spare peg",
-    "explanation": "The extra peg made Omar wonder whether he needed another label.",
+    "answer": "Establishing salah is a pillar",
+    "explanation": "Establishing salah is a pillar. Prayer is named alongside obligatory charity.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_tent",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:8"
     ]
   },
   {
@@ -93,14 +96,14 @@
     ]
   },
   {
-    "question": "What does “complete” mean in this sentence? “A kind visit matters even though the five flags are complete.”",
+    "question": "Which example fits this lesson? The testimony of faith is a pillar.",
     "options": [
-      "Look for something",
-      "Put things in order",
-      "Finished with nothing missing"
+      "The Sacred Mosque in Makkah is excepted from the comparison",
+      "The prayer includes peace for Allah’s righteous servants",
+      "It affirms Allah’s oneness and Muhammad’s messengership"
     ],
-    "answer": "Finished with nothing missing",
-    "explanation": "Here “complete” means “finished with nothing missing”. A kind visit matters even though the five flags are complete.",
+    "answer": "It affirms Allah’s oneness and Muhammad’s messengership",
+    "explanation": "The testimony of faith is a pillar. It affirms Allah’s oneness and Muhammad’s messengership.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -108,6 +111,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:8"
     ]
   },
   {
@@ -165,14 +171,14 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? He draws a path from the tent to his friend’s ____ instead.",
+    "question": "A voluntary fast is different from this pillar. What does this show about the annual fast among the pillars?",
     "options": [
-      "hall",
-      "library",
-      "house"
+      "The surah mentions Ibrahim and Musa",
+      "The Qur’an was sent down in this month",
+      "The specified month is Ramadan"
     ],
-    "answer": "house",
-    "explanation": "He draws a path from the tent to his friend’s house instead.",
+    "answer": "The specified month is Ramadan",
+    "explanation": "The specified month is Ramadan. A voluntary fast is different from this pillar.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -180,6 +186,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:8"
     ]
   }
 ]

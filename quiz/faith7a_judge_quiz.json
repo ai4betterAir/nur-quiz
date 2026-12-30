@@ -1,20 +1,22 @@
 [
   {
-    "question": "Which detail did Jamil initially overlook in the report?",
+    "question": "Refer the matter to Allah and the Messenger. A disputed ruling calls for evidence from revelation. Which topic best fits both details?",
     "options": [
-      "The age of the judge",
-      "The judge’s effort before deciding",
-      "The courtroom’s location",
-      "The time of the hearing"
+      "Grief at the death of Ibrahim",
+      "Entering a flourishing garden",
+      "Settling religious disagreements"
     ],
-    "answer": "The judge’s effort before deciding",
-    "explanation": "His friend drew attention to the work that came before the verdict.",
+    "answer": "Settling religious disagreements",
+    "explanation": "Refer the matter to Allah and the Messenger. A disputed ruling calls for evidence from revelation.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_judge",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "4:59"
     ]
   },
   {
@@ -93,14 +95,14 @@
     ]
   },
   {
-    "question": "What does “difference” mean in this sentence? “The report values genuine effort while preserving a difference between the outcomes.”",
+    "question": "What does Islam teach about a qualified judge’s sincere effort?",
     "options": [
-      "A way in which two things are unlike",
-      "A possibility of harm",
-      "A problem that takes effort to overcome"
+      "Turn to Allah in submission before punishment arrives",
+      "A correct judgement after striving brings two rewards",
+      "Seek Allah’s pleasure without expecting repayment"
     ],
-    "answer": "A way in which two things are unlike",
-    "explanation": "Here “difference” means “a way in which two things are unlike”. The report values genuine effort while preserving a difference between the outcomes.",
+    "answer": "A correct judgement after striving brings two rewards",
+    "explanation": "A correct judgement after striving brings two rewards. An honest error after that effort brings one.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -108,6 +110,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:7352"
     ]
   },
   {
@@ -147,39 +152,43 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? A casual guess does not meet the starting ____.",
+    "question": "Which principle is illustrated here? A family preference cannot establish a religious prohibition.",
     "options": [
-      "advice",
-      "condition",
-      "reason"
+      "Do not invent claims about what Allah permits or forbids",
+      "Do not bribe authorities to seize another person's property",
+      "Do not retain someone in order to cause harm"
     ],
-    "answer": "condition",
-    "explanation": "A casual guess does not meet the starting condition.",
+    "answer": "Do not invent claims about what Allah permits or forbids",
+    "explanation": "Do not invent claims about what Allah permits or forbids. A family preference cannot establish a religious prohibition.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_judge",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "16:116"
     ]
   },
   {
-    "question": "Which word completes this line as written? Jamil writes two ____ in the margin.",
+    "question": "Avoid asserting what you do not know. Which situation shows what this means?",
     "options": [
-      "interests",
-      "headings",
-      "ones"
+      "A free moment becomes an opportunity for devotion",
+      "A teacher checks evidence before promising a particular reward",
+      "A private commitment to change goes beyond an apology for show"
     ],
-    "answer": "headings",
-    "explanation": "Jamil writes two headings in the margin.",
+    "answer": "A teacher checks evidence before promising a particular reward",
+    "explanation": "Avoid asserting what you do not know. A teacher checks evidence before promising a particular reward.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_judge",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "17:36"
     ]
   }
 ]

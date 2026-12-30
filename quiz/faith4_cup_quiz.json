@@ -96,22 +96,24 @@
     ]
   },
   {
-    "question": "What does “speaker” mean in this sentence? “The speaker guarantees the reward.”",
+    "question": "Which detail is reported about the missing royal cup?",
     "options": [
-      "Someone looking at written words",
-      "Someone paying attention to sounds or speech",
-      "Someone saying something aloud"
+      "Gentleness kept the companions together",
+      "The ranks included jinn, humans and birds",
+      "A camel load was offered for its return"
     ],
-    "answer": "Someone saying something aloud",
-    "explanation": "Here “speaker” means “someone saying something aloud”. The speaker guarantees the reward.",
+    "answer": "A camel load was offered for its return",
+    "explanation": "A camel load was offered for its return. The announcement included a guarantee.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_cup",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "12:72"
     ]
   },
   {
@@ -134,60 +136,63 @@
     ]
   },
   {
-    "question": "Which line is quoted from “A Reward on the Road”?",
+    "question": "Grief did not end the search for the missing brothers. Which other detail belongs with this account of the search for Yusuf?",
     "options": [
-      "The teacher invites everyone to think of words that could help the friend.",
-      "Hanan puts the cup in her first column and a loaded camel in the second.",
-      "Every desk in Talha’s class has a picture of the cows in the king’s dream."
+      "The believers lost courage and disputed the order",
+      "A mountain could not protect him from the decree",
+      "Yaqub told his sons to keep hoping in Allah’s mercy"
     ],
-    "answer": "Hanan puts the cup in her first column and a loaded camel in the second.",
-    "explanation": "In “A Reward on the Road” we read, “Hanan puts the cup in her first column and a loaded camel in the second.”",
+    "answer": "Yaqub told his sons to keep hoping in Allah’s mercy",
+    "explanation": "Yaqub told his sons to keep hoping in Allah’s mercy. Grief did not end the search for the missing brothers.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_cup",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "12:87"
     ]
   },
   {
-    "question": "Which word completes this line as written? As her class reads the ____, Hanan divides her page into “Missing”, “Offered” and “Proved”.",
+    "question": "The other bags were checked first. What else does the source tell us about the search of the brothers’ bags?",
     "options": [
-      "exchange",
-      "team",
-      "machine"
+      "The passage also mentions guidance and mighty help",
+      "The opening verses of Al-Alaq were revealed",
+      "The cup was then taken from the brother’s bag"
     ],
-    "answer": "exchange",
-    "explanation": "As her class reads the exchange, Hanan divides her page into “Missing”, “Offered” and “Proved”.",
+    "answer": "The cup was then taken from the brother’s bag",
+    "explanation": "The other bags were checked first. The cup was then taken from the brother’s bag.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_cup",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "12:76"
     ]
   },
   {
-    "question": "Which word did the author use here? She needs more ____ before putting anyone’s name in the third column.",
+    "question": "What happened in the account of the search for the missing cup?",
     "options": [
-      "information",
-      "organiser",
-      "noon"
+      "A student speaks up kindly against cheating",
+      "A great fish swallowed him",
+      "A caller addressed the departing caravan"
     ],
-    "answer": "information",
-    "explanation": "She needs more information before putting anyone’s name in the third column.",
+    "answer": "A caller addressed the departing caravan",
+    "explanation": "The cup was placed in a brother’s bag. A caller addressed the departing caravan.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_cup",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "12:70-71"
     ]
   }
 ]

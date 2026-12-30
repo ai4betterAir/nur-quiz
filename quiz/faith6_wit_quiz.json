@@ -90,14 +90,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Riddle in the Rain”? “The bookseller said it started after the flower stall opened.”",
+    "question": "Verify information before acting. Which situation shows what this means?",
     "options": [
-      "His third question was who worked above the books.",
-      "He asked when the dripping began.",
-      "Three stallholders blamed the same leaking roof."
+      "A pupil resists measuring happiness by expensive possessions",
+      "A group checks a troubling report before accusing anyone",
+      "A planned good deed may be recorded even when unfulfilled"
     ],
-    "answer": "He asked when the dripping began.",
-    "explanation": "He asked when the dripping began. The bookseller said it started after the flower stall opened.",
+    "answer": "A group checks a troubling report before accusing anyone",
+    "explanation": "Verify information before acting. A group checks a troubling report before accusing anyone.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -105,17 +105,20 @@
     "sourceIds": [
       "ref-1",
       "book"
+    ],
+    "references": [
+      "49:6"
     ]
   },
   {
-    "question": "Which line is quoted from “A Riddle in the Rain”?",
+    "question": "What is important to understand about the harm of careless reporting?",
     "options": [
-      "A third follows the meal until the mat was taken away.",
-      "Each time, the Prophet ﷺ asked the same question.",
-      "A florist watered hanging baskets on the balcony."
+      "Acting ignorantly can hurt others and cause regret",
+      "Avoid becoming trapped in regret over what might have been",
+      "Adam and his wife acknowledged wronging themselves"
     ],
-    "answer": "A florist watered hanging baskets on the balcony.",
-    "explanation": "In “A Riddle in the Rain” we read, “A florist watered hanging baskets on the balcony.”",
+    "answer": "Acting ignorantly can hurt others and cause regret",
+    "explanation": "Acting ignorantly can hurt others and cause regret. A rumour could damage an innocent family's name.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -123,60 +126,69 @@
     "sourceIds": [
       "ref-1",
       "book"
+    ],
+    "references": [
+      "49:6"
     ]
   },
   {
-    "question": "What word is missing from this line? I asked a question that yesterday’s ____ could answer.",
+    "question": "A learner asks an honest question without searching a friend's bag. Which teaching helps explain this?",
     "options": [
-      "sunshine",
-      "house",
-      "teacher"
+      "Do not turn doubt into spying",
+      "Do not despair of Allah’s mercy",
+      "Allah considers hearts and actions"
     ],
-    "answer": "sunshine",
-    "explanation": "“I asked a question that yesterday’s sunshine could answer.”",
+    "answer": "Do not turn doubt into spying",
+    "explanation": "Do not turn doubt into spying. A learner asks an honest question without searching a friend's bag.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_wit",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "49:12"
     ]
   },
   {
-    "question": "What word is missing from this line? Three ____ blamed the same leaking roof.",
+    "question": "Which detail is most closely connected with hearing a slanderous rumour?",
     "options": [
-      "underlines",
-      "choices",
-      "stallholders"
+      "The Prophet ﷺ found moisture inside a heap of food",
+      "The household of Jafar was occupied by grief",
+      "Friends refuse to assume the worst about an absent classmate"
     ],
-    "answer": "stallholders",
-    "explanation": "Three stallholders blamed the same leaking roof.",
+    "answer": "Friends refuse to assume the worst about an absent classmate",
+    "explanation": "Think well of fellow believers. Friends refuse to assume the worst about an absent classmate.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_wit",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "24:12"
     ]
   },
   {
-    "question": "Which word did the author use here? Had it happened ____?",
+    "question": "Words treated lightly can be grave before Allah. A student stops circulating an accusation. Which subject do these details help explain?",
     "options": [
-      "yesterday",
-      "today",
-      "tonight"
+      "Rivalry over possessions",
+      "A borrower in genuine hardship",
+      "Repeating unverified allegations"
     ],
-    "answer": "yesterday",
-    "explanation": "Had it happened yesterday?",
+    "answer": "Repeating unverified allegations",
+    "explanation": "Words treated lightly can be grave before Allah. A student stops circulating an accusation.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_wit",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "24:15"
     ]
   }
 ]

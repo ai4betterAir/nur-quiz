@@ -75,39 +75,43 @@
     ]
   },
   {
-    "question": "What does “lesson” mean in this sentence? “His sister adds a bench for the lesson.”",
+    "question": "Which example helps explain prayer in the Prophet’s Mosque?",
     "options": [
-      "A piece of work to do",
-      "Something taught or learnt",
-      "An occasion when people come together"
+      "The Sacred Mosque in Makkah is excepted from the comparison",
+      "The later call marked the time to stop eating before a fast",
+      "The surah links this night with the sending down of the Qur’an"
     ],
-    "answer": "Something taught or learnt",
-    "explanation": "Here “lesson” means “something taught or learnt”. His sister adds a bench for the lesson.",
+    "answer": "The Sacred Mosque in Makkah is excepted from the comparison",
+    "explanation": "It has a special reward compared with ordinary mosques. The Sacred Mosque in Makkah is excepted from the comparison.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_map",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1190"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Gold Star on the Map”? “His sister asks whether that means it is the tallest building.”",
+    "question": "Which principle is illustrated here? Worshippers align before following the imam.",
     "options": [
-      "Bilal explains that the Prophet ﷺ described mosques as the places on earth dearest to Allah.",
-      "Beside the masjid he draws a gold star.",
-      "The library gets a book."
+      "Remember Allah during the appointed days",
+      "Sunset marks the time to break the fast",
+      "Straighten the lines for prayer"
     ],
-    "answer": "Beside the masjid he draws a gold star.",
-    "explanation": "Beside the masjid he draws a gold star. His sister asks whether that means it is the tallest building.",
+    "answer": "Straighten the lines for prayer",
+    "explanation": "Straighten the lines for prayer. Worshippers align before following the imam.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_map",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:723"
     ]
   },
   {
@@ -129,32 +133,34 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Gold Star on the Map”?",
+    "question": "Which lesson is most relevant to entering a mosque?",
     "options": [
-      "Yusuf places the prayer beside the block.",
-      "The teacher asks the class to make space.",
-      "The flats on the corner are much taller."
+      "Complete Hajj and Umrah for Allah",
+      "Pray two units before sitting",
+      "Ammar was shown how to use the hands"
     ],
-    "answer": "The flats on the corner are much taller.",
-    "explanation": "In “A Gold Star on the Map” we read, “The flats on the corner are much taller.”",
+    "answer": "Pray two units before sitting",
+    "explanation": "Pray two units before sitting. A visitor learns the greeting prayer of the mosque.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_map",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:444"
     ]
   },
   {
-    "question": "Which word did the author use here? The ____ gets a book.",
+    "question": "Mosques have a special place of honour. A learner recognises why a mosque deserves care. Which subject do these details help explain?",
     "options": [
-      "hall",
-      "room",
-      "library"
+      "Places beloved to Allah",
+      "Between two prostrations",
+      "The purpose of salah"
     ],
-    "answer": "library",
-    "explanation": "The library gets a book.",
+    "answer": "Places beloved to Allah",
+    "explanation": "Mosques have a special place of honour. A learner recognises why a mosque deserves care.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -162,24 +168,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:671"
     ]
   },
   {
-    "question": "Which word did the author use here? Bilal draws a map of his ____.",
+    "question": "Ask Allah to open the gates of mercy. Which situation shows what this means?",
     "options": [
-      "neighbourhood",
-      "month",
-      "pressure"
+      "A believer seeks mercy after receiving guidance",
+      "A worshipper remembers mercy at the entrance",
+      "A person avoids displaying a long garment to boast"
     ],
-    "answer": "neighbourhood",
-    "explanation": "Bilal draws a map of his neighbourhood.",
+    "answer": "A worshipper remembers mercy at the entrance",
+    "explanation": "Ask Allah to open the gates of mercy. A worshipper remembers mercy at the entrance.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_map",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:713a"
     ]
   }
 ]

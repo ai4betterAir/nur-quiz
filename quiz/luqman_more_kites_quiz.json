@@ -1,20 +1,23 @@
 [
   {
-    "question": "What was missing at the park on Saturday morning?",
+    "question": "A student tries a better method instead of giving up. What lesson does this illustrate?",
     "options": [
-      "A red tail",
-      "A kite",
-      "Trees",
-      "Wind"
+      "The Prophet ﷺ led the believers in rows",
+      "Pursue what benefits you and seek Allah’s help",
+      "Seek Allah’s pleasure without expecting repayment"
     ],
-    "answer": "Wind",
-    "explanation": "The leaves and the tail hung still because there was no breeze.",
+    "answer": "Pursue what benefits you and seek Allah’s help",
+    "explanation": "Pursue what benefits you and seek Allah’s help. A student tries a better method instead of giving up.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_kites",
     "sourceIds": [
-      "book"
+      "book",
+      "effort"
+    ],
+    "references": [
+      "muslim:2664"
     ]
   },
   {
@@ -128,21 +131,23 @@
     ]
   },
   {
-    "question": "What does “arrange” mean in this sentence? “There is just one thing he cannot arrange for Saturday.”",
+    "question": "What should a Muslim remember about the believer in hardship?",
     "options": [
-      "Put things in order",
-      "Make something different",
-      "Look for something"
+      "The vines were surrounded by date palms",
+      "The surah warns against showing off",
+      "Patience can make adversity beneficial"
     ],
-    "answer": "Put things in order",
-    "explanation": "Here “arrange” means “put things in order”. There is just one thing he cannot arrange for Saturday.",
+    "answer": "Patience can make adversity beneficial",
+    "explanation": "Patience can make adversity beneficial. A setback becomes a chance to remain steadfast.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_kites",
     "sourceIds": [
-      "book",
-      "effort"
+      "book"
+    ],
+    "references": [
+      "muslim:2999"
     ]
   },
   {
@@ -164,14 +169,14 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Kite That Flew on Sunday”?",
+    "question": "Which example fits this lesson? Avoid becoming trapped in regret over what might have been.",
     "options": [
-      "The next morning Dad remembered the lantern.",
-      "The leaves on the trees hung perfectly still.",
-      "Hamid and his friend walk back to the field."
+      "A worshipper asks for bad traits to be turned away",
+      "A person learns from a loss and accepts Allah’s decree",
+      "A pupil checks the original source of a surprising claim"
     ],
-    "answer": "The leaves on the trees hung perfectly still.",
-    "explanation": "In “The Kite That Flew on Sunday” we read, “The leaves on the trees hung perfectly still.”",
+    "answer": "A person learns from a loss and accepts Allah’s decree",
+    "explanation": "Avoid becoming trapped in regret over what might have been. A person learns from a loss and accepts Allah’s decree.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -179,6 +184,9 @@
     "sourceIds": [
       "book",
       "effort"
+    ],
+    "references": [
+      "muslim:2664"
     ]
   }
 ]

@@ -40,7 +40,7 @@ const readings = {
     "In the morning he returned the book and apologised for laughing. This time, when he wished Yusuf peace, he knew what he wanted his words to mean."
   ],
   guide_iblis_rebellion: [
-    "When Allah commanded the angels to bow before Adam, they obeyed. Iblis refused. Surah al-Kahf tells us that Iblis was one of the jinn. He disobeyed his Lord’s command.",
+    "When Allah commanded the angels to bow before Adam, they obeyed. Iblis refused. Surah al-Kahf tells us that Iblis was one of the jinn. He disobeyed his Lord’s command. He claimed that being created from fire made him better than Adam, who was created from clay.",
     "Iblis made a request. He asked for time until the day people would be raised again. The reply granted him time until an appointed moment. Notice how the words of the request differ from the reply.",
     "Iblis swore by Allah’s might that he would try to mislead people, except Allah’s devoted servants. In Surah al-Araf he describes approaching them from in front and behind, from their right and their left.",
     "When reading this account in the book Early Days, you may come across the names Azazeel and al-Harith. They appear in reports attributed to Ibn Abbas. We can tell the account of the refusal from the Qur’an itself and keep those later reports distinct."

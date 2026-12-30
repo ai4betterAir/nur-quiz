@@ -1,38 +1,42 @@
 [
   {
-    "question": "What rolled out when Laila lifted her quilt?",
+    "question": "Perform wudu and lie on the right side. Bedtime includes a prayer of trust. Which subject do these details help explain?",
     "options": [
-      "A button",
-      "A crumb",
-      "A marble",
-      "A bead"
+      "Preparing to worship at the mosque",
+      "Preparing for Jumuah",
+      "Preparing for sleep"
     ],
-    "answer": "A crumb",
-    "explanation": "The dry crumb reminded Laila to brush down the bedding.",
+    "answer": "Preparing for sleep",
+    "explanation": "Perform wudu and lie on the right side. Bedtime includes a prayer of trust.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_quilt",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:6311"
     ]
   },
   {
-    "question": "Which picture did Laila wait until morning to draw?",
+    "question": "Abu Hurayrah learnt about protection through the night. What lesson does this illustrate?",
     "options": [
-      "Sunlight",
-      "The cloth",
-      "The crumb",
-      "The quilt"
+      "Offer prayer at its proper time",
+      "Recite Ayat al-Kursi at bedtime",
+      "Mention Allah’s name before eating"
     ],
-    "answer": "Sunlight",
-    "explanation": "She kept the second page for the moment she woke up.",
+    "answer": "Recite Ayat al-Kursi at bedtime",
+    "explanation": "Recite Ayat al-Kursi at bedtime. Abu Hurayrah learnt about protection through the night.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_quilt",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:2311"
     ]
   },
   {
@@ -93,22 +97,24 @@
     ]
   },
   {
-    "question": "What does “empty” mean in this sentence? “He draws the empty fireplace beside her picture.”",
+    "question": "Which example helps explain waking from sleep?",
     "options": [
-      "Containing nothing",
-      "Not meant for everyone to see or hear",
-      "Making little noise"
+      "The morning prayer recalls the resurrection",
+      "The journey began with a request for guidance",
+      "The challenge concerns the origin of the Qur’an"
     ],
-    "answer": "Containing nothing",
-    "explanation": "Here “empty” means “containing nothing”. He draws the empty fireplace beside her picture.",
+    "answer": "The morning prayer recalls the resurrection",
+    "explanation": "Praise Allah for restoring life. The morning prayer recalls the resurrection.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_quilt",
     "sourceIds": [
-      "text-1",
-      "text-3",
+      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:6324"
     ]
   },
   {
@@ -150,41 +156,44 @@
     ]
   },
   {
-    "question": "Which line is quoted from “A Crumb Under the Quilt”?",
+    "question": "He recited Al-Ikhlas, Al-Falaq and An-Nas. Which other detail belongs with this account of the Prophet’s bedtime recitation?",
     "options": [
-      "When she starts with her right hand, he lifts his left.",
-      "Dad reads the report about shaking out the bedding.",
-      "Maryam writes her teacher’s name under the kite."
+      "A new coat becomes an occasion for supplication",
+      "He wiped his hands over his body after recitation",
+      "Fajr has a special place in the daily routine"
     ],
-    "answer": "Dad reads the report about shaking out the bedding.",
-    "explanation": "In “A Crumb Under the Quilt” we read, “Dad reads the report about shaking out the bedding.”",
+    "answer": "He wiped his hands over his body after recitation",
+    "explanation": "The Prophet’s bedtime recitation — He recited Al-Ikhlas, Al-Falaq and An-Nas. He wiped his hands over his body after recitation.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_quilt",
     "sourceIds": [
-      "text-1",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:5017"
     ]
   },
   {
-    "question": "What word is missing from this line? Laila adds the ____ of a cloth to her picture.",
+    "question": "Which statement best explains household safety at night?",
     "options": [
-      "corner",
-      "entrance",
-      "edge"
+      "Approach calmly without running",
+      "The testimony of faith is a pillar",
+      "Put out lamps and secure the home"
     ],
-    "answer": "corner",
-    "explanation": "Laila adds the corner of a cloth to her picture.",
+    "answer": "Put out lamps and secure the home",
+    "explanation": "Put out lamps and secure the home. Practical care accompanies remembrance before resting.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_quilt",
     "sourceIds": [
-      "text-1",
       "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:6293"
     ]
   }
 ]

@@ -1,38 +1,43 @@
 [
   {
-    "question": "What were the classes making together?",
+    "question": "Which lesson is most relevant to restoring brotherhood?",
     "options": [
-      "A wall hanging",
-      "A set of books",
-      "A school gate",
-      "A wooden bench"
+      "Make peace between believers",
+      "People may give by night or day",
+      "Make room when asked"
     ],
-    "answer": "A wall hanging",
-    "explanation": "Each class stitched part of the same hanging.",
+    "answer": "Make peace between believers",
+    "explanation": "Make peace between believers. Two classmates help friends settle a quarrel.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_thread",
     "sourceIds": [
+      "text-2",
       "book"
+    ],
+    "references": [
+      "49:10"
     ]
   },
   {
-    "question": "What does ummah mean in Amal’s lesson?",
+    "question": "The better person initiates the greeting. A friend breaks a silence by offering salam. Which topic best fits both details?",
     "options": [
-      "A community",
-      "A piece of thread",
-      "A single colour",
-      "A town square"
+      "Praying for parents",
+      "Ending estrangement",
+      "Cooperation in good"
     ],
-    "answer": "A community",
-    "explanation": "The word describes people joined together as a community.",
+    "answer": "Ending estrangement",
+    "explanation": "The better person initiates the greeting. A friend breaks a silence by offering salam.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_thread",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "muslim:2560a"
     ]
   },
   {
@@ -93,41 +98,43 @@
     ]
   },
   {
-    "question": "What does “different” mean in this sentence? “The classes speak different languages at home, but they worship Allah together when they meet.”",
+    "question": "Working quietly for reconciliation has value. Which situation shows what this means?",
     "options": [
-      "Unlike something else",
-      "Kept apart",
-      "Already known or recognised"
+      "A wage earner considers the needs of an elderly father",
+      "A trusted adult brings two families together privately",
+      "A writer records the agreed amount without reducing it"
     ],
-    "answer": "Unlike something else",
-    "explanation": "Here “different” means “unlike something else”. The classes speak different languages at home, but they worship Allah together when they meet.",
+    "answer": "A trusted adult brings two families together privately",
+    "explanation": "Working quietly for reconciliation has value. A trusted adult brings two families together privately.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_thread",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "4:114"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Class That Spans Three Towns”? “Amal leaves a little of the joining thread visible.”",
+    "question": "Which principle is illustrated here? A mediator passes on each side's kind remarks.",
     "options": [
-      "Each piece has its own colours.",
-      "They agree to stitch the two pieces side by side and use a shared border.",
-      "The third class listens to both groups."
+      "Protect people from being seen unexpectedly",
+      "A promise is a responsibility before Allah",
+      "Convey good words to bring people together"
     ],
-    "answer": "They agree to stitch the two pieces side by side and use a shared border.",
-    "explanation": "They agree to stitch the two pieces side by side and use a shared border. Amal leaves a little of the joining thread visible.",
+    "answer": "Convey good words to bring people together",
+    "explanation": "Convey good words to bring people together. A mediator passes on each side's kind remarks.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_thread",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:2692"
     ]
   },
   {
@@ -150,41 +157,43 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Trouble starts when two groups both want their piece in the ____.",
+    "question": "Which example helps explain a strained marriage?",
     "options": [
-      "permission",
-      "rain",
-      "middle"
+      "Spouses discuss an agreement instead of ignoring a dispute",
+      "A newcomer looks for space instead of displacing someone",
+      "A child adds a prayer for mercy when returning salam"
     ],
-    "answer": "middle",
-    "explanation": "Trouble starts when two groups both want their piece in the middle.",
+    "answer": "Spouses discuss an agreement instead of ignoring a dispute",
+    "explanation": "A fair settlement can help a couple. Spouses discuss an agreement instead of ignoring a dispute.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_thread",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "4:128"
     ]
   },
   {
-    "question": "Which word did the author use here? Each ____ has its own colours.",
+    "question": "Which topic does this guidance most directly address? Show kindness and justice.",
     "options": [
-      "behalf",
-      "prayer",
-      "piece"
+      "Allah’s promise to His Messenger",
+      "Dealing with peaceful people of another faith",
+      "Pressure to worship another besides Allah"
     ],
-    "answer": "piece",
-    "explanation": "Each piece has its own colours.",
+    "answer": "Dealing with peaceful people of another faith",
+    "explanation": "Show kindness and justice. A Muslim helps a non-Muslim neighbour fairly.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_thread",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "60:8"
     ]
   }
 ]

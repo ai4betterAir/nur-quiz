@@ -1,56 +1,63 @@
 [
   {
-    "question": "Which story did Ali ask to hear?",
+    "question": "Which situation best illustrates this point? Allah has created a remedy for disease.",
     "options": [
-      "A book of jokes",
-      "The kite story",
-      "A long adventure",
-      "A story about a boat"
+      "The Prophet ﷺ found moisture inside a heap of food",
+      "The report encourages hope without promising a particular cure",
+      "Separation does not remove the duty of good treatment"
     ],
-    "answer": "The kite story",
-    "explanation": "Usman let Ali choose what he wanted to hear.",
+    "answer": "The report encourages hope without promising a particular cure",
+    "explanation": "Allah has created a remedy for disease. The report encourages hope without promising a particular cure.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_visit",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:5678"
     ]
   },
   {
-    "question": "What clue made Usman put the other books away?",
+    "question": "Which detail is most closely connected with praying for a sick person?",
     "options": [
-      "Ali asked for another chapter",
-      "Ali was closing his eyes",
-      "The bag was too small",
-      "The kite story had no pictures"
+      "The stated period concerns bereavement",
+      "A difficult period need not end in despair",
+      "The prayer recognises Allah as the Healer"
     ],
-    "answer": "Ali was closing his eyes",
-    "explanation": "Ali seemed tired, so Usman paused and gave him space.",
+    "answer": "The prayer recognises Allah as the Healer",
+    "explanation": "Ask the Lord of people to remove harm. The prayer recognises Allah as the Healer.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_visit",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5743"
     ]
   },
   {
-    "question": "Usman has two more books to read when Ali looks tired. Which offer best fits the visit?",
+    "question": "Visiting an ill Muslim is a recognised duty of care. A friend arranges a considerate visit. Which teaching connects these two points?",
     "options": [
-      "“Shall I save the rest for another day?”",
-      "“Shall I read twice as fast?”",
-      "“Can you read the long story to me instead?”",
-      "“Can we invite more friends now?”"
+      "Admitting a limit",
+      "The shares of parents",
+      "Visiting the sick"
     ],
-    "answer": "“Shall I save the rest for another day?”",
-    "explanation": "A brief visit and a gentle offer to stop let Ali rest without making him feel obliged to listen.",
+    "answer": "Visiting the sick",
+    "explanation": "Visiting an ill Muslim is a recognised duty of care. A friend arranges a considerate visit.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_visit",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:1240"
     ]
   },
   {
@@ -91,32 +98,34 @@
     ]
   },
   {
-    "question": "What does “compare” mean in this sentence? “At home they compare two prayers.”",
+    "question": "The report mentions the prick of a thorn. What else does the source tell us about suffering and forgiveness?",
     "options": [
-      "Look for similarities and differences",
-      "Refer to something briefly",
-      "Make something easier to understand"
+      "Even a small injury can expiate sins",
+      "Devotion must leave room for rest",
+      "Hearing, sight and heart will be questioned"
     ],
-    "answer": "Look for similarities and differences",
-    "explanation": "Here “compare” means “look for similarities and differences”. At home they compare two prayers.",
+    "answer": "Even a small injury can expiate sins",
+    "explanation": "Even a small injury can expiate sins. The report mentions the prick of a thorn.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_visit",
     "sourceIds": [
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:5641"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Shortest Story in the Bag”? “Usman brings a book of jokes, a long adventure and a tiny story about a kite.”",
+    "question": "What does Islam teach about supplication for pain?",
     "options": [
-      "Usman notices who is speaking in each case.",
-      "By the last page he is closing his eyes.",
-      "Ali asks for the kite story."
+      "The condition of the heart affects the whole body",
+      "The Prophet ﷺ shed tears for his son",
+      "The Prophet ﷺ taught placing a hand where it hurts"
     ],
-    "answer": "Ali asks for the kite story.",
-    "explanation": "Usman brings a book of jokes, a long adventure and a tiny story about a kite. Ali asks for the kite story.",
+    "answer": "The Prophet ﷺ taught placing a hand where it hurts",
+    "explanation": "The Prophet ﷺ taught placing a hand where it hurts. The supplication seeks protection from the pain.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -124,6 +133,9 @@
     "sourceIds": [
       "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2202"
     ]
   },
   {

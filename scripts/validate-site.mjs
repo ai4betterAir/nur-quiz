@@ -154,6 +154,16 @@ for (const [, id, data] of dashboard.matchAll(/data-life="([^"]+)" data-test="([
 for (const [, file] of dashboard.matchAll(/data-collection="(assets\/topics-[\w-]+\.json)\?v=[^"]+"/g)) {
   for (const [id, lesson] of Object.entries(JSON.parse(read(file)))) {
     checkLesson(id, lesson.quiz, lesson.paragraphs);
+    const {quizBank} = JSON.parse(read("stories/" + id + ".json"));
+    const questions = JSON.parse(read("quiz/" + quizBank + "_quiz.json"));
+    for (const [i, q] of questions.entries()) {
+      if (!Object.hasOwn(q, "references")) continue;
+      const entry = references.lookup(q.question, q.answer, q.explanation);
+      if (entry?.id !== id || entry.kind !== "source" || !entry.codes.length ||
+          JSON.stringify(q.references) !== JSON.stringify(entry.codes)) {
+        errors.push(id + " question " + (i + 1) + " has inconsistent answer references");
+      }
+    }
   }
 }
 for (const [, id] of dashboard.matchAll(/data-story="([^"]+)"/g)) {

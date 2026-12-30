@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “different” mean in this sentence? “Saʿd ibn Abī Waqqāṣ and Saʿīd ibn Zayd are two different Companions.”",
+    "question": "The report also includes Uthman and Ali. Which other detail belongs with this account of companions promised Paradise?",
     "options": [
-      "Unlike something else",
-      "One specific thing among several",
-      "Kept apart"
+      "Dhul-Qarnayn called for blocks of iron",
+      "The ropes and staffs appeared to move",
+      "Abu Bakr and Umar are among those named"
     ],
-    "answer": "Unlike something else",
-    "explanation": "Here “different” means “unlike something else”. Saʿd ibn Abī Waqqāṣ and Saʿīd ibn Zayd are two different Companions.",
+    "answer": "Abu Bakr and Umar are among those named",
+    "explanation": "Abu Bakr and Umar are among those named. The report also includes Uthman and Ali.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,6 +109,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "tirmidhi:3747"
     ]
   },
   {
@@ -130,57 +133,63 @@
     ]
   },
   {
-    "question": "Who reads the full names aloud?",
+    "question": "He was trusted to gather written revelation. Which point about Zayd’s responsibility completes the picture?",
     "options": [
-      "Sami",
-      "Nabil",
-      "Dawud"
+      "His experience writing for the Prophet ﷺ mattered",
+      "The advice to act rightly is followed by perseverance",
+      "Believers who do good are promised a fine reward"
     ],
-    "answer": "Sami",
-    "explanation": "Sami reads the full names aloud.",
+    "answer": "His experience writing for the Prophet ﷺ mattered",
+    "explanation": "Zayd’s responsibility — He was trusted to gather written revelation. His experience writing for the Prophet ﷺ mattered.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_names",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4986"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Two Almost Matching Names”?",
+    "question": "Abu Bakr freed Bilal. Umar spoke highly of both men. Which subject do these details help explain?",
     "options": [
-      "Years later, ʿUthmān asked other Companions whether they remembered what the Prophet ﷺ had promised the person who provided the well.",
-      "The other slips name Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, az-Zubayr, ʿAbd ar-Raḥmān ibn ʿAwf and Abū ʿUbaydah ibn al-Jarrāḥ.",
-      "Mūsā tells his young companion that he will keep going until he reaches the meeting of the two seas."
+      "Sulayman’s death",
+      "Nuh’s perseverance",
+      "Bilal’s freedom"
     ],
-    "answer": "The other slips name Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, az-Zubayr, ʿAbd ar-Raḥmān ibn ʿAwf and Abū ʿUbaydah ibn al-Jarrāḥ.",
-    "explanation": "In “Two Almost Matching Names” we read, “The other slips name Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥah, az-Zubayr, ʿAbd ar-Raḥmān ibn ʿAwf and Abū ʿUbaydah ibn al-Jarrāḥ.”",
+    "answer": "Bilal’s freedom",
+    "explanation": "Abu Bakr freed Bilal. Umar spoke highly of both men.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_names",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3754"
     ]
   },
   {
-    "question": "What word is missing from this line? His ____ says “Ten named in this report”.",
+    "question": "Which statement accurately describes the companions dearest to the Prophet ﷺ?",
     "options": [
-      "cooking",
-      "heading",
-      "recording"
+      "He was charged with prayer and charity",
+      "He acknowledged suffering while praising Allah’s mercy",
+      "He named Aishah when asked whom he loved most"
     ],
-    "answer": "heading",
-    "explanation": "His heading says “Ten named in this report”.",
+    "answer": "He named Aishah when asked whom he loved most",
+    "explanation": "He named Aishah when asked whom he loved most. Among men he named her father Abu Bakr.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_names",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3662"
     ]
   }
 ]

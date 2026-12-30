@@ -1,20 +1,23 @@
 [
   {
-    "question": "What were the children about to use to change their notes?",
+    "question": "Which situation best illustrates washing once during wudu?",
     "options": [
-      "A stamp",
-      "A bookmark",
-      "An eraser",
-      "A ruler"
+      "A guest takes only what can be eaten",
+      "Anas carried water for the Prophet ﷺ",
+      "Ibn Abbas narrated this practice"
     ],
-    "answer": "An eraser",
-    "explanation": "They checked their sources before rubbing anything out.",
+    "answer": "Ibn Abbas narrated this practice",
+    "explanation": "A report describes one washing of each washed part. Ibn Abbas narrated this practice.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_once",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:157"
     ]
   },
   {
@@ -95,22 +98,24 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “Their teacher also reminds them that wiping the head has its own instructions.”",
+    "question": "Which statement best explains Uthman’s demonstration of wudu?",
     "options": [
-      "Someone who has come to see a person or place",
-      "Someone who helps others learn",
-      "Someone living nearby"
+      "Straighten the lines for prayer",
+      "Avoid abusive talk and fighting",
+      "He washed the face three times"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. Their teacher also reminds them that wiping the head has its own instructions.",
+    "answer": "He washed the face three times",
+    "explanation": "He washed the face three times. He showed how he had seen the Prophet ﷺ perform ablution.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_once",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:159"
     ]
   },
   {
@@ -133,60 +138,63 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Two Accounts at the Basin”?",
+    "question": "The head is wiped. Wiping and washing are distinguished in the verse. Which subject do these details help explain?",
     "options": [
-      "Hamza reads the washing instructions in Qur’an 5:6.",
-      "Both parts of that note matter when describing the account.",
-      "Haris and Afia add the names of the reports to their notes."
+      "The head in wudu",
+      "The purpose of salah",
+      "The road to Madyan"
     ],
-    "answer": "Haris and Afia add the names of the reports to their notes.",
-    "explanation": "In “Two Accounts at the Basin” we read, “Haris and Afia add the names of the reports to their notes.”",
+    "answer": "The head in wudu",
+    "explanation": "The head is wiped. Wiping and washing are distinguished in the verse.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_once",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "5:6"
     ]
   },
   {
-    "question": "What word is missing from this line? They open their ____ again before either of them reaches for an eraser.",
+    "question": "The Prophet ﷺ used a mudd of water. Which example best illustrates this teaching?",
     "options": [
-      "actions",
-      "books",
-      "wuḍūʾ"
+      "A modest quantity was sufficient",
+      "A student plans an outing around salah",
+      "A family rises to eat before dawn"
     ],
-    "answer": "books",
-    "explanation": "They open their books again before either of them reaches for an eraser.",
+    "answer": "A modest quantity was sufficient",
+    "explanation": "The Prophet ﷺ used a mudd of water. A modest quantity was sufficient.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_once",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:201"
     ]
   },
   {
-    "question": "Which word completes this line as written? The Grade 4 chapter separates what is required for washing the face from the ____ of washing it three times.",
+    "question": "The verse forbids approaching prayer while intoxicated. What else does the source tell us about readiness to pray?",
     "options": [
-      "practice",
-      "faith",
-      "knowledge"
+      "A human voice was chosen to call people to prayer",
+      "A single final unit makes the total odd",
+      "A person must be aware of the words being said"
     ],
-    "answer": "practice",
-    "explanation": "The Grade 4 chapter separates what is required for washing the face from the practice of washing it three times.",
+    "answer": "A person must be aware of the words being said",
+    "explanation": "A person must be aware of the words being said. The verse forbids approaching prayer while intoxicated.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_once",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "4:43"
     ]
   }
 ]

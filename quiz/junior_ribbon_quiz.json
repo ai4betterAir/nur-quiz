@@ -118,60 +118,64 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Two Ribbons in One Notebook”?",
+    "question": "Making worship a performance carries a warning. A person publicises private devotion in pursuit of fame. Which topic best fits both details?",
     "options": [
-      "Sami puts the verse beside his bed.",
-      "A loose page mentions sincerity.",
-      "Yusuf lays a blue ribbon on a family tree."
+      "Attributing words to the Prophet ﷺ",
+      "Seeking a reputation through deeds",
+      "Decisions affecting an infant"
     ],
-    "answer": "A loose page mentions sincerity.",
-    "explanation": "In “Two Ribbons in One Notebook” we read, “A loose page mentions sincerity.”",
+    "answer": "Seeking a reputation through deeds",
+    "explanation": "Making worship a performance carries a warning. A person publicises private devotion in pursuit of fame.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_ribbon",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:6499"
     ]
   },
   {
-    "question": "Which word did the author use here? Nadir draws a small arrow between the ____ to show the shared theme.",
+    "question": "What does Islam teach about outward appearances?",
     "options": [
-      "colours",
-      "notebooks",
-      "plants"
+      "The Hereafter is better and more lasting",
+      "Do not turn doubt into spying",
+      "Allah considers hearts and actions"
     ],
-    "answer": "notebooks",
-    "explanation": "Nadir draws a small arrow between the notebooks to show the shared theme.",
+    "answer": "Allah considers hearts and actions",
+    "explanation": "Allah considers hearts and actions. An impressive appearance reveals little about motives.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_ribbon",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2564c"
     ]
   },
   {
-    "question": "Which word completes this line as written? Next to the report he writes two ____.",
+    "question": "Which detail is most closely connected with the purpose of devotion?",
     "options": [
-      "names",
-      "directions",
-      "details"
+      "A witness distinguishes observation from guesswork",
+      "A worshipper keeps devotion directed to Allah alone",
+      "A worshipper asks for bad traits to be turned away"
     ],
-    "answer": "names",
-    "explanation": "Next to the report he writes two names.",
+    "answer": "A worshipper keeps devotion directed to Allah alone",
+    "explanation": "Worship Allah sincerely. A worshipper keeps devotion directed to Allah alone.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_ribbon",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "98:5"
     ]
   },
   {

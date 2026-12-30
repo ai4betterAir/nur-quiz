@@ -1,20 +1,23 @@
 [
   {
-    "question": "What symbol did Nura use for the baby’s place?",
+    "question": "What do we learn about the Prophet’s early loss?",
     "options": [
-      "A lantern",
-      "A leaf",
-      "A cradle",
-      "A star"
+      "Allah gave him shelter as an orphan",
+      "Exchanging salam helps build love",
+      "Stand with people who are truthful"
     ],
-    "answer": "A cradle",
-    "explanation": "The cradle marks the starting point of her drawing.",
+    "answer": "Allah gave him shelter as an orphan",
+    "explanation": "Allah gave him shelter as an orphan. A child without parental protection found care.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_family",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "93:6"
     ]
   },
   {
@@ -123,54 +126,63 @@
     ]
   },
   {
-    "question": "Which line is quoted from “Looking Up from the Cradle”?",
+    "question": "The reminder of shelter is followed by a duty towards orphans. Which other detail belongs with this account of caring for others after receiving care?",
     "options": [
-      "Both slips belong on the same page.",
-      "Nura traces the line back down.",
-      "Maryam writes ʿAlī’s name twice."
+      "Gratitude should shape how vulnerable children are treated",
+      "A man asking for advice received the same brief reminder",
+      "A child without a gift asks Allah to reward a helper"
     ],
-    "answer": "Nura traces the line back down.",
-    "explanation": "In “Looking Up from the Cradle” we read, “Nura traces the line back down.”",
+    "answer": "Gratitude should shape how vulnerable children are treated",
+    "explanation": "The reminder of shelter is followed by a duty towards orphans. Gratitude should shape how vulnerable children are treated.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_family",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "93:6-9"
     ]
   },
   {
-    "question": "Which word completes this line as written? The ____ names his mother as Āminah and his father as ʿAbdullāh.",
+    "question": "Allah draws attention to contrasting times of day. Morning brightness gives way to a still night. Which topic best fits both details?",
     "options": [
-      "textbook",
-      "recording",
-      "list"
+      "The reward for a good deed",
+      "The walk of Allah’s servants",
+      "The opening signs in Ad-Duha"
     ],
-    "answer": "textbook",
-    "explanation": "The textbook names his mother as Āminah and his father as ʿAbdullāh.",
+    "answer": "The opening signs in Ad-Duha",
+    "explanation": "Allah draws attention to contrasting times of day. Morning brightness gives way to a still night.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_family",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "93:1-2"
     ]
   },
   {
-    "question": "What word is missing from this line? She wants to show how a father and grandfather are related to the same ____.",
+    "question": "A volunteer explains kindly that no parcels remain. Which other detail belongs with this account of responding to a person who asks?",
     "options": [
-      "child",
-      "neighbour",
-      "baby"
+      "Do not drive a petitioner away harshly",
+      "Do not turn away in contempt",
+      "Do not search out private faults"
     ],
-    "answer": "child",
-    "explanation": "She wants to show how a father and grandfather are related to the same child.",
+    "answer": "Do not drive a petitioner away harshly",
+    "explanation": "Do not drive a petitioner away harshly. A volunteer explains kindly that no parcels remain.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_family",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "93:10"
     ]
   }
 ]

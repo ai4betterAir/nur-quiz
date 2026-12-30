@@ -1,38 +1,43 @@
 [
   {
-    "question": "What did Farah put between the pages?",
+    "question": "The Prophet ﷺ taught words of greeting and testimony. The prayer includes peace for Allah’s righteous servants. Which topic best fits both details?",
     "options": [
-      "A photograph",
-      "A paper flower",
-      "A yellow bookmark",
-      "A blue thread"
+      "The earlier direction of prayer",
+      "The seated testimony",
+      "The timing of iftar"
     ],
-    "answer": "A yellow bookmark",
-    "explanation": "The bookmark marked the report she was reading.",
+    "answer": "The seated testimony",
+    "explanation": "The Prophet ﷺ taught words of greeting and testimony. The prayer includes peace for Allah’s righteous servants.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_bookmark",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:831"
     ]
   },
   {
-    "question": "Which action was missed after the second unit?",
+    "question": "Which posture did the Prophet ﷺ once miss after the first two units before performing the prostrations of forgetfulness?",
     "options": [
-      "Beginning the prayer",
-      "Calling the adhān",
-      "Sitting",
-      "Washing"
+      "The first bow",
+      "The first sitting",
+      "The opening standing position"
     ],
-    "answer": "Sitting",
-    "explanation": "The report describes rising instead of sitting.",
+    "answer": "The first sitting",
+    "explanation": "He stood after two units instead of sitting, then made two prostrations before concluding the prayer.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_bookmark",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1224"
     ]
   },
   {
@@ -92,21 +97,23 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “The teacher calls these prostrations sujūd al-sahw.”",
+    "question": "A greeting did not receive a spoken reply during salah. Which teaching helps explain this?",
     "options": [
-      "Someone who helps others learn",
-      "Someone who has come to see a person or place",
-      "Someone living nearby"
+      "The Prophet ﷺ explained that a worshipper is already occupied",
+      "The Prophet ﷺ sought forgiveness more than seventy times a day",
+      "The Prophet ﷺ described himself as a grateful servant"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. The teacher calls these prostrations sujūd al-sahw.",
+    "answer": "The Prophet ﷺ explained that a worshipper is already occupied",
+    "explanation": "The Prophet ﷺ explained that a worshipper is already occupied. A greeting did not receive a spoken reply during salah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_bookmark",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1199"
     ]
   },
   {
@@ -146,32 +153,34 @@
     ]
   },
   {
-    "question": "What word is missing from this line? She will ask her ____ about other cases.",
+    "question": "Which example fits this lesson? Al-Fatihah holds an essential place.",
     "options": [
-      "neighbour",
-      "teacher",
-      "friend"
+      "The instruction followed teaching about prayer",
+      "The report specifically names the opening surah",
+      "The account describes Musa advising the Prophet ﷺ"
     ],
-    "answer": "teacher",
-    "explanation": "She will ask her teacher about other cases.",
+    "answer": "The report specifically names the opening surah",
+    "explanation": "Al-Fatihah holds an essential place. The report specifically names the opening surah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_bookmark",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:756"
     ]
   },
   {
-    "question": "Which word completes this line as written? She replaces that with “for certain mistakes” because the ____ depends on what happened.",
+    "question": "What should a Muslim remember about forgetting the first sitting?",
     "options": [
-      "space",
-      "cousin",
-      "remedy"
+      "The companions counted from the migration to Madinah",
+      "The Prophet ﷺ used a small measure of water for wudu",
+      "The Prophet ﷺ performed two prostrations of forgetfulness"
     ],
-    "answer": "remedy",
-    "explanation": "She replaces that with “for certain mistakes” because the remedy depends on what happened.",
+    "answer": "The Prophet ﷺ performed two prostrations of forgetfulness",
+    "explanation": "The Prophet ﷺ performed two prostrations of forgetfulness. In this report they came before the final salam.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -179,6 +188,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1224"
     ]
   }
 ]

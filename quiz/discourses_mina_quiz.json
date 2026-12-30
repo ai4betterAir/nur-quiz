@@ -115,22 +115,23 @@
     ]
   },
   {
-    "question": "What does “question” mean in this sentence? “Usmani uses that question to explore the purpose behind a familiar practice.”",
+    "question": "Which situation best illustrates learning the route of Hajj?",
     "options": [
-      "Something asked to find out more",
-      "A message about possible danger",
-      "A commitment to do something"
+      "A worker returns to earning a living",
+      "Night approaches as daylight retreats",
+      "Jabir described the pilgrimage in detail"
     ],
-    "answer": "Something asked to find out more",
-    "explanation": "Here “question” means “something asked to find out more”. Usmani uses that question to explore the purpose behind a familiar practice.",
+    "answer": "Jabir described the pilgrimage in detail",
+    "explanation": "The Prophet ﷺ proceeded from Mina to Arafat. Jabir described the pilgrimage in detail.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_mina",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "muslim:1218a"
     ]
   },
   {

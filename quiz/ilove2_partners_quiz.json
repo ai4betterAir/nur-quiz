@@ -93,60 +93,63 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “The teacher asks who should take it to the next classroom.”",
+    "question": "Which situation best illustrates this point? Avoid unjust favouritism in gifts.",
     "options": [
-      "Someone who has come to see a person or place",
-      "Someone who helps others learn",
-      "A person studying with a teacher"
+      "A captain admits a scoring error favouring the team",
+      "A believer accepts a modest role without chasing status",
+      "A father is asked about gifts to his other children"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. The teacher asks who should take it to the next classroom.",
+    "answer": "A father is asked about gifts to his other children",
+    "explanation": "Avoid unjust favouritism in gifts. A father is asked about gifts to his other children.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_partners",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:1623a"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Parcel from Syria”? “A trustworthy person can be gentle when someone is worried.”",
+    "question": "Which statement best explains welcoming a newborn?",
     "options": [
-      "Omar wraps a pretend parcel for the class trading game.",
-      "She entrusted goods to Muḥammad ﷺ for a journey to Syria.",
-      "Omar adds one more idea."
+      "Avoid quarrelling and say that you are fasting",
+      "The Prophet ﷺ prayed for a blessing for a baby",
+      "The Messenger is an excellent example"
     ],
-    "answer": "Omar adds one more idea.",
-    "explanation": "Omar adds one more idea. A trustworthy person can be gentle when someone is worried.",
+    "answer": "The Prophet ﷺ prayed for a blessing for a baby",
+    "explanation": "The Prophet ﷺ prayed for a blessing for a baby. He named Abu Musa’s son Ibrahim.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_partners",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:5467"
     ]
   },
   {
-    "question": "Which line is quoted from “The Parcel from Syria”?",
+    "question": "Showing mercy to children matters. The Prophet ﷺ kissed his grandson Hasan. Which teaching connects these two points?",
     "options": [
-      "Omar looks for the fastest runner.",
-      "Adam’s class runs a pretend shop.",
-      "Strangers arrived at Ibrāhīm’s home."
+      "Judging between people",
+      "Affection towards children",
+      "Real strength in conflict"
     ],
-    "answer": "Omar looks for the fastest runner.",
-    "explanation": "In “The Parcel from Syria” we read, “Omar looks for the fastest runner.”",
+    "answer": "Affection towards children",
+    "explanation": "Showing mercy to children matters. The Prophet ﷺ kissed his grandson Hasan.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_partners",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:5997"
     ]
   },
   {
@@ -169,22 +172,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? She valued his ____ and gentle conduct.",
+    "question": "A married couple find tranquillity together. What lesson does this illustrate?",
     "options": [
-      "anyone",
-      "notebook",
-      "honesty"
+      "Allah promises increase to those who are grateful",
+      "Allah increases a forgiving person in honour",
+      "Allah placed affection and mercy between spouses"
     ],
-    "answer": "honesty",
-    "explanation": "She valued his honesty and gentle conduct.",
+    "answer": "Allah placed affection and mercy between spouses",
+    "explanation": "Allah placed affection and mercy between spouses. A married couple find tranquillity together.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_partners",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "30:21"
     ]
   }
 ]

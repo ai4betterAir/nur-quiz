@@ -56,32 +56,34 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “Their teacher asked which part she had seen.”",
+    "question": "What does Islam teach about hearing a slanderous rumour?",
     "options": [
-      "Someone who has come to see a person or place",
-      "Someone who helps others learn",
-      "Someone living nearby"
+      "Think well of fellow believers",
+      "Others should bring them food",
+      "Ease accompanies difficulty"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. Their teacher asked which part she had seen.",
+    "answer": "Think well of fellow believers",
+    "explanation": "Think well of fellow believers. Friends refuse to assume the worst about an absent classmate.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_018",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "24:12"
     ]
   },
   {
-    "question": "Which answer matches the clue “Heard” in “The Sound Behind the Door”?",
+    "question": "Which topic does this guidance most directly address? Do not claim more than you know.",
     "options": [
-      "Tray",
-      "Crash",
-      "Football"
+      "Seeking mercy after wrongdoing",
+      "Speaking without knowledge",
+      "The example of migration"
     ],
-    "answer": "Crash",
-    "explanation": "The class heard a crash next door.",
+    "answer": "Speaking without knowledge",
+    "explanation": "Do not claim more than you know. A witness distinguishes observation from guesswork.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -89,35 +91,80 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "17:36"
     ]
   },
   {
-    "question": "In “The Sound Behind the Door”, which clue goes with “Tray”?",
+    "question": "A speaker refuses to label a personal saying as hadith. Which teaching is most closely connected to this example?",
     "options": [
-      "Seen rolling",
-      "Heard",
-      "Found on floor"
+      "The Prophet ﷺ shed tears for his son",
+      "Adam and his wife acknowledged wronging themselves",
+      "Deliberately inventing a prophetic saying carries a severe warning"
     ],
-    "answer": "Found on floor",
-    "explanation": "Next door, a metal tray lay on the floor and every window was whole.",
+    "answer": "Deliberately inventing a prophetic saying carries a severe warning",
+    "explanation": "Deliberately inventing a prophetic saying carries a severe warning. A speaker refuses to label a personal saying as hadith.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_018",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:109"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Sound Behind the Door”? “The class heard a crash next door.”",
+    "question": "Sulayman tested the truth of the news. A ruler investigated before drawing conclusions. Which topic best fits both details?",
     "options": [
-      "Aisha saw a football roll out.",
-      "Their teacher asked which part she had seen.",
-      "Next door, a metal tray lay on the floor and every window was whole."
+      "The two productive gardens",
+      "Checking a messenger's report",
+      "Good deeds after mistakes"
     ],
-    "answer": "Aisha saw a football roll out.",
-    "explanation": "The class heard a crash next door. Aisha saw a football roll out.",
+    "answer": "Checking a messenger's report",
+    "explanation": "Sulayman tested the truth of the news. A ruler investigated before drawing conclusions.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_018",
+    "sourceIds": [
+      "book"
+    ],
+    "references": [
+      "27:27"
+    ]
+  },
+  {
+    "question": "Which detail is most closely connected with the harm of careless reporting?",
+    "options": [
+      "A rumour could damage an innocent family's name",
+      "A grower attributes the harvest to Allah",
+      "A child uses spare minutes to learn a skill"
+    ],
+    "answer": "A rumour could damage an innocent family's name",
+    "explanation": "Acting ignorantly can hurt others and cause regret. A rumour could damage an innocent family's name.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_018",
+    "sourceIds": [
+      "book"
+    ],
+    "references": [
+      "49:6"
+    ]
+  },
+  {
+    "question": "Hearing, sight and heart will be questioned. Which situation shows what this means?",
+    "options": [
+      "A pupil considers what was actually seen and heard",
+      "A child chooses a manageable daily practice",
+      "A seller uses the same accurate scale for buying and selling"
+    ],
+    "answer": "A pupil considers what was actually seen and heard",
+    "explanation": "Hearing, sight and heart will be questioned. A pupil considers what was actually seen and heard.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -125,42 +172,9 @@
     "sourceIds": [
       "text-1",
       "book"
-    ]
-  },
-  {
-    "question": "Which line is quoted from “The Sound Behind the Door”?",
-    "options": [
-      "Aisha had seen only the ball.",
-      "On Monday he draws a window.",
-      "Later he asked his father."
     ],
-    "answer": "Aisha had seen only the ball.",
-    "explanation": "In “The Sound Behind the Door” we read, “Aisha had seen only the ball.”",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "excellent_018",
-    "sourceIds": [
-      "text-1",
-      "book"
-    ]
-  },
-  {
-    "question": "Which word did the author use here? Next door, a metal ____ lay on the floor and every window was whole.",
-    "options": [
-      "family",
-      "tray",
-      "puzzle"
-    ],
-    "answer": "tray",
-    "explanation": "Next door, a metal tray lay on the floor and every window was whole.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "excellent_018",
-    "sourceIds": [
-      "text-1",
-      "book"
+    "references": [
+      "17:36"
     ]
   },
   {

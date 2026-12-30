@@ -115,79 +115,83 @@
     ]
   },
   {
-    "question": "What does “simple” mean in this sentence? “Usmani mentions simple comforts such as a secure home, food and bedding.”",
+    "question": "Which principle is illustrated here? A student thanks the friend who explained a difficult task.",
     "options": [
-      "Usual or everyday",
-      "Different from the usual in an important way",
-      "Easy to follow"
+      "Thank those who help you",
+      "Apply the good advice you teach",
+      "Guard both trusts and covenants"
     ],
-    "answer": "Easy to follow",
-    "explanation": "Here “simple” means “easy to follow”. Usmani mentions simple comforts such as a secure home, food and bedding.",
+    "answer": "Thank those who help you",
+    "explanation": "Thank those who help you. A student thanks the friend who explained a difficult task.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_thanks",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "abudawud:4811"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Grandfather’s Bedtime Habit”? “He asked what lay behind the repetition.”",
+    "question": "Every blessing ultimately comes from Allah. A family remembers its Lord after a safe journey. Which teaching connects these two points?",
     "options": [
-      "Remembering those moments gives the child something specific to give thanks for.",
-      "On a visit to his maternal grandfather, Dr Abdul Hayy noticed him quietly repeating words of thanks before sleep.",
-      "Usmani mentions simple comforts such as a secure home, food and bedding."
+      "The effect of forgiving",
+      "The source of blessings",
+      "The effect of harsh leadership"
     ],
-    "answer": "On a visit to his maternal grandfather, Dr Abdul Hayy noticed him quietly repeating words of thanks before sleep.",
-    "explanation": "On a visit to his maternal grandfather, Dr Abdul Hayy noticed him quietly repeating words of thanks before sleep. He asked what lay behind the repetition.",
+    "answer": "The source of blessings",
+    "explanation": "Every blessing ultimately comes from Allah. A family remembers its Lord after a safe journey.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_thanks",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "16:53"
     ]
   },
   {
-    "question": "Which line is quoted from “A Grandfather’s Bedtime Habit”?",
+    "question": "Allah promises increase to those who are grateful. Which detail helps illustrate gratitude and increase?",
     "options": [
-      "Kabshah bint Thābit remembered the Prophet entering her home and drinking from a waterskin that hung there.",
-      "Imagine a child recalling a dry place to sleep after a rainy afternoon and a warm meal shared with family.",
-      "Grandpa tells him about a hadith on two blessings people often lose the benefit of, health and free time."
+      "A farmer gives thanks for the harvest already received",
+      "A fasting person ends an argument without trading abuse",
+      "A guardian protects the child's share until maturity"
     ],
-    "answer": "Imagine a child recalling a dry place to sleep after a rainy afternoon and a warm meal shared with family.",
-    "explanation": "In “A Grandfather’s Bedtime Habit” we read, “Imagine a child recalling a dry place to sleep after a rainy afternoon and a warm meal shared with family.”",
+    "answer": "A farmer gives thanks for the harvest already received",
+    "explanation": "Allah promises increase to those who are grateful. A farmer gives thanks for the harvest already received.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_thanks",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "14:7"
     ]
   },
   {
-    "question": "What word is missing from this line? Remembering those ____ gives the child something specific to give thanks for.",
+    "question": "Which lesson is most relevant to counting Allah’s favours?",
     "options": [
-      "prophets",
-      "parents",
-      "moments"
+      "A good deed receives ten times its like",
+      "Once a decision is made, trust Allah",
+      "Human beings cannot enumerate them all"
     ],
-    "answer": "moments",
-    "explanation": "Remembering those moments gives the child something specific to give thanks for.",
+    "answer": "Human beings cannot enumerate them all",
+    "explanation": "Human beings cannot enumerate them all. A child lists the gifts behind one loaf and keeps finding more.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_thanks",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "16:18"
     ]
   }
 ]

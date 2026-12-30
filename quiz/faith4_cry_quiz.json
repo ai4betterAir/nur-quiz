@@ -1,38 +1,42 @@
 [
   {
-    "question": "What had Asha practised?",
+    "question": "Gentleness beautifies whatever it accompanies. Which detail helps illustrate gentleness in conduct?",
     "options": [
-      "A puppet dance",
-      "A short poem",
-      "A long ending",
-      "A welcome song"
+      "A daughter disagrees without speaking rudely",
+      "A child returns equipment by the agreed date",
+      "A calm correction helps a learner save face"
     ],
-    "answer": "A long ending",
-    "explanation": "She was ready to read the whole final scene.",
+    "answer": "A calm correction helps a learner save face",
+    "explanation": "Gentleness beautifies whatever it accompanies. A calm correction helps a learner save face.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_cry",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "muslim:2594a"
     ]
   },
   {
-    "question": "What did Asha offer to carry?",
+    "question": "The Prophet ﷺ ordered water to be poured over the affected spot. He stopped people from making matters harder for the visitor. Which teaching connects these two points?",
     "options": [
-      "A bag",
-      "A box of books",
-      "The curtain",
-      "A chair"
+      "Correcting a mistake in the mosque",
+      "Taking an orphan’s money unjustly",
+      "Caring for others after receiving care"
     ],
-    "answer": "A bag",
-    "explanation": "The mother was gathering bags, so Asha offered practical help.",
+    "answer": "Correcting a mistake in the mosque",
+    "explanation": "Correcting a mistake in the mosque — The Prophet ﷺ ordered water to be poured over the affected spot. He stopped people from making matters harder for the visitor.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_cry",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:6128"
     ]
   },
   {
@@ -92,50 +96,54 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “She watches her teacher quietly shorten the ending.”",
+    "question": "What is important to understand about treatment of a young helper?",
     "options": [
-      "Someone who helps others learn",
-      "Someone living nearby",
-      "A person studying with a teacher"
+      "Anas remembered years of service without harsh reproach",
+      "Tell a fellow believer when you love them for Allah",
+      "Believers strengthen each other like parts of a building"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. She watches her teacher quietly shorten the ending.",
+    "answer": "Anas remembered years of service without harsh reproach",
+    "explanation": "Anas remembered years of service without harsh reproach. A young assistant received patient supervision.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_cry",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6038"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Sound Behind the Curtain”? “Walking home, she wonders how different the afternoon would have been if someone had scolded the little boy.”",
+    "question": "Which example helps explain making learning approachable?",
     "options": [
-      "Hearing a child cry, he would shorten it because he did not want to cause hardship for the child’s mother.",
-      "Asha has practised a long final scene and wants to read every line.",
-      "She offers to bring the mother’s bag to the door."
+      "A person wishes they had followed the Messenger instead",
+      "A newcomer looks for space instead of displacing someone",
+      "A tutor breaks a difficult lesson into manageable steps"
     ],
-    "answer": "She offers to bring the mother’s bag to the door.",
-    "explanation": "She offers to bring the mother’s bag to the door. Walking home, she wonders how different the afternoon would have been if someone had scolded the little boy.",
+    "answer": "A tutor breaks a difficult lesson into manageable steps",
+    "explanation": "Make things easy and avoid driving people away. A tutor breaks a difficult lesson into manageable steps.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_cry",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:69"
     ]
   },
   {
-    "question": "Which line is quoted from “The Sound Behind the Curtain”?",
+    "question": "He considered the distress of the mother. Which point about compassion during prayer completes the picture?",
     "options": [
-      "Next door, Mrs Khan opens her gate and tries to wheel out a pram.",
-      "Mariam practised the first line of the school play all week.",
-      "Behind the curtain at story time, a little boy starts to cry."
+      "The people of Paradise thank Allah for removing sorrow",
+      "The Prophet ﷺ shortened prayer on hearing a child cry",
+      "The Prophet ﷺ was reminded that Allah guided him"
     ],
-    "answer": "Behind the curtain at story time, a little boy starts to cry.",
-    "explanation": "In “The Sound Behind the Curtain” we read, “Behind the curtain at story time, a little boy starts to cry.”",
+    "answer": "The Prophet ﷺ shortened prayer on hearing a child cry",
+    "explanation": "Compassion during prayer — The Prophet ﷺ shortened prayer on hearing a child cry. He considered the distress of the mother.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -143,24 +151,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:707"
     ]
   },
   {
-    "question": "Which word completes this line as written? Hearing a child cry, he would shorten it because he did not want to cause ____ for the child’s mother.",
+    "question": "Use good advice when calling to Allah. Which topic does this teaching address?",
     "options": [
-      "daughter",
-      "hardship",
-      "river"
+      "Teaching with wisdom",
+      "Entrusting authority",
+      "Times for generosity"
     ],
-    "answer": "hardship",
-    "explanation": "Hearing a child cry, he would shorten it because he did not want to cause hardship for the child’s mother.",
+    "answer": "Teaching with wisdom",
+    "explanation": "Use good advice when calling to Allah. A teacher chooses an explanation the learner can understand.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_cry",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "16:125"
     ]
   },
   {

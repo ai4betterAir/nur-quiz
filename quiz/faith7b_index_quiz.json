@@ -93,50 +93,54 @@
     ]
   },
   {
-    "question": "What does “arrive” mean in this sentence? “The two students arrive at the same words by different routes.”",
+    "question": "Which situation best illustrates this point? Seek refuge in Allah from Shaytan.",
     "options": [
-      "Ask someone to take part",
-      "Reach a destination",
-      "Pick from available possibilities"
+      "A new coat becomes an occasion for supplication",
+      "A reader remembers the instruction before reciting",
+      "A guest declines more without insulting the cook"
     ],
-    "answer": "Reach a destination",
-    "explanation": "Here “arrive” means “reach a destination”. The two students arrive at the same words by different routes.",
+    "answer": "A reader remembers the instruction before reciting",
+    "explanation": "Seek refuge in Allah from Shaytan. A reader remembers the instruction before reciting.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_index",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "16:98"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Finding the Same Teaching Twice”? “Another remembers that ʿUthmān narrated it.”",
+    "question": "Which lesson is most relevant to the collection under Abu Bakr?",
     "options": [
-      "The librarian gives them two different practice indexes.",
-      "One student remembers a teaching about learning and teaching the Qur’an.",
-      "The student looks under the virtues of the Qur’an and finds the teaching in al-Bukhārī’s collection."
+      "Zayd ibn Thabit was entrusted with gathering the Qur’an",
+      "The Prophet ﷺ taught words of greeting and testimony",
+      "What Allah has is better than entertainment and trade"
     ],
-    "answer": "The librarian gives them two different practice indexes.",
-    "explanation": "Another remembers that ʿUthmān narrated it. The librarian gives them two different practice indexes.",
+    "answer": "Zayd ibn Thabit was entrusted with gathering the Qur’an",
+    "explanation": "Zayd ibn Thabit was entrusted with gathering the Qur’an. The deaths of reciters at Yamamah prompted concern.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_index",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4986"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Finding the Same Teaching Twice”?",
+    "question": "Which example helps explain excellence in Qur’an study?",
     "options": [
-      "Yesterday, the class read Qur’an 24:62.",
-      "Three generations arrive to help.",
-      "The friend looks under ʿUthmān."
+      "A student helps another person master a passage",
+      "A neat appearance cannot replace good conduct",
+      "A child privately asks Allah to help a friend"
     ],
-    "answer": "The friend looks under ʿUthmān.",
-    "explanation": "In “Finding the Same Teaching Twice” we read, “The friend looks under ʿUthmān.”",
+    "answer": "A student helps another person master a passage",
+    "explanation": "Learning and teaching it are both praised. A student helps another person master a passage.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -144,42 +148,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5027"
     ]
   },
   {
-    "question": "Which word completes this line as written? The first index ____ reports under topics.",
+    "question": "The opening verses also mention teaching by the pen. Which teaching is most closely connected to this example?",
     "options": [
-      "tribes",
-      "groups",
-      "households"
+      "The Prophet ﷺ began with takbir",
+      "Read in the name of your Lord",
+      "Water may be used to remove impurity"
     ],
-    "answer": "groups",
-    "explanation": "The first index groups reports under topics.",
+    "answer": "Read in the name of your Lord",
+    "explanation": "Read in the name of your Lord. The opening verses also mention teaching by the pen.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_index",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "96:1-5"
     ]
   },
   {
-    "question": "What word is missing from this line? The second class index follows a common musnad ____.",
+    "question": "Allah gave him the Zabur. Dawud is mentioned among recipients of revelation. Which teaching connects these two points?",
     "options": [
-      "arrangement",
-      "invitation",
-      "delegation"
+      "The scripture given to Dawud",
+      "The ascension and prayer",
+      "The rights of a public path"
     ],
-    "answer": "arrangement",
-    "explanation": "The second class index follows a common musnad arrangement.",
+    "answer": "The scripture given to Dawud",
+    "explanation": "Allah gave him the Zabur. Dawud is mentioned among recipients of revelation.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_index",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "4:163"
     ]
   }
 ]

@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “The teacher asks him to find the number fifty in the account he is using.”",
+    "question": "Cultivators received a share of the produce. The agreement specified half the crop. Which topic best fits both details?",
     "options": [
-      "Someone who has come to see a person or place",
-      "Someone who helps others learn",
-      "A person studying with a teacher"
+      "Learning through writing",
+      "The arrangement at Khaybar",
+      "The motive for feeding others"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. The teacher asks him to find the number fifty in the account he is using.",
+    "answer": "The arrangement at Khaybar",
+    "explanation": "Cultivators received a share of the produce. The agreement specified half the crop.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,60 +109,69 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2329"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Orchard Agreement”? “Yasir tries two imaginary harvests, eighty baskets and one hundred and twenty.”",
+    "question": "Both sides freely accept the price. Which teaching is most closely connected to this example?",
     "options": [
-      "Their shares would be forty and sixty baskets respectively.",
-      "The teacher asks him to find the number fifty in the account he is using.",
-      "A history group draws an orchard on its map of Khaybar."
+      "Trading requires mutual consent",
+      "Allah considers hearts and actions",
+      "Devotion must leave room for rest"
     ],
-    "answer": "Their shares would be forty and sixty baskets respectively.",
-    "explanation": "Yasir tries two imaginary harvests, eighty baskets and one hundred and twenty. Their shares would be forty and sixty baskets respectively.",
+    "answer": "Trading requires mutual consent",
+    "explanation": "Trading requires mutual consent. Both sides freely accept the price.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_orchard",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "4:29"
     ]
   },
   {
-    "question": "Which line is quoted from “The Orchard Agreement”?",
+    "question": "Which example fits this lesson? Put the obligation and its term in writing.",
     "options": [
-      "The chapter describes water basins under Quṣayy’s care.",
-      "A history group draws an orchard on its map of Khaybar.",
-      "The note puts it about eighty kilometres southwest of Gaza."
+      "A family with modest means feels sufficient",
+      "Both parties keep a clear record of the due date",
+      "A donor worries more about applause than helping"
     ],
-    "answer": "A history group draws an orchard on its map of Khaybar.",
-    "explanation": "In “The Orchard Agreement” we read, “A history group draws an orchard on its map of Khaybar.”",
+    "answer": "Both parties keep a clear record of the due date",
+    "explanation": "Put the obligation and its term in writing. Both parties keep a clear record of the due date.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_orchard",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:282"
     ]
   },
   {
-    "question": "What word is missing from this line? His caption describes the particular agreement and avoids making a claim about every farming ____.",
+    "question": "What is important to understand about using influence for profit?",
     "options": [
-      "group",
-      "class",
-      "community"
+      "Do not retain someone in order to cause harm",
+      "Do not bribe authorities to seize another person's property",
+      "Allah eases a path to Paradise for one pursuing knowledge"
     ],
-    "answer": "community",
-    "explanation": "His caption describes the particular agreement and avoids making a claim about every farming community.",
+    "answer": "Do not bribe authorities to seize another person's property",
+    "explanation": "Do not bribe authorities to seize another person's property. A business refuses to pay for an unjust ruling.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_orchard",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:188"
     ]
   },
   {

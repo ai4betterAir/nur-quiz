@@ -1,20 +1,22 @@
 [
   {
-    "question": "What is a foal?",
+    "question": "Birds feed from a tree the gardener planted. Which teaching helps explain this?",
     "options": [
-      "A feeding bowl",
-      "A horse’s hoof",
-      "A young horse",
-      "A field gate"
+      "Allah provides even for creatures that do not carry their food",
+      "Each soul is accountable for what it earns",
+      "What creatures eat from a Muslim's planting counts as charity"
     ],
-    "answer": "A young horse",
-    "explanation": "The foal is the little horse beside its mother.",
+    "answer": "What creatures eat from a Muslim's planting counts as charity",
+    "explanation": "What creatures eat from a Muslim's planting counts as charity. Birds feed from a tree the gardener planted.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_hoof",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:2320"
     ]
   },
   {
@@ -93,21 +95,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Why Did the Mare Lift Her Foot?”? “Yunus watches a mare standing beside her foal.”",
+    "question": "Allah guided bees to build in different places. A hive may be found in a tree or a human structure. Which topic best fits both details?",
     "options": [
-      "The report describes Allah sending one part of mercy to earth and keeping ninety-nine with Him.",
-      "Through that one part, creatures show mercy to each other.",
-      "The little horse edges close to its mother’s feet."
+      "The limits of the jinn",
+      "The homes of bees",
+      "The ruined town"
     ],
-    "answer": "The little horse edges close to its mother’s feet.",
-    "explanation": "Yunus watches a mare standing beside her foal. The little horse edges close to its mother’s feet.",
+    "answer": "The homes of bees",
+    "explanation": "Allah guided bees to build in different places. A hive may be found in a tree or a human structure.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_hoof",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "16:68"
     ]
   },
   {
@@ -129,57 +133,63 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? He had almost missed the care in that quiet ____.",
+    "question": "Which example would you use to explain communities in creation?",
     "options": [
-      "wrong",
-      "pause",
-      "group"
+      "A flock invites reflection on organised animal life",
+      "A learner considers both the universe and the human body",
+      "A child is not guilty of a parent's wrongdoing"
     ],
-    "answer": "pause",
-    "explanation": "He had almost missed the care in that quiet pause.",
+    "answer": "A flock invites reflection on organised animal life",
+    "explanation": "Animals and birds form communities. A flock invites reflection on organised animal life.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_hoof",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "6:38"
     ]
   },
   {
-    "question": "Which word completes this line as written? Yunus watches the ____ move clear.",
+    "question": "Which situation best illustrates this point? An ant warned its community of danger.",
     "options": [
-      "wrong",
-      "foal",
-      "group"
+      "The Prophet ﷺ linked his mission to the approaching Hour",
+      "The ants were told to enter their homes before the army passed",
+      "The surah named for the fig invites reflection on our design"
     ],
-    "answer": "foal",
-    "explanation": "Yunus watches the foal move clear.",
+    "answer": "The ants were told to enter their homes before the army passed",
+    "explanation": "An ant warned its community of danger. The ants were told to enter their homes before the army passed.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_hoof",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "27:18"
     ]
   },
   {
-    "question": "Which word did the author use here? Through that one part, ____ show mercy to each other.",
+    "question": "What does Islam teach about benefits of livestock?",
     "options": [
-      "creatures",
-      "explanations",
-      "worlds"
+      "Allah sends water down from clouds",
+      "Examine what you have sent ahead",
+      "Cattle provide warmth and food"
     ],
-    "answer": "creatures",
-    "explanation": "Through that one part, creatures show mercy to each other.",
+    "answer": "Cattle provide warmth and food",
+    "explanation": "Cattle provide warmth and food. A family benefits from both wool and milk.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_hoof",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "16:5"
     ]
   }
 ]

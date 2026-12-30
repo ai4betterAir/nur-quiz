@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “garden” mean in this sentence? “The school garden club plans to open its first flower stall on Saturday.”",
+    "question": "No person knows in which land they will die. A traveller cannot claim certainty about life's end. Which topic best fits both details?",
     "options": [
-      "An area where plants are grown",
-      "Land rising high above its surroundings",
-      "Water flowing along a natural channel"
+      "The place of death",
+      "Divine uniqueness",
+      "Animals and provision"
     ],
-    "answer": "An area where plants are grown",
-    "explanation": "Here “garden” means “an area where plants are grown”. The school garden club plans to open its first flower stall on Saturday.",
+    "answer": "The place of death",
+    "explanation": "No person knows in which land they will die. A traveller cannot claim certainty about life's end.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,6 +109,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "31:34"
     ]
   },
   {
@@ -130,57 +133,63 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Tomorrow in Pencil”?",
+    "question": "Which detail is most closely connected with Allah’s hearing and sight?",
     "options": [
-      "On the last she draws herself making space in the shade for a younger child.",
-      "And if a person could find nothing to give, there was still a good word to say.",
-      "Rayan can make an estimate, but he cannot see what tomorrow will bring."
+      "Human limitations cannot be applied to His attributes",
+      "Even a mustard seed's weight is taken into account",
+      "A Muslim can remain distinct in religious practice"
     ],
-    "answer": "Rayan can make an estimate, but he cannot see what tomorrow will bring.",
-    "explanation": "In “Tomorrow in Pencil” we read, “Rayan can make an estimate, but he cannot see what tomorrow will bring.”",
+    "answer": "Human limitations cannot be applied to His attributes",
+    "explanation": "Allah hears and sees without resembling creation. Human limitations cannot be applied to His attributes.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_forecast",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "42:11"
     ]
   },
   {
-    "question": "What word is missing from this line? This year the club has more plants, a different ____ and a forecast of rain.",
+    "question": "Which situation best illustrates this point? Knowledge of its appointed time belongs to Allah.",
     "options": [
-      "location",
-      "difference",
-      "month"
+      "A family welcomes a shower with supplication",
+      "An exact date cannot be inferred from signs",
+      "A believer asks the Most Merciful for mercy"
     ],
-    "answer": "location",
-    "explanation": "This year the club has more plants, a different location and a forecast of rain.",
+    "answer": "An exact date cannot be inferred from signs",
+    "explanation": "Knowledge of its appointed time belongs to Allah. An exact date cannot be inferred from signs.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_forecast",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "7:187"
     ]
   },
   {
-    "question": "Which word completes this line as written? His ____ asks where the sales figures came from.",
+    "question": "They recognised guidance and rejected associating partners with Allah. What else does the source tell us about jinn hearing revelation?",
     "options": [
-      "friend",
-      "partner",
-      "scholar"
+      "Allah gave hearing, sight and hearts for gratitude",
+      "Rain illustrates Allah’s power to give life",
+      "A group listened to the Qur’an and believed"
     ],
-    "answer": "friend",
-    "explanation": "His friend asks where the sales figures came from.",
+    "answer": "A group listened to the Qur’an and believed",
+    "explanation": "Jinn hearing revelation — A group listened to the Qur’an and believed. They recognised guidance and rejected associating partners with Allah.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_forecast",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "72:1-2"
     ]
   }
 ]

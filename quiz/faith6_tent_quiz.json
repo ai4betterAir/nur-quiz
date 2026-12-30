@@ -90,21 +90,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Picnic in Three Languages”? “To help them find the picnic, Yasmin drew three tents.”",
+    "question": "Which statement best explains financial support?",
     "options": [
-      "Her brother pointed to the first tent, al-awwal.",
-      "The visiting cousins spoke Arabic, English and Bengali.",
-      "One snack had given them a fraction for how much, an ordinal for which tent and prepositions for where it was."
+      "The angels knew only what Allah taught them",
+      "A correct judgement after striving brings two rewards",
+      "A person should spend according to available means"
     ],
-    "answer": "The visiting cousins spoke Arabic, English and Bengali.",
-    "explanation": "The visiting cousins spoke Arabic, English and Bengali. To help them find the picnic, Yasmin drew three tents.",
+    "answer": "A person should spend according to available means",
+    "explanation": "A person should spend according to available means. The duty takes account of limited resources.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_tent",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "65:7"
     ]
   },
   {
@@ -126,32 +128,34 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Picnic in Three Languages”?",
+    "question": "A woman’s permission matters. The Prophet ﷺ instructed that she be consulted. Which topic best fits both details?",
     "options": [
-      "The second spoke of earning dinner for his children.",
-      "At the picnic Safa spots three half-full cups of water.",
-      "Cutting that half into two equal pieces gave two quarters."
+      "The rank of knowledge",
+      "Agreement to marriage",
+      "The joy of repentance"
     ],
-    "answer": "Cutting that half into two equal pieces gave two quarters.",
-    "explanation": "In “A Picnic in Three Languages” we read, “Cutting that half into two equal pieces gave two quarters.”",
+    "answer": "Agreement to marriage",
+    "explanation": "A woman’s permission matters. The Prophet ﷺ instructed that she be consulted.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_tent",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5136"
     ]
   },
   {
-    "question": "Which word completes this line as written? One ____ had given them a fraction for how much, an ordinal for which tent and prepositions for where it was.",
+    "question": "The verse sets out family entitlements. Which other detail belongs with this account of the shares of parents?",
     "options": [
-      "table",
-      "ball",
-      "snack"
+      "When the deceased leaves children each parent receives one sixth",
+      "Deliberately inventing a prophetic saying carries a severe warning",
+      "Whoever asks forgiveness will find Allah forgiving and merciful"
     ],
-    "answer": "snack",
-    "explanation": "One snack had given them a fraction for how much, an ordinal for which tent and prepositions for where it was.",
+    "answer": "When the deceased leaves children each parent receives one sixth",
+    "explanation": "When the deceased leaves children each parent receives one sixth. The verse sets out family entitlements.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -159,24 +163,29 @@
     "sourceIds": [
       "ref-1",
       "book"
+    ],
+    "references": [
+      "4:11"
     ]
   },
   {
-    "question": "What word is missing from this line? The ____ had booked the second one, al-thani.",
+    "question": "The Prophet ﷺ allowed a third while calling it much. Which detail helps illustrate Saʿd’s proposed bequest?",
     "options": [
-      "family",
-      "class",
-      "community"
+      "A shopkeeper checks the scale before serving customers",
+      "Public displays can coexist with refusing small kindnesses",
+      "Leaving heirs secure was an important consideration"
     ],
-    "answer": "family",
-    "explanation": "The family had booked the second one, al-thani.",
+    "answer": "Leaving heirs secure was an important consideration",
+    "explanation": "The Prophet ﷺ allowed a third while calling it much. Leaving heirs secure was an important consideration.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_tent",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2742"
     ]
   }
 ]

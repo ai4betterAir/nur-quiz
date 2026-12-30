@@ -56,14 +56,34 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “How she asked” in “Dinner in Two Pots”?",
+    "question": "Which topic does this guidance most directly address? Faith in Allah and the Last Day calls for avoiding harm.",
     "options": [
-      "Stew",
-      "Privately",
-      "Soup"
+      "Hearing praise after a sneeze",
+      "Neighbourly conduct and faith",
+      "Leaving a shared undertaking"
     ],
-    "answer": "Privately",
-    "explanation": "Layla asked him privately if he would like some stew.",
+    "answer": "Neighbourly conduct and faith",
+    "explanation": "Faith in Allah and the Last Day calls for avoiding harm. A family keeps late-night noise down.",
+    "learningGroup": "junior",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "excellent_007",
+    "sourceIds": [
+      "book"
+    ],
+    "references": [
+      "bukhari:6018"
+    ]
+  },
+  {
+    "question": "Which principle is illustrated here? A stranded traveller receives practical help.",
+    "options": [
+      "Care extends beyond relatives and neighbours",
+      "Give a blessed greeting of peace on entering",
+      "Uphold justice even at personal cost"
+    ],
+    "answer": "Care extends beyond relatives and neighbours",
+    "explanation": "Care extends beyond relatives and neighbours. A stranded traveller receives practical help.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -71,35 +91,40 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "4:36"
     ]
   },
   {
-    "question": "In “Dinner in Two Pots”, which clue goes with “Soup”?",
+    "question": "Which statement best explains Jibril’s repeated advice?",
     "options": [
-      "Meal returned",
-      "First meal",
-      "How she asked"
+      "Neighbours have a particularly strong claim to good treatment",
+      "The Prophet ﷺ ordered water to be poured over the affected spot",
+      "Good done for one's soul will be found with Allah"
     ],
-    "answer": "Meal returned",
-    "explanation": "Next week he brought back the pot full of soup.",
+    "answer": "Neighbours have a particularly strong claim to good treatment",
+    "explanation": "Neighbours have a particularly strong claim to good treatment. The Prophet ﷺ thought neighbours might be given inheritance rights.",
     "learningGroup": "junior",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_007",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6014"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Dinner in Two Pots”? “Today he sat on the step, too tired to cook.”",
+    "question": "Which detail is most closely connected with the reach of neighbourly care?",
     "options": [
-      "Layla asked him privately if he would like some stew.",
-      "Next week he brought back the pot full of soup.",
-      "Three evenings in a row, Layla saw her neighbour come home late carrying shopping bags for other people."
+      "A family checks on someone outside its close circle",
+      "A captain admits a scoring error favouring the team",
+      "A pupil shares a useful study opportunity with a classmate"
     ],
-    "answer": "Layla asked him privately if he would like some stew.",
-    "explanation": "Today he sat on the step, too tired to cook. Layla asked him privately if he would like some stew.",
+    "answer": "A family checks on someone outside its close circle",
+    "explanation": "Kindness extends to near and distant neighbours. A family checks on someone outside its close circle.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -107,60 +132,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "4:36"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Dinner in Two Pots”?",
+    "question": "Make enough broth to include neighbours. Which situation shows what this means?",
     "options": [
-      "In another report, Abū Dharr asked which mosque was established first on earth and which came next.",
-      "Three evenings in a row, Layla saw her neighbour come home late carrying shopping bags for other people.",
-      "Anas went on to explain that someone might first come hoping for material help and later value faith more than anything offered."
+      "A helper refuses to misuse a confidential list",
+      "A mediator passes on each side's kind remarks",
+      "A cook adds water and sends a portion next door"
     ],
-    "answer": "Three evenings in a row, Layla saw her neighbour come home late carrying shopping bags for other people.",
-    "explanation": "In “Dinner in Two Pots” we read, “Three evenings in a row, Layla saw her neighbour come home late carrying shopping bags for other people.”",
+    "answer": "A cook adds water and sends a portion next door",
+    "explanation": "Make enough broth to include neighbours. A cook adds water and sends a portion next door.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_007",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2625c"
     ]
   },
   {
-    "question": "What word is missing from this line? Next ____ he brought back the pot full of soup.",
+    "question": "Do not belittle a modest present. A neighbour welcomes a small share of food. Which subject do these details help explain?",
     "options": [
-      "visit",
-      "week",
-      "street"
+      "Finding valuable lost property",
+      "Small gifts between neighbours",
+      "The effect of harsh leadership"
     ],
-    "answer": "week",
-    "explanation": "Next week he brought back the pot full of soup.",
+    "answer": "Small gifts between neighbours",
+    "explanation": "Do not belittle a modest present. A neighbour welcomes a small share of food.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_007",
     "sourceIds": [
-      "text-1",
       "book"
-    ]
-  },
-  {
-    "question": "Which word did the author use here? She and Dad ____ a small pot and took it over.",
-    "options": [
-      "helped",
-      "noticed",
-      "filled"
     ],
-    "answer": "filled",
-    "explanation": "She and Dad filled a small pot and took it over.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "excellent_007",
-    "sourceIds": [
-      "text-1",
-      "book"
+    "references": [
+      "bukhari:6017"
     ]
   },
   {

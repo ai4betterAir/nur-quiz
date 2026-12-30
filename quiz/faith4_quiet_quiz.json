@@ -1,20 +1,22 @@
 [
   {
-    "question": "Which difficult time is Rania reading about at the start?",
+    "question": "Which detail belongs to the account of the beginning of revelation?",
     "options": [
-      "A flood in the village",
-      "A shortage of paper at school",
-      "The boycott",
-      "A storm during a voyage"
+      "The dreams came true like the break of dawn",
+      "The bearer of good news later brought the shirt",
+      "The surah recalls two seasons of travel"
     ],
-    "answer": "The boycott",
-    "explanation": "The chapter describes hardship during the boycott and Khadījah’s support.",
+    "answer": "The dreams came true like the break of dawn",
+    "explanation": "True dreams preceded the encounter in the cave. The dreams came true like the break of dawn.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_quiet",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:3"
     ]
   },
   {
@@ -93,21 +95,23 @@
     ]
   },
   {
-    "question": "What does “separate” mean in this sentence? “Rania draws a clanging bell and a heavy pack on a separate page.”",
+    "question": "What do we learn about loyalty to Khadijah after her death?",
     "options": [
-      "Already known or recognised",
-      "One specific thing among several",
-      "Distinct from something else"
+      "The Prophet ﷺ remembered her friends",
+      "The couple acknowledged their own fault",
+      "The ranks included jinn, humans and birds"
     ],
-    "answer": "Distinct from something else",
-    "explanation": "Here “separate” means “distinct from something else”. Rania draws a clanging bell and a heavy pack on a separate page.",
+    "answer": "The Prophet ﷺ remembered her friends",
+    "explanation": "The Prophet ﷺ remembered her friends. He sent them portions of meat.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_quiet",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3818"
     ]
   },
   {
@@ -147,32 +151,34 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Her little ____ asks whether the report mentions a bell.",
+    "question": "The passage recalls that people were created from a clinging substance. Which point about the first verses at Hira completes the picture?",
     "options": [
-      "grandson",
-      "son",
-      "brother"
+      "The jinn made large basins and fixed cooking pots",
+      "The Qur’an identifies the force by its elephant",
+      "The command to read is joined to the act of creation"
     ],
-    "answer": "brother",
-    "explanation": "Her little brother asks whether the report mentions a bell.",
+    "answer": "The command to read is joined to the act of creation",
+    "explanation": "The command to read is joined to the act of creation. The passage recalls that people were created from a clinging substance.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_quiet",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "96:1-3"
     ]
   },
   {
-    "question": "What word is missing from this line? Rania explains that she invented both pictures as ____.",
+    "question": "Jibril conveyed greetings of peace for her. What else does the source tell us about the good news for Khadijah?",
     "options": [
-      "contents",
-      "words",
-      "reminders"
+      "She was promised a home in Paradise free of noise and fatigue",
+      "A creature eating through his staff revealed his death",
+      "Harun was entrusted with the people in his absence"
     ],
-    "answer": "reminders",
-    "explanation": "Rania explains that she invented both pictures as reminders.",
+    "answer": "She was promised a home in Paradise free of noise and fatigue",
+    "explanation": "The good news for Khadijah — Jibril conveyed greetings of peace for her. She was promised a home in Paradise free of noise and fatigue.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -180,6 +186,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3820"
     ]
   }
 ]

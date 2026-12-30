@@ -1,38 +1,43 @@
 [
   {
-    "question": "Which job did the team need to finish before visiting the pond?",
+    "question": "Which principle is illustrated here? A group divides up work for a food drive.",
     "options": [
-      "Count every visitor",
-      "Buy a model boat",
-      "Draw the whole building",
-      "Test two clay shapes"
+      "Speak justly even about a relative",
+      "A person will be with those they love",
+      "Help one another in righteousness"
     ],
-    "answer": "Test two clay shapes",
-    "explanation": "The class needed to test and record what happened to the two shapes first.",
+    "answer": "Help one another in righteousness",
+    "explanation": "Help one another in righteousness. A group divides up work for a food drive.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_turn",
     "sourceIds": [
+      "text-2",
       "book"
+    ],
+    "references": [
+      "5:2"
     ]
   },
   {
-    "question": "How did the girls use the time in the queue?",
+    "question": "Easing hardship brings hope of relief on Judgement Day. A volunteer helps a struggling family through a crisis. Which teaching connects these two points?",
     "options": [
-      "Put away the clay for the day",
-      "Left the line to go to the pond",
-      "Asked another team to do their work",
-      "Drew what they expected to happen"
+      "Relief from need in Ad-Duha",
+      "Relief for a believer in distress",
+      "The danger of habitual lying"
     ],
-    "answer": "Drew what they expected to happen",
-    "explanation": "They made predictions while they waited. That helped them prepare for the experiment.",
+    "answer": "Relief for a believer in distress",
+    "explanation": "Easing hardship brings hope of relief on Judgement Day. A volunteer helps a struggling family through a crisis.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_turn",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "muslim:2699a"
     ]
   },
   {
@@ -93,22 +98,24 @@
     ]
   },
   {
-    "question": "What does “already” mean in this sentence? “Yasmin already steered a boat last week.”",
+    "question": "What is important to understand about generosity despite need?",
     "options": [
-      "Not far away",
-      "Before the time being discussed",
-      "After a particular time"
+      "Prefer others even when resources are limited",
+      "Remember the hardship of pregnancy and nursing",
+      "Avoid rebuking someone who asks for help"
     ],
-    "answer": "Before the time being discussed",
-    "explanation": "Here “already” means “before the time being discussed”. Yasmin already steered a boat last week.",
+    "answer": "Prefer others even when resources are limited",
+    "explanation": "Prefer others even when resources are limited. A host gives a hungry traveller the last portion.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_turn",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "59:9"
     ]
   },
   {
@@ -131,60 +138,64 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Last Boat Ride”?",
+    "question": "Believers strengthen each other like parts of a building. Which example best illustrates this teaching?",
     "options": [
-      "In the next verse ʿĪsā asks Allah for the table as a feast for the first and last of them and as a sign from Him.",
-      "The teacher damaged a boat, took a boy’s life and repaired a wall in a town where the travellers had been refused food.",
-      "First her team needs to find out why a heavy ball of clay sinks while a boat made from the same clay can float."
+      "The Prophet ﷺ asked whether the other children had received similar gifts",
+      "The Prophet ﷺ illustrated support by interlocking his fingers",
+      "The Prophet ﷺ kissed his grandson Hasan"
     ],
-    "answer": "First her team needs to find out why a heavy ball of clay sinks while a boat made from the same clay can float.",
-    "explanation": "In “The Last Boat Ride” we read, “First her team needs to find out why a heavy ball of clay sinks while a boat made from the same clay can float.”",
+    "answer": "The Prophet ﷺ illustrated support by interlocking his fingers",
+    "explanation": "Believers strengthen each other like parts of a building. The Prophet ﷺ illustrated support by interlocking his fingers.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_turn",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:481"
     ]
   },
   {
-    "question": "Which word completes this line as written? The science ____ has a pond with little model boats.",
+    "question": "Do not assist wrongdoing or aggression. Which topic does this teaching address?",
     "options": [
-      "centre",
-      "side",
-      "corner"
+      "Refusing harmful cooperation",
+      "Feeding an orphan sincerely",
+      "The example of a good word"
     ],
-    "answer": "centre",
-    "explanation": "The science centre has a pond with little model boats.",
+    "answer": "Refusing harmful cooperation",
+    "explanation": "Do not assist wrongdoing or aggression. A friend declines to help hide bullying.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_turn",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "5:2"
     ]
   },
   {
-    "question": "Which word did the author use here? At the table they try both shapes and record the ____.",
+    "question": "Which detail is most closely connected with helping a wrongdoer?",
     "options": [
-      "silver",
-      "result",
-      "memory"
+      "A friend intervenes before a teammate cheats",
+      "A borrowed key goes back to the person who lent it",
+      "A wrong is repaid only with its equivalent"
     ],
-    "answer": "result",
-    "explanation": "At the table they try both shapes and record the result.",
+    "answer": "A friend intervenes before a teammate cheats",
+    "explanation": "Stop the person from committing injustice. A friend intervenes before a teammate cheats.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_turn",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:2444"
     ]
   }
 ]

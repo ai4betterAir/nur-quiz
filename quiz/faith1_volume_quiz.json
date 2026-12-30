@@ -1,38 +1,42 @@
 [
   {
-    "question": "What was Amani working on during the first reading?",
+    "question": "A pupil takes care rather than rushing to finish. Which teaching is most closely connected to this example?",
     "options": [
-      "A spelling list",
-      "A sum",
-      "A model tent",
-      "A maze"
+      "Remember Allah at the Sacred Landmark",
+      "Recite the Qur’an in a measured way",
+      "Eating and drinking end at true dawn"
     ],
-    "answer": "A maze",
-    "explanation": "She was following the paths in her maze.",
+    "answer": "Recite the Qur’an in a measured way",
+    "explanation": "Recite the Qur’an in a measured way. A pupil takes care rather than rushing to finish.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_volume",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "73:4"
     ]
   },
   {
-    "question": "How did Amani keep her place the second time?",
+    "question": "Which topic is being discussed here? Learning and teaching it are both praised. A student helps another person master a passage.",
     "options": [
-      "She coloured the page",
-      "She followed the line with her finger",
-      "She tapped her pencil",
-      "She turned up the volume"
+      "Excellence in Qur’an study",
+      "The length of a lunar month",
+      "Purification through giving"
     ],
-    "answer": "She followed the line with her finger",
-    "explanation": "Following the line helped her stay with the recitation.",
+    "answer": "Excellence in Qur’an study",
+    "explanation": "Learning and teaching it are both praised. A student helps another person master a passage.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_volume",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:5027"
     ]
   },
   {
@@ -92,32 +96,34 @@
     ]
   },
   {
-    "question": "What does “finish” mean in this sentence? “She is trying to finish a maze before the recitation ends.”",
+    "question": "Allah sent down the Torah and the Gospel. The Qur’an confirms previous revelation. Which topic best fits both details?",
     "options": [
-      "Carry on",
-      "Stop briefly",
-      "Bring something to an end"
+      "Earlier revelation",
+      "Obligation of Hajj",
+      "A dish you dislike"
     ],
-    "answer": "Bring something to an end",
-    "explanation": "Here “finish” means “bring something to an end”. She is trying to finish a maze before the recitation ends.",
+    "answer": "Earlier revelation",
+    "explanation": "Allah sent down the Torah and the Gospel. The Qur’an confirms previous revelation.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_volume",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "3:3"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Quiet Minute”? “The pencil is useful again as she writes it down.”",
+    "question": "Which situation best illustrates hearing Qur’an recited?",
     "options": [
-      "During Qur’an time, Amani stops talking.",
-      "For the next reading, Amani turns the maze face down.",
-      "Afterwards she asks about a word she heard twice."
+      "A believer safely removes a sharp stone from a walkway",
+      "A learner pauses a conversation to listen",
+      "A learner practises holding the cup in the right hand"
     ],
-    "answer": "Afterwards she asks about a word she heard twice.",
-    "explanation": "Afterwards she asks about a word she heard twice. The pencil is useful again as she writes it down.",
+    "answer": "A learner pauses a conversation to listen",
+    "explanation": "Listen attentively and remain quiet. A learner pauses a conversation to listen.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -125,24 +131,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "7:204"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Quiet Minute”?",
+    "question": "What should a Muslim remember about beginning Qur’an recitation?",
     "options": [
-      "Amin hears the same respectful title twice.",
-      "Laila stops reading to guess who is missing.",
-      "Afterwards, her teacher asks what she heard."
+      "The Prophet ﷺ used a mudd of water",
+      "Seek what is lawful and wholesome",
+      "Seek refuge in Allah from Shaytan"
     ],
-    "answer": "Afterwards, her teacher asks what she heard.",
-    "explanation": "In “The Quiet Minute” we read, “Afterwards, her teacher asks what she heard.”",
+    "answer": "Seek refuge in Allah from Shaytan",
+    "explanation": "Seek refuge in Allah from Shaytan. A reader remembers the instruction before reciting.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_volume",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "16:98"
     ]
   },
   {
@@ -164,21 +175,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Her ____ keeps moving.",
+    "question": "The surah praises Allah for sending down the Book. What else does the source tell us about the opening of Al-Kahf?",
     "options": [
-      "pencil",
-      "account",
-      "journey"
+      "The concession illustrates Allah’s intention of ease",
+      "The surah mentions whisperers among jinn and humans",
+      "The revelation is described as free of crookedness"
     ],
-    "answer": "pencil",
-    "explanation": "Her pencil keeps moving.",
+    "answer": "The revelation is described as free of crookedness",
+    "explanation": "The surah praises Allah for sending down the Book. The revelation is described as free of crookedness.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_volume",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "18:1"
     ]
   }
 ]

@@ -19,21 +19,23 @@
     ]
   },
   {
-    "question": "What had Faris left open?",
+    "question": "A believer fears wrongdoing yet hopes for mercy. Which teaching is most closely connected to this example?",
     "options": [
-      "A gate",
-      "A window",
-      "A schoolbag",
-      "A cupboard"
+      "Pray with fear and hope",
+      "Respond to the caller's words",
+      "Avoid wrongdoing and quarrelling"
     ],
-    "answer": "A window",
-    "explanation": "The open window allowed the wind to scatter the papers.",
+    "answer": "Pray with fear and hope",
+    "explanation": "Pray with fear and hope. A believer fears wrongdoing yet hopes for mercy.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_pardon",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "7:56"
     ]
   },
   {
@@ -93,14 +95,14 @@
     ]
   },
   {
-    "question": "What does “alone” mean in this sentence? “It recognises that Allah alone forgives sins.”",
+    "question": "Admit wrongdoing and seek Allah’s pardon. Which situation shows what this means?",
     "options": [
-      "In place of another option",
-      "With one another",
-      "Only, to the exclusion of anyone else"
+      "A child chooses a longer route around a worshipper",
+      "A worshipper asks for forgiveness and mercy in prayer",
+      "A child learns that clothing serves both protection and beauty"
     ],
-    "answer": "Only, to the exclusion of anyone else",
-    "explanation": "Here “alone” means “only, to the exclusion of anyone else”. It recognises that Allah alone forgives sins.",
+    "answer": "A worshipper asks for forgiveness and mercy in prayer",
+    "explanation": "Admit wrongdoing and seek Allah’s pardon. A worshipper asks for forgiveness and mercy in prayer.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -108,6 +110,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:834"
     ]
   },
   {
@@ -147,39 +152,43 @@
     ]
   },
   {
-    "question": "What word is missing from this line? His ____ asks, “And when you say it?”",
+    "question": "What is important to understand about impatience in supplication?",
     "options": [
-      "partner",
-      "teacher",
-      "neighbour"
+      "Do not abandon prayer because the answer seems delayed",
+      "The Prophet ﷺ taught right-handed eating and drinking",
+      "Tayammum uses clean earth in the stated circumstances"
     ],
-    "answer": "teacher",
-    "explanation": "His teacher asks, “And when you say it?”",
+    "answer": "Do not abandon prayer because the answer seems delayed",
+    "explanation": "Do not abandon prayer because the answer seems delayed. A person keeps asking even after a long wait.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_pardon",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2735c"
     ]
   },
   {
-    "question": "Which word completes this line as written? Faris ____ Abū Bakr’s name above the word “I”.",
+    "question": "Which example would you use to explain seeking well-being?",
     "options": [
-      "draws",
-      "writes",
-      "chooses"
+      "The Prophet ﷺ observed retreat during those nights",
+      "The daily fast does not require abstaining all night",
+      "The supplication includes family and possessions"
     ],
-    "answer": "writes",
-    "explanation": "Faris writes Abū Bakr’s name above the word “I”.",
+    "answer": "The supplication includes family and possessions",
+    "explanation": "Ask Allah for safety in faith and worldly life. The supplication includes family and possessions.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_pardon",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "abudawud:5074"
     ]
   }
 ]

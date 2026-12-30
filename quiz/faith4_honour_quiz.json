@@ -96,98 +96,104 @@
     ]
   },
   {
-    "question": "What does “leader” mean in this sentence? “In the report, ʿUmar speaks of Abū Bakr as a leader among them.”",
+    "question": "Which detail belongs to the account of Bilal’s freedom?",
     "options": [
-      "Someone who guides a group",
-      "Someone sent to deliver a message",
-      "Someone who has studied a subject deeply"
+      "The promise addresses fear and grief",
+      "The plan to burn Ibrahim failed",
+      "Umar spoke highly of both men"
     ],
-    "answer": "Someone who guides a group",
-    "explanation": "Here “leader” means “someone who guides a group”. In the report, ʿUmar speaks of Abū Bakr as a leader among them.",
+    "answer": "Umar spoke highly of both men",
+    "explanation": "Abu Bakr freed Bilal. Umar spoke highly of both men.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_honour",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:3754"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “One Title for Two People”? “Amin reads how Bilāl held firmly to his faith while he was enslaved and how Abū Bakr secured his freedom.”",
+    "question": "Which detail is reported about Aishah’s scholarship?",
     "options": [
-      "He gives the same honour to the person Abū Bakr freed, Bilāl.",
-      "He had been thinking only about the person who gave help.",
-      "Then his teacher shares a saying of ʿUmar."
+      "A mountain could not protect him from the decree",
+      "Ibrahim and Ismail asked Allah to accept their work",
+      "Companions consulted her about difficult reports"
     ],
-    "answer": "Then his teacher shares a saying of ʿUmar.",
-    "explanation": "Amin reads how Bilāl held firmly to his faith while he was enslaved and how Abū Bakr secured his freedom. Then his teacher shares a saying of ʿUmar.",
+    "answer": "Companions consulted her about difficult reports",
+    "explanation": "Companions consulted her about difficult reports. Abu Musa recalled her knowledge of hadith.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_honour",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "tirmidhi:3883"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “One Title for Two People”?",
+    "question": "He named Aishah when asked whom he loved most. Among men he named her father Abu Bakr. Which teaching connects these two points?",
     "options": [
-      "Bilal had imagined a famous person.",
-      "Amin draws a line under each name.",
-      "Each asks for a different outcome."
+      "The purpose of the opening of Al-Kahf",
+      "The companions dearest to the Prophet ﷺ",
+      "The warning after harming the camel"
     ],
-    "answer": "Amin draws a line under each name.",
-    "explanation": "In “One Title for Two People” we read, “Amin draws a line under each name.”",
+    "answer": "The companions dearest to the Prophet ﷺ",
+    "explanation": "The companions dearest to the Prophet ﷺ — He named Aishah when asked whom he loved most. Among men he named her father Abu Bakr.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_honour",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:3662"
     ]
   },
   {
-    "question": "Which word completes this line as written? He gives the same honour to the person Abū Bakr ____, Bilāl.",
+    "question": "Abu Bakr and Umar are among those named. Which point about companions promised Paradise completes the picture?",
     "options": [
-      "freed",
-      "display",
-      "choice"
+      "The people had their own assigned day to drink",
+      "The son was spared",
+      "The report also includes Uthman and Ali"
     ],
-    "answer": "freed",
-    "explanation": "He gives the same honour to the person Abū Bakr freed, Bilāl.",
+    "answer": "The report also includes Uthman and Ali",
+    "explanation": "Abu Bakr and Umar are among those named. The report also includes Uthman and Ali.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_honour",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "tirmidhi:3747"
     ]
   },
   {
-    "question": "Which word completes this line as written? The second ____ makes him pause.",
+    "question": "The Qur’an gives them a special place of honour. Which point about the Prophet’s wives completes the picture?",
     "options": [
-      "mention",
-      "service",
-      "sentence"
+      "It lasted seven nights and eight days",
+      "They are mothers of the believers",
+      "He left the largest idol standing"
     ],
-    "answer": "mention",
-    "explanation": "The second mention makes him pause.",
+    "answer": "They are mothers of the believers",
+    "explanation": "The Prophet’s wives — They are mothers of the believers. The Qur’an gives them a special place of honour.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_honour",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "33:6"
     ]
   }
 ]

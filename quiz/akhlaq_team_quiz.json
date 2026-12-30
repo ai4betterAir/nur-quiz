@@ -93,68 +93,74 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Friend on Both Sides”? “They discover one end of the line is crooked.”",
+    "question": "Which detail is most closely connected with not abandoning a fellow Muslim?",
     "options": [
-      "Rayan remembers the instruction in Qur’an 5:2 to help one another in goodness and avoid helping in wrongdoing.",
-      "Together both teams straighten it.",
-      "Isa asks Rayan to run the first leg."
+      "A married couple find tranquillity together",
+      "A passer-by looks away from an open bedroom",
+      "A bystander gets help for someone being harassed"
     ],
-    "answer": "Together both teams straighten it.",
-    "explanation": "They discover one end of the line is crooked. Together both teams straighten it.",
+    "answer": "A bystander gets help for someone being harassed",
+    "explanation": "Protect others from being wronged. A bystander gets help for someone being harassed.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_team",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2442"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Friend on Both Sides”?",
+    "question": "Believers strengthen each other like parts of a building. The Prophet ﷺ illustrated support by interlocking his fingers. Which subject do these details help explain?",
     "options": [
-      "Read the last three verses together.",
-      "Dina knows both feelings can be real.",
-      "Isa asks Rayan to run the first leg."
+      "True honour",
+      "Solemn pledges",
+      "Mutual support"
     ],
-    "answer": "Isa asks Rayan to run the first leg.",
-    "explanation": "In “A Friend on Both Sides” we read, “Isa asks Rayan to run the first leg.”",
+    "answer": "Mutual support",
+    "explanation": "Believers strengthen each other like parts of a building. The Prophet ﷺ illustrated support by interlocking his fingers.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_team",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:481"
     ]
   },
   {
-    "question": "What word is missing from this line? “Move the finish line closer while the other ____ is away,” Isa says.",
+    "question": "A friend intervenes before a teammate cheats. Which teaching is most closely connected to this example?",
     "options": [
-      "team",
-      "gathering",
-      "group"
+      "Stop the person from committing injustice",
+      "Strength includes self-control when angry",
+      "Kinship must not distort a witness's account"
     ],
-    "answer": "team",
-    "explanation": "“Move the finish line closer while the other team is away,” Isa says.",
+    "answer": "Stop the person from committing injustice",
+    "explanation": "Stop the person from committing injustice. A friend intervenes before a teammate cheats.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_team",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2444"
     ]
   },
   {
-    "question": "What word is missing from this line? “I’ll help you measure it again with ____ here,” he offers.",
+    "question": "Do not assist wrongdoing or aggression. Which situation shows what this means?",
     "options": [
-      "everyone",
-      "nobody",
-      "anyone"
+      "A pupil pauses before answering an insult",
+      "A friend declines to help hide bullying",
+      "A grown child remembers care received in infancy"
     ],
-    "answer": "everyone",
-    "explanation": "“I’ll help you measure it again with everyone here,” he offers.",
+    "answer": "A friend declines to help hide bullying",
+    "explanation": "Do not assist wrongdoing or aggression. A friend declines to help hide bullying.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -162,17 +168,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "5:2"
     ]
   },
   {
-    "question": "What word is missing from this line? He ____ helping Isa.",
+    "question": "What should a Muslim remember about cooperation in good?",
     "options": [
-      "has",
-      "likes",
-      "crosses"
+      "Avoid names that insult people",
+      "Help one another in righteousness",
+      "Faith rules out deliberate betrayal"
     ],
-    "answer": "likes",
-    "explanation": "He likes helping Isa.",
+    "answer": "Help one another in righteousness",
+    "explanation": "Help one another in righteousness. A group divides up work for a food drive.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -180,6 +189,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "5:2"
     ]
   }
 ]

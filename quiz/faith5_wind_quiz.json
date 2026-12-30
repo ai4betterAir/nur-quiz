@@ -1,38 +1,42 @@
 [
   {
-    "question": "What did the gust damage?",
+    "question": "Which situation best illustrates this point? Seek help through patience and prayer.",
     "options": [
-      "The starting flag",
-      "The sail",
-      "The bowl",
-      "The pier"
+      "A worried believer turns to salah and perseveres",
+      "A donor worries more about applause than helping",
+      "A free moment becomes an opportunity for devotion"
     ],
-    "answer": "The sail",
-    "explanation": "It folded the paper sail in half.",
+    "answer": "A worried believer turns to salah and perseveres",
+    "explanation": "Seek help through patience and prayer. A worried believer turns to salah and perseveres.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_wind",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "2:153"
     ]
   },
   {
-    "question": "How did the children check their repair?",
+    "question": "Patience can make adversity beneficial. A setback becomes a chance to remain steadfast. Which subject do these details help explain?",
     "options": [
-      "They counted the boats",
-      "They weighed the prize",
-      "They timed the wind",
-      "They tested it in a bowl"
+      "The believer in hardship",
+      "The funeral prayer for the Negus",
+      "The heart’s influence"
     ],
-    "answer": "They tested it in a bowl",
-    "explanation": "The boat stayed upright in the water.",
+    "answer": "The believer in hardship",
+    "explanation": "Patience can make adversity beneficial. A setback becomes a chance to remain steadfast.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_wind",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "muslim:2999"
     ]
   },
   {
@@ -114,22 +118,24 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “When the Wind Changed”?",
+    "question": "A person learns from a loss and accepts Allah’s decree. What lesson does this illustrate?",
     "options": [
-      "At bedtime, Ilyas remembers two things.",
-      "The paper boat race starts in an hour.",
-      "Amal asks Allah to help her father."
+      "Avoid becoming trapped in regret over what might have been",
+      "Repentance, faith and righteous action belong together",
+      "Avoid asserting what you do not know"
     ],
-    "answer": "The paper boat race starts in an hour.",
-    "explanation": "In “When the Wind Changed” we read, “The paper boat race starts in an hour.”",
+    "answer": "Avoid becoming trapped in regret over what might have been",
+    "explanation": "Avoid becoming trapped in regret over what might have been. A person learns from a loss and accepts Allah’s decree.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_wind",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2664"
     ]
   },
   {
@@ -152,41 +158,44 @@
     ]
   },
   {
-    "question": "Which word did the author use here? The boat stays ____.",
+    "question": "Which example would you use to explain responding to a setback?",
     "options": [
-      "deep",
-      "available",
-      "upright"
+      "A person publicises private devotion in pursuit of fame",
+      "A student tries a better method instead of giving up",
+      "A speaker refuses to label a personal saying as hadith"
     ],
-    "answer": "upright",
-    "explanation": "The boat stays upright.",
+    "answer": "A student tries a better method instead of giving up",
+    "explanation": "Pursue what benefits you and seek Allah’s help. A student tries a better method instead of giving up.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_wind",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2664"
     ]
   },
   {
-    "question": "What word is missing from this line? A gust folds Rayyan’s sail in ____.",
+    "question": "What does Islam teach about expressing sorrow?",
     "options": [
-      "voyage",
-      "half",
-      "trust"
+      "Even the keys burdened strong men",
+      "Devotion must leave room for rest",
+      "Yaqub took his grief to Allah"
     ],
-    "answer": "half",
-    "explanation": "A gust folds Rayyan’s sail in half.",
+    "answer": "Yaqub took his grief to Allah",
+    "explanation": "Yaqub took his grief to Allah. Patience allowed him to speak honestly about suffering.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_wind",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "12:86"
     ]
   }
 ]

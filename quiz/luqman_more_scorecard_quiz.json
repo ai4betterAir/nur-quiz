@@ -1,38 +1,43 @@
 [
   {
-    "question": "What had Safwan given the club before the drawing competition?",
+    "question": "Make decisions fairly. A teacher checks both submissions against the same criteria. Which teaching connects these two points?",
     "options": [
-      "A set of paints",
-      "A sketchbook",
-      "A garden sign",
-      "A prize ribbon"
+      "Private talks for good",
+      "Welcoming a newborn",
+      "Judging between people"
     ],
-    "answer": "A set of paints",
-    "explanation": "He used his savings to replace the club’s paint.",
+    "answer": "Judging between people",
+    "explanation": "Make decisions fairly. A teacher checks both submissions against the same criteria.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_scorecard",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "4:58"
     ]
   },
   {
-    "question": "How does the warning in entry 83 connect to the garden sign competition?",
+    "question": "Which detail is most closely connected with evidence against oneself?",
     "options": [
-      "Admiration for a gift could make people ignore a separate concern",
-      "A person who gives money should never enter a competition",
-      "The most generous entrant must be the best artist",
-      "The club needed more paint before judging the designs"
+      "A host gives a hungry traveller the last portion",
+      "A witness avoids exaggerating the size of a mistake",
+      "A captain admits a scoring error favouring the team"
     ],
-    "answer": "Admiration for a gift could make people ignore a separate concern",
-    "explanation": "The gift deserves thanks. It cannot settle whose work the design was.",
+    "answer": "A captain admits a scoring error favouring the team",
+    "explanation": "Uphold justice even at personal cost. A captain admits a scoring error favouring the team.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_scorecard",
     "sourceIds": [
-      "book"
+      "book",
+      "justice"
+    ],
+    "references": [
+      "4:135"
     ]
   },
   {
@@ -128,50 +133,54 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “The teacher put the award on hold and spoke to both pupils.”",
+    "question": "Which principle is illustrated here? A student refuses to let someone else take the blame.",
     "options": [
-      "Someone who helps others learn",
-      "Someone living nearby",
-      "Someone who has come to see a person or place"
+      "Concealed help for the poor has special merit",
+      "Blaming another for your sin adds a serious wrong",
+      "Allah placed affection and mercy between spouses"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. The teacher put the award on hold and spoke to both pupils.",
+    "answer": "Blaming another for your sin adds a serious wrong",
+    "explanation": "Blaming another for your sin adds a serious wrong. A student refuses to let someone else take the blame.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_scorecard",
     "sourceIds": [
-      "book",
-      "justice"
+      "book"
+    ],
+    "references": [
+      "4:112"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Boy Who Bought the Paint”? “A saying in the collection puts generosity alongside serious wrongdoing.”",
+    "question": "What does Islam teach about fairness in speech?",
     "options": [
-      "The club checked the competition rules with both pupils before judging the entries again.",
-      "She was proud of him.",
-      "It warns against admiring someone’s generosity so much that we overlook harm."
+      "Every good deed can be charity",
+      "Handle it only in the most beneficial way",
+      "Speak justly even about a relative"
     ],
-    "answer": "It warns against admiring someone’s generosity so much that we overlook harm.",
-    "explanation": "A saying in the collection puts generosity alongside serious wrongdoing. It warns against admiring someone’s generosity so much that we overlook harm.",
+    "answer": "Speak justly even about a relative",
+    "explanation": "Speak justly even about a relative. A reviewer discloses a family connection.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_scorecard",
     "sourceIds": [
-      "book",
-      "justice"
+      "book"
+    ],
+    "references": [
+      "6:152"
     ]
   },
   {
-    "question": "Who saw Safwan trace a little wren from Lina’s sketchbook after Lina had gone home?",
+    "question": "Which situation best illustrates this point? Kinship must not distort a witness's account.",
     "options": [
-      "Hamza",
-      "Huda",
-      "Nadia"
+      "A witness tells the truth about a cousin",
+      "A referee gives a rival a deserved point",
+      "A group divides up work for a food drive"
     ],
-    "answer": "Huda",
-    "explanation": "Huda saw Safwan trace a little wren from Lina’s sketchbook after Lina had gone home.",
+    "answer": "A witness tells the truth about a cousin",
+    "explanation": "Kinship must not distort a witness's account. A witness tells the truth about a cousin.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -179,6 +188,9 @@
     "sourceIds": [
       "book",
       "justice"
+    ],
+    "references": [
+      "4:135"
     ]
   }
 ]

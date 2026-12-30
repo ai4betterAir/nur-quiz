@@ -89,88 +89,105 @@
     ]
   },
   {
-    "question": "What does “different” mean in this sentence? “A date on his Hijri wheel can therefore fall in different seasons over the years.”",
+    "question": "The companions counted from the migration to Madinah. The calendar was not reckoned from the Prophet’s death. Which topic best fits both details?",
     "options": [
-      "Already known or recognised",
-      "Unlike something else",
-      "Kept apart"
+      "The starting point of the Muslim calendar",
+      "The approach of dawn during night prayer",
+      "The end of the daily fast"
     ],
-    "answer": "Unlike something else",
-    "explanation": "Here “different” means “unlike something else”. A date on his Hijri wheel can therefore fall in different seasons over the years.",
+    "answer": "The starting point of the Muslim calendar",
+    "explanation": "The companions counted from the migration to Madinah. The calendar was not reckoned from the Prophet’s death.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_wheel",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:3934"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Loose Wheel”? “After that last month the wheel turns back to Muḥarram.”",
+    "question": "Four of them are sacred. What does this show about the number of months?",
     "options": [
-      "Nabil compares two calendars.",
-      "Shaʿbān comes between Rajab and Ramadan.",
-      "Three labels have fallen off."
+      "The surah mentions Ibrahim and Musa",
+      "Allah would not let the believers’ faith go to waste",
+      "Allah fixed twelve months in the year"
     ],
-    "answer": "Nabil compares two calendars.",
-    "explanation": "After that last month the wheel turns back to Muḥarram. Nabil compares two calendars.",
+    "answer": "Allah fixed twelve months in the year",
+    "explanation": "Allah fixed twelve months in the year. Four of them are sacred.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_wheel",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "9:36"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Loose Wheel”?",
+    "question": "Which lesson is most relevant to the purpose of lunar phases?",
     "options": [
-      "A lunar month lasts 29 or 30 days.",
-      "Ramaḍān and Muḥarram were both discussed.",
-      "Bilal reads the two lines again."
+      "Charity can cleanse and purify the giver",
+      "New moons mark times for people and Hajj",
+      "Abstain from false speech and wrongdoing"
     ],
-    "answer": "A lunar month lasts 29 or 30 days.",
-    "explanation": "In “The Loose Wheel” we read, “A lunar month lasts 29 or 30 days.”",
+    "answer": "New moons mark times for people and Hajj",
+    "explanation": "New moons mark times for people and Hajj. The changing crescent helps organise worship.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_wheel",
     "sourceIds": [
+      "text-2",
       "book"
+    ],
+    "references": [
+      "2:189"
     ]
   },
   {
-    "question": "Which word completes this line as written? His ____ reads from the book.",
+    "question": "Which example would you use to explain the length of a lunar month?",
     "options": [
-      "aunt",
-      "sister",
-      "cousin"
+      "The man removed a thorny branch from the road",
+      "Hijri months do not all have a fixed thirty days",
+      "The deaths of reciters at Yamamah prompted concern"
     ],
-    "answer": "sister",
-    "explanation": "His sister reads from the book.",
+    "answer": "Hijri months do not all have a fixed thirty days",
+    "explanation": "A lunar month may have 29 or 30 days. Hijri months do not all have a fixed thirty days.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_wheel",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:1913"
     ]
   },
   {
-    "question": "Which word completes this line as written? Nabil’s calendar wheel has twelve ____.",
+    "question": "Which example fits this lesson? Dhul-Qadah, Dhul-Hijjah and Muharram come together.",
     "options": [
-      "spaces",
-      "readers",
-      "months"
+      "Rajab is the separate sacred month",
+      "Repentance was part of his daily life",
+      "The instruction gives Witr a closing place"
     ],
-    "answer": "spaces",
-    "explanation": "Nabil’s calendar wheel has twelve spaces.",
+    "answer": "Rajab is the separate sacred month",
+    "explanation": "Dhul-Qadah, Dhul-Hijjah and Muharram come together. Rajab is the separate sacred month.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_wheel",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:4662"
     ]
   }
 ]

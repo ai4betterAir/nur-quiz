@@ -1,56 +1,62 @@
 [
   {
-    "question": "Which English day goes on the back of al-Khamīs?",
+    "question": "Which situation best illustrates priorities on Friday?",
     "options": [
-      "Saturday",
-      "Thursday",
-      "Sunday",
-      "Tuesday"
+      "Trade can resume when the prayer ends",
+      "The supplication includes family and possessions",
+      "A pupil closes the tap between washes"
     ],
-    "answer": "Thursday",
-    "explanation": "Al-Khamīs fits between Wednesday and Friday.",
+    "answer": "Trade can resume when the prayer ends",
+    "explanation": "The call to prayer interrupts business. Trade can resume when the prayer ends.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_days",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "62:9-10"
     ]
   },
   {
-    "question": "Which Arabic tile finishes Amal’s row after al-Jumuʿah?",
+    "question": "Which principle is illustrated here? An arriving caravan drew people away.",
     "options": [
-      "Al-Aḥad",
-      "As-Sabt",
-      "Al-Ithnayn",
-      "Al-Arbiʿāʾ"
+      "Seek the protection of the Lord of daybreak",
+      "What Allah has is better than entertainment and trade",
+      "Assisting with a mount or luggage can be charity"
     ],
-    "answer": "As-Sabt",
-    "explanation": "As-Sabt means Saturday, the day after Friday.",
+    "answer": "What Allah has is better than entertainment and trade",
+    "explanation": "What Allah has is better than entertainment and trade. An arriving caravan drew people away.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_days",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "62:11"
     ]
   },
   {
-    "question": "What belongs between al-Ithnayn and al-Arbiʿāʾ on the tiles?",
+    "question": "Clean up and avoid pushing between worshippers. Which situation shows what this means?",
     "options": [
-      "Al-Jumuʿah",
-      "Al-Khamīs",
-      "Ath-Thulāthāʾ",
-      "As-Sabt"
+      "A worshipper prays quietly without seeking attention",
+      "A believer keeps remembrance connected to gratitude",
+      "A person arrives freshly washed and listens quietly"
     ],
-    "answer": "Ath-Thulāthāʾ",
-    "explanation": "Tuesday, ath-Thulāthāʾ, falls between Monday and Wednesday.",
+    "answer": "A person arrives freshly washed and listens quietly",
+    "explanation": "Clean up and avoid pushing between worshippers. A person arrives freshly washed and listens quietly.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_days",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:883"
     ]
   },
   {
@@ -131,60 +137,65 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Each has a day in Arabic on one ____ and English on the other.",
+    "question": "Those addressed must leave trade for remembrance. A merchant closes the stall to attend Jumuah. Which teaching connects these two points?",
     "options": [
-      "end",
-      "side",
-      "centre"
+      "The Friday call to prayer",
+      "The direction of prayer",
+      "The last third of the night"
     ],
-    "answer": "side",
-    "explanation": "Each has a day in Arabic on one side and English on the other.",
+    "answer": "The Friday call to prayer",
+    "explanation": "Those addressed must leave trade for remembrance. A merchant closes the stall to attend Jumuah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_days",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "62:9"
     ]
   },
   {
-    "question": "Which word completes this line as written? She ____ with al-Aḥad, Sunday, and al-Ithnayn, Monday.",
+    "question": "Avoid unnecessary speech during the sermon. Which topic does this teaching address?",
     "options": [
-      "keeps",
-      "begins",
-      "reads"
+      "Listening to the Friday sermon",
+      "The basic purpose of clothing",
+      "Listening to another reciter"
     ],
-    "answer": "begins",
-    "explanation": "She begins with al-Aḥad, Sunday, and al-Ithnayn, Monday.",
+    "answer": "Listening to the Friday sermon",
+    "explanation": "Avoid unnecessary speech during the sermon. Even telling a neighbour to be quiet counts as idle talk.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_days",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:934"
     ]
   },
   {
-    "question": "Which word completes this line as written? Amal ____ seven tiles out of a bag.",
+    "question": "What is important to understand about after Friday prayer?",
     "options": [
-      "tips",
-      "happens",
-      "counts"
+      "People may disperse and seek Allah’s bounty",
+      "A lunar month may have 29 or 30 days",
+      "Acknowledge that strength comes from Allah"
     ],
-    "answer": "tips",
-    "explanation": "Amal tips seven tiles out of a bag.",
+    "answer": "People may disperse and seek Allah’s bounty",
+    "explanation": "People may disperse and seek Allah’s bounty. A worker returns to earning a living.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_days",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "62:10"
     ]
   }
 ]

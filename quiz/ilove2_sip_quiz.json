@@ -95,22 +95,24 @@
     ]
   },
   {
-    "question": "What does “question” mean in this sentence? “It answers a different question from her aunt’s forgotten sip.”",
+    "question": "Which principle is illustrated here? A person who forgot and drank water resumes fasting.",
     "options": [
-      "Something asked to find out more",
-      "An answer to someone",
-      "A commitment to do something"
+      "Complete the fast after remembering",
+      "Listen attentively and remain quiet",
+      "Straighten the lines for prayer"
     ],
-    "answer": "Something asked to find out more",
-    "explanation": "Here “question” means “something asked to find out more”. It answers a different question from her aunt’s forgotten sip.",
+    "answer": "Complete the fast after remembering",
+    "explanation": "Complete the fast after remembering. A person who forgot and drank water resumes fasting.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_sip",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1933"
     ]
   },
   {
@@ -133,60 +135,65 @@
     ]
   },
   {
-    "question": "Who puts that in a separate part of her notes?",
+    "question": "Which lesson is most relevant to fasting with sincere hope?",
     "options": [
-      "Yasmin",
-      "Sara",
-      "Sarah"
+      "Fast with faith and hope of reward",
+      "Recite Ayat al-Kursi at bedtime",
+      "Hearts find rest in remembering Allah"
     ],
-    "answer": "Sara",
-    "explanation": "Sara puts that in a separate part of her notes.",
+    "answer": "Fast with faith and hope of reward",
+    "explanation": "Fast with faith and hope of reward. The report promises forgiveness of past sins.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_sip",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:38"
     ]
   },
   {
-    "question": "Which line is quoted from “The Forgotten Sip”?",
+    "question": "The Qur’an was sent down in this month. Which detail helps illustrate the distinction of Ramadan?",
     "options": [
-      "Someone who eats or drinks while genuinely forgetting the fast should complete it.",
-      "Muʿādhah wanted to know whether the Prophet ﷺ used to fast on three days of each month.",
-      "Qur’an 35:27 mentions fruits of different colours and then bands of colour in mountains."
+      "Its revelation is described as guidance for people",
+      "Hijri months do not all have a fixed thirty days",
+      "A traveller keeps a shaded stopping place clean"
     ],
-    "answer": "Someone who eats or drinks while genuinely forgetting the fast should complete it.",
-    "explanation": "In “The Forgotten Sip” we read, “Someone who eats or drinks while genuinely forgetting the fast should complete it.”",
+    "answer": "Its revelation is described as guidance for people",
+    "explanation": "The Qur’an was sent down in this month. Its revelation is described as guidance for people.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_sip",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:185"
     ]
   },
   {
-    "question": "Which word did the author use here? Her ____ Sara wonders whether the fast is over.",
+    "question": "Which example helps explain illness or travel in Ramadan?",
     "options": [
-      "daughter",
-      "niece",
-      "sister"
+      "The concession illustrates Allah’s intention of ease",
+      "The calendar was not reckoned from the Prophet’s death",
+      "The account describes Musa advising the Prophet ﷺ"
     ],
-    "answer": "niece",
-    "explanation": "Her niece Sara wonders whether the fast is over.",
+    "answer": "The concession illustrates Allah’s intention of ease",
+    "explanation": "Missed fasts may be made up on other days. The concession illustrates Allah’s intention of ease.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_sip",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:185"
     ]
   }
 ]

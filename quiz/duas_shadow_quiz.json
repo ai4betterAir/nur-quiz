@@ -113,14 +113,14 @@
     ]
   },
   {
-    "question": "What does “question” mean in this sentence? “Beneath the question he copies a short prayer from Sūrah Ṭā Hā, Rabbi zidnī ʿilmā.”",
+    "question": "Which topic does this guidance most directly address? Ask Allah to increase you in knowledge.",
     "options": [
-      "An answer to someone",
-      "Something asked to find out more",
-      "A message about possible danger"
+      "The heart’s influence",
+      "The purpose of devotion",
+      "A prayer for learning"
     ],
-    "answer": "Something asked to find out more",
-    "explanation": "Here “question” means “something asked to find out more”. Beneath the question he copies a short prayer from Sūrah Ṭā Hā, Rabbi zidnī ʿilmā.",
+    "answer": "A prayer for learning",
+    "explanation": "Ask Allah to increase you in knowledge. A student seeks divine help before studying.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -128,6 +128,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "20:114"
     ]
   },
   {
@@ -167,21 +170,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? His friend Ina points to the bolts in the ____.",
+    "question": "Which example fits this lesson? Allah eases a path to Paradise for one pursuing knowledge.",
     "options": [
-      "neighbour",
-      "concrete",
-      "detail"
+      "A learner makes a regular effort to attend lessons",
+      "A setback becomes a chance to remain steadfast",
+      "A pupil resists measuring happiness by expensive possessions"
     ],
-    "answer": "concrete",
-    "explanation": "His friend Ina points to the bolts in the concrete.",
+    "answer": "A learner makes a regular effort to attend lessons",
+    "explanation": "Allah eases a path to Paradise for one pursuing knowledge. A learner makes a regular effort to attend lessons.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "duas_shadow",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2699a"
     ]
   }
 ]

@@ -115,23 +115,24 @@
     ]
   },
   {
-    "question": "What does “advice” mean in this sentence? “She recalls the advice to al-Barāʾ to make wuḍūʾ as for prayer and lie on the right side.”",
+    "question": "Which principle is illustrated here? Bedtime includes a prayer of trust.",
     "options": [
-      "Something someone asks for",
-      "A suggestion about what to do",
-      "An order to do something"
+      "Perform wudu and lie on the right side",
+      "Establish prayer to remember Allah",
+      "A lunar month may have 29 or 30 days"
     ],
-    "answer": "A suggestion about what to do",
-    "explanation": "Here “advice” means “a suggestion about what to do”. She recalls the advice to al-Barāʾ to make wuḍūʾ as for prayer and lie on the right side.",
+    "answer": "Perform wudu and lie on the right side",
+    "explanation": "Perform wudu and lie on the right side. Bedtime includes a prayer of trust.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "adhkaar_pillow",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:6311"
     ]
   },
   {
@@ -175,23 +176,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? In a report from Abū Hurayrah, a person is advised to dust off the bed with the ____ of a garment because something may have come onto it.",
+    "question": "What does Islam teach about waking from sleep?",
     "options": [
-      "inside",
-      "drink",
-      "supplication"
+      "Complete Hajj and Umrah for Allah",
+      "Praise Allah for restoring life",
+      "Seek Allah’s protection from evil"
     ],
-    "answer": "inside",
-    "explanation": "In a report from Abū Hurayrah, a person is advised to dust off the bed with the inside of a garment because something may have come onto it.",
+    "answer": "Praise Allah for restoring life",
+    "explanation": "Praise Allah for restoring life. The morning prayer recalls the resurrection.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "adhkaar_pillow",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:6324"
     ]
   }
 ]

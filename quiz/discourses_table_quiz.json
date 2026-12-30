@@ -115,79 +115,83 @@
     ]
   },
   {
-    "question": "What does “question” mean in this sentence? “In his account of Islamic belief, divine revelation provides guidance where human reasoning alone cannot settle a question.”",
+    "question": "What does Islam teach about movement in the heavens?",
     "options": [
-      "Something asked to find out more",
-      "An answer to someone",
-      "A message about possible danger"
+      "Allah weighs deeds with perfect justice",
+      "Giving an animal water can earn reward",
+      "The sun and moon each travel in an orbit"
     ],
-    "answer": "Something asked to find out more",
-    "explanation": "Here “question” means “something asked to find out more”. In his account of Islamic belief, divine revelation provides guidance where human reasoning alone cannot settle a question.",
+    "answer": "The sun and moon each travel in an orbit",
+    "explanation": "The sun and moon each travel in an orbit. Order is visible in the movement of celestial bodies.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_table",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "21:33"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Who Made the Table?”? “Nobody in the room has just watched it being built.”",
+    "question": "Which detail is most closely connected with thinking about our origin?",
     "options": [
-      "A table stands in front of the speaker.",
-      "By touching it he notices the hardness of the wood beneath its smooth covering.",
-      "The careful finish suggests the work of a skilled carpenter."
+      "The opening surah joins devotion with dependence",
+      "The message confirmed earlier revelation",
+      "The Qur’an asks who created the heavens and earth"
     ],
-    "answer": "A table stands in front of the speaker.",
-    "explanation": "A table stands in front of the speaker. Nobody in the room has just watched it being built.",
+    "answer": "The Qur’an asks who created the heavens and earth",
+    "explanation": "People did not create themselves. The Qur’an asks who created the heavens and earth.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_table",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "52:35-36"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Who Made the Table?”?",
+    "question": "Mountains too display bands of differing colours. Which teaching is most closely connected to this example?",
     "options": [
-      "Al-Khwārizmī drew on this earlier work to list 2,402 locations.",
-      "Usmani asks listeners to think about their own limited lifetime.",
-      "Both observations concern the finished object in front of him."
+      "Rain produces fruits of different colours",
+      "Every creature depends on Allah for sustenance",
+      "We worship Allah alone and seek His help"
     ],
-    "answer": "Both observations concern the finished object in front of him.",
-    "explanation": "In “Who Made the Table?” we read, “Both observations concern the finished object in front of him.”",
+    "answer": "Rain produces fruits of different colours",
+    "explanation": "Rain produces fruits of different colours. Mountains too display bands of differing colours.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_table",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "35:27"
     ]
   },
   {
-    "question": "Which word completes this line as written? Usmani calls the ability to draw such a conclusion the ____.",
+    "question": "Which example fits this lesson? Sleep provides rest and daylight supports earning.",
     "options": [
-      "intellect",
-      "machine",
-      "evidence"
+      "A believer rejects a prediction giving an exact date",
+      "A family benefits from both wool and milk",
+      "A family rests at night and works by day"
     ],
-    "answer": "intellect",
-    "explanation": "Usmani calls the ability to draw such a conclusion the intellect.",
+    "answer": "A family rests at night and works by day",
+    "explanation": "Sleep provides rest and daylight supports earning. A family rests at night and works by day.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_table",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "78:9-11"
     ]
   }
 ]

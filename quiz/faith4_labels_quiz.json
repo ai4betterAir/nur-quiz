@@ -36,21 +36,23 @@
     ]
   },
   {
-    "question": "What was wrong with the two matching red labels?",
+    "question": "Which principle is illustrated here? A teacher checks evidence before promising a particular reward.",
     "options": [
-      "They used the wrong colour for every definition",
-      "They made “disliked” and “forbidden” mean the same thing",
-      "They made a required duty sound voluntary",
-      "They placed two copies of nafl together"
+      "Record a debt payable at a future date",
+      "Avoid asserting what you do not know",
+      "Bequests and debts must be accounted for"
     ],
-    "answer": "They made “disliked” and “forbidden” mean the same thing",
-    "explanation": "The glossary makes a distinction between makrūh and ḥarām. Matching definitions hid that difference.",
+    "answer": "Avoid asserting what you do not know",
+    "explanation": "Avoid asserting what you do not know. A teacher checks evidence before promising a particular reward.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_labels",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "17:36"
     ]
   },
   {
@@ -91,21 +93,23 @@
     ]
   },
   {
-    "question": "What does “separate” mean in this sentence? “Lina writes a separate explanation for each.”",
+    "question": "What should a Muslim remember about doubtful matters?",
     "options": [
-      "Distinct from something else",
-      "Already known or recognised",
-      "Unlike something else"
+      "Seek forgiveness instead of persisting knowingly",
+      "Avoiding doubtful matters protects faith and honour",
+      "Do not demand full measure while giving less"
     ],
-    "answer": "Distinct from something else",
-    "explanation": "Here “separate” means “distinct from something else”. Lina writes a separate explanation for each.",
+    "answer": "Avoiding doubtful matters protects faith and honour",
+    "explanation": "Avoiding doubtful matters protects faith and honour. A buyer chooses a clearly lawful transaction.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_labels",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:52"
     ]
   },
   {
@@ -127,14 +131,14 @@
     ]
   },
   {
-    "question": "Who makes a glossary for her fiqh group?",
+    "question": "Which situation best illustrates declaring something forbidden?",
     "options": [
-      "Samir",
-      "Rami",
-      "Lina"
+      "A pupil resists measuring happiness by expensive possessions",
+      "A family preference cannot establish a religious prohibition",
+      "A donor worries more about applause than helping"
     ],
-    "answer": "Lina",
-    "explanation": "Lina makes a glossary for her fiqh group.",
+    "answer": "A family preference cannot establish a religious prohibition",
+    "explanation": "Do not invent claims about what Allah permits or forbids. A family preference cannot establish a religious prohibition.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -142,42 +146,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "16:116"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Trouble with Two Red Labels”?",
+    "question": "Which example fits this lesson? Ease is preferred when the choice involves no sin.",
     "options": [
-      "Lina draws the pear and asks how the new garden is growing.",
-      "Makrūh describes something disliked that should be avoided.",
-      "The wilderness story describes daily needs in concrete terms."
+      "A convenient lawful method can be used",
+      "A trader asks politely for money owed",
+      "A parent buys groceries seeking Allah’s reward"
     ],
-    "answer": "Makrūh describes something disliked that should be avoided.",
-    "explanation": "In “The Trouble with Two Red Labels” we read, “Makrūh describes something disliked that should be avoided.”",
+    "answer": "A convenient lawful method can be used",
+    "explanation": "Ease is preferred when the choice involves no sin. A convenient lawful method can be used.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_labels",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3560"
     ]
   },
   {
-    "question": "Which word completes this line as written? Her ____ reads the book and asks her to look at the second label again.",
+    "question": "Do not forbid good things Allah has allowed. Voluntary restraint does not change a lawful food into a forbidden one. Which topic best fits both details?",
     "options": [
-      "companion",
-      "partner",
-      "traveller"
+      "The source of acceptance",
+      "Unnecessary restrictions",
+      "Daily life as worship"
     ],
-    "answer": "partner",
-    "explanation": "Her partner reads the book and asks her to look at the second label again.",
+    "answer": "Unnecessary restrictions",
+    "explanation": "Do not forbid good things Allah has allowed. Voluntary restraint does not change a lawful food into a forbidden one.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_labels",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "5:87"
     ]
   }
 ]

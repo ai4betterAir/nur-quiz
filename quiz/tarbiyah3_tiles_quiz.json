@@ -99,22 +99,23 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “A teacher gives Zaki seventeen tiles.”",
+    "question": "Which principle is illustrated here? Ibn Masud asked which action was most beloved.",
     "options": [
-      "A person studying with a teacher",
-      "Someone living nearby",
-      "Someone who helps others learn"
+      "Eat from the part nearest you",
+      "Offer prayer at its proper time",
+      "Pray two units before sitting"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. A teacher gives Zaki seventeen tiles.",
+    "answer": "Offer prayer at its proper time",
+    "explanation": "Offer prayer at its proper time. Ibn Masud asked which action was most beloved.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_tiles",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:527"
     ]
   },
   {
@@ -137,22 +138,23 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Seventeen Tiles”?",
+    "question": "They pray with humility. Which point about successful believers at prayer completes the picture?",
     "options": [
-      "Hana looks at the class number on the notice.",
-      "Another asked a question about prayer at home.",
-      "After making five rows he has a tile left over."
+      "A companion saw the side of his face as he turned",
+      "A worshipper gives the prayer undivided attention",
+      "A volunteer lifts a heavy bag for a passenger"
     ],
-    "answer": "After making five rows he has a tile left over.",
-    "explanation": "In “The Seventeen Tiles” we read, “After making five rows he has a tile left over.”",
+    "answer": "A worshipper gives the prayer undivided attention",
+    "explanation": "Successful believers at prayer — They pray with humility. A worshipper gives the prayer undivided attention.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_tiles",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "23:1-2"
     ]
   },
   {
@@ -175,22 +177,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Zaki reads down the ____.",
+    "question": "Which statement best explains the schedule of prayer?",
     "options": [
-      "week",
-      "dawn",
-      "chart"
+      "Approach calmly without running",
+      "Pray with fear and hope",
+      "Prayer has prescribed times"
     ],
-    "answer": "chart",
-    "explanation": "Zaki reads down the chart.",
+    "answer": "Prayer has prescribed times",
+    "explanation": "Prayer has prescribed times. A student plans an outing around salah.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_tiles",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "4:103"
     ]
   }
 ]

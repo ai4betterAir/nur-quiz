@@ -75,32 +75,34 @@
     ]
   },
   {
-    "question": "What does “partner” mean in this sentence? “His partner explains using a different example.”",
+    "question": "Truthful disclosure brings blessing. Which example best illustrates this teaching?",
     "options": [
-      "A member of the family",
-      "Someone who serves another",
-      "Someone working with another person"
+      "A planned good deed may be recorded even when unfulfilled",
+      "A seller reveals a repaired crack before agreeing a price",
+      "A group checks a troubling report before accusing anyone"
     ],
-    "answer": "Someone working with another person",
-    "explanation": "Here “partner” means “someone working with another person”. His partner explains using a different example.",
+    "answer": "A seller reveals a repaired crack before agreeing a price",
+    "explanation": "Truthful disclosure brings blessing. A seller reveals a repaired crack before agreeing a price.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_page",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2079"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Folded Page”? “The report warns against deception.”",
+    "question": "Which example would you use to explain hidden defects?",
     "options": [
-      "Omar unfolds the page.",
-      "Now all the boxes anyone can see have an answer.",
-      "Their teacher had told them about a seller whose heap of food was wet inside."
+      "The Prophet ﷺ found moisture inside a heap of food",
+      "The duty takes account of limited resources",
+      "A person turns to Allah after harming themselves"
     ],
-    "answer": "Omar unfolds the page.",
-    "explanation": "The report warns against deception. Omar unfolds the page.",
+    "answer": "The Prophet ﷺ found moisture inside a heap of food",
+    "explanation": "Let buyers see the actual condition of goods. The Prophet ﷺ found moisture inside a heap of food.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -108,78 +110,89 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:102"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Folded Page”?",
+    "question": "Show ease when buying, selling and collecting payment. Which topic does this teaching address?",
     "options": [
-      "Omar drew three boxes in his notebook during a hadith lesson.",
-      "Nadia draws a box around each before anyone quotes the page.",
-      "Omar folds the bottom of his worksheet under the top half."
+      "Kindness in business",
+      "Worldly distractions",
+      "The soul’s success"
     ],
-    "answer": "Omar folds the bottom of his worksheet under the top half.",
-    "explanation": "In “The Folded Page” we read, “Omar folds the bottom of his worksheet under the top half.”",
+    "answer": "Kindness in business",
+    "explanation": "Show ease when buying, selling and collecting payment. A trader asks politely for money owed.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_page",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2076"
     ]
   },
   {
-    "question": "Which word completes this line as written? His ____ leans over.",
+    "question": "A seller uses the same accurate scale for buying and selling. Which teaching is most closely connected to this example?",
     "options": [
-      "partner",
-      "companion",
-      "scholar"
+      "Do not demand full measure while giving less",
+      "Do not turn doubt into spying",
+      "Do not retain someone in order to cause harm"
     ],
-    "answer": "partner",
-    "explanation": "His partner leans over.",
+    "answer": "Do not demand full measure while giving less",
+    "explanation": "Do not demand full measure while giving less. A seller uses the same accurate scale for buying and selling.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_page",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "83:1-3"
     ]
   },
   {
-    "question": "Which word completes this line as written? Now all the boxes ____ can see have an answer.",
+    "question": "Put the obligation and its term in writing. Both parties keep a clear record of the due date. Which teaching connects these two points?",
     "options": [
-      "someone",
-      "everyone",
-      "anyone"
+      "Learning through writing",
+      "Recording a deferred debt",
+      "The believer in hardship"
     ],
-    "answer": "anyone",
-    "explanation": "Now all the boxes anyone can see have an answer.",
+    "answer": "Recording a deferred debt",
+    "explanation": "Put the obligation and its term in writing. Both parties keep a clear record of the due date.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_page",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:282"
     ]
   },
   {
-    "question": "Which word completes this line as written? Their ____ had told them about a seller whose heap of food was wet inside.",
+    "question": "What is important to understand about the arrangement at Khaybar?",
     "options": [
-      "visitor",
-      "teacher",
-      "neighbour"
+      "Cultivators received a share of the produce",
+      "Seeking Allah’s pleasure brings a great reward",
+      "Women and men both have recognised shares"
     ],
-    "answer": "teacher",
-    "explanation": "Their teacher had told them about a seller whose heap of food was wet inside.",
+    "answer": "Cultivators received a share of the produce",
+    "explanation": "Cultivators received a share of the produce. The agreement specified half the crop.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_page",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2329"
     ]
   }
 ]

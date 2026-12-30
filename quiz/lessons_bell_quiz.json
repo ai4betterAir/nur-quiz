@@ -19,23 +19,23 @@
     ]
   },
   {
-    "question": "Which tool could do the same job for a reader as a paper flag does for a train builder?",
+    "question": "Which example fits this lesson? Prayer has prescribed times.",
     "options": [
-      "A label on the front door",
-      "A cover over the bookcase",
-      "A bookmark where the reader stops",
-      "A list of favourite authors"
+      "A person keeps asking even after a long wait",
+      "A believer safely removes a sharp stone from a walkway",
+      "A student plans an outing around salah"
     ],
-    "answer": "A bookmark where the reader stops",
-    "explanation": "Both markers help someone pause and come back to the right place.",
+    "answer": "A student plans an outing around salah",
+    "explanation": "Prayer has prescribed times. A student plans an outing around salah.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "lessons_bell",
     "sourceIds": [
-      "passage-1",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "4:103"
     ]
   },
   {
@@ -138,43 +138,44 @@
     ]
   },
   {
-    "question": "Who is building a railway right across the rug?",
+    "question": "Which detail is most closely connected with the purpose of salah?",
     "options": [
-      "Nabil",
-      "Nura",
-      "Fatima"
+      "A group leaves a clear route for pedestrians",
+      "The instruction followed teaching about prayer",
+      "Worship brings attention back to the Creator"
     ],
-    "answer": "Nabil",
-    "explanation": "Nabil is building a railway right across the rug.",
+    "answer": "Worship brings attention back to the Creator",
+    "explanation": "Establish prayer to remember Allah. Worship brings attention back to the Creator.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "lessons_bell",
     "sourceIds": [
-      "passage-1",
       "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "20:14"
     ]
   },
   {
-    "question": "Which line is quoted from “The Train Can Wait”?",
+    "question": "Which lesson is most relevant to the dawn recitation?",
     "options": [
-      "The missing piece is under a cushion.",
-      "Rafi sees an old reminder under a magnet.",
-      "Bilal gets to use something he knows."
+      "The Prophet ﷺ began by washing his hands",
+      "The call to prayer interrupts business",
+      "The recitation at dawn is witnessed"
     ],
-    "answer": "The missing piece is under a cushion.",
-    "explanation": "In “The Train Can Wait” we read, “The missing piece is under a cushion.”",
+    "answer": "The recitation at dawn is witnessed",
+    "explanation": "The recitation at dawn is witnessed. Fajr has a special place in the daily routine.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "lessons_bell",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "17:78"
     ]
   },
   {

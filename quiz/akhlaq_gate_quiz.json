@@ -75,14 +75,14 @@
     ]
   },
   {
-    "question": "What does “kindness” mean in this sentence? “Dad reads a verse from Sūrah An-Nisāʾ that includes both near and more distant neighbours among those who deserve kindness.”",
+    "question": "Kindness extends to near and distant neighbours. A family checks on someone outside its close circle. Which subject do these details help explain?",
     "options": [
-      "Fair treatment",
-      "Caring about others through words or actions",
-      "Acting bravely despite fear"
+      "The reward for a good deed",
+      "The benefit of truthful speech",
+      "The reach of neighbourly care"
     ],
-    "answer": "Caring about others through words or actions",
-    "explanation": "Here “kindness” means “caring about others through words or actions”. Dad reads a verse from Sūrah An-Nisāʾ that includes both near and more distant neighbours among those who deserve kindness.",
+    "answer": "The reach of neighbourly care",
+    "explanation": "Kindness extends to near and distant neighbours. A family checks on someone outside its close circle.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -90,71 +90,80 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "4:36"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two Garden Gates”? “She knows the family next door well.”",
+    "question": "What is important to understand about safety next door?",
     "options": [
-      "The new neighbour is resting.",
-      "Dad reads a verse from Sūrah An-Nisāʾ that includes both near and more distant neighbours among those who deserve kindness.",
-      "Two families live on Hiba’s street."
+      "A good word resembles a fruitful tree",
+      "A neighbour should be safe from your harm",
+      "Do not boast about wrongdoing Allah concealed"
     ],
-    "answer": "Two families live on Hiba’s street.",
-    "explanation": "Two families live on Hiba’s street. She knows the family next door well.",
+    "answer": "A neighbour should be safe from your harm",
+    "explanation": "A neighbour should be safe from your harm. A household removes a hazard beside a shared entrance.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_gate",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6016"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Two Garden Gates”?",
+    "question": "A family keeps late-night noise down. What lesson does this illustrate?",
     "options": [
-      "Hiba draws a flower on the note and saves the conversation for another day.",
-      "The next time they go shopping, Amal has a plan before they reach the gate.",
-      "The Grade 3 book asks readers to think about a neighbour’s sunlight and air."
+      "Make things easy and avoid driving people away",
+      "Give a blessed greeting of peace on entering",
+      "Faith in Allah and the Last Day calls for avoiding harm"
     ],
-    "answer": "Hiba draws a flower on the note and saves the conversation for another day.",
-    "explanation": "In “Two Garden Gates” we read, “Hiba draws a flower on the note and saves the conversation for another day.”",
+    "answer": "Faith in Allah and the Last Day calls for avoiding harm",
+    "explanation": "Faith in Allah and the Last Day calls for avoiding harm. A family keeps late-night noise down.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_gate",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6018"
     ]
   },
   {
-    "question": "What word is missing from this line? One ____ Dad makes a large pot of soup.",
+    "question": "Make enough broth to include neighbours. Which topic does this teaching address?",
     "options": [
-      "afternoon",
-      "evening",
-      "morning"
+      "After consultation",
+      "Idle talk",
+      "Sharing soup"
     ],
-    "answer": "afternoon",
-    "explanation": "One afternoon Dad makes a large pot of soup.",
+    "answer": "Sharing soup",
+    "explanation": "Make enough broth to include neighbours. A cook adds water and sends a portion next door.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_gate",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2625c"
     ]
   },
   {
-    "question": "What word is missing from this line? She has only waved to the new neighbour beyond the ____.",
+    "question": "Care extends beyond relatives and neighbours. Which situation shows what this means?",
     "options": [
-      "week",
-      "bend",
-      "pressure"
+      "A stranded traveller receives practical help",
+      "A child owns up instead of blaming a sibling",
+      "A child returns equipment by the agreed date"
     ],
-    "answer": "bend",
-    "explanation": "She has only waved to the new neighbour beyond the bend.",
+    "answer": "A stranded traveller receives practical help",
+    "explanation": "Care extends beyond relatives and neighbours. A stranded traveller receives practical help.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -162,24 +171,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "4:36"
     ]
   },
   {
-    "question": "Which word did the author use here? Dad ____ whether a visit would suit her.",
+    "question": "Which example would you use to explain deciding between two neighbours?",
     "options": [
-      "helps",
-      "checks",
-      "replies"
+      "Aishah asked which neighbour should receive a gift",
+      "A helper refuses to misuse a confidential list",
+      "A referee honestly describes an applicant's strengths"
     ],
-    "answer": "checks",
-    "explanation": "Dad checks whether a visit would suit her.",
+    "answer": "Aishah asked which neighbour should receive a gift",
+    "explanation": "Give priority to the nearer door. Aishah asked which neighbour should receive a gift.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_gate",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6020"
     ]
   }
 ]

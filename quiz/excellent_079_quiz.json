@@ -56,14 +56,14 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Total beads” in “The Last Bead”?",
+    "question": "Avoid unjust favouritism in gifts. A father is asked about gifts to his other children. Which teaching connects these two points?",
     "options": [
-      "Nine",
-      "Bookmark",
-      "Four beads"
+      "A helpful recommendation",
+      "Promising future action",
+      "Fairness between children"
     ],
-    "answer": "Nine",
-    "explanation": "On the table lay nine bright beads for their new bracelets.",
+    "answer": "Fairness between children",
+    "explanation": "Avoid unjust favouritism in gifts. A father is asked about gifts to his other children.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -71,24 +71,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:1623a"
     ]
   },
   {
-    "question": "In “The Last Bead”, which clue goes with “Four beads”?",
+    "question": "Each guardian is accountable for those in their care. Which detail helps illustrate responsibility in the household?",
     "options": [
-      "Each bracelet",
-      "Total beads",
-      "Shared item"
+      "A parent considers the welfare of everyone at home",
+      "A friend breaks a silence by offering salam",
+      "A man follows his friend to express affection"
     ],
-    "answer": "Each bracelet",
-    "explanation": "She counted four for each child.",
+    "answer": "A parent considers the welfare of everyone at home",
+    "explanation": "Each guardian is accountable for those in their care. A parent considers the welfare of everyone at home.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_079",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:7138"
     ]
   },
   {
@@ -110,57 +115,63 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Last Bead”?",
+    "question": "Which lesson is most relevant to sharing the duty of care?",
     "options": [
-      "Two children asked their mother which of them she loved more.",
-      "Now he meets both names again in a story about children at play.",
-      "Zakariyyā was elderly when he asked Allah for a righteous child."
+      "Allah disapproves of claiming what one does not do",
+      "Easing hardship brings hope of relief on Judgement Day",
+      "Neither parent should be harmed because of the child"
     ],
-    "answer": "Two children asked their mother which of them she loved more.",
-    "explanation": "In “The Last Bead” we read, “Two children asked their mother which of them she loved more.”",
+    "answer": "Neither parent should be harmed because of the child",
+    "explanation": "Neither parent should be harmed because of the child. Parents coordinate practical support for an infant.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_079",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:233"
     ]
   },
   {
-    "question": "Which word completes this line as written? On the table lay nine bright beads for their new ____.",
+    "question": "Which example would you use to explain affection towards children?",
     "options": [
-      "ends",
-      "directions",
-      "bracelets"
+      "A household shares within its means",
+      "The Prophet ﷺ kissed his grandson Hasan",
+      "The sneezer answers a kindness with another prayer"
     ],
-    "answer": "bracelets",
-    "explanation": "On the table lay nine bright beads for their new bracelets.",
+    "answer": "The Prophet ﷺ kissed his grandson Hasan",
+    "explanation": "Showing mercy to children matters. The Prophet ﷺ kissed his grandson Hasan.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_079",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5997"
     ]
   },
   {
-    "question": "Which word did the author use here? She counted four for each ____.",
+    "question": "She asked whether the Prophet ﷺ was ordering her to return. What else does the source tell us about advice and command?",
     "options": [
-      "student",
-      "child",
-      "visitor"
+      "Allah had neither abandoned nor hated His Messenger",
+      "Barirah was free to decline a personal intercession",
+      "Tell a fellow believer when you love them for Allah"
     ],
-    "answer": "child",
-    "explanation": "She counted four for each child.",
+    "answer": "Barirah was free to decline a personal intercession",
+    "explanation": "Advice and command — Barirah was free to decline a personal intercession. She asked whether the Prophet ﷺ was ordering her to return.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_079",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5283"
     ]
   },
   {

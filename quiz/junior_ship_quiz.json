@@ -93,14 +93,14 @@
     ]
   },
   {
-    "question": "What does “route” mean in this sentence? “A plan for a journey and the route people actually take can be quite different.”",
+    "question": "Abu Musa met Jafar in the land of the Negus. The travellers returned around the conquest of Khaybar. Which topic best fits both details?",
     "options": [
-      "The way something faces or travels",
-      "How far apart things are",
-      "The path taken on a journey"
+      "The false reasoning of Iblis",
+      "The voyage to Abyssinia",
+      "The crime of Adam’s son"
     ],
-    "answer": "The path taken on a journey",
-    "explanation": "Here “route” means “the path taken on a journey”. A plan for a journey and the route people actually take can be quite different.",
+    "answer": "The voyage to Abyssinia",
+    "explanation": "Abu Musa met Jafar in the land of the Negus. The travellers returned around the conquest of Khaybar.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -108,6 +108,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3876"
     ]
   },
   {
@@ -147,21 +150,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? But the next place in the report is across the ____.",
+    "question": "A mosque was established there. Which other detail belongs with this account of the arrival near Madinah?",
     "options": [
-      "milk",
-      "water",
-      "oil"
+      "The Qur’an identifies the force by its elephant",
+      "The jinn did not know the unseen",
+      "The Prophet ﷺ stayed at Quba"
     ],
-    "answer": "water",
-    "explanation": "But the next place in the report is across the water.",
+    "answer": "The Prophet ﷺ stayed at Quba",
+    "explanation": "The Prophet ﷺ stayed at Quba. A mosque was established there.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_ship",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3906"
     ]
   },
   {

@@ -99,60 +99,65 @@
     ]
   },
   {
-    "question": "What does “community” mean in this sentence? “A class raises enough money to replace a broken tap at the community garden.”",
+    "question": "Which statement best explains lasting charity?",
     "options": [
-      "A group of relatives",
-      "People linked by a place or shared life",
-      "A gathering of many people"
+      "True connection goes beyond exchanging favours",
+      "A good intercession brings a share in its good",
+      "A continuing benefit can outlive the donor"
     ],
-    "answer": "People linked by a place or shared life",
-    "explanation": "Here “community” means “people linked by a place or shared life”. A class raises enough money to replace a broken tap at the community garden.",
+    "answer": "A continuing benefit can outlive the donor",
+    "explanation": "A continuing benefit can outlive the donor. A water project keeps serving families after its founder dies.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_bucket",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:1631"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Well for Tomorrow”? “Bilal makes a small sign explaining how to close it gently.”",
+    "question": "Start with those in your care. A parent meets the family's needs while planning donations. Which subject do these details help explain?",
     "options": [
-      "They confirmed his account.",
-      "The class arranges for the tap to be repaired.",
-      "A class raises enough money to replace a broken tap at the community garden."
+      "Neglecting the vulnerable",
+      "A strained marriage",
+      "Supporting dependants"
     ],
-    "answer": "The class arranges for the tap to be repaired.",
-    "explanation": "The class arranges for the tap to be repaired. Bilal makes a small sign explaining how to close it gently.",
+    "answer": "Supporting dependants",
+    "explanation": "Start with those in your care. A parent meets the family's needs while planning donations.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_bucket",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1428"
     ]
   },
   {
-    "question": "Who thinks they should buy one big box of water instead?",
+    "question": "Which example helps explain providing water for others?",
     "options": [
-      "Zaynab",
-      "Bilal",
-      "Zayd"
+      "The well of Rumah became an example of generosity",
+      "The sneezer answers a kindness with another prayer",
+      "The garden is described as vast as the heavens and earth"
     ],
-    "answer": "Bilal",
-    "explanation": "Bilal thinks they should buy one big box of water instead.",
+    "answer": "The well of Rumah became an example of generosity",
+    "explanation": "Uthman supported public access to water. The well of Rumah became an example of generosity.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_bucket",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:2778"
     ]
   },
   {
@@ -175,22 +180,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Their teacher asks how the ____ will water the plants next week.",
+    "question": "Which example fits this lesson? Offer good things you have earned.",
     "options": [
-      "gardeners",
-      "names",
-      "parents"
+      "A donor removes food too poor to accept personally",
+      "A Muslim helps a non-Muslim neighbour fairly",
+      "A parent considers the welfare of everyone at home"
     ],
-    "answer": "gardeners",
-    "explanation": "Their teacher asks how the gardeners will water the plants next week.",
+    "answer": "A donor removes food too poor to accept personally",
+    "explanation": "Offer good things you have earned. A donor removes food too poor to accept personally.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_bucket",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:267"
     ]
   }
 ]

@@ -145,32 +145,34 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Beside his ____ he puts the question “Why did people ask about the name?”",
+    "question": "Earlier messengers had passed away too. Which point about the death of a messenger completes the picture?",
     "options": [
-      "textbook",
-      "notebook",
-      "menu"
+      "A private invitation did not remove his responsibility",
+      "Worship of Allah continues after the Prophet’s death",
+      "Maryam was instructed to shake the palm trunk"
     ],
-    "answer": "textbook",
-    "explanation": "Beside his textbook he puts the question “Why did people ask about the name?”",
+    "answer": "Worship of Allah continues after the Prophet’s death",
+    "explanation": "Earlier messengers had passed away too. Worship of Allah continues after the Prophet’s death.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_name",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "3:144"
     ]
   },
   {
-    "question": "Which word did the author use here? At home, Yasin asks why his ____ chose his name.",
+    "question": "What do we learn about identifying Allah’s Messenger?",
     "options": [
-      "readers",
-      "parents",
-      "pupils"
+      "The mountain crumbled and Musa fell unconscious",
+      "The jinn made large basins and fixed cooking pots",
+      "The verse names Muhammad ﷺ as the Messenger of Allah"
     ],
-    "answer": "parents",
-    "explanation": "At home, Yasin asks why his parents chose his name.",
+    "answer": "The verse names Muhammad ﷺ as the Messenger of Allah",
+    "explanation": "The verse names Muhammad ﷺ as the Messenger of Allah. His companions are described as merciful towards one another.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -178,6 +180,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "48:29"
     ]
   }
 ]

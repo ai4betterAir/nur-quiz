@@ -100,24 +100,24 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “Now he can explain why the teacher drew a caravan after a lesson about the House.”",
+    "question": "Provision and protection are mentioned together. What else does the source tell us about the two needs met for Quraysh?",
     "options": [
-      "Someone who helps others learn",
-      "A person studying with a teacher",
-      "Someone living nearby"
+      "Allah gave food against hunger and safety against fear",
+      "Allah ordered the fire to become cool and safe",
+      "Allah helped the believers when they were weak"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. Now he can explain why the teacher drew a caravan after a lesson about the House.",
+    "answer": "Allah gave food against hunger and safety against fear",
+    "explanation": "Allah gave food against hunger and safety against fear. Provision and protection are mentioned together.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_seasons",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
       "book"
+    ],
+    "references": [
+      "106:4"
     ]
   },
   {
@@ -163,45 +163,44 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? His ____ draws a caravan instead.",
+    "question": "Quraysh were called to worship the Lord of the House. What else does the source tell us about the response to security?",
     "options": [
-      "teacher",
-      "traveller",
-      "scholar"
+      "The bearer of good news later brought the shirt",
+      "The story of repentance leads into a command about honesty",
+      "The command directs worship to Allah who provided safety"
     ],
-    "answer": "teacher",
-    "explanation": "His teacher draws a caravan instead.",
+    "answer": "The command directs worship to Allah who provided safety",
+    "explanation": "Quraysh were called to worship the Lord of the House. The command directs worship to Allah who provided safety.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_seasons",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "106:3"
     ]
   },
   {
-    "question": "Which word completes this line as written? He expected another story about the ____.",
+    "question": "Which detail is reported about the journeys of Quraysh?",
     "options": [
-      "route",
-      "north",
-      "army"
+      "Associating partners with Allah is a tremendous wrong",
+      "Ibrahim and Ismail asked Allah to accept their work",
+      "Travel in winter and summer was a familiar blessing"
     ],
-    "answer": "army",
-    "explanation": "He expected another story about the army.",
+    "answer": "Travel in winter and summer was a familiar blessing",
+    "explanation": "Travel in winter and summer was a familiar blessing. The surah recalls two seasons of travel.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_seasons",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "106:1-2"
     ]
   }
 ]

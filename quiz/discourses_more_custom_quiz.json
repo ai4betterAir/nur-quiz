@@ -114,79 +114,83 @@
     ]
   },
   {
-    "question": "What does “attention” mean in this sentence? “He is especially concerned when the pressure to observe a custom draws attention away from obligations such as prayer.”",
+    "question": "An unfamiliar legal issue is taken to a qualified teacher. What lesson does this illustrate?",
     "options": [
-      "Thankfulness for something received",
-      "Steadiness when facing difficulty",
-      "Careful focus"
+      "Gratitude can make prosperity beneficial",
+      "Consult those who know when you do not",
+      "Seek pardon from the person you wronged"
     ],
-    "answer": "Careful focus",
-    "explanation": "Here “attention” means “careful focus”. He is especially concerned when the pressure to observe a custom draws attention away from obligations such as prayer.",
+    "answer": "Consult those who know when you do not",
+    "explanation": "Consult those who know when you do not. An unfamiliar legal issue is taken to a qualified teacher.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_more_custom",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "16:43"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Who Is Missing from the Gathering?”? “Someone starts guessing what their absence says about them.”",
+    "question": "Which statement best explains declaring something forbidden?",
     "options": [
-      "One family has not arrived.",
-      "A family is missing from a gathering.",
-      "The family replies that they are looking after a relative."
+      "Do not retain someone in order to cause harm",
+      "Do not invent claims about what Allah permits or forbids",
+      "Prayer, sacrifice, life and death are dedicated to Allah"
     ],
-    "answer": "A family is missing from a gathering.",
-    "explanation": "A family is missing from a gathering. Someone starts guessing what their absence says about them.",
+    "answer": "Do not invent claims about what Allah permits or forbids",
+    "explanation": "Do not invent claims about what Allah permits or forbids. A family preference cannot establish a religious prohibition.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_more_custom",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "16:116"
     ]
   },
   {
-    "question": "Which line is quoted from “Who Is Missing from the Gathering?”?",
+    "question": "Refer the matter to Allah and the Messenger. Which example best illustrates this teaching?",
     "options": [
-      "Usmani asks what the person making a good recommendation hopes to gain.",
-      "Hiba looks again at the caption about the funeral prayer for al-Najāshī.",
-      "A guest suggests that the family no longer cares about the neighbours."
+      "A shopkeeper checks the scale before serving customers",
+      "A student tries a better method instead of giving up",
+      "A disputed ruling calls for evidence from revelation"
     ],
-    "answer": "A guest suggests that the family no longer cares about the neighbours.",
-    "explanation": "In “Who Is Missing from the Gathering?” we read, “A guest suggests that the family no longer cares about the neighbours.”",
+    "answer": "A disputed ruling calls for evidence from revelation",
+    "explanation": "Refer the matter to Allah and the Messenger. A disputed ruling calls for evidence from revelation.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_more_custom",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "4:59"
     ]
   },
   {
-    "question": "What word is missing from this line? Hiba’s mother sends a friendly message asking if ____ is all right.",
+    "question": "An addition without basis in the religion is rejected. A custom needs evidence before being treated as worship. Which subject do these details help explain?",
     "options": [
-      "nothing",
-      "anything",
-      "everything"
+      "Introducing a religious practice",
+      "A borrower in genuine hardship",
+      "The duty to encourage one another"
     ],
-    "answer": "everything",
-    "explanation": "Hiba’s mother sends a friendly message asking if everything is all right.",
+    "answer": "Introducing a religious practice",
+    "explanation": "An addition without basis in the religion is rejected. A custom needs evidence before being treated as worship.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_more_custom",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "bukhari:2697"
     ]
   }
 ]

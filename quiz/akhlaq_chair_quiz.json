@@ -75,14 +75,14 @@
     ]
   },
   {
-    "question": "What does “question” mean in this sentence? “On the fourth question, the Prophet ﷺ named his father.”",
+    "question": "A young adult makes time to sit with his mother. What does this show about priority in good companionship?",
     "options": [
-      "A commitment to do something",
-      "Something asked to find out more",
-      "An answer to someone"
+      "The Prophet ﷺ named the mother three times before the father",
+      "The angels added a prayer for Allah’s mercy",
+      "The better person initiates the greeting"
     ],
-    "answer": "Something asked to find out more",
-    "explanation": "Here “question” means “something asked to find out more”. On the fourth question, the Prophet ﷺ named his father.",
+    "answer": "The Prophet ﷺ named the mother three times before the father",
+    "explanation": "The Prophet ﷺ named the mother three times before the father. A young adult makes time to sit with his mother.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -90,6 +90,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5971"
     ]
   },
   {
@@ -111,75 +114,83 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Chair by the Window”?",
+    "question": "It follows prayer at its proper time in a famous answer. Which point about the rank of kindness to parents completes the picture?",
     "options": [
-      "Mariam asks Sami to listen for something that changes and something that stays the same.",
-      "Ayaan brings up a chair and asks Mum about the orchard where she played as a child.",
-      "When the pupil has a difficult day, Hana tells her how much that empty chair meant."
+      "A man asking for advice received the same brief reminder",
+      "The finder notes the container and fastening of a purse",
+      "Ibn Masud learnt which deeds are most beloved to Allah"
     ],
-    "answer": "Ayaan brings up a chair and asks Mum about the orchard where she played as a child.",
-    "explanation": "In “The Chair by the Window” we read, “Ayaan brings up a chair and asks Mum about the orchard where she played as a child.”",
+    "answer": "Ibn Masud learnt which deeds are most beloved to Allah",
+    "explanation": "The rank of kindness to parents — It follows prayer at its proper time in a famous answer. Ibn Masud learnt which deeds are most beloved to Allah.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_chair",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:527"
     ]
   },
   {
-    "question": "Which word did the author use here? Ayaan carries two ____ to Mum’s chair.",
+    "question": "Remember the hardship of pregnancy and nursing. A child learns why the Qur’an mentions weakness upon weakness. Which topic best fits both details?",
     "options": [
-      "children",
-      "scraps",
-      "cups"
+      "A gift that would humiliate someone",
+      "Decisions about weaning",
+      "A mother’s sacrifices"
     ],
-    "answer": "cups",
-    "explanation": "Ayaan carries two cups to Mum’s chair.",
+    "answer": "A mother’s sacrifices",
+    "explanation": "Remember the hardship of pregnancy and nursing. A child learns why the Qur’an mentions weakness upon weakness.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_chair",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "31:14"
     ]
   },
   {
-    "question": "Which word did the author use here? He asked again and ____ the same answer twice more.",
+    "question": "Which situation best illustrates growing into a grateful adult?",
     "options": [
-      "gave",
-      "heard",
-      "missed"
+      "A bystander gets help for someone being harassed",
+      "A volunteer offers encouragement despite having no money",
+      "A believer remembers blessings received by two generations"
     ],
-    "answer": "heard",
-    "explanation": "He asked again and heard the same answer twice more.",
+    "answer": "A believer remembers blessings received by two generations",
+    "explanation": "Ask Allah for help in appreciating favours to you and your parents. A believer remembers blessings received by two generations.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_chair",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "46:15"
     ]
   },
   {
-    "question": "What word is missing from this line? The cups are ____ long before the story ends.",
+    "question": "Which lesson is most relevant to helping a parent after death?",
     "options": [
-      "small",
-      "empty",
-      "familiar"
+      "A promise is a responsibility before Allah",
+      "A fair settlement can help a couple",
+      "A righteous child's prayer can continue to benefit the deceased"
     ],
-    "answer": "empty",
-    "explanation": "The cups are empty long before the story ends.",
+    "answer": "A righteous child's prayer can continue to benefit the deceased",
+    "explanation": "A righteous child's prayer can continue to benefit the deceased. A daughter asks Allah to forgive her late father.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_chair",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:1631"
     ]
   }
 ]

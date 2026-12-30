@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “meeting” mean in this sentence? “Noor has read about this meeting before.”",
+    "question": "Which detail belongs to the account of the consultation with Waraqah?",
     "options": [
-      "Travel from one place to another",
-      "An occasion when people come together",
-      "Something taught or learnt"
+      "The construction prevented passage in two ways",
+      "The passage recalls the hardships of motherhood",
+      "He warned that the Prophet’s people would oppose him"
     ],
-    "answer": "An occasion when people come together",
-    "explanation": "Here “meeting” means “an occasion when people come together”. Noor has read about this meeting before.",
+    "answer": "He warned that the Prophet’s people would oppose him",
+    "explanation": "He recognised the messenger of revelation associated with Musa. He warned that the Prophet’s people would oppose him.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,6 +109,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3"
     ]
   },
   {
@@ -166,14 +169,14 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Noor changes her heading from “Help on the ____” to “Help he hoped to give”.",
+    "question": "The Prophet ﷺ spent time worshipping at Hira. He took provisions and returned to his family for more. Which subject do these details help explain?",
     "options": [
-      "pilgrimage",
-      "birth",
-      "journey"
+      "Care after reaching shore",
+      "Retreat before revelation",
+      "The public warning on Safa"
     ],
-    "answer": "journey",
-    "explanation": "Noor changes her heading from “Help on the journey” to “Help he hoped to give”.",
+    "answer": "Retreat before revelation",
+    "explanation": "Retreat before revelation — The Prophet ﷺ spent time worshipping at Hira. He took provisions and returned to his family for more.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -181,6 +184,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3"
     ]
   }
 ]

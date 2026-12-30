@@ -56,39 +56,43 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Paused activity” in “The Stall at Midday”?",
+    "question": "Even telling a neighbour to be quiet counts as idle talk. Which teaching helps explain this?",
     "options": [
-      "Call to prayer",
-      "Scarves",
-      "Trading"
+      "A single final unit makes the total odd",
+      "Avoid soiling paths and places of shade",
+      "Avoid unnecessary speech during the sermon"
     ],
-    "answer": "Trading",
-    "explanation": "Customers were choosing scarves when the call to Friday prayer sounded. The sale could wait while the worshippers went to pray.",
+    "answer": "Avoid unnecessary speech during the sermon",
+    "explanation": "Avoid unnecessary speech during the sermon. Even telling a neighbour to be quiet counts as idle talk.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_017",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:934"
     ]
   },
   {
-    "question": "In “The Stall at Midday”, which clue goes with “Scarves”?",
+    "question": "Which lesson is most relevant to priorities on Friday?",
     "options": [
-      "Paused activity",
-      "Goods",
-      "Signal"
+      "The call to prayer interrupts business",
+      "The companions counted from the migration to Madinah",
+      "The Prophet ﷺ sought forgiveness three times"
     ],
-    "answer": "Goods",
-    "explanation": "Customers were still choosing scarves when the call to Friday prayer sounded.",
+    "answer": "The call to prayer interrupts business",
+    "explanation": "The call to prayer interrupts business. Trade can resume when the prayer ends.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_017",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "62:9-10"
     ]
   },
   {
@@ -128,14 +132,14 @@
     ]
   },
   {
-    "question": "What word is missing from this line? His nephew wondered why he would stop at the busiest ____.",
+    "question": "Those addressed must leave trade for remembrance. Which detail helps illustrate the Friday call to prayer?",
     "options": [
-      "moment",
-      "night",
-      "evening"
+      "A merchant closes the stall to attend Jumuah",
+      "A visitor learns the greeting prayer of the mosque",
+      "A child privately asks Allah to help a friend"
     ],
-    "answer": "moment",
-    "explanation": "His nephew wondered why he would stop at the busiest moment.",
+    "answer": "A merchant closes the stall to attend Jumuah",
+    "explanation": "Those addressed must leave trade for remembrance. A merchant closes the stall to attend Jumuah.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -143,24 +147,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "62:9"
     ]
   },
   {
-    "question": "Which word completes this line as written? Uncle Musa had spent an hour ____ the stall.",
+    "question": "What Allah has is better than entertainment and trade. An arriving caravan drew people away. Which subject do these details help explain?",
     "options": [
-      "struggling",
-      "arranging",
-      "presenting"
+      "Conserving water in purification",
+      "Impatience in supplication",
+      "Distraction during the sermon"
     ],
-    "answer": "arranging",
-    "explanation": "Uncle Musa had spent an hour arranging the stall.",
+    "answer": "Distraction during the sermon",
+    "explanation": "What Allah has is better than entertainment and trade. An arriving caravan drew people away.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_017",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "62:11"
     ]
   },
   {

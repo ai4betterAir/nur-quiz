@@ -1,38 +1,42 @@
 [
   {
-    "question": "What does Auntie mean by her intention to fast?",
+    "question": "What gives an act of fasting its purpose as worship?",
     "options": [
-      "The shape of a date",
-      "A list of guests",
-      "Her decision to fast",
-      "Her place at the table"
+      "The intention to fast for Allah",
+      "How many friends know about the fast",
+      "How hungry a person feels"
     ],
-    "answer": "Her decision to fast",
-    "explanation": "An intention is what a person has decided to do.",
+    "answer": "The intention to fast for Allah",
+    "explanation": "The Prophet ﷺ taught that actions are judged by intentions. Missing lunch accidentally is different from intending a fast.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_tray",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:1"
     ]
   },
   {
-    "question": "What made it easier for people at both ends to reach the dates?",
+    "question": "Eating and drinking end at true dawn. The verse distinguishes dawn light from night darkness. Which teaching connects these two points?",
     "options": [
-      "Moving all the food to one side",
-      "Putting the tray away",
-      "Waiting for a larger table",
-      "Using two plates"
+      "The start of the daily fast",
+      "The last third of the night",
+      "The length of a lunar month"
     ],
-    "answer": "Using two plates",
-    "explanation": "The two plates let guests at either end reach the food.",
+    "answer": "The start of the daily fast",
+    "explanation": "Eating and drinking end at true dawn. The verse distinguishes dawn light from night darkness.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_tray",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "2:187"
     ]
   },
   {
@@ -93,22 +97,24 @@
     ]
   },
   {
-    "question": "What does “accept” mean in this sentence? “Auntie thanks Allah for His provision and asks Him to accept her fast.”",
+    "question": "Which situation best illustrates the timing of iftar?",
     "options": [
-      "Agree to receive something",
-      "Bring things together",
-      "Make something available to someone"
+      "Delaying a meal after sunset is unnecessary",
+      "The value goes beyond flesh and blood",
+      "The closing verses point to earlier scriptures"
     ],
-    "answer": "Agree to receive something",
-    "explanation": "Here “accept” means “agree to receive something”. Auntie thanks Allah for His provision and asks Him to accept her fast.",
+    "answer": "Delaying a meal after sunset is unnecessary",
+    "explanation": "Hasten to break the fast once the time arrives. Delaying a meal after sunset is unnecessary.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_tray",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1957"
     ]
   },
   {
@@ -131,22 +137,24 @@
     ]
   },
   {
-    "question": "Who offers the nearer plate to a guest?",
+    "question": "Which statement best explains a fast as protection?",
     "options": [
-      "Ali",
-      "Salma",
-      "Nabil"
+      "Avoid abusive talk and fighting",
+      "Offer prayer at its proper time",
+      "Avoid breathing into the vessel"
     ],
-    "answer": "Salma",
-    "explanation": "Salma offers the nearer plate to a guest.",
+    "answer": "Avoid abusive talk and fighting",
+    "explanation": "Avoid abusive talk and fighting. A fasting person responds to provocation with restraint.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_tray",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1904"
     ]
   },
   {
@@ -169,22 +177,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? They divide the ____ between two plates and fill the water cups.",
+    "question": "There is blessing in suhur. Which situation shows what this means?",
     "options": [
-      "dates",
-      "ends",
-      "names"
+      "A learner recognises why a mosque deserves care",
+      "A family rises to eat before dawn",
+      "A worker covers up under the hot sun"
     ],
-    "answer": "dates",
-    "explanation": "They divide the dates between two plates and fill the water cups.",
+    "answer": "A family rises to eat before dawn",
+    "explanation": "There is blessing in suhur. A family rises to eat before dawn.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_tray",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1923"
     ]
   }
 ]

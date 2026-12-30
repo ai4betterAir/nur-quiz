@@ -37,21 +37,23 @@
     ]
   },
   {
-    "question": "Which pair is in the correct order from sunset into night?",
+    "question": "Which two obligatory prayers follow one another as sunset gives way to night?",
     "options": [
-      "ʿIshāʾ then Maghrib",
-      "ʿAṣr then Ẓuhr",
-      "Maghrib then ʿIshāʾ",
-      "Fajr then Maghrib"
+      "Asr then Fajr",
+      "Isha then Dhuhr",
+      "Maghrib then Isha"
     ],
-    "answer": "Maghrib then ʿIshāʾ",
-    "explanation": "Maghrib begins at sunset and ʿIshāʾ comes later in the night.",
+    "answer": "Maghrib then Isha",
+    "explanation": "The report on prayer times describes Maghrib from sunset and Isha after twilight.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_light",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "muslim:612d"
     ]
   },
   {
@@ -93,22 +95,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Five Windows of Light”? “Her cousin wants to write the same clock times on every copy.”",
+    "question": "The recitation at dawn is witnessed. Fajr has a special place in the daily routine. Which subject do these details help explain?",
     "options": [
-      "They keep the strip for learning the order and use a local timetable for the day.",
-      "Her cousin mixes up the prayer labels.",
-      "Nadia remembers that the sun sets later in some seasons."
+      "The dawn recitation",
+      "The early dawn call",
+      "The length of a lunar month"
     ],
-    "answer": "Nadia remembers that the sun sets later in some seasons.",
-    "explanation": "Her cousin wants to write the same clock times on every copy. Nadia remembers that the sun sets later in some seasons.",
+    "answer": "The dawn recitation",
+    "explanation": "The recitation at dawn is witnessed. Fajr has a special place in the daily routine.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_light",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "17:78"
     ]
   },
   {
@@ -131,22 +135,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Nadia draws a long ____ with five little windows.",
+    "question": "A student plans an outing around salah. Which teaching helps explain this?",
     "options": [
-      "column",
-      "strip",
-      "practice"
+      "Prayer has prescribed times",
+      "Pray two units before sitting",
+      "Read in the name of your Lord"
     ],
-    "answer": "strip",
-    "explanation": "Nadia draws a long strip with five little windows.",
+    "answer": "Prayer has prescribed times",
+    "explanation": "Prayer has prescribed times. A student plans an outing around salah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_light",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "4:103"
     ]
   },
   {

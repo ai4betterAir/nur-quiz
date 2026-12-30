@@ -93,39 +93,43 @@
     ]
   },
   {
-    "question": "What does “arrange” mean in this sentence? “Huda is helping her brother arrange a timeline of what they learnt about prayer.”",
+    "question": "What does Islam teach about seeking forgiveness regularly?",
     "options": [
-      "Look for something",
-      "Finish a task",
-      "Put things in order"
+      "The testimony of faith is a pillar",
+      "The surah mentions Ibrahim and Musa",
+      "The Prophet ﷺ sought forgiveness more than seventy times a day"
     ],
-    "answer": "Put things in order",
-    "explanation": "Here “arrange” means “put things in order”. Huda is helping her brother arrange a timeline of what they learnt about prayer.",
+    "answer": "The Prophet ﷺ sought forgiveness more than seventy times a day",
+    "explanation": "The Prophet ﷺ sought forgiveness more than seventy times a day. Repentance was part of his daily life.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_peace",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6307"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “After the Closing Greeting”? “Now her brother can explain both cards.”",
+    "question": "Words easy to pronounce can carry great weight. Which situation shows what this means?",
     "options": [
-      "The three requests for forgiveness and the words about the source of peace sit beyond it.",
-      "Huda is helping her brother arrange a timeline of what they learnt about prayer.",
-      "The closing greeting sits on the line."
+      "The account describes Musa advising the Prophet ﷺ",
+      "The later call marked the time to stop eating before a fast",
+      "The report pairs glorifying Allah with praising Him"
     ],
-    "answer": "The three requests for forgiveness and the words about the source of peace sit beyond it.",
-    "explanation": "The three requests for forgiveness and the words about the source of peace sit beyond it. Now her brother can explain both cards.",
+    "answer": "The report pairs glorifying Allah with praising Him",
+    "explanation": "Words easy to pronounce can carry great weight. The report pairs glorifying Allah with praising Him.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_peace",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6406"
     ]
   },
   {
@@ -165,14 +169,14 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Huda notices another ____ of peace on a page headed “After Salah”.",
+    "question": "He then addressed Allah as the source of peace. What else does the source tell us about remembrance after prayer?",
     "options": [
-      "mention",
-      "account",
-      "worshipper"
+      "The duty depends on ability to make the journey",
+      "The poor and needy are among the named groups",
+      "The Prophet ﷺ sought forgiveness three times"
     ],
-    "answer": "mention",
-    "explanation": "Huda notices another mention of peace on a page headed “After Salah”.",
+    "answer": "The Prophet ﷺ sought forgiveness three times",
+    "explanation": "Remembrance after prayer — The Prophet ﷺ sought forgiveness three times. He then addressed Allah as the source of peace.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -180,6 +184,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:591"
     ]
   }
 ]

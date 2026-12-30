@@ -1,20 +1,22 @@
 [
   {
-    "question": "What helped Laila follow one row?",
+    "question": "Which lesson is most relevant to preparing congregational rows?",
     "options": [
-      "A timer",
-      "A ribbon",
-      "A compass",
-      "A ruler"
+      "Straighten the lines for prayer",
+      "Avoid abusive talk and fighting",
+      "Return greetings and lower the gaze"
     ],
-    "answer": "A ruler",
-    "explanation": "The teacher slid a ruler across the table.",
+    "answer": "Straighten the lines for prayer",
+    "explanation": "Straighten the lines for prayer. Worshippers align before following the imam.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_row",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:723"
     ]
   },
   {
@@ -92,21 +94,23 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “Her teacher slides a ruler along the farḍ row.”",
+    "question": "A visitor learns the greeting prayer of the mosque. Which teaching is most closely connected to this example?",
     "options": [
-      "Someone who helps others learn",
-      "Someone living nearby",
-      "A person studying with a teacher"
+      "Pray in pairs and conclude with an odd unit",
+      "The surah mentions Ibrahim and Musa",
+      "Pray two units before sitting"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. Her teacher slides a ruler along the farḍ row.",
+    "answer": "Pray two units before sitting",
+    "explanation": "Pray two units before sitting. A visitor learns the greeting prayer of the mosque.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_row",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:444"
     ]
   },
   {
@@ -164,21 +168,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Each ____ is a rakʿah.",
+    "question": "Which situation best illustrates this point? Wait rather than crossing directly in front.",
     "options": [
-      "unit",
-      "account",
-      "home"
+      "A shopper considers permissibility as well as taste",
+      "A child chooses a longer route around a worshipper",
+      "A learner starts with the right foot when putting on shoes"
     ],
-    "answer": "unit",
-    "explanation": "Each unit is a rakʿah.",
+    "answer": "A child chooses a longer route around a worshipper",
+    "explanation": "Wait rather than crossing directly in front. A child chooses a longer route around a worshipper.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_row",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:510"
     ]
   }
 ]

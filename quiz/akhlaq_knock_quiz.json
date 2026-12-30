@@ -75,21 +75,23 @@
     ]
   },
   {
-    "question": "What does “permission” mean in this sentence? “It teaches children to ask permission at three private times, before Fajr, at midday when outer clothes are put aside, and after ʿIshāʾ.”",
+    "question": "Which situation best illustrates reaching puberty?",
     "options": [
-      "Something someone asks for",
-      "Being allowed to do something",
-      "An order to do something"
+      "A Muslim learns behaviour as well as words from the Prophet ﷺ",
+      "A teenager asks to enter even outside the three special times",
+      "A student listens respectfully to a younger pupil"
     ],
-    "answer": "Being allowed to do something",
-    "explanation": "Here “permission” means “being allowed to do something”. It teaches children to ask permission at three private times, before Fajr, at midday when outer clothes are put aside, and after ʿIshāʾ.",
+    "answer": "A teenager asks to enter even outside the three special times",
+    "explanation": "Older children follow the adult rule for permission. A teenager asks to enter even outside the three special times.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_knock",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "24:59"
     ]
   },
   {
@@ -111,32 +113,74 @@
     ]
   },
   {
-    "question": "Who takes his hand away?",
+    "question": "Leave when asked to return another time. A visitor respects a family's need for quiet. Which teaching connects these two points?",
     "options": [
-      "Amir",
-      "Hana",
-      "Hadi"
+      "Being turned away",
+      "Praise in Paradise",
+      "Giving what you love"
     ],
-    "answer": "Hadi",
-    "explanation": "Hadi takes his hand away.",
+    "answer": "Being turned away",
+    "explanation": "Leave when asked to return another time. A visitor respects a family's need for quiet.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_knock",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "24:28"
     ]
   },
   {
-    "question": "Which line is quoted from “The Closed Door”?",
+    "question": "Which principle is illustrated here? A caller waits at the door for a reply.",
     "options": [
-      "The family also gives anyone who is changing time to answer the door.",
-      "Every time he hesitates, three helpers call out different corrections.",
-      "In an account about Mūsā, the answer takes us inside a person’s heart."
+      "Seek permission and offer peace before entering",
+      "An Ansari family gave the guest their meal",
+      "Neither riches nor poverty should bias testimony"
     ],
-    "answer": "The family also gives anyone who is changing time to answer the door.",
-    "explanation": "In “The Closed Door” (Is a knock the same as permission?) we read, “The family also gives anyone who is changing time to answer the door.”",
+    "answer": "Seek permission and offer peace before entering",
+    "explanation": "Seek permission and offer peace before entering. A caller waits at the door for a reply.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_knock",
+    "sourceIds": [
+      "book"
+    ],
+    "references": [
+      "24:27"
+    ]
+  },
+  {
+    "question": "Which situation best illustrates this point? Leave after three unanswered requests.",
+    "options": [
+      "A guardian arranges a witnessed transfer",
+      "A believer makes time for relatives",
+      "A caller stops knocking and goes home"
+    ],
+    "answer": "A caller stops knocking and goes home",
+    "explanation": "Leave after three unanswered requests. A caller stops knocking and goes home.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "akhlaq_knock",
+    "sourceIds": [
+      "book"
+    ],
+    "references": [
+      "bukhari:6245"
+    ]
+  },
+  {
+    "question": "What does Islam teach about privacy before Fajr?",
+    "options": [
+      "Children should ask before entering at private times",
+      "Remember that fulfilment depends on Allah’s will",
+      "Believers conduct their affairs through consultation"
+    ],
+    "answer": "Children should ask before entering at private times",
+    "explanation": "Children should ask before entering at private times. An early riser knocks before entering a parent's room.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -144,42 +188,9 @@
     "sourceIds": [
       "text-1",
       "book"
-    ]
-  },
-  {
-    "question": "Which word completes this line as written? His ____ is changing behind a closed door and his library book is on her desk.",
-    "options": [
-      "cousin",
-      "aunt",
-      "sister"
     ],
-    "answer": "sister",
-    "explanation": "His sister is changing behind a closed door and his library book is on her desk.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "akhlaq_knock",
-    "sourceIds": [
-      "text-1",
-      "book"
-    ]
-  },
-  {
-    "question": "Which word did the author use here? He knocks twice and reaches for the ____.",
-    "options": [
-      "drama",
-      "handle",
-      "classroom"
-    ],
-    "answer": "handle",
-    "explanation": "He knocks twice and reaches for the handle.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "akhlaq_knock",
-    "sourceIds": [
-      "text-1",
-      "book"
+    "references": [
+      "24:58"
     ]
   }
 ]

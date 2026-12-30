@@ -94,32 +94,34 @@
     ]
   },
   {
-    "question": "What does “together” mean in this sentence? “They mend the board together.”",
+    "question": "Which statement best explains learning the route of Hajj?",
     "options": [
-      "With one another",
-      "Two times",
-      "Without anyone else"
+      "The Prophet ﷺ proceeded from Mina to Arafat",
+      "The call to prayer interrupts business",
+      "The Prophet ﷺ cleaned his mouth with a siwak"
     ],
-    "answer": "With one another",
-    "explanation": "Here “together” means “with one another”. They mend the board together.",
+    "answer": "The Prophet ﷺ proceeded from Mina to Arafat",
+    "explanation": "The Prophet ﷺ proceeded from Mina to Arafat. Jabir described the pilgrimage in detail.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_packing",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:1218a"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The List Inside the Suitcase”? “Faisal laughs, then notices his brother repairing the game board he broke.”",
+    "question": "Which example would you use to explain conduct during Hajj?",
     "options": [
-      "They mend the board together.",
-      "He had planned for every day away while leaving a task at home for some distant tomorrow.",
-      "His father asks where he plans to pack the apology he has promised his brother."
+      "A volunteer lifts a heavy bag for a passenger",
+      "A pilgrim patiently resolves a queue dispute",
+      "A person keeps asking even after a long wait"
     ],
-    "answer": "He had planned for every day away while leaving a task at home for some distant tomorrow.",
-    "explanation": "Faisal laughs, then notices his brother repairing the game board he broke. He had planned for every day away while leaving a task at home for some distant tomorrow.",
+    "answer": "A pilgrim patiently resolves a queue dispute",
+    "explanation": "Avoid wrongdoing and quarrelling. A pilgrim patiently resolves a queue dispute.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -127,24 +129,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "2:197"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The List Inside the Suitcase”?",
+    "question": "Pilgrims continue their remembrance at Muzdalifah. What does this show about leaving Arafat?",
     "options": [
-      "One of Yūsuf’s brothers suggested leaving him deep in a well where passing travellers might find him.",
-      "Before a family journey, Faisal writes a careful list of everything that belongs in his suitcase.",
-      "Later their own sons disagreed about whether one branch of the family should keep all those duties."
+      "Remember Allah at the Sacred Landmark",
+      "Avoid soiling paths and places of shade",
+      "Offer prayer at its proper time"
     ],
-    "answer": "Before a family journey, Faisal writes a careful list of everything that belongs in his suitcase.",
-    "explanation": "In “The List Inside the Suitcase” we read, “Before a family journey, Faisal writes a careful list of everything that belongs in his suitcase.”",
+    "answer": "Remember Allah at the Sacred Landmark",
+    "explanation": "Remember Allah at the Sacred Landmark. Pilgrims continue their remembrance at Muzdalifah.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_packing",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:198"
     ]
   },
   {
@@ -166,14 +173,14 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Faisal adds a reminder to settle ____ before leaving.",
+    "question": "The best provision is God-consciousness. Which situation shows what this means?",
     "options": [
-      "responsibilities",
-      "cups",
-      "apologises"
+      "Abu Hurayrah learnt about protection through the night",
+      "Packing supplies goes together with preparing the heart",
+      "A believer keeps remembrance connected to gratitude"
     ],
-    "answer": "responsibilities",
-    "explanation": "Faisal adds a reminder to settle responsibilities before leaving.",
+    "answer": "Packing supplies goes together with preparing the heart",
+    "explanation": "The best provision is God-consciousness. Packing supplies goes together with preparing the heart.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -181,6 +188,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "2:197"
     ]
   }
 ]

@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “already” mean in this sentence? “A translation can already reflect an interpretation.”",
+    "question": "A person must be aware of the words being said. The verse forbids approaching prayer while intoxicated. Which topic best fits both details?",
     "options": [
-      "After a particular time",
-      "Not far away",
-      "Before the time being discussed"
+      "Seeking well-being",
+      "Readiness to pray",
+      "Starting a voyage"
     ],
-    "answer": "Before the time being discussed",
-    "explanation": "Here “already” means “before the time being discussed”. A translation can already reflect an interpretation.",
+    "answer": "Readiness to pray",
+    "explanation": "A person must be aware of the words being said. The verse forbids approaching prayer while intoxicated.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,6 +109,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "4:43"
     ]
   },
   {
@@ -148,21 +151,23 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Whose Words Are in the Margin?”?",
+    "question": "Which statement best explains washing once during wudu?",
     "options": [
-      "A class returns to the first page of this book and chooses one example of kindness to practise.",
-      "Nura thinks of the words about purification in Qur’an 9:103 and how giving can loosen a person’s grip on possessions.",
-      "Scholars have considered whether the expression about touching is literal or refers indirectly to intimate relations."
+      "A report describes one washing of each washed part",
+      "The calls differ in the repetition of their phrases",
+      "A single final unit makes the total odd"
     ],
-    "answer": "Scholars have considered whether the expression about touching is literal or refers indirectly to intimate relations.",
-    "explanation": "In “Whose Words Are in the Margin?” we read, “Scholars have considered whether the expression about touching is literal or refers indirectly to intimate relations.”",
+    "answer": "A report describes one washing of each washed part",
+    "explanation": "A report describes one washing of each washed part. Ibn Abbas narrated this practice.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_margin",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:157"
     ]
   },
   {

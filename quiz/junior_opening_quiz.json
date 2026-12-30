@@ -104,23 +104,24 @@
     ]
   },
   {
-    "question": "What does “alone” mean in this sentence? “Her brother is surprised that even when praying alone, the request includes others.”",
+    "question": "What does Islam teach about recitation in salah?",
     "options": [
-      "Without anyone else",
-      "In place of another option",
-      "Two times"
+      "Establish prayer to remember Allah",
+      "Seek refuge in Allah from Shaytan",
+      "Al-Fatihah holds an essential place"
     ],
-    "answer": "Without anyone else",
-    "explanation": "Here “alone” means “without anyone else”. Her brother is surprised that even when praying alone, the request includes others.",
+    "answer": "Al-Fatihah holds an essential place",
+    "explanation": "Al-Fatihah holds an essential place. The report specifically names the opening surah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_opening",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:756"
     ]
   },
   {
@@ -164,23 +165,24 @@
     ]
   },
   {
-    "question": "Which line is quoted from “The First Words”?",
+    "question": "Stand fully upright before prostrating. The corrected sequence includes a distinct standing position. Which subject do these details help explain?",
     "options": [
-      "The recitation of al-Fātiḥah follows in the standing part.",
-      "A visitor assumes the marks stand for four units of prayer.",
-      "The last part asks what happens after the first good decision."
+      "Preparing for sleep",
+      "Rising from the bow",
+      "The schedule of prayer"
     ],
-    "answer": "The recitation of al-Fātiḥah follows in the standing part.",
-    "explanation": "In “The First Words” we read, “The recitation of al-Fātiḥah follows in the standing part.”",
+    "answer": "Rising from the bow",
+    "explanation": "Stand fully upright before prostrating. The corrected sequence includes a distinct standing position.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_opening",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   },
   {

@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “message” mean in this sentence? “She leaves room for Gran to add a message.”",
+    "question": "True connection goes beyond exchanging favours. A relative reaches out even when others stop visiting. Which topic best fits both details?",
     "options": [
-      "Information passed to someone",
-      "A small part of a larger picture",
-      "A look at how things are alike or different"
+      "The person who sneezes",
+      "Maintaining family ties",
+      "The Prophet’s early loss"
     ],
-    "answer": "Information passed to someone",
-    "explanation": "Here “message” means “information passed to someone”. She leaves room for Gran to add a message.",
+    "answer": "Maintaining family ties",
+    "explanation": "True connection goes beyond exchanging favours. A relative reaches out even when others stop visiting.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,78 +109,89 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5991"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Unanswered Postcard”? “A person who keeps those ties does more than return a kindness.”",
+    "question": "Which example fits this lesson? Fatimah and Ali were taught bedtime remembrance.",
     "options": [
-      "There is no demand for a reply.",
-      "Gran shares a teaching about family ties.",
-      "When the tree finally grew its first pear, Lina wanted to tell him."
+      "The well of Rumah became an example of generosity",
+      "The garden is described as vast as the heavens and earth",
+      "The advice came after a request for household help"
     ],
-    "answer": "Gran shares a teaching about family ties.",
-    "explanation": "Gran shares a teaching about family ties. A person who keeps those ties does more than return a kindness.",
+    "answer": "The advice came after a request for household help",
+    "explanation": "Fatimah and Ali were taught bedtime remembrance. The advice came after a request for household help.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_post",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5361"
     ]
   },
   {
-    "question": "Who sent a postcard with a drawing of their favourite climbing tree?",
+    "question": "Which lesson is most relevant to marriage as a sign?",
     "options": [
-      "Amir",
-      "Samira",
-      "Lina"
+      "Believers guard their trusts and pledges",
+      "Allah promises reward for pardoning and reconciling",
+      "Allah placed affection and mercy between spouses"
     ],
-    "answer": "Lina",
-    "explanation": "Lina sent a postcard with a drawing of their favourite climbing tree.",
+    "answer": "Allah placed affection and mercy between spouses",
+    "explanation": "Allah placed affection and mercy between spouses. A married couple find tranquillity together.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_post",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "30:21"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Unanswered Postcard”?",
+    "question": "Fatimah and Ali joined them. What does this show about the family under the cloak?",
     "options": [
-      "Weeks passed without an answer.",
-      "Sana’s class draws a family tree.",
-      "Lina places each label beside a basket."
+      "Leave what causes doubt for what reassures you",
+      "Remember that fulfilment depends on Allah’s will",
+      "Hasan and Husayn were gathered under the cloak"
     ],
-    "answer": "Weeks passed without an answer.",
-    "explanation": "In “The Unanswered Postcard” we read, “Weeks passed without an answer.”",
+    "answer": "Hasan and Husayn were gathered under the cloak",
+    "explanation": "Hasan and Husayn were gathered under the cloak. Fatimah and Ali joined them.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_post",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2424"
     ]
   },
   {
-    "question": "Which word did the author use here? Lina draws the pear and asks how the new ____ is growing.",
+    "question": "Which detail is most closely connected with the blessing of kinship?",
     "options": [
-      "garden",
-      "station",
-      "library"
+      "A believer makes time for relatives",
+      "A child chooses to forgive a classmate",
+      "A reviewer discloses a family connection"
     ],
-    "answer": "garden",
-    "explanation": "Lina draws the pear and asks how the new garden is growing.",
+    "answer": "A believer makes time for relatives",
+    "explanation": "Maintaining ties is linked to expanded provision. A believer makes time for relatives.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_post",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5986"
     ]
   }
 ]

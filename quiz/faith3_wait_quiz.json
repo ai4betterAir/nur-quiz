@@ -94,39 +94,43 @@
     ]
   },
   {
-    "question": "What does “account” mean in this sentence? “Nawfal reads Surāqah’s account of the Hijrah.”",
+    "question": "The searchers had come extremely close. He could see their feet above him. Which subject do these details help explain?",
     "options": [
-      "An exchange of spoken ideas",
-      "A description of what happened",
-      "The story of someone’s life"
+      "Abu Bakr’s concern in the cave",
+      "The acceptance of repentance",
+      "The magicians’ challenge"
     ],
-    "answer": "A description of what happened",
-    "explanation": "Here “account” means “a description of what happened”. Nawfal reads Surāqah’s account of the Hijrah.",
+    "answer": "Abu Bakr’s concern in the cave",
+    "explanation": "Abu Bakr’s concern in the cave — The searchers had come extremely close. He could see their feet above him.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_wait",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3653"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Rider Who Asked for Peace”? “He calls out to let the travellers know they are safe from him.”",
+    "question": "The travellers returned around the conquest of Khaybar. What else does the source tell us about the voyage to Abyssinia?",
     "options": [
-      "The Prophet ﷺ asks him to keep their whereabouts private.",
-      "When they stop, he tells them about the reward and the plans made against them.",
-      "Later its front legs sink into the ground."
+      "Abu Musa met Jafar in the land of the Negus",
+      "The couple acknowledged their own fault",
+      "Nothing is too small or hidden for Allah"
     ],
-    "answer": "When they stop, he tells them about the reward and the plans made against them.",
-    "explanation": "He calls out to let the travellers know they are safe from him. When they stop, he tells them about the reward and the plans made against them.",
+    "answer": "Abu Musa met Jafar in the land of the Negus",
+    "explanation": "Abu Musa met Jafar in the land of the Negus. The travellers returned around the conquest of Khaybar.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_wait",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3876"
     ]
   },
   {
@@ -148,14 +152,14 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Surāqah’s horse ____.",
+    "question": "Which statement accurately describes the arrival near Madinah?",
     "options": [
-      "stumbles",
-      "pencils",
-      "reasons"
+      "The she-camel had an appointed turn",
+      "The calf could neither answer nor help",
+      "The Prophet ﷺ stayed at Quba"
     ],
-    "answer": "stumbles",
-    "explanation": "Surāqah’s horse stumbles.",
+    "answer": "The Prophet ﷺ stayed at Quba",
+    "explanation": "The Prophet ﷺ stayed at Quba. A mosque was established there.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -163,24 +167,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3906"
     ]
   },
   {
-    "question": "Which word did the author use here? Nawfal changes the ____ of his page from “A chase” to “A change of purpose”.",
+    "question": "The travellers hired a skilled guide. Which other detail belongs with this account of practical preparations for migration?",
     "options": [
-      "tree",
-      "title",
-      "edge"
+      "Even a seed inside a rock can be brought forth",
+      "Careful planning accompanied reliance on Allah",
+      "Musa felt afraid before Allah reassured him"
     ],
-    "answer": "title",
-    "explanation": "Nawfal changes the title of his page from “A chase” to “A change of purpose”.",
+    "answer": "Careful planning accompanied reliance on Allah",
+    "explanation": "The travellers hired a skilled guide. Careful planning accompanied reliance on Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_wait",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3905"
     ]
   }
 ]

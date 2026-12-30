@@ -93,21 +93,23 @@
     ]
   },
   {
-    "question": "Who puts the glue down and holds the bus?",
+    "question": "Which principle is illustrated here? A host gives a hungry traveller the last portion.",
     "options": [
-      "Musa",
-      "Adam",
-      "Samad"
+      "Neither riches nor poverty should bias testimony",
+      "Prefer others even when resources are limited",
+      "The Qur’an names parents among the recipients"
     ],
-    "answer": "Adam",
-    "explanation": "Adam puts the glue down and holds the bus.",
+    "answer": "Prefer others even when resources are limited",
+    "explanation": "Prefer others even when resources are limited. A host gives a hungry traveller the last portion.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_wheel",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "59:9"
     ]
   },
   {
@@ -129,14 +131,14 @@
     ]
   },
   {
-    "question": "Which word did the author use here? A cardboard bus has lost a wheel just before the class ____.",
+    "question": "Which statement best explains not abandoning a fellow Muslim?",
     "options": [
-      "attention",
-      "disagreement",
-      "exhibition"
+      "Kind speech is the better choice",
+      "Protect others from being wronged",
+      "Avoid unjust favouritism in gifts"
     ],
-    "answer": "exhibition",
-    "explanation": "A cardboard bus has lost a wheel just before the class exhibition.",
+    "answer": "Protect others from being wronged",
+    "explanation": "Protect others from being wronged. A bystander gets help for someone being harassed.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -144,6 +146,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2442"
     ]
   },
   {
@@ -165,21 +170,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Adam reaches for the ____.",
+    "question": "Stop the person from committing injustice. Which example best illustrates this teaching?",
     "options": [
-      "glue",
-      "quieter",
-      "birth"
+      "A married couple find tranquillity together",
+      "A wrong is repaid only with its equivalent",
+      "A friend intervenes before a teammate cheats"
     ],
-    "answer": "glue",
-    "explanation": "Adam reaches for the glue.",
+    "answer": "A friend intervenes before a teammate cheats",
+    "explanation": "Stop the person from committing injustice. A friend intervenes before a teammate cheats.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_wheel",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2444"
     ]
   }
 ]

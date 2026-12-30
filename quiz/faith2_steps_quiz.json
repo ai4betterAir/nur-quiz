@@ -95,22 +95,24 @@
     ]
   },
   {
-    "question": "What does “account” mean in this sentence? “Her brother asks her to look again at a small word in Abū Bakr’s account.”",
+    "question": "He could see their feet above him. Which other detail belongs with this account of Abu Bakr’s concern in the cave?",
     "options": [
-      "A description of what happened",
-      "The story of someone’s life",
-      "An exchange of spoken ideas"
+      "The army became like eaten straw",
+      "The people mistook it for welcome rain",
+      "The searchers had come extremely close"
     ],
-    "answer": "A description of what happened",
-    "explanation": "Here “account” means “a description of what happened”. Her brother asks her to look again at a small word in Abū Bakr’s account.",
+    "answer": "The searchers had come extremely close",
+    "explanation": "Abu Bakr’s concern in the cave — The searchers had come extremely close. He could see their feet above him.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_steps",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:3653"
     ]
   },
   {
@@ -152,41 +154,44 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Muna writes two ____, “What worried him” and “What gave comfort”.",
+    "question": "What do we learn about reassurance in the cave?",
     "options": [
-      "headings",
-      "eyes",
-      "words"
+      "The jinn made large basins and fixed cooking pots",
+      "The Prophet ﷺ reminded his companion that Allah was with them",
+      "The arrogant leaders rejected what the believers accepted"
     ],
-    "answer": "headings",
-    "explanation": "Muna writes two headings, “What worried him” and “What gave comfort”.",
+    "answer": "The Prophet ﷺ reminded his companion that Allah was with them",
+    "explanation": "The Prophet ﷺ reminded his companion that Allah was with them. Fear was met with trust during migration.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_steps",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "9:40"
     ]
   },
   {
-    "question": "Which word did the author use here? Abū Bakr feared that if one of the searchers looked down at his ____, he would see them.",
+    "question": "They loved those who migrated to them. What else does the source tell us about the welcome given by the Ansar?",
     "options": [
-      "arms",
-      "feet",
-      "knees"
+      "A student speaks up kindly against cheating",
+      "They shared despite having needs themselves",
+      "An oath disguised an invitation to disobey"
     ],
-    "answer": "feet",
-    "explanation": "Abū Bakr feared that if one of the searchers looked down at his feet, he would see them.",
+    "answer": "They shared despite having needs themselves",
+    "explanation": "The welcome given by the Ansar — They loved those who migrated to them. They shared despite having needs themselves.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_steps",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "59:9"
     ]
   }
 ]

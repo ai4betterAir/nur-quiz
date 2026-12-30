@@ -112,21 +112,23 @@
     ]
   },
   {
-    "question": "Which line is quoted from “A Little Rider”?",
+    "question": "What does Islam teach about opening the prayer?",
     "options": [
-      "Others wondered whether something had happened or whether revelation was coming.",
-      "A child hears a comparison about a person losing family and wealth and looks worried.",
-      "After morning prayer, people went out to wait near the edge of the lava plain."
+      "The specified month is Ramadan",
+      "The angels descend by their Lord’s permission",
+      "The Prophet ﷺ began with takbir"
     ],
-    "answer": "Others wondered whether something had happened or whether revelation was coming.",
-    "explanation": "In “A Little Rider” we read, “Others wondered whether something had happened or whether revelation was coming.”",
+    "answer": "The Prophet ﷺ began with takbir",
+    "explanation": "The Prophet ﷺ began with takbir. He also pronounced takbir when bowing.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_wait",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:789"
     ]
   },
   {
@@ -148,21 +150,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Ilyas writes two headings in his ____, “What someone saw” and “What we learnt afterwards”.",
+    "question": "Which topic is being discussed here? The Prophet ﷺ explained that a worshipper is already occupied. A greeting did not receive a spoken reply during salah.",
     "options": [
-      "notebook",
-      "picture",
-      "list"
+      "Greetings during prayer",
+      "Caring for garments",
+      "Preparing for Jumuah"
     ],
-    "answer": "notebook",
-    "explanation": "Ilyas writes two headings in his notebook, “What someone saw” and “What we learnt afterwards”.",
+    "answer": "Greetings during prayer",
+    "explanation": "The Prophet ﷺ explained that a worshipper is already occupied. A greeting did not receive a spoken reply during salah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_wait",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1199"
     ]
   },
   {

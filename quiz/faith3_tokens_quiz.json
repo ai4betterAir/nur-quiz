@@ -1,56 +1,63 @@
 [
   {
-    "question": "What do the forty counters represent in class?",
+    "question": "Which example would you use to explain recipients of zakat?",
     "options": [
-      "People in a queue",
-      "Days in a month",
-      "Prayer times",
-      "Savings in an example"
+      "The verse also lists stranded travellers",
+      "The instruction gives Witr a closing place",
+      "The value goes beyond flesh and blood"
     ],
-    "answer": "Savings in an example",
-    "explanation": "The counters are a model of eligible savings, with no personal amounts involved.",
+    "answer": "The verse also lists stranded travellers",
+    "explanation": "The poor and needy are among the named groups. The verse also lists stranded travellers.",
+    "learningGroup": "little",
+    "difficulty": "easy",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith3_tokens",
+    "sourceIds": [
+      "text-1",
+      "book"
+    ],
+    "references": [
+      "9:60"
+    ]
+  },
+  {
+    "question": "What should a Muslim remember about the timing of Zakat al-Fitr?",
+    "options": [
+      "It is better than a thousand months",
+      "It was ordered before people went out to the Eid prayer",
+      "It is devotion that reaches Allah"
+    ],
+    "answer": "It was ordered before people went out to the Eid prayer",
+    "explanation": "It was ordered before people went out to the Eid prayer. The report mentions a measure of dates or barley.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_tokens",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:1503"
     ]
   },
   {
-    "question": "How many equal counters make one fortieth of forty?",
+    "question": "Which topic does this guidance most directly address? Zakat is taken from the wealthy for the poor.",
     "options": [
-      "Four",
-      "Ten",
-      "One",
-      "Two"
+      "The challenge concerning revelation",
+      "The instructions to Muadh in Yemen",
+      "The nightly permission in Ramadan"
     ],
-    "answer": "One",
-    "explanation": "One of forty equal parts is one fortieth.",
-    "learningGroup": "little",
-    "difficulty": "easy",
-    "classification": "source-linked-draft-v1",
-    "storyId": "faith3_tokens",
-    "sourceIds": [
-      "book"
-    ]
-  },
-  {
-    "question": "How should Nura show the same share with eighty equal counters?",
-    "options": [
-      "Move two counters",
-      "Move eight counters",
-      "Move four counters",
-      "Move one counter"
-    ],
-    "answer": "Move two counters",
-    "explanation": "Eighty contains two groups of forty. One counter from each group gives two.",
+    "answer": "The instructions to Muadh in Yemen",
+    "explanation": "Zakat is taken from the wealthy for the poor. The instruction followed teaching about prayer.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_tokens",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:1395"
     ]
   },
   {
@@ -91,21 +98,24 @@
     ]
   },
   {
-    "question": "What does “simple” mean in this sentence? “Her teacher says that they stand for savings in a simple example where zakah is due.”",
+    "question": "Eligibility extends beyond one type of need. Which teaching is most closely connected to this example?",
     "options": [
-      "Hard to do or understand",
-      "Different from the usual in an important way",
-      "Easy to follow"
+      "Allah mentions wool, fur and hair from livestock",
+      "People may disperse and seek Allah’s bounty",
+      "People burdened by debt are a named category"
     ],
-    "answer": "Easy to follow",
-    "explanation": "Here “simple” means “easy to follow”. Her teacher says that they stand for savings in a simple example where zakah is due.",
+    "answer": "People burdened by debt are a named category",
+    "explanation": "People burdened by debt are a named category. Eligibility extends beyond one type of need.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_tokens",
     "sourceIds": [
-      "text-2",
+      "text-1",
       "book"
+    ],
+    "references": [
+      "9:60"
     ]
   },
   {
@@ -145,32 +155,34 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “One Piece Out of Forty”?",
+    "question": "Establish prayer and give zakat. The verse joins worship with material responsibility. Which topic best fits both details?",
     "options": [
-      "To compare these texts accurately, keep the report number beside each figure.",
-      "The class is using pretend money and nobody needs to discuss family finances.",
-      "For weeks, Safa has been sounding out the words on the first page of a book."
+      "Impatience in supplication",
+      "Regular worship and giving",
+      "Distractions during salah"
     ],
-    "answer": "The class is using pretend money and nobody needs to discuss family finances.",
-    "explanation": "In “One Piece Out of Forty” we read, “The class is using pretend money and nobody needs to discuss family finances.”",
+    "answer": "Regular worship and giving",
+    "explanation": "Establish prayer and give zakat. The verse joins worship with material responsibility.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_tokens",
     "sourceIds": [
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:43"
     ]
   },
   {
-    "question": "Which word completes this line as written? The share is the same ____ each time even though the number of counters changes.",
+    "question": "Charity can cleanse and purify the giver. Which situation shows what this means?",
     "options": [
-      "fraction",
-      "wealth",
-      "classroom"
+      "The revelation is described as free of crookedness",
+      "The demonstration corrected his earlier method",
+      "The verse also instructs the Prophet ﷺ to pray for them"
     ],
-    "answer": "fraction",
-    "explanation": "The share is the same fraction each time even though the number of counters changes.",
+    "answer": "The verse also instructs the Prophet ﷺ to pray for them",
+    "explanation": "Charity can cleanse and purify the giver. The verse also instructs the Prophet ﷺ to pray for them.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -178,6 +190,9 @@
     "sourceIds": [
       "text-2",
       "book"
+    ],
+    "references": [
+      "9:103"
     ]
   }
 ]

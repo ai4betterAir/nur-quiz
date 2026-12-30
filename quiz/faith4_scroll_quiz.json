@@ -1,20 +1,22 @@
 [
   {
-    "question": "What was Ilyas making?",
+    "question": "Which principle is illustrated here? A student helps another person master a passage.",
     "options": [
-      "A family calendar",
-      "A classroom display",
-      "A shopping list",
-      "A book cover"
+      "Hearts find rest in remembering Allah",
+      "Learning and teaching it are both praised",
+      "Decorative patterns can draw attention away"
     ],
-    "answer": "A classroom display",
-    "explanation": "His strip of paper was for a display about earlier scriptures.",
+    "answer": "Learning and teaching it are both praised",
+    "explanation": "Learning and teaching it are both praised. A student helps another person master a passage.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_scroll",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:5027"
     ]
   },
   {
@@ -99,24 +101,23 @@
     ]
   },
   {
-    "question": "What does “comparison” mean in this sentence? “His little sister points first to the comparison and then to the names.”",
+    "question": "Those in doubt were challenged to produce a comparable surah. Which detail helps illustrate the challenge concerning revelation?",
     "options": [
-      "Information passed to someone",
-      "A small part of a larger picture",
-      "A look at how things are alike or different"
+      "The supplication includes family and possessions",
+      "The challenge concerns the origin of the Qur’an",
+      "The demonstration corrected his earlier method"
     ],
-    "answer": "A look at how things are alike or different",
-    "explanation": "Here “comparison” means “a look at how things are alike or different”. His little sister points first to the comparison and then to the names.",
+    "answer": "The challenge concerns the origin of the Qur’an",
+    "explanation": "Those in doubt were challenged to produce a comparable surah. The challenge concerns the origin of the Qur’an.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_scroll",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "2:23"
     ]
   },
   {
@@ -141,66 +142,63 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Line Above the Names”?",
+    "question": "Which detail is most closely connected with earlier scrolls?",
     "options": [
-      "Ibrahim now has a way to ask both how the teaching reached him and what it means.",
-      "Now she can tell him both what the passage teaches and whose scriptures it mentions.",
-      "Imagine opening a geography book to find page after page of names and numbers."
+      "The calendar was not reckoned from the Prophet’s death",
+      "The closing verses point to earlier scriptures",
+      "The instruction gives Witr a closing place"
     ],
-    "answer": "Now she can tell him both what the passage teaches and whose scriptures it mentions.",
-    "explanation": "In “The Line Above the Names” we read, “Now she can tell him both what the passage teaches and whose scriptures it mentions.”",
+    "answer": "The closing verses point to earlier scriptures",
+    "explanation": "The surah mentions Ibrahim and Musa. The closing verses point to earlier scriptures.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_scroll",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "87:18-19"
     ]
   },
   {
-    "question": "Which word completes this line as written? His teacher reads the ____, “What did the scriptures teach?”",
+    "question": "What does Islam teach about the pace of recitation?",
     "options": [
-      "reading",
-      "wrongdoing",
-      "heading"
+      "Eating and drinking end at true dawn",
+      "Recite the Qur’an in a measured way",
+      "Establish prayer and give zakat"
     ],
-    "answer": "heading",
-    "explanation": "His teacher reads the heading, “What did the scriptures teach?”",
+    "answer": "Recite the Qur’an in a measured way",
+    "explanation": "Recite the Qur’an in a measured way. A pupil takes care rather than rushing to finish.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_scroll",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "73:4"
     ]
   },
   {
-    "question": "Which word completes this line as written? He adds the earlier ____ above the names.",
+    "question": "Read in the name of your Lord. The opening verses also mention teaching by the pen. Which subject do these details help explain?",
     "options": [
-      "questions",
-      "names",
-      "lines"
+      "The first command in Al-Alaq",
+      "The purpose of lunar phases",
+      "The amount of water for wudu"
     ],
-    "answer": "lines",
-    "explanation": "He adds the earlier lines above the names.",
+    "answer": "The first command in Al-Alaq",
+    "explanation": "Read in the name of your Lord. The opening verses also mention teaching by the pen.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_scroll",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "96:1-5"
     ]
   }
 ]

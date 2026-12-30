@@ -1,20 +1,23 @@
 [
   {
-    "question": "What news came in the second message?",
+    "question": "What should a Muslim remember about the reward of patient believers?",
     "options": [
-      "A new uniform",
-      "A lost pet",
-      "A school prize",
-      "A cancelled trip"
+      "Allah accepted Adam’s repentance",
+      "Trading requires mutual consent",
+      "Allah grants blessings and mercy"
     ],
-    "answer": "A school prize",
-    "explanation": "Months after the loss, Dina’s friend shared a happy achievement.",
+    "answer": "Allah grants blessings and mercy",
+    "explanation": "Allah grants blessings and mercy. Those who respond faithfully to loss are described as guided.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_reply",
     "sourceIds": [
+      "text-2",
       "book"
+    ],
+    "references": [
+      "2:157"
     ]
   },
   {
@@ -56,21 +59,23 @@
     ]
   },
   {
-    "question": "Which line could Dina add to her first note to give her friend a choice?",
+    "question": "Which example fits this lesson? Say good words because angels affirm the supplications.",
     "options": [
-      "We must talk about it every afternoon",
-      "I can listen whenever you feel ready",
-      "I will tell the whole class for you",
-      "Tell me what happened before lunch today"
+      "No supporters were able to save him",
+      "The Prophet ﷺ prayed for Abu Salamah",
+      "The stated period concerns bereavement"
     ],
-    "answer": "I can listen whenever you feel ready",
-    "explanation": "Offering to listen allows her friend to choose whether and when to talk.",
+    "answer": "The Prophet ﷺ prayed for Abu Salamah",
+    "explanation": "Say good words because angels affirm the supplications. The Prophet ﷺ prayed for Abu Salamah.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_reply",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "muslim:920a"
     ]
   },
   {
@@ -112,60 +117,64 @@
     ]
   },
   {
-    "question": "Which line is quoted from “Two Notes for One Friend”?",
+    "question": "A family says inna lillahi wa inna ilayhi rajiʿun. Which teaching helps explain this?",
     "options": [
-      "Months later the friend sends a cheerful note about winning a school prize.",
-      "As the adhān begins, Iman hears her father say the same words as the caller.",
-      "Qur’an 4:86 teaches us to return a greeting with one as good or better."
+      "Remember that we belong to Allah and return to Him",
+      "Refer sensitive news to those equipped to assess it",
+      "Seek forgiveness instead of persisting knowingly"
     ],
-    "answer": "Months later the friend sends a cheerful note about winning a school prize.",
-    "explanation": "In “Two Notes for One Friend” we read, “Months later the friend sends a cheerful note about winning a school prize.”",
+    "answer": "Remember that we belong to Allah and return to Him",
+    "explanation": "Remember that we belong to Allah and return to Him. A family says inna lillahi wa inna ilayhi rajiʿun.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_reply",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:156"
     ]
   },
   {
-    "question": "Which word completes this line as written? Dina knows both ____ can be real.",
+    "question": "Which topic is being discussed here? The Prophet ﷺ shed tears for his son. Sadness can coexist with words pleasing to Allah.",
     "options": [
-      "seedlings",
-      "names",
-      "feelings"
+      "The duty to encourage one another",
+      "Declaring something forbidden",
+      "Grief at the death of Ibrahim"
     ],
-    "answer": "feelings",
-    "explanation": "Dina knows both feelings can be real.",
+    "answer": "Grief at the death of Ibrahim",
+    "explanation": "The Prophet ﷺ shed tears for his son. Sadness can coexist with words pleasing to Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_reply",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1303"
     ]
   },
   {
-    "question": "Which word completes this line as written? Dina uses it in her ____.",
+    "question": "Allah created people from earth and returns them to it. The verse also promises that people will be brought forth again. Which teaching connects these two points?",
     "options": [
-      "labels",
-      "laughs",
-      "congratulations"
+      "Support during nursing",
+      "Our return to the earth",
+      "Dwelling on the past"
     ],
-    "answer": "congratulations",
-    "explanation": "Dina uses it in her congratulations.",
+    "answer": "Our return to the earth",
+    "explanation": "Allah created people from earth and returns them to it. The verse also promises that people will be brought forth again.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_reply",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "20:55"
     ]
   },
   {

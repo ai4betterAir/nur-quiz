@@ -1,20 +1,23 @@
 [
   {
-    "question": "Who was being mocked after the match?",
+    "question": "Dislike must not lead to injustice. A referee gives a rival a deserved point. Which topic best fits both details?",
     "options": [
-      "The referee",
-      "A visitor to the bench",
-      "The new goalkeeper",
-      "The coach"
+      "The Prophet’s early loss",
+      "Anger towards an opponent",
+      "Feeding people in a famine"
     ],
-    "answer": "The new goalkeeper",
-    "explanation": "The goalkeeper was standing alone when Idris noticed him.",
+    "answer": "Anger towards an opponent",
+    "explanation": "Dislike must not lead to injustice. A referee gives a rival a deserved point.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_whistle",
     "sourceIds": [
+      "text-2",
       "book"
+    ],
+    "references": [
+      "5:8"
     ]
   },
   {
@@ -97,22 +100,24 @@
     ]
   },
   {
-    "question": "What does “alone” mean in this sentence? “The goalkeeper is standing alone.”",
+    "question": "Which example fits this lesson? Strength includes self-control when angry.",
     "options": [
-      "Two times",
-      "With one another",
-      "Without anyone else"
+      "A group changes a game that embarrasses a newcomer",
+      "A daughter asks Allah to forgive her late father",
+      "A player stays calm after a foul"
     ],
-    "answer": "Without anyone else",
-    "explanation": "Here “alone” means “without anyone else”. The goalkeeper is standing alone.",
+    "answer": "A player stays calm after a foul",
+    "explanation": "Strength includes self-control when angry. A player stays calm after a foul.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_whistle",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:6114"
     ]
   },
   {
@@ -135,60 +140,63 @@
     ]
   },
   {
-    "question": "Who takes a breath, walks over to the goalkeeper and asks him to come to the bench?",
+    "question": "Which example would you use to explain limits on responding to harm?",
     "options": [
-      "Maryam",
-      "Samira",
-      "Idris"
+      "A single offence does not justify endless revenge",
+      "A student joins friends who admit their mistakes",
+      "A volunteer explains kindly that no parcels remain"
     ],
-    "answer": "Idris",
-    "explanation": "Idris takes a breath, walks over to the goalkeeper and asks him to come to the bench.",
+    "answer": "A single offence does not justify endless revenge",
+    "explanation": "Any response must remain proportionate. A single offence does not justify endless revenge.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_whistle",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "42:40"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “After the Final Whistle”?",
+    "question": "Which statement best explains dealing with provocation?",
     "options": [
-      "Another tells him to pretend he heard nothing.",
-      "Idris knows why Tariq wants a smaller group.",
-      "The leaves on the trees hung perfectly still."
+      "Uthman supported public access to water",
+      "Turn away from foolish behaviour",
+      "Remember Allah and be grateful to Him"
     ],
-    "answer": "Another tells him to pretend he heard nothing.",
-    "explanation": "In “After the Final Whistle” we read, “Another tells him to pretend he heard nothing.”",
+    "answer": "Turn away from foolish behaviour",
+    "explanation": "Turn away from foolish behaviour. A learner leaves a taunting crowd without retaliating.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_whistle",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "7:199"
     ]
   },
   {
-    "question": "Which word did the author use here? Idris can defend a teammate and still be fair about the ____.",
+    "question": "Kindness can turn an enemy into a close friend. What lesson does this illustrate?",
     "options": [
-      "ground",
-      "evidence",
-      "sound"
+      "Never dismiss a good deed as too small",
+      "Respond to harm with something better",
+      "Avoid rebuking someone who asks for help"
     ],
-    "answer": "evidence",
-    "explanation": "Idris can defend a teammate and still be fair about the evidence.",
+    "answer": "Respond to harm with something better",
+    "explanation": "Respond to harm with something better. Kindness can turn an enemy into a close friend.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_whistle",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "41:34"
     ]
   }
 ]

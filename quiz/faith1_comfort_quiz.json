@@ -1,20 +1,23 @@
 [
   {
-    "question": "What did Safiya make out of paper?",
+    "question": "The angel instructed the Prophet ﷺ to read. The opening verses of Al-Alaq were revealed. Which teaching connects these two points?",
     "options": [
-      "A market stall",
-      "A folded blanket",
-      "A tower",
-      "A boat"
+      "The first encounter at Hira",
+      "The Queen’s final declaration",
+      "The deception in the Garden"
     ],
-    "answer": "A folded blanket",
-    "explanation": "The fold gives her room to keep pictures of the examples.",
+    "answer": "The first encounter at Hira",
+    "explanation": "The angel instructed the Prophet ﷺ to read. The opening verses of Al-Alaq were revealed.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_comfort",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3"
     ]
   },
   {
@@ -93,14 +96,14 @@
     ]
   },
   {
-    "question": "What does “account” mean in this sentence? “In the account in al-Bukhārī, she recalled how he kept ties with relatives, helped people in need and stood by people struck by hardship.”",
+    "question": "He recognised the messenger of revelation associated with Musa. Which point about the consultation with Waraqah completes the picture?",
     "options": [
-      "A request to come or take part",
-      "An exchange of spoken ideas",
-      "A description of what happened"
+      "Allah gave Yusuf judgement and knowledge as he matured",
+      "Different communities received the same core invitation",
+      "He warned that the Prophet’s people would oppose him"
     ],
-    "answer": "A description of what happened",
-    "explanation": "Here “account” means “a description of what happened”. In the account in al-Bukhārī, she recalled how he kept ties with relatives, helped people in need and stood by people struck by hardship.",
+    "answer": "He warned that the Prophet’s people would oppose him",
+    "explanation": "The consultation with Waraqah — He recognised the messenger of revelation associated with Musa. He warned that the Prophet’s people would oppose him.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -108,6 +111,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3"
     ]
   },
   {
@@ -129,14 +135,14 @@
     ]
   },
   {
-    "question": "Who draws two homes linked by a path and a hand lifting a heavy bag?",
+    "question": "The dreams came true like the break of dawn. Which other detail belongs with this account of the beginning of revelation?",
     "options": [
-      "Safiya",
-      "Sarah",
-      "Hasan"
+      "Yunus was cast onto open land while ill",
+      "True dreams preceded the encounter in the cave",
+      "Quraysh were called to worship the Lord of the House"
     ],
-    "answer": "Safiya",
-    "explanation": "Safiya draws two homes linked by a path and a hand lifting a heavy bag.",
+    "answer": "True dreams preceded the encounter in the cave",
+    "explanation": "True dreams preceded the encounter in the cave. The dreams came true like the break of dawn.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -144,17 +150,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The List Inside the Blanket”?",
+    "question": "Which detail belongs to the account of Khadijah’s reassurance?",
     "options": [
-      "A week later her little brother worries he will be a poor helper at school.",
-      "The Prophet returned the greeting and asked him to go back and pray again.",
-      "As the class reads about Yūsuf’s family, Safiya draws a caravan heading home."
+      "His kindness to relatives and guests gave her confidence",
+      "Ibrahim was told that he had fulfilled the vision",
+      "Provision and protection are mentioned together"
     ],
-    "answer": "A week later her little brother worries he will be a poor helper at school.",
-    "explanation": "In “The List Inside the Blanket” we read, “A week later her little brother worries he will be a poor helper at school.”",
+    "answer": "His kindness to relatives and guests gave her confidence",
+    "explanation": "She recalled how the Prophet ﷺ cared for others. His kindness to relatives and guests gave her confidence.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -162,17 +171,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3"
     ]
   },
   {
-    "question": "Which word did the author use here? After reading about the first ____ at Ḥirāʾ, Safiya folds a paper blanket.",
+    "question": "Which statement accurately describes retreat before revelation?",
     "options": [
-      "encounter",
-      "care",
-      "revelation"
+      "The Prophet ﷺ spent time worshipping at Hira",
+      "The Prophet ﷺ was told to warn his nearest family",
+      "The brothers brought a shirt with false blood"
     ],
-    "answer": "revelation",
-    "explanation": "After reading about the first revelation at Ḥirāʾ, Safiya folds a paper blanket.",
+    "answer": "The Prophet ﷺ spent time worshipping at Hira",
+    "explanation": "The Prophet ﷺ spent time worshipping at Hira. He took provisions and returned to his family for more.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -180,6 +192,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3"
     ]
   }
 ]

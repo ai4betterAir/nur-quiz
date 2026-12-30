@@ -59,39 +59,43 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Food” in “Halfway Through Lunch”?",
+    "question": "Which lesson is most relevant to moderation at meals?",
     "options": [
-      "In Allah’s name",
-      "Halfway through",
-      "Bread"
+      "The Prophet ﷺ began with takbir",
+      "Prayer has prescribed times",
+      "Eat and drink without excess"
     ],
-    "answer": "Bread",
-    "explanation": "Aisha was halfway through her bread when she remembered she had forgotten to mention Allah’s name before eating.",
+    "answer": "Eat and drink without excess",
+    "explanation": "Eat and drink without excess. A guest takes only what can be eaten.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_026",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "7:31"
     ]
   },
   {
-    "question": "In “Halfway Through Lunch”, which clue goes with “Halfway through”?",
+    "question": "Which situation best illustrates this point? Allah’s name matters at slaughter.",
     "options": [
-      "Food",
-      "Time remembered",
-      "Bismillah"
+      "A voluntary fast is different from this pillar",
+      "A believer fears wrongdoing yet hopes for mercy",
+      "A family checks how its meat was prepared"
     ],
-    "answer": "Time remembered",
-    "explanation": "Aisha was halfway through her bread when she remembered she had forgotten to mention Allah’s name before eating.",
+    "answer": "A family checks how its meat was prepared",
+    "explanation": "Allah’s name matters at slaughter. A family checks how its meat was prepared.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_026",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "6:118"
     ]
   },
   {
@@ -131,22 +135,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? She recalled the words for remembering ____ through a meal, “Bismillāhi fī awwalihi wa ākhirihi.”",
+    "question": "Which principle is illustrated here? A diner mentions Allah’s name for the beginning and the end.",
     "options": [
-      "partway",
-      "mat",
-      "opportunity"
+      "Remember Him when you realise the omission",
+      "Remember Allah and He will remember you",
+      "The poor and needy are among the named groups"
     ],
-    "answer": "partway",
-    "explanation": "She recalled the words for remembering partway through a meal, “Bismillāhi fī awwalihi wa ākhirihi.”",
+    "answer": "Remember Him when you realise the omission",
+    "explanation": "Remember Him when you realise the omission. A diner mentions Allah’s name for the beginning and the end.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_026",
     "sourceIds": [
-      "text-1",
       "book",
       "also"
+    ],
+    "references": [
+      "abudawud:3767"
     ]
   },
   {

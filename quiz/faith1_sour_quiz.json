@@ -1,20 +1,22 @@
 [
   {
-    "question": "Which taste surprised Yusuf?",
+    "question": "Eat from the part nearest you. A diner avoids reaching across the dish. Which subject do these details help explain?",
     "options": [
-      "Lemon",
-      "Mint",
-      "Honey",
-      "Pepper"
+      "The Night Journey",
+      "Sharing a platter",
+      "Caring for mosques"
     ],
-    "answer": "Lemon",
-    "explanation": "There was more lemon in the soup than Yusuf liked.",
+    "answer": "Sharing a platter",
+    "explanation": "Eat from the part nearest you. A diner avoids reaching across the dish.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_sour",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:5376"
     ]
   },
   {
@@ -56,21 +58,23 @@
     ]
   },
   {
-    "question": "How could Yusuf avoid taking more than he wants next time?",
+    "question": "What does Islam teach about forgetting Allah’s name at the start?",
     "options": [
-      "Ask everyone to skip the soup",
-      "Ask for a small taste first",
-      "Fill a large bowl straight away",
-      "Take his cousin’s helping too"
+      "Remember Him when you realise the omission",
+      "Removing harm from a path counts as charity",
+      "The Prophet ﷺ cleaned his mouth with a siwak"
     ],
-    "answer": "Ask for a small taste first",
-    "explanation": "A small first serving lets him decide before he takes more.",
+    "answer": "Remember Him when you realise the omission",
+    "explanation": "Remember Him when you realise the omission. A diner mentions Allah’s name for the beginning and the end.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_sour",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "abudawud:3767"
     ]
   },
   {
@@ -110,32 +114,34 @@
     ]
   },
   {
-    "question": "Who takes a spoonful of soup?",
+    "question": "Which situation best illustrates using the right hand?",
     "options": [
-      "Yusuf",
-      "Tariq",
-      "Amina"
+      "A learner practises holding the cup in the right hand",
+      "A believer keeps remembrance connected to gratitude",
+      "A greeting did not receive a spoken reply during salah"
     ],
-    "answer": "Yusuf",
-    "explanation": "Yusuf takes a spoonful of soup.",
+    "answer": "A learner practises holding the cup in the right hand",
+    "explanation": "The Prophet ﷺ taught right-handed eating and drinking. A learner practises holding the cup in the right hand.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_sour",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2020a"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Lemon in the Soup”?",
+    "question": "Follow the Prophet’s example of leaving food without criticising it. Which detail helps illustrate a dish you dislike?",
     "options": [
-      "At dinner her little brother asks why she is smiling.",
-      "The meal had ended, yet there was still something to say.",
-      "Yusuf nearly announces that the whole pot is awful."
+      "A child learns self-restraint even in private",
+      "A guest declines more without insulting the cook",
+      "A new coat becomes an occasion for supplication"
     ],
-    "answer": "Yusuf nearly announces that the whole pot is awful.",
-    "explanation": "In “The Lemon in the Soup” we read, “Yusuf nearly announces that the whole pot is awful.”",
+    "answer": "A guest declines more without insulting the cook",
+    "explanation": "Follow the Prophet’s example of leaving food without criticising it. A guest declines more without insulting the cook.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -143,42 +149,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5409"
     ]
   },
   {
-    "question": "What word is missing from this line? His ____ pull in.",
+    "question": "A guest takes only what can be eaten. What lesson does this illustrate?",
     "options": [
-      "guests",
-      "cheeks",
-      "goods"
+      "The specified month is Ramadan",
+      "Eat and drink without excess",
+      "Recite Ayat al-Kursi at bedtime"
     ],
-    "answer": "cheeks",
-    "explanation": "His cheeks pull in.",
+    "answer": "Eat and drink without excess",
+    "explanation": "Eat and drink without excess. A guest takes only what can be eaten.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_sour",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "7:31"
     ]
   },
   {
-    "question": "What word is missing from this line? “Thank you, I’ve had enough soup,” Yusuf says when the ____ comes round.",
+    "question": "Which topic does this guidance most directly address? Avoid breathing into the vessel.",
     "options": [
-      "reply",
-      "bowl",
-      "truth"
+      "Drinking carefully",
+      "The head in wudu",
+      "The dawn recitation"
     ],
-    "answer": "bowl",
-    "explanation": "“Thank you, I’ve had enough soup,” Yusuf says when the bowl comes round.",
+    "answer": "Drinking carefully",
+    "explanation": "Avoid breathing into the vessel. A child moves the cup away to take a breath.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_sour",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5630"
     ]
   }
 ]

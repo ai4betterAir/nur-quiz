@@ -1,38 +1,42 @@
 [
   {
-    "question": "Why was Adam’s aunt away?",
+    "question": "What does Islam teach about the pre-dawn meal?",
     "options": [
-      "She was at a concert",
-      "She was painting",
-      "She was gardening",
-      "She was travelling"
+      "There is blessing in suhur",
+      "Establishing salah is a pillar",
+      "Prayer has prescribed times"
     ],
-    "answer": "She was travelling",
-    "explanation": "She was making a long journey.",
+    "answer": "There is blessing in suhur",
+    "explanation": "There is blessing in suhur. A family rises to eat before dawn.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_journey",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:1923"
     ]
   },
   {
-    "question": "What did the second date remind her to do?",
+    "question": "Avoid abusive talk and fighting. A fasting person responds to provocation with restraint. Which topic best fits both details?",
     "options": [
-      "Call the school",
-      "Begin the journey",
-      "Buy a new calendar",
-      "Make up the missed fast"
+      "The purpose of salah",
+      "A balanced request",
+      "A fast as protection"
     ],
-    "answer": "Make up the missed fast",
-    "explanation": "The later date was for the fast she had deferred.",
+    "answer": "A fast as protection",
+    "explanation": "Avoid abusive talk and fighting. A fasting person responds to provocation with restraint.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_journey",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:1904"
     ]
   },
   {
@@ -95,22 +99,24 @@
     ]
   },
   {
-    "question": "What does “journey” mean in this sentence? “She points to the journey and then to a day after Ramadan.”",
+    "question": "Which example helps explain the distinction of Ramadan?",
     "options": [
-      "Something taught or learnt",
-      "Travel from one place to another",
-      "An occasion when people come together"
+      "The instruction applies wherever the believers are",
+      "Its revelation is described as guidance for people",
+      "Bilal was instructed about the pattern of each call"
     ],
-    "answer": "Travel from one place to another",
-    "explanation": "Here “journey” means “travel from one place to another”. She points to the journey and then to a day after Ramadan.",
+    "answer": "Its revelation is described as guidance for people",
+    "explanation": "The Qur’an was sent down in this month. Its revelation is described as guidance for people.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_journey",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "2:185"
     ]
   },
   {
@@ -152,41 +158,45 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? He has no way of knowing everyone’s ____.",
+    "question": "Which situation best illustrates this point? Fasting develops mindfulness of Allah.",
     "options": [
-      "drinks",
-      "times",
-      "circumstances"
+      "A pilgrim patiently resolves a queue dispute",
+      "A worshipper remembers mercy at the entrance",
+      "A child learns self-restraint even in private"
     ],
-    "answer": "circumstances",
-    "explanation": "He has no way of knowing everyone’s circumstances.",
+    "answer": "A child learns self-restraint even in private",
+    "explanation": "Fasting develops mindfulness of Allah. A child learns self-restraint even in private.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_journey",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:183"
     ]
   },
   {
-    "question": "Which word did the author use here? She uses the allowance for travellers and ____ to make up the missed day later.",
+    "question": "The concession illustrates Allah’s intention of ease. Which teaching helps explain this?",
     "options": [
-      "memories",
-      "plans",
-      "ways"
+      "The Prophet ﷺ liked beginning on the right",
+      "Removing harm from a path counts as charity",
+      "Missed fasts may be made up on other days"
     ],
-    "answer": "plans",
-    "explanation": "She uses the allowance for travellers and plans to make up the missed day later.",
+    "answer": "Missed fasts may be made up on other days",
+    "explanation": "Missed fasts may be made up on other days. The concession illustrates Allah’s intention of ease.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_journey",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "2:185"
     ]
   }
 ]

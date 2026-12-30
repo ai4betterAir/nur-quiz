@@ -99,22 +99,24 @@
     ]
   },
   {
-    "question": "What does “different” mean in this sentence? “Then she spots a different leader’s name on each.”",
+    "question": "Zayd ibn Thabit was entrusted with gathering the Qur’an. The deaths of reciters at Yamamah prompted concern. Which topic best fits both details?",
     "options": [
-      "One specific thing among several",
-      "Unlike something else",
-      "Kept apart"
+      "The collection under Abu Bakr",
+      "The best garment in Allah’s sight",
+      "The Prophet’s bedtime recitation"
     ],
-    "answer": "Unlike something else",
-    "explanation": "Here “different” means “unlike something else”. Then she spots a different leader’s name on each.",
+    "answer": "The collection under Abu Bakr",
+    "explanation": "Zayd ibn Thabit was entrusted with gathering the Qur’an. The deaths of reciters at Yamamah prompted concern.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_collect",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4986"
     ]
   },
   {
@@ -137,22 +139,24 @@
     ]
   },
   {
-    "question": "Who keeps both cards and writes a different verb at the top of each?",
+    "question": "Which example would you use to explain the copies under Uthman?",
     "options": [
-      "Yusuf",
-      "Hamza",
-      "Amina"
+      "Copies were sent to different regions",
+      "The man removed a thorny branch from the road",
+      "Ibn Abbas narrated this practice"
     ],
-    "answer": "Amina",
-    "explanation": "Amina keeps both cards and writes a different verb at the top of each.",
+    "answer": "Copies were sent to different regions",
+    "explanation": "A committee prepared copies from sheets kept by Hafsah. Copies were sent to different regions.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_collect",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4987"
     ]
   },
   {

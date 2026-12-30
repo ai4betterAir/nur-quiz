@@ -99,41 +99,43 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Unsigned Picture”? “There is just enough room at the bottom to write her name.”",
+    "question": "Which principle is illustrated here? A planned good deed may be recorded even when unfulfilled.",
     "options": [
-      "The border can wait.",
-      "A wooden frame covers the bottom edge.",
-      "The call to prayer sounds."
+      "Show ease when buying, selling and collecting payment",
+      "The angels knew only what Allah taught them",
+      "A genuine intention to do good can earn reward"
     ],
-    "answer": "A wooden frame covers the bottom edge.",
-    "explanation": "There is just enough room at the bottom to write her name. A wooden frame covers the bottom edge.",
+    "answer": "A genuine intention to do good can earn reward",
+    "explanation": "A genuine intention to do good can earn reward. A planned good deed may be recorded even when unfulfilled.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_brush",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:6491"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Unsigned Picture”?",
+    "question": "Supporting one's family with hope of reward counts as charity. Which situation shows what this means?",
     "options": [
-      "Noor’s brother remembers both prophets but misses the families.",
-      "At the art table, Hiba paints a sign for the school food drive.",
-      "Safiya brings a cloth and shows Ilyas how to pour a little at a time."
+      "A parent buys groceries seeking Allah’s reward",
+      "A convenient lawful method can be used",
+      "A rumour could damage an innocent family's name"
     ],
-    "answer": "At the art table, Hiba paints a sign for the school food drive.",
-    "explanation": "In “The Unsigned Picture” we read, “At the art table, Hiba paints a sign for the school food drive.”",
+    "answer": "A parent buys groceries seeking Allah’s reward",
+    "explanation": "Supporting one's family with hope of reward counts as charity. A parent buys groceries seeking Allah’s reward.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_brush",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:55"
     ]
   },
   {
@@ -175,22 +177,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? The ____ are bright red.",
+    "question": "Seeking Allah’s pleasure brings a great reward. A peacemaker works privately without asking for recognition. Which topic best fits both details?",
     "options": [
-      "letters",
-      "neighbours",
-      "notices"
+      "The funeral prayer for the Negus",
+      "The aim behind private reconciliation",
+      "The arrangement at Khaybar"
     ],
-    "answer": "letters",
-    "explanation": "The letters are bright red.",
+    "answer": "The aim behind private reconciliation",
+    "explanation": "Seeking Allah’s pleasure brings a great reward. A peacemaker works privately without asking for recognition.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_brush",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "4:114"
     ]
   }
 ]

@@ -1,38 +1,42 @@
 [
   {
-    "question": "How many extra seats did Sam’s uncle find they needed?",
+    "question": "What is important to understand about differences between peoples?",
     "options": [
-      "Three",
-      "Forty",
-      "Ten",
-      "Twelve"
+      "Uphold justice even at personal cost",
+      "Handle it only in the most beneficial way",
+      "Languages and colours are signs of Allah"
     ],
-    "answer": "Twelve",
-    "explanation": "The organiser first asked for forty chairs. A fresh count showed that twelve were needed.",
+    "answer": "Languages and colours are signs of Allah",
+    "explanation": "Languages and colours are signs of Allah. An unfamiliar accent deserves respect.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_chairs",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "30:22"
     ]
   },
   {
-    "question": "Which job did Sam take on?",
+    "question": "Which example helps explain the walk of Allah’s servants?",
     "options": [
-      "Putting out menus",
-      "Carrying the stack",
-      "Unlocking the doors",
-      "Cooking the supper"
+      "A respected person has no need to strut",
+      "A household shares within its means",
+      "A child leaves an unlocked diary closed"
     ],
-    "answer": "Putting out menus",
-    "explanation": "The adults moved the chairs and Sam set a menu at each place.",
+    "answer": "A respected person has no need to strut",
+    "explanation": "They move about the earth humbly. A respected person has no need to strut.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_chairs",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "25:63"
     ]
   },
   {
@@ -92,32 +96,34 @@
     ]
   },
   {
-    "question": "What does “already” mean in this sentence? “He is already preparing the hall for guests.”",
+    "question": "Mindfulness of Allah determines nobility. Ancestry cannot establish spiritual superiority. Which topic best fits both details?",
     "options": [
-      "Before a particular time",
-      "Before the time being discussed",
-      "After a particular time"
+      "Balanced spending",
+      "True honour",
+      "Gifts to children"
     ],
-    "answer": "Before the time being discussed",
-    "explanation": "Here “already” means “before the time being discussed”. He is already preparing the hall for guests.",
+    "answer": "True honour",
+    "explanation": "Mindfulness of Allah determines nobility. Ancestry cannot establish spiritual superiority.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_chairs",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "49:13"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “An Extra Row Before Sunset”? “He asks three adult volunteers to bring those chairs while Mr Karim finishes clearing the entrance.”",
+    "question": "Which topic is being discussed here? The Prophet ﷺ rebuked a man for insulting another through his mother. Prejudice was identified as a remnant of ignorance.",
     "options": [
-      "Sam sees him look from the clock to the stack.",
-      "Only twelve need seats.",
-      "The family applies that lesson to the work in the hall."
+      "Insulting someone’s ancestry",
+      "Refusing harmful cooperation",
+      "The family under the cloak"
     ],
-    "answer": "Only twelve need seats.",
-    "explanation": "Only twelve need seats. He asks three adult volunteers to bring those chairs while Mr Karim finishes clearing the entrance.",
+    "answer": "Insulting someone’s ancestry",
+    "explanation": "The Prophet ﷺ rebuked a man for insulting another through his mother. Prejudice was identified as a remnant of ignorance.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -125,6 +131,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:30"
     ]
   },
   {
@@ -146,39 +155,43 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Just before a community supper, the ____ asks Mr Karim to set out another forty chairs.",
+    "question": "A believer accepts a modest role without chasing status. Which teaching is most closely connected to this example?",
     "options": [
-      "pencil",
-      "organiser",
-      "creation"
+      "Allah raises the one who humbles himself for His sake",
+      "Allah had neither abandoned nor hated His Messenger",
+      "Allah promises increase to those who are grateful"
     ],
-    "answer": "organiser",
-    "explanation": "Just before a community supper, the organiser asks Mr Karim to set out another forty chairs.",
+    "answer": "Allah raises the one who humbles himself for His sake",
+    "explanation": "Allah raises the one who humbles himself for His sake. A believer accepts a modest role without chasing status.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_chairs",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2588"
     ]
   },
   {
-    "question": "What word is missing from this line? Sam puts a paper ____ at each place.",
+    "question": "Which situation best illustrates this point? Speak at a moderate volume.",
     "options": [
-      "list",
-      "menu",
-      "atlas"
+      "A leader avoids shouting to command attention",
+      "A bystander gets help for someone being harassed",
+      "A passer-by looks away from an open bedroom"
     ],
-    "answer": "menu",
-    "explanation": "Sam puts a paper menu at each place.",
+    "answer": "A leader avoids shouting to command attention",
+    "explanation": "Speak at a moderate volume. A leader avoids shouting to command attention.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_chairs",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "31:19"
     ]
   }
 ]

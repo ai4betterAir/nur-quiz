@@ -1,38 +1,44 @@
 [
   {
-    "question": "What hid part of Rafi’s chart?",
+    "question": "Which topic does this guidance most directly address? Sit calmly before prostrating again.",
     "options": [
-      "A fold",
-      "A thumbprint",
-      "A sticker",
-      "A stain"
+      "Prayers before the change",
+      "The manner of supplication",
+      "Between two prostrations"
     ],
-    "answer": "A fold",
-    "explanation": "A crease covered a small box.",
+    "answer": "Between two prostrations",
+    "explanation": "Sit calmly before prostrating again. The sitting position should not be rushed.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_fold",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   },
   {
-    "question": "What was in the hidden box?",
+    "question": "Which example helps explain rising from the bow?",
     "options": [
-      "A sitting position",
-      "A bow",
-      "A call to prayer",
-      "A washbasin"
+      "The later call marked the time to stop eating before a fast",
+      "The corrected sequence includes a distinct standing position",
+      "The opening verses also mention teaching by the pen"
     ],
-    "answer": "A sitting position",
-    "explanation": "The sitting was between two prostrations.",
+    "answer": "The corrected sequence includes a distinct standing position",
+    "explanation": "Stand fully upright before prostrating. The corrected sequence includes a distinct standing position.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_fold",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   },
   {
@@ -92,21 +98,23 @@
     ]
   },
   {
-    "question": "What does “instead” mean in this sentence? “Rafi folds the page along the margin instead.”",
+    "question": "The Prophet ﷺ performed two prostrations of forgetfulness. In this report they came before the final salam. Which teaching connects these two points?",
     "options": [
-      "In place of another option",
-      "With one another",
-      "Two times"
+      "Hearing the invitation to prayer",
+      "Forgetting the first sitting",
+      "Praying for earlier believers"
     ],
-    "answer": "In place of another option",
-    "explanation": "Here “instead” means “in place of another option”. Rafi folds the page along the margin instead.",
+    "answer": "Forgetting the first sitting",
+    "explanation": "The Prophet ﷺ performed two prostrations of forgetfulness. In this report they came before the final salam.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_fold",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1224"
     ]
   },
   {
@@ -164,14 +172,14 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? His friend reads the visible ____ aloud.",
+    "question": "Which example fits this lesson? Settle into the bow before rising.",
     "options": [
-      "dots",
-      "boxes",
-      "lengths"
+      "A hurried worshipper was taught to slow down",
+      "A child learns self-restraint even in private",
+      "A worshipper approaching dawn finishes with Witr"
     ],
-    "answer": "boxes",
-    "explanation": "His friend reads the visible boxes aloud.",
+    "answer": "A hurried worshipper was taught to slow down",
+    "explanation": "Settle into the bow before rising. A hurried worshipper was taught to slow down.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -179,6 +187,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   }
 ]

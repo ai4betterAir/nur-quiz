@@ -1,38 +1,43 @@
 [
   {
-    "question": "Why did Amina save the biggest slice?",
+    "question": "The Prophet ﷺ asked if Aishah was included. Which situation shows what this means?",
     "options": [
-      "She wanted to sell it",
-      "She wanted to treat her cousin",
-      "She needed it for a game",
-      "She disliked the cake"
+      "A friend breaks a silence by offering salam",
+      "A reviewer discloses a family connection",
+      "He accepted when the host invited her too"
     ],
-    "answer": "She wanted to treat her cousin",
-    "explanation": "She hoped her guest would enjoy a special piece.",
+    "answer": "He accepted when the host invited her too",
+    "explanation": "A companion at an invitation — The Prophet ﷺ asked if Aishah was included. He accepted when the host invited her too.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_plate",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "muslim:2037"
     ]
   },
   {
-    "question": "What did Amina offer after her cousin declined more cake?",
+    "question": "Which example would you use to explain the usual period of hospitality?",
     "options": [
-      "A different cake",
-      "A bigger plate",
-      "Two more slices",
-      "Water"
+      "Ancestry cannot establish spiritual superiority",
+      "Anything offered beyond that is charity",
+      "A visitor avoids looking through the doorway"
     ],
-    "answer": "Water",
-    "explanation": "She accepted his answer and offered a drink.",
+    "answer": "Anything offered beyond that is charity",
+    "explanation": "The report mentions three days. Anything offered beyond that is charity.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_plate",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6135"
     ]
   },
   {
@@ -110,32 +115,34 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Unfinished Slice”? “Grandma reminds her that the guest should feel comfortable.”",
+    "question": "Faith should shape hospitality. A family makes a visitor feel welcome. Which teaching connects these two points?",
     "options": [
-      "He says he has had enough.",
-      "Amina puts the slice aside and offers water.",
-      "During a visit, Amina offers her cousin another slice of cake."
+      "Speaking to people",
+      "Keeping commitments",
+      "Honouring visitors"
     ],
-    "answer": "Amina puts the slice aside and offers water.",
-    "explanation": "Grandma reminds her that the guest should feel comfortable. Amina puts the slice aside and offers water.",
+    "answer": "Honouring visitors",
+    "explanation": "Faith should shape hospitality. A family makes a visitor feel welcome.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_plate",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6018"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Unfinished Slice”?",
+    "question": "What does Islam teach about the guest's responsibility?",
     "options": [
-      "A guest could follow that example by quietly choosing from the food on offer.",
-      "Amina has saved the biggest piece for him and feels a little disappointed.",
-      "The Prophet ﷺ waited until the others had enough before drinking himself."
+      "Avoid quarrelling and say that you are fasting",
+      "Use opportunities to excel in doing good",
+      "Avoid staying until a host faces hardship"
     ],
-    "answer": "Amina has saved the biggest piece for him and feels a little disappointed.",
-    "explanation": "In “The Unfinished Slice” we read, “Amina has saved the biggest piece for him and feels a little disappointed.”",
+    "answer": "Avoid staying until a host faces hardship",
+    "explanation": "Avoid staying until a host faces hardship. A visitor notices the strain of a long stay.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -143,42 +150,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6135"
     ]
   },
   {
-    "question": "Which word did the author use here? During a visit, Amina offers her cousin another slice of ____.",
+    "question": "Which topic is being discussed here? The Ansar preferred others despite their own need. A host shares food the household also needs.",
     "options": [
-      "cake",
-      "light",
-      "library"
+      "Offensive nicknames",
+      "Teaching with wisdom",
+      "Putting guests first"
     ],
-    "answer": "cake",
-    "explanation": "During a visit, Amina offers her cousin another slice of cake.",
+    "answer": "Putting guests first",
+    "explanation": "The Ansar preferred others despite their own need. A host shares food the household also needs.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_plate",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "59:9"
     ]
   },
   {
-    "question": "Which word completes this line as written? The ____ say goodbye.",
+    "question": "The lamp was put out to conceal their own hunger. What does this show about the hungry visitor in Madinah?",
     "options": [
-      "worshippers",
-      "companions",
-      "visitors"
+      "An Ansari family gave the guest their meal",
+      "Believers guard their trusts and pledges",
+      "Hostility does not cancel the duty of justice"
     ],
-    "answer": "visitors",
-    "explanation": "The visitors say goodbye.",
+    "answer": "An Ansari family gave the guest their meal",
+    "explanation": "An Ansari family gave the guest their meal. The lamp was put out to conceal their own hunger.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_plate",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3798"
     ]
   }
 ]

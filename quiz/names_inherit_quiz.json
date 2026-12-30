@@ -1,21 +1,22 @@
 [
   {
-    "question": "What is a khutbah at the Friday gathering?",
+    "question": "What is the khutbah delivered as part of Jumuah?",
     "options": [
-      "A meal",
-      "A journey",
-      "A sermon",
-      "A game"
+      "A payment to the poor",
+      "A call to begin the fast",
+      "A sermon"
     ],
     "answer": "A sermon",
-    "explanation": "The khutbah is the address that people listen to at the Friday gathering.",
+    "explanation": "The Prophet ﷺ instructed worshippers to listen when the imam delivers the Friday sermon.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "names_inherit",
     "sourceIds": [
-      "passage-1",
       "book"
+    ],
+    "references": [
+      "bukhari:934"
     ]
   },
   {
@@ -116,23 +117,23 @@
     ]
   },
   {
-    "question": "What does “alone” mean in this sentence? “In a prayer, Zakariyyā asks his Lord not to leave him alone.”",
+    "question": "Allah weighs deeds with perfect justice. Even a mustard seed's weight is taken into account. Which teaching connects these two points?",
     "options": [
-      "In place of another option",
-      "Two times",
-      "Without anyone else"
+      "Communities in creation",
+      "The source of drinking water",
+      "The scales of Judgement"
     ],
-    "answer": "Without anyone else",
-    "explanation": "Here “alone” means “without anyone else”. In a prayer, Zakariyyā asks his Lord not to leave him alone.",
+    "answer": "The scales of Judgement",
+    "explanation": "Allah weighs deeds with perfect justice. Even a mustard seed's weight is taken into account.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "names_inherit",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "21:47"
     ]
   },
   {
@@ -156,23 +157,23 @@
     ]
   },
   {
-    "question": "Who listens until it ends?",
+    "question": "What is important to understand about small wrongs?",
     "options": [
-      "Sami",
-      "Noor",
-      "Nadia"
+      "Cattle provide warmth and food",
+      "Even a speck of evil will be seen",
+      "Do not compromise worship of Allah"
     ],
-    "answer": "Sami",
-    "explanation": "Sami listens until it ends.",
+    "answer": "Even a speck of evil will be seen",
+    "explanation": "Even a speck of evil will be seen. A child returns a tiny amount taken without permission.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "names_inherit",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "99:8"
     ]
   },
   {

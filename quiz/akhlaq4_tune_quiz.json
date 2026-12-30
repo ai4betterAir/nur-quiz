@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “advice” mean in this sentence? “She gives her own feedback and asks if Husna would also like her brother’s advice.”",
+    "question": "Which situation best illustrates knowingly betraying trust?",
     "options": [
-      "An order to do something",
-      "A suggestion about what to do",
-      "Being allowed to do something"
+      "A learner leaves a taunting crowd without retaliating",
+      "A mediator hears both sides before proposing terms",
+      "A helper refuses to misuse a confidential list"
     ],
-    "answer": "A suggestion about what to do",
-    "explanation": "Here “advice” means “a suggestion about what to do”. She gives her own feedback and asks if Husna would also like her brother’s advice.",
+    "answer": "A helper refuses to misuse a confidential list",
+    "explanation": "Faith rules out deliberate betrayal. A helper refuses to misuse a confidential list.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,6 +109,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "8:27"
     ]
   },
   {
@@ -130,57 +133,63 @@
     ]
   },
   {
-    "question": "Which line is quoted from “The Song Nobody Had Heard”?",
+    "question": "He described his reliability and knowledge. Which other detail belongs with this account of Yusuf’s qualifications?",
     "options": [
-      "The Grade 4 book uses amanat for something entrusted to a person.",
-      "When her brother offers his picnic rug, she asks Allah to bless him.",
-      "The verse describes ʿĪsā shaping something like a bird from clay."
+      "A companion responds with yarhamuk Allah",
+      "He offered to oversee the storehouses",
+      "A host gives a hungry traveller the last portion"
     ],
-    "answer": "The Grade 4 book uses amanat for something entrusted to a person.",
-    "explanation": "In “The Song Nobody Had Heard” we read, “The Grade 4 book uses amanat for something entrusted to a person.”",
+    "answer": "He offered to oversee the storehouses",
+    "explanation": "Yusuf’s qualifications — He described his reliability and knowledge. He offered to oversee the storehouses.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_tune",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "12:55"
     ]
   },
   {
-    "question": "Which word completes this line as written? She nearly plays him the ____, then remembers her promise.",
+    "question": "A person misuses money left for safekeeping. What lesson does this illustrate?",
     "options": [
-      "notebook",
-      "recording",
-      "atlas"
+      "Strength includes self-control when angry",
+      "The better person initiates the greeting",
+      "Breaking trust is a trait of hypocrisy"
     ],
-    "answer": "recording",
-    "explanation": "She nearly plays him the recording, then remembers her promise.",
+    "answer": "Breaking trust is a trait of hypocrisy",
+    "explanation": "Breaking trust is a trait of hypocrisy. A person misuses money left for safekeeping.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_tune",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:33"
     ]
   },
   {
-    "question": "Which word did the author use here? Husna records a short tune for the class ____.",
+    "question": "What does Islam teach about finding valuable lost property?",
     "options": [
-      "play",
-      "city",
-      "window"
+      "Hasan and Husayn were gathered under the cloak",
+      "The smaller group should greet the larger one",
+      "The report describes announcing it for a year"
     ],
-    "answer": "play",
-    "explanation": "Husna records a short tune for the class play.",
+    "answer": "The report describes announcing it for a year",
+    "explanation": "The report describes announcing it for a year. A finder makes a serious effort to locate the owner.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_tune",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2427"
     ]
   }
 ]

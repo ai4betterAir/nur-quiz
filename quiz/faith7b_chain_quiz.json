@@ -94,68 +94,74 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “Then his teacher gives him two colours.”",
+    "question": "Which statement best explains providing for dependants?",
     "options": [
-      "Someone who has come to see a person or place",
-      "Someone who helps others learn",
-      "Someone living nearby"
+      "Repentance, faith and righteous action belong together",
+      "Supporting one's family with hope of reward counts as charity",
+      "A person should spend according to available means"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. Then his teacher gives him two colours.",
+    "answer": "Supporting one's family with hope of reward counts as charity",
+    "explanation": "Supporting one's family with hope of reward counts as charity. A parent buys groceries seeking Allah’s reward.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_chain",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:55"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Words and Their Journey”? “Ibrahim now has a way to ask both how the teaching reached him and what it means.”",
+    "question": "Which principle is illustrated here? A worshipper keeps devotion directed to Allah alone.",
     "options": [
-      "Here it connects actions with intentions.",
-      "He uses green to follow the people who transmitted the report.",
-      "In blue he marks the matn, the text being reported."
+      "Sulayman tested the truth of the news",
+      "Worship Allah sincerely",
+      "Allah taught by the pen"
     ],
-    "answer": "Here it connects actions with intentions.",
-    "explanation": "Here it connects actions with intentions. Ibrahim now has a way to ask both how the teaching reached him and what it means.",
+    "answer": "Worship Allah sincerely",
+    "explanation": "Worship Allah sincerely. A worshipper keeps devotion directed to Allah alone.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_chain",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "98:5"
     ]
   },
   {
-    "question": "Which line is quoted from “The Words and Their Journey”?",
+    "question": "Allah considers hearts and actions. Which situation shows what this means?",
     "options": [
-      "Its textbook names Duʿā Kumayl and a collection called Ṣaḥīfa-e-Kāmila.",
-      "A name such as ʿUmar’s helps him trace who heard and passed on the words.",
-      "Ibn ʿUmar’s account lets us follow both the words he heard and the ones he added himself."
+      "An impressive appearance reveals little about motives",
+      "Sadness can coexist with words pleasing to Allah",
+      "An unfamiliar legal issue is taken to a qualified teacher"
     ],
-    "answer": "A name such as ʿUmar’s helps him trace who heard and passed on the words.",
-    "explanation": "In “The Words and Their Journey” we read, “A name such as ʿUmar’s helps him trace who heard and passed on the words.”",
+    "answer": "An impressive appearance reveals little about motives",
+    "explanation": "Allah considers hearts and actions. An impressive appearance reveals little about motives.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_chain",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2564c"
     ]
   },
   {
-    "question": "Which word did the author use here? He nearly skips them to get to the ____.",
+    "question": "A person's aim shapes the value of a journey. Which topic does this teaching address?",
     "options": [
-      "wrongdoing",
-      "opening",
-      "teaching"
+      "The example of migration",
+      "The two productive gardens",
+      "The joy of repentance"
     ],
-    "answer": "teaching",
-    "explanation": "He nearly skips them to get to the teaching.",
+    "answer": "The example of migration",
+    "explanation": "A person's aim shapes the value of a journey. Moving for worldly gain differs from migrating for Allah.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -163,24 +169,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1"
     ]
   },
   {
-    "question": "Which word completes this line as written? At the ____ of a report about intentions, Ibrahim finds a line of names.",
+    "question": "The surah warns against showing off. Public displays can coexist with refusing small kindnesses. Which subject do these details help explain?",
     "options": [
-      "hadith",
-      "start",
-      "arrow"
+      "Rebuilding life after sin",
+      "Blessings in a sale",
+      "Worship for display"
     ],
-    "answer": "start",
-    "explanation": "At the start of a report about intentions, Ibrahim finds a line of names.",
+    "answer": "Worship for display",
+    "explanation": "The surah warns against showing off. Public displays can coexist with refusing small kindnesses.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_chain",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "107:4-7"
     ]
   }
 ]

@@ -99,22 +99,24 @@
     ]
   },
   {
-    "question": "What does “already” mean in this sentence? “The words were already revealed.”",
+    "question": "Which statement accurately describes Abu Bakr’s reminder after the Prophet’s death?",
     "options": [
-      "Before a particular time",
-      "Before the time being discussed",
-      "Not far away"
+      "He told his people to seek forgiveness",
+      "He recited the verse about earlier messengers passing away",
+      "He asked Allah for good offspring"
     ],
-    "answer": "Before the time being discussed",
-    "explanation": "Here “already” means “before the time being discussed”. The words were already revealed.",
+    "answer": "He recited the verse about earlier messengers passing away",
+    "explanation": "He recited the verse about earlier messengers passing away. The companions began repeating the verse.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_familiar",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4454"
     ]
   },
   {
@@ -175,22 +177,24 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Their relevance was suddenly clear to the ____.",
+    "question": "Earlier messengers had passed away too. Worship of Allah continues after the Prophet’s death. Which subject do these details help explain?",
     "options": [
-      "listeners",
-      "messengers",
-      "traders"
+      "The magicians’ challenge",
+      "The response to security",
+      "The death of a messenger"
     ],
-    "answer": "listeners",
-    "explanation": "Their relevance was suddenly clear to the listeners.",
+    "answer": "The death of a messenger",
+    "explanation": "Earlier messengers had passed away too. Worship of Allah continues after the Prophet’s death.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_familiar",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "3:144"
     ]
   }
 ]

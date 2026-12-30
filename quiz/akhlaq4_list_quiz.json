@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “Bilal takes his cousin aside and offers to go with him to the teacher.”",
+    "question": "A witness tells the truth about a cousin. What lesson does this illustrate?",
     "options": [
-      "A person studying with a teacher",
-      "Someone who has come to see a person or place",
-      "Someone who helps others learn"
+      "Avoid staying until a host faces hardship",
+      "Kinship must not distort a witness's account",
+      "Allah placed affection and mercy between spouses"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. Bilal takes his cousin aside and offers to go with him to the teacher.",
+    "answer": "Kinship must not distort a witness's account",
+    "explanation": "Kinship must not distort a witness's account. A witness tells the truth about a cousin.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,6 +109,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "4:135"
     ]
   },
   {
@@ -130,57 +133,63 @@
     ]
   },
   {
-    "question": "Who saw the original list?",
+    "question": "What is important to understand about accusing an innocent person?",
     "options": [
-      "Adam",
-      "Bilal",
-      "Rami"
+      "Barirah was free to decline a personal intercession",
+      "Driving away an orphan is linked to denying the Judgement",
+      "Blaming another for your sin adds a serious wrong"
     ],
-    "answer": "Bilal",
-    "explanation": "Bilal saw the original list.",
+    "answer": "Blaming another for your sin adds a serious wrong",
+    "explanation": "Blaming another for your sin adds a serious wrong. A student refuses to let someone else take the blame.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_list",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "4:112"
     ]
   },
   {
-    "question": "Which line is quoted from “Both Sides of the List”?",
+    "question": "Reconciliation should be equitable. Which situation shows what this means?",
     "options": [
-      "The teacher asks the volunteer to put the list away.",
-      "The class reads Qur’an 4:58 about trust and justice.",
-      "Two pupils are waiting for the last place on a trip."
+      "A referee gives a rival a deserved point",
+      "A mediator avoids favouring the stronger side",
+      "A daughter asks Allah to forgive her late father"
     ],
-    "answer": "Two pupils are waiting for the last place on a trip.",
-    "explanation": "In “Both Sides of the List” we read, “Two pupils are waiting for the last place on a trip.”",
+    "answer": "A mediator avoids favouring the stronger side",
+    "explanation": "Reconciliation should be equitable. A mediator avoids favouring the stronger side.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_list",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "49:9"
     ]
   },
   {
-    "question": "Which word did the author use here? The ____ asks how to help someone who is treating another person unfairly.",
+    "question": "Which example would you use to explain a harmful recommendation?",
     "options": [
-      "drawing",
-      "menu",
-      "textbook"
+      "A person refuses to endorse false qualifications",
+      "A grown child remembers care received in infancy",
+      "A pupil stops a joke about another child's accent"
     ],
-    "answer": "textbook",
-    "explanation": "The textbook asks how to help someone who is treating another person unfairly.",
+    "answer": "A person refuses to endorse false qualifications",
+    "explanation": "Backing a wrongful cause carries responsibility. A person refuses to endorse false qualifications.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_list",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "4:85"
     ]
   }
 ]

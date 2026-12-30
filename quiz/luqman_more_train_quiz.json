@@ -1,38 +1,42 @@
 [
   {
-    "question": "Where did Grandad ask Nura’s pretend train to take him first?",
+    "question": "A father is asked about gifts to his other children. What does this show about fairness between children?",
     "options": [
-      "The seaside",
-      "The garden",
-      "The library",
-      "The kitchen"
+      "Avoid unjust favouritism in gifts",
+      "Avoid both extravagance and stinginess",
+      "Avoid unfounded assumptions about people"
     ],
-    "answer": "The kitchen",
-    "explanation": "He needed to get to the kitchen to dry the cups.",
+    "answer": "Avoid unjust favouritism in gifts",
+    "explanation": "Avoid unjust favouritism in gifts. A father is asked about gifts to his other children.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_train",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "muslim:1623a"
     ]
   },
   {
-    "question": "Which action best shows the family image in entry 161 as Nura’s story uses it?",
+    "question": "Which example would you use to explain maintaining family ties?",
     "options": [
-      "Grandad puts the chairs away",
-      "Grandad folds the tea towel",
-      "Grandad checks the time on a clock",
-      "Grandad sways as the pretend train turns"
+      "A relative reaches out even when others stop visiting",
+      "A helper never brings up a past favour in a quarrel",
+      "A teenager refuses to entertain friends with past sins"
     ],
-    "answer": "Grandad sways as the pretend train turns",
-    "explanation": "He joins the game on Nura’s terms and imagines the bend in the track.",
+    "answer": "A relative reaches out even when others stop visiting",
+    "explanation": "True connection goes beyond exchanging favours. A relative reaches out even when others stop visiting.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_train",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:5991"
     ]
   },
   {
@@ -129,60 +133,65 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “One Ticket to the Kitchen”? “Nura has set out four chairs in a row and turned the sitting room into a railway station.”",
+    "question": "The Prophet ﷺ helped at home. He went out for prayer when its time came. Which topic best fits both details?",
     "options": [
-      "Grandad sat down and swayed as the train went around an imaginary bend.",
-      "Her first passenger has a tea towel over his shoulder.",
-      "He even made the sound of the doors sliding open."
+      "Service within the family",
+      "Accountability for speech",
+      "Acknowledging a blessing"
     ],
-    "answer": "Her first passenger has a tea towel over his shoulder.",
-    "explanation": "Nura has set out four chairs in a row and turned the sitting room into a railway station. Her first passenger has a tea towel over his shoulder.",
+    "answer": "Service within the family",
+    "explanation": "Service within the family — The Prophet ﷺ helped at home. He went out for prayer when its time came.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_train",
     "sourceIds": [
       "book",
-      "race",
       "service"
+    ],
+    "references": [
+      "bukhari:676"
     ]
   },
   {
-    "question": "Who carried the clean spoons to the table?",
+    "question": "What is important to understand about the blessing of kinship?",
     "options": [
-      "Sami",
-      "Nabil",
-      "Nura"
+      "Avoid making another person the target of jokes",
+      "Maintaining ties is linked to expanded provision",
+      "Blaming another for your sin adds a serious wrong"
     ],
-    "answer": "Nura",
-    "explanation": "Nura carried the clean spoons to the table.",
+    "answer": "Maintaining ties is linked to expanded provision",
+    "explanation": "Maintaining ties is linked to expanded provision. A believer makes time for relatives.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_train",
     "sourceIds": [
-      "book",
-      "race",
-      "service"
+      "book"
+    ],
+    "references": [
+      "bukhari:5986"
     ]
   },
   {
-    "question": "Which line is quoted from “One Ticket to the Kitchen”?",
+    "question": "The Prophet ﷺ shared recreation with Aishah. Which situation shows what this means?",
     "options": [
-      "The collection pictures a grown person being like a child among family.",
-      "Now the tree can show family ties and a title of honour at the same time.",
-      "The Prophet ﷺ returned their greeting and invited them to sit down."
+      "A business supplies the quality it promised",
+      "Charity need not wait for a public collection",
+      "Their footraces illustrate friendly companionship"
     ],
-    "answer": "The collection pictures a grown person being like a child among family.",
-    "explanation": "In “One Ticket to the Kitchen” we read, “The collection pictures a grown person being like a child among family.”",
+    "answer": "Their footraces illustrate friendly companionship",
+    "explanation": "The Prophet ﷺ shared recreation with Aishah. Their footraces illustrate friendly companionship.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "luqman_more_train",
     "sourceIds": [
       "book",
-      "race",
-      "service"
+      "race"
+    ],
+    "references": [
+      "abudawud:2578"
     ]
   }
 ]

@@ -124,23 +124,24 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Footsteps at the Door”?",
+    "question": "A latecomer joins the congregation and completes what was missed. Which teaching is most closely connected to this example?",
     "options": [
-      "Idris realises why the two visits began differently.",
-      "On the walk home, Idris asks whether Allah heard him.",
-      "The Prophet put the child down and began the prayer."
+      "Complete Hajj and Umrah for Allah",
+      "Approach calmly without running",
+      "Seek Allah’s protection from evil"
     ],
-    "answer": "Idris realises why the two visits began differently.",
-    "explanation": "In “Footsteps at the Door” we read, “Idris realises why the two visits began differently.”",
+    "answer": "Approach calmly without running",
+    "explanation": "Approach calmly without running. A latecomer joins the congregation and completes what was missed.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_steps",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:636"
     ]
   },
   {
@@ -164,23 +165,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? His ____ keeps walking at a steady pace.",
+    "question": "Which situation best illustrates this point? Pray two units before sitting.",
     "options": [
-      "father",
-      "cousin",
-      "uncle"
+      "A traveller protects a resting place used by others",
+      "A shopper considers permissibility as well as taste",
+      "A visitor learns the greeting prayer of the mosque"
     ],
-    "answer": "uncle",
-    "explanation": "His uncle keeps walking at a steady pace.",
+    "answer": "A visitor learns the greeting prayer of the mosque",
+    "explanation": "Pray two units before sitting. A visitor learns the greeting prayer of the mosque.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_steps",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:444"
     ]
   },
   {

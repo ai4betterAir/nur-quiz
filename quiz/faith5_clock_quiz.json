@@ -95,22 +95,23 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “Her teacher points at the clock.”",
+    "question": "Which statement best explains the Prophet’s demonstration of tayammum?",
     "options": [
-      "Someone living nearby",
-      "A person studying with a teacher",
-      "Someone who helps others learn"
+      "Hearts find rest in remembering Allah",
+      "Ammar was shown how to use the hands",
+      "Five daily prayers were prescribed"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. Her teacher points at the clock.",
+    "answer": "Ammar was shown how to use the hands",
+    "explanation": "Ammar was shown how to use the hands. The demonstration corrected his earlier method.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_clock",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:338"
     ]
   },
   {
@@ -152,41 +153,45 @@
     ]
   },
   {
-    "question": "Which line is quoted from “The Clock in the Quiet Room”?",
+    "question": "Tayammum uses clean earth in the stated circumstances. Which topic does this teaching address?",
     "options": [
-      "At Fajr, Faris hears the words about prayer being better than sleep.",
-      "The passage describes the wind moving gently at Sulaymān’s direction.",
-      "The class explores a nearby display and returns when the time begins."
+      "Passing in front of someone praying",
+      "Purification without available water",
+      "People praised for seeking purity"
     ],
-    "answer": "The class explores a nearby display and returns when the time begins.",
-    "explanation": "In “The Clock in the Quiet Room” we read, “The class explores a nearby display and returns when the time begins.”",
+    "answer": "Purification without available water",
+    "explanation": "Tayammum uses clean earth in the stated circumstances. The face and hands are wiped.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_clock",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "5:6"
     ]
   },
   {
-    "question": "Which word completes this line as written? She is ready to put a tick beside every item on her ____.",
+    "question": "Which detail is most closely connected with the head in wudu?",
     "options": [
-      "list",
-      "notebook",
-      "map"
+      "Dawud is mentioned among recipients of revelation",
+      "A learner recognises why a mosque deserves care",
+      "Wiping and washing are distinguished in the verse"
     ],
-    "answer": "list",
-    "explanation": "She is ready to put a tick beside every item on her list.",
+    "answer": "Wiping and washing are distinguished in the verse",
+    "explanation": "The head is wiped. Wiping and washing are distinguished in the verse.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_clock",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "5:6"
     ]
   }
 ]

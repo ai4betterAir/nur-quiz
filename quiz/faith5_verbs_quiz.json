@@ -1,38 +1,43 @@
 [
   {
-    "question": "Where did Hana write her three words?",
+    "question": "What does Islam teach about the danger of shirk?",
     "options": [
-      "On a plate",
-      "On a bookmark",
-      "On a shoe",
-      "On a door"
+      "Giving Allah partners is a grave injustice",
+      "Belief includes angels and revealed books",
+      "Rain illustrates Allah’s power to give life"
     ],
-    "answer": "On a bookmark",
-    "explanation": "The bookmark helped her remember meanings.",
+    "answer": "Giving Allah partners is a grave injustice",
+    "explanation": "Giving Allah partners is a grave injustice. Luqman warned his son against it.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_verbs",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "31:13"
     ]
   },
   {
-    "question": "Which word on Hana’s list means gratitude?",
+    "question": "We worship Allah alone and seek His help. Which detail helps illustrate the pledge in Al-Fatihah?",
     "options": [
-      "Help",
-      "Forgiveness",
-      "Thanks",
-      "Witr"
+      "The possibility of salty water calls attention to gratitude",
+      "The message confirmed earlier revelation",
+      "The opening surah joins devotion with dependence"
     ],
-    "answer": "Thanks",
-    "explanation": "Thanks expresses appreciation for what we receive.",
+    "answer": "The opening surah joins devotion with dependence",
+    "explanation": "We worship Allah alone and seek His help. The opening surah joins devotion with dependence.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_verbs",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "1:5"
     ]
   },
   {
@@ -92,21 +97,23 @@
     ]
   },
   {
-    "question": "What does “reminder” mean in this sentence? “She keeps the bookmark as a reminder of meanings while she learns the words with her teacher.”",
+    "question": "They were created to worship Allah. Devotion gives life its central purpose. Which topic best fits both details?",
     "options": [
-      "Something that helps us remember",
-      "A choice made after thinking",
-      "A conversation about a subject"
+      "The purpose of creating humans and jinn",
+      "The first fruits of the season",
+      "The upheaval of the Last Day"
     ],
-    "answer": "Something that helps us remember",
-    "explanation": "Here “reminder” means “something that helps us remember”. She keeps the bookmark as a reminder of meanings while she learns the words with her teacher.",
+    "answer": "The purpose of creating humans and jinn",
+    "explanation": "The purpose of creating humans and jinn — They were created to worship Allah. Devotion gives life its central purpose.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_verbs",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "51:56"
     ]
   },
   {

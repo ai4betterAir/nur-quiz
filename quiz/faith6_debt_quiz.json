@@ -95,22 +95,23 @@
     ]
   },
   {
-    "question": "What does “owner” mean in this sentence? “A stall owner lent Hana thirty dollars for art materials.”",
+    "question": "Which statement best explains withholding repayment despite ability?",
     "options": [
-      "Someone being welcomed by a host",
-      "The person something belongs to",
-      "Someone making a journey"
+      "Do not follow claims without knowledge",
+      "Loss of wealth and lives can be a trial",
+      "Delay by a wealthy debtor is injustice"
     ],
-    "answer": "The person something belongs to",
-    "explanation": "Here “owner” means “the person something belongs to”. A stall owner lent Hana thirty dollars for art materials.",
+    "answer": "Delay by a wealthy debtor is injustice",
+    "explanation": "Delay by a wealthy debtor is injustice. A person with the means to pay should not stall.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_debt",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "bukhari:2400"
     ]
   },
   {
@@ -133,22 +134,24 @@
     ]
   },
   {
-    "question": "Which line is quoted from “The Payment Nobody Expected”?",
+    "question": "Which example fits this lesson? Record a debt payable at a future date.",
     "options": [
-      "Imagine sharing out money from a full purse.",
-      "Hana speaks privately to her teacher.",
-      "The office passed along her message."
+      "The scale of his fortune tested his humility",
+      "A worshipper keeps devotion directed to Allah alone",
+      "An agreed deadline helps prevent later disputes"
     ],
-    "answer": "The office passed along her message.",
-    "explanation": "In “The Payment Nobody Expected” we read, “The office passed along her message.”",
+    "answer": "An agreed deadline helps prevent later disputes",
+    "explanation": "Record a debt payable at a future date. An agreed deadline helps prevent later disputes.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_debt",
     "sourceIds": [
       "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "2:282"
     ]
   },
   {
@@ -171,22 +174,24 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Hana had borrowed the ____ intending to return it.",
+    "question": "The report distinguishes repayment from intending loss. Which other detail belongs with this account of borrowing money?",
     "options": [
-      "property",
-      "food",
-      "money"
+      "Do not claim more than you know",
+      "Intend sincerely to repay the owner",
+      "Cultivators received a share of the produce"
     ],
-    "answer": "money",
-    "explanation": "Hana had borrowed the money intending to return it.",
+    "answer": "Intend sincerely to repay the owner",
+    "explanation": "Intend sincerely to repay the owner. The report distinguishes repayment from intending loss.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_debt",
     "sourceIds": [
-      "ref-1",
       "ref-2",
       "book"
+    ],
+    "references": [
+      "bukhari:2387"
     ]
   }
 ]

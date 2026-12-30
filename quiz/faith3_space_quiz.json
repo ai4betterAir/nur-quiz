@@ -1,20 +1,23 @@
 [
   {
-    "question": "What does the little house help Hamza’s sister remember?",
+    "question": "Which example fits this lesson? The elbows are included in the washing.",
     "options": [
-      "A reminder to repair the tap",
-      "A journey to a market",
-      "A visit to a neighbour",
-      "A request for a spacious home"
+      "The journey began with a request for guidance",
+      "The sitting position should not be rushed",
+      "The verse also commands washing the face"
     ],
-    "answer": "A request for a spacious home",
-    "explanation": "The house is a memory aid for asking for space and comfort at home.",
+    "answer": "The verse also commands washing the face",
+    "explanation": "The elbows are included in the washing. The verse also commands washing the face.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_space",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "5:6"
     ]
   },
   {
@@ -93,41 +96,43 @@
     ]
   },
   {
-    "question": "What does “forgiveness” mean in this sentence? “The rubber reminds her to ask Allah for forgiveness.”",
+    "question": "Which example would you use to explain Uthman’s demonstration of wudu?",
     "options": [
-      "Compassion or kindness",
-      "Power or ability",
-      "Letting go of blame for a wrong"
+      "A greeting did not receive a spoken reply during salah",
+      "He showed how he had seen the Prophet ﷺ perform ablution",
+      "A family makes remembrance part of coming home to dinner"
     ],
-    "answer": "Letting go of blame for a wrong",
-    "explanation": "Here “forgiveness” means “letting go of blame for a wrong”. The rubber reminds her to ask Allah for forgiveness.",
+    "answer": "He showed how he had seen the Prophet ﷺ perform ablution",
+    "explanation": "He washed the face three times. He showed how he had seen the Prophet ﷺ perform ablution.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_space",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:159"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Three Sketches by the Tap”? “He wonders whether the drawings belong to another lesson.”",
+    "question": "What should a Muslim remember about the bath for major ritual impurity?",
     "options": [
-      "His sister explains the supplication in their Grade 3 book.",
-      "He compares it with Qur’an 2:201, which asks for good in this life and the next.",
-      "A rubber, a roomy house and a loaf of bread sit beside the picture of a tap."
+      "The surah mentions Ibrahim and Musa",
+      "The Prophet ﷺ began by washing his hands",
+      "The Prophet ﷺ sought forgiveness more than seventy times a day"
     ],
-    "answer": "A rubber, a roomy house and a loaf of bread sit beside the picture of a tap.",
-    "explanation": "A rubber, a roomy house and a loaf of bread sit beside the picture of a tap. He wonders whether the drawings belong to another lesson.",
+    "answer": "The Prophet ﷺ began by washing his hands",
+    "explanation": "The Prophet ﷺ began by washing his hands. He also performed ablution during the bath.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_space",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:248"
     ]
   },
   {
