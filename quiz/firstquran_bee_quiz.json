@@ -141,60 +141,66 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Home in a Tree”? “There is a quiet hum beside the blossom.”",
+    "question": "What difference can be seen in the drink produced by bees?",
     "options": [
-      "A bee moves from flower to flower.",
-      "A hollow in a tree is another.",
-      "A hive in a garden is one example."
+      "Its colour never changes",
+      "Its source is always a single flower",
+      "Its colours vary"
     ],
-    "answer": "A bee moves from flower to flower.",
-    "explanation": "There is a quiet hum beside the blossom. A bee moves from flower to flower.",
+    "answer": "Its colours vary",
+    "explanation": "The verse invites reflection on a product that is not uniform in colour.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_bee",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "16:69"
     ]
   },
   {
-    "question": "Which line is quoted from “A Home in a Tree”?",
+    "question": "Where besides trees and human structures are bees guided to make homes?",
     "options": [
-      "In Sūrah An-Naḥl, Allah describes guiding bees to make homes in mountains, in trees and in structures people make.",
-      "The Qur’an tells how Allah guided bees to make homes in mountains, in trees and in structures people build.",
-      "When Abū Ṭalḥah heard the verse about giving from what we love, he offered that very garden in charity."
+      "In mountains",
+      "In the depths of the sea",
+      "Under the riverbed"
     ],
-    "answer": "The Qur’an tells how Allah guided bees to make homes in mountains, in trees and in structures people build.",
-    "explanation": "In “A Home in a Tree” we read, “The Qur’an tells how Allah guided bees to make homes in mountains, in trees and in structures people build.”",
+    "answer": "In mountains",
+    "explanation": "The Qur’an describes several habitats for bees.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_bee",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "16:68"
     ]
   },
   {
-    "question": "Which word completes this line as written? It tells of a drink of different ____.",
+    "question": "For whom is the work of bees especially a sign?",
     "options": [
-      "colours",
-      "names",
-      "arrivals"
+      "People who own large gardens",
+      "People who keep bees exclusively",
+      "People who reflect"
     ],
-    "answer": "colours",
-    "explanation": "It tells of a drink of different colours.",
+    "answer": "People who reflect",
+    "explanation": "The account ends by inviting thoughtful consideration of what bees produce.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_bee",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "16:69"
     ]
   }
 ]

@@ -99,22 +99,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Two Signals in the Hall”? “Dad explains that the adhān announces the time for prayer.”",
+    "question": "Which point about hearing the invitation to prayer is made in Sahih Muslim 385?",
     "options": [
-      "Faris hears qad qāmatiṣ-ṣalāh, announcing the start of prayer.",
-      "In the dawn call Faris heard aṣ-ṣalātu khayrun min an-nawm.",
-      "He and Dad head to the mosque."
+      "Stand fully upright before prostrating",
+      "Mosques have a special place of honour",
+      "Acknowledge that strength comes from Allah"
     ],
-    "answer": "In the dawn call Faris heard aṣ-ṣalātu khayrun min an-nawm.",
-    "explanation": "Dad explains that the adhān announces the time for prayer. In the dawn call Faris heard aṣ-ṣalātu khayrun min an-nawm.",
+    "answer": "Acknowledge that strength comes from Allah",
+    "explanation": "Acknowledge that strength comes from Allah. The response includes la hawla wa la quwwata illa billah.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_signal",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:385"
     ]
   },
   {
@@ -139,60 +140,63 @@
     ]
   },
   {
-    "question": "Which word did the author use here? He and Dad head to the ____.",
+    "question": "Why can a person giving the adhan even in the wilderness hope for witnesses in the Hereafter?",
     "options": [
-      "mosque",
-      "station",
-      "room"
+      "A congregation must always be within sight",
+      "Creatures that hear the call can testify",
+      "The speaker must write down each call"
     ],
-    "answer": "mosque",
-    "explanation": "He and Dad head to the mosque.",
+    "answer": "Creatures that hear the call can testify",
+    "explanation": "The Prophet ﷺ included humans, jinn and other creatures who hear the caller.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_signal",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:609"
     ]
   },
   {
-    "question": "Which word completes this line as written? He draws two speech bubbles over a single row of ____.",
+    "question": "What solution did Umar suggest when the community discussed how to announce prayer?",
     "options": [
-      "friends",
-      "worshippers",
-      "travellers"
+      "Sound a horn at the gates",
+      "Use a bell at the mosque",
+      "Appoint someone to call people"
     ],
-    "answer": "worshippers",
-    "explanation": "He draws two speech bubbles over a single row of worshippers.",
+    "answer": "Appoint someone to call people",
+    "explanation": "The Prophet ﷺ told Bilal to rise and give the call.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_signal",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:604"
     ]
   },
   {
-    "question": "Which word completes this line as written? At Fajr, Faris hears the ____ about prayer being better than sleep.",
+    "question": "During Ramadan, why could people still eat after Bilal’s early call in this report?",
     "options": [
-      "directions",
-      "words",
-      "points"
+      "The sun had already risen",
+      "He made that call while it was still night",
+      "The fast did not start until noon"
     ],
-    "answer": "words",
-    "explanation": "At Fajr, Faris hears the words about prayer being better than sleep.",
+    "answer": "He made that call while it was still night",
+    "explanation": "They were told to wait for the dawn call of Ibn Umm Maktum before ending suhur.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_signal",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:617"
     ]
   }
 ]

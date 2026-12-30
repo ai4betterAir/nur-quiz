@@ -178,14 +178,14 @@
     ]
   },
   {
-    "question": "Which word did the author use here? In the report, the Prophet ﷺ asks those present to convey the message to those ____.",
+    "question": "What duty did the Prophet ﷺ give those listening to his address at the pilgrimage?",
     "options": [
-      "absent",
-      "familiar",
-      "small"
+      "Pass the message to those who were absent",
+      "Repeat it only to family members",
+      "Keep the teaching within the gathering"
     ],
-    "answer": "absent",
-    "explanation": "In the report, the Prophet ﷺ asks those present to convey the message to those absent.",
+    "answer": "Pass the message to those who were absent",
+    "explanation": "A later listener might understand the message better than someone present.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -193,6 +193,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4406"
     ]
   }
 ]

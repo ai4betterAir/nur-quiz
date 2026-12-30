@@ -159,72 +159,65 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “When the Experts Bowed”? “Allah reassured him and told him to throw what was in his right hand.”",
+    "question": "What became of the magicians’ devices when Musa obeyed Allah?",
     "options": [
-      "He let them begin.",
-      "The magicians fell in prostration.",
-      "Mūsā felt afraid inside."
+      "His staff swallowed what they had produced",
+      "Their staffs were broken by the crowd",
+      "Their ropes were taken to the palace"
     ],
-    "answer": "Mūsā felt afraid inside.",
-    "explanation": "Mūsā felt afraid inside. Allah reassured him and told him to throw what was in his right hand.",
+    "answer": "His staff swallowed what they had produced",
+    "explanation": "The spell could not overcome the sign from Allah.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ropes",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "20:69"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “When the Experts Bowed”?",
+    "question": "Who made the first display in the contest after Musa was offered the choice?",
     "options": [
-      "As he drew near, Mūsā heard his name.",
-      "The magicians offered Mūsā a choice.",
-      "Idris looks at the last page in his hand."
+      "Pharaoh’s guards",
+      "Musa",
+      "The magicians"
     ],
-    "answer": "The magicians offered Mūsā a choice.",
-    "explanation": "In “When the Experts Bowed” we read, “The magicians offered Mūsā a choice.”",
+    "answer": "The magicians",
+    "explanation": "Musa invited them to cast their ropes and staffs first.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ropes",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "20:65-66"
     ]
   },
   {
-    "question": "What word is missing from this line? The magicians fell in ____.",
+    "question": "Whose Lord did the magicians declare faith in as they prostrated?",
     "options": [
-      "garment",
-      "prostration",
-      "sign"
+      "The Lord of Harun and Musa",
+      "The leaders of the magicians",
+      "The ruler of Egypt"
     ],
-    "answer": "prostration",
-    "explanation": "The magicians fell in prostration.",
+    "answer": "The Lord of Harun and Musa",
+    "explanation": "They recognised the difference between magic and a divine sign.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ropes",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
       "text-6",
       "book"
+    ],
+    "references": [
+      "20:70"
     ]
   }
 ]

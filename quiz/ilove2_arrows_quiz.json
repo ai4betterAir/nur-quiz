@@ -119,22 +119,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Arrows Across the World”? “In one picture the arrow points towards a window.”",
+    "question": "What should a traveller use to determine the direction of prayer when changing towns?",
     "options": [
-      "Muslims around the world turn towards it in prayer.",
-      "Inside its Sacred Mosque, al-Masjid al-Ḥarām, is the Kaʿbah.",
-      "Rida’s cousins send photos of the prayer arrows in their local mosques."
+      "The direction of the nearest river",
+      "The direction of the Sacred Mosque from the new location",
+      "The direction of the traveller’s home"
     ],
-    "answer": "Rida’s cousins send photos of the prayer arrows in their local mosques.",
-    "explanation": "Rida’s cousins send photos of the prayer arrows in their local mosques. In one picture the arrow points towards a window.",
+    "answer": "The direction of the Sacred Mosque from the new location",
+    "explanation": "The command to face it applies wherever believers are.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_arrows",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "2:150"
     ]
   },
   {

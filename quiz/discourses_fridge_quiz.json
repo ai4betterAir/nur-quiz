@@ -175,22 +175,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? He describes fasting as ____ in carrying that awareness into decisions people make in private.",
+    "question": "Which point about the timing of iftar is made in Sahih al-Bukhari 1957?",
     "options": [
-      "training",
-      "teaching",
-      "walking"
+      "Ask Allah for righteousness and ease on the trip",
+      "Hasten to break the fast once the time arrives",
+      "Mention Allah on entering and at mealtime"
     ],
-    "answer": "training",
-    "explanation": "He describes fasting as training in carrying that awareness into decisions people make in private.",
+    "answer": "Hasten to break the fast once the time arrives",
+    "explanation": "Hasten to break the fast once the time arrives. Delaying a meal after sunset is unnecessary.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_fridge",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1957"
     ]
   }
 ]

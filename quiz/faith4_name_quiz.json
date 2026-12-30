@@ -91,32 +91,34 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Name on the Family Page”? “The next day he opens the Grade 4 account of the Prophet’s birth.”",
+    "question": "What does Sahih al-Bukhari 4406 teach about the concluding question to the gathering?",
     "options": [
-      "The book relates that the baby’s grandfather, ʿAbd al-Muṭṭalib, chose the name Muḥammad.",
-      "People in that story have a question about a name too.",
-      "Yasin adds a bookmark at Qur’an 48:29, which identifies Muḥammad ﷺ as Allah’s Messenger."
+      "The Prophet ﷺ asked whether he had conveyed the message",
+      "The Prophet ﷺ removed idols around the House",
+      "The Prophet ﷺ spent time worshipping at Hira"
     ],
-    "answer": "People in that story have a question about a name too.",
-    "explanation": "The next day he opens the Grade 4 account of the Prophet’s birth. People in that story have a question about a name too.",
+    "answer": "The Prophet ﷺ asked whether he had conveyed the message",
+    "explanation": "The Prophet ﷺ asked whether he had conveyed the message. The question reminded listeners of their responsibility.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_name",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4406"
     ]
   },
   {
-    "question": "Which line is quoted from “The Name on the Family Page”?",
+    "question": "How does the Qur’an describe the companions’ treatment of one another?",
     "options": [
-      "The reported reply draws attention to how close the Prophet’s home was to the mosque.",
-      "The verse placed beside it, 2:259, asks how a ruined town could be brought back to life.",
-      "Yasin adds a bookmark at Qur’an 48:29, which identifies Muḥammad ﷺ as Allah’s Messenger."
+      "They showed mercy among themselves",
+      "They avoided helping one another",
+      "They competed for the highest titles"
     ],
-    "answer": "Yasin adds a bookmark at Qur’an 48:29, which identifies Muḥammad ﷺ as Allah’s Messenger.",
-    "explanation": "In “The Name on the Family Page” we read, “Yasin adds a bookmark at Qur’an 48:29, which identifies Muḥammad ﷺ as Allah’s Messenger.”",
+    "answer": "They showed mercy among themselves",
+    "explanation": "The verse also describes their worship and desire for Allah’s favour.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -124,17 +126,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "48:29"
     ]
   },
   {
-    "question": "Which word did the author use here? Beside the verse he puts “What does this ____ tell us about his mission?”",
+    "question": "What do the companions seek when they bow and prostrate?",
     "options": [
-      "description",
-      "passage",
-      "warning"
+      "Respect from foreign rulers",
+      "Greater shares of spoils",
+      "Favour from Allah and His pleasure"
     ],
-    "answer": "passage",
-    "explanation": "Beside the verse he puts “What does this passage tell us about his mission?”",
+    "answer": "Favour from Allah and His pleasure",
+    "explanation": "The description connects outward devotion with an inward aim.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -142,6 +147,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "48:29"
     ]
   },
   {

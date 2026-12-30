@@ -169,78 +169,66 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Fresh Dates Within Reach”? “She was deeply distressed.”",
+    "question": "What commitment explained Maryam’s silence before her people?",
     "options": [
-      "A voice comforted her.",
-      "There was a stream below her.",
-      "He identified himself as Allah’s servant and prophet and spoke of kindness to his mother."
+      "An instruction from the town elders",
+      "A disagreement about the child’s name",
+      "A vow to the Most Compassionate"
     ],
-    "answer": "A voice comforted her.",
-    "explanation": "She was deeply distressed. A voice comforted her.",
+    "answer": "A vow to the Most Compassionate",
+    "explanation": "She was instructed to refrain from speaking to people that day.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_dates",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
-      "text-5",
-      "text-6",
-      "text-7",
-      "text-8",
       "book"
+    ],
+    "references": [
+      "19:26"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Fresh Dates Within Reach”?",
+    "question": "Which gifts did Isa announce when speaking as a baby?",
     "options": [
-      "Safiya draws a date palm for the display.",
-      "By Allah’s permission, ʿĪsā spoke.",
-      "Ayyūb told Allah how deeply he was suffering."
+      "A ship and a safe harbour",
+      "Scripture and prophethood",
+      "Wealth and political authority"
     ],
-    "answer": "By Allah’s permission, ʿĪsā spoke.",
-    "explanation": "In “Fresh Dates Within Reach” we read, “By Allah’s permission, ʿĪsā spoke.”",
+    "answer": "Scripture and prophethood",
+    "explanation": "He first identified himself as Allah’s servant.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_dates",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
       "text-6",
-      "text-7",
-      "text-8",
       "book"
+    ],
+    "references": [
+      "19:30"
     ]
   },
   {
-    "question": "What word is missing from this line? The pains of ____ brought Maryam to the trunk of a date palm.",
+    "question": "Which two qualities did Isa say Allah had spared him from?",
     "options": [
-      "moment",
-      "childbirth",
-      "paper"
+      "Arrogance and wretchedness",
+      "Travel and work",
+      "Hunger and thirst"
     ],
-    "answer": "childbirth",
-    "explanation": "The pains of childbirth brought Maryam to the trunk of a date palm.",
+    "answer": "Arrogance and wretchedness",
+    "explanation": "He joined this statement to the duty of kindness towards his mother.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_dates",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
-      "text-7",
       "text-8",
       "book"
+    ],
+    "references": [
+      "19:32"
     ]
   }
 ]

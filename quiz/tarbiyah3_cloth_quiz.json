@@ -114,14 +114,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Four Corners of a Cloth”? “They decide that one pupil from each team can help bring their model forward.”",
+    "question": "A borrowed key goes back to the person who lent it. Which point about returning a trust does this illustrate?",
     "options": [
-      "The class reads Qur’an 4:58 about judging fairly.",
-      "When Muḥammad ﷺ arrived they welcomed him as someone trustworthy.",
-      "Four teams have made a model for the school exhibition."
+      "Tell a fellow believer when you love them for Allah",
+      "Give entrusted things back to their rightful owners",
+      "Allah promises reward for pardoning and reconciling"
     ],
-    "answer": "The class reads Qur’an 4:58 about judging fairly.",
-    "explanation": "The class reads Qur’an 4:58 about judging fairly. They decide that one pupil from each team can help bring their model forward.",
+    "answer": "Give entrusted things back to their rightful owners",
+    "explanation": "Give entrusted things back to their rightful owners. A borrowed key goes back to the person who lent it.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -129,6 +129,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "4:58"
     ]
   },
   {
@@ -172,21 +175,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Their teacher tells them how the Grade 3 book describes a dispute during the ____ of the Kaʿbah.",
+    "question": "What does Sahih al-Bukhari 2427 teach about finding valuable lost property?",
     "options": [
-      "drawing",
-      "rebuilding",
-      "string"
+      "The Prophet ﷺ was reminded that Allah guided him",
+      "The Ansar preferred others despite their own need",
+      "The report describes announcing it for a year"
     ],
-    "answer": "rebuilding",
-    "explanation": "Their teacher tells them how the Grade 3 book describes a dispute during the rebuilding of the Kaʿbah.",
+    "answer": "The report describes announcing it for a year",
+    "explanation": "The report describes announcing it for a year. A finder makes a serious effort to locate the owner.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_cloth",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2427"
     ]
   }
 ]

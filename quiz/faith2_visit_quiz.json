@@ -139,14 +139,14 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Shortest Story in the Bag”?",
+    "question": "In whose power was the companion taught to seek refuge from pain and what he feared?",
     "options": [
-      "Answer the person who asks without scolding.",
-      "One asks Allah to heal someone who is unwell.",
-      "On the walk home Mum asked about the books."
+      "Allah’s power",
+      "The power of a particular place",
+      "The power of the words alone"
     ],
-    "answer": "One asks Allah to heal someone who is unwell.",
-    "explanation": "In “The Shortest Story in the Bag” we read, “One asks Allah to heal someone who is unwell.”",
+    "answer": "Allah’s power",
+    "explanation": "The supplication taught to him was to be repeated seven times.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -154,17 +154,20 @@
     "sourceIds": [
       "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2202"
     ]
   },
   {
-    "question": "Which word did the author use here? In another report a person in pain is taught to seek Allah’s ____ from the harm of what they feel and fear.",
+    "question": "How many times was Uthman ibn Abi al-As told to say Bismillah before seeking refuge from pain?",
     "options": [
-      "teacher",
-      "size",
-      "protection"
+      "Ten times",
+      "Five times",
+      "Three times"
     ],
-    "answer": "protection",
-    "explanation": "In another report a person in pain is taught to seek Allah’s protection from the harm of what they feel and fear.",
+    "answer": "Three times",
+    "explanation": "This shorter count precedes the longer prayer for protection.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -172,17 +175,20 @@
     "sourceIds": [
       "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2202"
     ]
   },
   {
-    "question": "Which word completes this line as written? Usman puts the other books away, speaks softly and asks Allah to grant Ali ____.",
+    "question": "Where did the Prophet ﷺ instruct Uthman ibn Abi al-As to put his hand when asking Allah for relief?",
     "options": [
-      "nothing",
-      "healing",
-      "blessing"
+      "On the painful area",
+      "On his shoulder regardless of the pain",
+      "On the ground"
     ],
-    "answer": "healing",
-    "explanation": "Usman puts the other books away, speaks softly and asks Allah to grant Ali healing.",
+    "answer": "On the painful area",
+    "explanation": "The supplication begins by mentioning Allah’s name.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -190,6 +196,9 @@
     "sourceIds": [
       "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2202"
     ]
   }
 ]

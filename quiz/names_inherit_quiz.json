@@ -137,23 +137,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Question After Friday Prayer”? “On Friday, Sami keeps thinking about the game his friends have planned for the afternoon.”",
+    "question": "Who ultimately inherits the earth and all who live on it?",
     "options": [
-      "He calls Allah the best of inheritors.",
-      "Then a line from the sermon makes him sit up.",
-      "The khutbah is the Friday sermon."
+      "Allah",
+      "The wealthiest family",
+      "The last earthly king"
     ],
-    "answer": "Then a line from the sermon makes him sit up.",
-    "explanation": "On Friday, Sami keeps thinking about the game his friends have planned for the afternoon. Then a line from the sermon makes him sit up.",
+    "answer": "Allah",
+    "explanation": "Every person will return to Him.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "names_inherit",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "passage-3",
       "book"
+    ],
+    "references": [
+      "19:40"
     ]
   },
   {
@@ -177,23 +178,24 @@
     ]
   },
   {
-    "question": "Which line is quoted from “A Question After Friday Prayer”?",
+    "question": "What did Zakariyya acknowledge while praying for a child?",
     "options": [
-      "Sami asks her to open the room and takes the parcel in.",
-      "At lunch Sami has something to add to the conversation.",
-      "The seller calls the child back and returns one coin."
+      "Only a large family ensures security",
+      "Wealth lasts across every generation",
+      "Allah is the best of inheritors"
     ],
-    "answer": "At lunch Sami has something to add to the conversation.",
-    "explanation": "In “A Question After Friday Prayer” we read, “At lunch Sami has something to add to the conversation.”",
+    "answer": "Allah is the best of inheritors",
+    "explanation": "His hope for a family was joined to trust in Allah.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "names_inherit",
     "sourceIds": [
-      "passage-1",
       "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "21:89"
     ]
   }
 ]

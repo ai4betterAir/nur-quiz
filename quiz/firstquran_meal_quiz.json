@@ -159,72 +159,63 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Meal Left Untouched”? “They told him there was no need to fear.”",
+    "question": "What good news did Ibrahim’s visitors bring after calming his fear?",
     "options": [
-      "The visitors were angels.",
-      "His wife was astonished at such news in her old age.",
-      "They brought happy news of a son who would grow up to have knowledge."
+      "The birth of a knowledgeable son",
+      "A journey to a fertile valley",
+      "The discovery of a new spring"
     ],
-    "answer": "The visitors were angels.",
-    "explanation": "The visitors were angels. They told him there was no need to fear.",
+    "answer": "The birth of a knowledgeable son",
+    "explanation": "The visitors told him not to be afraid before announcing the child.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_meal",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "51:27-28"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Meal Left Untouched”?",
+    "question": "What food did Ibrahim set before his honoured guests?",
     "options": [
-      "The visitors greeted Ibrāhīm with peace.",
-      "The account describes a greeting of peace.",
-      "Ibrāhīm was told to leave the matter there."
+      "A loaf of bread",
+      "A basket of dates",
+      "A fat calf"
     ],
-    "answer": "The visitors greeted Ibrāhīm with peace.",
-    "explanation": "In “A Meal Left Untouched” we read, “The visitors greeted Ibrāhīm with peace.”",
+    "answer": "A fat calf",
+    "explanation": "He quietly went to his household and brought the food close to his guests.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_meal",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "51:26-27"
     ]
   },
   {
-    "question": "Which word completes this line as written? He slipped away to his ____ and brought a roasted calf for the meal.",
+    "question": "Why did Ibrahim’s wife react with astonishment to the news of a son?",
     "options": [
-      "gathering",
-      "class",
-      "family"
+      "She had expected traders to arrive",
+      "She was about to leave the country",
+      "She was elderly and had been unable to bear children"
     ],
-    "answer": "family",
-    "explanation": "He slipped away to his family and brought a roasted calf for the meal.",
+    "answer": "She was elderly and had been unable to bear children",
+    "explanation": "The visitors affirmed that the news came from her wise and knowing Lord.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_meal",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "51:29-30"
     ]
   }
 ]

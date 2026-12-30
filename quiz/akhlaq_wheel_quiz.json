@@ -75,21 +75,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Missing Wheel”? “Now the bus can roll all the way along its paper road.”",
+    "question": "Which point about cooperation in good is made in Surah Al-Maaida?",
     "options": [
-      "Adam points to the table.",
-      "Maryam goes to thank Zara too.",
-      "A teaching reported by Ibn ʿUmar connects meeting another Muslim’s need with receiving help from Allah."
+      "Accept peace and rely on Allah",
+      "Help one another in righteousness",
+      "Do not belittle a modest present"
     ],
-    "answer": "Maryam goes to thank Zara too.",
-    "explanation": "Maryam goes to thank Zara too. Now the bus can roll all the way along its paper road.",
+    "answer": "Help one another in righteousness",
+    "explanation": "Help one another in righteousness. A group divides up work for a food drive.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_wheel",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "5:2"
     ]
   },
   {
@@ -113,21 +115,23 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Missing Wheel”?",
+    "question": "Which point about the limits of personal ability is made in Surah At-Taghaabun?",
     "options": [
-      "Rafi has just finished his model bridge when he sees the drama club’s initials inside the empty tape roll.",
-      "In a report from Anas, even a broken sandal strap is an example of a need a person can bring to Allah.",
-      "A teaching reported by Ibn ʿUmar connects meeting another Muslim’s need with receiving help from Allah."
+      "Speak of the favour of your Lord",
+      "Allah considers hearts and actions",
+      "Serve Allah as far as you are able"
     ],
-    "answer": "A teaching reported by Ibn ʿUmar connects meeting another Muslim’s need with receiving help from Allah.",
-    "explanation": "In “The Missing Wheel” we read, “A teaching reported by Ibn ʿUmar connects meeting another Muslim’s need with receiving help from Allah.”",
+    "answer": "Serve Allah as far as you are able",
+    "explanation": "Serve Allah as far as you are able. A pupil contributes time when money is scarce.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_wheel",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "64:16"
     ]
   },
   {
@@ -152,14 +156,14 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Its ____, Maryam, shakes her head.",
+    "question": "Who promises help to a person who attends to a fellow Muslim’s need?",
     "options": [
-      "birth",
-      "author",
-      "maker"
+      "The nearest merchant",
+      "Allah",
+      "The local governor"
     ],
-    "answer": "maker",
-    "explanation": "Its maker, Maryam, shakes her head.",
+    "answer": "Allah",
+    "explanation": "The same report links relieving another person’s distress with relief on Judgement Day.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -167,6 +171,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2442"
     ]
   },
   {

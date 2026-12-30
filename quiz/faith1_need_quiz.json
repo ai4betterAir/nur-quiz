@@ -137,14 +137,14 @@
     ]
   },
   {
-    "question": "Which line is quoted from “The Last Drop in the Bottle”?",
+    "question": "What does Qur’an 35:15 teach about human dependence?",
     "options": [
-      "Water pours straight down the drain.",
-      "Dad reads Qur’an 35:15 with her.",
-      "An ordinary plan needs no oath."
+      "Learning and teaching it are both praised",
+      "People need Allah while He is free of need",
+      "Allah created everything according to measure"
     ],
-    "answer": "Dad reads Qur’an 35:15 with her.",
-    "explanation": "In “The Last Drop in the Bottle” we read, “Dad reads Qur’an 35:15 with her.”",
+    "answer": "People need Allah while He is free of need",
+    "explanation": "People need Allah while He is free of need. Wealth does not remove dependence on the Creator.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -152,24 +152,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "35:15"
     ]
   },
   {
-    "question": "Which word completes this line as written? If ____ needs a drink, does Allah need one too?",
+    "question": "A believer asks the Most Merciful for mercy. Which teaching about calling upon Allah helps explain this?",
     "options": [
-      "everyone",
-      "nobody",
-      "anyone"
+      "Even a falling leaf is known to Allah",
+      "Do not follow claims without knowledge",
+      "Use His beautiful names in supplication"
     ],
-    "answer": "everyone",
-    "explanation": "“If everyone needs a drink, does Allah need one too?”",
+    "answer": "Use His beautiful names in supplication",
+    "explanation": "Use His beautiful names in supplication. A believer asks the Most Merciful for mercy.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_need",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "7:180"
     ]
   },
   {

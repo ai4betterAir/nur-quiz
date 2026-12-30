@@ -134,21 +134,23 @@
     ]
   },
   {
-    "question": "Who sets the ruler down?",
+    "question": "Which point about times for generosity is made in Qur’an 2:274?",
     "options": [
-      "Imran",
-      "Umar",
-      "Maryam"
+      "People may give by night or day",
+      "Reconciliation should be equitable",
+      "Do not turn doubt into spying"
     ],
-    "answer": "Maryam",
-    "explanation": "Maryam sets the ruler down.",
+    "answer": "People may give by night or day",
+    "explanation": "People may give by night or day. Charity need not wait for a public collection.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_hands",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:274"
     ]
   },
   {
@@ -172,14 +174,14 @@
     ]
   },
   {
-    "question": "Which word did the author use here? ʿĀʾishah relates that the Prophet ﷺ spoke of the wife with the longest hand being the first of them to join him after ____.",
+    "question": "How did Zaynab use the work of her hands to help others?",
     "options": [
-      "journey",
-      "death",
-      "return"
+      "She kept all the proceeds for herself",
+      "She turned her earnings into ornaments",
+      "She gave the proceeds in charity"
     ],
-    "answer": "death",
-    "explanation": "ʿĀʾishah relates that the Prophet ﷺ spoke of the wife with the longest hand being the first of them to join him after death.",
+    "answer": "She gave the proceeds in charity",
+    "explanation": "Her generosity revealed the meaning of the description of long hands.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -187,6 +189,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2452"
     ]
   }
 ]

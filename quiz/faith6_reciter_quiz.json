@@ -136,22 +136,23 @@
     ]
   },
   {
-    "question": "Which line is quoted from “The Listener’s Tears”?",
+    "question": "Which statement about excellence in Qur’an study is supported by Sahih al-Bukhari 5027?",
     "options": [
-      "The Prophet ﷺ asked al-ʿAbbās if he knew the visitors.",
-      "The Prophet wanted to hear it from another person.",
-      "The stop took place after the departure from Minā."
+      "People need Allah while He is free of need",
+      "The sun and moon each travel in an orbit",
+      "Learning and teaching it are both praised"
     ],
-    "answer": "The Prophet wanted to hear it from another person.",
-    "explanation": "In “The Listener’s Tears” we read, “The Prophet wanted to hear it from another person.”",
+    "answer": "Learning and teaching it are both praised",
+    "explanation": "Learning and teaching it are both praised. A student helps another person master a passage.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_reciter",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "bukhari:5027"
     ]
   },
   {
@@ -175,22 +176,24 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Abdullah ____ how he could recite to the very person to whom the Qur’an had been revealed.",
+    "question": "Which role on the Last Day moved the Prophet ﷺ to tears during Ibn Masʿud’s recitation?",
     "options": [
-      "wondered",
-      "told",
-      "compared"
+      "Being brought as a witness over his people",
+      "Leading a caravan",
+      "Appointing a city governor"
     ],
-    "answer": "wondered",
-    "explanation": "Abdullah wondered how he could recite to the very person to whom the Qur’an had been revealed.",
+    "answer": "Being brought as a witness over his people",
+    "explanation": "He asked the reciter to stop after reaching the verse about testimony.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_reciter",
     "sourceIds": [
       "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "bukhari:5050"
     ]
   }
 ]

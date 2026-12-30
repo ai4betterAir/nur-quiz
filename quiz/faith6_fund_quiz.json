@@ -116,22 +116,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two Lines in the Accounts”? “Someone giving extra help voluntarily can also give sadaqah.”",
+    "question": "Which point about the timing of Zakat al-Fitr is made in Sahih al-Bukhari 1503?",
     "options": [
-      "Her uncle explained that zakat is an obligation for Muslims whose wealth meets the relevant conditions.",
-      "Now the columns made sense.",
-      "An envelope marked zakat could not simply pay for new curtains in the hall."
+      "It was ordered before people went out to the Eid prayer",
+      "The companions counted from the migration to Madinah",
+      "People seated by the road must avoid causing harm"
     ],
-    "answer": "Her uncle explained that zakat is an obligation for Muslims whose wealth meets the relevant conditions.",
-    "explanation": "Her uncle explained that zakat is an obligation for Muslims whose wealth meets the relevant conditions. Someone giving extra help voluntarily can also give sadaqah.",
+    "answer": "It was ordered before people went out to the Eid prayer",
+    "explanation": "It was ordered before people went out to the Eid prayer. The report mentions a measure of dates or barley.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_fund",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1503"
     ]
   },
   {
@@ -156,22 +157,24 @@
     ]
   },
   {
-    "question": "Which word did the author use here? They read the ____ in Surah at-Tawbah.",
+    "question": "Which travellers are named in the Qur’anic list of zakah recipients?",
     "options": [
-      "provisions",
-      "categories",
-      "hopes"
+      "Only the owners of transport",
+      "Wayfarers in need",
+      "Every person taking a holiday"
     ],
-    "answer": "categories",
-    "explanation": "They read the categories in Surah at-Tawbah.",
+    "answer": "Wayfarers in need",
+    "explanation": "A journey can leave someone without access to necessary funds.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_fund",
     "sourceIds": [
       "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "9:60"
     ]
   },
   {

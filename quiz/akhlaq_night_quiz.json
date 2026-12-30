@@ -96,14 +96,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two Thoughts Before Sleep”? “Ilyas says the bedtime words and settles down.”",
+    "question": "What does the prayer on waking connect with the return of life after sleep?",
     "options": [
-      "At bedtime, Ilyas remembers two things.",
-      "The Prophet ﷺ would mention Allah’s name as he lay down, and praise Allah on waking.",
-      "He gets up, returns the pencil to her desk and decides to apologise in the morning."
+      "Pilgrimage",
+      "Resurrection",
+      "The beginning of a fast"
     ],
-    "answer": "The Prophet ﷺ would mention Allah’s name as he lay down, and praise Allah on waking.",
-    "explanation": "The Prophet ﷺ would mention Allah’s name as he lay down, and praise Allah on waking. Ilyas says the bedtime words and settles down.",
+    "answer": "Resurrection",
+    "explanation": "The waking prayer praises Allah and recalls the final rising.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -111,6 +111,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6324"
     ]
   },
   {
@@ -154,21 +157,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? He thanks Allah for the ____ to help and asks forgiveness for his mistake.",
+    "question": "Which point about household safety at night is made in Sahih al-Bukhari 6293?",
     "options": [
-      "supplication",
-      "chance",
-      "concern"
+      "Put out lamps and secure the home",
+      "Straighten the lines for prayer",
+      "Establish prayer to remember Allah"
     ],
-    "answer": "chance",
-    "explanation": "He thanks Allah for the chance to help and asks forgiveness for his mistake.",
+    "answer": "Put out lamps and secure the home",
+    "explanation": "Put out lamps and secure the home. Practical care accompanies remembrance before resting.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_night",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6293"
     ]
   },
   {

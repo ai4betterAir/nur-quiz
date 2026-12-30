@@ -120,22 +120,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Empty Suitcase”? “Nana takes an old suitcase down to air it.”",
+    "question": "What do we learn about the foundation of Islam from Sahih al-Bukhari 8?",
     "options": [
-      "Rafi hopes she is leaving for Hajj.",
-      "Rafi’s class makes a poster about the five pillars of Islam.",
-      "The duty of pilgrimage applies to people able to make the journey."
+      "The companions magnified Allah while ascending",
+      "The poor and needy are among the named groups",
+      "The testimony of faith is a pillar"
     ],
-    "answer": "Rafi hopes she is leaving for Hajj.",
-    "explanation": "Nana takes an old suitcase down to air it. Rafi hopes she is leaving for Hajj.",
+    "answer": "The testimony of faith is a pillar",
+    "explanation": "The testimony of faith is a pillar. It affirms Allah’s oneness and Muhammad’s messengership.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_case",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:8"
     ]
   },
   {
@@ -160,41 +162,45 @@
     ]
   },
   {
-    "question": "Which word did the author use here? There is a speech bubble for the ____ of faith, a row for prayer, coins for zakah, a Ramadan calendar for fasting and a picture of the Kaʿbah for Hajj.",
+    "question": "What does Surah Aal-i-Imraan teach about obligation of Hajj?",
     "options": [
-      "testimony",
-      "box",
-      "family"
+      "The best provision is God-consciousness",
+      "The companions counted from the migration to Madinah",
+      "The duty depends on ability to make the journey"
     ],
-    "answer": "testimony",
-    "explanation": "There is a speech bubble for the testimony of faith, a row for prayer, coins for zakah, a Ramadan calendar for fasting and a picture of the Kaʿbah for Hajj.",
+    "answer": "The duty depends on ability to make the journey",
+    "explanation": "The duty depends on ability to make the journey. A believer considers whether the pilgrimage is within reach.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_case",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "3:97"
     ]
   },
   {
-    "question": "Which word did the author use here? He draws a little suitcase flap beside the Kaʿbah and ____ “for those able to go” underneath.",
+    "question": "Which statement about the annual fast among the pillars is supported by Sahih al-Bukhari 8?",
     "options": [
-      "waits",
-      "writes",
-      "gathers"
+      "The specified month is Ramadan",
+      "Avoid abusive talk and fighting",
+      "Nuh mentioned Allah’s name"
     ],
-    "answer": "writes",
-    "explanation": "He draws a little suitcase flap beside the Kaʿbah and writes “for those able to go” underneath.",
+    "answer": "The specified month is Ramadan",
+    "explanation": "The specified month is Ramadan. A voluntary fast is different from this pillar.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_case",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:8"
     ]
   }
 ]

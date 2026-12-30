@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Prayer in Two Languages”? “She knows a short Arabic prayer, but the words she wants to say about leaving her friends come to her in English.”",
+    "question": "How does Allah answer the question about His nearness to those who pray?",
     "options": [
-      "In Qur’an 2:186 Allah speaks of being near and responding to the caller.",
-      "At home after school, Amina is worried about moving house.",
-      "She closes her notebook and asks her older sister about it."
+      "A caller must speak loudly to be heard",
+      "Only travellers may call upon Him",
+      "He is near and responds to the caller"
     ],
-    "answer": "She closes her notebook and asks her older sister about it.",
-    "explanation": "She knows a short Arabic prayer, but the words she wants to say about leaving her friends come to her in English. She closes her notebook and asks her older sister about it.",
+    "answer": "He is near and responds to the caller",
+    "explanation": "The same verse asks people to respond in obedience and faith.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,78 +109,89 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "2:186"
     ]
   },
   {
-    "question": "Who marks the page to explore with her family?",
+    "question": "What do we learn about a prayer taught to Abu Bakr from Sahih al-Bukhari 834?",
     "options": [
-      "Tariq",
-      "Zayd",
-      "Amina"
+      "The Prophet ﷺ led the believers in rows",
+      "Admit wrongdoing and seek Allah’s pardon",
+      "The angels descend by their Lord’s permission"
     ],
-    "answer": "Amina",
-    "explanation": "Amina marks the page to explore with her family.",
+    "answer": "Admit wrongdoing and seek Allah’s pardon",
+    "explanation": "Admit wrongdoing and seek Allah’s pardon. A worshipper asks for forgiveness and mercy in prayer.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_voice",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:834"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Prayer in Two Languages”?",
+    "question": "Which statement about praying for someone absent is supported by Sahih Muslim 2732a?",
     "options": [
-      "In 14:40 he asks Allah to help him and his descendants keep up prayer.",
-      "On the way home, Maryam tells Dad she learnt about a kite in the Qur’an.",
-      "The school’s Shia tradition also offers examples of longer supplications."
+      "An angel asks for the same good for the person praying",
+      "Allah promises increase to those who are grateful",
+      "Allah created people from earth and returns them to it"
     ],
-    "answer": "The school’s Shia tradition also offers examples of longer supplications.",
-    "explanation": "In “A Prayer in Two Languages” we read, “The school’s Shia tradition also offers examples of longer supplications.”",
+    "answer": "An angel asks for the same good for the person praying",
+    "explanation": "An angel asks for the same good for the person praying. A child privately asks Allah to help a friend.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_voice",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2732a"
     ]
   },
   {
-    "question": "Which word completes this line as written? She asks Allah to help her stay in ____ with her friends and welcome new ones.",
+    "question": "A person keeps asking even after a long wait. How does this relate to impatience in supplication?",
     "options": [
-      "list",
-      "lamp",
-      "touch"
+      "The Prophet ﷺ was instructed to pray during part of the night",
+      "Do not abandon prayer because the answer seems delayed",
+      "The people of Paradise thank Allah for removing sorrow"
     ],
-    "answer": "touch",
-    "explanation": "She asks Allah to help her stay in touch with her friends and welcome new ones.",
+    "answer": "Do not abandon prayer because the answer seems delayed",
+    "explanation": "Do not abandon prayer because the answer seems delayed. A person keeps asking even after a long wait.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_voice",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2735c"
     ]
   },
   {
-    "question": "What word is missing from this line? In Qur’an 2:186 Allah speaks of being near and responding to the ____.",
+    "question": "Which statement about seeking well-being is supported by Sunan Abi Dawud 5074?",
     "options": [
-      "caller",
-      "class",
-      "list"
+      "The Prophet ﷺ sought forgiveness three times",
+      "Ask Allah for safety in faith and worldly life",
+      "Ask the Lord of people to remove harm"
     ],
-    "answer": "caller",
-    "explanation": "In Qur’an 2:186 Allah speaks of being near and responding to the caller.",
+    "answer": "Ask Allah for safety in faith and worldly life",
+    "explanation": "Ask Allah for safety in faith and worldly life. The supplication includes family and possessions.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_voice",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "abudawud:5074"
     ]
   }
 ]

@@ -97,21 +97,23 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Centre of the Page”?",
+    "question": "What do we learn about outward appearances from Sahih Muslim 2564c?",
     "options": [
-      "A student drew circles for school, games, prayer and chores.",
-      "A teacher leaves a sealed envelope beside the art display.",
-      "On each bar she wrote a habit that kept getting in her way."
+      "Allah gave His Messenger sufficiency",
+      "Allah considers hearts and actions",
+      "Allah placed affection and mercy between spouses"
     ],
-    "answer": "A student drew circles for school, games, prayer and chores.",
-    "explanation": "In “The Centre of the Page” we read, “A student drew circles for school, games, prayer and chores.”",
+    "answer": "Allah considers hearts and actions",
+    "explanation": "Allah considers hearts and actions. An impressive appearance reveals little about motives.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_071",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2564c"
     ]
   },
   {

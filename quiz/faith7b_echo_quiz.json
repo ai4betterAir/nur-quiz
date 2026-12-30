@@ -120,79 +120,84 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “An Echo in Makkah”? “She wants listeners to understand why she needs both.”",
+    "question": "Which statement about safety during the conquest of Makkah is supported by Sahih Muslim 1780c?",
     "options": [
-      "A second contains words about truth and falsehood.",
-      "One source describes a place and an action.",
-      "She introduces the event through the report and the meaning through the verse."
+      "Worship Allah and avoid false objects of worship",
+      "Those who closed their doors were given safety",
+      "Those present should inform those absent"
     ],
-    "answer": "A second contains words about truth and falsehood.",
-    "explanation": "A second contains words about truth and falsehood. She wants listeners to understand why she needs both.",
+    "answer": "Those who closed their doors were given safety",
+    "explanation": "Those who closed their doors were given safety. Laying down arms was another way to be safe.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_echo",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:1780c"
     ]
   },
   {
-    "question": "Who reads Qur’an 17:81 and recognises the phrase?",
+    "question": "What does Sahih al-Bukhari 4970 teach about Ibn Abbas on Surah An-Nasr?",
     "options": [
-      "Huda",
-      "Omar",
-      "Zain"
+      "He urged his people to follow the messengers",
+      "He understood it as a sign of the approaching end of the Prophet’s life",
+      "He recited the verse about earlier messengers passing away"
     ],
-    "answer": "Huda",
-    "explanation": "Huda reads Qur’an 17:81 and recognises the phrase.",
+    "answer": "He understood it as a sign of the approaching end of the Prophet’s life",
+    "explanation": "He understood it as a sign of the approaching end of the Prophet’s life. Umar agreed with his interpretation.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_echo",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4970"
     ]
   },
   {
-    "question": "Which line is quoted from “An Echo in Makkah”?",
+    "question": "Which principle in Al-Isra explains the significance of removing idols from the Kaaba?",
     "options": [
-      "The verse itself does not give the number of idols or the date of entry.",
-      "The report brings a family gathering to life through one simple object.",
-      "In Qur’an 3:144, Salma finds the name Muḥammad and reads that he is a messenger."
+      "Only numbers determine success",
+      "Wealth makes an object sacred",
+      "Truth has come and falsehood has vanished"
     ],
-    "answer": "The verse itself does not give the number of idols or the date of entry.",
-    "explanation": "In “An Echo in Makkah” we read, “The verse itself does not give the number of idols or the date of entry.”",
+    "answer": "Truth has come and falsehood has vanished",
+    "explanation": "The verse describes falsehood as destined to disappear.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_echo",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "17:81"
     ]
   },
   {
-    "question": "Which word completes this line as written? It records his action against the idols around it and connects that ____ with words about truth arriving and falsehood passing away.",
+    "question": "He knew their hearts and sent tranquillity. Which point about the pledge under the tree does this illustrate?",
     "options": [
-      "weekend",
-      "afternoon",
-      "moment"
+      "Allah answered the appeal for support",
+      "Allah gave food against hunger and safety against fear",
+      "Allah was pleased with the believers who pledged allegiance"
     ],
-    "answer": "moment",
-    "explanation": "It records his action against the idols around it and connects that moment with words about truth arriving and falsehood passing away.",
+    "answer": "Allah was pleased with the believers who pledged allegiance",
+    "explanation": "Allah was pleased with the believers who pledged allegiance. He knew their hearts and sent tranquillity.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_echo",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "48:18"
     ]
   }
 ]

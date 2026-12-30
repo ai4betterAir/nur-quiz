@@ -118,41 +118,43 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Prayer After Finding the Way”? “In Qur’an 3:8 the speakers ask Allah to keep their hearts from turning away after guidance and to grant mercy.”",
+    "question": "Which point about feelings in supplication is made in Surah Al-A'raaf?",
     "options": [
-      "Lina imagines finding a path in the hills.",
-      "Knowing which path to take and staying on it are different challenges.",
-      "Then she checks the model prayers in Book 7a."
+      "Pray with fear and hope",
+      "Even a small injury can expiate sins",
+      "Thank those who help you"
     ],
-    "answer": "Lina imagines finding a path in the hills.",
-    "explanation": "In Qur’an 3:8 the speakers ask Allah to keep their hearts from turning away after guidance and to grant mercy. Lina imagines finding a path in the hills.",
+    "answer": "Pray with fear and hope",
+    "explanation": "Pray with fear and hope. A believer fears wrongdoing yet hopes for mercy.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_steady",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "7:56"
     ]
   },
   {
-    "question": "Which line is quoted from “The Prayer After Finding the Way”?",
+    "question": "Which statement about praying for earlier believers is supported by Qur’an 59:10?",
     "options": [
-      "Lina makes audio revision cards for a friend.",
-      "Adding a second fire would leave more burning.",
-      "Inside were thirty badly worn reading cards."
+      "Words easy to pronounce can carry great weight",
+      "Visiting an ill Muslim is a recognised duty of care",
+      "Ask forgiveness for those who preceded us in faith"
     ],
-    "answer": "Lina makes audio revision cards for a friend.",
-    "explanation": "In “The Prayer After Finding the Way” we read, “Lina makes audio revision cards for a friend.”",
+    "answer": "Ask forgiveness for those who preceded us in faith",
+    "explanation": "Ask forgiveness for those who preceded us in faith. The prayer includes freedom from resentment.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_steady",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "59:10"
     ]
   },
   {
@@ -177,22 +179,24 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? A second prayer in 2:201 asks for good in this ____ and the Hereafter and protection from the Fire.",
+    "question": "What danger do believers ask Allah to protect their hearts from after receiving guidance?",
     "options": [
-      "takbīr",
-      "world",
-      "brother"
+      "Losing all their possessions",
+      "Turning away from the right path",
+      "A delay during a journey"
     ],
-    "answer": "world",
-    "explanation": "A second prayer in 2:201 asks for good in this world and the Hereafter and protection from the Fire.",
+    "answer": "Turning away from the right path",
+    "explanation": "They also ask their Lord to grant mercy.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_steady",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "3:8"
     ]
   }
 ]

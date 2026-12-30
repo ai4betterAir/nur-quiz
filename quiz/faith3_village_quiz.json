@@ -158,39 +158,43 @@
     ]
   },
   {
-    "question": "What word is missing from this line? In a lesson about the Prophet’s infancy, Zoya reads about Ḥalīmah taking the ____ Muḥammad ﷺ into her care.",
+    "question": "How should the protection of a child without parents influence someone who remembers Ad-Duha?",
     "options": [
-      "visitor",
-      "pupil",
-      "baby"
+      "Keep orphans safe from harsh treatment",
+      "Exclude orphans from community activities",
+      "Help only if a reward is offered"
     ],
-    "answer": "baby",
-    "explanation": "In a lesson about the Prophet’s infancy, Zoya reads about Ḥalīmah taking the baby Muḥammad ﷺ into her care.",
+    "answer": "Keep orphans safe from harsh treatment",
+    "explanation": "The memory of shelter is followed by a responsibility to others.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_village",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "93:6-9"
     ]
   },
   {
-    "question": "What word is missing from this line? The ____ reads Qur’an 93:6 about Allah providing shelter for the Prophet as an orphan.",
+    "question": "Which point about acknowledging a blessing is made in Qur’an 93:11?",
     "options": [
-      "gathering",
-      "community",
-      "class"
+      "Faith should shape hospitality",
+      "Offer good things you have earned",
+      "Speak of the favour of your Lord"
     ],
-    "answer": "class",
-    "explanation": "The class reads Qur’an 93:6 about Allah providing shelter for the Prophet as an orphan.",
+    "answer": "Speak of the favour of your Lord",
+    "explanation": "Speak of the favour of your Lord. A pupil credits Allah for the opportunity to study.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_village",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "93:11"
     ]
   }
 ]

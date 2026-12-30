@@ -79,22 +79,23 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Spoke” in “The Reply Nobody Expected”?",
+    "question": "Which three moments did Isa connect with peace upon him?",
     "options": [
-      "Cradle",
-      "ʿĪsā",
-      "Maryam"
+      "Birth, death and resurrection",
+      "Dawn, noon and sunset",
+      "His first steps, speech and journey"
     ],
-    "answer": "ʿĪsā",
-    "explanation": "The little son Maryam pointed to was Isa. In Qur’an 19:29–30 he speaks from the cradle and identifies himself as a servant of Allah.",
+    "answer": "Birth, death and resurrection",
+    "explanation": "The closing words of his speech look ahead as far as being raised to life.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_010",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "19:33"
     ]
   },
   {
@@ -118,41 +119,44 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Reply Nobody Expected”? “There were two reasons to listen carefully.”",
+    "question": "What did Isa say about the blessing Allah placed in his life?",
     "options": [
-      "He identified himself as Allah’s servant and spoke of Scripture and prophethood.",
-      "The other was what he was saying.",
-      "Maryam pointed to her little son."
+      "Allah made him blessed wherever he might be",
+      "Only his home town could benefit",
+      "He would receive a royal title"
     ],
-    "answer": "He identified himself as Allah’s servant and spoke of Scripture and prophethood.",
-    "explanation": "He identified himself as Allah’s servant and spoke of Scripture and prophethood. There were two reasons to listen carefully.",
+    "answer": "Allah made him blessed wherever he might be",
+    "explanation": "He also spoke about the lasting duties of prayer and zakah.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_010",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "19:31"
     ]
   },
   {
-    "question": "Who pointed to her little son?",
+    "question": "What objection did Maryam’s people raise when she pointed towards Isa?",
     "options": [
-      "Maryam",
-      "Hasan",
-      "Leila"
+      "They questioned how to speak to a child in the cradle",
+      "They asked him about a trade route",
+      "They asked where the palm tree stood"
     ],
-    "answer": "Maryam",
-    "explanation": "Maryam pointed to her little son.",
+    "answer": "They questioned how to speak to a child in the cradle",
+    "explanation": "The objection came immediately before Isa’s unexpected reply.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_010",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "19:29"
     ]
   },
   {

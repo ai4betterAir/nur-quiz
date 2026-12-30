@@ -156,69 +156,65 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The She-Camel’s Share of Water”? “Respecting the sign meant leaving the animal safe and respecting her share.”",
+    "question": "Whose land did Salih say the she-camel should be free to graze on?",
     "options": [
-      "Suppose a whole village uses one water place.",
-      "Now imagine a turn on the schedule has been set aside for a she-camel.",
-      "The test had involved an everyday resource."
+      "Allah’s earth",
+      "A royal orchard in Babylon",
+      "A private field in Egypt"
     ],
-    "answer": "The test had involved an everyday resource.",
-    "explanation": "The test had involved an everyday resource. Respecting the sign meant leaving the animal safe and respecting her share.",
+    "answer": "Allah’s earth",
+    "explanation": "The command to leave her alone came with a warning against harm.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_turns",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
       "book"
+    ],
+    "references": [
+      "7:73"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The She-Camel’s Share of Water”?",
+    "question": "What overtook Thamud after they defied Salih and harmed the camel?",
     "options": [
-      "An answer sent him towards a different village.",
-      "An angel uncovered water at the place of Zamzam.",
-      "Suppose a whole village uses one water place."
+      "A prolonged snowfall",
+      "A wave that carried an ark",
+      "A violent earthquake"
     ],
-    "answer": "Suppose a whole village uses one water place.",
-    "explanation": "In “The She-Camel’s Share of Water” we read, “Suppose a whole village uses one water place.”",
+    "answer": "A violent earthquake",
+    "explanation": "Their challenge to the warning was followed by destruction in their homes.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_turns",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
       "book"
+    ],
+    "references": [
+      "7:77-78"
     ]
   },
   {
-    "question": "Which word completes this line as written? Some urged one of their ____ to act, and he killed the camel.",
+    "question": "What arrangement protected the she-camel’s access to water?",
     "options": [
-      "teachers",
-      "companions",
-      "travellers"
+      "The first to arrive took all the water",
+      "Each party had an appointed turn",
+      "The camel drank only after the well ran low"
     ],
-    "answer": "companions",
-    "explanation": "Some urged one of their companions to act, and he killed the camel.",
+    "answer": "Each party had an appointed turn",
+    "explanation": "The water was divided between the people and the camel.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_turns",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
-      "text-5",
       "book"
+    ],
+    "references": [
+      "54:28"
     ]
   }
 ]

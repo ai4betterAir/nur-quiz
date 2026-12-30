@@ -114,14 +114,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “When the Star Chart Came Down”? “As they read about believers’ love for Allah, Sami realised why he had enjoyed those quiet mornings.”",
+    "question": "How does the love of believers contrast with giving Allah rivals?",
     "options": [
-      "He marked tomorrow’s place with the last unused star.",
-      "His little sister asked him to read the passage about love again.",
-      "The following morning Sami opened his book, then closed it."
+      "Believers give all objects equal devotion",
+      "Believers depend on the approval of rivals",
+      "Believers love Allah more intensely"
     ],
-    "answer": "His little sister asked him to read the passage about love again.",
-    "explanation": "His little sister asked him to read the passage about love again. As they read about believers’ love for Allah, Sami realised why he had enjoyed those quiet mornings.",
+    "answer": "Believers love Allah more intensely",
+    "explanation": "The verse warns against giving rivals the love due to Allah.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -129,24 +129,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "2:165"
     ]
   },
   {
-    "question": "Which line is quoted from “When the Star Chart Came Down”?",
+    "question": "His existence does not depend on creation. Which point about Allah beyond time does this illustrate?",
     "options": [
-      "For a month, Sami put a gold star on a chart each time he spent a few minutes learning the meaning of a verse.",
-      "The club captain, Sana, heard a hadith linking love between believers with spreading the greeting of peace.",
-      "Sami covered the insult, wrote the neighbour’s proper name and asked the others to speak to him respectfully."
+      "Allah knows even what hearts conceal",
+      "Examine what you have sent ahead",
+      "He is the First and the Last"
     ],
-    "answer": "For a month, Sami put a gold star on a chart each time he spent a few minutes learning the meaning of a verse.",
-    "explanation": "In “When the Star Chart Came Down” we read, “For a month, Sami put a gold star on a chart each time he spent a few minutes learning the meaning of a verse.”",
+    "answer": "He is the First and the Last",
+    "explanation": "He is the First and the Last. His existence does not depend on creation.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_stars",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "57:3"
     ]
   },
   {
@@ -170,21 +175,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? He wanted to know more about the One he ____.",
+    "question": "What does Qur’an 31:13 teach about the danger of shirk?",
     "options": [
-      "whispered",
-      "pulled",
-      "worshipped"
+      "People need Allah while He is free of need",
+      "Giving Allah partners is a grave injustice",
+      "Allah heard her discussion with the Prophet ﷺ"
     ],
-    "answer": "worshipped",
-    "explanation": "He wanted to know more about the One he worshipped.",
+    "answer": "Giving Allah partners is a grave injustice",
+    "explanation": "Giving Allah partners is a grave injustice. Luqman warned his son against it.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_stars",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "31:13"
     ]
   }
 ]

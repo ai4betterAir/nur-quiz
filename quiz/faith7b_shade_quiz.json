@@ -175,21 +175,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Their teacher shares a report about ____ when a person, bird or animal eats from what a Muslim plants.",
+    "question": "What do we learn about responsibility for a confined animal from Sahih al-Bukhari 3318?",
     "options": [
-      "worship",
-      "prayer",
-      "charity"
+      "Nobody knows with certainty what they will earn tomorrow",
+      "Allah placed a lamp and a shining moon in the heavens",
+      "Keeping an animal without feeding it can bring punishment"
     ],
-    "answer": "charity",
-    "explanation": "Their teacher shares a report about charity when a person, bird or animal eats from what a Muslim plants.",
+    "answer": "Keeping an animal without feeding it can bring punishment",
+    "explanation": "Keeping an animal without feeding it can bring punishment. A woman confined a cat that could not forage.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_shade",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3318"
     ]
   }
 ]

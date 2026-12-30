@@ -98,22 +98,24 @@
     ]
   },
   {
-    "question": "What does “question” mean in this sentence? “In verse 46, the man who takes the question to Yūsuf mentions both the animals and the grain.”",
+    "question": "Why did the former prisoner seek Yusuf’s explanation of the dream?",
     "options": [
-      "Something asked to find out more",
-      "A commitment to do something",
-      "A message about possible danger"
+      "He wanted to buy the king’s land",
+      "He wished to conceal the dream",
+      "He wanted to return to the people with an answer"
     ],
-    "answer": "Something asked to find out more",
-    "explanation": "Here “question” means “something asked to find out more”. In verse 46, the man who takes the question to Yūsuf mentions both the animals and the grain.",
+    "answer": "He wanted to return to the people with an answer",
+    "explanation": "He addressed Yusuf as a man of truth.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_grain",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "12:46"
     ]
   },
   {

@@ -95,14 +95,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Twig by the Basin”? “Yusuf cleans his teeth, makes wuḍūʾ and gets ready for the dawn prayer.”",
+    "question": "Which means of cleaning did the Prophet ﷺ use when getting up at night?",
     "options": [
-      "Ḥudhayfah described the Prophet ﷺ cleaning his mouth with a siwāk when he got up at night.",
-      "Yusuf is staying with Grandpa.",
-      "He leaves a separate space for folding his blanket."
+      "A siwak to clean his mouth",
+      "A comb for his hair",
+      "Oil for his beard"
     ],
-    "answer": "Ḥudhayfah described the Prophet ﷺ cleaning his mouth with a siwāk when he got up at night.",
-    "explanation": "Ḥudhayfah described the Prophet ﷺ cleaning his mouth with a siwāk when he got up at night. Yusuf cleans his teeth, makes wuḍūʾ and gets ready for the dawn prayer.",
+    "answer": "A siwak to clean his mouth",
+    "explanation": "Hudhayfah described this personal habit on waking.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -110,6 +110,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:245"
     ]
   },
   {

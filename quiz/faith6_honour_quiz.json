@@ -150,21 +150,23 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Name on the Repair List”?",
+    "question": "What does Surah Al-Hujuraat teach about offensive nicknames?",
     "options": [
-      "The paper was never what mattered to his neighbour.",
-      "The Qur’an warns against ridicule and offensive names.",
-      "Sami folds the strip so the first and last doors touch."
+      "Avoid names that insult people",
+      "Protect others from being wronged",
+      "The guide can share in the reward"
     ],
-    "answer": "The Qur’an warns against ridicule and offensive names.",
-    "explanation": "In “A Name on the Repair List” we read, “The Qur’an warns against ridicule and offensive names.”",
+    "answer": "Avoid names that insult people",
+    "explanation": "Avoid names that insult people. A teammate uses a friend's preferred name.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_honour",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "49:11"
     ]
   },
   {

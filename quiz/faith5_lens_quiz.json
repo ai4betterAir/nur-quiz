@@ -137,21 +137,23 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Camera for One Job”?",
+    "question": "What do we learn about identifying lost property from Sahih al-Bukhari 2427?",
     "options": [
-      "The Qur’an commands us to return trusts to their owners.",
-      "Noor switches off the microphone and quietly asks the reader.",
-      "Salma writes down one way to comfort a worried friend."
+      "Serve Allah as far as you are able",
+      "The righteous restrain their anger",
+      "Remember its distinguishing features"
     ],
-    "answer": "The Qur’an commands us to return trusts to their owners.",
-    "explanation": "In “A Camera for One Job” we read, “The Qur’an commands us to return trusts to their owners.”",
+    "answer": "Remember its distinguishing features",
+    "explanation": "Remember its distinguishing features. The finder notes the container and fastening of a purse.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_lens",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2427"
     ]
   },
   {

@@ -95,21 +95,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Closed Door” (Is a knock the same as permission?)? “A blue corner appears just in time.”",
+    "question": "Which statement about guarding the gaze is supported by Qur’an 24:30?",
     "options": [
-      "Hadi hears the school bus outside.",
-      "At home that evening they read Qur’an 24:58.",
-      "His sister is changing behind a closed door and his library book is on her desk."
+      "Respect what others wish to keep private",
+      "Avoid rebuking someone who asks for help",
+      "An Ansari family gave the guest their meal"
     ],
-    "answer": "At home that evening they read Qur’an 24:58.",
-    "explanation": "A blue corner appears just in time. At home that evening they read Qur’an 24:58.",
+    "answer": "Respect what others wish to keep private",
+    "explanation": "Respect what others wish to keep private. A passer-by looks away from an open bedroom.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_knock",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "24:30"
     ]
   },
   {

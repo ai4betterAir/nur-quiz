@@ -119,22 +119,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “One Hall and Two Jobs”? “At the masjid, Hamza recognises the voice calling the adhān.”",
+    "question": "What do we learn about prayer in the Prophet’s Mosque from Sahih al-Bukhari 1190?",
     "options": [
-      "Hamza waits instead of trying to guess the moment from the length of the recitation.",
-      "The imam leads the congregation.",
-      "Later he sees a different man at the front of the rows."
+      "It has a special reward compared with ordinary mosques",
+      "A report describes one washing of each washed part",
+      "The Prophet ﷺ liked beginning on the right"
     ],
-    "answer": "Later he sees a different man at the front of the rows.",
-    "explanation": "At the masjid, Hamza recognises the voice calling the adhān. Later he sees a different man at the front of the rows.",
+    "answer": "It has a special reward compared with ordinary mosques",
+    "explanation": "It has a special reward compared with ordinary mosques. The Sacred Mosque in Makkah is excepted from the comparison.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_hall",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1190"
     ]
   },
   {
@@ -178,22 +179,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? His ____ explains that the muʾadhdhin gives the call to prayer.",
+    "question": "Which statement about following the imam is supported by Sahih al-Bukhari 722?",
     "options": [
-      "grandfather",
-      "father",
-      "son"
+      "Bow when the imam bows",
+      "Respond to the caller's words",
+      "Offer prayer at its proper time"
     ],
-    "answer": "grandfather",
-    "explanation": "His grandfather explains that the muʾadhdhin gives the call to prayer.",
+    "answer": "Bow when the imam bows",
+    "explanation": "Bow when the imam bows. The congregation follows rather than racing ahead.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_hall",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:722"
     ]
   }
 ]

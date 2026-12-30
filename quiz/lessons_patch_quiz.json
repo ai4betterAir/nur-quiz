@@ -159,23 +159,24 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Star on the Pocket”?",
+    "question": "Which limit applies even when food and drink are permitted?",
     "options": [
-      "Dad explains that the adhān announces the time for prayer.",
-      "At the gates of a mosque on Friday, people arrive one by one.",
-      "Imagine that you have five minutes to leave for the mosque."
+      "Keep all provisions for oneself",
+      "Always choose the costliest food",
+      "Avoid excess"
     ],
-    "answer": "Imagine that you have five minutes to leave for the mosque.",
-    "explanation": "In “The Star on the Pocket” we read, “Imagine that you have five minutes to leave for the mosque.”",
+    "answer": "Avoid excess",
+    "explanation": "The permission to enjoy provision comes with a warning against waste.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "lessons_patch",
     "sourceIds": [
       "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "7:31"
     ]
   },
   {

@@ -155,14 +155,14 @@
     ]
   },
   {
-    "question": "Which word did the author use here? The survey highlights al-Qurṭubī’s ____ of legal questions and differing views.",
+    "question": "A pupil considers what was actually seen and heard. How does this relate to responsibility for information?",
     "options": [
-      "treatment",
-      "test",
-      "reader"
+      "Kinship must not distort a witness's account",
+      "Servants of the Merciful answer peacefully",
+      "Hearing, sight and heart will be questioned"
     ],
-    "answer": "treatment",
-    "explanation": "The survey highlights al-Qurṭubī’s treatment of legal questions and differing views.",
+    "answer": "Hearing, sight and heart will be questioned",
+    "explanation": "Hearing, sight and heart will be questioned. A pupil considers what was actually seen and heard.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -170,17 +170,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "17:36"
     ]
   },
   {
-    "question": "Which word completes this line as written? Another wants to know which legal questions ____ have discussed around the same verse.",
+    "question": "A pupil checks the original source of a surprising claim. Which teaching about intellectual responsibility helps explain this?",
     "options": [
-      "scholars",
-      "passengers",
-      "children"
+      "Do not assist wrongdoing or aggression",
+      "Do not drive a petitioner away harshly",
+      "Do not follow claims without knowledge"
     ],
-    "answer": "scholars",
-    "explanation": "Another wants to know which legal questions scholars have discussed around the same verse.",
+    "answer": "Do not follow claims without knowledge",
+    "explanation": "Do not follow claims without knowledge. A pupil checks the original source of a surprising claim.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -188,6 +191,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "17:36"
     ]
   }
 ]

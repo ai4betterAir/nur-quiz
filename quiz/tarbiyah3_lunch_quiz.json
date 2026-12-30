@@ -119,41 +119,44 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Empty Seat at Lunch”? “He recalls how the Prophet repeatedly advised a man to hold his anger in check.”",
+    "question": "Which point about repeated advice on anger is made in Sahih al-Bukhari 6116?",
     "options": [
-      "Yusuf pulls out the empty seat beside him.",
-      "Yusuf knows nothing about how much Mariam can move her wrist.",
-      "He takes a breath and asks Mariam whether she would like help opening her lunchbox."
+      "The Prophet ﷺ repeatedly warned against giving in to anger",
+      "The duty depends on ability to make the journey",
+      "The companions counted from the migration to Madinah"
     ],
-    "answer": "He takes a breath and asks Mariam whether she would like help opening her lunchbox.",
-    "explanation": "He recalls how the Prophet repeatedly advised a man to hold his anger in check. He takes a breath and asks Mariam whether she would like help opening her lunchbox.",
+    "answer": "The Prophet ﷺ repeatedly warned against giving in to anger",
+    "explanation": "The Prophet ﷺ repeatedly warned against giving in to anger. A man asking for advice received the same brief reminder.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_lunch",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:6116"
     ]
   },
   {
-    "question": "Who remembers a report in Ṣaḥīḥ Muslim?",
+    "question": "Which statement about choosing food is supported by Qur’an 2:168?",
     "options": [
-      "Layla",
-      "Amir",
-      "Yusuf"
+      "Seek what is lawful and wholesome",
+      "Ramadan is linked to revelation",
+      "Eating and drinking end at true dawn"
     ],
-    "answer": "Yusuf",
-    "explanation": "Yusuf remembers a report in Ṣaḥīḥ Muslim.",
+    "answer": "Seek what is lawful and wholesome",
+    "explanation": "Seek what is lawful and wholesome. A shopper considers permissibility as well as taste.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_lunch",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:168"
     ]
   },
   {

@@ -136,21 +136,23 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Compass on a Turning Page”?",
+    "question": "Which point about the instructions to Muadh in Yemen is made in Sahih al-Bukhari 1395?",
     "options": [
-      "The verse joins the beginning of creation to its continuing care.",
-      "Sam marks the right hand, right arm and right foot on his drawing.",
-      "Qur’an 2:177 mentions east and west when explaining righteousness."
+      "People burdened by debt are a named category",
+      "Zakat is taken from the wealthy for the poor",
+      "Missed fasts may be made up on other days"
     ],
-    "answer": "Qur’an 2:177 mentions east and west when explaining righteousness.",
-    "explanation": "In “A Compass on a Turning Page” we read, “Qur’an 2:177 mentions east and west when explaining righteousness.”",
+    "answer": "Zakat is taken from the wealthy for the poor",
+    "explanation": "Zakat is taken from the wealthy for the poor. The instruction followed teaching about prayer.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_map",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1395"
     ]
   },
   {

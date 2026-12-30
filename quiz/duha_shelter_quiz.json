@@ -138,63 +138,64 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Place on the Team”? “She means to be kind, so she has written his name beside what she thinks is the easiest job.”",
+    "question": "How does remembering the Prophet’s early life shape our duty to orphans?",
     "options": [
-      "Bilal gets to use something he knows.",
-      "His friend likes drawing and takes the labels.",
-      "The captain, Maryam, knows that Bilal’s father has died."
+      "Past hardship removes duties to others",
+      "Receiving protection should inspire protection of others",
+      "Protection is owed only to relatives"
     ],
-    "answer": "The captain, Maryam, knows that Bilal’s father has died.",
-    "explanation": "The captain, Maryam, knows that Bilal’s father has died. She means to be kind, so she has written his name beside what she thinks is the easiest job.",
+    "answer": "Receiving protection should inspire protection of others",
+    "explanation": "The reminder of shelter is followed by a warning against mistreating an orphan.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "duha_shelter",
     "sourceIds": [
       "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "93:6-9"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Place on the Team”?",
+    "question": "What do we learn about the duty that follows the memory of shelter from Surah Ad-Dhuhaa?",
     "options": [
-      "Maryam hands each child a blank card to fill in.",
-      "After rain, Bilal finds three trails in the mud.",
-      "Safiya suggests another card about Maryam herself."
+      "Allah considers hearts and actions",
+      "Ask Allah to bless their provision",
+      "An orphan must never be mistreated"
     ],
-    "answer": "Maryam hands each child a blank card to fill in.",
-    "explanation": "In “A Place on the Team” we read, “Maryam hands each child a blank card to fill in.”",
+    "answer": "An orphan must never be mistreated",
+    "explanation": "An orphan must never be mistreated. A guardian stops a family member from bullying a parentless child.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "duha_shelter",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "93:9"
     ]
   },
   {
-    "question": "What word is missing from this line? She asks both ____ which job they want.",
+    "question": "What does Qur’an 93:7 teach about receiving guidance in Ad-Duha?",
     "options": [
-      "traders",
-      "children",
-      "visitors"
+      "The Prophet ﷺ was reminded that Allah guided him",
+      "The Qur’an names parents among the recipients",
+      "The Prophet ﷺ served his family"
     ],
-    "answer": "children",
-    "explanation": "She asks both children which job they want.",
+    "answer": "The Prophet ﷺ was reminded that Allah guided him",
+    "explanation": "The Prophet ﷺ was reminded that Allah guided him. Finding the right path is itself a blessing.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "duha_shelter",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "93:7"
     ]
   }
 ]

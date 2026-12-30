@@ -129,24 +129,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Turn at the Water”? “The next verse warns them against harming her.”",
+    "question": "What did Salih announce about the she-camel and the community’s drinking water?",
     "options": [
-      "The other draws a calendar beside it.",
-      "The teacher asks what a line through the pool might suggest.",
-      "In 26:155, the she-camel has a turn to drink and the people have an appointed day."
+      "The people could take the camel’s share",
+      "The water was reserved for travellers",
+      "The camel and the people had separate appointed days"
     ],
-    "answer": "In 26:155, the she-camel has a turn to drink and the people have an appointed day.",
-    "explanation": "In 26:155, the she-camel has a turn to drink and the people have an appointed day. The next verse warns them against harming her.",
+    "answer": "The camel and the people had separate appointed days",
+    "explanation": "Each was entitled to a share of the water.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_turn",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "26:155"
     ]
   },
   {
@@ -192,24 +192,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? The ____ reads 54:27–28, where the she-camel is described as a test and the turns at the water are emphasised.",
+    "question": "What does Qur’an 11:65 teach about the warning after harming the camel?",
     "options": [
-      "class",
-      "household",
-      "group"
+      "Allah reassured Musa when he felt afraid",
+      "Do not treat people with arrogance",
+      "Salih announced a respite of three days"
     ],
-    "answer": "class",
-    "explanation": "The class reads 54:27–28, where the she-camel is described as a test and the turns at the water are emphasised.",
+    "answer": "Salih announced a respite of three days",
+    "explanation": "Salih announced a respite of three days. The final warning specified a short period at home.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_turn",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "11:65"
     ]
   }
 ]

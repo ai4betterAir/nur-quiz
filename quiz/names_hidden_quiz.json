@@ -139,23 +139,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Spoonful of Cookie Dough”? “Allah knew what happened before she came in, too.”",
+    "question": "Which pair of divine names accompanies the First and the Last?",
     "options": [
-      "Auntie saw the mess when she came in.",
-      "Her spoon caught the edge of the bowl.",
-      "I was afraid you wouldn’t let me bake again, so I blamed the cat."
+      "The Hearing and the Seeing",
+      "The Forgiving and the Merciful",
+      "The Manifest and the Hidden"
     ],
-    "answer": "Auntie saw the mess when she came in.",
-    "explanation": "Auntie saw the mess when she came in. Allah knew what happened before she came in, too.",
+    "answer": "The Manifest and the Hidden",
+    "explanation": "The verse ends by affirming Allah’s complete knowledge.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "names_hidden",
     "sourceIds": [
-      "passage-1",
       "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "57:3"
     ]
   },
   {

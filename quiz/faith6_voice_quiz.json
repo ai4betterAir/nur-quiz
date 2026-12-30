@@ -176,22 +176,24 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? It describes a group of jinn listening to the Qur’an and believing in its ____.",
+    "question": "What do we learn about jinn hearing revelation from Qur’an 72:1–2?",
     "options": [
-      "support",
-      "mercy",
-      "guidance"
+      "A group listened to the Qur’an and believed",
+      "No person knows in which land they will die",
+      "A committee prepared copies from sheets kept by Hafsah"
     ],
-    "answer": "guidance",
-    "explanation": "It describes a group of jinn listening to the Qur’an and believing in its guidance.",
+    "answer": "A group listened to the Qur’an and believed",
+    "explanation": "A group listened to the Qur’an and believed. They recognised guidance and rejected associating partners with Allah.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_voice",
     "sourceIds": [
       "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "72:1-2"
     ]
   }
 ]

@@ -136,14 +136,14 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Who Kept the Bean Alive?”?",
+    "question": "How does Allah’s independence differ from the condition of human beings?",
     "options": [
-      "Yusuf writes Zamzam on all three pages and adds a timeline.",
-      "People need Allah, who is free of need and worthy of praise.",
-      "After several days of watering, tiny green shoots appear."
+      "People can live without provision",
+      "People need Allah while He needs no one",
+      "Allah depends on people’s generosity"
     ],
-    "answer": "People need Allah, who is free of need and worthy of praise.",
-    "explanation": "In “Who Kept the Bean Alive?” we read, “People need Allah, who is free of need and worthy of praise.”",
+    "answer": "People need Allah while He needs no one",
+    "explanation": "The verse also describes Him as worthy of all praise.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -151,6 +151,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "35:15"
     ]
   },
   {
@@ -175,21 +178,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Under his ____ Sami writes, “I cared for the bean with what Allah gave me.”",
+    "question": "What do we learn about provision for creatures from Qur’an 11:6?",
     "options": [
-      "drawing",
-      "notebook",
-      "picture"
+      "The Prophet ﷺ asked for rain around the community",
+      "The surah praises Allah for sending down the Book",
+      "Every creature depends on Allah for sustenance"
     ],
-    "answer": "picture",
-    "explanation": "Under his picture Sami writes, “I cared for the bean with what Allah gave me.”",
+    "answer": "Every creature depends on Allah for sustenance",
+    "explanation": "Every creature depends on Allah for sustenance. Allah knows where creatures live and rest.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_sprout",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "11:6"
     ]
   }
 ]

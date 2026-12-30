@@ -155,21 +155,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Later they read the verse about taking provisions for ____.",
+    "question": "The verse describes travellers on foot and on mounts. Which point about the call to pilgrimage does this illustrate?",
     "options": [
-      "pilgrimage",
-      "death",
-      "arrival"
+      "People come by different means from distant places",
+      "People seated by the road must avoid causing harm",
+      "People burdened by debt are a named category"
     ],
-    "answer": "pilgrimage",
-    "explanation": "Later they read the verse about taking provisions for pilgrimage.",
+    "answer": "People come by different means from distant places",
+    "explanation": "People come by different means from distant places. The verse describes travellers on foot and on mounts.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_packing",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "22:27"
     ]
   },
   {

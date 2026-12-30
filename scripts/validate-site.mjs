@@ -100,14 +100,13 @@ const clean = text => text.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}
 const decode = text => text.replaceAll("&quot;", '"').replaceAll("&lt;", "<")
   .replaceAll("&gt;", ">").replaceAll("&amp;", "&");
 
-function checkLesson(id, quiz, paragraphs) {
+function checkLesson(id, quiz) {
   if (lessons.has(id)) errors.push("Repeated lesson " + id);
   lessons.add(id);
   if (!Array.isArray(quiz) || quiz.length < 10) {
     errors.push(id + " needs at least ten questions");
     return;
   }
-  const passage = paragraphs && clean(paragraphs.join(" "));
   for (const [i, row] of quiz.entries()) {
     const at = id + " question " + (i + 1);
     if (!Array.isArray(row) || row.length < 4 || row.some(x => typeof x !== "string" || !x.trim())) {
@@ -134,16 +133,9 @@ function checkLesson(id, quiz, paragraphs) {
     const choices = row.slice(1, -1).map(x => x.trim().normalize("NFKC").toLowerCase());
     if (new Set(choices).size !== choices.length) errors.push(at + " repeats a choice");
     if (clean(row.at(-1)) === clean(answer)) errors.push(at + " needs an explanation beyond the answer");
-    if (!passage) continue;
-    if (/^Which (sentence appears word for word|line is quoted|sentence is taken directly)/.test(question)) {
-      const inText = row.slice(1, -1).filter(choice => passage.includes(clean(choice)));
-      if (inText.length !== 1 || inText[0] !== answer) errors.push(at + " has no unique quotation");
-    }
-    if (question.startsWith("Which sentence comes immediately ")) {
-      const quote = question.split("? “").at(-1);
-      const pair = question.startsWith("Which sentence comes immediately before") ?
-        answer + quote : quote + answer;
-      if (!passage.includes(clean(pair))) errors.push(at + " no longer matches the sentence order");
+    // Reject the quotation, missing-word and workbook drills retired in the exercise review.
+    if (/_{3}|^Which (sentence (appears word for word|comes immediately|is taken directly)|line is quoted|answer matches the clue)|which clue matches/i.test(question)) {
+      errors.push(at + " uses a retired reading or workbook exercise");
     }
   }
 }
@@ -153,7 +145,7 @@ for (const [, id, data] of dashboard.matchAll(/data-life="([^"]+)" data-test="([
 }
 for (const [, file] of dashboard.matchAll(/data-collection="(assets\/topics-[\w-]+\.json)\?v=[^"]+"/g)) {
   for (const [id, lesson] of Object.entries(JSON.parse(read(file)))) {
-    checkLesson(id, lesson.quiz, lesson.paragraphs);
+    checkLesson(id, lesson.quiz);
     const {quizBank} = JSON.parse(read("stories/" + id + ".json"));
     const questions = JSON.parse(read("quiz/" + quizBank + "_quiz.json"));
     for (const [i, q] of questions.entries()) {

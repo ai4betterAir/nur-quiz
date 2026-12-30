@@ -139,63 +139,64 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Two People at the Book Table”? “We can pay attention to our words even when we cannot give someone what they want.”",
+    "question": "What can be better than a charitable gift followed by hurtful words?",
     "options": [
-      "The younger reader points to a word.",
-      "The booklet gives two examples.",
-      "To rebuke someone is to speak sharply to them."
+      "A public account of the person’s needs",
+      "A second gift with another reminder",
+      "A kind word and forgiveness"
     ],
-    "answer": "The booklet gives two examples.",
-    "explanation": "We can pay attention to our words even when we cannot give someone what they want. The booklet gives two examples.",
+    "answer": "A kind word and forgiveness",
+    "explanation": "The dignity of the person asking matters even when no money changes hands.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "duha_asking",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "2:263"
     ]
   },
   {
-    "question": "Who has seen it before but is unsure of its meaning?",
+    "question": "How should someone waiting for provision respond when unable to help?",
     "options": [
-      "Zaynab",
-      "Huda",
-      "Harun"
+      "Speak gently to the person in need",
+      "Make a promise you cannot keep",
+      "Criticise the person for asking"
     ],
-    "answer": "Huda",
-    "explanation": "Huda has seen it before but is unsure of its meaning.",
+    "answer": "Speak gently to the person in need",
+    "explanation": "A lack of resources does not prevent a considerate reply.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "duha_asking",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "17:28"
     ]
   },
   {
-    "question": "Which line is quoted from “Two People at the Book Table”?",
+    "question": "What do we learn about responding to a person who asks from Qur’an 93:10?",
     "options": [
-      "The pupil who lost her place also needs help getting it back.",
-      "A shopkeeper gives Huda ten cards with Arabic number words.",
-      "The writer encourages a courteous answer in both situations."
+      "Do not despair of Allah’s mercy",
+      "Do not claim more than you know",
+      "Do not drive a petitioner away harshly"
     ],
-    "answer": "The writer encourages a courteous answer in both situations.",
-    "explanation": "In “Two People at the Book Table” we read, “The writer encourages a courteous answer in both situations.”",
+    "answer": "Do not drive a petitioner away harshly",
+    "explanation": "Do not drive a petitioner away harshly. A volunteer explains kindly that no parcels remain.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "duha_asking",
     "sourceIds": [
       "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "93:10"
     ]
   }
 ]

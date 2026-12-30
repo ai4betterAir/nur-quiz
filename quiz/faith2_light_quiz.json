@@ -116,22 +116,24 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Five Windows of Light”?",
+    "question": "What makes the timing of prayer a religious responsibility?",
     "options": [
-      "A request for forgiveness belongs in her own prayers too.",
-      "Even his oldest story starts long after the sky was made.",
-      "Qur’an 4:103 teaches that prayers have appointed times."
+      "Only the first prayer has a time",
+      "The busiest person chooses for everyone",
+      "Allah prescribed prayer at appointed times"
     ],
-    "answer": "Qur’an 4:103 teaches that prayers have appointed times.",
-    "explanation": "In “Five Windows of Light” we read, “Qur’an 4:103 teaches that prayers have appointed times.”",
+    "answer": "Allah prescribed prayer at appointed times",
+    "explanation": "The instruction follows guidance on prayer in situations of danger.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_light",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "4:103"
     ]
   },
   {
@@ -156,41 +158,43 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Her ____ mixes up the prayer labels.",
+    "question": "What do we learn about a deed particularly beloved to Allah from Sahih al-Bukhari 527?",
     "options": [
-      "grandson",
-      "cousin",
-      "grandfather"
+      "Approach calmly without running",
+      "Offer prayer at its proper time",
+      "The Prophet ﷺ began with takbir"
     ],
-    "answer": "cousin",
-    "explanation": "Her cousin mixes up the prayer labels.",
+    "answer": "Offer prayer at its proper time",
+    "explanation": "Offer prayer at its proper time. Ibn Masud asked which action was most beloved.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_light",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:527"
     ]
   },
   {
-    "question": "Which word did the author use here? Fajr belongs at dawn, Ẓuhr after midday and ʿAṣr in the ____.",
+    "question": "Which statement about prayer and character is supported by Qur’an 29:45?",
     "options": [
-      "moment",
-      "evening",
-      "afternoon"
+      "Prayer restrains shameful and wrong conduct",
+      "The Prophet ﷺ liked beginning on the right",
+      "Mosques have a special place of honour"
     ],
-    "answer": "afternoon",
-    "explanation": "Fajr belongs at dawn, Ẓuhr after midday and ʿAṣr in the afternoon.",
+    "answer": "Prayer restrains shameful and wrong conduct",
+    "explanation": "Prayer restrains shameful and wrong conduct. Worship should influence behaviour after leaving the mosque.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_light",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "29:45"
     ]
   }
 ]

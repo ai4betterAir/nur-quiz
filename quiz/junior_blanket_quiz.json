@@ -160,41 +160,44 @@
     ]
   },
   {
-    "question": "Which line is quoted from “After the Cave”?",
+    "question": "What did Khadijah recall to reassure the Prophet ﷺ after the first revelation?",
     "options": [
-      "At reading time, Salma hears two accounts of care in the life of the Prophet Muḥammad ﷺ.",
-      "Allah caused the traveller to die and brought him back to life a hundred years later.",
-      "The verse reminds believers that messengers before Muḥammad ﷺ had also passed away."
+      "His generosity and support for people in distress",
+      "His influence over the guards",
+      "His success in competitions"
     ],
-    "answer": "At reading time, Salma hears two accounts of care in the life of the Prophet Muḥammad ﷺ.",
-    "explanation": "In “After the Cave” we read, “At reading time, Salma hears two accounts of care in the life of the Prophet Muḥammad ﷺ.”",
+    "answer": "His generosity and support for people in distress",
+    "explanation": "She drew on his established character to give him comfort.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_blanket",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:3"
     ]
   },
   {
-    "question": "Which word did the author use here? Once his ____ eased, he told Khadījah what had happened.",
+    "question": "Which point about the promise of a better Hereafter is made in Qur’an 93:4?",
     "options": [
-      "encounter",
-      "fear",
-      "order"
+      "What lies ahead is better for the Prophet ﷺ than this life",
+      "Barirah was free to decline a personal intercession",
+      "Driving away an orphan is linked to denying the Judgement"
     ],
-    "answer": "fear",
-    "explanation": "Once his fear eased, he told Khadījah what had happened.",
+    "answer": "What lies ahead is better for the Prophet ﷺ than this life",
+    "explanation": "What lies ahead is better for the Prophet ﷺ than this life. Present hardship does not decide the final outcome.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_blanket",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "93:4"
     ]
   }
 ]

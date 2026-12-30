@@ -109,108 +109,108 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Largest in the story” in “When the Brightest Light Set”?",
+    "question": "What did Ibrahim say he needed to avoid going astray?",
     "options": [
-      "Star",
-      "Moon",
-      "Sun"
+      "Guidance from his Lord",
+      "Directions from a traveller",
+      "Permission from the rulers"
     ],
-    "answer": "Sun",
-    "explanation": "In Qur’an 6:78 the sun appears greater than the lights seen earlier. It too sets, which matters to Ibrahim’s argument.",
+    "answer": "Guidance from his Lord",
+    "explanation": "He acknowledged this need after observing the moon set.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_setting",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "6:77"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “When the Brightest Light Set”? “Ibrāhīm turned in worship to the One who made the heavens and the earth.”",
+    "question": "Which light did Ibrahim observe when darkness first covered him?",
     "options": [
-      "Then the moon rose, and it too disappeared.",
-      "Yet even the sun went down.",
-      "Next came the sun."
+      "The moon",
+      "A star",
+      "The sun"
     ],
-    "answer": "Yet even the sun went down.",
-    "explanation": "Yet even the sun went down. Ibrāhīm turned in worship to the One who made the heavens and the earth.",
+    "answer": "A star",
+    "explanation": "The account begins with a star before turning to the moon and sun.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_setting",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "6:76"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “When the Brightest Light Set”?",
+    "question": "What feature of the star made it unfit for worship in Ibrahim’s argument?",
     "options": [
-      "Ibrāhīm watched it until it set.",
-      "Imagine a group of dark horses.",
-      "At midday he came down for Ẓuhr."
+      "It disappeared from sight",
+      "It grew larger than the moon",
+      "It lit the whole earth"
     ],
-    "answer": "Ibrāhīm watched it until it set.",
-    "explanation": "In “When the Brightest Light Set” we read, “Ibrāhīm watched it until it set.”",
+    "answer": "It disappeared from sight",
+    "explanation": "Ibrahim rejected attachment to lights that set.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_setting",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "6:76"
     ]
   },
   {
-    "question": "What word is missing from this line? A star appeared in the ____.",
+    "question": "What did Ibrahim tell his people when the sun set?",
     "options": [
-      "dark",
-      "passage",
-      "card"
+      "He asked them for a larger idol",
+      "He chose the sun as a permanent guide",
+      "He disowned the partners they associated with Allah"
     ],
-    "answer": "dark",
-    "explanation": "A star appeared in the dark.",
+    "answer": "He disowned the partners they associated with Allah",
+    "explanation": "Even the greatest visible light was part of creation.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_setting",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "6:78"
     ]
   },
   {
-    "question": "Which word completes this line as written? Then the moon rose, and it too ____.",
+    "question": "To whom did Ibrahim turn in sincere devotion after observing the heavenly lights?",
     "options": [
-      "addressed",
-      "disappeared",
-      "explained"
+      "The Originator of the heavens and earth",
+      "The ruler of his home town",
+      "The brightest object in the sky"
     ],
-    "answer": "disappeared",
-    "explanation": "Then the moon rose, and it too disappeared.",
+    "answer": "The Originator of the heavens and earth",
+    "explanation": "He distinguished the Creator from the things people could see.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_setting",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
       "book"
+    ],
+    "references": [
+      "6:79"
     ]
   }
 ]

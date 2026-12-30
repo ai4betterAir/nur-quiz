@@ -117,22 +117,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Reward on the Road”? “On the road from Egypt, Yūsuf’s brothers hear a call and turn back.”",
+    "question": "What reward did the herald offer to anyone returning the missing royal measure?",
     "options": [
-      "The speaker guarantees the reward.",
-      "They tell her what is missing and what is offered for its return.",
-      "They ask what has been lost."
+      "A camel load of provisions",
+      "A chest of silver",
+      "A new garment"
     ],
-    "answer": "They ask what has been lost.",
-    "explanation": "On the road from Egypt, Yūsuf’s brothers hear a call and turn back. They ask what has been lost.",
+    "answer": "A camel load of provisions",
+    "explanation": "The herald personally guaranteed the reward.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_cup",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "12:71-72"
     ]
   },
   {

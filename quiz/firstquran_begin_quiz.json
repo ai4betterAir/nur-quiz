@@ -120,79 +120,85 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “When Allah Wills”? “When He decides that something should exist, He commands it to be, and it is.”",
+    "question": "What determines whether something comes into existence at Allah’s command?",
     "options": [
-      "Hana looks from her little paper sky to the real one outside.",
-      "Hana sits under a window full of stars.",
-      "Her father reads from Sūrat al-Baqarah."
+      "The agreement of the witnesses",
+      "The length of the waiting period",
+      "Allah’s will"
     ],
-    "answer": "Hana looks from her little paper sky to the real one outside.",
-    "explanation": "When He decides that something should exist, He commands it to be, and it is. Hana looks from her little paper sky to the real one outside.",
+    "answer": "Allah’s will",
+    "explanation": "When He wills something He need only command it to be.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_begin",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "36:82"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “When Allah Wills”?",
+    "question": "What does Allah originate in the description of His creative power?",
     "options": [
-      "Hana looks at the class number on the notice.",
-      "Mariam finds a passage in Sūrat Ṭā Hā.",
-      "Hana sits under a window full of stars."
+      "Only the mountains and rivers",
+      "A single city and its roads",
+      "The heavens and the earth"
     ],
-    "answer": "Hana sits under a window full of stars.",
-    "explanation": "In “When Allah Wills” we read, “Hana sits under a window full of stars.”",
+    "answer": "The heavens and the earth",
+    "explanation": "The verse identifies Allah as their Originator before describing His command.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_begin",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:117"
     ]
   },
   {
-    "question": "What word is missing from this line? Her ____ reads from Sūrat al-Baqarah.",
+    "question": "Why does the creation of the heavens and earth answer doubt about resurrection?",
     "options": [
-      "grandson",
-      "nephew",
-      "father"
+      "Creation only happens once",
+      "The earth must remain unchanged",
+      "Their Creator can create human beings again"
     ],
-    "answer": "father",
-    "explanation": "Her father reads from Sūrat al-Baqarah.",
+    "answer": "Their Creator can create human beings again",
+    "explanation": "The argument moves from the vast creation to Allah’s power to restore life.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_begin",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "36:81-82"
     ]
   },
   {
-    "question": "What word is missing from this line? She needs ____, glue and silver paper.",
+    "question": "How does the Qur’an describe the certainty of Allah’s creative command?",
     "options": [
-      "cards",
-      "scissors",
-      "boxes"
+      "What is created needs no further care",
+      "What Allah commands to be comes into existence",
+      "Human permission must be obtained first"
     ],
-    "answer": "scissors",
-    "explanation": "She needs scissors, glue and silver paper.",
+    "answer": "What Allah commands to be comes into existence",
+    "explanation": "His will does not depend on the help of creation.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_begin",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "16:40"
     ]
   }
 ]

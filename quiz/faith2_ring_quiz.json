@@ -94,14 +94,14 @@
     ]
   },
   {
-    "question": "What does “journey” mean in this sentence? “Qur’an 17:1 describes the night journey from the Sacred Mosque to the Farthest Mosque.”",
+    "question": "Which two prophets welcomed Muhammad ﷺ together in the second heaven?",
     "options": [
-      "Travel from one place to another",
-      "A piece of work to do",
-      "Something taught or learnt"
+      "Yahya and Isa",
+      "Musa and Harun",
+      "Dawud and Sulayman"
     ],
-    "answer": "Travel from one place to another",
-    "explanation": "Here “journey” means “travel from one place to another”. Qur’an 17:1 describes the night journey from the Sacred Mosque to the Farthest Mosque.",
+    "answer": "Yahya and Isa",
+    "explanation": "The report describes them as cousins.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -109,17 +109,20 @@
     "sourceIds": [
       "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:162a"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Ring and the Gate”? “She uses them to keep two parts of the Prophet’s Night Journey and ascent in order.”",
+    "question": "Whom did the Prophet ﷺ meet leaning against the Much-Frequented House in the seventh heaven?",
     "options": [
-      "He then entered the mosque and prayed two units.",
-      "Qur’an 17:1 describes the night journey from the Sacred Mosque to the Farthest Mosque.",
-      "In her notebook Maryam draws a small ring and a tall gate."
+      "Musa",
+      "Yusuf",
+      "Ibrahim"
     ],
-    "answer": "In her notebook Maryam draws a small ring and a tall gate.",
-    "explanation": "In her notebook Maryam draws a small ring and a tall gate. She uses them to keep two parts of the Prophet’s Night Journey and ascent in order.",
+    "answer": "Ibrahim",
+    "explanation": "The account describes angels entering that House in great numbers.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -127,17 +130,20 @@
     "sourceIds": [
       "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:162a"
     ]
   },
   {
-    "question": "Which line is quoted from “The Ring and the Gate”?",
+    "question": "What did the Prophet ﷺ see growing at the furthest boundary during the ascent?",
     "options": [
-      "Al-ʿAbbās, the Prophet’s uncle, asked for a share.",
-      "Maryam adds a small speech bubble beside the gate.",
-      "Around both he draws a wide ring for the believers."
+      "A lote tree",
+      "A grapevine",
+      "An olive tree"
     ],
-    "answer": "Maryam adds a small speech bubble beside the gate.",
-    "explanation": "In “The Ring and the Gate” we read, “Maryam adds a small speech bubble beside the gate.”",
+    "answer": "A lote tree",
+    "explanation": "The report describes the great leaves and fruit of Sidrat al-Muntaha.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -145,17 +151,20 @@
     "sourceIds": [
       "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:162a"
     ]
   },
   {
-    "question": "Which word completes this line as written? In the report narrated by Anas, the Prophet ﷺ secured his mount, al-Burāq, to a ring used by the ____ in Jerusalem.",
+    "question": "Which point about the ascension and prayer is made in Sahih Muslim 162a?",
     "options": [
-      "heavens",
-      "points",
-      "prophets"
+      "Five daily prayers were prescribed",
+      "Allah has created a remedy for disease",
+      "Remember Allah and be grateful to Him"
     ],
-    "answer": "prophets",
-    "explanation": "In the report narrated by Anas, the Prophet ﷺ secured his mount, al-Burāq, to a ring used by the prophets in Jerusalem.",
+    "answer": "Five daily prayers were prescribed",
+    "explanation": "Five daily prayers were prescribed. The account describes Musa advising the Prophet ﷺ.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -163,24 +172,30 @@
     "sourceIds": [
       "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:162a"
     ]
   },
   {
-    "question": "What word is missing from this line? He then entered the ____ and prayed two units.",
+    "question": "What does Qur’an 17:1 teach about the Night Journey?",
     "options": [
-      "library",
-      "house",
-      "mosque"
+      "Allah promises increase to those who are grateful",
+      "Allah took His servant from the Sacred Mosque to Al-Aqsa",
+      "Allah created people from earth and returns them to it"
     ],
-    "answer": "mosque",
-    "explanation": "He then entered the mosque and prayed two units.",
+    "answer": "Allah took His servant from the Sacred Mosque to Al-Aqsa",
+    "explanation": "Allah took His servant from the Sacred Mosque to Al-Aqsa. The journey revealed signs of Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_ring",
     "sourceIds": [
-      "text-2",
+      "text-1",
       "book"
+    ],
+    "references": [
+      "17:1"
     ]
   }
 ]

@@ -140,95 +140,87 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Between Two Mountains”? “The attackers could neither climb over the barrier nor pierce it.”",
+    "question": "What did Dhul-Qarnayn predict would ultimately happen to his barrier?",
     "options": [
-      "They blew until the iron glowed, and he poured molten copper over it.",
-      "Dhul-Qarnayn called it a mercy from his Lord.",
-      "He asked them to help with their strength."
+      "It would grow into a mountain",
+      "It would stand for ever",
+      "Allah would level it at the appointed time"
     ],
-    "answer": "They blew until the iron glowed, and he poured molten copper over it.",
-    "explanation": "They blew until the iron glowed, and he poured molten copper over it. The attackers could neither climb over the barrier nor pierce it.",
+    "answer": "Allah would level it at the appointed time",
+    "explanation": "He described the barrier as mercy from his Lord and acknowledged its limits.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_barrier",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
       "text-6",
       "book"
+    ],
+    "references": [
+      "18:98"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Between Two Mountains”?",
+    "question": "Which metal did Dhul-Qarnayn request in large pieces?",
     "options": [
-      "The verse teaches that relief from harm is in Allah’s power and that good comes from Him.",
-      "After Ayyūb called on his Lord, he was directed to cool water for washing and drinking.",
-      "Between two mountains, Dhul-Qarnayn met people troubled by the harm caused by Yaʾjūj and Maʾjūj."
+      "Iron",
+      "Gold",
+      "Silver"
     ],
-    "answer": "Between two mountains, Dhul-Qarnayn met people troubled by the harm caused by Yaʾjūj and Maʾjūj.",
-    "explanation": "In “Between Two Mountains” we read, “Between two mountains, Dhul-Qarnayn met people troubled by the harm caused by Yaʾjūj and Maʾjūj.”",
+    "answer": "Iron",
+    "explanation": "He used the pieces to fill the gap between the mountain sides.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_barrier",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "18:96"
     ]
   },
   {
-    "question": "Which word completes this line as written? He knew that when Allah’s ____ came, even that barrier would be levelled.",
+    "question": "Which two groups were accused of spreading corruption beyond the barrier?",
     "options": [
-      "scale",
-      "sign",
-      "promise"
+      "Ad and Thamud",
+      "Quraysh and Jurhum",
+      "Yaʾjuj and Maʾjuj"
     ],
-    "answer": "promise",
-    "explanation": "He knew that when Allah’s promise came, even that barrier would be levelled.",
+    "answer": "Yaʾjuj and Maʾjuj",
+    "explanation": "The community asked Dhul-Qarnayn to separate them from these groups.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_barrier",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "18:94"
     ]
   },
   {
-    "question": "Which word did the author use here? They brought ____ of iron to fill the gap.",
+    "question": "Why was the barrier effective against those outside it?",
     "options": [
-      "metres",
-      "blocks",
-      "reports"
+      "They could neither climb it nor pierce it",
+      "They could not find its location",
+      "They could cross only in winter"
     ],
-    "answer": "blocks",
-    "explanation": "They brought blocks of iron to fill the gap.",
+    "answer": "They could neither climb it nor pierce it",
+    "explanation": "The account describes both routes through the defences as blocked.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_barrier",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "18:97"
     ]
   }
 ]

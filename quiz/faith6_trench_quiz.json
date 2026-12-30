@@ -140,23 +140,23 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Line Across Open Ground”?",
+    "question": "Which statement about the believers seeing the confederates is supported by Qur’an 33:22?",
     "options": [
-      "Some who crossed felt too weak to face Jālūt and his forces.",
-      "A learner in one city could become a teacher in another.",
-      "Allah sent a wind and help the believers could not see."
+      "They recognised what Allah and His Messenger had promised",
+      "The Prophet ﷺ asked whether he had conveyed the message",
+      "Allah gave food against hunger and safety against fear"
     ],
-    "answer": "Allah sent a wind and help the believers could not see.",
-    "explanation": "In “A Line Across Open Ground” we read, “Allah sent a wind and help the believers could not see.”",
+    "answer": "They recognised what Allah and His Messenger had promised",
+    "explanation": "They recognised what Allah and His Messenger had promised. The sight increased their faith and submission.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_trench",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
-      "ref-3",
       "book"
+    ],
+    "references": [
+      "33:22"
     ]
   },
   {
@@ -180,23 +180,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? The Qur’an describes the fear and uncertainty people felt as the ____ continued.",
+    "question": "Which statement about the digging of the trench is supported by Sahih al-Bukhari 4100?",
     "options": [
-      "encouragement",
-      "difference",
-      "danger"
+      "The emigrants and helpers worked together despite hardship",
+      "The Prophet ﷺ removed idols around the House",
+      "The Messenger made the revelation clear to people"
     ],
-    "answer": "danger",
-    "explanation": "The Qur’an describes the fear and uncertainty people felt as the danger continued.",
+    "answer": "The emigrants and helpers worked together despite hardship",
+    "explanation": "The emigrants and helpers worked together despite hardship. The Prophet ﷺ saw their fatigue and hunger.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_trench",
     "sourceIds": [
-      "ref-1",
       "ref-2",
-      "ref-3",
       "book"
+    ],
+    "references": [
+      "bukhari:4100"
     ]
   }
 ]

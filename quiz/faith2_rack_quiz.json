@@ -138,22 +138,24 @@
     ]
   },
   {
-    "question": "Which line is quoted from “An Arrow on the Shoe Rack”?",
+    "question": "The supplication mentions the promised station of praise. How does this relate to the prayer after the adhan?",
     "options": [
-      "The mosque is near Mariam’s house.",
-      "Tonight he put the shoes neatly together.",
-      "Sam puts a paper menu at each place."
+      "Allah loves those who purify themselves",
+      "Clean up and avoid pushing between worshippers",
+      "Ask Allah to grant Muhammad ﷺ Al-Wasilah"
     ],
-    "answer": "The mosque is near Mariam’s house.",
-    "explanation": "In “An Arrow on the Shoe Rack” we read, “The mosque is near Mariam’s house.”",
+    "answer": "Ask Allah to grant Muhammad ﷺ Al-Wasilah",
+    "explanation": "Ask Allah to grant Muhammad ﷺ Al-Wasilah. The supplication mentions the promised station of praise.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_rack",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:614"
     ]
   },
   {
@@ -177,22 +179,24 @@
     ]
   },
   {
-    "question": "Which word did the author use here? At the mosque entrance they ask Allah to open the ____ of His mercy.",
+    "question": "What does the prayer taught for entering a mosque ask Allah to open?",
     "options": [
-      "pebbles",
-      "doors",
-      "friends"
+      "The doors of worldly fame",
+      "The doors of the market",
+      "The doors of His mercy"
     ],
-    "answer": "doors",
-    "explanation": "At the mosque entrance they ask Allah to open the doors of His mercy.",
+    "answer": "The doors of His mercy",
+    "explanation": "The prayer for leaving asks Allah for His favour.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_rack",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:713a"
     ]
   }
 ]

@@ -118,22 +118,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Tray in the Middle”? “At the table, two cousins start arguing about the last good seat.”",
+    "question": "Which statement about insults during a fast is supported by Sahih al-Bukhari 1904?",
     "options": [
-      "Now she is getting ready for ifṭār, the meal that breaks the fast.",
-      "Salma offers the nearer plate to a guest.",
-      "At sunset the people fasting can break their fast promptly."
+      "God-consciousness matters more than outward finery",
+      "The poor and needy are among the named groups",
+      "Avoid quarrelling and say that you are fasting"
     ],
-    "answer": "Now she is getting ready for ifṭār, the meal that breaks the fast.",
-    "explanation": "Now she is getting ready for ifṭār, the meal that breaks the fast. At the table, two cousins start arguing about the last good seat.",
+    "answer": "Avoid quarrelling and say that you are fasting",
+    "explanation": "Avoid quarrelling and say that you are fasting. A fasting person ends an argument without trading abuse.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_tray",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1904"
     ]
   },
   {
@@ -158,22 +160,23 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Tray in the Middle”?",
+    "question": "What do we learn about eating forgetfully while fasting from Sahih al-Bukhari 1933?",
     "options": [
-      "A new entry then introduces Salmā.",
-      "Uncle Musa is fasting in Ramadan.",
-      "Salma’s aunt is fasting in Ramadan."
+      "Wear suitable clothing for prayer",
+      "Complete the fast after remembering",
+      "Mention Allah’s name before eating"
     ],
-    "answer": "Salma’s aunt is fasting in Ramadan.",
-    "explanation": "In “The Tray in the Middle” we read, “Salma’s aunt is fasting in Ramadan.”",
+    "answer": "Complete the fast after remembering",
+    "explanation": "Complete the fast after remembering. A person who forgot and drank water resumes fasting.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_tray",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1933"
     ]
   },
   {

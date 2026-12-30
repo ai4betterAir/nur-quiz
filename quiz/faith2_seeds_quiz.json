@@ -119,23 +119,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Two Labels for One Tray”? “The class reads Qur’an 22:5 about rain falling on lifeless earth and plants growing.”",
+    "question": "What do we learn about the pillars of faith from Sahih Muslim 8a?",
     "options": [
-      "Verse 7 speaks of Allah raising those in the graves.",
-      "Nadia clips the two labels together.",
-      "A shoot helps Nadia picture life appearing where she could see none."
+      "People have been given only a little knowledge",
+      "The sun and moon each travel in an orbit",
+      "Belief includes angels and revealed books"
     ],
-    "answer": "Verse 7 speaks of Allah raising those in the graves.",
-    "explanation": "The class reads Qur’an 22:5 about rain falling on lifeless earth and plants growing. Verse 7 speaks of Allah raising those in the graves.",
+    "answer": "Belief includes angels and revealed books",
+    "explanation": "Belief includes angels and revealed books. Jibril asked about iman as well as Islam.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_seeds",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
       "book"
+    ],
+    "references": [
+      "muslim:8a"
     ]
   },
   {
@@ -159,23 +160,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? In the hadith of Jibrīl the Prophet ﷺ names the Last Day among the ____.",
+    "question": "Which point about small wrongs is made in Surah Az-Zalzala?",
     "options": [
-      "beliefs",
-      "passages",
-      "pencils"
+      "Allah neither begets nor was born",
+      "Ask Allah to increase you in knowledge",
+      "Even a speck of evil will be seen"
     ],
-    "answer": "beliefs",
-    "explanation": "In the hadith of Jibrīl the Prophet ﷺ names the Last Day among the beliefs.",
+    "answer": "Even a speck of evil will be seen",
+    "explanation": "Even a speck of evil will be seen. A child returns a tiny amount taken without permission.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_seeds",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "99:8"
     ]
   },
   {

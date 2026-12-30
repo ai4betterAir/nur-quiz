@@ -151,66 +151,66 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Prayer Beside the Sanctuary”? “Whenever Zakariyyā visited Maryam in her place of worship, he found provisions with her.”",
+    "question": "Who was entrusted with Maryam’s care?",
     "options": [
-      "He asked where they came from.",
-      "He was to remember Allah often.",
-      "Right there, Zakariyyā prayed to his Lord for a good child."
+      "Yunus",
+      "Harun",
+      "Zakariyya"
     ],
-    "answer": "He asked where they came from.",
-    "explanation": "Whenever Zakariyyā visited Maryam in her place of worship, he found provisions with her. He asked where they came from.",
+    "answer": "Zakariyya",
+    "explanation": "He found unexpected provision whenever he entered her sanctuary.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_sanctuary",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "3:37"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Prayer Beside the Sanctuary”?",
+    "question": "What name did the angels announce for Zakariyya’s son?",
     "options": [
-      "At the coast the group found an enormous fish that provided food for many days.",
-      "Zakariyyā kept finding Maryam supplied with provisions in her sanctuary.",
-      "While he stood praying, the angels called him with news of a son named Yaḥyā."
+      "Yahya",
+      "Ishaq",
+      "Ismail"
     ],
-    "answer": "While he stood praying, the angels called him with news of a son named Yaḥyā.",
-    "explanation": "In “A Prayer Beside the Sanctuary” we read, “While he stood praying, the angels called him with news of a son named Yaḥyā.”",
+    "answer": "Yahya",
+    "explanation": "The announcement described him as a righteous prophet.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_sanctuary",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "3:39"
     ]
   },
   {
-    "question": "What word is missing from this line? As a sign, for three ____ he would speak to people only by gestures.",
+    "question": "How long would Zakariyya communicate with people only through gestures as a sign?",
     "options": [
-      "months",
-      "days",
-      "years"
+      "Seven nights",
+      "Forty days",
+      "Three days"
     ],
-    "answer": "days",
-    "explanation": "As a sign, for three days he would speak to people only by gestures.",
+    "answer": "Three days",
+    "explanation": "He was still told to remember his Lord frequently.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_sanctuary",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
       "book"
+    ],
+    "references": [
+      "3:41"
     ]
   }
 ]

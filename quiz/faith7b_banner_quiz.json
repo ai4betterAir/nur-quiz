@@ -115,14 +115,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Four Names Beside One Banner”? “Bilal has three more name cards in his pocket.”",
+    "question": "What description did the Prophet ﷺ use for the leader who took up the banner after the three commanders at Mu’tah?",
     "options": [
-      "Khālid then took up the banner.",
-      "In Anas’s report of Muʾtah, the Prophet ﷺ described Zayd carrying the banner, then Jaʿfar, then Ibn Rawāḥah.",
-      "He leaves a visitor’s claim about the greatest commander of all time out of the caption."
+      "The caller to prayer",
+      "The keeper of the keys",
+      "A sword among the swords of Allah"
     ],
-    "answer": "In Anas’s report of Muʾtah, the Prophet ﷺ described Zayd carrying the banner, then Jaʿfar, then Ibn Rawāḥah.",
-    "explanation": "Bilal has three more name cards in his pocket. In Anas’s report of Muʾtah, the Prophet ﷺ described Zayd carrying the banner, then Jaʿfar, then Ibn Rawāḥah.",
+    "answer": "A sword among the swords of Allah",
+    "explanation": "The report describes Allah granting victory through this leader after the loss of the commanders.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -130,6 +130,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4262"
     ]
   },
   {

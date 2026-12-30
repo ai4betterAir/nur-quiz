@@ -120,22 +120,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Path Between the Graves”? “The group walks quietly and follows the marked path.”",
+    "question": "What sequence connects human life with the earth in Surah Ta-Ha?",
     "options": [
-      "Yasir separates the greeting from the request with a line break.",
-      "A shortcut on the map cuts across a grave.",
-      "The burial section recalls Qur’an 20:55."
+      "Creation from it, return to it and rising from it",
+      "Leaving it forever at death",
+      "Returning to it without resurrection"
     ],
-    "answer": "Yasir separates the greeting from the request with a line break.",
-    "explanation": "Yasir separates the greeting from the request with a line break. The group walks quietly and follows the marked path.",
+    "answer": "Creation from it, return to it and rising from it",
+    "explanation": "Remembering burial also calls a believer to remember being raised again.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_path",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "20:55"
     ]
   },
   {
@@ -160,41 +162,43 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Yasir places the three ideas in order and titles the note “A reminder of ____”.",
+    "question": "A family says inna lillahi wa inna ilayhi rajiʿun. Which teaching about hearing of a loss helps explain this?",
     "options": [
-      "everyone",
-      "resurrection",
-      "team"
+      "Remember that we belong to Allah and return to Him",
+      "Look for it in the last ten nights of Ramadan",
+      "Ask forgiveness for those who preceded us in faith"
     ],
-    "answer": "resurrection",
-    "explanation": "Yasir places the three ideas in order and titles the note “A reminder of resurrection”.",
+    "answer": "Remember that we belong to Allah and return to Him",
+    "explanation": "Remember that we belong to Allah and return to Him. A family says inna lillahi wa inna ilayhi rajiʿun.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_path",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:156"
     ]
   },
   {
-    "question": "Which word completes this line as written? A report about visiting the graveyard includes a greeting of peace to its inhabitants and a request to Allah for well-being for the ____ and those buried there.",
+    "question": "Which point about caring for a bereaved family is made in Sunan Abi Dawud 3132?",
     "options": [
-      "visitors",
-      "scholars",
-      "passengers"
+      "Thank those who help you",
+      "A single final unit makes the total odd",
+      "Others should bring them food"
     ],
-    "answer": "visitors",
-    "explanation": "A report about visiting the graveyard includes a greeting of peace to its inhabitants and a request to Allah for well-being for the visitors and those buried there.",
+    "answer": "Others should bring them food",
+    "explanation": "Others should bring them food. The household of Jafar was occupied by grief.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_path",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "abudawud:3132"
     ]
   }
 ]

@@ -125,83 +125,87 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Water for the orchard” in “A Pear on a Riverboat”?",
+    "question": "What human failing is especially striking in view of Allah’s countless gifts?",
     "options": [
-      "River",
-      "Pear",
-      "Rain"
+      "Hesitation",
+      "Ingratitude",
+      "Drowsiness"
     ],
-    "answer": "Rain",
-    "explanation": "The fruit in the orchard makes Sami think about the rain that helps crops grow. Qur’an 14:32 mentions water sent down from the sky and fruit brought forth by it.",
+    "answer": "Ingratitude",
+    "explanation": "The verse contrasts the abundance of favours with human wrongdoing and ingratitude.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_river",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
       "book"
+    ],
+    "references": [
+      "14:34"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Pear on a Riverboat”? “He takes a bite of a pear and wonders how many gifts he can count in that one view.”",
+    "question": "Which two lights are described as following their courses in service to people?",
     "options": [
-      "He begins to understand why we could never count all of Allah’s blessings.",
-      "Sami runs out of room on his ticket.",
-      "From the deck of a little ferry, Sami can see an orchard on the riverbank."
+      "The sun and the moon",
+      "The sea and the rivers",
+      "The clouds and the rain"
     ],
-    "answer": "From the deck of a little ferry, Sami can see an orchard on the riverbank.",
-    "explanation": "From the deck of a little ferry, Sami can see an orchard on the riverbank. He takes a bite of a pear and wonders how many gifts he can count in that one view.",
+    "answer": "The sun and the moon",
+    "explanation": "Their regular movement is mentioned alongside night and day.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "firstquran_river",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ],
+    "references": [
+      "14:33"
+    ]
+  },
+  {
+    "question": "What link does Ibrahim’s surah make between rain and provision?",
+    "options": [
+      "All plants bear the same fruit",
+      "Rain removes the need for farming",
+      "Rain brings forth fruits for people"
+    ],
+    "answer": "Rain brings forth fruits for people",
+    "explanation": "The growth of food is presented as a favour from Allah.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_river",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "14:32"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Pear on a Riverboat”?",
+    "question": "What allows ships to travel through the sea in the account of Allah’s favours?",
     "options": [
-      "Sami wonders how a pencil could ever draw a scent.",
-      "Yasmin opens the first five verses of Sūrat al-ʿAlaq.",
-      "Sūrat Ibrāhīm describes rain bringing forth fruit."
+      "The ownership of the cargo",
+      "A command from the passengers",
+      "Allah’s command"
     ],
-    "answer": "Sūrat Ibrāhīm describes rain bringing forth fruit.",
-    "explanation": "In “A Pear on a Riverboat” we read, “Sūrat Ibrāhīm describes rain bringing forth fruit.”",
+    "answer": "Allah’s command",
+    "explanation": "Ships and rivers are among the things Allah has placed at human service.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_river",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
-    ]
-  },
-  {
-    "question": "Which word did the author use here? It also reminds us of ____ moving by Allah’s command and rivers made useful to people.",
-    "options": [
-      "ships",
-      "places",
-      "rolls"
     ],
-    "answer": "ships",
-    "explanation": "It also reminds us of ships moving by Allah’s command and rivers made useful to people.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "firstquran_river",
-    "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "book"
+    "references": [
+      "14:32"
     ]
   }
 ]

@@ -161,41 +161,44 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Voice Behind the Curtain”?",
+    "question": "What does the woman’s appeal concerning her husband show about Allah’s hearing?",
     "options": [
-      "The last verse of Surah Ad-Duha asks the Prophet ﷺ to speak of his Lord’s favour.",
-      "Later, as Huda makes a quiet duʿā, she wonders if she needs to speak louder.",
-      "Dad opens Sūrat al-Anbiyāʾ. Ayyūb told Allah of his hardship and spoke of His mercy."
+      "The appeal needed a public gathering",
+      "He heard both sides of her conversation with the Prophet ﷺ",
+      "Only a written complaint was heard"
     ],
-    "answer": "Later, as Huda makes a quiet duʿā, she wonders if she needs to speak louder.",
-    "explanation": "In “A Voice Behind the Curtain” we read, “Later, as Huda makes a quiet duʿā, she wonders if she needs to speak louder.”",
+    "answer": "He heard both sides of her conversation with the Prophet ﷺ",
+    "explanation": "Her personal complaint was heard by Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_quiet",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "58:1"
     ]
   },
   {
-    "question": "Which word did the author use here? A woman spoke with the Prophet ﷺ about her ____ and took her concern to Allah.",
+    "question": "What does Qur’an 6:59 teach about the extent of divine knowledge?",
     "options": [
-      "week",
-      "husband",
-      "hadith"
+      "People are compared to scattered moths",
+      "Allah sends water down from clouds",
+      "Even a falling leaf is known to Allah"
     ],
-    "answer": "husband",
-    "explanation": "A woman spoke with the Prophet ﷺ about her husband and took her concern to Allah.",
+    "answer": "Even a falling leaf is known to Allah",
+    "explanation": "Even a falling leaf is known to Allah. A seed in darkness is within His knowledge.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_quiet",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "6:59"
     ]
   }
 ]

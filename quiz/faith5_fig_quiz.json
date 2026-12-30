@@ -157,32 +157,34 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Whole City in One Fig”?",
+    "question": "What do we learn about the source of drinking water from Surah Al-Waaqia?",
     "options": [
-      "Grandma sets the fig on a saucer and tells them about the first fruits of Madinah.",
-      "One person brought grain, another dates, and someone else contributed a single morsel.",
-      "Last night she heard a story about a family for whom even a little milk was precious."
+      "Allah weighs deeds with perfect justice",
+      "Allah sends water down from clouds",
+      "Allah feeds him and gives him drink"
     ],
-    "answer": "Grandma sets the fig on a saucer and tells them about the first fruits of Madinah.",
-    "explanation": "In “A Whole City in One Fig” we read, “Grandma sets the fig on a saucer and tells them about the first fruits of Madinah.”",
+    "answer": "Allah sends water down from clouds",
+    "explanation": "Allah sends water down from clouds. The possibility of salty water calls attention to gratitude.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_fig",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "56:68-70"
     ]
   },
   {
-    "question": "What word is missing from this line? When people brought the first fruit to the Prophet ﷺ, he prayed for ____ in the fruit, the city and the measures used there.",
+    "question": "Who was given the first fruit after the Prophet ﷺ prayed for blessings in Madinah?",
     "options": [
-      "blessing",
-      "nothing",
-      "spring"
+      "The owner of the largest garden",
+      "The youngest child present",
+      "The oldest trader"
     ],
-    "answer": "blessing",
-    "explanation": "When people brought the first fruit to the Prophet ﷺ, he prayed for blessing in the fruit, the city and the measures used there.",
+    "answer": "The youngest child present",
+    "explanation": "The supplication for the community was followed by sharing the fruit.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -190,6 +192,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:1373a"
     ]
   }
 ]

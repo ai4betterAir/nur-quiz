@@ -59,22 +59,24 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Iblīs” in “A Boast About Fire”?",
+    "question": "How does Al-Kahf identify Iblis despite his presence when the angels were addressed?",
     "options": [
-      "Clay",
-      "Fire",
-      "Pride"
+      "He was one of the jinn",
+      "He was a prophet",
+      "He was a human ruler"
     ],
-    "answer": "Fire",
-    "explanation": "Iblis claimed superiority by contrasting the fire from which he was made with the clay from which Adam was made. See Qur’an 7:12.",
+    "answer": "He was one of the jinn",
+    "explanation": "The verse identifies his origin and records his disobedience.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_002",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "18:50"
     ]
   },
   {
@@ -99,41 +101,44 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Boast About Fire”? “Asked what had stopped him, he compared the fire from which he was created with the clay from which Ādam was created.”",
+    "question": "What faulty comparison lay behind Iblis’s claim to be better than Adam?",
     "options": [
-      "He claimed to be better.",
-      "He had ignored the command.",
-      "Allah commanded that Ādam be honoured."
+      "He ranked fire above clay",
+      "He claimed they were created alike",
+      "He claimed Adam was made of fire"
     ],
-    "answer": "He claimed to be better.",
-    "explanation": "Asked what had stopped him, he compared the fire from which he was created with the clay from which Ādam was created. He claimed to be better.",
+    "answer": "He ranked fire above clay",
+    "explanation": "He used the materials of creation to excuse refusal of a direct command.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_002",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "7:12"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Boast About Fire”?",
+    "question": "What does Surah Saad teach about the exception in Iblis’s boast?",
     "options": [
-      "The angels asked about what might happen there.",
-      "Part of it was a warning against pride.",
-      "Allah commanded that Ādam be honoured."
+      "He excluded Allah’s chosen servants",
+      "He asked Allah for good offspring",
+      "He wanted his family to establish prayer"
     ],
-    "answer": "Allah commanded that Ādam be honoured.",
-    "explanation": "In “A Boast About Fire” we read, “Allah commanded that Ādam be honoured.”",
+    "answer": "He excluded Allah’s chosen servants",
+    "explanation": "He excluded Allah’s chosen servants. His threat to mislead people had an explicit exception.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_002",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "38:82-83"
     ]
   },
   {
@@ -158,22 +163,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Iblīs, who was one of the ____, refused.",
+    "question": "What does Surah Al-A'raaf teach about the ambush described by Iblis?",
     "options": [
-      "tree",
-      "jinn",
-      "excuse"
+      "He boarded a laden ship and lost the drawing of lots",
+      "He was patient and often turned to Allah",
+      "He threatened to approach from several directions"
     ],
-    "answer": "jinn",
-    "explanation": "Iblīs, who was one of the jinn, refused.",
+    "answer": "He threatened to approach from several directions",
+    "explanation": "He threatened to approach from several directions. He aimed to turn people away from gratitude.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_002",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "7:16-17"
     ]
   },
   {

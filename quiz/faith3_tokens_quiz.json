@@ -119,14 +119,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “One Piece Out of Forty”? “Qur’an 9:60 includes people in need among those eligible for zakah.”",
+    "question": "Besides collecting the prescribed charity, what was the Prophet ﷺ told to do for those giving it?",
     "options": [
-      "The share is the same fraction each time even though the number of counters changes.",
-      "With a second set of forty, she moves one more.",
-      "The next page of the book asks what giving can do for the giver."
+      "Pray for them",
+      "Publish the amount each gave",
+      "Ask each donor to name a recipient"
     ],
-    "answer": "The next page of the book asks what giving can do for the giver.",
-    "explanation": "Qur’an 9:60 includes people in need among those eligible for zakah. The next page of the book asks what giving can do for the giver.",
+    "answer": "Pray for them",
+    "explanation": "The verse explains that his prayer brought them reassurance.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -134,24 +134,30 @@
     "sourceIds": [
       "text-2",
       "book"
+    ],
+    "references": [
+      "9:103"
     ]
   },
   {
-    "question": "Who thinks of the words about purification in Qur’an 9:103 and how giving can loosen a person’s grip on possessions?",
+    "question": "Who may receive a share of zakah for their work in managing it?",
     "options": [
-      "Hamza",
-      "Nura",
-      "Samad"
+      "Any trader who handles coins",
+      "Those appointed to administer it",
+      "Anyone attending the distribution"
     ],
-    "answer": "Nura",
-    "explanation": "Nura thinks of the words about purification in Qur’an 9:103 and how giving can loosen a person’s grip on possessions.",
+    "answer": "Those appointed to administer it",
+    "explanation": "The verse includes the workers entrusted with zakah among its recipients.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_tokens",
     "sourceIds": [
-      "text-2",
+      "text-1",
       "book"
+    ],
+    "references": [
+      "9:60"
     ]
   },
   {

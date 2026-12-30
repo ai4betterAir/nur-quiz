@@ -116,41 +116,43 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Question That Took Courage”? “Hasan has two open books.”",
+    "question": "What do we learn about the limits of a teacher’s role from Surah Al-Qasas?",
     "options": [
-      "In al-Bukhārī’s account, a man attacked the Prophet ﷺ while he prayed.",
-      "One tells how Abū Bakr defended the Prophet ﷺ.",
-      "He challenged the idea that a person could be harmed simply for saying that Allah was his Lord."
+      "Allah announced a clear victory",
+      "Allah caused their plan to fail",
+      "Allah ultimately grants guidance"
     ],
-    "answer": "One tells how Abū Bakr defended the Prophet ﷺ.",
-    "explanation": "Hasan has two open books. One tells how Abū Bakr defended the Prophet ﷺ.",
+    "answer": "Allah ultimately grants guidance",
+    "explanation": "Allah ultimately grants guidance. A messenger cannot force even a loved one to believe.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_brave",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "28:56"
     ]
   },
   {
-    "question": "Which line is quoted from “The Question That Took Courage”?",
+    "question": "Which point about the public warning on Safa is made in Sahih al-Bukhari 4770?",
     "options": [
-      "In al-Bukhārī’s account, a man attacked the Prophet ﷺ while he prayed.",
-      "The speaker who had taken a question from a crowd now had a question of his own.",
-      "A pupil wonders whether hurt feelings mean a person has lost courage."
+      "The attackers approached from above and below",
+      "The searchers had come extremely close",
+      "The Prophet ﷺ first asked about his credibility"
     ],
-    "answer": "In al-Bukhārī’s account, a man attacked the Prophet ﷺ while he prayed.",
-    "explanation": "In “The Question That Took Courage” we read, “In al-Bukhārī’s account, a man attacked the Prophet ﷺ while he prayed.”",
+    "answer": "The Prophet ﷺ first asked about his credibility",
+    "explanation": "The Prophet ﷺ first asked about his credibility. His people recognised his reputation for truth.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_brave",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4770"
     ]
   },
   {
@@ -174,22 +176,24 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? In the verse, a believer from Pharaoh’s people speaks up in ____ of Mūsā.",
+    "question": "What risk did the believer in Pharaoh’s household ask his people to consider?",
     "options": [
-      "prayer",
-      "defence",
-      "crowd"
+      "Musa wanted control of the treasury",
+      "Musa had asked for their crops",
+      "Musa might be truthful and the warning might reach them"
     ],
-    "answer": "defence",
-    "explanation": "In the verse, a believer from Pharaoh’s people speaks up in defence of Mūsā.",
+    "answer": "Musa might be truthful and the warning might reach them",
+    "explanation": "He challenged the proposal to kill someone for declaring faith in Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_brave",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "40:28"
     ]
   }
 ]

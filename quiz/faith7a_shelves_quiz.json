@@ -174,14 +174,14 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Each holds ____ on prayer.",
+    "question": "Which statement about a question beyond your knowledge is supported by Qur’an 16:43?",
     "options": [
-      "books",
-      "clues",
-      "views"
+      "Ask people who know",
+      "Intend sincerely to repay the owner",
+      "Trading requires mutual consent"
     ],
-    "answer": "books",
-    "explanation": "Each holds books on prayer.",
+    "answer": "Ask people who know",
+    "explanation": "Ask people who know. A learner consults someone qualified instead of guessing.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -189,6 +189,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "16:43"
     ]
   }
 ]

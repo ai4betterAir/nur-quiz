@@ -117,14 +117,14 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Thank You in the Dark”?",
+    "question": "What does the promise of increase encourage us to do with everyday blessings?",
     "options": [
-      "The next passage considers pleasure, anger and power.",
-      "Idris returns to school after a difficult time at home.",
-      "By the time the lights returned, the book was still closed."
+      "Respond with gratitude",
+      "Wait for bigger gifts before giving thanks",
+      "Claim personal credit for everything"
     ],
-    "answer": "By the time the lights returned, the book was still closed.",
-    "explanation": "In “A Thank You in the Dark” we read, “By the time the lights returned, the book was still closed.”",
+    "answer": "Respond with gratitude",
+    "explanation": "The promise is paired with a warning against ingratitude.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -132,6 +132,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "14:7"
     ]
   },
   {
@@ -155,21 +158,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? A power cut spoiled Maryam’s reading ____.",
+    "question": "What do we learn about success as a test from Surah An-Naml?",
     "options": [
-      "evening",
-      "night",
-      "afternoon"
+      "Turn to the Lord of mankind against whispering",
+      "Ask forgiveness for those who preceded us in faith",
+      "A great gift can test whether its recipient is grateful"
     ],
-    "answer": "evening",
-    "explanation": "A power cut spoiled Maryam’s reading evening.",
+    "answer": "A great gift can test whether its recipient is grateful",
+    "explanation": "A great gift can test whether its recipient is grateful. Sulayman recognised a trial when the throne appeared before him.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_031",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "27:40"
     ]
   },
   {

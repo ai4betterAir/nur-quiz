@@ -99,22 +99,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Handle on Each Side”? “She remembers how Qur’an 17:23 teaches children to speak respectfully to parents.”",
+    "question": "What does Qur’an 31:14 teach about a mother’s sacrifices?",
     "options": [
-      "Aisha feels an impatient sigh coming.",
-      "At the bottom is a little towel with ducks on it.",
-      "Later, as Aisha reads the prayer in Qur’an 17:24 asking Allah to show mercy to parents, she thinks about that towel."
+      "Remember that fulfilment depends on Allah’s will",
+      "Remember the hardship of pregnancy and nursing",
+      "Remember your own need for Allah’s forgiveness"
     ],
-    "answer": "Aisha feels an impatient sigh coming.",
-    "explanation": "Aisha feels an impatient sigh coming. She remembers how Qur’an 17:23 teaches children to speak respectfully to parents.",
+    "answer": "Remember the hardship of pregnancy and nursing",
+    "explanation": "Remember the hardship of pregnancy and nursing. A child learns why the Qur’an mentions weakness upon weakness.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_basket",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "31:14"
     ]
   },
   {
@@ -159,22 +160,24 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Later, as Aisha reads the prayer in Qur’an 17:24 asking Allah to show mercy to parents, she thinks about that ____.",
+    "question": "How can a grown child express humility towards ageing parents in prayer?",
     "options": [
-      "kindness",
-      "towel",
-      "connection"
+      "Speak on their behalf without asking",
+      "Ask Allah to have mercy on them for raising the child",
+      "Make their private difficulties public"
     ],
-    "answer": "towel",
-    "explanation": "Later, as Aisha reads the prayer in Qur’an 17:24 asking Allah to show mercy to parents, she thinks about that towel.",
+    "answer": "Ask Allah to have mercy on them for raising the child",
+    "explanation": "The prayer turns the memory of childhood care into gratitude.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_basket",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "17:24"
     ]
   },
   {

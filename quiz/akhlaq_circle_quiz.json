@@ -176,21 +176,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Lina ____ over and offers salām.",
+    "question": "Which statement about entering a home is supported by Qur’an 24:61?",
     "options": [
-      "walks",
-      "notices",
-      "sits"
+      "The condition of the heart affects the whole body",
+      "Do good and associate no partner in worship",
+      "Give a blessed greeting of peace on entering"
     ],
-    "answer": "walks",
-    "explanation": "Lina walks over and offers salām.",
+    "answer": "Give a blessed greeting of peace on entering",
+    "explanation": "Give a blessed greeting of peace on entering. A child greets the family upon arrival.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_circle",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "24:61"
     ]
   }
 ]

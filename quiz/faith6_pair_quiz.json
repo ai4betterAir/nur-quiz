@@ -151,14 +151,14 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Her own teacher had just corrected a pause in a short ____.",
+    "question": "What do we learn about sharing Qur’anic learning from Sahih al-Bukhari 5027?",
     "options": [
-      "start",
-      "conversation",
-      "surah"
+      "Keeping an animal without feeding it can bring punishment",
+      "Learning and teaching the Qur’an are praised together",
+      "Allah eases a path to Paradise for one pursuing knowledge"
     ],
-    "answer": "surah",
-    "explanation": "Her own teacher had just corrected a pause in a short surah.",
+    "answer": "Learning and teaching the Qur’an are praised together",
+    "explanation": "Learning and teaching the Qur’an are praised together. A reader helps a beginner practise recitation.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -166,24 +166,29 @@
     "sourceIds": [
       "ref-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5027"
     ]
   },
   {
-    "question": "Which word did the author use here? At the mosque reading circle, Huda longed to help the ____.",
+    "question": "The challenge concerns the origin of the Qur’an. Which teaching about the challenge concerning revelation helps explain this?",
     "options": [
-      "beginners",
-      "birds",
-      "bookmarks"
+      "Those in doubt were challenged to produce a comparable surah",
+      "Allah placed a lamp and a shining moon in the heavens",
+      "Those who know and those who do not are distinguished"
     ],
-    "answer": "beginners",
-    "explanation": "At the mosque reading circle, Huda longed to help the beginners.",
+    "answer": "Those in doubt were challenged to produce a comparable surah",
+    "explanation": "Those in doubt were challenged to produce a comparable surah. The challenge concerns the origin of the Qur’an.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_pair",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "2:23"
     ]
   }
 ]

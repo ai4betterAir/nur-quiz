@@ -136,60 +136,64 @@
     ]
   },
   {
-    "question": "Who worried that one family would be doing Hajj in the wrong order?",
+    "question": "A worshipper remembers mercy at the entrance. How does this relate to the supplication on entering a mosque?",
     "options": [
-      "Ismail",
-      "Sara",
-      "Yasmin"
+      "Ask Allah to grant Muhammad ﷺ Al-Wasilah",
+      "Ask Allah to bless Muhammad and his family",
+      "Ask Allah to open the gates of mercy"
     ],
-    "answer": "Sara",
-    "explanation": "Sara worried that one family would be doing Hajj in the wrong order.",
+    "answer": "Ask Allah to open the gates of mercy",
+    "explanation": "Ask Allah to open the gates of mercy. A worshipper remembers mercy at the entrance.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_visit",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "muslim:713a"
     ]
   },
   {
-    "question": "Which line is quoted from “The Last Stop on the Ticket”?",
+    "question": "Which point about passing in front of someone praying is made in Sahih al-Bukhari 510?",
     "options": [
-      "The order of the verses lets us see these qualities in the way he responded to his visitors.",
-      "The travel agent had printed Madinah at the end of one itinerary and at the start of another.",
-      "On the way to Madinah they heard a different one, followed by a request for their help."
+      "Allah loves those who purify themselves",
+      "Clean up and avoid pushing between worshippers",
+      "Wait rather than crossing directly in front"
     ],
-    "answer": "The travel agent had printed Madinah at the end of one itinerary and at the start of another.",
-    "explanation": "In “The Last Stop on the Ticket” we read, “The travel agent had printed Madinah at the end of one itinerary and at the start of another.”",
+    "answer": "Wait rather than crossing directly in front",
+    "explanation": "Wait rather than crossing directly in front. A child chooses a longer route around a worshipper.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_visit",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "bukhari:510"
     ]
   },
   {
-    "question": "What word is missing from this line? She added it to her ____ under places to visit and kept the Hajj timetable on a different page.",
+    "question": "How does a prayer in the Prophet’s Mosque compare with a thousand elsewhere, apart from the Sacred Mosque?",
     "options": [
-      "notebook",
-      "atlas",
-      "list"
+      "It is worth ten only on Fridays",
+      "It is equal to exactly a hundred",
+      "It is better than a thousand"
     ],
-    "answer": "notebook",
-    "explanation": "She added it to her notebook under places to visit and kept the Hajj timetable on a different page.",
+    "answer": "It is better than a thousand",
+    "explanation": "The comparison describes the merit of worship there without replacing a person’s daily obligations.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_visit",
     "sourceIds": [
-      "ref-1",
       "ref-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1190"
     ]
   }
 ]

@@ -137,23 +137,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Doorbell Rings”? “The doorbell rings.”",
+    "question": "What conviction grounds the prayer about gathering humanity on the Last Day?",
     "options": [
-      "She tells him about her favourite story, and he tells her about a prayer in the Qur’an.",
-      "Grandad has died.",
-      "Hana and her father ask Allah to forgive Grandad and bring them together in Paradise."
+      "Only one nation will be gathered",
+      "Everyone knows its exact date",
+      "Allah never breaks His promise"
     ],
-    "answer": "Hana and her father ask Allah to forgive Grandad and bring them together in Paradise.",
-    "explanation": "Hana and her father ask Allah to forgive Grandad and bring them together in Paradise. The doorbell rings.",
+    "answer": "Allah never breaks His promise",
+    "explanation": "The gathering is described as a day beyond doubt.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "names_gather",
     "sourceIds": [
-      "passage-1",
       "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "3:9"
     ]
   },
   {
@@ -178,23 +179,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? The prayer speaks of Allah bringing people together on a day about which there is no ____.",
+    "question": "Which statement about the question of reviving decayed bones is supported by Qur’an 36:78–79?",
     "options": [
-      "doubt",
-      "hand",
-      "card"
+      "The sun and moon each travel in an orbit",
+      "The One who first created them can revive them",
+      "The surah praises Allah for sending down the Book"
     ],
-    "answer": "doubt",
-    "explanation": "The prayer speaks of Allah bringing people together on a day about which there is no doubt.",
+    "answer": "The One who first created them can revive them",
+    "explanation": "The One who first created them can revive them. First creation answers a doubt about resurrection.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "names_gather",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "36:78-79"
     ]
   }
 ]

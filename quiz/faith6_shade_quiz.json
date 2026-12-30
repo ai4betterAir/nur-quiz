@@ -171,21 +171,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Farid marked out ____ so the queue could pass without disturbing it.",
+    "question": "Which statement about the homes of bees is supported by Qur’an 16:68?",
     "options": [
-      "earth",
-      "space",
-      "act"
+      "Allah guided bees to build in different places",
+      "Allah raises believers and people given knowledge in degrees",
+      "Allah knows even what hearts conceal"
     ],
-    "answer": "space",
-    "explanation": "Farid marked out space so the queue could pass without disturbing it.",
+    "answer": "Allah guided bees to build in different places",
+    "explanation": "Allah guided bees to build in different places. A hive may be found in a tree or a human structure.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_shade",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "16:68"
     ]
   }
 ]

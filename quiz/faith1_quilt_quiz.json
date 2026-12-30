@@ -118,41 +118,45 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Crumb Under the Quilt”? “She learns that the Prophet ﷺ praised Allah on waking for giving life again after sleep.”",
+    "question": "Why did the Prophet ﷺ advise dusting the bed before lying down?",
     "options": [
-      "When she lifts the quilt at bedtime, a dry crumb rolls out.",
-      "She brushes down the bedding and draws the little crumb on the left page.",
-      "In the morning she draws sunlight on the other page."
+      "The bed must stay warm until dawn",
+      "Every bed must face east",
+      "A person does not know what may have come onto it"
     ],
-    "answer": "In the morning she draws sunlight on the other page.",
-    "explanation": "In the morning she draws sunlight on the other page. She learns that the Prophet ﷺ praised Allah on waking for giving life again after sleep.",
+    "answer": "A person does not know what may have come onto it",
+    "explanation": "The advice combines practical care with reliance on Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_quilt",
     "sourceIds": [
       "text-1",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:6320"
     ]
   },
   {
-    "question": "Who remembers Allah as she settles down?",
+    "question": "What household precaution did the Prophet ﷺ teach before going to sleep?",
     "options": [
-      "Sami",
-      "Yasmin",
-      "Laila"
+      "Add more fuel before leaving",
+      "Put out a burning fire",
+      "Leave the fire burning brightly"
     ],
-    "answer": "Laila",
-    "explanation": "Laila remembers Allah as she settles down.",
+    "answer": "Put out a burning fire",
+    "explanation": "The instruction concerns a fire left burning while the household sleeps.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_quilt",
     "sourceIds": [
-      "text-1",
       "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:6293"
     ]
   },
   {

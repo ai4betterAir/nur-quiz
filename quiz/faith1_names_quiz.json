@@ -121,45 +121,44 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Missing Word Game”? “The class reads Qur’an 2:31–33.”",
+    "question": "What do we learn about guidance after leaving the Garden from Surah Al-Baqara?",
     "options": [
-      "A teacher brings a little wooden tool to class.",
-      "He almost guesses, then asks.",
-      "Allah taught Ādam the names."
+      "The youths sent one person with silver money",
+      "Following divine guidance brings reassurance",
+      "Allah gave Ayyub his family and as many more"
     ],
-    "answer": "Allah taught Ādam the names.",
-    "explanation": "The class reads Qur’an 2:31–33. Allah taught Ādam the names.",
+    "answer": "Following divine guidance brings reassurance",
+    "explanation": "Following divine guidance brings reassurance. The promise addresses fear and grief.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_names",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "2:38"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Missing Word Game”?",
+    "question": "What do we learn about admitting a limit from Qur’an 2:32?",
     "options": [
-      "Further on, Qur’an 2:35 speaks of Ādam and his wife living in the Garden.",
-      "In Qur’an 2:186 Allah speaks of being near and responding to the caller.",
-      "The teacher invites everyone to think of words that could help the friend."
+      "The angels knew only what Allah taught them",
+      "The cup was placed in a brother’s bag",
+      "The mountain crumbled and Musa fell unconscious"
     ],
-    "answer": "Further on, Qur’an 2:35 speaks of Ādam and his wife living in the Garden.",
-    "explanation": "In “The Missing Word Game” we read, “Further on, Qur’an 2:35 speaks of Ādam and his wife living in the Garden.”",
+    "answer": "The angels knew only what Allah taught them",
+    "explanation": "The angels knew only what Allah taught them. They openly acknowledged what they could not explain.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_names",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "2:32"
     ]
   },
   {
@@ -184,24 +183,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? The textbook calls her Ḥawwāʾ. Rayan puts a paper tab beside that name in the book and another beside the words about the ____ in the verse.",
+    "question": "Which statement about Adam’s response to wrongdoing is supported by Qur’an 7:23?",
     "options": [
-      "jinn",
-      "mercy",
-      "couple"
+      "The she-camel was to be left unharmed",
+      "The people mistook it for welcome rain",
+      "The couple acknowledged their own fault"
     ],
-    "answer": "couple",
-    "explanation": "The textbook calls her Ḥawwāʾ. Rayan puts a paper tab beside that name in the book and another beside the words about the couple in the verse.",
+    "answer": "The couple acknowledged their own fault",
+    "explanation": "The couple acknowledged their own fault. They asked Allah for forgiveness and mercy.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_names",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "7:23"
     ]
   }
 ]

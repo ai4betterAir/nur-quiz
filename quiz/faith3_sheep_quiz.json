@@ -115,14 +115,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Flock Outside Makkah”? “Bilal draws a trader’s bundle for his class timeline.”",
+    "question": "What work did the Prophet ﷺ recall doing for the people of Makkah in return for a small payment?",
     "options": [
-      "His sister draws a sheep beside it.",
-      "In a report from Abū Hurayrah, the Prophet ﷺ spoke about prophets tending sheep.",
-      "Bilal imagines being asked to care for twelve sheep and coming back with eleven."
+      "Guarding the city gates",
+      "Building ships",
+      "Looking after sheep"
     ],
-    "answer": "His sister draws a sheep beside it.",
-    "explanation": "Bilal draws a trader’s bundle for his class timeline. His sister draws a sheep beside it.",
+    "answer": "Looking after sheep",
+    "explanation": "He linked this work with the experience of earlier prophets.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -130,42 +130,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2262"
     ]
   },
   {
-    "question": "Which line is quoted from “A Flock Outside Makkah”?",
+    "question": "Which point about conveying the Prophet’s message is made in Sahih al-Bukhari 4406?",
     "options": [
-      "Imagine taking twelve sheep out and counting eleven at the gate on the way home.",
-      "The short biography collects different reports about Luqmān’s relatives and work.",
-      "Bilal imagines being asked to care for twelve sheep and coming back with eleven."
+      "Abdullah ibn Rawahah was to follow Jafar",
+      "Those present should inform those absent",
+      "Musa and Harun were to address him gently"
     ],
-    "answer": "Bilal imagines being asked to care for twelve sheep and coming back with eleven.",
-    "explanation": "In “A Flock Outside Makkah” we read, “Bilal imagines being asked to care for twelve sheep and coming back with eleven.”",
+    "answer": "Those present should inform those absent",
+    "explanation": "Those present should inform those absent. A later listener might understand more than someone who first heard it.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_sheep",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4406"
     ]
   },
   {
-    "question": "Which word did the author use here? They are reviewing the Prophet’s younger years and wondering how people learn to look after what belongs to ____.",
+    "question": "Which statement about the reason for the trunk’s cry is supported by Sahih al-Bukhari 3584?",
     "options": [
-      "friends",
-      "others",
-      "neighbours"
+      "The Prophet ﷺ removed idols around the House",
+      "It missed hearing religious teaching nearby",
+      "Abu Musa met Jafar in the land of the Negus"
     ],
-    "answer": "others",
-    "explanation": "They are reviewing the Prophet’s younger years and wondering how people learn to look after what belongs to others.",
+    "answer": "It missed hearing religious teaching nearby",
+    "explanation": "It missed hearing religious teaching nearby. The Prophet ﷺ explained the sound to those present.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_sheep",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3584"
     ]
   },
   {

@@ -175,22 +175,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? He describes the Qur’an’s purpose in terms of ____.",
+    "question": "What does Qur’an 95:4 teach about human form?",
     "options": [
-      "patience",
-      "kindness",
-      "guidance"
+      "Allah created human beings in excellent form",
+      "Allah guided bees to build in different places",
+      "Allah can provide from an unforeseen source"
     ],
-    "answer": "guidance",
-    "explanation": "He describes the Qur’an’s purpose in terms of guidance.",
+    "answer": "Allah created human beings in excellent form",
+    "explanation": "Allah created human beings in excellent form. The surah named for the fig invites reflection on our design.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_experiment",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "95:4"
     ]
   }
 ]

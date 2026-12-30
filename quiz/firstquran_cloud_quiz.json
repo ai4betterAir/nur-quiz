@@ -151,66 +151,66 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Cloud over the Valleys”? “The people saw it and expected welcome rain.”",
+    "question": "Where did the brother of Ad warn his people?",
     "options": [
-      "The people who had boasted of their strength could not turn it back.",
-      "They were proud of their strength.",
-      "Their eyes could see a cloud."
+      "Among the sand dunes",
+      "In the gardens of Egypt",
+      "Beside the sacred valley of Tuwa"
     ],
-    "answer": "Their eyes could see a cloud.",
-    "explanation": "The people saw it and expected welcome rain. Their eyes could see a cloud.",
+    "answer": "Among the sand dunes",
+    "explanation": "The area called Al-Ahqaf gives the surah its name.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_cloud",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "46:21"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Cloud over the Valleys”?",
+    "question": "What did Ad forget when boasting of physical strength?",
     "options": [
-      "A dark cloud appeared over their valleys.",
-      "In the dry weeks the family asks Allah for rain.",
-      "The messengers brought both good news and warning."
+      "Their buildings could never fall",
+      "Their wealth proved their innocence",
+      "Their Creator was stronger than they were"
     ],
-    "answer": "A dark cloud appeared over their valleys.",
-    "explanation": "In “A Cloud over the Valleys” we read, “A dark cloud appeared over their valleys.”",
+    "answer": "Their Creator was stronger than they were",
+    "explanation": "Their power gave them no grounds for arrogance.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_cloud",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
       "book"
+    ],
+    "references": [
+      "41:15"
     ]
   },
   {
-    "question": "Which word completes this line as written? Who, they ____, could possibly be stronger?",
+    "question": "What actually came with the cloud that the people of Ad welcomed?",
     "options": [
-      "increased",
-      "wondered",
-      "sent"
+      "A wind carrying painful punishment",
+      "A caravan carrying provisions",
+      "A shower of fertile rain"
     ],
-    "answer": "wondered",
-    "explanation": "Who, they wondered, could possibly be stronger?",
+    "answer": "A wind carrying painful punishment",
+    "explanation": "They had expected it to water their valleys.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_cloud",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "46:24"
     ]
   }
 ]

@@ -150,66 +150,66 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Grain for Tomorrow”? “They should leave most of the grain in its ears, the parts of the stalks that hold the seeds, taking only a little to eat.”",
+    "question": "What would signal the return of prosperity after the lean years?",
     "options": [
-      "After that, people would have rain and would press produce again for juice or oil.",
-      "He also saw green ears of grain and dry ones.",
-      "Seven hard years would use up nearly all those savings."
+      "The arrival of a foreign army",
+      "The disappearance of all grain",
+      "Rain and the pressing of produce"
     ],
-    "answer": "Seven hard years would use up nearly all those savings.",
-    "explanation": "They should leave most of the grain in its ears, the parts of the stalks that hold the seeds, taking only a little to eat. Seven hard years would use up nearly all those savings.",
+    "answer": "Rain and the pressing of produce",
+    "explanation": "The prediction ended with renewed agricultural activity.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_grain",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
       "book"
+    ],
+    "references": [
+      "12:49"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Grain for Tomorrow”?",
+    "question": "How did Yusuf advise people to preserve most of the grain?",
     "options": [
-      "Next time Yusuf asks to try a little before filling his bowl.",
-      "The king dreamed of seven thin cows eating seven fat ones.",
-      "The community could keep drawing water long after the purchase."
+      "Leave it in its ears",
+      "Send all of it abroad",
+      "Grind all of it at once"
     ],
-    "answer": "The king dreamed of seven thin cows eating seven fat ones.",
-    "explanation": "In “Grain for Tomorrow” we read, “The king dreamed of seven thin cows eating seven fat ones.”",
+    "answer": "Leave it in its ears",
+    "explanation": "They were to remove only the small amount needed for food.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_grain",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "12:47"
     ]
   },
   {
-    "question": "Which word did the author use here? After that, people would have rain and would press produce again for ____ or oil.",
+    "question": "What would the seven difficult years consume?",
     "options": [
-      "juice",
-      "water",
-      "honey"
+      "Only the seed set aside for planting",
+      "Most of the earlier reserves",
+      "Only that year’s new harvest"
     ],
-    "answer": "juice",
-    "explanation": "After that, people would have rain and would press produce again for juice or oil.",
+    "answer": "Most of the earlier reserves",
+    "explanation": "A small quantity was to be kept safely aside.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_grain",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "12:48"
     ]
   }
 ]

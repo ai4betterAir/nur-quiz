@@ -141,23 +141,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Note in the Side Pocket”? “The verse warns against many suspicions and forbids spying and backbiting.”",
+    "question": "What warning comes alongside the prohibitions against spying and backbiting?",
     "options": [
-      "A folded note sticks out of his bag.",
-      "After spelling practice, Zain goes to fetch his water bottle.",
-      "The children can stop at three points."
+      "Accept every report as certain",
+      "Beware of much suspicion",
+      "Avoid all private conversations"
     ],
-    "answer": "The children can stop at three points.",
-    "explanation": "The verse warns against many suspicions and forbids spying and backbiting. The children can stop at three points.",
+    "answer": "Beware of much suspicion",
+    "explanation": "Some suspicions are sinful even before they lead to intrusive actions.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "lessons_pocket",
     "sourceIds": [
       "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "49:12"
     ]
   },
   {

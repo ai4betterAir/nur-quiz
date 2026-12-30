@@ -120,41 +120,43 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Visitor Who Knew”? “By Allah’s permission, Jibrīl brought the Qur’an to the Prophet’s heart.”",
+    "question": "Which point about belief in messengers is made in Surah Al-Baqara?",
     "options": [
-      "That gives her an idea for introducing a famous visitor.",
-      "Musa’s teacher asks him to read the date and then says he is right.",
-      "Musa remembers another task of this angel."
+      "Do not compromise worship of Allah",
+      "Accept all of Allah’s messengers",
+      "Seek refuge in Allah from Shaytan"
     ],
-    "answer": "Musa remembers another task of this angel.",
-    "explanation": "Musa remembers another task of this angel. By Allah’s permission, Jibrīl brought the Qur’an to the Prophet’s heart.",
+    "answer": "Accept all of Allah’s messengers",
+    "explanation": "Accept all of Allah’s messengers. Believers do not reject some while accepting others.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_visitor",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:285"
     ]
   },
   {
-    "question": "Which line is quoted from “The Visitor Who Knew”?",
+    "question": "Which point about divine decree is made in Qur’an 54:49?",
     "options": [
-      "A visitor questioned the Prophet ﷺ in front of his Companions.",
-      "Sami remembers hearing the names Hārūn and Mūsā together before.",
-      "Abū Bakr sat on the Prophet’s right and ʿUmar on his left."
+      "Allah grows olives, dates and grapes with rain",
+      "Allah sent down the Torah and the Gospel",
+      "Allah created everything according to measure"
     ],
-    "answer": "A visitor questioned the Prophet ﷺ in front of his Companions.",
-    "explanation": "In “The Visitor Who Knew” we read, “A visitor questioned the Prophet ﷺ in front of his Companions.”",
+    "answer": "Allah created everything according to measure",
+    "explanation": "Allah created everything according to measure. Creation is governed by Allah’s decree.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_visitor",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "54:49"
     ]
   },
   {
@@ -179,22 +181,24 @@
     ]
   },
   {
-    "question": "Which word did the author use here? When asked about īmān, or faith, the Prophet named belief in Allah, His angels, His books, His ____, the Last Day and divine decree, both good and bad.",
+    "question": "What does Sahih Muslim 8a teach about excellence in worship?",
     "options": [
-      "readers",
-      "messengers",
-      "traders"
+      "Every creature depends on Allah for sustenance",
+      "No person knows in which land they will die",
+      "Worship Allah with awareness that He sees you"
     ],
-    "answer": "messengers",
-    "explanation": "When asked about īmān, or faith, the Prophet named belief in Allah, His angels, His books, His messengers, the Last Day and divine decree, both good and bad.",
+    "answer": "Worship Allah with awareness that He sees you",
+    "explanation": "Worship Allah with awareness that He sees you. The Prophet ﷺ explained ihsan to his questioner.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_visitor",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:8a"
     ]
   }
 ]

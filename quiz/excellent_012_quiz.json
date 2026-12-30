@@ -117,14 +117,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Under One Cloak”? “The Prophet ﷺ recited words about the people of his household.”",
+    "question": "What did the Prophet ﷺ speak of after gathering his family under the cloak?",
     "options": [
-      "The report brings a family gathering to life through one simple object.",
-      "Then Fāṭimah and ʿAlī came under the cloak.",
-      "Al-Ḥasan came and the Prophet ﷺ wrapped him in it."
+      "Arranging travel to Makkah",
+      "Dividing the family’s inheritance",
+      "Removing impurity and purifying the household"
     ],
-    "answer": "Then Fāṭimah and ʿAlī came under the cloak.",
-    "explanation": "Then Fāṭimah and ʿAlī came under the cloak. The Prophet ﷺ recited words about the people of his household.",
+    "answer": "Removing impurity and purifying the household",
+    "explanation": "Aishah connects this occasion with the words about purification of the household.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -132,42 +132,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2424"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Under One Cloak”?",
+    "question": "Which point about service within the family is made in Sahih al-Bukhari 676?",
     "options": [
-      "The cloak that ʿĀʾishah had bought was set aside.",
-      "Al-Ḥasan came and the Prophet ﷺ wrapped him in it.",
-      "Fāṭimah came to visit her father during his illness."
+      "The guide can share in the reward",
+      "The Prophet ﷺ helped at home",
+      "The surah warns against showing off"
     ],
-    "answer": "Al-Ḥasan came and the Prophet ﷺ wrapped him in it.",
-    "explanation": "In “Under One Cloak” we read, “Al-Ḥasan came and the Prophet ﷺ wrapped him in it.”",
+    "answer": "The Prophet ﷺ helped at home",
+    "explanation": "The Prophet ﷺ helped at home. He went out for prayer when its time came.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_012",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:676"
     ]
   },
   {
-    "question": "What word is missing from this line? ʿĀ’ishah ____ a morning when the Prophet ﷺ wore a striped cloak.",
+    "question": "What does Sahih al-Bukhari 7138 teach about responsibility in the household?",
     "options": [
-      "recalled",
-      "mentioned",
-      "described"
+      "Each guardian is accountable for those in their care",
+      "Allah raises the one who humbles himself for His sake",
+      "Older children follow the adult rule for permission"
     ],
-    "answer": "described",
-    "explanation": "ʿĀ’ishah described a morning when the Prophet ﷺ wore a striped cloak.",
+    "answer": "Each guardian is accountable for those in their care",
+    "explanation": "Each guardian is accountable for those in their care. A parent considers the welfare of everyone at home.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_012",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:7138"
     ]
   },
   {

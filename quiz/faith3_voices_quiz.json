@@ -115,14 +115,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two Voices in One Room”? “She had first drawn only one, for the woman’s plea.”",
+    "question": "Whose complaint concerning a marriage was heard above the conversation taking place on earth?",
     "options": [
-      "Her microphone catches her own words perfectly.",
-      "A woman spoke to the Prophet ﷺ about her husband and appealed to Allah.",
-      "Hiba draws two speech bubbles beside the verse."
+      "A traveller asking for directions",
+      "A trader seeking payment",
+      "The woman who appealed to Allah about her husband"
     ],
-    "answer": "Hiba draws two speech bubbles beside the verse.",
-    "explanation": "Hiba draws two speech bubbles beside the verse. She had first drawn only one, for the woman’s plea.",
+    "answer": "The woman who appealed to Allah about her husband",
+    "explanation": "The verse reminds believers that Allah hears and sees.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -130,6 +130,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "58:1"
     ]
   },
   {
@@ -174,21 +177,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Their ____ reads Qur’an 58:1.",
+    "question": "Which statement about the Hour is supported by Qur’an 7:187?",
     "options": [
-      "visitor",
-      "leader",
-      "teacher"
+      "Allah grows olives, dates and grapes with rain",
+      "Allah showed His power to restore life",
+      "Knowledge of its appointed time belongs to Allah"
     ],
-    "answer": "teacher",
-    "explanation": "Their teacher reads Qur’an 58:1.",
+    "answer": "Knowledge of its appointed time belongs to Allah",
+    "explanation": "Knowledge of its appointed time belongs to Allah. An exact date cannot be inferred from signs.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_voices",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "7:187"
     ]
   }
 ]

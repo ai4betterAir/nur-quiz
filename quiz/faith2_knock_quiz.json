@@ -120,24 +120,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Name at the Door”? “At Auntie’s house the front door stands slightly open.”",
+    "question": "What should a visitor do if someone inside asks them to go back?",
     "options": [
-      "An open door lets in air, Dad points out.",
-      "He remembers the report about Jābir giving a similar reply.",
-      "As Zain leaves home with Dad he remembers the prayer about putting his trust in Allah."
+      "Wait at the open window",
+      "Ask a neighbour for a spare key",
+      "Leave without insisting on entry"
     ],
-    "answer": "As Zain leaves home with Dad he remembers the prayer about putting his trust in Allah.",
-    "explanation": "As Zain leaves home with Dad he remembers the prayer about putting his trust in Allah. At Auntie’s house the front door stands slightly open.",
+    "answer": "Leave without insisting on entry",
+    "explanation": "The Qur’an describes this response as purer for the visitor.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_knock",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "24:28"
     ]
   },
   {
@@ -162,24 +162,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Zain stays to one ____, gives salām and asks to come in.",
+    "question": "Which statement about reaching puberty is supported by Surah An-Noor?",
     "options": [
-      "edge",
-      "entrance",
-      "side"
+      "Older children follow the adult rule for permission",
+      "Allah disapproves of claiming what one does not do",
+      "Blaming another for your sin adds a serious wrong"
     ],
-    "answer": "side",
-    "explanation": "Zain stays to one side, gives salām and asks to come in.",
+    "answer": "Older children follow the adult rule for permission",
+    "explanation": "Older children follow the adult rule for permission. A teenager asks to enter even outside the three special times.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_knock",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "24:59"
     ]
   },
   {

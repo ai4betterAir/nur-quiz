@@ -135,32 +135,34 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Clock Without a Voice”?",
+    "question": "What do we learn about the prayer after the adhan from Sahih al-Bukhari 614?",
     "options": [
-      "Maghrib begins at sunset.",
-      "The prayer looks forward too.",
-      "The call also praises Allah."
+      "Ask Allah to grant Muhammad ﷺ Al-Wasilah",
+      "The Prophet ﷺ used a mudd of water",
+      "Put out lamps and secure the home"
     ],
-    "answer": "The call also praises Allah.",
-    "explanation": "In “The Clock Without a Voice” we read, “The call also praises Allah.”",
+    "answer": "Ask Allah to grant Muhammad ﷺ Al-Wasilah",
+    "explanation": "Ask Allah to grant Muhammad ﷺ Al-Wasilah. The supplication mentions the promised station of praise.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_tower",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:614"
     ]
   },
   {
-    "question": "What word is missing from this line? Yahya can read the prayer ____ by the door.",
+    "question": "Whom did the Prophet ﷺ tell to rise and call people to prayer in Madinah?",
     "options": [
-      "timetable",
-      "term",
-      "teacher"
+      "Abu Bakr",
+      "Bilal",
+      "Umar"
     ],
-    "answer": "timetable",
-    "explanation": "Yahya can read the prayer timetable by the door.",
+    "answer": "Bilal",
+    "explanation": "This followed discussion of how the community should be summoned.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -168,6 +170,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:604"
     ]
   },
   {

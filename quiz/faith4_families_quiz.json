@@ -116,14 +116,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two Names and Two Families”? “Noor’s brother remembers both prophets but misses the families.”",
+    "question": "What two divine qualities close the prayer of blessing taught to Kaʿb ibn Ujrah?",
     "options": [
-      "They wanted to know how to ask Allah to send blessings on the Prophet ﷺ and his family.",
-      "The prayer asks Allah to bless Muḥammad ﷺ and his family, recalling the blessings given to Ibrāhīm and his family.",
-      "The Companions knew how to offer a greeting."
+      "The First and the Last",
+      "Worthy of praise and glorious",
+      "The Manifest and the Hidden"
     ],
-    "answer": "The prayer asks Allah to bless Muḥammad ﷺ and his family, recalling the blessings given to Ibrāhīm and his family.",
-    "explanation": "The prayer asks Allah to bless Muḥammad ﷺ and his family, recalling the blessings given to Ibrāhīm and his family. Noor’s brother remembers both prophets but misses the families.",
+    "answer": "Worthy of praise and glorious",
+    "explanation": "These words follow the request for blessings on the Prophet ﷺ and his family.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -131,35 +131,60 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3370"
     ]
   },
   {
-    "question": "Who opens her book at the prayer called Ṣalawāt Ibrāhīmiyyah?",
+    "question": "The report specifically names the opening surah. Which teaching about recitation in salah helps explain this?",
     "options": [
-      "Noor",
-      "Imran",
-      "Ismail"
+      "Ammar was shown how to use the hands",
+      "The Prophet ﷺ liked beginning on the right",
+      "Al-Fatihah holds an essential place"
     ],
-    "answer": "Noor",
-    "explanation": "Noor opens her book at the prayer called Ṣalawāt Ibrāhīmiyyah.",
+    "answer": "Al-Fatihah holds an essential place",
+    "explanation": "Al-Fatihah holds an essential place. The report specifically names the opening surah.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_families",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:756"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Two Names and Two Families”?",
+    "question": "What does Sahih al-Bukhari 1224 teach about forgetting the first sitting?",
     "options": [
-      "At the second pledge of al-ʿAqabah, people from Yathrib wanted to know what their commitment would involve.",
-      "When Kaʿb ibn ʿUjrah met ʿAbd al-Raḥmān, he offered him a gift he had received from the Prophet ﷺ.",
-      "Ḥafṣah remembered the Prophet ﷺ sitting for voluntary prayer and reciting a sūrah slowly and carefully."
+      "The Prophet ﷺ performed two prostrations of forgetfulness",
+      "The recitation at dawn is witnessed",
+      "The Prophet ﷺ began by washing his hands"
     ],
-    "answer": "When Kaʿb ibn ʿUjrah met ʿAbd al-Raḥmān, he offered him a gift he had received from the Prophet ﷺ.",
-    "explanation": "In “Two Names and Two Families” we read, “When Kaʿb ibn ʿUjrah met ʿAbd al-Raḥmān, he offered him a gift he had received from the Prophet ﷺ.”",
+    "answer": "The Prophet ﷺ performed two prostrations of forgetfulness",
+    "explanation": "The Prophet ﷺ performed two prostrations of forgetfulness. In this report they came before the final salam.",
+    "learningGroup": "little",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "faith4_families",
+    "sourceIds": [
+      "book"
+    ],
+    "references": [
+      "bukhari:1224"
+    ]
+  },
+  {
+    "question": "Which earlier prophet’s family is mentioned in the prayer for blessings on Muhammad ﷺ and his family?",
+    "options": [
+      "Ibrahim’s family",
+      "Musa’s family",
+      "Dawud’s family"
+    ],
+    "answer": "Ibrahim’s family",
+    "explanation": "The companions asked the Prophet ﷺ how to invoke blessings upon him.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -167,24 +192,9 @@
     "sourceIds": [
       "text-1",
       "book"
-    ]
-  },
-  {
-    "question": "Which word completes this line as written? They ____ to know how to ask Allah to send blessings on the Prophet ﷺ and his family.",
-    "options": [
-      "asked",
-      "wanted",
-      "greeted"
     ],
-    "answer": "wanted",
-    "explanation": "They wanted to know how to ask Allah to send blessings on the Prophet ﷺ and his family.",
-    "learningGroup": "little",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "faith4_families",
-    "sourceIds": [
-      "text-1",
-      "book"
+    "references": [
+      "bukhari:3370"
     ]
   }
 ]

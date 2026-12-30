@@ -175,23 +175,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Usmani describes how ʿAlī and Fāṭimah shared ____ in their household.",
+    "question": "What does Sahih al-Bukhari 676 teach about leading at home?",
     "options": [
-      "responsibilities",
-      "volunteers",
-      "relatives"
+      "The Prophet ﷺ served his family",
+      "The surah warns against showing off",
+      "The guide can share in the reward"
     ],
-    "answer": "responsibilities",
-    "explanation": "Usmani describes how ʿAlī and Fāṭimah shared responsibilities in their household.",
+    "answer": "The Prophet ﷺ served his family",
+    "explanation": "The Prophet ﷺ served his family. A parent teaches helpfulness by doing household tasks.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_more_home",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "bukhari:676"
     ]
   }
 ]

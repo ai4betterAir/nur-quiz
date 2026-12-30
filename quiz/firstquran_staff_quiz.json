@@ -145,63 +145,66 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Staff That Gave Way”? “Among the things they made were huge basins like pools and cooking pots that stayed in place.”",
+    "question": "Which point about the limits of the jinn is made in Qur’an 34:14?",
     "options": [
-      "By Allah’s permission, jinn worked for Sulaymān.",
-      "If the jinn had known the unseen, they would not have kept working in hardship for so long.",
-      "When Sulaymān died, the jinn went on working."
+      "They asked their Lord for mercy and guidance",
+      "They carved homes from mountains",
+      "They do not independently know the unseen"
     ],
-    "answer": "When Sulaymān died, the jinn went on working.",
-    "explanation": "Among the things they made were huge basins like pools and cooking pots that stayed in place. When Sulaymān died, the jinn went on working.",
+    "answer": "They do not independently know the unseen",
+    "explanation": "They do not independently know the unseen. They kept working after Sulayman had died.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_staff",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
       "book"
+    ],
+    "references": [
+      "34:14"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Staff That Gave Way”?",
+    "question": "How was Dawud’s family commanded to express gratitude?",
     "options": [
-      "If the land stayed in place, another harvest could help again next season.",
-      "When Allah told him to throw it, the staff became a moving snake.",
-      "When the staff gave way and Sulaymān fell, the truth became clear."
+      "By working in thankfulness",
+      "By counting their treasures",
+      "By hiding every gift"
     ],
-    "answer": "When the staff gave way and Sulaymān fell, the truth became clear.",
-    "explanation": "In “The Staff That Gave Way” we read, “When the staff gave way and Sulaymān fell, the truth became clear.”",
+    "answer": "By working in thankfulness",
+    "explanation": "The command follows a description of the things made for Sulayman.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_staff",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "34:13"
     ]
   },
   {
-    "question": "Which word did the author use here? By Allah’s ____, jinn worked for Sulaymān.",
+    "question": "Which natural force carried Sulayman over great distances?",
     "options": [
-      "permission",
-      "night",
-      "case"
+      "The wind",
+      "The river",
+      "The tide"
     ],
-    "answer": "permission",
-    "explanation": "By Allah’s permission, jinn worked for Sulaymān.",
+    "answer": "The wind",
+    "explanation": "Its morning and evening journeys each covered a month’s travel.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_staff",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "34:12"
     ]
   }
 ]

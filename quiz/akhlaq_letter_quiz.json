@@ -157,14 +157,14 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Their ____ reads from Qur’an 3:134 about people who control anger and pardon others.",
+    "question": "What step beyond controlling anger is praised in the description of the righteous?",
     "options": [
-      "companion",
-      "teacher",
-      "reader"
+      "Repeating the complaint to others",
+      "Delaying revenge until later",
+      "Pardoning other people"
     ],
-    "answer": "teacher",
-    "explanation": "Their teacher reads from Qur’an 3:134 about people who control anger and pardon others.",
+    "answer": "Pardoning other people",
+    "explanation": "Forgiveness is joined to restraint and doing good.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -172,24 +172,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "3:134"
     ]
   },
   {
-    "question": "Which word completes this line as written? Then she realises her own wet sleeve made the ____.",
+    "question": "Which statement about real strength in conflict is supported by Sahih al-Bukhari 6114?",
     "options": [
-      "mark",
-      "room",
-      "welcome"
+      "Strength includes self-control when angry",
+      "Hearing, sight and heart will be questioned",
+      "Seek Allah’s guidance to the best conduct"
     ],
-    "answer": "mark",
-    "explanation": "Then she realises her own wet sleeve made the mark.",
+    "answer": "Strength includes self-control when angry",
+    "explanation": "Strength includes self-control when angry. A player stays calm after a foul.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_letter",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6114"
     ]
   }
 ]

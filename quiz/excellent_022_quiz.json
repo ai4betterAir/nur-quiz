@@ -76,21 +76,23 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “People inside” in “Two in a Cave”?",
+    "question": "What do we learn about the arrival near Madinah from Sahih al-Bukhari 3906?",
     "options": [
-      "Cave",
-      "Tranquillity",
-      "Two"
+      "The Prophet’s eyes filled with tears",
+      "The Prophet ﷺ remembered her friends",
+      "The Prophet ﷺ stayed at Quba"
     ],
-    "answer": "Two",
-    "explanation": "Qur’an 9:40 describes the Prophet ﷺ as one of two in the cave. His words of reassurance were addressed to his companion.",
+    "answer": "The Prophet ﷺ stayed at Quba",
+    "explanation": "The Prophet ﷺ stayed at Quba. A mosque was established there.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_022",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3906"
     ]
   },
   {
@@ -115,14 +117,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two in a Cave”? “Imagine telling the story using only those details.”",
+    "question": "What reassurance did the Messenger give his companion in the cave?",
     "options": [
-      "Inside, the Prophet ﷺ reassured his companion that Allah was with them.",
-      "The reassurance is already powerful.",
-      "The Qur’an describes tranquillity and help through forces people could not see."
+      "The searchers had gone home",
+      "The journey was already over",
+      "Allah was with them"
     ],
-    "answer": "The Qur’an describes tranquillity and help through forces people could not see.",
-    "explanation": "The Qur’an describes tranquillity and help through forces people could not see. Imagine telling the story using only those details.",
+    "answer": "Allah was with them",
+    "explanation": "The verse also describes tranquillity and support by forces they could not see.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -130,42 +132,49 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "9:40"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Two in a Cave”?",
+    "question": "What do we learn about the welcome given by the Ansar from Qur’an 59:9?",
     "options": [
-      "The Qur’an describes the two in the cave and the calm Allah sent.",
-      "Inside, the Prophet ﷺ reassured his companion that Allah was with them.",
-      "Usāmah, Bilāl and ʿUthmān ibn Ṭalḥah had gone inside with the Prophet ﷺ."
+      "They loved those who migrated to them",
+      "They were ordered to hold their position",
+      "They are mothers of the believers"
     ],
-    "answer": "Inside, the Prophet ﷺ reassured his companion that Allah was with them.",
-    "explanation": "In “Two in a Cave” we read, “Inside, the Prophet ﷺ reassured his companion that Allah was with them.”",
+    "answer": "They loved those who migrated to them",
+    "explanation": "They loved those who migrated to them. They shared despite having needs themselves.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_022",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "59:9"
     ]
   },
   {
-    "question": "What word is missing from this line? During the ____, the Prophet ﷺ and his companion were together in a cave.",
+    "question": "Which statement about Abu Bakr’s concern in the cave is supported by Sahih al-Bukhari 3653?",
     "options": [
-      "traveller",
-      "vineyard",
-      "migration"
+      "The commanders took the flag in succession",
+      "The searchers had come extremely close",
+      "The Prophet ﷺ asked whether he had conveyed the message"
     ],
-    "answer": "migration",
-    "explanation": "During the migration, the Prophet ﷺ and his companion were together in a cave.",
+    "answer": "The searchers had come extremely close",
+    "explanation": "The searchers had come extremely close. He could see their feet above him.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_022",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3653"
     ]
   },
   {

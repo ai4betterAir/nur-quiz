@@ -118,41 +118,43 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Ten Verses and a Footnote”? “Another pupil suggests adding a dramatic drawing from an online poster.”",
+    "question": "Which statement about the materials for the barrier is supported by Surah Al-Kahf?",
     "options": [
-      "Maya looks up Ṣaḥīḥ Muslim 809a.",
-      "No one can trace its picture to the report they studied.",
-      "The group opens the chapter and reads how it begins with praise of Allah for sending down the Book."
+      "The people mistook it for welcome rain",
+      "Dhul-Qarnayn called for blocks of iron",
+      "Yunus was cast onto open land while ill"
     ],
-    "answer": "Maya looks up Ṣaḥīḥ Muslim 809a.",
-    "explanation": "Another pupil suggests adding a dramatic drawing from an online poster. Maya looks up Ṣaḥīḥ Muslim 809a.",
+    "answer": "Dhul-Qarnayn called for blocks of iron",
+    "explanation": "Dhul-Qarnayn called for blocks of iron. Molten copper was poured over the heated structure.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_opening",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "18:96"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Ten Verses and a Footnote”?",
+    "question": "Which point about buying food after awakening is made in Qur’an 18:19?",
     "options": [
-      "A book club prepares a reading card on the Dajjāl, a deceiver whose trial is described in hadith.",
-      "Another report reminds him how easily sleep can overtake someone before they remember Allah.",
-      "The chapter links the traveller to the later account of leadership among the Children of Israel."
+      "The jinn made large basins and fixed cooking pots",
+      "The youths sent one person with silver money",
+      "The ropes and staffs appeared to move"
     ],
-    "answer": "A book club prepares a reading card on the Dajjāl, a deceiver whose trial is described in hadith.",
-    "explanation": "In “Ten Verses and a Footnote” we read, “A book club prepares a reading card on the Dajjāl, a deceiver whose trial is described in hadith.”",
+    "answer": "The youths sent one person with silver money",
+    "explanation": "The youths sent one person with silver money. Their companion was told to act discreetly.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_opening",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "18:19"
     ]
   },
   {
@@ -176,22 +178,24 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? She writes the chapter, verse ____ and report number on the card.",
+    "question": "Which point about the opening of Al-Kahf is made in Qur’an 18:1?",
     "options": [
-      "worship",
-      "sincerity",
-      "range"
+      "The cup was placed in a brother’s bag",
+      "The she-camel had an appointed turn",
+      "The surah praises Allah for sending down the Book"
     ],
-    "answer": "range",
-    "explanation": "She writes the chapter, verse range and report number on the card.",
+    "answer": "The surah praises Allah for sending down the Book",
+    "explanation": "The surah praises Allah for sending down the Book. The revelation is described as free of crookedness.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_opening",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "18:1"
     ]
   }
 ]

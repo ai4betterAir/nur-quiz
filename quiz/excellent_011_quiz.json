@@ -117,14 +117,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Listening at Marwah”? “Hājar had searched between Ṣafā and Marwah for help for herself and her little son Ismāʿīl.”",
+    "question": "What gave Hajar confidence when Ibrahim left her and Ismail in the valley?",
     "options": [
-      "The search was over, but there was still work to do.",
-      "At Marwah she heard something.",
-      "At the place of Zamzam she saw an angel digging."
+      "She learned that Allah had commanded him to do so",
+      "The valley was already full of crops",
+      "A caravan promised to return soon"
     ],
-    "answer": "At Marwah she heard something.",
-    "explanation": "Hājar had searched between Ṣafā and Marwah for help for herself and her little son Ismāʿīl. At Marwah she heard something.",
+    "answer": "She learned that Allah had commanded him to do so",
+    "explanation": "Her trust in Allah went together with active efforts to find water.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -132,24 +132,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3364"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Listening at Marwah”?",
+    "question": "What do we learn about Ibrahim praying for his descendants from Qur’an 14:40?",
     "options": [
-      "All afternoon people offered to help search.",
-      "Hājar formed a basin and filled her waterskin.",
-      "At the place of Zamzam she saw an angel digging."
+      "He boarded a laden ship and lost the drawing of lots",
+      "He saw seven lean cows eating seven fat ones",
+      "He asked Allah to help them establish prayer"
     ],
-    "answer": "At the place of Zamzam she saw an angel digging.",
-    "explanation": "In “Listening at Marwah” we read, “At the place of Zamzam she saw an angel digging.”",
+    "answer": "He asked Allah to help them establish prayer",
+    "explanation": "He asked Allah to help them establish prayer. He also asked for his supplication to be accepted.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_011",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "14:40"
     ]
   },
   {

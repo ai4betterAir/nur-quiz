@@ -114,14 +114,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Three Ways to Safety”? “Zaki’s class reads about the Prophet’s return to Makkah.”",
+    "question": "What protection was announced for someone who went into Abu Sufyan’s house when Makkah was taken?",
     "options": [
-      "The teacher shares a report from Abū Hurayrah about an announcement of safety.",
-      "Zaki adds a closed door and a drawing of weapons put aside.",
-      "The announcement also offered safety to those who laid down their weapons and those who shut their doors."
+      "The person had to surrender all possessions",
+      "The person would be safe",
+      "The person had to leave Makkah"
     ],
-    "answer": "The teacher shares a report from Abū Hurayrah about an announcement of safety.",
-    "explanation": "Zaki’s class reads about the Prophet’s return to Makkah. The teacher shares a report from Abū Hurayrah about an announcement of safety.",
+    "answer": "The person would be safe",
+    "explanation": "This assurance provided a way to avoid further conflict.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -129,6 +129,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:1780c"
     ]
   },
   {

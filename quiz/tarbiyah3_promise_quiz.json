@@ -139,60 +139,65 @@
     ]
   },
   {
-    "question": "Which line is quoted from “A Promise at the Finish Line”?",
+    "question": "What does Qur’an 16:91 teach about solemn pledges?",
     "options": [
-      "Hanan puts the cup in her first column and a loaded camel in the second.",
-      "One saying asks a speaker to consider whether their words will help.",
-      "Someone who needs to swear an oath should swear by Allah or stay silent."
+      "Do not despair of Allah’s mercy",
+      "Do not break confirmed oaths",
+      "Do not claim more than you know"
     ],
-    "answer": "Someone who needs to swear an oath should swear by Allah or stay silent.",
-    "explanation": "In “A Promise at the Finish Line” we read, “Someone who needs to swear an oath should swear by Allah or stay silent.”",
+    "answer": "Do not break confirmed oaths",
+    "explanation": "Do not break confirmed oaths. An agreement still matters when breaking it seems profitable.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_promise",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "16:91"
     ]
   },
   {
-    "question": "Which word completes this line as written? A vow is a solemn ____ to Allah.",
+    "question": "What choice did the Prophet ﷺ give a person considering an oath?",
     "options": [
-      "column",
-      "commitment",
-      "class"
+      "Swear by a valued possession",
+      "Swear by Allah or remain silent",
+      "Swear by a family member"
     ],
-    "answer": "commitment",
-    "explanation": "A vow is a solemn commitment to Allah.",
+    "answer": "Swear by Allah or remain silent",
+    "explanation": "The instruction protects the seriousness of an oath.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_promise",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:2679"
     ]
   },
   {
-    "question": "Which word completes this line as written? Hanan wonders about making a special ____ to Allah to give away her pocket money if she wins the race.",
+    "question": "Why should someone avoid treating a vow as a way of changing the future?",
     "options": [
-      "camel",
-      "pledge",
-      "grain"
+      "A vow cannot prevent what Allah has decreed",
+      "A vow guarantees the desired outcome",
+      "A vow always increases one’s wealth"
     ],
-    "answer": "pledge",
-    "explanation": "Hanan wonders about making a special pledge to Allah to give away her pocket money if she wins the race.",
+    "answer": "A vow cannot prevent what Allah has decreed",
+    "explanation": "The Prophet ﷺ explained that a vow may simply make a reluctant person spend.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_promise",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:6608"
     ]
   }
 ]

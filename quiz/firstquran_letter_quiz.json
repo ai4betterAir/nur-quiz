@@ -168,78 +168,66 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Letter and a Glass Floor”? “She acknowledged her wrong and submitted with Sulaymān to Allah, Lord of all worlds.”",
+    "question": "What did the queen finally declare in Sulayman’s palace?",
     "options": [
-      "Sulaymān explained what it was.",
-      "Later, the queen mistook a smooth glass floor for water and lifted her clothing to step through it.",
-      "She asked for their advice before deciding what to do."
+      "Ownership of the palace",
+      "Allegiance to the sun",
+      "Submission with Sulayman to Allah"
     ],
-    "answer": "Sulaymān explained what it was.",
-    "explanation": "Sulaymān explained what it was. She acknowledged her wrong and submitted with Sulaymān to Allah, Lord of all worlds.",
+    "answer": "Submission with Sulayman to Allah",
+    "explanation": "She acknowledged her wrong and turned to the Lord of all worlds.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_letter",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
-      "text-7",
       "text-8",
       "book"
+    ],
+    "references": [
+      "27:44"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Letter and a Glass Floor”?",
+    "question": "What do we learn about the Queen of Saba’s response to a letter from Surah An-Naml?",
     "options": [
-      "The listener wanted to know what that meant for someone who owned a particularly nice pair of shoes.",
-      "Later, the queen mistook a smooth glass floor for water and lifted her clothing to step through it.",
-      "Later, a glass surface looked so much like water that the visitor prepared to step into a pool."
+      "She sought advice from her council",
+      "She asked that the baby be spared",
+      "Do not treat people with arrogance"
     ],
-    "answer": "Later, the queen mistook a smooth glass floor for water and lifted her clothing to step through it.",
-    "explanation": "In “A Letter and a Glass Floor” we read, “Later, the queen mistook a smooth glass floor for water and lifted her clothing to step through it.”",
+    "answer": "She sought advice from her council",
+    "explanation": "She sought advice from her council. She valued the presence of her advisers before deciding.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_letter",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "text-7",
-      "text-8",
       "book"
+    ],
+    "references": [
+      "27:32"
     ]
   },
   {
-    "question": "Which word did the author use here? A hoopoe brought Sulaymān ____ from Sabaʾ.",
+    "question": "How did Sulayman respond to the hoopoe’s extraordinary news?",
     "options": [
-      "sun",
-      "offer",
-      "news"
+      "He dismissed it without enquiry",
+      "He decided to check whether it was true",
+      "He announced it as certain immediately"
     ],
-    "answer": "news",
-    "explanation": "A hoopoe brought Sulaymān news from Sabaʾ.",
+    "answer": "He decided to check whether it was true",
+    "explanation": "He sent a letter and instructed the bird to observe the response.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_letter",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
-      "text-7",
-      "text-8",
       "book"
+    ],
+    "references": [
+      "27:27"
     ]
   }
 ]

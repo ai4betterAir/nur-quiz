@@ -117,14 +117,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Sip She Forgot”? “Maryam underlines the word forgetfully in her notes.”",
+    "question": "What should a fasting person do on remembering that they ate through forgetfulness?",
     "options": [
-      "The glass stays on the bench.",
-      "A deliberate drink after remembering would be a different case.",
-      "While fasting, Maryam’s aunt comes in from the garden and takes a sip of water out of habit."
+      "Restart the fast at midday",
+      "Stop fasting immediately",
+      "Complete the fast"
     ],
-    "answer": "The glass stays on the bench.",
-    "explanation": "The glass stays on the bench. Maryam underlines the word forgetfully in her notes.",
+    "answer": "Complete the fast",
+    "explanation": "The Prophet ﷺ described the unexpected food and drink as provision from Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -132,24 +132,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1933"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Sip She Forgot”?",
+    "question": "What do we learn about guarding speech while fasting from Sahih al-Bukhari 1903?",
     "options": [
-      "Maryam thinks about the moment before the harm, when he could still have made a different choice.",
-      "For someone observing the fast, that interval includes going without food and drink.",
-      "The Prophet ﷺ taught that a person who eats or drinks forgetfully should complete the fast."
+      "Abstain from false speech and wrongdoing",
+      "Seek what is lawful and wholesome",
+      "Remember Allah during the appointed days"
     ],
-    "answer": "The Prophet ﷺ taught that a person who eats or drinks forgetfully should complete the fast.",
-    "explanation": "In “The Sip She Forgot” we read, “The Prophet ﷺ taught that a person who eats or drinks forgetfully should complete the fast.”",
+    "answer": "Abstain from false speech and wrongdoing",
+    "explanation": "Abstain from false speech and wrongdoing. Avoiding food alone misses a central moral lesson.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_sip",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1903"
     ]
   },
   {
@@ -173,21 +178,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Her ____ explains that she had completely forgotten she was fasting.",
+    "question": "A fasting person responds to provocation with restraint. How does this relate to a fast as protection?",
     "options": [
-      "mother",
-      "aunt",
-      "daughter"
+      "Ramadan is linked to revelation",
+      "Avoid abusive talk and fighting",
+      "Return greetings and lower the gaze"
     ],
-    "answer": "aunt",
-    "explanation": "Her aunt explains that she had completely forgotten she was fasting.",
+    "answer": "Avoid abusive talk and fighting",
+    "explanation": "Avoid abusive talk and fighting. A fasting person responds to provocation with restraint.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_sip",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1904"
     ]
   }
 ]

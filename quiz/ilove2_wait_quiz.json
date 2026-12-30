@@ -94,21 +94,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Little Rider”? “When he went into prostration, he stayed there for a long time.”",
+    "question": "Which statement about invoking blessings upon the Prophet ﷺ is supported by Sahih al-Bukhari 3370?",
     "options": [
-      "One worshipper lifted his head and saw the child on the Prophet’s back.",
-      "When the prayer ended, the people asked about the delay.",
-      "The Prophet put the child down and began the prayer."
+      "Ask Allah to bless Muhammad and his family",
+      "People may disperse and seek Allah’s bounty",
+      "Acknowledge that strength comes from Allah"
     ],
-    "answer": "The Prophet put the child down and began the prayer.",
-    "explanation": "The Prophet put the child down and began the prayer. When he went into prostration, he stayed there for a long time.",
+    "answer": "Ask Allah to bless Muhammad and his family",
+    "explanation": "Ask Allah to bless Muhammad and his family. The formula also recalls Ibrahim and his family.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_wait",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3370"
     ]
   },
   {
@@ -132,21 +134,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? When the prayer ended, the people asked about the ____.",
+    "question": "What do we learn about recitation in salah from Sahih al-Bukhari 756?",
     "options": [
-      "delay",
-      "toy",
-      "cloth"
+      "Al-Fatihah holds an essential place",
+      "Bilal called before the break of dawn",
+      "Perform wudu and lie on the right side"
     ],
-    "answer": "delay",
-    "explanation": "When the prayer ended, the people asked about the delay.",
+    "answer": "Al-Fatihah holds an essential place",
+    "explanation": "Al-Fatihah holds an essential place. The report specifically names the opening surah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_wait",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:756"
     ]
   },
   {
@@ -170,14 +174,14 @@
     ]
   },
   {
-    "question": "What word is missing from this line? One ____ lifted his head and saw the child on the Prophet’s back.",
+    "question": "Why did the Prophet ﷺ allow an unusually long prostration while a child was on his back?",
     "options": [
-      "toy",
-      "cup",
-      "worshipper"
+      "He had forgotten how many units remained",
+      "He was waiting for a late worshipper",
+      "He did not want to hurry the child off"
     ],
-    "answer": "worshipper",
-    "explanation": "One worshipper lifted his head and saw the child on the Prophet’s back.",
+    "answer": "He did not want to hurry the child off",
+    "explanation": "The companions learnt that his patience was an act of kindness.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -185,6 +189,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "nasai:1141"
     ]
   }
 ]

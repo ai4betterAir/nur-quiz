@@ -114,14 +114,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Name at the Mosque Door”? “He explained his concern that an evil thought might enter their hearts.”",
+    "question": "Why did the Prophet ﷺ tell two passing men that his visitor was Safiyyah?",
     "options": [
-      "The Prophet ﷺ identified Ṣafiyyah to them.",
-      "Huda keeps the clarification in her script.",
-      "In the school radio script, two passers-by accuse a couple of wrongdoing."
+      "To prevent suspicion from entering their hearts",
+      "To ask them to summon the congregation",
+      "To announce the end of Ramadan"
     ],
-    "answer": "The Prophet ﷺ identified Ṣafiyyah to them.",
-    "explanation": "The Prophet ﷺ identified Ṣafiyyah to them. He explained his concern that an evil thought might enter their hearts.",
+    "answer": "To prevent suspicion from entering their hearts",
+    "explanation": "He explained the danger of allowing Shaytan to plant an evil thought.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -129,6 +129,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2035"
     ]
   },
   {
@@ -152,21 +155,23 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Name at the Mosque Door”?",
+    "question": "What does Sahih al-Bukhari 6245 teach about repeated requests to enter?",
     "options": [
-      "One tells about the prayer in the mosque.",
-      "The teacher gave her a copy of the script.",
-      "When she rose to leave, he went with her."
+      "Leave after three unanswered requests",
+      "Use good advice when calling to Allah",
+      "A person will be with those they love"
     ],
-    "answer": "When she rose to leave, he went with her.",
-    "explanation": "In “A Name at the Mosque Door” we read, “When she rose to leave, he went with her.”",
+    "answer": "Leave after three unanswered requests",
+    "explanation": "Leave after three unanswered requests. A caller stops knocking and goes home.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_visit",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6245"
     ]
   },
   {

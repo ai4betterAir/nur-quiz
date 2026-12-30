@@ -140,23 +140,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “More Than a New Laptop”? “Zayd folds his excellent report into a little square and slips it into his pocket.”",
+    "question": "Which point about counting Allah’s favours is made in Qur’an 16:18?",
     "options": [
-      "On the walk home, everyone is talking about rewards for good marks.",
-      "Money is tight at home, and Zayd knows that a laptop is out of reach.",
-      "He has practised for months."
+      "Loss of wealth and lives can be a trial",
+      "Allah has created a remedy for disease",
+      "Human beings cannot enumerate them all"
     ],
-    "answer": "Money is tight at home, and Zayd knows that a laptop is out of reach.",
-    "explanation": "Zayd folds his excellent report into a little square and slips it into his pocket. Money is tight at home, and Zayd knows that a laptop is out of reach.",
+    "answer": "Human beings cannot enumerate them all",
+    "explanation": "Human beings cannot enumerate them all. A child lists the gifts behind one loaf and keeps finding more.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "names_thanks",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "16:18"
     ]
   },
   {
@@ -180,23 +180,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? On the walk home, ____ is talking about rewards for good marks.",
+    "question": "What will the people of Paradise thank Allah for removing?",
     "options": [
-      "someone",
-      "everyone",
-      "anyone"
+      "Sorrow",
+      "Gratitude",
+      "Friendship"
     ],
-    "answer": "everyone",
-    "explanation": "On the walk home, everyone is talking about rewards for good marks.",
+    "answer": "Sorrow",
+    "explanation": "Their words of praise also acknowledge His forgiveness and appreciation.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "names_thanks",
     "sourceIds": [
-      "passage-1",
       "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "35:34"
     ]
   }
 ]

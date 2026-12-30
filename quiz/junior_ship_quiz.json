@@ -114,14 +114,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Ship Off Course”? “The group later joined the Prophet around the time of Khaybar.”",
+    "question": "Which event had just occurred by the time Abu Musa’s group joined the Prophet ﷺ?",
     "options": [
-      "The travellers met Jaʿfar ibn Abī Ṭālib and stayed with him.",
-      "Adam rubs out the straight line and draws a boat.",
-      "He is following Abū Mūsā, who heard in Yemen that the Prophet ﷺ had left for Madinah."
+      "The Battle of Uhud",
+      "The Farewell Pilgrimage",
+      "The conquest of Khaybar"
     ],
-    "answer": "Adam rubs out the straight line and draws a boat.",
-    "explanation": "Adam rubs out the straight line and draws a boat. The group later joined the Prophet around the time of Khaybar.",
+    "answer": "The conquest of Khaybar",
+    "explanation": "The report places their reunion after their stay with Jaʿfar in Abyssinia.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -129,17 +129,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3876"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Ship Off Course”?",
+    "question": "With whom did Abu Musa and his travelling companions stay in Abyssinia?",
     "options": [
-      "Some Muslims had already found safety there.",
-      "In this report Mūsā was offered extra years.",
-      "A group of travellers from Yemen came into view."
+      "Jaʿfar ibn Abi Talib",
+      "Abu Ubaydah",
+      "Bilal ibn Rabah"
     ],
-    "answer": "Some Muslims had already found safety there.",
-    "explanation": "In “A Ship Off Course” we read, “Some Muslims had already found safety there.”",
+    "answer": "Jaʿfar ibn Abi Talib",
+    "explanation": "They joined the Prophet ﷺ later at the time of Khaybar.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -147,6 +150,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3876"
     ]
   },
   {
@@ -170,21 +176,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? The ship took Abū Mūsā and his ____ to the land of the Negus in Abyssinia.",
+    "question": "How did the Prophet ﷺ honour the ruler who had received the migrants in Abyssinia when news came of his death?",
     "options": [
-      "companions",
-      "passengers",
-      "travellers"
+      "He led a funeral prayer for him",
+      "He sent a trade delegation",
+      "He announced a new pilgrimage rite"
     ],
-    "answer": "companions",
-    "explanation": "The ship took Abū Mūsā and his companions to the land of the Negus in Abyssinia.",
+    "answer": "He led a funeral prayer for him",
+    "explanation": "The companions formed rows and the Prophet ﷺ pronounced four takbirs for the Negus.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_ship",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1333"
     ]
   }
 ]

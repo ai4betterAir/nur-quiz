@@ -117,50 +117,54 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Spare Tent Peg”? “Hajj is the pilgrimage to Makkah for those able to go.”",
+    "question": "What does Surah Aal-i-Imraan teach about the pilgrimage duty?",
     "options": [
-      "He draws a path from the tent to his friend’s house instead.",
-      "Zakah is required giving for those who meet its conditions.",
-      "Omar makes a tiny tent."
+      "Hajj is required of those able to undertake it",
+      "Allah appreciated a man for clearing a hazard",
+      "Remember Allah during the appointed days"
     ],
-    "answer": "Zakah is required giving for those who meet its conditions.",
-    "explanation": "Zakah is required giving for those who meet its conditions. Hajj is the pilgrimage to Makkah for those able to go.",
+    "answer": "Hajj is required of those able to undertake it",
+    "explanation": "Hajj is required of those able to undertake it. Ability matters when assessing the journey.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_tent",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "3:97"
     ]
   },
   {
-    "question": "Which word did the author use here? His sister reads the hadith about the five ____ of Islam.",
+    "question": "Which statement about the breadth of righteousness is supported by Qur’an 2:177?",
     "options": [
-      "letters",
-      "places",
-      "foundations"
+      "Faith is joined to practical care for others",
+      "Dhul-Qadah, Dhul-Hijjah and Muharram come together",
+      "Praise Allah and ask for the good of the garment"
     ],
-    "answer": "foundations",
-    "explanation": "His sister reads the hadith about the five foundations of Islam.",
+    "answer": "Faith is joined to practical care for others",
+    "explanation": "Faith is joined to practical care for others. The verse includes giving wealth to people in need.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_tent",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:177"
     ]
   },
   {
-    "question": "What word is missing from this line? They find the ____ of faith, the five daily prayers, zakah, fasting in Ramadan and Hajj on the flags.",
+    "question": "Which acts of worship accompany the testimony of faith in the five foundations of Islam?",
     "options": [
-      "bubble",
-      "poster",
-      "testimony"
+      "Wudu, adhan, Eid and travel",
+      "Trade, farming, charity and hospitality",
+      "Prayer, zakah, Hajj and fasting in Ramadan"
     ],
-    "answer": "testimony",
-    "explanation": "They find the testimony of faith, the five daily prayers, zakah, fasting in Ramadan and Hajj on the flags.",
+    "answer": "Prayer, zakah, Hajj and fasting in Ramadan",
+    "explanation": "The Prophet ﷺ compared these foundations to the support of a building.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -168,6 +172,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:8"
     ]
   },
   {

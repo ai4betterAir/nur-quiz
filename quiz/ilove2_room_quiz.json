@@ -155,21 +155,23 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Clear Strip of Carpet”?",
+    "question": "Which point about protecting shared shade is made in Sahih Muslim 269?",
     "options": [
-      "Each time, the Prophet ﷺ asked the same question.",
-      "Together they mark a strip of carpet to keep clear.",
-      "Hana’s brother draws an arrow pointing towards the door."
+      "Missed fasts may be made up on other days",
+      "People burdened by debt are a named category",
+      "Do not relieve yourself where others rest"
     ],
-    "answer": "Together they mark a strip of carpet to keep clear.",
-    "explanation": "In “The Clear Strip of Carpet” we read, “Together they mark a strip of carpet to keep clear.”",
+    "answer": "Do not relieve yourself where others rest",
+    "explanation": "Do not relieve yourself where others rest. A traveller keeps a shaded stopping place clean.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_room",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:269"
     ]
   },
   {

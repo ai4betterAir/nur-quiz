@@ -145,63 +145,64 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Comparison That Went Wrong”? “He spoke of being made from fire and of Ādam being made from clay.”",
+    "question": "Which servants did Iblis except from his boast about misleading humanity?",
     "options": [
-      "When asked what had stopped him, he began comparing himself with Ādam.",
-      "That difference gave Iblīs no right to disobey Allah.",
-      "Then he claimed that this made him better."
+      "Allah’s chosen servants",
+      "The strongest soldiers",
+      "The richest merchants"
     ],
-    "answer": "Then he claimed that this made him better.",
-    "explanation": "He spoke of being made from fire and of Ādam being made from clay. Then he claimed that this made him better.",
+    "answer": "Allah’s chosen servants",
+    "explanation": "He acknowledged a limit to his scheme even as he vowed to mislead others.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_pride",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "38:82-83"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Comparison That Went Wrong”?",
+    "question": "What consequence followed Iblis’s proud refusal?",
     "options": [
-      "When asked what had stopped him, he began comparing himself with Ādam.",
-      "Al-Khiḍr said that his actions had come from a command beyond himself.",
-      "The threatened brother refused to answer the threat with one of his own."
+      "He was appointed teacher of the names",
+      "He was expelled in disgrace",
+      "He received authority over the angels"
     ],
-    "answer": "When asked what had stopped him, he began comparing himself with Ādam.",
-    "explanation": "In “The Comparison That Went Wrong” we read, “When asked what had stopped him, he began comparing himself with Ādam.”",
+    "answer": "He was expelled in disgrace",
+    "explanation": "His boast led to expulsion and a curse until the Day of Judgement.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_pride",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "38:77-78"
     ]
   },
   {
-    "question": "Which word completes this line as written? That ____ gave Iblīs no right to disobey Allah.",
+    "question": "Why does the Qur’an warn against taking Iblis and his descendants as allies?",
     "options": [
-      "choice",
-      "difference",
-      "reason"
+      "They share human ancestry",
+      "They are enemies to humanity",
+      "They are the guardians of humanity"
     ],
-    "answer": "difference",
-    "explanation": "That difference gave Iblīs no right to disobey Allah.",
+    "answer": "They are enemies to humanity",
+    "explanation": "Iblis disobeyed his Lord instead of obeying the command concerning Adam.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_pride",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "18:50"
     ]
   }
 ]

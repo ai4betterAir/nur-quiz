@@ -116,41 +116,44 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Footsteps Above the Cave”? “The verse also speaks of calm sent by Allah.”",
+    "question": "What does Sahih al-Bukhari 3876 teach about the voyage to Abyssinia?",
     "options": [
-      "Qur’an 9:40 recalls the Prophet reassuring his companion that Allah was with them.",
-      "Abū Bakr feared that if one of the searchers looked down at his feet, he would see them.",
-      "It tells her what could happen."
+      "Allah helped the believers when they were weak",
+      "The Prophet ﷺ embraced the crying trunk",
+      "Abu Musa met Jafar in the land of the Negus"
     ],
-    "answer": "Qur’an 9:40 recalls the Prophet reassuring his companion that Allah was with them.",
-    "explanation": "Qur’an 9:40 recalls the Prophet reassuring his companion that Allah was with them. The verse also speaks of calm sent by Allah.",
+    "answer": "Abu Musa met Jafar in the land of the Negus",
+    "explanation": "Abu Musa met Jafar in the land of the Negus. The travellers returned around the conquest of Khaybar.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_steps",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:3876"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Footsteps Above the Cave”?",
+    "question": "Why did Abu Bakr fear discovery in the cave?",
     "options": [
-      "Al-ʿĀqib points to his place at the end of the line of prophets, with no prophet to come after him.",
-      "In a reading about the Hijrah, Muna writes that the searchers saw the Prophet ﷺ and Abū Bakr in the cave.",
-      "While the Prophet ﷺ and Abū Bakr stayed at the cave of Thawr, Abū Bakr’s son ʿAbd Allāh brought news from Makkah."
+      "The cave had no roof",
+      "The searchers were close enough to see them by looking down",
+      "Their names had been called aloud"
     ],
-    "answer": "In a reading about the Hijrah, Muna writes that the searchers saw the Prophet ﷺ and Abū Bakr in the cave.",
-    "explanation": "In “Footsteps Above the Cave” we read, “In a reading about the Hijrah, Muna writes that the searchers saw the Prophet ﷺ and Abū Bakr in the cave.”",
+    "answer": "The searchers were close enough to see them by looking down",
+    "explanation": "The Prophet ﷺ reassured him of Allah’s presence.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_steps",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:3653"
     ]
   },
   {

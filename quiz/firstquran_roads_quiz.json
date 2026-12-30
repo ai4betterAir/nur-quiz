@@ -150,66 +150,66 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “From Faraway Paths”? “People would come from distant paths to the Sacred House.”",
+    "question": "What condition did Allah give Ibrahim when identifying the site of the House?",
     "options": [
-      "The verses describe pilgrims remembering Allah’s name on appointed days.",
-      "They also describe sharing meat with people in need and walking around the House.",
-      "Allah commanded Ibrāhīm to announce the pilgrimage."
+      "Associate nothing with Allah",
+      "Reserve the site for trading",
+      "Give one tribe exclusive access"
     ],
-    "answer": "The verses describe pilgrims remembering Allah’s name on appointed days.",
-    "explanation": "People would come from distant paths to the Sacred House. The verses describe pilgrims remembering Allah’s name on appointed days.",
+    "answer": "Associate nothing with Allah",
+    "explanation": "The instruction to purify the House begins with exclusive worship.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_roads",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "22:26"
     ]
   },
   {
-    "question": "Which line is quoted from “From Faraway Paths”?",
+    "question": "Which travellers would answer Ibrahim’s public call to Hajj?",
     "options": [
-      "The Qur’an also describes a call to Hajj.",
-      "Imagine standing beside a road to Makkah.",
-      "Hamid draws a narrow valley by the Sacred House."
+      "People on foot and riders from distant routes",
+      "Only those who owned camels",
+      "Only residents of the valley"
     ],
-    "answer": "Imagine standing beside a road to Makkah.",
-    "explanation": "In “From Faraway Paths” we read, “Imagine standing beside a road to Makkah.”",
+    "answer": "People on foot and riders from distant routes",
+    "explanation": "Distance and means of transport would vary among pilgrims.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_roads",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "22:27"
     ]
   },
   {
-    "question": "Which word did the author use here? Some ____ come on foot.",
+    "question": "What should pilgrims do about vows they have made?",
     "options": [
-      "travellers",
-      "passengers",
-      "worshippers"
+      "Postpone them without reason",
+      "Exchange them for another person’s vows",
+      "Fulfil them"
     ],
-    "answer": "travellers",
-    "explanation": "Some travellers come on foot.",
+    "answer": "Fulfil them",
+    "explanation": "Fulfilling vows is mentioned alongside completing the rites and circling the Ancient House.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_roads",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
       "book"
+    ],
+    "references": [
+      "22:29"
     ]
   }
 ]

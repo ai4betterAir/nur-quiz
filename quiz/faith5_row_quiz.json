@@ -114,50 +114,54 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Read Across the Right Row”? “A report from ʿĀʾishah describes the Prophet ﷺ praying two light units before the obligatory morning prayer.”",
+    "question": "The Sacred Mosque in Makkah is excepted from the comparison. How does this relate to prayer in the Prophet’s Mosque?",
     "options": [
-      "Her teacher slides a ruler along the farḍ row.",
-      "Each unit is a rakʿah.",
-      "The two earlier units belong in a separate row."
+      "Allah would not let the believers’ faith go to waste",
+      "It has a special reward compared with ordinary mosques",
+      "A human voice was chosen to call people to prayer"
     ],
-    "answer": "The two earlier units belong in a separate row.",
-    "explanation": "The two earlier units belong in a separate row. A report from ʿĀʾishah describes the Prophet ﷺ praying two light units before the obligatory morning prayer.",
+    "answer": "It has a special reward compared with ordinary mosques",
+    "explanation": "It has a special reward compared with ordinary mosques. The Sacred Mosque in Makkah is excepted from the comparison.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_row",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1190"
     ]
   },
   {
-    "question": "Who writes four beside the question asking for the farḍ units of Fajr?",
+    "question": "Which statement about joining a prayer already underway is supported by Sahih al-Bukhari 636?",
     "options": [
-      "Rami",
-      "Laila",
-      "Mariam"
+      "Follow the Prophet’s example in prayer",
+      "Approach calmly without running",
+      "Praise Allah for restoring life"
     ],
-    "answer": "Laila",
-    "explanation": "Laila writes four beside the question asking for the farḍ units of Fajr.",
+    "answer": "Approach calmly without running",
+    "explanation": "Approach calmly without running. A latecomer joins the congregation and completes what was missed.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_row",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:636"
     ]
   },
   {
-    "question": "Which line is quoted from “Read Across the Right Row”?",
+    "question": "What did the Prophet ﷺ pray after the dawn call and before the obligatory prayer?",
     "options": [
-      "A chart shows two units before the obligatory dawn prayer and two in the obligatory prayer itself.",
-      "Amina lays two lengths of ribbon on the table to show the two obligatory units of Fajr.",
-      "The account describes a prayer for his livelihood, his family, a long life and admission to Paradise."
+      "Four long units of prayer",
+      "Two brief units of prayer",
+      "Three units of Witr"
     ],
-    "answer": "A chart shows two units before the obligatory dawn prayer and two in the obligatory prayer itself.",
-    "explanation": "In “Read Across the Right Row” we read, “A chart shows two units before the obligatory dawn prayer and two in the obligatory prayer itself.”",
+    "answer": "Two brief units of prayer",
+    "explanation": "Aishah distinguishes this practice from the congregation that followed.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -165,6 +169,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:626"
     ]
   },
   {

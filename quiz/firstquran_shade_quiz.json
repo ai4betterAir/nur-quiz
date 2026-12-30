@@ -159,72 +159,65 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Place in the Shade”? “They explained that they waited until the shepherds left.”",
+    "question": "Which point about choosing a worker is made in Qur’an 28:26?",
     "options": [
-      "One woman returned with an invitation from her father to reward Mūsā.",
-      "Mūsā watered their animals for them, then sat in the shade and prayed to Allah for whatever good He might send.",
-      "Two women held their flock back."
+      "The brothers brought a shirt with false blood",
+      "Strength and trustworthiness are valued together",
+      "Yunus affirmed Allah’s oneness and admitted wrongdoing"
     ],
-    "answer": "Two women held their flock back.",
-    "explanation": "Two women held their flock back. They explained that they waited until the shepherds left.",
+    "answer": "Strength and trustworthiness are valued together",
+    "explanation": "Strength and trustworthiness are valued together. A woman recommended Musa for employment.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_shade",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
       "text-6",
       "book"
+    ],
+    "references": [
+      "28:26"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Place in the Shade”?",
+    "question": "What did Musa do after watering the flock and moving into the shade?",
     "options": [
-      "The people travelling with Mūsā looked back.",
-      "A city gate, a road and a shady spot near the water.",
-      "At the water he saw a crowd watering animals."
+      "He demanded a payment in advance",
+      "He called the shepherds back to the well",
+      "He told Allah of his need for any good He might send"
     ],
-    "answer": "At the water he saw a crowd watering animals.",
-    "explanation": "In “A Place in the Shade” we read, “At the water he saw a crowd watering animals.”",
+    "answer": "He told Allah of his need for any good He might send",
+    "explanation": "He turned to Allah in humility after helping others.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_shade",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "28:24"
     ]
   },
   {
-    "question": "What word is missing from this line? Later one of the women ____ hiring him.",
+    "question": "Which destination did Musa head towards after leaving the city in fear?",
     "options": [
-      "needed",
-      "suggested",
-      "told"
+      "Jerusalem",
+      "Makkah",
+      "Madyan"
     ],
-    "answer": "suggested",
-    "explanation": "Later one of the women suggested hiring him.",
+    "answer": "Madyan",
+    "explanation": "He asked his Lord to guide him on the right way.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_shade",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "28:21-22"
     ]
   }
 ]

@@ -1,5 +1,20 @@
 # Islamic Studies question review
 
+## Replacement of 993 exercises · 31 December 2026
+
+The [replacement register](exercise-replacements.csv) lists the old prompt, new question, correct answer, explanation and direct link for each change across 497 stories. The item number identifies the position in the source file before any shuffling. This set was separate from the earlier 3,406-item review.
+
+| Previous exercise | Replaced |
+| --- | ---: |
+| Reading text, including 40 history items | 960 |
+| Vocabulary in context | 18 |
+| Workbook pairing | 15 |
+| **Total** | **993** |
+
+Of these questions, 665 cite the Qur’an and 328 cite hadith. The hadith references include 245 from Sahih al-Bukhari, 71 from Sahih Muslim and 12 from other collections with supporting grades. All 993 now carry a direct reference under their explanation. The remaining 7,477 dashboard questions were unchanged.
+
+The review combined topic matching, individually written questions, structured question patterns, checks of source identifiers and targeted reading of verses and reports. Some questions extend a lesson with another example from the same subject. A classroom situation illustrates a principle. It is not a quotation from scripture. Related grades may revisit the same teaching. The review does not certify each interpretation as independently approved by a scholar.
+
 ## Knowledge review · 31 December 2026
 
 The [knowledge review](knowledge-review.csv) covers the 3,406 questions previously marked as reading only. Use the story ID and item number to compare each entry with the earlier register below. The new register records the revised question, answer, decision and any direct reference.

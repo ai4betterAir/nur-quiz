@@ -160,72 +160,66 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Sister Watches from Afar”? “Meanwhile his sister watched from a distance without being noticed.”",
+    "question": "Which point about the promise to Musa’s mother is made in Qur’an 28:7?",
     "options": [
-      "Allah promised the mother of Mūsā that He would bring her baby back to her.",
-      "Mūsā would not nurse from the other women.",
-      "His sister offered to show the household a family who could care for him."
+      "Allah promised to return her child",
+      "Allah taught Adam the names",
+      "Allah removed his distress"
     ],
-    "answer": "Mūsā would not nurse from the other women.",
-    "explanation": "Meanwhile his sister watched from a distance without being noticed. Mūsā would not nurse from the other women.",
+    "answer": "Allah promised to return her child",
+    "explanation": "Allah promised to return her child. She was reassured during a time of danger.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_sister",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "28:7"
     ]
   },
   {
-    "question": "Which line is quoted from “A Sister Watches from Afar”?",
+    "question": "What two promises did Allah give Musa’s mother when she feared for him?",
     "options": [
-      "In another family, a sister listened to what her brother had to say.",
-      "When harvests failed, Pharaoh’s people blamed Mūsā and his followers.",
-      "In this way Allah returned him to his mother and comforted her heart."
+      "His return and his future as a messenger",
+      "A palace and a treasury",
+      "A safe voyage and a prosperous trade"
     ],
-    "answer": "In this way Allah returned him to his mother and comforted her heart.",
-    "explanation": "In “A Sister Watches from Afar” we read, “In this way Allah returned him to his mother and comforted her heart.”",
+    "answer": "His return and his future as a messenger",
+    "explanation": "The instruction to place him in the river came with these assurances.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_sister",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "28:7"
     ]
   },
   {
-    "question": "Which word did the author use here? His sister offered to show the ____ a family who could care for him.",
+    "question": "How did Musa’s sister follow him without alerting others?",
     "options": [
-      "group",
-      "household",
-      "class"
+      "She watched him from a distance",
+      "She carried him openly through the city",
+      "She announced his identity at the gate"
     ],
-    "answer": "household",
-    "explanation": "His sister offered to show the household a family who could care for him.",
+    "answer": "She watched him from a distance",
+    "explanation": "Her mother had asked her to keep track of him.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_sister",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "28:11"
     ]
   }
 ]

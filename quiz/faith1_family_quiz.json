@@ -92,37 +92,44 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Looking Up from the Cradle”? “The class reads Qur’an 93:6 about Allah giving shelter to the Prophet as an orphan.”",
+    "question": "What loss in the Prophet’s childhood is recalled before the reminder of guidance?",
     "options": [
-      "It explains that ʿAbdullāh died before the baby was born.",
-      "One person is both a father and a grandfather.",
-      "Nura traces the line back down."
+      "He owned several caravans",
+      "He was an orphan",
+      "He grew up as a king"
     ],
-    "answer": "One person is both a father and a grandfather.",
-    "explanation": "One person is both a father and a grandfather. The class reads Qur’an 93:6 about Allah giving shelter to the Prophet as an orphan.",
+    "answer": "He was an orphan",
+    "explanation": "The reminder highlights Allah’s care in providing shelter.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_family",
     "sourceIds": [
+      "text-1",
       "book"
+    ],
+    "references": [
+      "93:6"
     ]
   },
   {
-    "question": "Who draws a cradle as the starting point for a family tree about the birth of Muḥammad ﷺ in Makkah?",
+    "question": "A guardian stops a family member from bullying a parentless child. Which point about the duty that follows the memory of shelter does this illustrate?",
     "options": [
-      "Maya",
-      "Nura",
-      "Safiya"
+      "An orphan must never be mistreated",
+      "The righteous restrain their anger",
+      "Uphold justice even at personal cost"
     ],
-    "answer": "Nura",
-    "explanation": "Nura draws a cradle as the starting point for a family tree about the birth of Muḥammad ﷺ in Makkah.",
+    "answer": "An orphan must never be mistreated",
+    "explanation": "An orphan must never be mistreated. A guardian stops a family member from bullying a parentless child.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_family",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "93:9"
     ]
   },
   {

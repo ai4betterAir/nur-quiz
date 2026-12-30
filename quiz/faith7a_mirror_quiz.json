@@ -139,22 +139,23 @@
     ]
   },
   {
-    "question": "Who reads how the Qur’an connects success with purifying the soul?",
+    "question": "What brings success in the contrast between purifying and corrupting the soul?",
     "options": [
-      "Khalid",
-      "Aisha",
-      "Maryam"
+      "Comparing oneself with others",
+      "Displaying one’s wealth",
+      "Purifying the soul"
     ],
-    "answer": "Maryam",
-    "explanation": "Maryam reads how the Qur’an connects success with purifying the soul.",
+    "answer": "Purifying the soul",
+    "explanation": "The following verse connects corruption of the soul with loss.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_mirror",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "91:9-10"
     ]
   },
   {
@@ -178,22 +179,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Maryam still catches a difficult ____, but this time her partner asks to practise again.",
+    "question": "What does Sahih al-Bukhari 52 teach about the heart’s influence?",
     "options": [
-      "sound",
-      "glass",
-      "paint"
+      "The Prophet ﷺ shared recreation with Aishah",
+      "The Prophet ﷺ was reminded that Allah guided him",
+      "The condition of the heart affects the whole body"
     ],
-    "answer": "sound",
-    "explanation": "Maryam still catches a difficult sound, but this time her partner asks to practise again.",
+    "answer": "The condition of the heart affects the whole body",
+    "explanation": "The condition of the heart affects the whole body. Inner reform matters for outward conduct.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_mirror",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:52"
     ]
   }
 ]

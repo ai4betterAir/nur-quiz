@@ -159,72 +159,65 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “When Both Sides Could See Each Other”? “The pursuing forces drowned.”",
+    "question": "What does Qur’an 26:52–53 teach about the departure from Egypt?",
     "options": [
-      "Mūsā was sure that his Lord was with him and would guide him.",
-      "Allah saved Mūsā and everyone with him.",
-      "His companions thought they were about to be caught."
+      "Musa was commanded to leave with the servants of Allah at night",
+      "Associating partners with Allah is a tremendous wrong",
+      "The first ten verses are linked with protection from the Dajjal"
     ],
-    "answer": "Allah saved Mūsā and everyone with him.",
-    "explanation": "Allah saved Mūsā and everyone with him. The pursuing forces drowned.",
+    "answer": "Musa was commanded to leave with the servants of Allah at night",
+    "explanation": "Musa was commanded to leave with the servants of Allah at night. Pharaoh sent people to gather forces in the cities.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_crossing",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "26:52-53"
     ]
   },
   {
-    "question": "Which line is quoted from “When Both Sides Could See Each Other”?",
+    "question": "Why was Musa instructed to travel by night with Allah’s servants?",
     "options": [
-      "The people travelling with Mūsā looked back.",
-      "In the right hand of Mūsā was a staff he knew well.",
-      "Allah directed Ayyūb to strike the ground with his foot."
+      "They needed to trade at dawn",
+      "They were returning to the palace",
+      "They would be pursued"
     ],
-    "answer": "The people travelling with Mūsā looked back.",
-    "explanation": "In “When Both Sides Could See Each Other” we read, “The people travelling with Mūsā looked back.”",
+    "answer": "They would be pursued",
+    "explanation": "The warning anticipated the approach of Pharaoh’s forces.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_crossing",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "26:52"
     ]
   },
   {
-    "question": "What word is missing from this line? His ____ thought they were about to be caught.",
+    "question": "What did Musa’s companions fear on seeing the other group?",
     "options": [
-      "listeners",
-      "passengers",
-      "companions"
+      "That they would be overtaken",
+      "That the food would spoil",
+      "That their guide would leave"
     ],
-    "answer": "companions",
-    "explanation": "His companions thought they were about to be caught.",
+    "answer": "That they would be overtaken",
+    "explanation": "Musa answered their fear with confidence in Allah’s guidance.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_crossing",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "book"
+    ],
+    "references": [
+      "26:61"
     ]
   }
 ]

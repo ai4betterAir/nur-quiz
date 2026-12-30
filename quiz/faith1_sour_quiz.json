@@ -96,21 +96,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Lemon in the Soup”? “He ate food he liked and left what he did not want without criticising it.”",
+    "question": "What do we learn about beginning a meal from Sahih al-Bukhari 5376?",
     "options": [
-      "Across the table his cousin asks for more.",
-      "There is much more lemon than he likes.",
-      "He remembers a report about the Prophet ﷺ."
+      "Mention Allah’s name before eating",
+      "Return greetings and lower the gaze",
+      "Complete the fast after remembering"
     ],
-    "answer": "He remembers a report about the Prophet ﷺ.",
-    "explanation": "He remembers a report about the Prophet ﷺ. He ate food he liked and left what he did not want without criticising it.",
+    "answer": "Mention Allah’s name before eating",
+    "explanation": "Mention Allah’s name before eating. A child says Bismillah before the first bite.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_sour",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5376"
     ]
   },
   {

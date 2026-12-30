@@ -116,79 +116,85 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Three Lines Before Breakfast”? “Today her grandfather asks her to listen as he reads just three lines.”",
+    "question": "What does Surah Al-A'raaf teach about hearing Qur’an recited?",
     "options": [
-      "Yesterday she tried to recite a whole page of the Qur’an before the toast popped up.",
-      "She takes her turn slowly and asks him to listen again.",
-      "Maryam has five minutes before breakfast."
+      "Examine what you have sent ahead",
+      "Connect future plans to Allah’s will",
+      "Listen attentively and remain quiet"
     ],
-    "answer": "Yesterday she tried to recite a whole page of the Qur’an before the toast popped up.",
-    "explanation": "Yesterday she tried to recite a whole page of the Qur’an before the toast popped up. Today her grandfather asks her to listen as he reads just three lines.",
+    "answer": "Listen attentively and remain quiet",
+    "explanation": "Listen attentively and remain quiet. A learner pauses a conversation to listen.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_pace",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "7:204"
     ]
   },
   {
-    "question": "Who has five minutes before breakfast?",
+    "question": "What do we learn about beginning Qur’an recitation from Qur’an 16:98?",
     "options": [
-      "Maryam",
-      "Yasmin",
-      "Nadia"
+      "Seek refuge in Allah from Shaytan",
+      "Only Allah knows its precise time",
+      "Allah neither begets nor was born"
     ],
-    "answer": "Maryam",
-    "explanation": "Maryam has five minutes before breakfast.",
+    "answer": "Seek refuge in Allah from Shaytan",
+    "explanation": "Seek refuge in Allah from Shaytan. A reader remembers the instruction before reciting.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_pace",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "16:98"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Three Lines Before Breakfast”?",
+    "question": "How should a reciter approach the pace of Qur’anic recitation?",
     "options": [
-      "Three lines suit Maryam this morning.",
-      "During Qur’an time, Amani stops talking.",
-      "Read the last three verses together."
+      "Rush to finish as quickly as possible",
+      "Recite distinctly and deliberately",
+      "Skip unfamiliar passages"
     ],
-    "answer": "Three lines suit Maryam this morning.",
-    "explanation": "In “Three Lines Before Breakfast” we read, “Three lines suit Maryam this morning.”",
+    "answer": "Recite distinctly and deliberately",
+    "explanation": "The command comes in the passage about standing in worship at night.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_pace",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "73:4"
     ]
   },
   {
-    "question": "Which word completes this line as written? The Prophet ﷺ taught the ____ of regular deeds, even small ones.",
+    "question": "A child chooses a manageable daily practice. How does this relate to consistency in worship?",
     "options": [
-      "value",
-      "privacy",
-      "visitor"
+      "Allah shows signs on the horizons and within people",
+      "Allah loves regular deeds even when small",
+      "Allah can provide from an unforeseen source"
     ],
-    "answer": "value",
-    "explanation": "The Prophet ﷺ taught the value of regular deeds, even small ones.",
+    "answer": "Allah loves regular deeds even when small",
+    "explanation": "Allah loves regular deeds even when small. A child chooses a manageable daily practice.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_pace",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:6465"
     ]
   }
 ]

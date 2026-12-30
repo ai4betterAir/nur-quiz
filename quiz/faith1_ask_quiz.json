@@ -117,50 +117,54 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “When the Companions Asked ʿĀʾishah”? “Her teacher helps find the report and explains one unfamiliar word.”",
+    "question": "What were the wives of the Prophet ﷺ asked to remember from their homes?",
     "options": [
-      "Noor writes the reference on the back.",
-      "A box in the reading corner has two slots.",
-      "Abū Mūsā recalled that when the Companions found a hadith hard to understand and asked her about it, they found knowledge with her."
+      "The prices of market goods",
+      "Allah’s verses and wisdom recited there",
+      "The names of distant rulers"
     ],
-    "answer": "Noor writes the reference on the back.",
-    "explanation": "Her teacher helps find the report and explains one unfamiliar word. Noor writes the reference on the back.",
+    "answer": "Allah’s verses and wisdom recited there",
+    "explanation": "The household had a special opportunity to learn from revelation.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_ask",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "33:34"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “When the Companions Asked ʿĀʾishah”?",
+    "question": "What does Sahih al-Bukhari 4986 teach about the collection under Abu Bakr?",
     "options": [
-      "A box in the reading corner has two slots.",
-      "Mūsā met a servant whom Allah had given knowledge.",
-      "Next to the report he writes two names."
+      "The Prophet ﷺ was told to warn his nearest family",
+      "The verse names Muhammad ﷺ as the Messenger of Allah",
+      "Zayd ibn Thabit was entrusted with gathering the Qur’an"
     ],
-    "answer": "A box in the reading corner has two slots.",
-    "explanation": "In “When the Companions Asked ʿĀʾishah” we read, “A box in the reading corner has two slots.”",
+    "answer": "Zayd ibn Thabit was entrusted with gathering the Qur’an",
+    "explanation": "Zayd ibn Thabit was entrusted with gathering the Qur’an. The deaths of reciters at Yamamah prompted concern.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_ask",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:4986"
     ]
   },
   {
-    "question": "What word is missing from this line? Abū Mūsā recalled that when the Companions found a hadith hard to understand and asked her about it, they found ____ with her.",
+    "question": "To whom did Abu Musa say the companions turned when a hadith was difficult to understand?",
     "options": [
-      "knowledge",
-      "memory",
-      "faith"
+      "Zaynab",
+      "Safiyyah",
+      "Aishah"
     ],
-    "answer": "knowledge",
-    "explanation": "Abū Mūsā recalled that when the Companions found a hadith hard to understand and asked her about it, they found knowledge with her.",
+    "answer": "Aishah",
+    "explanation": "He recalled finding relevant knowledge with her whenever they asked.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -168,6 +172,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "tirmidhi:3883"
     ]
   },
   {

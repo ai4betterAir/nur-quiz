@@ -115,14 +115,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “How Long Was I Here?”? “He recognised Allah’s power over all things.”",
+    "question": "How long did Allah cause the traveller to remain dead?",
     "options": [
-      "A traveller passed a town whose roofs had fallen in.",
-      "He was told to look at his donkey and to watch how bones were raised and covered with flesh.",
-      "Asked how long he had stayed, the man guessed a day, or perhaps part of one."
+      "Three hundred years",
+      "Forty years",
+      "A hundred years"
     ],
-    "answer": "He was told to look at his donkey and to watch how bones were raised and covered with flesh.",
-    "explanation": "He was told to look at his donkey and to watch how bones were raised and covered with flesh. He recognised Allah’s power over all things.",
+    "answer": "A hundred years",
+    "explanation": "The interval was far longer than the traveller realised.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -130,17 +130,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "2:259"
     ]
   },
   {
-    "question": "Which line is quoted from “How Long Was I Here?”?",
+    "question": "What clothed the bones after Allah raised them together?",
     "options": [
-      "In the morning the Prophet ﷺ praised Allah for bringing us back to life after sleep.",
-      "Asked how long he had stayed, the man guessed a day, or perhaps part of one.",
-      "When the king told his puzzling dream, that same man asked to be sent to Yūsuf."
+      "Flesh",
+      "Leather",
+      "Cloth"
     ],
-    "answer": "Asked how long he had stayed, the man guessed a day, or perhaps part of one.",
-    "explanation": "In “How Long Was I Here?” we read, “Asked how long he had stayed, the man guessed a day, or perhaps part of one.”",
+    "answer": "Flesh",
+    "explanation": "The visible restoration demonstrated Allah’s power over life.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -148,17 +151,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "2:259"
     ]
   },
   {
-    "question": "Which word completes this line as written? How could Allah bring it back to life after such ____?",
+    "question": "What question did the traveller ask on seeing the ruined settlement?",
     "options": [
-      "ruin",
-      "companion",
-      "comfort"
+      "How many merchants had left it",
+      "How Allah would bring it to life after its death",
+      "Which ruler had first built it"
     ],
-    "answer": "ruin",
-    "explanation": "How could Allah bring it back to life after such ruin?",
+    "answer": "How Allah would bring it to life after its death",
+    "explanation": "The answer came through an experience of death and restoration.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -166,17 +172,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "2:259"
     ]
   },
   {
-    "question": "Which word did the author use here? His food and ____ had not spoiled.",
+    "question": "Which animal was the traveller told to examine beside his food and drink?",
     "options": [
-      "drink",
-      "experience",
-      "price"
+      "His camel",
+      "His horse",
+      "His donkey"
     ],
-    "answer": "drink",
-    "explanation": "His food and drink had not spoiled.",
+    "answer": "His donkey",
+    "explanation": "The contrast between what he saw and his provisions became a sign.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -184,6 +193,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "2:259"
     ]
   }
 ]

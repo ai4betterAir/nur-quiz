@@ -117,32 +117,34 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Bookmark at the Second Unit”? “Farah wants to know what happened next.”",
+    "question": "What do we learn about completing prayer with taslim from Sahih Muslim 582?",
     "options": [
-      "Near the end of that prayer he made two prostrations before the final greeting.",
-      "Farah marks a report with a yellow bookmark.",
-      "In it, the Prophet ﷺ rose after the second unit of prayer without sitting."
+      "The Prophet ﷺ liked beginning on the right",
+      "The Prophet ﷺ used a mudd of water",
+      "The Prophet ﷺ turned towards both sides"
     ],
-    "answer": "In it, the Prophet ﷺ rose after the second unit of prayer without sitting.",
-    "explanation": "In it, the Prophet ﷺ rose after the second unit of prayer without sitting. Farah wants to know what happened next.",
+    "answer": "The Prophet ﷺ turned towards both sides",
+    "explanation": "The Prophet ﷺ turned towards both sides. A companion saw the side of his face as he turned.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_bookmark",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:582"
     ]
   },
   {
-    "question": "Which line is quoted from “The Bookmark at the Second Unit”?",
+    "question": "How did the congregation respond when the Prophet ﷺ stood after two units without sitting?",
     "options": [
-      "The people praying with him followed.",
-      "A second call comes as the rows form.",
-      "Farah almost built another landmark."
+      "They remained seated until he returned",
+      "They stood with him",
+      "They left the congregation"
     ],
-    "answer": "The people praying with him followed.",
-    "explanation": "In “The Bookmark at the Second Unit” we read, “The people praying with him followed.”",
+    "answer": "They stood with him",
+    "explanation": "He later made two prostrations for forgetfulness.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -150,6 +152,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1224"
     ]
   },
   {

@@ -175,14 +175,14 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Yasir puts the ____ in a separate box marked “example”.",
+    "question": "What arrangement did the Prophet ﷺ make with the cultivators of Khaybar?",
     "options": [
-      "numbers",
-      "apologises",
-      "learners"
+      "They delivered a fixed amount of gold each week",
+      "They received the land without obligations",
+      "They would work the land for half of its produce"
     ],
-    "answer": "numbers",
-    "explanation": "Yasir puts the numbers in a separate box marked “example”.",
+    "answer": "They would work the land for half of its produce",
+    "explanation": "The arrangement concerned the crops and fruits grown there.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -190,6 +190,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2329"
     ]
   }
 ]

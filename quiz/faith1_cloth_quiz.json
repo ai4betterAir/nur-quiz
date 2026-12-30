@@ -117,14 +117,14 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Which Side First?”?",
+    "question": "Which side did the Prophet ﷺ favour when putting on shoes and beginning purification?",
     "options": [
-      "Sam stands facing his sister as she shows him the steps of wuḍūʾ. He copies her as if he were a mirror.",
-      "At the basin, Dad shows him how to wash his face and his arms up to and including his elbows.",
-      "As they set off towards Muzdalifah, the Prophet ﷺ signalled with his right hand and urged the crowd to proceed gently."
+      "Whichever was nearer the door",
+      "The left",
+      "The right"
     ],
-    "answer": "Sam stands facing his sister as she shows him the steps of wuḍūʾ. He copies her as if he were a mirror.",
-    "explanation": "In “Which Side First?” we read, “Sam stands facing his sister as she shows him the steps of wuḍūʾ. He copies her as if he were a mirror.”",
+    "answer": "The right",
+    "explanation": "Aishah also mentioned arranging his hair.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -132,42 +132,49 @@
     "sourceIds": [
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:168"
     ]
   },
   {
-    "question": "Which word did the author use here? They read how the Prophet ﷺ liked to begin on the right when ____.",
+    "question": "What do we learn about oral care on waking at night from Sahih al-Bukhari 245?",
     "options": [
-      "washing",
-      "beginning",
-      "setting"
+      "The Prophet ﷺ began by washing his hands",
+      "The Prophet ﷺ cleaned his mouth with a siwak",
+      "The Prophet ﷺ performed two prostrations of forgetfulness"
     ],
-    "answer": "washing",
-    "explanation": "They read how the Prophet ﷺ liked to begin on the right when washing.",
+    "answer": "The Prophet ﷺ cleaned his mouth with a siwak",
+    "explanation": "The Prophet ﷺ cleaned his mouth with a siwak. A night worshipper pays attention to clean teeth.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_cloth",
     "sourceIds": [
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:245"
     ]
   },
   {
-    "question": "Which word completes this line as written? Sam marks the right hand, right arm and right foot on his ____.",
+    "question": "Which statement about people praised for seeking purity is supported by Surah At-Tawba?",
     "options": [
-      "photograph",
-      "menu",
-      "drawing"
+      "The call to prayer interrupts business",
+      "Allah loves those who purify themselves",
+      "Mosques have a special place of honour"
     ],
-    "answer": "drawing",
-    "explanation": "Sam marks the right hand, right arm and right foot on his drawing.",
+    "answer": "Allah loves those who purify themselves",
+    "explanation": "Allah loves those who purify themselves. A community values cleanliness in its place of prayer.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_cloth",
     "sourceIds": [
-      "text-2",
       "book"
+    ],
+    "references": [
+      "9:108"
     ]
   },
   {

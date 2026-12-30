@@ -139,41 +139,44 @@
     ]
   },
   {
-    "question": "What word is missing from this line? She washes her brush and joins her family for ____.",
+    "question": "Ibn Masud learnt which deeds are most beloved to Allah. Which point about the rank of kindness to parents does this illustrate?",
     "options": [
-      "prayer",
-      "charity",
-      "worship"
+      "Turn to Allah in submission before punishment arrives",
+      "It follows prayer at its proper time in a famous answer",
+      "Easing hardship brings hope of relief on Judgement Day"
     ],
-    "answer": "prayer",
-    "explanation": "She washes her brush and joins her family for prayer.",
+    "answer": "It follows prayer at its proper time in a famous answer",
+    "explanation": "It follows prayer at its proper time in a famous answer. Ibn Masud learnt which deeds are most beloved to Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_brush",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:527"
     ]
   },
   {
-    "question": "Which word completes this line as written? She remembers the Prophet’s teaching about the ____ of praying at the proper time.",
+    "question": "Which statement about spending on family for Allah is supported by Sahih al-Bukhari 56?",
     "options": [
-      "value",
-      "guest",
-      "message"
+      "A righteous child's prayer can continue to benefit the deceased",
+      "A sincere intention can make ordinary spending rewarding",
+      "A fair settlement can help a couple"
     ],
-    "answer": "value",
-    "explanation": "She remembers the Prophet’s teaching about the value of praying at the proper time.",
+    "answer": "A sincere intention can make ordinary spending rewarding",
+    "explanation": "A sincere intention can make ordinary spending rewarding. Even feeding one's spouse is mentioned.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_brush",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:56"
     ]
   },
   {

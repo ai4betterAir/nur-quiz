@@ -99,32 +99,34 @@
     ]
   },
   {
-    "question": "What does “teacher” mean in this sentence? “Their teacher reminds them of Qur’an 4:86, which asks for a greeting at least as good as the one received.”",
+    "question": "What does Qur’an 6:54 teach about welcoming believers who seek guidance?",
     "options": [
-      "Someone who has come to see a person or place",
-      "Someone who helps others learn",
-      "A person studying with a teacher"
+      "Allah’s friends are described by faith and mindfulness",
+      "Those being mocked may be better than the mockers",
+      "Greet them with peace and convey hope in Allah’s mercy"
     ],
-    "answer": "Someone who helps others learn",
-    "explanation": "Here “teacher” means “someone who helps others learn”. Their teacher reminds them of Qur’an 4:86, which asks for a greeting at least as good as the one received.",
+    "answer": "Greet them with peace and convey hope in Allah’s mercy",
+    "explanation": "Greet them with peace and convey hope in Allah’s mercy. A repentant visitor hears words of reassurance.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_bench",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "6:54"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Bench at the Far End”? “She begins to greet her, then notices everyone else.”",
+    "question": "Which group should initiate a greeting when walking past a seated group?",
     "options": [
-      "Maryam sees a friend at the near end.",
-      "Two young cousins walk towards six older children seated on a long bench.",
-      "Here all three clues point to the cousins."
+      "Those walking past",
+      "Those seated",
+      "Only the oldest person present"
     ],
-    "answer": "Maryam sees a friend at the near end.",
-    "explanation": "Maryam sees a friend at the near end. She begins to greet her, then notices everyone else.",
+    "answer": "Those walking past",
+    "explanation": "The report also teaches the smaller group to greet the larger.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -132,6 +134,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6231"
     ]
   },
   {
@@ -175,21 +180,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Maryam turns so even the child at the far end can hear her ____.",
+    "question": "What do we learn about the person who sneezes from Sahih al-Bukhari 6224?",
     "options": [
-      "salām",
-      "adhān",
-      "rakʿah"
+      "Begin by praising Allah",
+      "Return to Allah sincerely",
+      "The Prophet ﷺ served his family"
     ],
-    "answer": "salām",
-    "explanation": "Maryam turns so even the child at the far end can hear her salām.",
+    "answer": "Begin by praising Allah",
+    "explanation": "Begin by praising Allah. The sneezer says alhamdulillah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_bench",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6224"
     ]
   }
 ]

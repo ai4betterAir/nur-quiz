@@ -175,21 +175,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Grandma points to the ____ about Allah creating whatever He wills.",
+    "question": "Which point about communities in creation is made in Qur’an 6:38?",
     "options": [
-      "descriptions",
-      "words",
-      "answers"
+      "Only Allah knows its precise time",
+      "Animals and birds form communities",
+      "Seek refuge in Allah from Shaytan"
     ],
-    "answer": "words",
-    "explanation": "Grandma points to the words about Allah creating whatever He wills.",
+    "answer": "Animals and birds form communities",
+    "explanation": "Animals and birds form communities. A flock invites reflection on organised animal life.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_tracks",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "6:38"
     ]
   }
 ]

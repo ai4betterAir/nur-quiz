@@ -111,21 +111,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Desk by the Window”? “A hadith taught Yusuf to love for his brother what he loved for himself.”",
+    "question": "What does Sahih al-Bukhari 6168 teach about the people a believer loves?",
     "options": [
-      "He wanted enough power to finish his work.",
-      "Yusuf recognised the look on his face and remembered how much he hated losing a paragraph.",
-      "There was one desk by the library window with a working power point."
+      "A neighbour should be safe from your harm",
+      "A promise is a responsibility before Allah",
+      "A person will be with those they love"
     ],
-    "answer": "Yusuf recognised the look on his face and remembered how much he hated losing a paragraph.",
-    "explanation": "Yusuf recognised the look on his face and remembered how much he hated losing a paragraph. A hadith taught Yusuf to love for his brother what he loved for himself.",
+    "answer": "A person will be with those they love",
+    "explanation": "A person will be with those they love. Love for the righteous gives hope.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_desk",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6168"
     ]
   },
   {

@@ -118,14 +118,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Where Does the Garden End?”? “Years later, Zayd returns for a school fair.”",
+    "question": "What can a planter gain when a bird eats from a tree they planted?",
     "options": [
-      "A bird pecks at a ripe mulberry.",
-      "Zayd draws the school garden.",
-      "Two classes are drawing a map of places they can care for."
+      "A guaranteed harvest",
+      "Ownership of every bird",
+      "The reward of charity"
     ],
-    "answer": "A bird pecks at a ripe mulberry.",
-    "explanation": "Years later, Zayd returns for a school fair. A bird pecks at a ripe mulberry.",
+    "answer": "The reward of charity",
+    "explanation": "The benefit to an animal can count even without a human recipient.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -133,60 +133,69 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2320"
     ]
   },
   {
-    "question": "Who draws the school garden?",
+    "question": "What do we learn about benefits of livestock from Qur’an 16:5?",
     "options": [
-      "Huda",
-      "Zayd",
-      "Zaynab"
+      "Only Allah knows its precise time",
+      "Allah sends water down from clouds",
+      "Cattle provide warmth and food"
     ],
-    "answer": "Zayd",
-    "explanation": "Zayd draws the school garden.",
+    "answer": "Cattle provide warmth and food",
+    "explanation": "Cattle provide warmth and food. A family benefits from both wool and milk.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_boundary",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "16:5"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Where Does the Garden End?”?",
+    "question": "What does Sahih al-Bukhari 2363 teach about kindness to thirsty creatures?",
     "options": [
-      "The class stays with the teacher while the teacher checks the sign.",
-      "Lina draws the pear and asks how the new garden is growing.",
-      "Farah keeps going, adding the footpath, a bus stop and the market."
+      "Ask Allah to make the rain beneficial",
+      "The surah mentions Ibrahim and Musa",
+      "Giving an animal water can earn reward"
     ],
-    "answer": "Farah keeps going, adding the footpath, a bus stop and the market.",
-    "explanation": "In “Where Does the Garden End?” we read, “Farah keeps going, adding the footpath, a bus stop and the market.”",
+    "answer": "Giving an animal water can earn reward",
+    "explanation": "Giving an animal water can earn reward. A man drew water in his shoe for a dog.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_boundary",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2363"
     ]
   },
   {
-    "question": "Which word did the author use here? He remembers the teaching that when a Muslim ____ a tree or sows a crop, what a bird, person or animal eats from it counts as charity for the grower.",
+    "question": "Which point about a gift from bees is made in Qur’an 16:69?",
     "options": [
-      "instructions",
-      "facilities",
-      "plants"
+      "Their drink varies in colour and has healing benefit",
+      "Zayd ibn Thabit was entrusted with gathering the Qur’an",
+      "Sleep provides rest and daylight supports earning"
     ],
-    "answer": "plants",
-    "explanation": "He remembers the teaching that when a Muslim plants a tree or sows a crop, what a bird, person or animal eats from it counts as charity for the grower.",
+    "answer": "Their drink varies in colour and has healing benefit",
+    "explanation": "Their drink varies in colour and has healing benefit. Honey invites reflection on Allah’s signs.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_boundary",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "16:69"
     ]
   }
 ]

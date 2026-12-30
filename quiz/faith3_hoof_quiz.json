@@ -115,21 +115,23 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Why Did the Mare Lift Her Foot?”?",
+    "question": "What did a mother’s care for a child help the companions understand?",
     "options": [
-      "The Prophet ﷺ used this tiny movement to teach people about mercy.",
-      "The account describes a hoof reaching as far as the eye could see.",
-      "Dad explains that she can say this while Grandpa is receiving care."
+      "Allah’s mercy exceeds a mother’s mercy towards her child",
+      "Mercy is limited to relatives",
+      "A mother’s mercy is beyond comparison"
     ],
-    "answer": "The Prophet ﷺ used this tiny movement to teach people about mercy.",
-    "explanation": "In “Why Did the Mare Lift Her Foot?” we read, “The Prophet ﷺ used this tiny movement to teach people about mercy.”",
+    "answer": "Allah’s mercy exceeds a mother’s mercy towards her child",
+    "explanation": "The Prophet ﷺ drew attention to her reluctance to harm the child.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_hoof",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5999"
     ]
   },
   {

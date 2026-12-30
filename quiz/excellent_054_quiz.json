@@ -138,14 +138,14 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Who Saw the Sale?”?",
+    "question": "What does Qur’an 17:36 teach about intellectual responsibility?",
     "options": [
-      "Ibn ʿAbbās asked him to describe the person he had seen.",
-      "Naim saw a rider leading a brown horse from the market.",
-      "Jibrīl told him that Allah had heard the people’s reply."
+      "Do not break confirmed oaths",
+      "Do not follow claims without knowledge",
+      "Do not drive a petitioner away harshly"
     ],
-    "answer": "Naim saw a rider leading a brown horse from the market.",
-    "explanation": "In “Who Saw the Sale?” we read, “Naim saw a rider leading a brown horse from the market.”",
+    "answer": "Do not follow claims without knowledge",
+    "explanation": "Do not follow claims without knowledge. A pupil checks the original source of a surprising claim.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -153,6 +153,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "17:36"
     ]
   },
   {

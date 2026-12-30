@@ -144,99 +144,87 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “What it could not give” in “A Sound Without an Answer”?",
+    "question": "What did Harun tell his people while they gathered around the calf?",
     "options": [
-      "Calf",
-      "An answer",
-      "A lowing sound"
+      "The calf could protect them",
+      "Their true Lord was the Most Compassionate",
+      "They should wait before worshipping Allah"
     ],
-    "answer": "An answer",
-    "explanation": "Qur’an 20:89 asks whether the calf could answer the people. The sound it made was no reply to their words.",
+    "answer": "Their true Lord was the Most Compassionate",
+    "explanation": "He identified the calf as a test and called for obedience.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_calf",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
-      "text-5",
-      "text-6",
-      "text-7",
       "book"
+    ],
+    "references": [
+      "20:90"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Sound Without an Answer”? “Yet they insisted they would stay devoted to the calf until Mūsā came back.”",
+    "question": "How was the idol disposed of after Musa returned?",
     "options": [
-      "Making a noise was very different from answering someone.",
-      "While Mūsā was away, some of his people gathered around a calf made by al-Sāmirī.",
-      "Mūsā later reminded them that Allah alone deserves worship."
+      "It was stored in a chest",
+      "It was burned and scattered into the sea",
+      "It was carried to the mountain"
     ],
-    "answer": "Mūsā later reminded them that Allah alone deserves worship.",
-    "explanation": "Yet they insisted they would stay devoted to the calf until Mūsā came back. Mūsā later reminded them that Allah alone deserves worship.",
+    "answer": "It was burned and scattered into the sea",
+    "explanation": "The destruction showed how powerless the object of worship was.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "firstquran_calf",
+    "sourceIds": [
+      "text-6",
+      "book"
+    ],
+    "references": [
+      "20:97"
+    ]
+  },
+  {
+    "question": "Who led Musa’s people astray during his absence?",
+    "options": [
+      "Jalut",
+      "Al-Samiri",
+      "Qarun"
+    ],
+    "answer": "Al-Samiri",
+    "explanation": "Allah told Musa that his people had been tested.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_calf",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
-      "text-7",
       "book"
+    ],
+    "references": [
+      "20:85"
     ]
   },
   {
-    "question": "Which line is quoted from “A Sound Without an Answer”?",
+    "question": "What truth did Musa affirm after rejecting the calf?",
     "options": [
-      "Al-Saʿdī notices that Mūsā spoke of the meal as belonging to both travellers.",
-      "While Mūsā was away, some of his people gathered around a calf made by al-Sāmirī.",
-      "Two hosts can set out identical meals while hoping for very different things."
+      "Allah alone deserves worship and knows all things",
+      "The calf could answer in secret",
+      "Any impressive object deserved worship"
     ],
-    "answer": "While Mūsā was away, some of his people gathered around a calf made by al-Sāmirī.",
-    "explanation": "In “A Sound Without an Answer” we read, “While Mūsā was away, some of his people gathered around a calf made by al-Sāmirī.”",
+    "answer": "Allah alone deserves worship and knows all things",
+    "explanation": "The contrast is with an idol that could neither answer nor help.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_calf",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "text-7",
       "book"
-    ]
-  },
-  {
-    "question": "Which word did the author use here? Could it reply when ____ spoke to it?",
-    "options": [
-      "someone",
-      "anyone",
-      "nobody"
     ],
-    "answer": "someone",
-    "explanation": "Could it reply when someone spoke to it?",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "firstquran_calf",
-    "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
-      "text-7",
-      "book"
+    "references": [
+      "20:98"
     ]
   }
 ]

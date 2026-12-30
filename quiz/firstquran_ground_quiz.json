@@ -109,108 +109,108 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “The later feeling” in “A Lesson from a Digging Bird”?",
+    "question": "What feeling followed the killer’s recognition of his helplessness before the crow?",
     "options": [
+      "Pride",
       "Regret",
-      "Digging",
-      "Two offerings"
+      "Relief"
     ],
     "answer": "Regret",
-    "explanation": "In Qur’an 5:31 the brother feels regret after the crow shows him how to deal with his brother’s body. This is a later feeling, after the harm has been done.",
+    "explanation": "He lamented being unable to do what the crow had shown him.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ground",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
       "book"
+    ],
+    "references": [
+      "5:31"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Lesson from a Digging Bird”? “Allah sent a crow that scratched at the earth.”",
+    "question": "Which statement about refusing to retaliate is supported by Surah Al-Maaida?",
     "options": [
-      "Watching it, the brother learnt how to cover his brother’s body.",
-      "He explained that he feared Allah.",
-      "The disappointed brother let his anger grow until he threatened the other."
+      "Nuh was taught to praise Allah for deliverance",
+      "The ranks included jinn, humans and birds",
+      "Fear of Allah restrained the threatened brother"
     ],
-    "answer": "Watching it, the brother learnt how to cover his brother’s body.",
-    "explanation": "Allah sent a crow that scratched at the earth. Watching it, the brother learnt how to cover his brother’s body.",
+    "answer": "Fear of Allah restrained the threatened brother",
+    "explanation": "Fear of Allah restrained the threatened brother. He refused to answer a death threat with murder.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "firstquran_ground",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ],
+    "references": [
+      "5:28"
+    ]
+  },
+  {
+    "question": "What did the brother who committed murder allow to persuade him?",
+    "options": [
+      "His brother’s order",
+      "The example of the crow",
+      "His own soul"
+    ],
+    "answer": "His own soul",
+    "explanation": "The Qur’an describes him becoming one of the losers after killing his brother.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "firstquran_ground",
+    "sourceIds": [
+      "text-3",
+      "book"
+    ],
+    "references": [
+      "5:30"
+    ]
+  },
+  {
+    "question": "Which creature demonstrated how the brother’s body could be covered?",
+    "options": [
+      "A crow",
+      "A hoopoe",
+      "A dove"
+    ],
+    "answer": "A crow",
+    "explanation": "Allah sent it to scratch the earth.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "firstquran_ground",
+    "sourceIds": [
+      "text-4",
+      "book"
+    ],
+    "references": [
+      "5:31"
+    ]
+  },
+  {
+    "question": "What quality did Adam’s son connect with an offering being accepted?",
+    "options": [
+      "The age of the giver",
+      "The value of the offering alone",
+      "Reverence for Allah"
+    ],
+    "answer": "Reverence for Allah",
+    "explanation": "The reply points to the giver’s taqwa rather than the size of the offering.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ground",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
-    ]
-  },
-  {
-    "question": "Which sentence is taken directly from “A Lesson from a Digging Bird”?",
-    "options": [
-      "Two brothers each made an offering to Allah.",
-      "The brothers accepted their father’s decision.",
-      "Two sons of Adam each offered a sacrifice."
     ],
-    "answer": "Two brothers each made an offering to Allah.",
-    "explanation": "In “A Lesson from a Digging Bird” we read, “Two brothers each made an offering to Allah.”",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "firstquran_ground",
-    "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "book"
-    ]
-  },
-  {
-    "question": "Which word completes this line as written? The threatened brother refused to answer the ____ with one of his own.",
-    "options": [
-      "class",
-      "ground",
-      "threat"
-    ],
-    "answer": "threat",
-    "explanation": "The threatened brother refused to answer the threat with one of his own.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "firstquran_ground",
-    "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "book"
-    ]
-  },
-  {
-    "question": "Which word completes this line as written? A much earlier ____ could have prevented the harm.",
-    "options": [
-      "choice",
-      "change",
-      "difference"
-    ],
-    "answer": "choice",
-    "explanation": "A much earlier choice could have prevented the harm.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "firstquran_ground",
-    "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "book"
+    "references": [
+      "5:27"
     ]
   }
 ]

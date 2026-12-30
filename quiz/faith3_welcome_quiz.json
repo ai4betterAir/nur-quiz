@@ -114,14 +114,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Two Welcomes Higher Up”? “Last year she learnt about Ādam’s welcome in the first heaven.”",
+    "question": "Which drink did the Prophet ﷺ choose when Jibril offered two vessels during the Night Journey?",
     "options": [
-      "Amira makes the second step wide enough for two names.",
-      "This time she makes a paper staircase to follow the next two welcomes in the report from Anas.",
-      "Both welcomed him and prayed for his good."
+      "Honey",
+      "Water",
+      "Milk"
     ],
-    "answer": "This time she makes a paper staircase to follow the next two welcomes in the report from Anas.",
-    "explanation": "Last year she learnt about Ādam’s welcome in the first heaven. This time she makes a paper staircase to follow the next two welcomes in the report from Anas.",
+    "answer": "Milk",
+    "explanation": "Jibril connected this choice with the natural disposition.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -129,17 +129,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:162a"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Two Welcomes Higher Up”?",
+    "question": "Which prophet did Muhammad ﷺ meet in the sixth heaven and later consult about the daily prayers?",
     "options": [
-      "A reader can now tell the outward journey, the ascent and the later conversation apart.",
-      "In the third heaven he met Yūsuf, who also welcomed him and prayed for his well-being.",
-      "Muslim’s account describes Ibrāhīm leaning against al-Bayt al-Maʿmūr, the much-visited House."
+      "Musa",
+      "Yusuf",
+      "Adam"
     ],
-    "answer": "In the third heaven he met Yūsuf, who also welcomed him and prayed for his well-being.",
-    "explanation": "In “Two Welcomes Higher Up” we read, “In the third heaven he met Yūsuf, who also welcomed him and prayed for his well-being.”",
+    "answer": "Musa",
+    "explanation": "He advised returning to ask for a lighter burden on the community.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -147,6 +150,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:162a"
     ]
   },
   {

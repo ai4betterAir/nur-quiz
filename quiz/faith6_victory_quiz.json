@@ -116,22 +116,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Last Line of the Speech”? “Ibn Abbas also understood the surah as a sign that the Prophet’s life was nearing its end.”",
+    "question": "Why did Umar bring the young Ibn Abbas into a gathering of veterans of Badr to discuss An-Nasr?",
     "options": [
-      "She thanked Allah, acknowledged the other speakers and apologised for interrupting a younger teammate.",
-      "The surah speaks of Allah’s help and victory, and of people entering Allah’s religion in large numbers.",
-      "Ruba crossed out her list."
+      "To ask him to describe fighting at Badr",
+      "To demonstrate his understanding of revelation",
+      "To announce a trade agreement"
     ],
-    "answer": "Ruba crossed out her list.",
-    "explanation": "Ibn Abbas also understood the surah as a sign that the Prophet’s life was nearing its end. Ruba crossed out her list.",
+    "answer": "To demonstrate his understanding of revelation",
+    "explanation": "Ibn Abbas understood the occasion as an opportunity for the elders to recognise his knowledge.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_victory",
     "sourceIds": [
-      "ref-1",
       "ref-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4970"
     ]
   },
   {
@@ -156,41 +158,43 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Before finishing, she opened her ____ from a lesson on Surah an-Nasr.",
+    "question": "What do we learn about the return to the Kaaba from Sahih al-Bukhari 4287?",
     "options": [
-      "atlas",
-      "notebook",
-      "photograph"
+      "The commanders took the flag in succession",
+      "The Prophet ﷺ removed idols around the House",
+      "The angel instructed the Prophet ﷺ to read"
     ],
-    "answer": "notebook",
-    "explanation": "Before finishing, she opened her notebook from a lesson on Surah an-Nasr.",
+    "answer": "The Prophet ﷺ removed idols around the House",
+    "explanation": "The Prophet ﷺ removed idols around the House. He recited words about truth overcoming falsehood.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_victory",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4287"
     ]
   },
   {
-    "question": "Which word completes this line as written? Ruba remembered that it addressed the Prophet ﷺ on a far greater ____.",
+    "question": "The passage also mentions guidance and mighty help. Which point about the opening of Al-Fath does this illustrate?",
     "options": [
-      "occasion",
-      "position",
-      "instruction"
+      "Allah caused their plan to fail",
+      "Allah answered the appeal for support",
+      "Allah announced a clear victory"
     ],
-    "answer": "occasion",
-    "explanation": "Ruba remembered that it addressed the Prophet ﷺ on a far greater occasion.",
+    "answer": "Allah announced a clear victory",
+    "explanation": "Allah announced a clear victory. The passage also mentions guidance and mighty help.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_victory",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "48:1-3"
     ]
   }
 ]

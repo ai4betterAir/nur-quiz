@@ -115,32 +115,34 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Whose Words Are in the Margin?”? “Nadia draws a box around each before anyone quotes the page.”",
+    "question": "Which statement about the amount of water for wudu is supported by Sahih al-Bukhari 201?",
     "options": [
-      "A worksheet prints a verse, a summary of a scholar’s explanation and a student’s example in the same type.",
-      "The supplement discusses an expression in the purification passage at 4:43.",
-      "Scholars have considered whether the expression about touching is literal or refers indirectly to intimate relations."
+      "The calls differ in the repetition of their phrases",
+      "The Prophet ﷺ used a mudd of water",
+      "The call to prayer interrupts business"
     ],
-    "answer": "A worksheet prints a verse, a summary of a scholar’s explanation and a student’s example in the same type.",
-    "explanation": "A worksheet prints a verse, a summary of a scholar’s explanation and a student’s example in the same type. Nadia draws a box around each before anyone quotes the page.",
+    "answer": "The Prophet ﷺ used a mudd of water",
+    "explanation": "The Prophet ﷺ used a mudd of water. A modest quantity was sufficient.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_margin",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:201"
     ]
   },
   {
-    "question": "Who labels the boxes verse, scholarly reasoning and classroom example?",
+    "question": "What alternative purification is allowed when water cannot be found in the circumstances described?",
     "options": [
-      "Nura",
-      "Mariam",
-      "Nadia"
+      "Changing into new clothes",
+      "Tayammum using clean earth",
+      "Waiting for the next journey"
     ],
-    "answer": "Nadia",
-    "explanation": "Nadia labels the boxes verse, scholarly reasoning and classroom example.",
+    "answer": "Tayammum using clean earth",
+    "explanation": "The verse instructs wiping the face and hands.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -148,6 +150,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "4:43"
     ]
   },
   {
@@ -171,21 +176,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? The textbook describes how al-Jaṣṣāṣ argues for a Hanafi ____ in Aḥkām al-Qurʾān.",
+    "question": "Which statement about the Prophet’s demonstration of tayammum is supported by Sahih al-Bukhari 338?",
     "options": [
-      "praise",
-      "interpretation",
-      "worshipper"
+      "Put out lamps and secure the home",
+      "Ammar was shown how to use the hands",
+      "Bilal called before the break of dawn"
     ],
-    "answer": "interpretation",
-    "explanation": "The textbook describes how al-Jaṣṣāṣ argues for a Hanafi interpretation in Aḥkām al-Qurʾān.",
+    "answer": "Ammar was shown how to use the hands",
+    "explanation": "Ammar was shown how to use the hands. The demonstration corrected his earlier method.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_margin",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:338"
     ]
   }
 ]

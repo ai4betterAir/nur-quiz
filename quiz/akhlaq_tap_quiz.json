@@ -156,21 +156,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? At the park, Amina sees a trail of wet footprints leading out of the ____.",
+    "question": "Which statement about the rights of a public path is supported by Sahih al-Bukhari 2465?",
     "options": [
-      "guide",
-      "someone",
-      "bathroom"
+      "People burdened by debt are a named category",
+      "People seated by the road must avoid causing harm",
+      "Dhul-Qadah, Dhul-Hijjah and Muharram come together"
     ],
-    "answer": "bathroom",
-    "explanation": "At the park, Amina sees a trail of wet footprints leading out of the bathroom.",
+    "answer": "People seated by the road must avoid causing harm",
+    "explanation": "People seated by the road must avoid causing harm. A group leaves a clear route for pedestrians.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_tap",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2465"
     ]
   },
   {

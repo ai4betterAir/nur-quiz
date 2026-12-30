@@ -140,23 +140,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Clay Under the Nails”? “The booklet invites children to practise everyday cleanliness.”",
+    "question": "What distinguishes a mosque deserving of prayer from its first day?",
     "options": [
-      "Sami looks at his palms.",
-      "It praises people there who love to purify themselves and tells us that Allah loves those who purify themselves.",
-      "At the pottery table, Sami makes a tiny turtle."
+      "Its foundation in reverence for Allah",
+      "Its foundation on elevated ground",
+      "Its distance from other buildings"
     ],
-    "answer": "It praises people there who love to purify themselves and tells us that Allah loves those who purify themselves.",
-    "explanation": "It praises people there who love to purify themselves and tells us that Allah loves those who purify themselves. The booklet invites children to practise everyday cleanliness.",
+    "answer": "Its foundation in reverence for Allah",
+    "explanation": "The verse connects sincere worship with love of purification.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "lessons_clay",
     "sourceIds": [
-      "passage-1",
       "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "9:108"
     ]
   },
   {

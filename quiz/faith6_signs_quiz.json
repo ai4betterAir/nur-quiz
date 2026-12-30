@@ -110,14 +110,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Three Ticks in a Notebook”? “Omar drew three boxes in his notebook during a hadith lesson.”",
+    "question": "Which point about betrayal as a warning sign is made in Sahih al-Bukhari 33?",
     "options": [
-      "His teacher asked what Omar actually knew.",
-      "He wrote down three warning signs of hypocrisy.",
-      "He closed the message and returned the list to the coach."
+      "Discuss differences in the best manner",
+      "Uthman supported public access to water",
+      "Breaking trust is a trait of hypocrisy"
     ],
-    "answer": "He wrote down three warning signs of hypocrisy.",
-    "explanation": "Omar drew three boxes in his notebook during a hadith lesson. He wrote down three warning signs of hypocrisy.",
+    "answer": "Breaking trust is a trait of hypocrisy",
+    "explanation": "Breaking trust is a trait of hypocrisy. A person misuses money left for safekeeping.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -125,6 +125,9 @@
     "sourceIds": [
       "ref-1",
       "book"
+    ],
+    "references": [
+      "bukhari:33"
     ]
   },
   {

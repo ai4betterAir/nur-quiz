@@ -137,21 +137,23 @@
     ]
   },
   {
-    "question": "Which line is quoted from “Which Way Do the Arrows Point?”?",
+    "question": "What does Qur’an 26:214 teach about beginning with relatives?",
     "options": [
-      "Safiya opens the Qur’an at 16:36.",
-      "Ilyas draws a second pair of arrows.",
-      "Ismail takes the paper home."
+      "The angel instructed the Prophet ﷺ to read",
+      "The believers were on the nearer side of the valley",
+      "The Prophet ﷺ was told to warn his nearest family"
     ],
-    "answer": "Safiya opens the Qur’an at 16:36.",
-    "explanation": "In “Which Way Do the Arrows Point?” we read, “Safiya opens the Qur’an at 16:36.”",
+    "answer": "The Prophet ﷺ was told to warn his nearest family",
+    "explanation": "The Prophet ﷺ was told to warn his nearest family. The call included those closest to him.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_arrows",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "26:214"
     ]
   },
   {
@@ -175,14 +177,14 @@
     ]
   },
   {
-    "question": "What word is missing from this line? “Did ____ have to travel there to meet a messenger?” he asks.",
+    "question": "What are people invited to do after learning that messengers were sent to every nation?",
     "options": [
-      "nobody",
-      "anyone",
-      "everyone"
+      "Travel and observe the fate of those who denied the truth",
+      "Judge the message by the wealth of the town",
+      "Follow only the customs of their ancestors"
     ],
-    "answer": "everyone",
-    "explanation": "“Did everyone have to travel there to meet a messenger?” he asks.",
+    "answer": "Travel and observe the fate of those who denied the truth",
+    "explanation": "The verse invites people to learn from the outcomes of earlier communities.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -190,6 +192,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "16:36"
     ]
   }
 ]

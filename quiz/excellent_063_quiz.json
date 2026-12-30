@@ -117,14 +117,14 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Body Has a Right”?",
+    "question": "Why was Abdullah ibn Amr discouraged from spending every night in prayer without sleep?",
     "options": [
-      "The Prophet ﷺ asked ʿAbdullāh about fasting by day and praying all night.",
-      "In this incident the Prophet ﷺ confirmed both recitations he was asked about.",
-      "Sālim explained that his father, ʿAbdullāh ibn ʿUmar, used to pray there."
+      "He had no duties during daylight",
+      "His body and his eyes also had rights",
+      "Travelling was compulsory each night"
     ],
-    "answer": "The Prophet ﷺ asked ʿAbdullāh about fasting by day and praying all night.",
-    "explanation": "In “The Body Has a Right” we read, “The Prophet ﷺ asked ʿAbdullāh about fasting by day and praying all night.”",
+    "answer": "His body and his eyes also had rights",
+    "explanation": "The Prophet ﷺ taught a balance between devotion and rest.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -132,6 +132,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1975"
     ]
   },
   {
@@ -155,21 +158,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? The Prophet ﷺ advised him to leave some ____ without voluntary fasting and to sleep as well as pray.",
+    "question": "What does Sahih al-Bukhari 1968 teach about competing responsibilities?",
     "options": [
-      "years",
-      "weeks",
-      "days"
+      "Acknowledge Allah’s will and power",
+      "Delay by a wealthy debtor is injustice",
+      "Give each holder of a right their due"
     ],
-    "answer": "days",
-    "explanation": "The Prophet ﷺ advised him to leave some days without voluntary fasting and to sleep as well as pray.",
+    "answer": "Give each holder of a right their due",
+    "explanation": "Give each holder of a right their due. Salman reminded Abu Darda of duties to family and self.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_063",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1968"
     ]
   },
   {

@@ -98,21 +98,23 @@
     ]
   },
   {
-    "question": "What does “kindness” mean in this sentence? “Samir reads Qur’an 4:36 about kindness to neighbours near and farther away.”",
+    "question": "What does Sahih al-Bukhari 6018 teach about neighbourly conduct and faith?",
     "options": [
-      "Fair treatment",
-      "Acting bravely despite fear",
-      "Caring about others through words or actions"
+      "Shifting a fault onto an innocent person adds slander",
+      "Driving away an orphan is linked to denying the Judgement",
+      "Faith in Allah and the Last Day calls for avoiding harm"
     ],
-    "answer": "Caring about others through words or actions",
-    "explanation": "Here “kindness” means “caring about others through words or actions”. Samir reads Qur’an 4:36 about kindness to neighbours near and farther away.",
+    "answer": "Faith in Allah and the Last Day calls for avoiding harm",
+    "explanation": "Faith in Allah and the Last Day calls for avoiding harm. A family keeps late-night noise down.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_sun",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6018"
     ]
   },
   {

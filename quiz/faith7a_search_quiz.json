@@ -139,22 +139,23 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Search Party Goes Back”?",
+    "question": "How did Yaʿqub combine grief with hope for his missing sons?",
     "options": [
-      "The Qur’an also tells those who have wronged themselves to keep hope in Allah’s mercy.",
-      "During a reading of Sūrah Yūsuf, one instruction catches his attention.",
-      "With the visitor’s agreement, Yusuf asks the kitchen for an alternative."
+      "He complained to Allah and sent his sons to continue searching",
+      "He stopped searching and refused help",
+      "He hid his grief by abandoning prayer"
     ],
-    "answer": "During a reading of Sūrah Yūsuf, one instruction catches his attention.",
-    "explanation": "In “The Search Party Goes Back” we read, “During a reading of Sūrah Yūsuf, one instruction catches his attention.”",
+    "answer": "He complained to Allah and sent his sons to continue searching",
+    "explanation": "He warned them against despairing of Allah’s relief.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_search",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "12:86-87"
     ]
   },
   {
@@ -179,22 +180,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Yaʿqūb tells his ____ to go and look for Yūsuf and his brother.",
+    "question": "What does Qur’an 12:76 teach about the search of the brothers’ bags?",
     "options": [
-      "others",
-      "children",
-      "sons"
+      "The other bags were checked first",
+      "The ranks included jinn, humans and birds",
+      "The Ark rested on Judi"
     ],
-    "answer": "sons",
-    "explanation": "Yaʿqūb tells his sons to go and look for Yūsuf and his brother.",
+    "answer": "The other bags were checked first",
+    "explanation": "The other bags were checked first. The cup was then taken from the brother’s bag.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_search",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "12:76"
     ]
   }
 ]

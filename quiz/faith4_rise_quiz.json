@@ -154,14 +154,14 @@
     ]
   },
   {
-    "question": "What word is missing from this line? They read Abū Hurayrah’s ____ of the Prophet’s prayer.",
+    "question": "What did the Prophet ﷺ say while rising from bowing in prayer?",
     "options": [
-      "statement",
-      "description",
-      "warning"
+      "Allah hears whoever praises Him",
+      "Peace be upon you",
+      "Glory to my Lord the Most High"
     ],
-    "answer": "description",
-    "explanation": "They read Abū Hurayrah’s description of the Prophet’s prayer.",
+    "answer": "Allah hears whoever praises Him",
+    "explanation": "Praising the Lord while standing follows this declaration.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -169,24 +169,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:789"
     ]
   },
   {
-    "question": "Which word completes this line as written? In qawmah, the upright ____ after the bow, the Prophet ﷺ praised his Lord.",
+    "question": "Which point about greetings during prayer is made in Sahih al-Bukhari 1199?",
     "options": [
-      "comfort",
-      "grief",
-      "position"
+      "The Prophet ﷺ liked beginning on the right",
+      "The Prophet ﷺ explained that a worshipper is already occupied",
+      "The calls differ in the repetition of their phrases"
     ],
-    "answer": "position",
-    "explanation": "In qawmah, the upright position after the bow, the Prophet ﷺ praised his Lord.",
+    "answer": "The Prophet ﷺ explained that a worshipper is already occupied",
+    "explanation": "The Prophet ﷺ explained that a worshipper is already occupied. A greeting did not receive a spoken reply during salah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_rise",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1199"
     ]
   }
 ]

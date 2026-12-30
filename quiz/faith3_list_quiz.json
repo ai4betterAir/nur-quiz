@@ -141,23 +141,23 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “The Stall With Two Price Tags”?",
+    "question": "What double standard does Al-Mutaffifin condemn in a trader?",
     "options": [
-      "At breakfast, Adam decides to be fair at the school market.",
-      "Noor keeps a morning and evening reminder by her desk.",
-      "Imran fills one column with plans while the other remains empty."
+      "Explaining the quality of goods openly",
+      "Using the same measure for everyone",
+      "Demanding full measure when receiving but giving less when selling"
     ],
-    "answer": "At breakfast, Adam decides to be fair at the school market.",
-    "explanation": "In “The Stall With Two Price Tags” we read, “At breakfast, Adam decides to be fair at the school market.”",
+    "answer": "Demanding full measure when receiving but giving less when selling",
+    "explanation": "Fairness applies on both sides of the transaction.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_list",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "83:1-3"
     ]
   },
   {

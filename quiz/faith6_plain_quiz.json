@@ -115,22 +115,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Missing Plain”? “Her grandfather studied it and asked where the pilgrims would spend the ninth day of Dhul Hijjah.”",
+    "question": "When did the Prophet ﷺ set out from Arafat for Muzdalifah?",
     "options": [
-      "She cleared a broad space and added the name.",
-      "It had a careful outline of the Kaaba and two small hills.",
-      "Her teacher gave her a final card marked ihram."
+      "Before dawn",
+      "At noon",
+      "After sunset"
     ],
-    "answer": "It had a careful outline of the Kaaba and two small hills.",
-    "explanation": "It had a careful outline of the Kaaba and two small hills. Her grandfather studied it and asked where the pilgrims would spend the ninth day of Dhul Hijjah.",
+    "answer": "After sunset",
+    "explanation": "Jabir describes the Prophet ﷺ remaining until the sun had fully set.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_plain",
     "sourceIds": [
-      "ref-1",
       "ref-2",
       "book"
+    ],
+    "references": [
+      "muslim:1218a"
     ]
   },
   {
@@ -175,22 +177,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Ihram is the sacred state a pilgrim enters with ____.",
+    "question": "Which statement about completing the pilgrimage is supported by Qur’an 2:196?",
     "options": [
-      "intention",
-      "niece",
-      "loop"
+      "Mention Allah’s name before eating",
+      "Complete Hajj and Umrah for Allah",
+      "Charity can cleanse and purify the giver"
     ],
-    "answer": "intention",
-    "explanation": "Ihram is the sacred state a pilgrim enters with intention.",
+    "answer": "Complete Hajj and Umrah for Allah",
+    "explanation": "Complete Hajj and Umrah for Allah. Sincerity matters throughout both rites.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_plain",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "2:196"
     ]
   }
 ]

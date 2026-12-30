@@ -117,23 +117,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Who Will Keep Watch?”? “The brothers spoke of how strong a group they were.”",
+    "question": "What danger did Yaʿqub fear if Yusuf’s brothers became distracted?",
     "options": [
-      "Yaʿqūb said the separation would sadden him.",
-      "They promised to watch over him.",
-      "He feared a wolf might reach Yūsuf while they were distracted."
+      "He might lose a trade caravan",
+      "A wolf might eat Yusuf",
+      "He might forget the family’s language"
     ],
-    "answer": "He feared a wolf might reach Yūsuf while they were distracted.",
-    "explanation": "He feared a wolf might reach Yūsuf while they were distracted. The brothers spoke of how strong a group they were.",
+    "answer": "A wolf might eat Yusuf",
+    "explanation": "He also told them that separation from Yusuf would sadden him.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_promise",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "12:13"
     ]
   },
   {
@@ -157,43 +158,43 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Yaʿqūb said the ____ would sadden him.",
+    "question": "What do we learn about Yusuf’s dream from Surah Yusuf?",
     "options": [
-      "message",
-      "separation",
-      "rest"
+      "Nuh explained that safety depended on Allah’s mercy",
+      "His father advised him to keep it from his brothers",
+      "His miracles occurred by Allah’s permission"
     ],
-    "answer": "separation",
-    "explanation": "Yaʿqūb said the separation would sadden him.",
+    "answer": "His father advised him to keep it from his brothers",
+    "explanation": "His father advised him to keep it from his brothers. The dream involved eleven stars, the sun and the moon.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_promise",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "12:4-5"
     ]
   },
   {
-    "question": "Which word did the author use here? In Sūrah Yūsuf, the brothers asked their ____ to let Yūsuf go out to enjoy himself and play.",
+    "question": "What assurance did Yusuf’s brothers offer when asking to take him with them?",
     "options": [
-      "son",
-      "father",
-      "brother"
+      "They would keep him inside the house",
+      "They would leave him with a caravan",
+      "They would watch over him"
     ],
-    "answer": "father",
-    "explanation": "In Sūrah Yūsuf, the brothers asked their father to let Yūsuf go out to enjoy himself and play.",
+    "answer": "They would watch over him",
+    "explanation": "They pointed to their strength as a group when Yaʿqub expressed fear.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_promise",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "12:12-14"
     ]
   }
 ]

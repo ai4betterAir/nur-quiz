@@ -136,63 +136,64 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Promise in a Difficult Moment”? “Allah reassures the Prophet ﷺ that his Lord has neither abandoned him nor become displeased with him.”",
+    "question": "What gives the Prophet ﷺ hope of lasting satisfaction in Ad-Duha?",
     "options": [
-      "Surah Ad-Duha answers their words, then turns his attention to what lies ahead.",
-      "The verse names no amount and sets no date.",
-      "The next verse answers that very claim."
+      "The approval of his opponents",
+      "The number of his followers",
+      "What his Lord will give him"
     ],
-    "answer": "The next verse answers that very claim.",
-    "explanation": "The next verse answers that very claim. Allah reassures the Prophet ﷺ that his Lord has neither abandoned him nor become displeased with him.",
+    "answer": "What his Lord will give him",
+    "explanation": "The promise directs his hope towards Allah’s generosity.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "duha_promise",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "93:5"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Promise in a Difficult Moment”?",
+    "question": "What future hope accompanies the rejection of the claim that Allah had abandoned His Messenger?",
     "options": [
-      "Abū Ṭalḥah owned date gardens in Madinah.",
-      "One tells about the prayer in the mosque.",
-      "A listener needs to know who said this."
+      "The Hereafter will be better for him than this life",
+      "The next journey will be shorter",
+      "Everyone in Makkah will approve immediately"
     ],
-    "answer": "A listener needs to know who said this.",
-    "explanation": "In “A Promise in a Difficult Moment” we read, “A listener needs to know who said this.”",
+    "answer": "The Hereafter will be better for him than this life",
+    "explanation": "The promise directs the Prophet ﷺ beyond temporary difficulties.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "duha_promise",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "93:3-4"
     ]
   },
   {
-    "question": "Which word did the author use here? Surah Ad-Duha answers their words, then turns his ____ to what lies ahead.",
+    "question": "Whose care is affirmed in the reassurance of Ad-Duha?",
     "options": [
-      "care",
-      "understanding",
-      "attention"
+      "The care of the Prophet’s Lord",
+      "The support of the Makkan chiefs",
+      "The protection of a caravan leader"
     ],
-    "answer": "attention",
-    "explanation": "Surah Ad-Duha answers their words, then turns his attention to what lies ahead.",
+    "answer": "The care of the Prophet’s Lord",
+    "explanation": "The verse rejects the claims of abandonment and displeasure.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "duha_promise",
     "sourceIds": [
-      "passage-1",
       "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "93:3"
     ]
   }
 ]

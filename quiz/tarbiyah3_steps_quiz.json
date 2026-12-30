@@ -104,23 +104,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Footsteps at the Door”? “Next time the hall is quiet.”",
+    "question": "What does Sahih al-Bukhari 723 teach about preparing congregational rows?",
     "options": [
-      "Idris and his uncle hear the iqāmah as they approach the mosque.",
-      "The Prophet ﷺ taught worshippers to approach calmly, join the part they catch of the prayer and complete what they miss.",
-      "When the obligatory prayer is under way, Idris joins the congregation."
+      "Seek Allah’s protection from evil",
+      "Straighten the lines for prayer",
+      "Recite Ayat al-Kursi at bedtime"
     ],
-    "answer": "When the obligatory prayer is under way, Idris joins the congregation.",
-    "explanation": "When the obligatory prayer is under way, Idris joins the congregation. Next time the hall is quiet.",
+    "answer": "Straighten the lines for prayer",
+    "explanation": "Straighten the lines for prayer. Worshippers align before following the imam.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_steps",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:723"
     ]
   },
   {
@@ -145,23 +145,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? The Prophet ﷺ taught ____ to approach calmly, join the part they catch of the prayer and complete what they miss.",
+    "question": "Which point about places beloved to Allah is made in Sahih Muslim 671?",
     "options": [
-      "parents",
-      "worshippers",
-      "neighbours"
+      "Acknowledge that strength comes from Allah",
+      "Mosques have a special place of honour",
+      "The Prophet ﷺ began by washing his hands"
     ],
-    "answer": "worshippers",
-    "explanation": "The Prophet ﷺ taught worshippers to approach calmly, join the part they catch of the prayer and complete what they miss.",
+    "answer": "Mosques have a special place of honour",
+    "explanation": "Mosques have a special place of honour. A learner recognises why a mosque deserves care.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_steps",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "muslim:671"
     ]
   },
   {
@@ -186,23 +186,24 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Idris and his uncle hear the ____ as they approach the mosque.",
+    "question": "How should someone approach the congregation when the prayer has begun?",
     "options": [
-      "iqāmah",
-      "rakʿah",
-      "salām"
+      "Wait outside until everyone finishes",
+      "Walk calmly even if part of the prayer will be missed",
+      "Run to catch every movement"
     ],
-    "answer": "iqāmah",
-    "explanation": "Idris and his uncle hear the iqāmah as they approach the mosque.",
+    "answer": "Walk calmly even if part of the prayer will be missed",
+    "explanation": "A latecomer joins what remains and completes the missed portion.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_steps",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:636"
     ]
   }
 ]

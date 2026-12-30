@@ -117,14 +117,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Three Words on the Bookmark”? “Hana explains that asking Allah for help means turning to Him for support.”",
+    "question": "Which two commitments are spoken together when reciting Al-Fatihah?",
     "options": [
-      "On a bookmark Hana writes help, forgiveness and thanks.",
-      "Her little sister thinks all three words ask for a present.",
-      "Giving thanks means recognising what Allah has already given."
+      "Requesting travel and wealth",
+      "Offering food and greeting visitors",
+      "Worshipping Allah alone and seeking His help"
     ],
-    "answer": "Her little sister thinks all three words ask for a present.",
-    "explanation": "Her little sister thinks all three words ask for a present. Hana explains that asking Allah for help means turning to Him for support.",
+    "answer": "Worshipping Allah alone and seeking His help",
+    "explanation": "The worshipper acknowledges both devotion and dependence.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -132,60 +132,69 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "1:5"
     ]
   },
   {
-    "question": "Who recognises a connection with al-Fātiḥah, where Muslims address Allah in worship and seek His help?",
+    "question": "What does Qur’an 57:3 teach about Allah beyond time?",
     "options": [
-      "Hana",
-      "Sami",
-      "Nadia"
+      "Only Allah knows its precise time",
+      "Read in the name of your Lord",
+      "He is the First and the Last"
     ],
-    "answer": "Hana",
-    "explanation": "Hana recognises a connection with al-Fātiḥah, where Muslims address Allah in worship and seek His help.",
+    "answer": "He is the First and the Last",
+    "explanation": "He is the First and the Last. His existence does not depend on creation.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_verbs",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "57:3"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Three Words on the Bookmark”?",
+    "question": "What does Surah Al-Ikhlaas teach about divine uniqueness?",
     "options": [
-      "Asking forgiveness means seeking pardon for a wrong.",
-      "When Faris uses these words, he is asking for himself.",
-      "Grandfather explains that tilāwah means recitation."
+      "Allah neither begets nor was born",
+      "Allah is Master of that Day",
+      "Allah created human beings in excellent form"
     ],
-    "answer": "Asking forgiveness means seeking pardon for a wrong.",
-    "explanation": "In “Three Words on the Bookmark” we read, “Asking forgiveness means seeking pardon for a wrong.”",
+    "answer": "Allah neither begets nor was born",
+    "explanation": "Allah neither begets nor was born. Human family relationships do not describe Him.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_verbs",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "112:3"
     ]
   },
   {
-    "question": "Which word did the author use here? She is learning the meaning of the qunūt ____ in her Witr lesson.",
+    "question": "He needs no help from creation. Which point about Allah’s self-sufficiency does this illustrate?",
     "options": [
-      "supplication",
-      "card",
-      "someone"
+      "Allah gave him the Zabur",
+      "All depend upon Him",
+      "Blessings come from Allah"
     ],
-    "answer": "supplication",
-    "explanation": "She is learning the meaning of the qunūt supplication in her Witr lesson.",
+    "answer": "All depend upon Him",
+    "explanation": "All depend upon Him. He needs no help from creation.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_verbs",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "112:2"
     ]
   }
 ]

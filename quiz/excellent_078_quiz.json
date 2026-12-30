@@ -117,14 +117,14 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Before My Own Name”?",
+    "question": "What does the angel ask for when a Muslim prays for another in their absence?",
     "options": [
-      "After a neighbour dies, Adeel and his aunt prepare to visit the family.",
-      "Safa turns away from the mirror and thinks about the prayer she is getting ready to offer.",
-      "Zoya added a quiet prayer for a classmate who would never know she had remembered him."
+      "A public announcement of the prayer",
+      "A similar blessing for the one who prayed",
+      "A larger share of property"
     ],
-    "answer": "Zoya added a quiet prayer for a classmate who would never know she had remembered him.",
-    "explanation": "In “Before My Own Name” we read, “Zoya added a quiet prayer for a classmate who would never know she had remembered him.”",
+    "answer": "A similar blessing for the one who prayed",
+    "explanation": "This gives a personal reason to wish others well in private.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -132,6 +132,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2732a"
     ]
   },
   {
@@ -155,21 +158,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? As Mum made duʿā, Zoya heard the names of a neighbour waiting for news, a friend starting ____ and an aunt who lived far away.",
+    "question": "What do we learn about steadfastness after guidance from Surah Aal-i-Imraan?",
     "options": [
-      "mosque",
-      "school",
-      "market"
+      "Ask Allah to keep hearts from turning away",
+      "Ask the Lord of people to remove harm",
+      "Look for it in the last ten nights of Ramadan"
     ],
-    "answer": "school",
-    "explanation": "As Mum made duʿā, Zoya heard the names of a neighbour waiting for news, a friend starting school and an aunt who lived far away.",
+    "answer": "Ask Allah to keep hearts from turning away",
+    "explanation": "Ask Allah to keep hearts from turning away. A believer seeks mercy after receiving guidance.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_078",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "3:8"
     ]
   },
   {

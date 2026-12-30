@@ -135,14 +135,14 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Memory Without a Meeting”?",
+    "question": "What family bond did the Prophet ﷺ recall when explaining Khadijah’s special place in his life?",
     "options": [
-      "Yasmin’s audio guide begins with ʿĀʾishah remembering Khadījah.",
-      "In a separate account, Abū Saʿīd remembered a sermon after ʿAṣr.",
-      "A repeated prayer had kept the memory of that first gathering alive."
+      "She was his foster mother",
+      "She had borne him children",
+      "She was his sister"
     ],
-    "answer": "Yasmin’s audio guide begins with ʿĀʾishah remembering Khadījah.",
-    "explanation": "In “A Memory Without a Meeting” we read, “Yasmin’s audio guide begins with ʿĀʾishah remembering Khadījah.”",
+    "answer": "She had borne him children",
+    "explanation": "Aishah reported that he remembered Khadijah’s qualities as well as their children.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -150,24 +150,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3818"
     ]
   },
   {
-    "question": "Which word completes this line as written? She also describes how he remembered Khadījah’s ____ when sharing meat.",
+    "question": "Which point about the first verses at Hira is made in Surah Al-Alaq?",
     "options": [
-      "companions",
-      "friends",
-      "listeners"
+      "The command to read is joined to the act of creation",
+      "The Qur’an identifies the force by its elephant",
+      "The besiegers withdrew without achieving their aim"
     ],
-    "answer": "friends",
-    "explanation": "She also describes how he remembered Khadījah’s friends when sharing meat.",
+    "answer": "The command to read is joined to the act of creation",
+    "explanation": "The command to read is joined to the act of creation. The passage recalls that people were created from a clinging substance.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_memory",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "96:1-3"
     ]
   },
   {

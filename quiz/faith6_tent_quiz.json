@@ -110,14 +110,14 @@
     ]
   },
   {
-    "question": "Who circled it and left the third, al-thalith, unmarked?",
+    "question": "When do the inheritance shares in this verse apply in relation to bequests and debts?",
     "options": [
-      "Yasmin",
-      "Hasan",
-      "Adam"
+      "After the relevant bequest and debt have been accounted for",
+      "Before settling any debts",
+      "Only after the estate has doubled"
     ],
-    "answer": "Yasmin",
-    "explanation": "Yasmin circled it and left the third, al-thalith, unmarked.",
+    "answer": "After the relevant bequest and debt have been accounted for",
+    "explanation": "The specified shares concern what remains for distribution.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -125,6 +125,9 @@
     "sourceIds": [
       "ref-1",
       "book"
+    ],
+    "references": [
+      "4:11"
     ]
   },
   {

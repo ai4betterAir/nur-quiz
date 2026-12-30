@@ -115,60 +115,64 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Three Pilgrims at One Table”? “Their cousin had performed Umrah during the Hajj months, left ihram and later entered ihram again for Hajj in the same year.”",
+    "question": "What does Sahih Muslim 1218a teach about learning the route of Hajj?",
     "options": [
-      "His niece wrote Ifrad beside his name on a folded card.",
-      "She had followed Tamattu.",
-      "To tell the three forms apart she needed to ask about intention and whether ihram continued."
+      "The poor and needy are among the named groups",
+      "The Prophet ﷺ proceeded from Mina to Arafat",
+      "The companions magnified Allah while ascending"
     ],
-    "answer": "She had followed Tamattu.",
-    "explanation": "Their cousin had performed Umrah during the Hajj months, left ihram and later entered ihram again for Hajj in the same year. She had followed Tamattu.",
+    "answer": "The Prophet ﷺ proceeded from Mina to Arafat",
+    "explanation": "The Prophet ﷺ proceeded from Mina to Arafat. Jabir described the pilgrimage in detail.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_three",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "muslim:1218a"
     ]
   },
   {
-    "question": "Which line is quoted from “Three Pilgrims at One Table”?",
+    "question": "Pilgrims walk between them during Hajj or Umrah. How does this relate to Safa and Marwah?",
     "options": [
-      "Bilal’s cousin has moved his own name ahead of Maryam’s.",
-      "At supper, three relatives compared their Hajj journeys.",
-      "Allah called to Ibrāhīm that he had fulfilled the dream."
+      "Establish prayer and give zakat",
+      "Eating and drinking end at true dawn",
+      "Both hills are among Allah’s symbols"
     ],
-    "answer": "At supper, three relatives compared their Hajj journeys.",
-    "explanation": "In “Three Pilgrims at One Table” we read, “At supper, three relatives compared their Hajj journeys.”",
+    "answer": "Both hills are among Allah’s symbols",
+    "explanation": "Both hills are among Allah’s symbols. Pilgrims walk between them during Hajj or Umrah.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_three",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "book"
+    ],
+    "references": [
+      "2:158"
     ]
   },
   {
-    "question": "Which word did the author use here? His ____ had intended Umrah and Hajj together and remained in ihram between them.",
+    "question": "For whose sake must both Hajj and Umrah be completed?",
     "options": [
-      "father",
-      "son",
-      "brother"
+      "For the respect of travelling companions",
+      "For a place of honour in the community",
+      "For Allah alone"
     ],
-    "answer": "brother",
-    "explanation": "His brother had intended Umrah and Hajj together and remained in ihram between them.",
+    "answer": "For Allah alone",
+    "explanation": "The command establishes the purpose of the rites before discussing special circumstances.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_three",
     "sourceIds": [
-      "ref-1",
       "ref-2",
       "book"
+    ],
+    "references": [
+      "2:196"
     ]
   },
   {

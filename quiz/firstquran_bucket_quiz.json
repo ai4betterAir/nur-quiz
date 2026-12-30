@@ -156,69 +156,66 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Surprise in the Bucket”? “He turned to Allah for help to be patient.”",
+    "question": "What did Yaʿqub seek when presented with Yusuf’s bloodstained shirt?",
     "options": [
-      "Meanwhile, a caravan stopped for water.",
-      "Their father did not accept the story they told.",
-      "One of Yūsuf’s brothers suggested leaving him deep in a well where passing travellers might find him."
+      "The advice of the king",
+      "A reward from the travellers",
+      "Allah’s help and beautiful patience"
     ],
-    "answer": "Meanwhile, a caravan stopped for water.",
-    "explanation": "He turned to Allah for help to be patient. Meanwhile, a caravan stopped for water.",
+    "answer": "Allah’s help and beautiful patience",
+    "explanation": "He did not accept the brothers’ account at face value.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_bucket",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
-      "text-4",
-      "text-5",
       "book"
+    ],
+    "references": [
+      "12:18"
     ]
   },
   {
-    "question": "Which line is quoted from “A Surprise in the Bucket”?",
+    "question": "How did Allah reassure Yusuf when his brothers left him in the well?",
     "options": [
-      "Yusuf feels angry at the boy.",
-      "Here, water came from rock.",
-      "The brothers left him there."
+      "He would one day tell them what they had done",
+      "He would remain hidden forever",
+      "He would return home that very night"
     ],
-    "answer": "The brothers left him there.",
-    "explanation": "In “A Surprise in the Bucket” we read, “The brothers left him there.”",
+    "answer": "He would one day tell them what they had done",
+    "explanation": "The revelation pointed beyond his present danger to a future meeting.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_bucket",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
       "book"
+    ],
+    "references": [
+      "12:15"
     ]
   },
   {
-    "question": "What word is missing from this line? The water ____ lowered his bucket and discovered a boy!",
+    "question": "How much value did the sellers place on Yusuf?",
     "options": [
-      "carrier",
-      "source",
-      "suggestion"
+      "Very little, accepting a few coins",
+      "A whole harvest of grain",
+      "Enough gold to buy a caravan"
     ],
-    "answer": "carrier",
-    "explanation": "The water carrier lowered his bucket and discovered a boy!",
+    "answer": "Very little, accepting a few coins",
+    "explanation": "The small price reflected their lack of interest in keeping him.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_bucket",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "text-5",
       "book"
+    ],
+    "references": [
+      "12:20"
     ]
   }
 ]

@@ -118,32 +118,34 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Fold in the Prayer Chart”? “He traces the sequence with a finger, stopping at the seat before the second prostration.”",
+    "question": "A greeting did not receive a spoken reply during salah. How does this relate to greetings during prayer?",
     "options": [
-      "Between the two prostrations is a sitting position.",
-      "Rafi folds the page along the margin instead.",
-      "A crease hides one small box between the two prostrations in the first unit."
+      "The Prophet ﷺ explained that a worshipper is already occupied",
+      "The calls differ in the repetition of their phrases",
+      "The Prophet ﷺ liked beginning on the right"
     ],
-    "answer": "Between the two prostrations is a sitting position.",
-    "explanation": "Between the two prostrations is a sitting position. He traces the sequence with a finger, stopping at the seat before the second prostration.",
+    "answer": "The Prophet ﷺ explained that a worshipper is already occupied",
+    "explanation": "The Prophet ﷺ explained that a worshipper is already occupied. A greeting did not receive a spoken reply during salah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_fold",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1199"
     ]
   },
   {
-    "question": "Which line is quoted from “A Fold in the Prayer Chart”?",
+    "question": "How should a worshipper rise after bowing before moving to prostration?",
     "options": [
-      "When the Prophet ﷺ went down in prostration, he put Umāmah down.",
-      "The Prophet ﷺ taught people to learn by observing his prayer.",
-      "Rafi folds his two-unit prayer chart to fit it into a pocket."
+      "Sit down immediately",
+      "Move directly to the ground",
+      "Stand completely upright"
     ],
-    "answer": "Rafi folds his two-unit prayer chart to fit it into a pocket.",
-    "explanation": "In “A Fold in the Prayer Chart” we read, “Rafi folds his two-unit prayer chart to fit it into a pocket.”",
+    "answer": "Stand completely upright",
+    "explanation": "The teaching requires settling in each position.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -151,24 +153,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   },
   {
-    "question": "Which word completes this line as written? The Prophet ﷺ taught calm sitting after rising from ____.",
+    "question": "Which point about the seated testimony is made in Sahih al-Bukhari 831?",
     "options": [
-      "prostration",
-      "bookmark",
-      "space"
+      "The Prophet ﷺ cleaned his mouth with a siwak",
+      "The Prophet ﷺ taught words of greeting and testimony",
+      "The Prophet ﷺ prayed towards Jerusalem in Madinah"
     ],
-    "answer": "prostration",
-    "explanation": "The Prophet ﷺ taught calm sitting after rising from prostration.",
+    "answer": "The Prophet ﷺ taught words of greeting and testimony",
+    "explanation": "The Prophet ﷺ taught words of greeting and testimony. The prayer includes peace for Allah’s righteous servants.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_fold",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:831"
     ]
   },
   {

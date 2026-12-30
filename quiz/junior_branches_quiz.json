@@ -120,41 +120,44 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Two Kinds of Family Labels”? “Nura writes each relationship beside a branch.”",
+    "question": "What relationship of honour does the Qur’an give the Prophet’s wives towards believers?",
     "options": [
-      "Nura adds a band above the names of the wives for this special title.",
-      "Qur’an 33:6 calls the wives of the Prophet mothers of the believers.",
-      "Now the tree can show family ties and a title of honour at the same time."
+      "They are the judges of every town",
+      "They are exempt from worship",
+      "They are their mothers"
     ],
-    "answer": "Qur’an 33:6 calls the wives of the Prophet mothers of the believers.",
-    "explanation": "Nura writes each relationship beside a branch. Qur’an 33:6 calls the wives of the Prophet mothers of the believers.",
+    "answer": "They are their mothers",
+    "explanation": "This title expresses a special place in the community of faith.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_branches",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "33:6"
     ]
   },
   {
-    "question": "Who is making a family tree of the Prophet ﷺ?",
+    "question": "Which point about Bilal’s freedom is made in Sahih al-Bukhari 3754?",
     "options": [
-      "Khalid",
-      "Laila",
-      "Nura"
+      "Allah announced a clear victory",
+      "Abu Bakr freed Bilal",
+      "Allah caused their plan to fail"
     ],
-    "answer": "Nura",
-    "explanation": "Nura is making a family tree of the Prophet ﷺ.",
+    "answer": "Abu Bakr freed Bilal",
+    "explanation": "Abu Bakr freed Bilal. Umar spoke highly of both men.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_branches",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:3754"
     ]
   },
   {
@@ -179,22 +182,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? ʿĀʾishah, the ____ of Abū Bakr, was one of the Prophet’s wives.",
+    "question": "Which point about Zayd’s responsibility is made in Sahih al-Bukhari 4986?",
     "options": [
-      "daughter",
-      "niece",
-      "grandmother"
+      "The Prophet ﷺ removed idols around the House",
+      "He was trusted to gather written revelation",
+      "He chose honesty about his absence"
     ],
-    "answer": "daughter",
-    "explanation": "ʿĀʾishah, the daughter of Abū Bakr, was one of the Prophet’s wives.",
+    "answer": "He was trusted to gather written revelation",
+    "explanation": "He was trusted to gather written revelation. His experience writing for the Prophet ﷺ mattered.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_branches",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4986"
     ]
   }
 ]

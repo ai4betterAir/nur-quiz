@@ -118,14 +118,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Stop by the Shady Tree”? “A hadith warns against relieving oneself on a path people use or in the shade where they rest.”",
+    "question": "Which point about cleanliness in public spaces is made in Sahih Muslim 269?",
     "options": [
-      "Their map shows a path, a shady tree for lunch and a drinking tap.",
-      "His little brother has a question.",
-      "The chapter also asks where people should go."
+      "Avoid soiling paths and places of shade",
+      "Sunset marks the time to break the fast",
+      "Mention Allah’s name before eating"
     ],
-    "answer": "The chapter also asks where people should go.",
-    "explanation": "The chapter also asks where people should go. A hadith warns against relieving oneself on a path people use or in the shade where they rest.",
+    "answer": "Avoid soiling paths and places of shade",
+    "explanation": "Avoid soiling paths and places of shade. A traveller protects a resting place used by others.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -133,6 +133,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:269"
     ]
   },
   {

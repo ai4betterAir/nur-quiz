@@ -176,22 +176,24 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? After the ____ found Yūsuf, he was sold for a very low price.",
+    "question": "What did Allah grant Yusuf when he reached maturity?",
     "options": [
-      "scholars",
-      "pupils",
-      "travellers"
+      "The title of king and a palace",
+      "Judgement and knowledge",
+      "Control over the wind and the rain"
     ],
-    "answer": "travellers",
-    "explanation": "After the travellers found Yūsuf, he was sold for a very low price.",
+    "answer": "Judgement and knowledge",
+    "explanation": "The verse links this gift with the reward of those who do good.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_silver",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "12:22"
     ]
   }
 ]

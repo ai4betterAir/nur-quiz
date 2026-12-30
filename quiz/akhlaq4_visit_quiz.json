@@ -149,24 +149,23 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Empty Living Room”?",
+    "question": "What do we learn about the guest's responsibility from Sahih al-Bukhari 6135?",
     "options": [
-      "Safa remembers reading how Ibrāhīm welcomed his guests in Sūrah Adh-Dhāriyāt.",
-      "In their family, asking before going out helps everyone know the plan.",
-      "Asked whether it resembled hers, the queen said it seemed like the very one."
+      "Handle it only in the most beneficial way",
+      "Languages and colours are signs of Allah",
+      "Avoid staying until a host faces hardship"
     ],
-    "answer": "Safa remembers reading how Ibrāhīm welcomed his guests in Sūrah Adh-Dhāriyāt.",
-    "explanation": "In “The Empty Living Room” we read, “Safa remembers reading how Ibrāhīm welcomed his guests in Sūrah Adh-Dhāriyāt.”",
+    "answer": "Avoid staying until a host faces hardship",
+    "explanation": "Avoid staying until a host faces hardship. A visitor notices the strain of a long stay.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq4_visit",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
       "book"
+    ],
+    "references": [
+      "bukhari:6135"
     ]
   },
   {

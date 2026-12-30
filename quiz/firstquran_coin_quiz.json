@@ -166,75 +166,66 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Silver Coin for Lunch”? “Allah let them sleep there for a very long time.”",
+    "question": "How long does Al-Kahf describe the stay in the cave?",
     "options": [
-      "Some guessed a day or part of a day.",
-      "They prayed for mercy and guidance.",
-      "Their dog lay at the entrance with its front legs stretched out."
+      "One hundred years",
+      "Forty years and ten nights",
+      "Three hundred years plus nine"
     ],
-    "answer": "They prayed for mercy and guidance.",
-    "explanation": "They prayed for mercy and guidance. Allah let them sleep there for a very long time.",
+    "answer": "Three hundred years plus nine",
+    "explanation": "The next verse reminds us that Allah knows best how long they stayed.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_coin",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
       "text-7",
       "book"
+    ],
+    "references": [
+      "18:25"
     ]
   },
   {
-    "question": "Which line is quoted from “A Silver Coin for Lunch”?",
+    "question": "What happened to the sleepers’ positions during their long rest?",
     "options": [
-      "Others left the answer to Allah.",
-      "Pharaoh’s household took him in.",
-      "Rain sent three travellers into a cave."
+      "They stood at the entrance",
+      "They sat in a circle throughout",
+      "They were turned right and left"
     ],
-    "answer": "Others left the answer to Allah.",
-    "explanation": "In “A Silver Coin for Lunch” we read, “Others left the answer to Allah.”",
+    "answer": "They were turned right and left",
+    "explanation": "Although asleep, they looked awake.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_coin",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
-      "text-4",
-      "text-5",
-      "text-6",
-      "text-7",
       "book"
+    ],
+    "references": [
+      "18:18"
     ]
   },
   {
-    "question": "What word is missing from this line? He had to be discreet because they feared being forced back to their people’s ____.",
+    "question": "What did the youths want their companion to find with the silver coins?",
     "options": [
-      "experience",
-      "religion",
-      "passage"
+      "The purest available food",
+      "A faster route out of the city",
+      "A larger place to sleep"
     ],
-    "answer": "religion",
-    "explanation": "He had to be discreet because they feared being forced back to their people’s religion.",
+    "answer": "The purest available food",
+    "explanation": "They also told him to act discreetly.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_coin",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "text-4",
-      "text-5",
-      "text-6",
-      "text-7",
       "book"
+    ],
+    "references": [
+      "18:19"
     ]
   }
 ]

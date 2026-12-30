@@ -125,83 +125,86 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Sulaymān’s response” in “A Warning Underfoot”?",
+    "question": "Which gift did Sulayman mention after succeeding Dawud?",
     "options": [
-      "Their homes",
-      "A grateful prayer",
-      "An ant"
+      "Knowledge of the speech of birds",
+      "A staff that parted the sea",
+      "The skill of making coats of armour"
     ],
-    "answer": "A grateful prayer",
-    "explanation": "After hearing the ant, Sulayman smiled and prayed for help in thanking Allah and doing good. This is the prayer in Qur’an 27:19.",
+    "answer": "Knowledge of the speech of birds",
+    "explanation": "He acknowledged the gifts he received as a clear favour from Allah.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ant",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "27:16"
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Warning Underfoot”? “He asked Allah to help him give thanks for the favours shown to him and his parents and to do good deeds pleasing to Allah.”",
+    "question": "What company did Sulayman ask to join through Allah’s mercy?",
     "options": [
-      "Sulaymān’s forces moved in ordered ranks.",
-      "Sulaymān smiled at the ant’s words.",
-      "An ant warned the others to get inside their homes so that Sulaymān and his forces would not crush them without realising it."
+      "The keepers of the treasury",
+      "The rulers of neighbouring lands",
+      "Allah’s righteous servants"
     ],
-    "answer": "Sulaymān smiled at the ant’s words.",
-    "explanation": "Sulaymān smiled at the ant’s words. He asked Allah to help him give thanks for the favours shown to him and his parents and to do good deeds pleasing to Allah.",
+    "answer": "Allah’s righteous servants",
+    "explanation": "His prayer went beyond gratitude to deeds pleasing to Allah and a righteous end.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ant",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
       "book"
+    ],
+    "references": [
+      "27:19"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Warning Underfoot”?",
+    "question": "What did the ant’s warning imply about any harm from the army?",
     "options": [
-      "Mūsā asked for ease and for his words to be understood.",
-      "By Allah’s permission, jinn worked for Sulaymān.",
-      "Sulaymān’s forces moved in ordered ranks."
+      "It might happen without the army noticing",
+      "The soldiers had heard every word",
+      "The army wanted their food"
     ],
-    "answer": "Sulaymān’s forces moved in ordered ranks.",
-    "explanation": "In “A Warning Underfoot” we read, “Sulaymān’s forces moved in ordered ranks.”",
+    "answer": "It might happen without the army noticing",
+    "explanation": "The ant urged the others to take shelter before they were crushed.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ant",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "27:18"
     ]
   },
   {
-    "question": "What word is missing from this line? An ant warned the ____ to get inside their homes so that Sulaymān and his forces would not crush them without realising it.",
+    "question": "How did Sulayman first react on hearing the ant?",
     "options": [
-      "classmates",
-      "others",
-      "friends"
+      "He smiled with amusement",
+      "He sent a letter to the queen",
+      "He called for punishment"
     ],
-    "answer": "others",
-    "explanation": "An ant warned the others to get inside their homes so that Sulaymān and his forces would not crush them without realising it.",
+    "answer": "He smiled with amusement",
+    "explanation": "His smile was followed by a prayer of gratitude.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ant",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
       "book"
+    ],
+    "references": [
+      "27:19"
     ]
   }
 ]

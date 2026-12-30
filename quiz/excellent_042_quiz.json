@@ -82,23 +82,23 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Crossing” in “The Chase into the Sea”?",
+    "question": "Why was Pharaoh challenged over the timing of his declaration of faith?",
     "options": [
-      "Sea",
-      "Preserved body",
-      "Pharaoh"
+      "He spoke before Musa arrived",
+      "He waited until drowning overtook him",
+      "He had believed throughout the pursuit"
     ],
-    "answer": "Sea",
-    "explanation": "Qur’an 10:90 describes the Children of Israel crossing the sea and Pharaoh pursuing them with his forces.",
+    "answer": "He waited until drowning overtook him",
+    "explanation": "He was reminded of earlier rebellion and corruption.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_042",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "10:90-91"
     ]
   },
   {
@@ -122,23 +122,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Chase into the Sea”? “Allah brought the Children of Israel across the sea.”",
+    "question": "Why was Pharaoh’s body preserved after he drowned?",
     "options": [
-      "Pharaoh and his forces pursued them.",
-      "The reply recalled his earlier disobedience and harm.",
-      "The passage says his body would be preserved as a sign for those who came after him."
+      "To serve as a sign to those who came later",
+      "To reward his final pursuit",
+      "To appoint him as a new ruler"
     ],
-    "answer": "Pharaoh and his forces pursued them.",
-    "explanation": "Allah brought the Children of Israel across the sea. Pharaoh and his forces pursued them.",
+    "answer": "To serve as a sign to those who came later",
+    "explanation": "The verse warns that many people fail to heed such signs.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_042",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
       "book"
+    ],
+    "references": [
+      "10:92"
     ]
   },
   {

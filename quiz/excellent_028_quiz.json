@@ -116,32 +116,34 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two Moments at Home”? “His little brother followed him to the kitchen.”",
+    "question": "What does Sahih al-Bukhari 5376 teach about sharing a platter?",
     "options": [
-      "Yusuf explained that coming home and beginning a meal were two different chances to remember Allah.",
-      "At dinner Yusuf mentioned Allah’s name again.",
-      "When Yusuf came home with groceries, he remembered Allah as he stepped inside."
+      "A lunar month may have 29 or 30 days",
+      "Wear suitable clothing for prayer",
+      "Eat from the part nearest you"
     ],
-    "answer": "When Yusuf came home with groceries, he remembered Allah as he stepped inside.",
-    "explanation": "When Yusuf came home with groceries, he remembered Allah as he stepped inside. His little brother followed him to the kitchen.",
+    "answer": "Eat from the part nearest you",
+    "explanation": "Eat from the part nearest you. A diner avoids reaching across the dish.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_028",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5376"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Two Moments at Home”?",
+    "question": "Which two everyday actions are paired in the teaching about keeping Shaytan from sharing shelter and food?",
     "options": [
-      "Yusuf worries that the meal looks too simple.",
-      "At dinner Yusuf mentioned Allah’s name again.",
-      "On the way home Mariam asks her older brother."
+      "Closing a shop and buying food",
+      "Entering the home and beginning a meal",
+      "Boarding a ship and leaving town"
     ],
-    "answer": "At dinner Yusuf mentioned Allah’s name again.",
-    "explanation": "In “Two Moments at Home” we read, “At dinner Yusuf mentioned Allah’s name again.”",
+    "answer": "Entering the home and beginning a meal",
+    "explanation": "Allah’s name should be mentioned on both occasions.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -149,6 +151,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:2018a"
     ]
   },
   {

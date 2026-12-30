@@ -120,22 +120,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Two Jobs for Zayd”? “Amina thinks she has two copies of one history card.”",
+    "question": "What do we learn about earlier scrolls from Surah Al-A'laa?",
     "options": [
-      "After losses among Qur’an reciters at Yamāmah, ʿUmar urged Abū Bakr to have the Qur’an collected.",
-      "Both name Zayd ibn Thābit.",
-      "Zayd describes his search through written materials and what people had memorised."
+      "The angels knew only what Allah taught them",
+      "The One who first created them can revive them",
+      "The surah mentions Ibrahim and Musa"
     ],
-    "answer": "Both name Zayd ibn Thābit.",
-    "explanation": "Amina thinks she has two copies of one history card. Both name Zayd ibn Thābit.",
+    "answer": "The surah mentions Ibrahim and Musa",
+    "explanation": "The surah mentions Ibrahim and Musa. The closing verses point to earlier scriptures.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_collect",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "87:18-19"
     ]
   },
   {
@@ -160,41 +161,45 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Two Jobs for Zayd”?",
+    "question": "Why did Umar urge that the Qur’an be gathered after the fighting at Yamamah?",
     "options": [
-      "To understand why, it helps to ask which name people used first and what guidance came later.",
-      "Later, under ʿUthmān, Zayd worked with others to prepare copies from the sheets held by Ḥafṣah.",
-      "The student looks under the virtues of the Qur’an and finds the teaching in al-Bukhārī’s collection."
+      "A foreign ruler requested a copy",
+      "A new translation was needed",
+      "Many reciters had died and he feared further losses"
     ],
-    "answer": "Later, under ʿUthmān, Zayd worked with others to prepare copies from the sheets held by Ḥafṣah.",
-    "explanation": "In “Two Jobs for Zayd” we read, “Later, under ʿUthmān, Zayd worked with others to prepare copies from the sheets held by Ḥafṣah.”",
+    "answer": "Many reciters had died and he feared further losses",
+    "explanation": "His concern led Abu Bakr to entrust the work to Zayd.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_collect",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4986"
     ]
   },
   {
-    "question": "What word is missing from this line? After ____ among Qur’an reciters at Yamāmah, ʿUmar urged Abū Bakr to have the Qur’an collected.",
+    "question": "What was to happen to Hafsah’s sheets once the copies had been prepared?",
     "options": [
-      "answers",
-      "regions",
-      "losses"
+      "The sheets were to be returned to her",
+      "They were to be taken abroad",
+      "They were to be sold in the market"
     ],
-    "answer": "losses",
-    "explanation": "After losses among Qur’an reciters at Yamāmah, ʿUmar urged Abū Bakr to have the Qur’an collected.",
+    "answer": "The sheets were to be returned to her",
+    "explanation": "The request was a loan of the source text for the committee’s work.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7b_collect",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4987"
     ]
   }
 ]

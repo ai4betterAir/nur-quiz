@@ -141,22 +141,24 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Her ____ points to a second line above sunrise marked dawn.",
+    "question": "Two identical gifts can have different motives. Which point about the basis for judging deeds does this illustrate?",
     "options": [
-      "nephew",
-      "uncle",
-      "brother"
+      "Actions are assessed by intentions",
+      "The specified month is Ramadan",
+      "Mention Allah’s name before eating"
     ],
-    "answer": "uncle",
-    "explanation": "Her uncle points to a second line above sunrise marked dawn.",
+    "answer": "Actions are assessed by intentions",
+    "explanation": "Actions are assessed by intentions. Two identical gifts can have different motives.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_dawn",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1"
     ]
   },
   {
@@ -180,22 +182,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Nadia thinks of ____, the intention to fast for Allah.",
+    "question": "Its revelation is described as guidance for people. How does this relate to the distinction of Ramadan?",
     "options": [
-      "seat",
-      "niyyah",
-      "obedience"
+      "The best provision is God-consciousness",
+      "The Qur’an was sent down in this month",
+      "The Qur’an calls for the purification of clothing"
     ],
-    "answer": "niyyah",
-    "explanation": "Nadia thinks of niyyah, the intention to fast for Allah.",
+    "answer": "The Qur’an was sent down in this month",
+    "explanation": "The Qur’an was sent down in this month. Its revelation is described as guidance for people.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_dawn",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "2:185"
     ]
   }
 ]

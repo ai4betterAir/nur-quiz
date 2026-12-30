@@ -115,22 +115,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Meals on Either Side of a Fast”? “Mufti Taqi Usmani asks what makes an action an act of worship.”",
+    "question": "What does Surah Al-Baqara teach about the nightly permission in Ramadan?",
     "options": [
-      "His example is a fast, where eating at one time and refraining at another can express the same intention.",
-      "He explains that refraining from food during the day and eating when the fast ends can both express obedience to Allah.",
-      "The author contrasts that practice with moving the meal back to midnight merely for convenience."
+      "Food and drink are allowed during the night",
+      "Remember Him when you realise the omission",
+      "People seated by the road must avoid causing harm"
     ],
-    "answer": "His example is a fast, where eating at one time and refraining at another can express the same intention.",
-    "explanation": "Mufti Taqi Usmani asks what makes an action an act of worship. His example is a fast, where eating at one time and refraining at another can express the same intention.",
+    "answer": "Food and drink are allowed during the night",
+    "explanation": "Food and drink are allowed during the night. The daily fast does not require abstaining all night.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "fasting_meals",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "2:187"
     ]
   },
   {
@@ -174,22 +175,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? He explains that refraining from food during the day and eating when the fast ____ can both express obedience to Allah.",
+    "question": "What do we learn about the pre-dawn meal from Sahih al-Bukhari 1923?",
     "options": [
-      "drinks",
-      "ends",
-      "thanks"
+      "The specified month is Ramadan",
+      "Wear suitable clothing for prayer",
+      "There is blessing in suhur"
     ],
-    "answer": "ends",
-    "explanation": "He explains that refraining from food during the day and eating when the fast ends can both express obedience to Allah.",
+    "answer": "There is blessing in suhur",
+    "explanation": "There is blessing in suhur. A family rises to eat before dawn.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "fasting_meals",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1923"
     ]
   }
 ]

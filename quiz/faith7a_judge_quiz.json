@@ -116,14 +116,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two Marks in the Margin”? “In the report, a judge who makes that effort and reaches the right conclusion has two rewards.”",
+    "question": "What reward is described for a qualified judge who strives sincerely but reaches a mistaken judgement?",
     "options": [
-      "The class has been learning about ijtihād, the disciplined work of a qualified scholar weighing evidence.",
-      "A casual guess does not meet the starting condition.",
-      "His friend points to the words describing the judge’s effort."
+      "A reward only if others agree",
+      "Two rewards for being correct",
+      "One reward for the effort"
     ],
-    "answer": "The class has been learning about ijtihād, the disciplined work of a qualified scholar weighing evidence.",
-    "explanation": "The class has been learning about ijtihād, the disciplined work of a qualified scholar weighing evidence. In the report, a judge who makes that effort and reaches the right conclusion has two rewards.",
+    "answer": "One reward for the effort",
+    "explanation": "The report distinguishes sincere reasoning from deliberately judging unfairly.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -131,24 +131,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:7352"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Two Marks in the Margin”?",
+    "question": "What do we learn about doubtful matters from Sahih al-Bukhari 52?",
     "options": [
-      "Ijtihād means disciplined independent reasoning by a qualified jurist in this discussion.",
-      "Jamil highlights a report about a judge who reaches a wrong decision and still earns a reward.",
-      "The story gives us a close look at one small kitchen task in the middle of a much larger relief effort."
+      "Avoiding doubtful matters protects faith and honour",
+      "Do not fix your eyes on another person's luxury",
+      "Early weaning calls for mutual agreement and consultation"
     ],
-    "answer": "Jamil highlights a report about a judge who reaches a wrong decision and still earns a reward.",
-    "explanation": "In “Two Marks in the Margin” we read, “Jamil highlights a report about a judge who reaches a wrong decision and still earns a reward.”",
+    "answer": "Avoiding doubtful matters protects faith and honour",
+    "explanation": "Avoiding doubtful matters protects faith and honour. A buyer chooses a clearly lawful transaction.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_judge",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:52"
     ]
   },
   {

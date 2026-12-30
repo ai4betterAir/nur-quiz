@@ -181,23 +181,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? They recited Surah al-Falaq, asking the Lord of ____ for protection.",
+    "question": "Which statement about spying is supported by Qur’an 49:12?",
     "options": [
-      "daybreak",
-      "period",
-      "request"
+      "Offer peace and pray for well-being",
+      "Do not search out private faults",
+      "Admit wrongdoing and seek Allah’s pardon"
     ],
-    "answer": "daybreak",
-    "explanation": "They recited Surah al-Falaq, asking the Lord of daybreak for protection.",
+    "answer": "Do not search out private faults",
+    "explanation": "Do not search out private faults. A child leaves an unlocked diary closed.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_knot",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "ref-3",
       "book"
+    ],
+    "references": [
+      "49:12"
     ]
   }
 ]

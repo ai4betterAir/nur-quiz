@@ -99,22 +99,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two Ribbons in One Notebook”? “It teaches sincere worship, prayer and zakah.”",
+    "question": "Moving for worldly gain differs from migrating for Allah. How does this relate to the example of migration?",
     "options": [
-      "Nadir has tied blue ribbon round his verse notebook and green round his hadith notebook.",
-      "Another note says that ʿUmar ibn al-Khaṭṭāb heard the Prophet ﷺ teach about actions and intentions.",
-      "One line has a chapter and verse number, 98:5."
+      "A person's aim shapes the value of a journey",
+      "A continuing benefit can outlive the donor",
+      "A true hurtful remark can still be backbiting"
     ],
-    "answer": "One line has a chapter and verse number, 98:5.",
-    "explanation": "One line has a chapter and verse number, 98:5. It teaches sincere worship, prayer and zakah.",
+    "answer": "A person's aim shapes the value of a journey",
+    "explanation": "A person's aim shapes the value of a journey. Moving for worldly gain differs from migrating for Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_ribbon",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1"
     ]
   },
   {
@@ -179,22 +181,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Another note says that ʿUmar ibn al-Khaṭṭāb heard the Prophet ﷺ teach about actions and ____.",
+    "question": "Which statement about the basis for judging deeds is supported by Sahih al-Bukhari 1?",
     "options": [
-      "intentions",
-      "readers",
-      "gifts"
+      "Exchanging salam helps build love",
+      "Actions are assessed by intentions",
+      "Help one another in righteousness"
     ],
-    "answer": "intentions",
-    "explanation": "Another note says that ʿUmar ibn al-Khaṭṭāb heard the Prophet ﷺ teach about actions and intentions.",
+    "answer": "Actions are assessed by intentions",
+    "explanation": "Actions are assessed by intentions. Two identical gifts can have different motives.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_ribbon",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1"
     ]
   }
 ]

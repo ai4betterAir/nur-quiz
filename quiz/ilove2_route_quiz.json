@@ -117,79 +117,85 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Night Journey Map”? “She puts the first pin at the Sacred Mosque in Makkah.”",
+    "question": "Who accompanied the Prophet ﷺ as the gates of heaven were opened during the ascent?",
     "options": [
-      "The second goes at al-Masjid al-Aqṣā in al-Quds, also called Jerusalem.",
-      "At the library, Safa finds a list of three special mosques.",
-      "The hadith names three special places."
+      "Jibril",
+      "Mikail",
+      "Israfil"
     ],
-    "answer": "The second goes at al-Masjid al-Aqṣā in al-Quds, also called Jerusalem.",
-    "explanation": "She puts the first pin at the Sacred Mosque in Makkah. The second goes at al-Masjid al-Aqṣā in al-Quds, also called Jerusalem.",
+    "answer": "Jibril",
+    "explanation": "At each gate the angel was asked who was accompanying him.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_route",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:162a"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Night Journey Map”?",
+    "question": "Which prophet welcomed Muhammad ﷺ in the first heaven?",
     "options": [
-      "For three nights, Asmāʾ had no news of the Prophet ﷺ on his journey from Makkah.",
-      "Bukhārī 3886 describes the doubts of Quraysh and how the Prophet ﷺ described Jerusalem to them.",
-      "The verse describes the journey by night and the blessing of the area around al-Aqṣā."
+      "Musa",
+      "Adam",
+      "Yusuf"
     ],
-    "answer": "The verse describes the journey by night and the blessing of the area around al-Aqṣā.",
-    "explanation": "In “The Night Journey Map” we read, “The verse describes the journey by night and the blessing of the area around al-Aqṣā.”",
+    "answer": "Adam",
+    "explanation": "The welcome came after Jibril requested that the first gate be opened.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_route",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:162a"
     ]
   },
   {
-    "question": "What word is missing from this line? Her task is to mark the ____ and end of the night journey mentioned in the opening verse of Sūrat al-Isrāʾ. She has three labels and only two pins.",
+    "question": "Besides the Sacred Mosque and the Prophet’s Mosque, which mosque is named for a special journey of worship?",
     "options": [
-      "drawing",
-      "understanding",
-      "beginning"
+      "The mosque at Quba",
+      "The mosque of the two directions",
+      "Al-Aqsa Mosque"
     ],
-    "answer": "beginning",
-    "explanation": "Her task is to mark the beginning and end of the night journey mentioned in the opening verse of Sūrat al-Isrāʾ. She has three labels and only two pins.",
+    "answer": "Al-Aqsa Mosque",
+    "explanation": "The report names these three mosques together.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_route",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1189"
     ]
   },
   {
-    "question": "What word is missing from this line? At the ____, Safa finds a list of three special mosques.",
+    "question": "How does the opening of Al-Isra describe the surroundings of Al-Aqsa Mosque?",
     "options": [
-      "house",
-      "library",
-      "room"
+      "Allah has blessed them",
+      "They were closed to all travellers",
+      "They were known only for commerce"
     ],
-    "answer": "library",
-    "explanation": "At the library, Safa finds a list of three special mosques.",
+    "answer": "Allah has blessed them",
+    "explanation": "The destination is mentioned along with the purpose of showing divine signs.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_route",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "17:1"
     ]
   }
 ]

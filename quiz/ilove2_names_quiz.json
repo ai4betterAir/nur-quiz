@@ -116,83 +116,85 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Two Names for One Messenger”? “Her brother brings another slip of paper with Aḥmad written on it.”",
+    "question": "Which statement about the death of a messenger is supported by Surah Aal-i-Imraan?",
     "options": [
-      "Salma is making an album about the Prophet ﷺ.",
-      "On the first page she writes Muḥammad.",
-      "Both slips belong on the same page."
+      "Earlier messengers had passed away too",
+      "Birds in flocks struck them with stones",
+      "Call people with wisdom and good counsel"
     ],
-    "answer": "On the first page she writes Muḥammad.",
-    "explanation": "On the first page she writes Muḥammad. Her brother brings another slip of paper with Aḥmad written on it.",
+    "answer": "Earlier messengers had passed away too",
+    "explanation": "Earlier messengers had passed away too. Worship of Allah continues after the Prophet’s death.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_names",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "3:144"
     ]
   },
   {
-    "question": "Who is making an album about the Prophet ﷺ?",
+    "question": "Which statement about protecting one another's rights is supported by Sahih al-Bukhari 4406?",
     "options": [
-      "Salma",
-      "Dawud",
-      "Samira"
+      "The Prophet ﷺ spent time worshipping at Hira",
+      "The Prophet ﷺ affirmed the sanctity of life, property and honour",
+      "The Muslims agreed to return that year without entering Makkah"
     ],
-    "answer": "Salma",
-    "explanation": "Salma is making an album about the Prophet ﷺ.",
+    "answer": "The Prophet ﷺ affirmed the sanctity of life, property and honour",
+    "explanation": "The Prophet ﷺ affirmed the sanctity of life, property and honour. His audience knew the sanctity of the day, month and city.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_names",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:4406"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Two Names for One Messenger”?",
+    "question": "What place did the Prophet ﷺ give his own mission in the example of a beautiful building?",
     "options": [
-      "The Prophet ﷺ chose to accept what Allah had decreed, feeling shy about making yet another request.",
-      "Underneath, Salma writes the name of his mother, Āminah, and the city where he was born, Makkah.",
-      "Kareem reads that a familiar verse seemed almost new to people gathered after the Prophet’s death."
+      "The final missing brick",
+      "The first foundation stone",
+      "The courtyard gate"
     ],
-    "answer": "Underneath, Salma writes the name of his mother, Āminah, and the city where he was born, Makkah.",
-    "explanation": "In “Two Names for One Messenger” we read, “Underneath, Salma writes the name of his mother, Āminah, and the city where he was born, Makkah.”",
+    "answer": "The final missing brick",
+    "explanation": "His mission completed the sequence of prophets.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_names",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:3535"
     ]
   },
   {
-    "question": "What word is missing from this line? Her ____ adds the two verse numbers so they can find them again.",
+    "question": "What name did Isa use for the messenger whose coming he announced?",
     "options": [
-      "grandfather",
-      "father",
-      "brother"
+      "Ahmad",
+      "Harun",
+      "Ishaq"
     ],
-    "answer": "brother",
-    "explanation": "Her brother adds the two verse numbers so they can find them again.",
+    "answer": "Ahmad",
+    "explanation": "Isa also affirmed the Torah that came before him.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "ilove2_names",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "61:6"
     ]
   }
 ]

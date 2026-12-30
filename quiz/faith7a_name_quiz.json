@@ -114,50 +114,54 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Name on the Welcome Card”? “Her cousin thinks a report about a baby named Ibrāhīm means they must use that name as well.”",
+    "question": "Why was the name Barrah changed to Zaynab in the report from Abu Hurayrah?",
     "options": [
-      "They look at Abū Mūsā’s account.",
-      "A baby has joined the extended family.",
-      "The family is welcoming a new person, and the prayer expresses gratitude for her arrival."
+      "It belonged to another family",
+      "It could sound like a claim to personal piety",
+      "It was the name of a town"
     ],
-    "answer": "They look at Abū Mūsā’s account.",
-    "explanation": "Her cousin thinks a report about a baby named Ibrāhīm means they must use that name as well. They look at Abū Mūsā’s account.",
+    "answer": "It could sound like a claim to personal piety",
+    "explanation": "The change illustrates sensitivity to the meaning conveyed by a name.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_name",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6192"
     ]
   },
   {
-    "question": "Who is making a welcome card with two spaces, one for a name and one for a prayer?",
+    "question": "Which name did the Prophet ﷺ suggest to Hazn when he visited?",
     "options": [
-      "Sara",
-      "Hadi",
-      "Rami"
+      "Yusuf",
+      "Sahl",
+      "Abdullah"
     ],
-    "answer": "Sara",
-    "explanation": "Sara is making a welcome card with two spaces, one for a name and one for a prayer.",
+    "answer": "Sahl",
+    "explanation": "Hazn preferred to retain the name his father had given him.",
     "learningGroup": "young",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_name",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6190"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Name on the Welcome Card”?",
+    "question": "Which fruit was used for tahnik when Abu Musa brought his baby?",
     "options": [
-      "The family is welcoming a new person, and the prayer expresses gratitude for her arrival.",
-      "Faris reads that Abū Bakr asked the Prophet ﷺ to teach him a supplication to say in prayer.",
-      "Grandpa explained that an aqiqah is a sacrifice offered in gratitude to Allah for a child."
+      "A grape",
+      "A date",
+      "A fig"
     ],
-    "answer": "The family is welcoming a new person, and the prayer expresses gratitude for her arrival.",
-    "explanation": "In “A Name on the Welcome Card” we read, “The family is welcoming a new person, and the prayer expresses gratitude for her arrival.”",
+    "answer": "A date",
+    "explanation": "Abu Musa remembered the use of a date alongside the naming and prayer for blessing.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -165,24 +169,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:5467"
     ]
   },
   {
-    "question": "Which word did the author use here? Sara writes the name carefully and adds a prayer for blessing in her own ____.",
+    "question": "What did Maryam’s mother ask Allah to protect her daughter and descendants from when she named her?",
     "options": [
-      "answers",
-      "words",
-      "descriptions"
+      "The hardship of a journey",
+      "The rejected Shaytan",
+      "The loss of a harvest"
     ],
-    "answer": "words",
-    "explanation": "Sara writes the name carefully and adds a prayer for blessing in her own words.",
+    "answer": "The rejected Shaytan",
+    "explanation": "She placed her child and her child’s descendants in Allah’s protection.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith7a_name",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "3:36"
     ]
   }
 ]

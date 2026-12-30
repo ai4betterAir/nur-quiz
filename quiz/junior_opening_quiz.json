@@ -125,43 +125,44 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The First Words”? “At the kitchen table, Lina practises explaining a prayer she will offer on her own.”",
+    "question": "Which statement about opening the prayer is supported by Sahih al-Bukhari 789?",
     "options": [
-      "The recitation of al-Fātiḥah follows in the standing part.",
-      "Her brother starts by reciting al-Fātiḥah.",
-      "In it she asks Allah to guide us on the straight path."
+      "The Prophet ﷺ began with takbir",
+      "The recitation at dawn is witnessed",
+      "The call to prayer interrupts business"
     ],
-    "answer": "Her brother starts by reciting al-Fātiḥah.",
-    "explanation": "At the kitchen table, Lina practises explaining a prayer she will offer on her own. Her brother starts by reciting al-Fātiḥah.",
+    "answer": "The Prophet ﷺ began with takbir",
+    "explanation": "The Prophet ﷺ began with takbir. He also pronounced takbir when bowing.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_opening",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:789"
     ]
   },
   {
-    "question": "Who pauses over verse six of al-Fātiḥah?",
+    "question": "What does Sahih al-Bukhari 757 teach about calmness in bowing?",
     "options": [
-      "Noor",
-      "Musa",
-      "Lina"
+      "The Prophet ﷺ used a mudd of water",
+      "Settle into the bow before rising",
+      "Straighten the lines for prayer"
     ],
-    "answer": "Lina",
-    "explanation": "Lina pauses over verse six of al-Fātiḥah.",
+    "answer": "Settle into the bow before rising",
+    "explanation": "Settle into the bow before rising. A hurried worshipper was taught to slow down.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_opening",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   },
   {
@@ -186,23 +187,24 @@
     ]
   },
   {
-    "question": "What word is missing from this line? She knows in her ____ which prayer she intends to offer.",
+    "question": "Which statement about between two prostrations is supported by Sahih al-Bukhari 757?",
     "options": [
-      "heart",
-      "guidance",
-      "someone"
+      "Sit calmly before prostrating again",
+      "Ask Allah to open the gates of mercy",
+      "Acknowledge that strength comes from Allah"
     ],
-    "answer": "heart",
-    "explanation": "She knows in her heart which prayer she intends to offer.",
+    "answer": "Sit calmly before prostrating again",
+    "explanation": "Sit calmly before prostrating again. The sitting position should not be rushed.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_opening",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   }
 ]

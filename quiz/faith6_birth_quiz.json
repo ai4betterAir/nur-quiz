@@ -161,43 +161,44 @@
     ]
   },
   {
-    "question": "Which line is quoted from “The Card Beside the Cradle”?",
+    "question": "What do we learn about remembrance at home from Sahih Muslim 2018a?",
     "options": [
-      "A game of tag stops when one child uses a name that makes another child wince.",
-      "The baby was the reason for their thanks, and Allah was the One they thanked.",
-      "To explore that question, read two verses from Sūrah Luqmān together."
+      "Clearing a harmful object is part of faith",
+      "Both hills are among Allah’s symbols",
+      "Mention Allah on entering and at mealtime"
     ],
-    "answer": "The baby was the reason for their thanks, and Allah was the One they thanked.",
-    "explanation": "In “The Card Beside the Cradle” we read, “The baby was the reason for their thanks, and Allah was the One they thanked.”",
+    "answer": "Mention Allah on entering and at mealtime",
+    "explanation": "Mention Allah on entering and at mealtime. A family makes remembrance part of coming home to dinner.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_birth",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
-      "ref-3",
       "book"
+    ],
+    "references": [
+      "muslim:2018a"
     ]
   },
   {
-    "question": "Which word completes this line as written? Together they read about mentioning Allah’s name at the time of ____ and asking Him to accept an offering.",
+    "question": "What act of gratitude for a newborn boy is linked with removing harm in the report about aqiqah?",
     "options": [
-      "instruction",
-      "slaughter",
-      "cat"
+      "Beginning a journey",
+      "Offering a sacrifice",
+      "Establishing a market"
     ],
-    "answer": "slaughter",
-    "explanation": "Together they read about mentioning Allah’s name at the time of slaughter and asking Him to accept an offering.",
+    "answer": "Offering a sacrifice",
+    "explanation": "The teaching connects the child’s arrival with an act of worship.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_birth",
     "sourceIds": [
-      "ref-1",
-      "ref-2",
       "ref-3",
       "book"
+    ],
+    "references": [
+      "bukhari:5472"
     ]
   }
 ]

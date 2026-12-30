@@ -131,14 +131,14 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Question About Giving”?",
+    "question": "Why did the Prophet ﷺ encourage Saʿd to consider his heirs when planning a bequest?",
     "options": [
-      "The book describes ʿIkrimah leaving Makkah and later returning.",
-      "Sa’d ibn Abi Waqqas fell seriously ill in Makkah.",
-      "A local person asked them a different question."
+      "Heirs should spend every inheritance immediately",
+      "A bequest must use the entire estate",
+      "Leaving them with enough was better than leaving them dependent on others"
     ],
-    "answer": "Sa’d ibn Abi Waqqas fell seriously ill in Makkah.",
-    "explanation": "In “A Question About Giving” we read, “Sa’d ibn Abi Waqqas fell seriously ill in Makkah.”",
+    "answer": "Leaving them with enough was better than leaving them dependent on others",
+    "explanation": "His generosity needed to take account of those who would survive him.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -146,24 +146,29 @@
     "sourceIds": [
       "ref-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2742"
     ]
   },
   {
-    "question": "What word is missing from this line? In the conversation, the Prophet turned down the ____ of giving away half as a bequest.",
+    "question": "What do we learn about inheritance in Islam from Surah An-Nisaa?",
     "options": [
-      "suggestion",
-      "ihram",
-      "brother"
+      "Do not demand full measure while giving less",
+      "Women and men both have recognised shares",
+      "Urge one another towards truth and patience"
     ],
-    "answer": "suggestion",
-    "explanation": "In the conversation, the Prophet turned down the suggestion of giving away half as a bequest.",
+    "answer": "Women and men both have recognised shares",
+    "explanation": "Women and men both have recognised shares. The right applies whether the estate is small or large.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith6_third",
     "sourceIds": [
-      "ref-1",
       "book"
+    ],
+    "references": [
+      "4:7"
     ]
   },
   {

@@ -158,14 +158,14 @@
     ]
   },
   {
-    "question": "What word is missing from this line? Amal ____ Yarḥamukallāh in the next bubble.",
+    "question": "What should follow a sneeze before a companion asks Allah to show the sneezer mercy?",
     "options": [
-      "writes",
-      "adds",
-      "reads"
+      "The sneezer asks for a drink",
+      "The person who sneezed praises Allah",
+      "A companion changes seats"
     ],
-    "answer": "writes",
-    "explanation": "Amal writes Yarḥamukallāh in the next bubble.",
+    "answer": "The person who sneezed praises Allah",
+    "explanation": "The report gives an order for this exchange of prayers.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -173,24 +173,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6224"
     ]
   },
   {
-    "question": "Which word completes this line as written? Amal’s reply ____ Allah to show Zaki mercy.",
+    "question": "What do we learn about answering a greeting from Qur’an 4:86?",
     "options": [
-      "rubs",
-      "disappears",
-      "asks"
+      "Gratitude can make prosperity beneficial",
+      "Return it equally or with something better",
+      "A neighbour should be safe from your harm"
     ],
-    "answer": "asks",
-    "explanation": "Amal’s reply asks Allah to show Zaki mercy.",
+    "answer": "Return it equally or with something better",
+    "explanation": "Return it equally or with something better. A child adds a prayer for mercy when returning salam.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_sneeze",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "4:86"
     ]
   }
 ]

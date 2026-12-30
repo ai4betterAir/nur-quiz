@@ -137,22 +137,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Crooked Button”? “Dad remembers mending it after a tug on the washing line.”",
+    "question": "Which statement about a parent who needs repeated help is supported by Qur’an 17:23?",
     "options": [
-      "Lina knows a prayer that includes them both.",
-      "One yellow button sits sideways.",
-      "This time he sends the photo himself."
+      "Avoid even a small sound of irritation",
+      "Strength includes self-control when angry",
+      "Patience can make adversity beneficial"
     ],
-    "answer": "Lina knows a prayer that includes them both.",
-    "explanation": "Dad remembers mending it after a tug on the washing line. Lina knows a prayer that includes them both.",
+    "answer": "Avoid even a small sound of irritation",
+    "explanation": "Avoid even a small sound of irritation. A son answers a repeated question without a sigh.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "duas_button",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "17:23"
     ]
   },
   {

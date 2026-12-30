@@ -135,14 +135,14 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Two Things the Camel Needed”?",
+    "question": "Why was the owner of a distressed camel called to account?",
     "options": [
-      "The Prophet ﷺ spoke to the owner about leaving the camel hungry and burdening it with tiring work.",
-      "The first passage pictures a traveller stepping down and feeding the animal before eating.",
-      "The angels asked about creatures who might cause corruption and shed blood while they glorified Him."
+      "He kept it hungry and exhausted it",
+      "He had left it to rest after work",
+      "He had given it away as a gift"
     ],
-    "answer": "The Prophet ﷺ spoke to the owner about leaving the camel hungry and burdening it with tiring work.",
-    "explanation": "In “Two Things the Camel Needed” we read, “The Prophet ﷺ spoke to the owner about leaving the camel hungry and burdening it with tiring work.”",
+    "answer": "He kept it hungry and exhausted it",
+    "explanation": "Responsibility for a working animal includes food and humane treatment.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -150,6 +150,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "abudawud:2549"
     ]
   },
   {
@@ -174,21 +177,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? In the ____ of ʿAbdullāh ibn Jaʿfar, the Prophet ﷺ went to the camel and gently stroked the side of its head.",
+    "question": "What responsibility did a woman neglect when she confined a cat?",
     "options": [
-      "story",
-      "account",
-      "statement"
+      "She provided shelter during a storm",
+      "She left the cat free to hunt",
+      "She neither fed it nor allowed it to find food"
     ],
-    "answer": "account",
-    "explanation": "In the account of ʿAbdullāh ibn Jaʿfar, the Prophet ﷺ went to the camel and gently stroked the side of its head.",
+    "answer": "She neither fed it nor allowed it to find food",
+    "explanation": "Her treatment of a dependent animal brought severe consequences.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "akhlaq_camel",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:2365"
     ]
   }
 ]

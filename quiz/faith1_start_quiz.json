@@ -118,79 +118,84 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Two Bookmarks at the Start”? “At the start of al-Fātiḥah she reads the words that begin in Allah’s name and speak of His mercy.”",
+    "question": "Which point about listening to another reciter is made in Sahih al-Bukhari 5050?",
     "options": [
-      "The other has the word Bismillāh.",
-      "Huda keeps both bookmarks.",
-      "Beginning in His name is called tasmiyah."
+      "The alternation of night and day is a sign for people of understanding",
+      "The One who first created them can revive them",
+      "The Prophet ﷺ asked Ibn Masud to recite for him"
     ],
-    "answer": "Beginning in His name is called tasmiyah.",
-    "explanation": "At the start of al-Fātiḥah she reads the words that begin in Allah’s name and speak of His mercy. Beginning in His name is called tasmiyah.",
+    "answer": "The Prophet ﷺ asked Ibn Masud to recite for him",
+    "explanation": "The Prophet ﷺ asked Ibn Masud to recite for him. He was moved to tears while listening.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_start",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:5050"
     ]
   },
   {
-    "question": "Who keeps both bookmarks?",
+    "question": "What does Sahih al-Bukhari 4987 teach about the copies under Uthman?",
     "options": [
-      "Huda",
-      "Nura",
-      "Hana"
+      "A group listened to the Qur’an and believed",
+      "A committee prepared copies from sheets kept by Hafsah",
+      "Nobody knows with certainty what they will earn tomorrow"
     ],
-    "answer": "Huda",
-    "explanation": "Huda keeps both bookmarks.",
+    "answer": "A committee prepared copies from sheets kept by Hafsah",
+    "explanation": "A committee prepared copies from sheets kept by Hafsah. Copies were sent to different regions.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_start",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:4987"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Two Bookmarks at the Start”?",
+    "question": "What protection should a Muslim seek when preparing to recite the Qur’an?",
     "options": [
-      "Nadia listens as her teacher explains the opening.",
-      "Before eating, Hana remembers Allah’s name with Bismillāh.",
-      "Huda has two narrow bookmarks for her Qur’an lesson."
+      "Refuge with Allah from the rejected Shaytan",
+      "Protection from a difficult journey",
+      "Refuge from the weather"
     ],
-    "answer": "Huda has two narrow bookmarks for her Qur’an lesson.",
-    "explanation": "In “Two Bookmarks at the Start” we read, “Huda has two narrow bookmarks for her Qur’an lesson.”",
+    "answer": "Refuge with Allah from the rejected Shaytan",
+    "explanation": "Turning to Allah prepares a reciter to begin.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_start",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "16:98"
     ]
   },
   {
-    "question": "Which word did the author use here? She finds the ____ in Qur’an 16:98.",
+    "question": "Which point about the pace of recitation is made in Qur’an 73:4?",
     "options": [
-      "invitation",
-      "instruction",
-      "comparison"
+      "Do not compromise worship of Allah",
+      "Recite the Qur’an in a measured way",
+      "Connect future plans to Allah’s will"
     ],
-    "answer": "instruction",
-    "explanation": "She finds the instruction in Qur’an 16:98.",
+    "answer": "Recite the Qur’an in a measured way",
+    "explanation": "Recite the Qur’an in a measured way. A pupil takes care rather than rushing to finish.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_start",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "73:4"
     ]
   }
 ]

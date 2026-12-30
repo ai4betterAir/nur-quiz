@@ -159,41 +159,44 @@
     ]
   },
   {
-    "question": "Which word did the author use here? She reads a report from Anas about the Prophet’s ____ towards little Ibrāhīm.",
+    "question": "How did the Prophet ﷺ show that grief and acceptance of Allah’s decree can coexist?",
     "options": [
-      "tenderness",
-      "greatness",
-      "group"
+      "He shed tears while speaking only words pleasing to Allah",
+      "He treated grief as a sign of anger",
+      "He forbade anyone to express sorrow"
     ],
-    "answer": "tenderness",
-    "explanation": "She reads a report from Anas about the Prophet’s tenderness towards little Ibrāhīm.",
+    "answer": "He shed tears while speaking only words pleasing to Allah",
+    "explanation": "He expressed sorrow at the death of his son Ibrahim.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_album",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:1303"
     ]
   },
   {
-    "question": "What word is missing from this line? Nadia has seven spaces for the ____ of Prophet Muḥammad ﷺ.",
+    "question": "Which statement about fairness between children is supported by Sahih Muslim 1623a?",
     "options": [
-      "friends",
-      "children",
-      "companions"
+      "Allah considers hearts and actions",
+      "Do not despair of Allah’s mercy",
+      "Avoid unjust favouritism in gifts"
     ],
-    "answer": "children",
-    "explanation": "Nadia has seven spaces for the children of Prophet Muḥammad ﷺ.",
+    "answer": "Avoid unjust favouritism in gifts",
+    "explanation": "Avoid unjust favouritism in gifts. A father is asked about gifts to his other children.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_album",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:1623a"
     ]
   }
 ]

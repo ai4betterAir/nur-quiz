@@ -135,41 +135,43 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Was ʿĀʾishah Invited Too?”? “Each time, the Prophet ﷺ asked the same question.”",
+    "question": "Whose inclusion did the Prophet ﷺ request when a neighbour invited him for soup?",
     "options": [
-      "A host repeated an invitation.",
-      "The answer changed, and so did his response.",
-      "He distinguishes what the report says from explanations offered by later readers."
+      "Aishah’s",
+      "Umm Salamah’s",
+      "Hafsah’s"
     ],
-    "answer": "The answer changed, and so did his response.",
-    "explanation": "Each time, the Prophet ﷺ asked the same question. The answer changed, and so did his response.",
+    "answer": "Aishah’s",
+    "explanation": "He wanted her to share the invitation.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_invitation",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "muslim:2037"
     ]
   },
   {
-    "question": "Which sentence appears word for word in “Was ʿĀʾishah Invited Too?”?",
+    "question": "Which statement about praying for hosts is supported by Sahih Muslim 2042a?",
     "options": [
-      "The account describes one handful and leaves the precise wording open.",
-      "In the report Usmani cites, a companion invited the Prophet ﷺ to a meal.",
-      "The Prophet asked whether he knew any poetry by Umayyah ibn Abī al-Ṣalt."
+      "Actions are assessed by intentions",
+      "Ask Allah to bless their provision",
+      "Speak justly even about a relative"
     ],
-    "answer": "In the report Usmani cites, a companion invited the Prophet ﷺ to a meal.",
-    "explanation": "In “Was ʿĀʾishah Invited Too?” we read, “In the report Usmani cites, a companion invited the Prophet ﷺ to a meal.”",
+    "answer": "Ask Allah to bless their provision",
+    "explanation": "Ask Allah to bless their provision. The Prophet ﷺ also asked for their forgiveness and mercy.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "discourses_invitation",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
       "book"
+    ],
+    "references": [
+      "muslim:2042a"
     ]
   },
   {

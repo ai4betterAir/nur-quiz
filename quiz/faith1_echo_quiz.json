@@ -117,39 +117,43 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Backwards Sneeze Puzzle”? “Under the picture they write the book’s second tip in reverse.”",
+    "question": "What do we learn about spreading peace among believers from Sahih Muslim 54a?",
     "options": [
-      "The boys add three speech bubbles.",
-      "It tells the reader to muffle the sound, which means to make it quieter.",
-      "A sentence is written backwards."
+      "Exchanging salam helps build love",
+      "An orphan must never be mistreated",
+      "Protect others from being wronged"
     ],
-    "answer": "It tells the reader to muffle the sound, which means to make it quieter.",
-    "explanation": "Under the picture they write the book’s second tip in reverse. It tells the reader to muffle the sound, which means to make it quieter.",
+    "answer": "Exchanging salam helps build love",
+    "explanation": "Exchanging salam helps build love. A newcomer is welcomed with a greeting of peace.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_echo",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:54a"
     ]
   },
   {
-    "question": "Who asks Allah to guide the one who replied and set things right for him?",
+    "question": "Which statement about Adam’s first greeting is supported by Sahih al-Bukhari 6227?",
     "options": [
-      "Samir",
-      "Hadi",
-      "Imran"
+      "The Prophet ﷺ shared recreation with Aishah",
+      "The angels added a prayer for Allah’s mercy",
+      "The Qur’an names parents among the recipients"
     ],
-    "answer": "Imran",
-    "explanation": "Imran asks Allah to guide the one who replied and set things right for him.",
+    "answer": "The angels added a prayer for Allah’s mercy",
+    "explanation": "The angels added a prayer for Allah’s mercy. Adam listened to learn how his descendants should greet.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_echo",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6227"
     ]
   },
   {
@@ -174,21 +178,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Musa’s figure ____ with Yarḥamukallāh, asking Allah to have mercy on him.",
+    "question": "What restraint did the Prophet ﷺ teach in the same report that describes the etiquette of sneezing?",
     "options": [
-      "ideas",
-      "questions",
-      "answers"
+      "Raise the voice while yawning",
+      "Answer a yawn with a greeting",
+      "Try to suppress a yawn"
     ],
-    "answer": "answers",
-    "explanation": "Musa’s figure answers with Yarḥamukallāh, asking Allah to have mercy on him.",
+    "answer": "Try to suppress a yawn",
+    "explanation": "The report distinguishes praise after sneezing from restraint when yawning.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_echo",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:6223"
     ]
   }
 ]

@@ -115,79 +115,83 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “Who Is the Prayer For?”? “In a report by ʿAbdullāh ibn Busr, his father asked the Prophet ﷺ to pray for the family who had served him.”",
+    "question": "What do we learn about Ibrahim’s hospitality from Surah Adh-Dhaariyat?",
     "options": [
-      "The Prophet asked Allah to bless their provision, forgive them and show them mercy.",
-      "Safa draws a water jug and a milk bottle.",
-      "Safa puts a name card beside the hosts."
+      "He described his reliability and knowledge",
+      "He did not wish to practise what he forbade",
+      "He quietly prepared a generous meal"
     ],
-    "answer": "The Prophet asked Allah to bless their provision, forgive them and show them mercy.",
-    "explanation": "In a report by ʿAbdullāh ibn Busr, his father asked the Prophet ﷺ to pray for the family who had served him. The Prophet asked Allah to bless their provision, forgive them and show them mercy.",
+    "answer": "He quietly prepared a generous meal",
+    "explanation": "He quietly prepared a generous meal. He brought a roasted calf near his guests.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_jug",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "51:24-27"
     ]
   },
   {
-    "question": "Which line is quoted from “Who Is the Prayer For?”?",
+    "question": "Which point about the usual period of hospitality is made in Sahih al-Bukhari 6135?",
     "options": [
-      "Safa draws a water jug and a milk bottle.",
-      "Yusuf worries that the meal looks too simple.",
-      "Rehan draws two hands beside the story."
+      "The report mentions three days",
+      "The Prophet ﷺ served his family",
+      "Think well of fellow believers"
     ],
-    "answer": "Safa draws a water jug and a milk bottle.",
-    "explanation": "In “Who Is the Prayer For?” we read, “Safa draws a water jug and a milk bottle.”",
+    "answer": "The report mentions three days",
+    "explanation": "The report mentions three days. Anything offered beyond that is charity.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_jug",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:6135"
     ]
   },
   {
-    "question": "Which word completes this line as written? She marks the family’s card with a little house so that all three ____ stay distinct.",
+    "question": "What blessing did the Prophet ﷺ ask for the household that had given him food?",
     "options": [
-      "reminders",
-      "names",
-      "remembers"
+      "Increased fame and a larger house",
+      "Exclusive rights to sell food",
+      "Blessing in their provision, forgiveness and mercy"
     ],
-    "answer": "reminders",
-    "explanation": "She marks the family’s card with a little house so that all three reminders stay distinct.",
+    "answer": "Blessing in their provision, forgiveness and mercy",
+    "explanation": "Abdullah ibn Busr narrates this prayer for his hosts.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_jug",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2042a"
     ]
   },
   {
-    "question": "What word is missing from this line? When a neighbour serves lunch, Safa hears her ____ make a prayer for “them”.",
+    "question": "What do we learn about a companion at an invitation from Sahih Muslim 2037?",
     "options": [
-      "nephew",
-      "father",
-      "cousin"
+      "The Prophet ﷺ was reminded that Allah guided him",
+      "The Prophet ﷺ asked if Aishah was included",
+      "The Prophet ﷺ prayed for a blessing for a baby"
     ],
-    "answer": "father",
-    "explanation": "When a neighbour serves lunch, Safa hears her father make a prayer for “them”.",
+    "answer": "The Prophet ﷺ asked if Aishah was included",
+    "explanation": "The Prophet ﷺ asked if Aishah was included. He accepted when the host invited her too.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_jug",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "muslim:2037"
     ]
   }
 ]

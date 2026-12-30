@@ -175,21 +175,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? They read a report describing how the Prophet ﷺ did not answer a greeting aloud while praying and ____ afterwards.",
+    "question": "In this report they came before the final salam. Which teaching about forgetting the first sitting helps explain this?",
     "options": [
-      "described",
-      "mentioned",
-      "explained"
+      "The elbows are included in the washing",
+      "The Prophet ﷺ performed two prostrations of forgetfulness",
+      "The Prophet ﷺ used a small measure of water for wudu"
     ],
-    "answer": "explained",
-    "explanation": "They read a report describing how the Prophet ﷺ did not answer a greeting aloud while praying and explained afterwards.",
+    "answer": "The Prophet ﷺ performed two prostrations of forgetfulness",
+    "explanation": "The Prophet ﷺ performed two prostrations of forgetfulness. In this report they came before the final salam.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith5_greeting",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:1224"
     ]
   }
 ]

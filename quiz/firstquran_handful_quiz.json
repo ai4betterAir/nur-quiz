@@ -125,83 +125,87 @@
     ]
   },
   {
-    "question": "Which answer matches the clue “Allowed at the river” in “A Handful at the River”?",
+    "question": "Who announced that a river would test the army?",
     "options": [
-      "Dāwūd",
-      "One handful",
-      "Ṭālūt"
+      "Jalut",
+      "Talut",
+      "Pharaoh"
     ],
-    "answer": "One handful",
-    "explanation": "Talut allowed a single scoop in the hand. Drinking freely from the river went beyond that allowance, as described in Qur’an 2:249.",
+    "answer": "Talut",
+    "explanation": "The leader told the soldiers in advance how much they could drink.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_handful",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "2:249"
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Handful at the River”? “They prayed for patience, firm feet and help.”",
+    "question": "Who defeated Jalut in the Qur’anic account?",
     "options": [
-      "By Allah’s permission they won.",
-      "Others remembered that, with Allah’s permission, a smaller group could overcome a larger one.",
-      "Ṭālūt told his soldiers that a river would be a test."
+      "Sulayman",
+      "Dawud",
+      "Yusuf"
     ],
-    "answer": "By Allah’s permission they won.",
-    "explanation": "They prayed for patience, firm feet and help. By Allah’s permission they won.",
+    "answer": "Dawud",
+    "explanation": "Allah later gave him authority and wisdom.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "firstquran_handful",
+    "sourceIds": [
+      "text-3",
+      "book"
+    ],
+    "references": [
+      "2:251"
+    ]
+  },
+  {
+    "question": "What did the believers ask Allah to make firm as they faced Jalut?",
+    "options": [
+      "Their feet",
+      "Their tents",
+      "Their armour"
+    ],
+    "answer": "Their feet",
+    "explanation": "Their prayer joined patience, steadfastness and help.",
+    "learningGroup": "junior",
+    "difficulty": "medium",
+    "classification": "source-linked-draft-v1",
+    "storyId": "firstquran_handful",
+    "sourceIds": [
+      "text-2",
+      "book"
+    ],
+    "references": [
+      "2:250"
+    ]
+  },
+  {
+    "question": "What gave the faithful courage despite their small numbers?",
+    "options": [
+      "Their unlimited supplies",
+      "Certainty that they would meet Allah",
+      "Their advantage in numbers"
+    ],
+    "answer": "Certainty that they would meet Allah",
+    "explanation": "They recalled how a small group can overcome a larger one by Allah’s permission.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_handful",
     "sourceIds": [
       "text-1",
-      "text-2",
-      "text-3",
       "book"
-    ]
-  },
-  {
-    "question": "Which sentence is taken directly from “A Handful at the River”?",
-    "options": [
-      "Ṭālūt told his soldiers that a river would be a test.",
-      "Again the account draws attention to Allah’s permission.",
-      "The Prophet ﷺ took his hand and told him that he loved him."
     ],
-    "answer": "Ṭālūt told his soldiers that a river would be a test.",
-    "explanation": "In “A Handful at the River” we read, “Ṭālūt told his soldiers that a river would be a test.”",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "firstquran_handful",
-    "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "book"
-    ]
-  },
-  {
-    "question": "What word is missing from this line? Only a single scoop in the hand was allowed for ____ who drank.",
-    "options": [
-      "everyone",
-      "anyone",
-      "someone"
-    ],
-    "answer": "anyone",
-    "explanation": "Only a single scoop in the hand was allowed for anyone who drank.",
-    "learningGroup": "junior",
-    "difficulty": "medium",
-    "classification": "source-linked-draft-v1",
-    "storyId": "firstquran_handful",
-    "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "book"
+    "references": [
+      "2:249"
     ]
   }
 ]

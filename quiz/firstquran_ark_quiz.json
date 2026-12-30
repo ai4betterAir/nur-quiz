@@ -156,69 +156,64 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “Before the Water Rose”? “Later the earth took in the water, the sky held back its rain and the Ark settled on al-Jūdī.”",
+    "question": "Who was to board the Ark besides the pairs of creatures and the family members permitted aboard?",
     "options": [
-      "He mentioned Allah’s name for the sailing and the coming to rest.",
-      "Before there were waves to ride, there was a boat to build.",
-      "People passing by made fun of him as he worked."
+      "Only the elders of the town",
+      "Only skilled sailors",
+      "Those who believed"
     ],
-    "answer": "He mentioned Allah’s name for the sailing and the coming to rest.",
-    "explanation": "He mentioned Allah’s name for the sailing and the coming to rest. Later the earth took in the water, the sky held back its rain and the Ark settled on al-Jūdī.",
+    "answer": "Those who believed",
+    "explanation": "Only a small number had responded with faith.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ark",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
-      "text-4",
-      "text-5",
       "book"
+    ],
+    "references": [
+      "11:40"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “Before the Water Rose”?",
+    "question": "What lesson did Nuh receive when he asked his Lord about his son after the flood?",
     "options": [
-      "Picture twelve groups coming towards the water.",
-      "People passing by made fun of him as he worked.",
-      "At dinner Yusuf mentioned Allah’s name again."
+      "Every relative had boarded the Ark",
+      "Family ties alone did not secure rescue",
+      "The flood was still approaching"
     ],
-    "answer": "People passing by made fun of him as he worked.",
-    "explanation": "In “Before the Water Rose” we read, “People passing by made fun of him as he worked.”",
+    "answer": "Family ties alone did not secure rescue",
+    "explanation": "Allah corrected Nuh’s understanding about his son and warned against asking without knowledge.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ark",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
       "book"
+    ],
+    "references": [
+      "11:45-46"
     ]
   },
   {
-    "question": "Which word completes this line as written? Nūḥ told the ____ to board.",
+    "question": "What did Nuh’s son wrongly believe could protect him from the flood?",
     "options": [
-      "passengers",
-      "pupils",
-      "scholars"
+      "A merchant ship",
+      "A fortified wall",
+      "A mountain"
     ],
-    "answer": "passengers",
-    "explanation": "Nūḥ told the passengers to board.",
+    "answer": "A mountain",
+    "explanation": "Nuh explained that safety depended on Allah’s mercy, and a wave separated them.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "firstquran_ark",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
-      "text-4",
-      "text-5",
       "book"
+    ],
+    "references": [
+      "11:42-43"
     ]
   }
 ]

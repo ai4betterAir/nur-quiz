@@ -115,14 +115,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Question in ʿUmar’s Gathering”? “She then finds a report by Ibn ʿAbbās about a meeting with ʿUmar and older Companions who had been at Badr.”",
+    "question": "What did Ibn Abbas understand the arrival of victory in An-Nasr to signal for Allah’s Messenger?",
     "options": [
-      "He saw a sign that the Prophet’s life was drawing to a close.",
-      "Sana reads the textbook’s passage about victory and the closing words of Sūrah al-Naṣr.",
-      "Others stayed quiet."
+      "A new journey to Abyssinia",
+      "A change in the direction of prayer",
+      "His earthly life was nearing its end"
     ],
-    "answer": "Sana reads the textbook’s passage about victory and the closing words of Sūrah al-Naṣr.",
-    "explanation": "Sana reads the textbook’s passage about victory and the closing words of Sūrah al-Naṣr. She then finds a report by Ibn ʿAbbās about a meeting with ʿUmar and older Companions who had been at Badr.",
+    "answer": "His earthly life was nearing its end",
+    "explanation": "Umar agreed with the young companion’s interpretation.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -130,6 +130,9 @@
     "sourceIds": [
       "text-4",
       "book"
+    ],
+    "references": [
+      "bukhari:4970"
     ]
   },
   {
@@ -153,21 +156,23 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Sana writes “words of the surah” above one ____ and “what Ibn ʿAbbās understood” above the other.",
+    "question": "What do we learn about the terms of Hudaybiyyah from Sahih al-Bukhari 2731?",
     "options": [
-      "note",
-      "wind",
-      "gift"
+      "The Prophet ﷺ asked whether he had conveyed the message",
+      "The Muslims agreed to return that year without entering Makkah",
+      "The Prophet ﷺ reminded his companion that Allah was with them"
     ],
-    "answer": "note",
-    "explanation": "Sana writes “words of the surah” above one note and “what Ibn ʿAbbās understood” above the other.",
+    "answer": "The Muslims agreed to return that year without entering Makkah",
+    "explanation": "The Muslims agreed to return that year without entering Makkah. The agreement opened the way for a later visit.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_chapter",
     "sourceIds": [
-      "text-4",
       "book"
+    ],
+    "references": [
+      "bukhari:2731"
     ]
   },
   {

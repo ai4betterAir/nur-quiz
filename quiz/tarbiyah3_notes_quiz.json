@@ -140,22 +140,24 @@
     ]
   },
   {
-    "question": "Which sentence appears word for word in “A Note Worth Checking”?",
+    "question": "Which statement about the challenge concerning revelation is supported by Qur’an 2:23?",
     "options": [
-      "The next surah reminds Quraysh of journeys they made in winter and summer.",
-      "Even with one another’s help, the verse says, they could not produce its like.",
-      "The verse challenges doubters to produce a surah like what has been revealed."
+      "Remember your Lord when you recall the omission",
+      "Those in doubt were challenged to produce a comparable surah",
+      "Allah provides even for creatures that do not carry their food"
     ],
-    "answer": "The verse challenges doubters to produce a surah like what has been revealed.",
-    "explanation": "In “A Note Worth Checking” we read, “The verse challenges doubters to produce a surah like what has been revealed.”",
+    "answer": "Those in doubt were challenged to produce a comparable surah",
+    "explanation": "Those in doubt were challenged to produce a comparable surah. The challenge concerns the origin of the Qur’an.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_notes",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "2:23"
     ]
   },
   {
@@ -179,22 +181,24 @@
     ]
   },
   {
-    "question": "Which word did the author use here? Next he checks the ____ in Qur’an 2:23.",
+    "question": "What was the Prophet ﷺ told to avoid as revelation was being conveyed?",
     "options": [
-      "label",
-      "birth",
-      "challenge"
+      "Listening closely to what was revealed",
+      "Praying for greater understanding",
+      "Hurrying before the revelation was completed"
     ],
-    "answer": "challenge",
-    "explanation": "Next he checks the challenge in Qur’an 2:23.",
+    "answer": "Hurrying before the revelation was completed",
+    "explanation": "This instruction precedes the prayer for increased knowledge.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "tarbiyah3_notes",
     "sourceIds": [
       "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "20:114"
     ]
   }
 ]

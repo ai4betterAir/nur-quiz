@@ -116,14 +116,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “A Prayer in the First Person”? “He also tells his sister what happened and helps put her pages back in order.”",
+    "question": "What did Abu Bakr learn to admit about himself in the prayer for forgiveness?",
     "options": [
-      "Faris thinks of the time he blamed the wind for scattering his sister’s papers after he left a window open.",
-      "When Faris uses these words, he is asking for himself.",
-      "The prayer begins with an admission that the speaker has wronged himself."
+      "He could forgive himself",
+      "He had wronged himself greatly",
+      "He had no need for forgiveness"
     ],
-    "answer": "When Faris uses these words, he is asking for himself.",
-    "explanation": "When Faris uses these words, he is asking for himself. He also tells his sister what happened and helps put her pages back in order.",
+    "answer": "He had wronged himself greatly",
+    "explanation": "The supplication acknowledges that Allah alone forgives sins.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -131,24 +131,29 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:834"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Prayer in the First Person”?",
+    "question": "What does Qur’an 2:186 teach about Allah’s nearness?",
     "options": [
-      "Ibn Kathīr gives Aṣḥamah as this ruler’s name and records variations in how the name was passed down.",
-      "Faris thinks of the time he blamed the wind for scattering his sister’s papers after he left a window open.",
-      "The prayer reported by Jābir also asks Allah to raise the Prophet ﷺ to the praiseworthy station promised to him."
+      "Five daily prayers were prescribed",
+      "Allah answers the person who calls upon Him",
+      "Words easy to pronounce can carry great weight"
     ],
-    "answer": "Faris thinks of the time he blamed the wind for scattering his sister’s papers after he left a window open.",
-    "explanation": "In “A Prayer in the First Person” we read, “Faris thinks of the time he blamed the wind for scattering his sister’s papers after he left a window open.”",
+    "answer": "Allah answers the person who calls upon Him",
+    "explanation": "Allah answers the person who calls upon Him. Someone alone in a room can turn directly to Allah.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_pardon",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "2:186"
     ]
   },
   {

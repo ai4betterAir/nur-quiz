@@ -118,21 +118,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately before this one in “The Next Pair of Socks”? “He is about to put on his socks when a drop lands on his toe.”",
+    "question": "Which statement about hand hygiene after waking is supported by Sahih Muslim 278a?",
     "options": [
-      "He checks the floor once more before leaving.",
-      "The prayer in his lesson asks Allah to make him one of those who turn back to Him and keep themselves pure.",
-      "At the mosque, Talha finishes wuḍūʾ."
+      "Wash the hands before dipping them into a vessel",
+      "Tayammum uses clean earth in the stated circumstances",
+      "Faith and worship belong with maintaining Allah’s houses"
     ],
-    "answer": "At the mosque, Talha finishes wuḍūʾ.",
-    "explanation": "At the mosque, Talha finishes wuḍūʾ. He is about to put on his socks when a drop lands on his toe.",
+    "answer": "Wash the hands before dipping them into a vessel",
+    "explanation": "Wash the hands before dipping them into a vessel. A person cleans their hands before using a shared water container.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith1_puddle",
     "sourceIds": [
-      "text-1",
       "book"
+    ],
+    "references": [
+      "muslim:278a"
     ]
   },
   {

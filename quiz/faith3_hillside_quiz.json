@@ -115,21 +115,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Warning From Ṣafā”? “Zain’s class reads Qur’an 26:214 about warning close relatives.”",
+    "question": "Which point about the man from the far side of town is made in Surah Yaseen?",
     "options": [
-      "Then the teacher opens Ibn ʿAbbās’s account of the gathering at Ṣafā.",
-      "The Prophet then warned them about a severe punishment.",
-      "Recognising a speaker’s honesty and accepting a difficult warning can be two different things."
+      "He was trusted to gather written revelation",
+      "He chose honesty about his absence",
+      "He urged his people to follow the messengers"
     ],
-    "answer": "Then the teacher opens Ibn ʿAbbās’s account of the gathering at Ṣafā.",
-    "explanation": "Zain’s class reads Qur’an 26:214 about warning close relatives. Then the teacher opens Ibn ʿAbbās’s account of the gathering at Ṣafā.",
+    "answer": "He urged his people to follow the messengers",
+    "explanation": "He urged his people to follow the messengers. He pointed out that they asked for no payment.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_hillside",
     "sourceIds": [
-      "text-2",
       "book"
+    ],
+    "references": [
+      "36:20-21"
     ]
   },
   {
@@ -154,39 +156,44 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Warning From Ṣafā”?",
+    "question": "Which point about giving religious advice is made in Surah An-Nahl?",
     "options": [
-      "Some listeners retained what they heard and others forgot.",
-      "The Prophet then warned them about a severe punishment.",
-      "The Prophet ﷺ asked al-ʿAbbās if he knew the visitors."
+      "The searchers had come extremely close",
+      "Muhammad ﷺ is the seal of the prophets",
+      "Call people with wisdom and good counsel"
     ],
-    "answer": "The Prophet then warned them about a severe punishment.",
-    "explanation": "In “A Warning From Ṣafā” we read, “The Prophet then warned them about a severe punishment.”",
+    "answer": "Call people with wisdom and good counsel",
+    "explanation": "Call people with wisdom and good counsel. A teacher adapts the explanation to the listener.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_hillside",
     "sourceIds": [
-      "text-2",
       "book"
+    ],
+    "references": [
+      "16:125"
     ]
   },
   {
-    "question": "What word is missing from this line? The Prophet asked if they would believe him if he warned them about riders in the ____ about to attack.",
+    "question": "Whom was the Prophet ﷺ specifically told to warn among those closest to him?",
     "options": [
-      "valley",
-      "earth",
-      "river"
+      "The travellers arriving from Syria",
+      "His nearest relatives",
+      "The most distant traders"
     ],
-    "answer": "valley",
-    "explanation": "The Prophet asked if they would believe him if he warned them about riders in the valley about to attack.",
+    "answer": "His nearest relatives",
+    "explanation": "The command brought the call to faith into his own family.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith3_hillside",
     "sourceIds": [
-      "text-2",
+      "text-1",
       "book"
+    ],
+    "references": [
+      "26:214"
     ]
   }
 ]

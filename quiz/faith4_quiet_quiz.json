@@ -115,14 +115,14 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Home Without Clamour”? “In a report from Abū Hurayrah, Jibrīl asked the Prophet ﷺ to give Khadījah good news of a home in Paradise.”",
+    "question": "What two hardships would be absent from the home promised to Khadijah in Paradise?",
     "options": [
-      "The description mentions two things absent from it, disturbing noise and weariness.",
-      "Rania explains that she invented both pictures as reminders.",
-      "The bell reminds her of noise and the pack of tiredness."
+      "Food and drink",
+      "Daylight and fresh air",
+      "Noise and weariness"
     ],
-    "answer": "The description mentions two things absent from it, disturbing noise and weariness.",
-    "explanation": "In a report from Abū Hurayrah, Jibrīl asked the Prophet ﷺ to give Khadījah good news of a home in Paradise. The description mentions two things absent from it, disturbing noise and weariness.",
+    "answer": "Noise and weariness",
+    "explanation": "Jibril brought her this glad news with a greeting of peace.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -130,17 +130,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3820"
     ]
   },
   {
-    "question": "Which line is quoted from “A Home Without Clamour”?",
+    "question": "What greeting did Jibril ask the Prophet ﷺ to convey to Khadijah?",
     "options": [
-      "The Prophet ﷺ asked him to invite the people of al-Ṣuffah, guests who had little support of their own.",
-      "As Rania reads about Khadījah’s support for the Prophet ﷺ, she reaches the account of hardship during the boycott.",
-      "In another report, Abū Hurayrah describes the angels of the night and the angels of the day gathering at Fajr."
+      "Peace from her Lord and from Jibril",
+      "An invitation to speak to the elders",
+      "News of a new trading route"
     ],
-    "answer": "As Rania reads about Khadījah’s support for the Prophet ﷺ, she reaches the account of hardship during the boycott.",
-    "explanation": "In “A Home Without Clamour” we read, “As Rania reads about Khadījah’s support for the Prophet ﷺ, she reaches the account of hardship during the boycott.”",
+    "answer": "Peace from her Lord and from Jibril",
+    "explanation": "She also received good news of a home in Paradise.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -148,6 +151,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3820"
     ]
   },
   {

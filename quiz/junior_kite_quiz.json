@@ -125,63 +125,65 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Kite in the Margin”? “She opens her notebook and finds a red kite in the margin.”",
+    "question": "Which statement about Abu Bakr’s reminder after the Prophet’s death is supported by Sahih al-Bukhari 4454?",
     "options": [
-      "The class read a verse about the Messenger explaining what Allah revealed.",
-      "Then the teacher told them how the Prophet ﷺ showed people how to pray.",
-      "Maryam draws a line between the verse and the picture."
+      "He understood it as a sign of the approaching end of the Prophet’s life",
+      "He was trusted to gather written revelation",
+      "He recited the verse about earlier messengers passing away"
     ],
-    "answer": "The class read a verse about the Messenger explaining what Allah revealed.",
-    "explanation": "She opens her notebook and finds a red kite in the margin. The class read a verse about the Messenger explaining what Allah revealed.",
+    "answer": "He recited the verse about earlier messengers passing away",
+    "explanation": "He recited the verse about earlier messengers passing away. The companions began repeating the verse.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_kite",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:4454"
     ]
   },
   {
-    "question": "Who draws a line between the verse and the picture?",
+    "question": "How were the young visitors to the Prophet ﷺ to share their learning when they returned home?",
     "options": [
-      "Umar",
-      "Maryam",
-      "Ali"
+      "Teach their families and demonstrate the prayer",
+      "Keep the teachings to themselves",
+      "Move their families away permanently"
     ],
-    "answer": "Maryam",
-    "explanation": "Maryam draws a line between the verse and the picture.",
+    "answer": "Teach their families and demonstrate the prayer",
+    "explanation": "The Prophet ﷺ told them to pray as they had seen him pray.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_kite",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "text-3",
       "book"
+    ],
+    "references": [
+      "bukhari:631"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Kite in the Margin”?",
+    "question": "Who benefits from following the example of Allah’s Messenger according to Al-Ahzab?",
     "options": [
-      "Nadir draws a small arrow between the notebooks to show the shared theme.",
-      "Now he has something to tell the class about trying the example himself.",
-      "On the way home, Maryam tells Dad she learnt about a kite in the Qur’an."
+      "Those who hope in Allah and the Last Day and remember Allah often",
+      "Those interested only in family rank",
+      "Those seeking influence alone"
     ],
-    "answer": "On the way home, Maryam tells Dad she learnt about a kite in the Qur’an.",
-    "explanation": "In “The Kite in the Margin” we read, “On the way home, Maryam tells Dad she learnt about a kite in the Qur’an.”",
+    "answer": "Those who hope in Allah and the Last Day and remember Allah often",
+    "explanation": "The verse connects following the Prophet ﷺ with faith and remembrance.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_kite",
     "sourceIds": [
-      "text-1",
       "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "33:21"
     ]
   },
   {

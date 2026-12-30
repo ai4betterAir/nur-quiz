@@ -187,23 +187,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? Sami names Allah before eating and reaches across the plate for a roll on the far ____.",
+    "question": "Which statement about using the right hand is supported by Sahih Muslim 2020a?",
     "options": [
-      "side",
-      "centre",
-      "corner"
+      "The Prophet ﷺ taught right-handed eating and drinking",
+      "The Prophet ﷺ proceeded from Mina to Arafat",
+      "The companions counted from the migration to Madinah"
     ],
-    "answer": "side",
-    "explanation": "Sami names Allah before eating and reaches across the plate for a roll on the far side.",
+    "answer": "The Prophet ﷺ taught right-handed eating and drinking",
+    "explanation": "The Prophet ﷺ taught right-handed eating and drinking. A learner practises holding the cup in the right hand.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_soup",
     "sourceIds": [
-      "text-1",
-      "text-2",
-      "text-3",
       "book"
+    ],
+    "references": [
+      "muslim:2020a"
     ]
   }
 ]

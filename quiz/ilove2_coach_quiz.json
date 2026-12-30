@@ -177,14 +177,14 @@
     ]
   },
   {
-    "question": "Which word did the author use here? A man prayed in the ____, came to the Prophet and greeted him.",
+    "question": "Why was the man in the mosque repeatedly asked to pray again?",
     "options": [
-      "room",
-      "mosque",
-      "hall"
+      "His prayer lacked the required composure",
+      "He was standing in the back row",
+      "His clothing was too plain"
     ],
-    "answer": "mosque",
-    "explanation": "A man prayed in the mosque, came to the Prophet and greeted him.",
+    "answer": "His prayer lacked the required composure",
+    "explanation": "The Prophet ﷺ taught him to settle fully in the different positions.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -192,6 +192,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:757"
     ]
   }
 ]

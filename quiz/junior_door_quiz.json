@@ -99,22 +99,23 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Door with Two Labels”? “Her brother checks the glossary and finds that kutub means books.”",
+    "question": "What do we learn about entering a mosque from Sahih al-Bukhari 444?",
     "options": [
-      "Layla finds another pair of words.",
-      "The children hear the adhān.",
-      "She puts the pen down and closes the book."
+      "Offer prayer at its proper time",
+      "Settle into the bow before rising",
+      "Pray two units before sitting"
     ],
-    "answer": "The children hear the adhān.",
-    "explanation": "Her brother checks the glossary and finds that kutub means books. The children hear the adhān.",
+    "answer": "Pray two units before sitting",
+    "explanation": "Pray two units before sitting. A visitor learns the greeting prayer of the mosque.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_door",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:444"
     ]
   },
   {
@@ -159,22 +160,24 @@
     ]
   },
   {
-    "question": "Which word did the author use here? At the mosque ____, Layla helps make labels in Arabic and English.",
+    "question": "Which statement about learning the method of salah is supported by Sahih al-Bukhari 631?",
     "options": [
-      "room",
-      "market",
-      "library"
+      "The elbows are included in the washing",
+      "Bilal called before the break of dawn",
+      "Follow the Prophet’s example in prayer"
     ],
-    "answer": "library",
-    "explanation": "At the mosque library, Layla helps make labels in Arabic and English.",
+    "answer": "Follow the Prophet’s example in prayer",
+    "explanation": "Follow the Prophet’s example in prayer. Young visitors were told to teach their families.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "junior_door",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:631"
     ]
   },
   {

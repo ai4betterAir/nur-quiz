@@ -97,41 +97,44 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “A Prayer Before Land Appears”? “Her brother notices that the first card thanks Allah for help already given.”",
+    "question": "What did Allah teach Nuh to request for the end of his journey?",
     "options": [
-      "The other asks Allah for what comes next.",
-      "Once Nūḥ and those with him have settled aboard the Ark, he is told to praise Allah for rescuing them from those who did wrong.",
-      "Her little brother points to a folded towel on the far side."
+      "A more valuable cargo",
+      "A longer time at sea",
+      "A blessed landing"
     ],
-    "answer": "The other asks Allah for what comes next.",
-    "explanation": "Her brother notices that the first card thanks Allah for help already given. The other asks Allah for what comes next.",
+    "answer": "A blessed landing",
+    "explanation": "The prayer acknowledges Allah as the best to bring people to a place of settlement.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_landing",
     "sourceIds": [
-      "text-1",
       "text-2",
       "book"
+    ],
+    "references": [
+      "23:29"
     ]
   },
   {
-    "question": "Which sentence is taken directly from “A Prayer Before Land Appears”?",
+    "question": "He continued despite mockery from his people. Which point about building the Ark does this illustrate?",
     "options": [
-      "Yasmin already steered a boat last week.",
-      "Amal asks Allah to help her father.",
-      "Husna floats a paper boat in a basin."
+      "Nuh built under Allah’s guidance",
+      "The she-camel had an appointed turn",
+      "People would receive rain again"
     ],
-    "answer": "Husna floats a paper boat in a basin.",
-    "explanation": "In “A Prayer Before Land Appears” we read, “Husna floats a paper boat in a basin.”",
+    "answer": "Nuh built under Allah’s guidance",
+    "explanation": "Nuh built under Allah’s guidance. He continued despite mockery from his people.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_landing",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "11:37"
     ]
   },
   {
@@ -175,22 +178,23 @@
     ]
   },
   {
-    "question": "What word is missing from this line? The next verse teaches a prayer for a blessed ____.",
+    "question": "What does Qur’an 11:43 teach about reliance on a mountain?",
     "options": [
-      "landing",
-      "ending",
-      "recording"
+      "The Book warns of punishment and brings good news",
+      "The jinn made large basins and fixed cooking pots",
+      "Nuh explained that safety depended on Allah’s mercy"
     ],
-    "answer": "landing",
-    "explanation": "The next verse teaches a prayer for a blessed landing.",
+    "answer": "Nuh explained that safety depended on Allah’s mercy",
+    "explanation": "Nuh explained that safety depended on Allah’s mercy. Height alone could not save his son.",
     "learningGroup": "little",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "faith2_landing",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "11:43"
     ]
   }
 ]

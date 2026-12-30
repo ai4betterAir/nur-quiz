@@ -110,14 +110,14 @@
     ]
   },
   {
-    "question": "Which line is quoted from “Why Umm Ayman Wept”?",
+    "question": "What did Abu Bakr and Umar do when they understood the reason for Umm Ayman’s sorrow?",
     "options": [
-      "To understand why, it helps to ask which name people used first and what guidance came later.",
-      "Ibn Isḥāq tells of visitors from Banū ʿAbd al-Ashhal who had come to seek a pact with Quraysh.",
-      "Barakah, known as Umm Ayman, had long been close to the Prophet Muhammad ﷺ and his family."
+      "They wept with her",
+      "They asked her to remain silent",
+      "They left before she could explain"
     ],
-    "answer": "Barakah, known as Umm Ayman, had long been close to the Prophet Muhammad ﷺ and his family.",
-    "explanation": "In “Why Umm Ayman Wept” (Barakah, known as Umm Ayman) we read, “Barakah, known as Umm Ayman, had long been close to the Prophet Muhammad ﷺ and his family.”",
+    "answer": "They wept with her",
+    "explanation": "Her explanation about the end of revelation moved them both.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -125,17 +125,20 @@
     "sourceIds": [
       "ref-1",
       "book"
+    ],
+    "references": [
+      "muslim:2454"
     ]
   },
   {
-    "question": "Which word did the author use here? After his ____, Abu Bakr remembered that the Prophet used to visit her.",
+    "question": "Why did Umm Ayman weep when Abu Bakr and Umar visited after the Prophet’s death?",
     "options": [
-      "death",
-      "arrival",
-      "journey"
+      "Revelation from heaven had ceased",
+      "She had missed the journey to Makkah",
+      "The community had forgotten her name"
     ],
-    "answer": "death",
-    "explanation": "After his death, Abu Bakr remembered that the Prophet used to visit her.",
+    "answer": "Revelation from heaven had ceased",
+    "explanation": "She knew that what Allah had prepared for His Messenger was better.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -143,6 +146,9 @@
     "sourceIds": [
       "ref-1",
       "book"
+    ],
+    "references": [
+      "muslim:2454"
     ]
   },
   {
@@ -166,14 +172,14 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? The visitors ____ why she wept when what Allah had prepared for His Messenger was better.",
+    "question": "Whose example did Abu Bakr and Umar follow by visiting Umm Ayman?",
     "options": [
-      "searched",
-      "looked",
-      "asked"
+      "The example of the Prophet ﷺ",
+      "The example of the ruler of Abyssinia",
+      "The example of the Persian governor"
     ],
-    "answer": "asked",
-    "explanation": "The visitors asked why she wept when what Allah had prepared for His Messenger was better.",
+    "answer": "The example of the Prophet ﷺ",
+    "explanation": "Abu Bakr recalled that the Messenger used to visit her.",
     "learningGroup": "young",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -181,6 +187,9 @@
     "sourceIds": [
       "ref-1",
       "book"
+    ],
+    "references": [
+      "muslim:2454"
     ]
   }
 ]

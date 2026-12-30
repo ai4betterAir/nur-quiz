@@ -140,23 +140,24 @@
     ]
   },
   {
-    "question": "Which sentence comes immediately after this one in “The Last Piece of the Bridge”? “That bond calls for action when people fall out.”",
+    "question": "What relationship makes peacemaking between Muslims a shared responsibility?",
     "options": [
-      "Huda has made two roads.",
-      "She asks Maryam how wide the river is and Huda how wide a road should be.",
-      "The verse asks believers to bring them together in peace and to be mindful of Allah."
+      "The rules of caravan travel",
+      "The bond of faith",
+      "The ownership of shared land"
     ],
-    "answer": "The verse asks believers to bring them together in peace and to be mindful of Allah.",
-    "explanation": "That bond calls for action when people fall out. The verse asks believers to bring them together in peace and to be mindful of Allah.",
+    "answer": "The bond of faith",
+    "explanation": "Allah describes the believers as brothers and calls them to reconcile.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "lessons_bridge",
     "sourceIds": [
       "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "49:10"
     ]
   },
   {
@@ -180,23 +181,23 @@
     ]
   },
   {
-    "question": "Which word completes this line as written? The verse describes believers as one ____.",
+    "question": "What standard must guide reconciliation between two groups in conflict?",
     "options": [
-      "service",
-      "friendship",
-      "brotherhood"
+      "Preference for relatives",
+      "Loyalty to the larger group",
+      "Justice towards both groups"
     ],
-    "answer": "brotherhood",
-    "explanation": "The verse describes believers as one brotherhood.",
+    "answer": "Justice towards both groups",
+    "explanation": "Peace must be restored fairly because Allah loves those who act justly.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "lessons_bridge",
     "sourceIds": [
-      "passage-1",
-      "passage-2",
-      "passage-3",
       "book"
+    ],
+    "references": [
+      "49:9"
     ]
   }
 ]

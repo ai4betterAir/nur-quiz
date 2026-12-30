@@ -119,22 +119,23 @@
     ]
   },
   {
-    "question": "Which sentence is taken directly from “The Last Piece of the Puzzle”?",
+    "question": "What does Sahih al-Bukhari 373 teach about distractions during salah?",
     "options": [
-      "Safa turns away from the mirror and thinks about the prayer she is getting ready to offer.",
-      "Before the next prayer he packed the puzzle away and gave himself a quiet moment to settle.",
-      "In the chapter about Sulaymān, al-Saʿdī considers how people direct their attention back to Allah."
+      "Decorative patterns can draw attention away",
+      "People may disperse and seek Allah’s bounty",
+      "The elbows are included in the washing"
     ],
-    "answer": "Before the next prayer he packed the puzzle away and gave himself a quiet moment to settle.",
-    "explanation": "In “The Last Piece of the Puzzle” we read, “Before the next prayer he packed the puzzle away and gave himself a quiet moment to settle.”",
+    "answer": "Decorative patterns can draw attention away",
+    "explanation": "Decorative patterns can draw attention away. The Prophet ﷺ asked for a patterned garment to be exchanged.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
     "storyId": "excellent_045",
     "sourceIds": [
-      "text-1",
-      "text-2",
       "book"
+    ],
+    "references": [
+      "bukhari:373"
     ]
   },
   {
