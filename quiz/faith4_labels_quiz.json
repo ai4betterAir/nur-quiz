@@ -1,38 +1,42 @@
 [
   {
-    "question": "Which word did Lina’s book use for a required duty?",
+    "question": "A pupil wants to know which prayers are fard each day. What did the Prophet ﷺ tell the visitor from Najd?",
     "options": [
-      "Farḍ",
-      "Nafl",
-      "Ḥarām",
-      "Makrūh"
+      "Only the dawn and evening prayers are required",
+      "Every prayer offered at night is required",
+      "Five daily prayers are required"
     ],
-    "answer": "Farḍ",
-    "explanation": "The glossary pairs farḍ with a duty that is required.",
+    "answer": "Five daily prayers are required",
+    "explanation": "Fard means obligatory. The Prophet ﷺ distinguished the five daily prayers from any extra prayers a person chooses to offer.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_labels",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:46"
     ]
   },
   {
-    "question": "Which label in the story means voluntary?",
+    "question": "How should someone who wants to draw closer to Allah through nafl worship arrange their priorities?",
     "options": [
-      "Makrūh",
-      "Farḍ",
-      "Nafl",
-      "Ḥarām"
+      "Replace a required prayer with extra charity",
+      "Fulfil the required duties and add voluntary deeds",
+      "Delay required duties until extra prayers are finished"
     ],
-    "answer": "Nafl",
-    "explanation": "An act described as nafl is voluntary.",
+    "answer": "Fulfil the required duties and add voluntary deeds",
+    "explanation": "The hadith describes obligatory duties as most beloved to Allah and voluntary acts as a way to draw closer still.",
     "learningGroup": "little",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
     "storyId": "faith4_labels",
     "sourceIds": [
       "book"
+    ],
+    "references": [
+      "bukhari:6502"
     ]
   },
   {

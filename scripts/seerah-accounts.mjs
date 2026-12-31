@@ -374,7 +374,7 @@ export const seerah = [
         quiz: [
           ["What does Abu al-Qasim mean?", "Father of Qasim", "Son of Qasim", "Brother of Qasim", "The name identifies him through his son Qasim."],
           ["Which two sons were born to Khadijah?", "Qasim and Abdullah", "Abdullah and Ibrahim", "Qasim and Ibrahim", "Ibrahim’s mother was Mariyah."],
-          ["Why are the early lives of Qasim and Abdullah told briefly?", "Few details of their childhoods are preserved", "They lived to old age away from their family", "Their names were never recorded", "Both died young and few everyday details are known."],
+          ["When an eclipse coincided with Ibrahim’s death, what did the Prophet ﷺ ask people to do on seeing an eclipse?", "Pray and call upon Allah", "Announce who had died", "Mark the date with a yearly fast", "He taught that the sun and moon are signs of Allah. Seeing an eclipse calls for prayer and supplication."],
           ["After whom did the Prophet name his youngest son?", "The prophet Ibrahim", "The child’s foster father", "His uncle Abu Talib", "He explained the family connection when announcing the name."],
           ["Who nursed Ibrahim outside the centre of Madinah?", "Umm Sayf", "Halimah", "Aminah", "Umm Sayf lived with her husband, a blacksmith."],
           ["What explains the smoke Anas remembered?", "The work of the blacksmith", "A fire in the market", "Cooking for a large crowd", "The child’s foster father was at work in his home."],

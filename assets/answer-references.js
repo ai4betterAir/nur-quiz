@@ -16,7 +16,9 @@
     12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,
     30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6
   ];
+  const history = globalThis.NurHistoricalSources || {};
   function resolve(code) {
+    if (Object.hasOwn(history, code)) return history[code];
     if (code === "index") return ["Qur’an · Surah list", "https://quran.com/surahs"];
     const verse = /^(\d+):([1-9]\d*)(?:-([1-9]\d*))?$/.exec(code);
     if (verse) {
@@ -57,7 +59,7 @@
     const box = document.createElement("div");
     box.className = "answer-references";
     const title = document.createElement("span");
-    title.textContent = {source: "Reference", context: "Lesson context", reading: "Answer source"}[kind];
+    title.textContent = {source: "Reference", context: "Lesson context", history: codes.length > 1 ? "Historical sources" : "Historical source"}[kind];
     if (kind === "source" && codes.length > 1) title.textContent = "References";
     box.append(title);
     for (const code of codes) {
@@ -69,7 +71,7 @@
       link.rel = "noopener noreferrer";
       box.append(link);
     }
-    if (kind !== "source") {
+    if (kind === "context") {
       const control = document.createElement(lesson ? "button" : "a");
       const historical = lesson && !lesson.closest("[data-story]");
       control.textContent = historical ? "Reading and historical sources" : "Read the lesson";

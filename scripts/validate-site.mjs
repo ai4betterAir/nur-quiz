@@ -89,7 +89,7 @@ const references = vm.runInNewContext(read("assets/answer-sources.js") + "\n" +
   read("assets/answer-references.js") + "\nNurReferences");
 const prompts = new Map();
 const fingerprints = new Set();
-const coverage = {source: 0, context: 0, reading: 0};
+const coverage = {source: 0, context: 0, history: 0};
 for (const page of [dashboard, read("quiz.html")]) {
   for (const asset of ["answer-sources.js", "answer-references.js", "answer-references.css"]) {
     if (!page.includes("assets/" + asset)) errors.push("Missing answer asset " + asset);
@@ -124,8 +124,12 @@ function checkLesson(id, quiz) {
     } else {
       const {kind, codes} = entry;
       coverage[kind]++;
-      if ((kind === "reading") !== (codes.length === 0) || new Set(codes).size !== codes.length ||
-          codes.some(code => !references.resolve(code))) errors.push(at + " has invalid citations");
+      const onlyHistory = codes.every(code => code.startsWith("history:"));
+      if (!codes.length || (kind === "history") !== onlyHistory || new Set(codes).size !== codes.length ||
+          codes.some(code => {
+            const source = references.resolve(code);
+            return !source?.[0]?.trim() || !/^https:\/\/[^/]+\/.+/.test(source[1]);
+          })) errors.push(at + " has invalid citations");
     }
     const key = clean(question);
     if (prompts.has(key)) errors.push(at + " repeats " + prompts.get(key));

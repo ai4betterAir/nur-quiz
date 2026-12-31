@@ -1,5 +1,22 @@
 # Islamic Studies question review
 
+## History and terminology review · 31 December 2026
+
+The [item register](remaining-references.csv) covers all 728 questions in 122 stories previously marked with the reading alone as the source. Item numbers refer to the dashboard order before shuffling. This is a separate set from the earlier exercise review.
+
+| Sources linked below the explanation | Retained | Replaced | Total |
+| --- | ---: | ---: | ---: |
+| Historical or biographical material | 570 | 103 | 673 |
+| Qur’an or hadith locators | 4 | 33 | 37 |
+| Both kinds | 18 | 0 | 18 |
+| **Total** | **592** | **136** | **728** |
+
+The revisions replace repeated timeline tasks, clues that disclose an answer, minor textbook details and unsupported anecdotes. Some new questions extend the reading with a related teaching or historical detail. The other 7,742 dashboard questions retain their prior wording, answer keys and reference assignments.
+
+The review used topic-specific reference works, collection texts, archives and institutional accounts. The register links to the relevant entry or document. These links often cover several related facts. Historical reports can differ, particularly on early biographies and dates. A historical link documents the account being taught and carries no claim of hadith authentication. Several TDV articles are in Turkish. A few historical accounts are available through secondary publications that discuss earlier reports.
+
+Checks included reviewing prompts and answers, targeted reading of source passages, verifying verse ranges and report identifiers, and checking that all references resolve in the quiz interface. This work does not constitute a scholarly ruling or an independent chain-of-transmission assessment. Across the full dashboard, 2,874 other questions still label their links as lesson context. These links provide related teaching and may not establish every detail of an example.
+
 ## Replacement of 993 exercises · 31 December 2026
 
 The [replacement register](exercise-replacements.csv) lists the old prompt, new question, correct answer, explanation and direct link for each change across 497 stories. The item number identifies the position in the source file before any shuffling. This set was separate from the earlier 3,406-item review.

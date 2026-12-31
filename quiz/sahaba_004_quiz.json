@@ -19,15 +19,14 @@
     ]
   },
   {
-    "question": "Why was the fire alone a poor clue to the family’s situation?",
+    "question": "Why might a family in real need escape a visitor’s notice?",
     "options": [
-      "It revealed the flour supply.",
-      "A hot pot might hold no food.",
-      "It meant the children had eaten.",
-      "It showed how many people lived there."
+      "They may hold back from asking",
+      "Only travellers qualify for help",
+      "Need always shows in a person’s clothes"
     ],
-    "answer": "A hot pot might hold no food.",
-    "explanation": "From a distance he could not tell what was cooking.",
+    "answer": "They may hold back from asking",
+    "explanation": "The Qur’an describes people whose restraint can make others mistake them for people of means.",
     "learningGroup": "junior",
     "difficulty": "easy",
     "classification": "source-linked-draft-v1",
@@ -35,18 +34,20 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "2:273"
     ]
   },
   {
-    "question": "Which action showed ʿUmar checked the result of his help?",
+    "question": "What did Umar check with two officials about the taxes they had assessed?",
     "options": [
-      "He noticed the fire.",
-      "He asked Aslam to come along.",
-      "He stayed until the children were fed.",
-      "He began his walk."
+      "Whether the land could bear the charge",
+      "Whether all payments were in coins",
+      "Whether the rate matched the one in Makkah"
     ],
-    "answer": "He stayed until the children were fed.",
-    "explanation": "Seeing the children eat confirmed that the immediate need had been met.",
+    "answer": "Whether the land could bear the charge",
+    "explanation": "Umar asked the officials to consider the capacity of the land. Collecting revenue also meant guarding against an excessive burden.",
     "learningGroup": "junior",
     "difficulty": "medium",
     "classification": "source-linked-draft-v1",
@@ -54,6 +55,9 @@
     "sourceIds": [
       "text-1",
       "book"
+    ],
+    "references": [
+      "bukhari:3700"
     ]
   },
   {

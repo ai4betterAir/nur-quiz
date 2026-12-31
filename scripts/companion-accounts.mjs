@@ -238,7 +238,7 @@ export const companions = [
           "Sa’d spent his last years near Madinah. He died around 675 at al-Aqiq and was buried in Madinah. His family remembered a request about an old garment. He had worn it at Badr and wanted to be buried in it.",
         ],
         quiz: [
-          ["What craft helped prepare Sa’d for archery?", "Making arrows", "Making shields", "Weaving tents", "He learnt to make arrows in Makkah."],
+          ["What part did Sa’d play in choosing a caliph after Umar was wounded?", "He was one of the six asked to choose a successor", "He inherited the office from Umar", "He was the sole person authorised to appoint a ruler", "Umar named Sa’d among six Companions. The choice of the next caliph was entrusted to this group."],
           ["Whose needs did the Prophet ask Sa’d to consider when making a bequest?", "His heirs’ needs", "His commander’s needs", "His neighbours’ travel plans", "A generous bequest could leave too little for dependants."],
           ["Which city did Sa’d help establish?", "Kufa", "Makkah", "Taif", "He helped establish Kufa and served as governor."],
           ["Why did an old garment matter to Sa’d?", "He had worn it at Badr", "It was a gift from a governor", "He had made it in Kufa", "He wanted to be buried in a garment connected to Badr."],
@@ -530,7 +530,7 @@ export const companions = [
         quiz: [
           ["What was Amr’s standing in Yathrib?", "A respected elder", "A visiting merchant", "A newly arrived child", "He belonged to the elders of Banu Salimah."],
           ["Who among Amr’s neighbours had already begun to accept Islam?", "People in his own family", "Only visitors from Persia", "Only travellers from Egypt", "The message reached the younger generation in his home."],
-          ["Who explained Amr’s wishes to the Prophet?", "Amr himself", "A messenger from Makkah", "A group of merchants", "Amr spoke about his own choice."],
+          ["Which other group does the Qur’an excuse from the duty of fighting alongside people with difficulty walking?", "People who are ill", "All owners of date palms", "Anyone who has been on a journey", "The verse recognises blindness, difficulty walking and illness as valid grounds for exemption."],
           ["Which battle was the last event of Amr’s life?", "Uhud", "Badr", "Hunayn", "He died at Uhud in 625."],
         ],
       },
@@ -593,7 +593,7 @@ export const companions = [
           "After the Prophet’s death Ubayy continued teaching in Madinah. During Ramadan, Umar brought people who had been praying in separate groups together behind him for night prayer. Accounts differ about the year Ubayy died in Madinah. His pupils carried on the recitation he had learnt so carefully.",
         ],
         quiz: [
-          ["What skill equipped Ubayy to record revelation?", "Writing", "Carpentry", "Trading", "He could write as well as memorise."],
+          ["How did the Prophet ﷺ guide someone choosing a Qur’an teacher from among the Companions?", "He named four people, including Ubayy", "He asked each tribe to choose its eldest member", "He limited teaching to those born in Makkah", "Ubayy was named alongside Ibn Masud, Salim and Muadh as someone from whom to learn the Qur’an."],
           ["Where did Ubayy pledge support before the Hijrah?", "Aqabah", "Basra", "Khaybar", "He joined the pledge at Aqabah."],
           ["Who brought worshippers together behind Ubayy?", "Umar", "Bilal", "Jafar", "Umar saw separate groups and gathered them behind one reciter."],
           ["When did Ubayy lead these night prayers?", "Ramadan", "The days of Hajj", "The first week after Badr", "The account describes Ramadan nights."],
@@ -782,7 +782,7 @@ export const companions = [
           ["Who was Hafsah’s father?", "Umar", "Abu Bakr", "Abu Sufyan", "She was Umar’s daughter."],
           ["Who was Hafsah’s first husband?", "Khunays", "Al-Sakran", "Abu Salamah", "Khunays died after serving at Badr."],
           ["Why did Abu Bakr initially stay silent about Hafsah?", "He was keeping a confidence", "He had never heard of her", "He had already left Madinah", "He did not disclose the Prophet’s private words."],
-          ["Which skills helped Hafsah work with written material?", "Reading and writing", "Riding and archery", "Weaving and dyeing", "She was literate."],
+          ["Who had taught Hafsah to write, according to a report in Sunan Abi Dawud?", "Al-Shifa bint Abdullah", "Umm Sulaym", "Asma bint Abu Bakr", "Al-Shifa recalled the Prophet ﷺ mentioning that she had taught Hafsah writing. The report preserves the teacher’s own account."],
           ["Which brother learnt reports from Hafsah?", "Abdullah ibn Umar", "Abdullah ibn Abbas", "Abdullah ibn Rawahah", "Abdullah shared her father Umar."],
           ["Who gathered the Qur’an sheets later kept by Hafsah?", "Zayd ibn Thabit", "Zayd ibn Harithah", "Zayd ibn Sahl", "Abu Bakr gave the task to Ibn Thabit."],
           ["Which battle had Khunays taken part in before Hafsah was widowed?", "Badr", "The Trench", "Hunayn", "Khunays was among those who fought at Badr. The account of Hafsah’s widowhood identifies him as a veteran of that battle."],
@@ -1005,7 +1005,7 @@ export const companions = [
         ],
         quiz: [
           ["Where was Mariyah’s childhood home?", "Egypt", "Yemen", "Iraq", "She came from a Coptic family in Egypt."],
-          ["What do the surviving accounts tell us about Mariyah’s childhood?", "Few details survive", "She led a caravan", "She grew up in Madinah", "Most recorded details concern her journey and later life."],
+          ["What family arrangement brought the Prophet ﷺ to the home of Abu Sayf to visit Mariyah’s son?", "Abu Sayf’s wife nursed Ibrahim", "Abu Sayf was Ibrahim’s older brother", "The family had taken Ibrahim on a trading trip", "Anas describes visiting the home of the blacksmith whose wife cared for Ibrahim as his wet nurse."],
           ["Who accompanied Mariyah as her sister?", "Sirin", "Asma", "Hind", "Sirin travelled with her from Egypt."],
           ["Why had Hatib gone to Egypt?", "To carry a letter", "To dig a well", "To lead a pilgrimage", "He was the Prophet’s messenger."],
           ["What detail differs between accounts of the sisters’ journey?", "When they accepted Islam", "Which country they left", "Whether they were sisters", "Reports place their acceptance during the journey or in Madinah."],
